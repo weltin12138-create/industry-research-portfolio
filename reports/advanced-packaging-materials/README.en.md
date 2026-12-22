@@ -4,23 +4,24 @@
 
 **Report type:** Industry landscape  
 **Author:** Guanqi Shao  
-**Data cutoff:** 21 December 2026  
+**Data cutoff:** 1 December 2026  
 **Financial comparison:** Company FY2025  
+**Downloads:** [Chinese PDF](../../output/advanced-packaging-materials-report-zh.pdf) · [English PDF](../../output/advanced-packaging-materials-report-en.pdf) · [Company comparison Excel](../../output/company_comparison.xlsx)  
 **Supporting files:** [Company comparison](company_comparison.csv) · [Source log](source_log.csv) · [Investment memo](investment_memo.md) · [Quality checklist](quality_checklist.md)
 
 > This report uses public information and is intended for personal research and portfolio demonstration. It is not investment advice, a valuation opinion, or a securities recommendation.
 
-## Executive summary
+## Summary
 
 The value of advanced-packaging materials comes from the process constraints created by new package architectures, not from the broad label “semiconductor materials.” 2.5D/3D integration, HBM, Chiplets, fan-out wafer-level packaging, and fan-out panel-level packaging shorten interconnect paths while multiplying the number of bumps, redistribution layers, thin-wafer handling steps, underfill interfaces, and thermal boundaries. Each additional interface requires a material to satisfy flow, cure, warpage, thermal expansion, moisture, electrical performance, and long-term reliability requirements at the same time. Customers therefore buy a process solution developed and qualified together with the package, not an isolated chemical product.
 
 This report divides the opportunity into six value pools: substrate and build-up dielectrics, molding and fan-out encapsulation, underfill and adhesion, temporary bonding and debonding, thermal interface materials, and process chemistry such as CMP, cleaning, electroplating, and photoresist. The technical barriers and profit structures differ across these pools, so a single localization rate or revenue-growth ranking would obscure the most important distinctions.
 
-Global competition is concentrated at specific process entry points. Ajinomoto Fine-Techno's ABF is an insulating material for high-performance IC substrates. Brewer Science builds a thin-wafer handling platform around temporary bonding, debonding, and permanent bonding. Henkel, Namics, and Indium offer differentiated portfolios in underfill, package protection, and thermal management. Sumitomo Bakelite and Resonac bring long histories in molding compounds and back-end semiconductor materials.[9][10][13][15][16][17][18] These suppliers combine process validation, formulation libraries, and joint optimization with customer equipment, cycle time, and yield.
+Global competition is concentrated at specific process entry points. Ajinomoto Fine-Techno's ABF is an insulating material for high-performance IC substrates. Brewer Science builds a thin-wafer handling platform around temporary bonding, debonding, and permanent bonding. Henkel, Namics, and Indium offer differentiated portfolios in underfill, package protection, and thermal management. Sumitomo Bakelite and Resonac bring long histories in molding compounds and back-end semiconductor materials.[[9]](#ref-9)[[10]](#ref-10)[[13]](#ref-13)[[15]](#ref-15)[[16]](#ref-16)[[17]](#ref-17)[[18]](#ref-18) These suppliers combine process validation, formulation libraries, and joint optimization with customer equipment, cycle time, and yield.
 
-Chinese companies are moving from isolated product qualification toward multi-product platforms. Hua Hai Cheng Ke is highly concentrated in epoxy molding compounds and packaging adhesives. Darbond's integrated-circuit packaging materials generated RMB 250 million, or about 16.2% of group revenue, while the segment gross margin reached 43.1%. Aisen scaled electroplating solutions, related chemicals, and advanced-packaging photoresists in 2025. Lianrui's spherical silica fills applications in EMC, GMC, underfill, CCL, and build-up films.[1][2][7][8] Feikai, Shanghai Sinyang, Anji, and Jingrui cover broader process-chemical portfolios, so their advanced-packaging exposure must be judged from product mix rather than the company label.[3][4][5][6]
+Chinese companies are moving from isolated product qualification toward multi-product platforms. Hua Hai Cheng Ke is highly concentrated in epoxy molding compounds and packaging adhesives. Darbond's integrated-circuit packaging materials generated RMB 250 million, or about 16.2% of group revenue, while the segment gross margin reached 43.1%. Aisen scaled electroplating solutions, related chemicals, and advanced-packaging photoresists in 2025. Lianrui's spherical silica fills applications in EMC, GMC, underfill, CCL, and build-up films.[[1]](#ref-1)[[2]](#ref-2)[[7]](#ref-7)[[8]](#ref-8) Feikai, Shanghai Sinyang, Anji, and Jingrui cover broader process-chemical portfolios, so their advanced-packaging exposure must be judged from product mix rather than the company label.[[3]](#ref-3)[[4]](#ref-4)[[5]](#ref-5)[[6]](#ref-6)
 
-Financial outcomes show that growth and profit quality do not move in lockstep. The eight Chinese listed companies generally grew faster than the four overseas comparables in FY2025, yet Hua Hai Cheng Ke and Darbond converted revenue into operating cash flow at only 1.7% and -6.5%, respectively. Capacity additions, customer qualification, and working capital can therefore absorb cash before profits become visible. Anji and Lianrui recorded net margins of 31.3% and 26.2%, demonstrating that high-value formulations, stable yield, and scale can support strong profitability. The overseas companies grew more slowly but maintained steadier gross margins and cash generation.[1]–[12]
+Financial outcomes show that growth and profit quality do not move in lockstep. The eight Chinese listed companies generally grew faster than the four overseas comparables in FY2025, yet Hua Hai Cheng Ke and Darbond converted revenue into operating cash flow at only 1.7% and -6.5%, respectively. Capacity additions, customer qualification, and working capital can therefore absorb cash before profits become visible. Anji and Lianrui recorded net margins of 31.3% and 26.2%, demonstrating that high-value formulations, stable yield, and scale can support strong profitability. The overseas companies grew more slowly but maintained steadier gross margins and cash generation.[[1]](#ref-1)–[[12]](#ref-12)
 
 The central judgment is that the most relevant companies are not those with the largest number of advanced-packaging concepts. They are the companies that can prove three things: the product occupies a critical process step, revenue has become repeat supply, and cash generation can finance qualification and capacity expansion. The next research stage should focus on 2.5D/3D and HBM-specific revenue, the number of qualified products, customer concentration, capacity utilization, and product-level gross margin.
 
@@ -34,9 +35,9 @@ Financial ratios are calculated from the underlying disclosures. Gross margin eq
 
 ## 2. Why advanced-packaging materials matter
 
-Demand is driven by the combined constraints of interconnect density, bandwidth, power, and package size. Further system performance increasingly depends on integrating multiple dies, which requires silicon interposers, organic substrates, redistribution layers, micro-bumps, encapsulation, underfill, and thermal structures to work as one package. Lianrui's 2025 annual report cites a Yole forecast that the global advanced-packaging market will reach about USD 80 billion by 2030, representing a 9.4% compound annual growth rate from 2024 to 2030, while the 2.5D/3D share will rise from 27% in 2023 to 40% in 2029. This is a third-party estimate and is used only as market context, not as a company revenue forecast.[7]
+Demand is driven by the combined constraints of interconnect density, bandwidth, power, and package size. Further system performance increasingly depends on integrating multiple dies, which requires silicon interposers, organic substrates, redistribution layers, micro-bumps, encapsulation, underfill, and thermal structures to work as one package. Lianrui's 2025 annual report cites a Yole forecast that the global advanced-packaging market will reach about USD 80 billion by 2030, representing a 9.4% compound annual growth rate from 2024 to 2030, while the 2.5D/3D share will rise from 27% in 2023 to 40% in 2029. This is a third-party estimate and is used only as market context, not as a company revenue forecast.[[7]](#ref-7)
 
-A material supplier benefits when greater package complexity increases consumption or raises value per unit. ABF and build-up dielectrics support higher substrate layer counts and finer lines. Molding compounds must control warpage, flow, and filler distribution in larger packages. Underfills must flow through narrower gaps and survive thermal cycling. Temporary bonding materials must support thin wafers, high- and low-temperature processes, and clean release. Thermal interface materials directly affect the interfacial thermal resistance of high-power devices.[13]–[20]
+A material supplier benefits when greater package complexity increases consumption or raises value per unit. ABF and build-up dielectrics support higher substrate layer counts and finer lines. Molding compounds must control warpage, flow, and filler distribution in larger packages. Underfills must flow through narrower gaps and survive thermal cycling. Temporary bonding materials must support thin wafers, high- and low-temperature processes, and clean release. Thermal interface materials directly affect the interfacial thermal resistance of high-power devices.[[13]](#ref-13)–[[20]](#ref-20)
 
 This structure gives successful materials durable commercial value. Once a customer qualifies a formulation, it expects lot-to-lot consistency, stable supply, and continuing process support. Changing suppliers reintroduces yield risk. A company that enters a volume production platform can therefore convert industry growth into repeat revenue, whereas a company with laboratory performance but no stable production position still needs to demonstrate commercial scale.
 
@@ -44,9 +45,9 @@ This structure gives successful materials durable commercial value. Once a custo
 
 ![Advanced packaging materials industry chain](assets/industry-chain.en.svg)
 
-*Figure 1. Advanced-packaging materials across the process chain. Source: author's synthesis of company technical pages and annual reports.[1]–[20]*
+*Figure 1. Advanced-packaging materials across the process chain. Source: author's synthesis of company technical pages and annual reports.[[1]](#ref-1)–[[20]](#ref-20)*
 
-In process order, packaging materials first enter wafer-compatible operations. Photoresist defines bump, RDL, or dielectric patterns; electroplating chemicals form copper bumps, pillars, and lines; CMP, cleaning, and stripping remove excess material and control surface defects. Dies are then connected through flip-chip, micro-bump, or hybrid bonding. Underfill, corner bond, and molding materials provide mechanical protection and reliability support. Thin wafers are attached to carriers for backside processing and then cleanly released. Finally, lids, stiffeners, and thermal interface materials complete the heat path.[13]–[20]
+In process order, packaging materials first enter wafer-compatible operations. Photoresist defines bump, RDL, or dielectric patterns; electroplating chemicals form copper bumps, pillars, and lines; CMP, cleaning, and stripping remove excess material and control surface defects. Dies are then connected through flip-chip, micro-bump, or hybrid bonding. Underfill, corner bond, and molding materials provide mechanical protection and reliability support. Thin wafers are attached to carriers for backside processing and then cleanly released. Finally, lids, stiffeners, and thermal interface materials complete the heat path.[[13]](#ref-13)–[[20]](#ref-20)
 
 Customers are not a single group. Substrate makers buy ABF and build-up films, wafer fabs buy lithography, plating, CMP, and cleaning materials, memory and logic fabs jointly define 2.5D/3D structures, OSATs perform bumping, molding, underfill, and final assembly, and system companies influence material selection through reliability standards. A supplier must understand the formulation, equipment window, and downstream package simultaneously, which makes qualification a multi-organization process.
 
@@ -63,17 +64,17 @@ Customers are not a single group. Substrate makers buy ABF and build-up films, w
 
 ![Material value pools and evidence strength](assets/material-value-map.en.svg)
 
-*Figure 2. Process barriers, demand leverage, and evidence strength across the six material value pools. Ratings are the author's qualitative assessment from primary evidence and do not represent market share or valuation.[1]–[20]*
+*Figure 2. Process barriers, demand leverage, and evidence strength across the six material value pools. Ratings are the author's qualitative assessment from primary evidence and do not represent market share or valuation.[[1]](#ref-1)–[[20]](#ref-20)*
 
-ABF and build-up dielectrics, temporary bonding, and underfill depend more heavily on co-design across material, equipment, and package structure. The supplier base is narrower and qualification takes longer. Molding compounds and process chemistry address larger markets but also face more competitors, so differentiation comes from purity, application coverage, and customer structure. Thermal interface materials compete on reliability class, where higher power and density require stronger performance in pump-out, aging, and interfacial stability.[13]–[20]
+ABF and build-up dielectrics, temporary bonding, and underfill depend more heavily on co-design across material, equipment, and package structure. The supplier base is narrower and qualification takes longer. Molding compounds and process chemistry address larger markets but also face more competitors, so differentiation comes from purity, application coverage, and customer structure. Thermal interface materials compete on reliability class, where higher power and density require stronger performance in pump-out, aging, and interfacial stability.[[13]](#ref-13)–[[20]](#ref-20)
 
 ## 5. Global and Chinese competitive positions
 
-Global leaders tend to expand from a critical process entry into adjacent products. Entegris combines filtration, material purification, and CMP into a process-material platform. Element Solutions addresses interconnect and surface treatment through electronic assembly chemistry. Sumitomo Bakelite's FY2025 semiconductor-materials revenue reached JPY 106.4 billion, up 16.5%, with management explicitly linking AI applications to molding-compound demand. Resonac's Semiconductor and Electronic Materials segment generated JPY 506.3 billion, up 13.7%, and reported higher back-end shipments for AI-related advanced semiconductors.[9]–[12]
+Global leaders tend to expand from a critical process entry into adjacent products. Entegris combines filtration, material purification, and CMP into a process-material platform. Element Solutions addresses interconnect and surface treatment through electronic assembly chemistry. Sumitomo Bakelite's FY2025 semiconductor-materials revenue reached JPY 106.4 billion, up 16.5%, with management explicitly linking AI applications to molding-compound demand. Resonac's Semiconductor and Electronic Materials segment generated JPY 506.3 billion, up 13.7%, and reported higher back-end shipments for AI-related advanced semiconductors.[[9]](#ref-9)–[[12]](#ref-12)
 
-Ajinomoto Fine-Techno describes ABF as an insulating material for high-performance IC package substrates and highlights film benefits in avoiding bubbles, uneven printing, and thin-board warpage associated with liquid coating.[13] Brewer Science combines temporary bonding, debonding, and permanent bonding into a thin-wafer handling platform and integrates materials with equipment automation.[15] Henkel positions underfill as protection for flip-chip and advanced-package interconnects against CTE-driven warpage, thermal cycling, and mechanical shock.[18] These examples show that global competition is built around process-system capability rather than one isolated material property.
+Ajinomoto Fine-Techno describes ABF as an insulating material for high-performance IC package substrates and highlights film benefits in avoiding bubbles, uneven printing, and thin-board warpage associated with liquid coating.[[13]](#ref-13) Brewer Science combines temporary bonding, debonding, and permanent bonding into a thin-wafer handling platform and integrates materials with equipment automation.[[15]](#ref-15) Henkel positions underfill as protection for flip-chip and advanced-package interconnects against CTE-driven warpage, thermal cycling, and mechanical shock.[[18]](#ref-18) These examples show that global competition is built around process-system capability rather than one isolated material property.
 
-Chinese suppliers follow three paths. The first is direct packaging-material specialization. Hua Hai Cheng Ke and Darbond disclose packaging products and revenue with relatively clear business definitions, although scale, customer structure, and cash generation remain under construction.[1][2] The second is a packaging-process chemistry platform. Feikai, Shanghai Sinyang, Anji, Jingrui, and Aisen cover plating, cleaning, photoresist, CMP, and related chemicals. Their advantage is product breadth and customer access; the limitation is that advanced-packaging revenue is not consistently disclosed on a standalone basis.[3]–[6][8] The third is upstream functional materials. Lianrui's spherical silica and electronic-grade fillers enter EMC, GMC, underfill, CCL, and build-up films. Its growth depends on the mix of higher-end fillers and customer qualification.[7]
+Chinese suppliers follow three paths. The first is direct packaging-material specialization. Hua Hai Cheng Ke and Darbond disclose packaging products and revenue with relatively clear business definitions, although scale, customer structure, and cash generation remain under construction.[[1]](#ref-1)[[2]](#ref-2) The second is a packaging-process chemistry platform. Feikai, Shanghai Sinyang, Anji, Jingrui, and Aisen cover plating, cleaning, photoresist, CMP, and related chemicals. Their advantage is product breadth and customer access; the limitation is that advanced-packaging revenue is not consistently disclosed on a standalone basis.[[3]](#ref-3)–[[6]](#ref-6)[[8]](#ref-8) The third is upstream functional materials. Lianrui's spherical silica and electronic-grade fillers enter EMC, GMC, underfill, CCL, and build-up films. Its growth depends on the mix of higher-end fillers and customer qualification.[[7]](#ref-7)
 
 ## 6. Core company comparison
 
@@ -92,17 +93,17 @@ Chinese suppliers follow three paths. The first is direct packaging-material spe
 | Sumitomo Bakelite | EMC, packaging resins, and substrate materials | FY2025 semiconductor-materials revenue was JPY 106.4 billion, up 16.5% | 5.0% | 31.3% | 8.8% | 18.8% |
 | Resonac | Front-end and back-end semiconductor materials | FY2025 Semiconductor and Electronic Materials revenue was JPY 506.3 billion, up 13.7% | -3.2% | 24.0% | 2.2% | N/A |
 
-*Table 1. Core company comparison. Ratios are calculated from FY2025 annual reports. Sumitomo Bakelite's fiscal year ended 31 March 2026. Source: [1]–[12].*
+*Table 1. Core company comparison. Ratios are calculated from FY2025 annual reports. Sumitomo Bakelite's fiscal year ended 31 March 2026. Source: [[1]](#ref-1)–[[12]](#ref-12).*
 
 ![Core company profitability and cash conversion](assets/financial-comparison.en.svg)
 
-*Figure 3. Gross and net margins of core comparables. Source: FY2025 annual reports and regulatory filings; author's calculations.[1]–[12]*
+*Figure 3. Gross and net margins of core comparables. Source: FY2025 annual reports and regulatory filings; author's calculations.[[1]](#ref-1)–[[12]](#ref-12)*
 
-The comparison has three layers. Process-platform companies show strong gross margins and cash generation, but they are not pure advanced-packaging companies. Anji, Lianrui, and Entegris demonstrate that stable formulations and process entry can create high profitability, yet their ratios do not translate directly into advanced-packaging revenue share. Direct packaging-material suppliers grow faster, but expansion, qualification, and working capital can suppress current cash flow, as Hua Hai Cheng Ke and Darbond show. Finally, segment growth can be much stronger than group performance. Resonac's semiconductor segment grew 13.7% while group revenue fell 3.2%.[1]–[12]
+The comparison has three layers. Process-platform companies show strong gross margins and cash generation, but they are not pure advanced-packaging companies. Anji, Lianrui, and Entegris demonstrate that stable formulations and process entry can create high profitability, yet their ratios do not translate directly into advanced-packaging revenue share. Direct packaging-material suppliers grow faster, but expansion, qualification, and working capital can suppress current cash flow, as Hua Hai Cheng Ke and Darbond show. Finally, segment growth can be much stronger than group performance. Resonac's semiconductor segment grew 13.7% while group revenue fell 3.2%.[[1]](#ref-1)–[[12]](#ref-12)
 
 ## 7. Extended watchlist
 
-Six companies add specialist process coverage that the financial sample cannot provide. Ajinomoto Fine-Techno is a central ABF supplier and also offers encapsulants for fan-out wafer-level and panel-level packaging. Brewer Science provides temporary bonding, debonding, permanent bonding, and automation for thin-wafer handling. Namics offers flip-chip underfills for low viscosity, narrow gaps, low-k dielectrics, and large dies. Indium supplies solder, phase-change, compressible, and liquid-metal thermal interface materials. Henkel combines underfill, thermal management, lid and stiffener attachment, EMC, and liquid compression molding into an advanced-packaging platform. TOK covers bump and RDL photoresist, plating patterns, cleaning solutions, adhesives, and protective materials.[13]–[20]
+Six companies add specialist process coverage that the financial sample cannot provide. Ajinomoto Fine-Techno is a central ABF supplier and also offers encapsulants for fan-out wafer-level and panel-level packaging. Brewer Science provides temporary bonding, debonding, permanent bonding, and automation for thin-wafer handling. Namics offers flip-chip underfills for low viscosity, narrow gaps, low-k dielectrics, and large dies. Indium supplies solder, phase-change, compressible, and liquid-metal thermal interface materials. Henkel combines underfill, thermal management, lid and stiffener attachment, EMC, and liquid compression molding into an advanced-packaging platform. TOK covers bump and RDL photoresist, plating patterns, cleaning solutions, adhesives, and protective materials.[[13]](#ref-13)–[[20]](#ref-20)
 
 The watchlist is used to identify process entry points and potential competition rather than to rank group financials. It provides a product and qualification roadmap for Chinese suppliers, but customer names, qualified product counts, and market share cannot be inferred from product pages. Those claims require prospectuses, customer announcements, patents, conference materials, and subsequent annual reports.
 
@@ -128,26 +129,26 @@ The next competitive stage will move from qualification to stable supply and por
 
 ## References
 
-[1] Hua Hai Cheng Ke, *2025 Annual Report*, 18 March 2026.  
-[2] Darbond Technology, *2025 Annual Report*, 11 April 2026.  
-[3] Feikai Materials, *2025 Annual Report*, 22 April 2026.  
-[4] Shanghai Sinyang Semiconductor Materials, *2025 Annual Report*, 13 March 2026.  
-[5] Anji Microelectronics Technology, *2025 Annual Report*, 16 April 2026.  
-[6] Jingrui Electronic Materials, *2025 Annual Report*, 28 April 2026.  
-[7] Lianrui New Material, *2025 Annual Report*, 22 April 2026.  
-[8] Jiangsu Aisen Semiconductor Materials, *2025 Annual Report*, 25 April 2026.  
-[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 13 February 2026.  
-[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 11 May 2026.  
-[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 11 February 2026.  
-[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 18 February 2026.  
-[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 21 December 2026.  
-[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 21 December 2026.  
-[15] Brewer Science, *Packaging Solutions*, accessed 21 December 2026.  
-[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 21 December 2026.  
-[17] Indium Corporation, *Thermal Interface Materials*, accessed 21 December 2026.  
-[18] Henkel Adhesive Technologies, *Underfills*, accessed 21 December 2026.  
-[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 21 December 2026.  
-[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 21 December 2026.
+<a id="ref-1"></a>[1] Hua Hai Cheng Ke, *2025 Annual Report*, 18 March 2026.  
+<a id="ref-2"></a>[2] Darbond Technology, *2025 Annual Report*, 11 April 2026.  
+<a id="ref-3"></a>[3] Feikai Materials, *2025 Annual Report*, 22 April 2026.  
+<a id="ref-4"></a>[4] Shanghai Sinyang Semiconductor Materials, *2025 Annual Report*, 13 March 2026.  
+<a id="ref-5"></a>[5] Anji Microelectronics Technology, *2025 Annual Report*, 16 April 2026.  
+<a id="ref-6"></a>[6] Jingrui Electronic Materials, *2025 Annual Report*, 28 April 2026.  
+<a id="ref-7"></a>[7] Lianrui New Material, *2025 Annual Report*, 22 April 2026.  
+<a id="ref-8"></a>[8] Jiangsu Aisen Semiconductor Materials, *2025 Annual Report*, 25 April 2026.  
+<a id="ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 13 February 2026.  
+<a id="ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 11 May 2026.  
+<a id="ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 11 February 2026.  
+<a id="ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 18 February 2026.  
+<a id="ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 21 December 2026.  
+<a id="ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 21 December 2026.  
+<a id="ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 21 December 2026.  
+<a id="ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 21 December 2026.  
+<a id="ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 21 December 2026.  
+<a id="ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 21 December 2026.  
+<a id="ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 21 December 2026.  
+<a id="ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 21 December 2026.
 
 Full URLs, publication dates, used sections, and definitions are recorded in the [source log](source_log.csv).
 

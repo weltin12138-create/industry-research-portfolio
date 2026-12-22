@@ -31,7 +31,7 @@ Which advanced-packaging material segments create durable value, how do global a
 
 ## Time range
 
-Financial comparison: FY2025 for each company. Data cutoff and access date: 21 December 2026.
+Financial comparison: FY2025 for each company. Data cutoff: 1 December 2026.
 
 ## Key questions
 
