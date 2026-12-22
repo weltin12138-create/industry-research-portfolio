@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "assets": "node scripts/generate_assets.mjs",
-    "pdfs": "node scripts/build_pdfs.mjs",
+    "assets": "node scripts/generate_assets.mjs && node scripts/generate_ai_chip_assets.mjs",
+    "pdfs": "node scripts/build_pdfs.mjs && node scripts/build_ai_chip_pdfs.mjs",
     "build": "npm run assets && npm run pdfs"
   },
   "dependencies": {
