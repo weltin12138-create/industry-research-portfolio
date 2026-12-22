@@ -1,0 +1,8 @@
+segment,compute_intensity,software_ecosystem,manufacturing_dependency,commercialization_evidence,china_supply_breadth,evidence_confidence,representative_companies,source_ids
+Cloud training and inference accelerators,Very high,Very high,Very high,High,Medium,High,Huawei Ascend; Cambricon; Hygon; Biren,S01;S02;S11;S12;S13;S14
+Custom AI ASIC and networking,High,High,High,Medium-High,Medium,Medium-High,Broadcom; Marvell; Chinese ASIC ecosystem,S15;S16
+Edge AI SoC,Medium-High,Medium-High,Medium,High,Broad,High,Intellifusion; Rockchip; Allwinner,S04;S07;S08
+Automotive AI SoC,High,Very high,High,Medium-High,Medium-High,High,Horizon; Black Sesame,S09;S10
+NPU IP and design services,High,High,Medium,Medium-High,Narrow,High,VeriSilicon,S05
+FPGA and heterogeneous compute,Medium-High,Medium-High,High,Medium-High,Medium,High,Fudan Micro; Allwinner,S06;S08
+
