@@ -129,26 +129,26 @@ The next competitive stage will move from qualification to stable supply and por
 
 ## References
 
-<a id="ref-1"></a>[1] Hua Hai Cheng Ke, *2025 Annual Report*, 18 March 2026.  
-<a id="ref-2"></a>[2] Darbond Technology, *2025 Annual Report*, 11 April 2026.  
-<a id="ref-3"></a>[3] Feikai Materials, *2025 Annual Report*, 22 April 2026.  
-<a id="ref-4"></a>[4] Shanghai Sinyang Semiconductor Materials, *2025 Annual Report*, 13 March 2026.  
-<a id="ref-5"></a>[5] Anji Microelectronics Technology, *2025 Annual Report*, 16 April 2026.  
-<a id="ref-6"></a>[6] Jingrui Electronic Materials, *2025 Annual Report*, 28 April 2026.  
-<a id="ref-7"></a>[7] Lianrui New Material, *2025 Annual Report*, 22 April 2026.  
-<a id="ref-8"></a>[8] Jiangsu Aisen Semiconductor Materials, *2025 Annual Report*, 25 April 2026.  
-<a id="ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 13 February 2026.  
-<a id="ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 11 May 2026.  
-<a id="ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 11 February 2026.  
-<a id="ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 18 February 2026.  
-<a id="ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 21 December 2026.  
-<a id="ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 21 December 2026.  
-<a id="ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 21 December 2026.  
-<a id="ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 21 December 2026.  
-<a id="ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 21 December 2026.  
-<a id="ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 21 December 2026.  
-<a id="ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 21 December 2026.  
-<a id="ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 21 December 2026.
+<a name="ref-1"></a>[1] Hua Hai Cheng Ke, *2025 Annual Report*, 18 March 2026.  
+<a name="ref-2"></a>[2] Darbond Technology, *2025 Annual Report*, 11 April 2026.  
+<a name="ref-3"></a>[3] Feikai Materials, *2025 Annual Report*, 22 April 2026.  
+<a name="ref-4"></a>[4] Shanghai Sinyang Semiconductor Materials, *2025 Annual Report*, 13 March 2026.  
+<a name="ref-5"></a>[5] Anji Microelectronics Technology, *2025 Annual Report*, 16 April 2026.  
+<a name="ref-6"></a>[6] Jingrui Electronic Materials, *2025 Annual Report*, 28 April 2026.  
+<a name="ref-7"></a>[7] Lianrui New Material, *2025 Annual Report*, 22 April 2026.  
+<a name="ref-8"></a>[8] Jiangsu Aisen Semiconductor Materials, *2025 Annual Report*, 25 April 2026.  
+<a name="ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 13 February 2026.  
+<a name="ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 11 May 2026.  
+<a name="ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 11 February 2026.  
+<a name="ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 18 February 2026.  
+<a name="ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 21 December 2026.  
+<a name="ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 21 December 2026.  
+<a name="ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 21 December 2026.  
+<a name="ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 21 December 2026.  
+<a name="ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 21 December 2026.  
+<a name="ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 21 December 2026.  
+<a name="ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 21 December 2026.  
+<a name="ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 21 December 2026.
 
 Full URLs, publication dates, used sections, and definitions are recorded in the [source log](source_log.csv).
 

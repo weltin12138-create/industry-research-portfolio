@@ -129,26 +129,26 @@ Ajinomoto Fine-Techno 的 ABF 页面说明，该材料用于高性能半导体�
 
 ## 参考资料
 
-<a id="ref-1"></a>[1] 华海诚科：《江苏华海诚科新材料股份有限公司 2025 年年度报告》，2026-03-18。  
-<a id="ref-2"></a>[2] 德邦科技：《烟台德邦科技股份有限公司 2025 年年度报告》，2026-04-11。  
-<a id="ref-3"></a>[3] 飞凯材料：《上海飞凯材料科技股份有限公司 2025 年年度报告》，2026-04-22。  
-<a id="ref-4"></a>[4] 上海新阳：《上海新阳半导体材料股份有限公司 2025 年年度报告》，2026-03-13。  
-<a id="ref-5"></a>[5] 安集科技：《安集微电子科技（上海）股份有限公司 2025 年年度报告》，2026-04-16。  
-<a id="ref-6"></a>[6] 晶瑞电材：《晶瑞电子材料股份有限公司 2025 年年度报告》，2026-04-28。  
-<a id="ref-7"></a>[7] 联瑞新材：《江苏联瑞新材料股份有限公司 2025 年年度报告》，2026-04-22。  
-<a id="ref-8"></a>[8] 艾森股份：《江苏艾森半导体材料股份有限公司 2025 年年度报告》，2026-04-25。  
-<a id="ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 2026-02-13.  
-<a id="ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 2026-05-11.  
-<a id="ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 2026-02-11.  
-<a id="ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 2026-02-18.  
-<a id="ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 2026-12-21.  
-<a id="ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 2026-12-21.  
-<a id="ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 2026-12-21.  
-<a id="ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 2026-12-21.  
-<a id="ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 2026-12-21.  
-<a id="ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 2026-12-21.  
-<a id="ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 2026-12-21.  
-<a id="ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 2026-12-21.
+<a name="ref-1"></a>[1] 华海诚科：《江苏华海诚科新材料股份有限公司 2025 年年度报告》，2026-03-18。  
+<a name="ref-2"></a>[2] 德邦科技：《烟台德邦科技股份有限公司 2025 年年度报告》，2026-04-11。  
+<a name="ref-3"></a>[3] 飞凯材料：《上海飞凯材料科技股份有限公司 2025 年年度报告》，2026-04-22。  
+<a name="ref-4"></a>[4] 上海新阳：《上海新阳半导体材料股份有限公司 2025 年年度报告》，2026-03-13。  
+<a name="ref-5"></a>[5] 安集科技：《安集微电子科技（上海）股份有限公司 2025 年年度报告》，2026-04-16。  
+<a name="ref-6"></a>[6] 晶瑞电材：《晶瑞电子材料股份有限公司 2025 年年度报告》，2026-04-28。  
+<a name="ref-7"></a>[7] 联瑞新材：《江苏联瑞新材料股份有限公司 2025 年年度报告》，2026-04-22。  
+<a name="ref-8"></a>[8] 艾森股份：《江苏艾森半导体材料股份有限公司 2025 年年度报告》，2026-04-25。  
+<a name="ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 2026-02-13.  
+<a name="ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 2026-05-11.  
+<a name="ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 2026-02-11.  
+<a name="ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 2026-02-18.  
+<a name="ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 2026-12-21.  
+<a name="ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 2026-12-21.  
+<a name="ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 2026-12-21.  
+<a name="ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 2026-12-21.  
+<a name="ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 2026-12-21.  
+<a name="ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 2026-12-21.  
+<a name="ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 2026-12-21.  
+<a name="ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 2026-12-21.
 
 完整链接、发布日期、使用位置和口径说明见 [来源日志](source_log.csv)。
 
