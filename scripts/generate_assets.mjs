@@ -8,8 +8,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const reportDir = path.join(root, "reports", "advanced-packaging-materials");
 const assetDir = path.join(reportDir, "assets");
 const outputDir = path.join(reportDir, "output");
+const rootOutputDir = path.join(root, "output");
 fs.mkdirSync(assetDir, { recursive: true });
 fs.mkdirSync(outputDir, { recursive: true });
+fs.mkdirSync(rootOutputDir, { recursive: true });
 
 const palette = {
   ink: "#14213D",
@@ -325,7 +327,7 @@ function sheetSpec(name, rows) {
 }
 const metadata = [
   { field: "Report", value: "Advanced Packaging Materials" },
-  { field: "Data cutoff", value: "2026-12-21" },
+  { field: "Data cutoff", value: "2026-12-01" },
   { field: "Financial period", value: "FY2025" },
   { field: "Units", value: "Revenue and cash-flow values are local-currency billions; margins and growth are percentages." },
   { field: "Calculation", value: "Gross margin = 1 - cost of sales / revenue; net margin = attributable net income / revenue; operating-cash-flow margin = operating cash flow / revenue." },
@@ -339,6 +341,10 @@ await writeExcelFile([
   sheetSpec("Source Log", readCsv("source_log.csv")),
   sheetSpec("Read Me", metadata)
 ]).toFile(path.join(outputDir, "company_comparison.xlsx"));
+fs.copyFileSync(
+  path.join(outputDir, "company_comparison.xlsx"),
+  path.join(rootOutputDir, "company_comparison.xlsx")
+);
 
 console.log("Generated SVGs and company_comparison.xlsx");
 

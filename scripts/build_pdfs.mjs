@@ -8,7 +8,9 @@ import { marked } from "marked";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const reportDir = path.join(root, "reports", "advanced-packaging-materials");
 const outputDir = path.join(reportDir, "output");
+const rootOutputDir = path.join(root, "output");
 fs.mkdirSync(outputDir, { recursive: true });
+fs.mkdirSync(rootOutputDir, { recursive: true });
 
 const edgeCandidates = [
   "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
@@ -54,6 +56,7 @@ for (const [input, output] of files) {
   const tempHtml = path.join(os.tmpdir(), `${output}.html`);
   fs.writeFileSync(tempHtml, html);
   const target = path.join(outputDir, output);
+  fs.rmSync(target, { force: true });
   const profileDir = fs.mkdtempSync(path.join(os.tmpdir(), "apm-pdf-profile-"));
   execFileSync(
     browser,
@@ -76,6 +79,7 @@ for (const [input, output] of files) {
   if (!fs.existsSync(target) || fs.statSync(target).size <= 1000) {
     throw new Error(`Browser did not create a valid PDF for ${input}`);
   }
+  fs.copyFileSync(target, path.join(rootOutputDir, output));
   fs.rmSync(tempHtml, { force: true });
   try {
     fs.rmSync(profileDir, { recursive: true, force: true });
