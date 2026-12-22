@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "assets": "node scripts/generate_assets.mjs && node scripts/generate_ai_chip_assets.mjs",
-    "pdfs": "node scripts/build_pdfs.mjs && node scripts/build_ai_chip_pdfs.mjs",
-    "build": "npm run assets && npm run pdfs"
+    "assets": "python scripts/research.py",
+    "pdfs": "python scripts/research.py",
+    "build": "npm run pdfs"
   },
   "dependencies": {
     "marked": "^15.0.12",
@@ -15,4 +15,3 @@
     "write-excel-file": "^4.1.21"
   }
 }
-

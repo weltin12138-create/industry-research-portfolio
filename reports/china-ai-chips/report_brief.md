@@ -2,11 +2,11 @@
 
 ## Report title
 
-China's AI Chips and Accelerators: From Single-Chip Breakthroughs to System-Level Competition
+China’s AI Chips and Accelerators / Underwriting deployment, customer acceptance and cash recovery
 
 ## Report type
 
-- [x] Industry landscape
+- [x] PE / VC sector research
 
 ## Intended audience
 
@@ -52,3 +52,7 @@ Financial comparison: each company's latest annual fiscal year filed before the 
 - [x] Fact check
 - [x] Final
 
+
+## Investment decisions
+
+This study examines project selection, customer verification, cash requirements and exit proceeds for semiconductor investors. The operating scenarios and 3x return test use illustrative assumptions.

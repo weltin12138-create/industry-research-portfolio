@@ -15,12 +15,18 @@ The portfolio will continue to cover:
 - company deep dives, mergers and acquisitions, and transaction case studies; and
 - other industry topics with a clear value chain and an auditable public evidence base.
 
+## Semiconductor series
+
+**Advanced packaging materials** explores repeat purchases, product margins and acquisition consideration through Aisen, Darbond and Hua Hai Cheng Ke.
+
+**China’s AI chips and accelerators** examines customer renewals, the economics of licensing and shareholder liquidity through Cambricon, Horizon Robotics and Biren.
+
 ## Completed research
 
 | Report | Type | Sector | Reading | Downloads |
 |---|---|---|---|---|
-| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | Industry landscape | Semiconductor materials | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
-| [China's AI Chips and Accelerators](reports/china-ai-chips/README.en.md) | Industry landscape | AI compute chips and infrastructure | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) |
+| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | PE / VC sector research | Semiconductor materials | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
+| [China's AI Chips and Accelerators](reports/china-ai-chips/README.en.md) | PE / VC sector research | AI compute chips and infrastructure | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) |
 
 ## What each report provides
 

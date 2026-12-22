@@ -1,0 +1,176 @@
+@摘要~Summary^优先寻找能把客户认证转化为持续采购的材料商~Which suppliers can turn qualification into repeat orders?
+!对成长期基金，优先尽调已在同一条产线取得连续补货记录的工艺化学品和封装胶材。对早期基金，临时键合和积层介质值得跟踪，但下一笔资金应与客户产线验证挂钩。~Growth investors should prioritise process chemicals and adhesives with repeat orders on the same line. For early-stage bonding and dielectric projects, tie the next tranche to a customer production trial.
++客户换料的成本决定供应商的位置~The cost of switching sets the competitive bar
+客户更换配方后，需要重新确认设备参数、良率和长期可靠性。先核对一个具体料号在同一封装结构中的连续用量，再判断能否复制到第二条线。已经送样的型号数量不能回答这两个问题。~A change of formulation can force a customer to revalidate equipment settings, yield and reliability. Trace one material grade across successive production lots before assigning value to a second line. A sample count says little about either outcome.
++相近的销售增速可能对应完全不同的经济结果~Similar growth concealed different margin outcomes
+艾森股份两类试剂收入均增长逾四成，但电镀液及配套试剂毛利率下降了 6.03 个百分点，光刻胶及配套试剂则上升了 13.30 个百分点。应按产品重建增量毛利，再核对驻厂服务和客户账期。~Two Aisen product families grew more than 40%. Plating margins fell 6.03 percentage points while photoresist margins rose 13.30 points. Rebuild incremental gross profit by product, then deduct field support and test collection terms.
++并购退出需要拆分对价~An acquisition can leave sellers exposed
+华海诚科收购衡所华威 70% 股权时，现金占约定对价的 28.6%。基金需要按各类对价实际可变现的时间估算收益，并为剩余股份单独寻找退出路径。~Cash represented 28.6% of the agreed consideration for Hua Hai Cheng Ke’s purchase of 70% of its target. Model each instrument on its own liquidity date and assess any unsold stake separately.
+%toc
+:1,8^华海诚科第 343 页、艾森股份第 41 页。投资优先级为作者判断。~Hua Hai Cheng Ke p. 343 and Aisen p. 41. Priorities reflect the author’s judgement.
+@市场边界~Market scope^封装产值如何转化为一款材料的收入？~From packaging demand to revenue for one grade
+!客户投产的封装结构决定材料用量。只有进入物料清单并获得采购份额后，供应商才能把产线稼动率的提升转化为销售。~Package architecture determines material consumption. A supplier benefits from higher utilisation only after its grade enters the bill of materials and wins a purchase allocation.
++先区分封装服务、配方与原料~Separate assembly, formulations and feedstocks
+华海诚科与联瑞新材的年报引用了 Yole 的预测。全球先进封装市场预计从 2024 年约 460 亿美元增至 2030 年约 800 亿美元。该口径覆盖封装环节，不能直接用作胶材市场规模。填料已包含在塑封料成本内，两者相加也会重复计算。~Yole projected global advanced packaging growth from about US$46bn in 2024 to US$80bn in 2030, as cited in company reports. That figure covers packaging activity. It cannot size the adhesive market, and adding the value of filler to the compound containing it would double count inputs.
+#按采购层级确定需求量与计价单位~Demand and pricing by purchasing layer
+|采购方|用量基础|核验单据|重复计算风险~Buyer|Demand driver|Source document|Overlap risk
+|基板厂|有效面积与积层数|压合记录、裁切损耗|基板售价已含介质~Substrate maker|Usable area and layers|Lamination and scrap logs|Film embedded in substrate
+|晶圆厂与封测厂|晶圆投入与实际过站次数|领料单、槽液更换记录|多次过站重复计片~Fab or assembler|Starts and process passes|Material issues and bath logs|Counting a wafer twice
+|封装组装厂|封装颗数与单颗点胶量|点胶程序、报废清单|将整机数量视为芯片数~Assembly plant|Units and dose per unit|Dispense recipe and scrap|Systems counted as chips
+|配方厂|配方产量与填充比例|批次配方与采购发票|填料与成品合并统计~Formulator|Batch mass and loading|Recipes and invoices|Filler added to compound
++用采购账反推可服务市场~Reconstruct the addressable spend
+从可访问的客户产线逐条估算年投入量，乘以每单位净耗用和实际合同价格。对已认证产线再乘以分配比例。尚在验证的客户单列为潜在增量，并用客户采购总账检查结果是否超出预算。~Estimate annual starts, net consumption and contract price for each accessible line. Apply allocation only to qualified lines. Keep pending trials outside the base case and reconcile the resulting spend to the customer’s procurement ledger.
+>如果市场规模来自终端销售额，优先向项目方索取物料清单、单耗实测和年度降价协议。~When a pitch starts with device sales, request the bill of materials, observed consumption and annual price agreement.
+:1,7,13,14,20^华海诚科第 22 页、联瑞新材第 12 页转引的第三方预测。采购拆分为作者分析。~Yole via Hua Hai Cheng Ke p. 22 and Lianrui p. 12. Purchasing analysis by the author.
+@工艺与竞争~Process map^六类材料面对不同的客户否决权~Six materials face different qualification tests
+!基板、晶圆加工与组装可以并行开发。项目筛选时先找到能否决换料的工艺负责人，再判断现有验证能否覆盖目标客户。~Substrate, wafer and assembly processes can be developed in parallel. Identify who can veto a substitution before judging whether existing tests transfer to a new buyer.
+#主要工艺、失效模式与验证要求~Critical interfaces, failure modes and qualification evidence
+|材料与环节|主要失效风险|优先核对的证据|技术参照~Material|Failure mode|Evidence to request|Reference
+|积层绝缘膜|翘曲、细线附着失效|同叠层的压合、加工与良率记录|味之素 ABF~Build-up film|Warpage and adhesion|Yield on the same layer stack|Ajinomoto ABF
+|临时键合材料|薄片破损、分离残胶|相同载片和设备下的破片率与残留|Brewer Science~Temporary bond|Breakage or residue|Breakage and residue on matched tools|Brewer Science
+|电镀与光刻材料|凸点不均、重布线缺陷|图形尺寸分布、槽液寿命与返工率|TOK、艾森~Plating and resist|Bump and routing defects|Feature spread, bath life and rework|TOK, Aisen
+|底部填充胶|空洞、热循环开裂|同间距下的流动时间与循环后失效|Namics、汉高~Underfill|Voids and cracking|Flow at fixed pitch and cycling failures|Namics, Henkel
+|塑封与扇出材料|填料偏析、固化翘曲|大面积成型后的翘曲分布和批间差|住友电木、华海诚科~Moulding|Segregation and bow|Panel warpage and lot variation|Sumitomo, Hua Hai
+|热界面材料|老化、泵出与热阻上升|固定厚度及压力下的老化前后热阻|Indium~Thermal interface|Pump-out and ageing|Aged resistance at fixed pressure and gap|Indium
++第二供应商的机会在哪里~When a second source can win
+对于已稳定运行的老产线，替换材料的收益首先要覆盖停线测试、报废与重新认证成本。新封装结构在设计阶段仍有调整空间，但从联合开发到正式采购的周期更长。两类项目应分别估算验证预算和资金缺口。~On a mature line, savings must cover testing downtime, scrap and requalification. A new architecture offers greater design freedom but can extend the period before purchase. Budget technical work and interim funding separately for each route.
+>核对客户认可的测试条件。若供应商只提供最佳样品数据，应将量产良率列为下一轮融资前的验证事项。~Use customer-approved conditions. If only the best sample is available, make production yield a funding milestone.
+:1,8,10,13,14,15,16,17,18,19,20^公司产品资料与年报。验证要求为作者建议，未表示企业间存在供货关系。~Filings and product documentation. Tests are proposed and imply no supply relationship.
+@海外对标~Global peers^海外龙头守住的是哪一道工艺？~Where incumbents retain their advantage
+!工艺配套能力决定了新供应商需要替换的范围。单一材料即使通过实验室测试，也可能需要沿用原设备、清洗体系或固化条件。~A challenger must identify which parts of the incumbent process a customer will keep. Even a successful lab formulation may need to work with existing tools, cleaners or cure cycles.
+#核心海外样本的集团指标，单位为百分比~International benchmarks, consolidated percentages
+%global
++用分部增速检验集团叙事~Compare the segment with the group
+Resonac 的半导体与电子材料收入达到 5,063.36 亿日元，同比增长 13.7%，同期集团收入下降了 3.2%。住友电木半导体材料收入达到 1,063.96 亿日元，同比增长 16.5%。两个分部都包含多种产品，直接套用其增速会高估研究精度。~Resonac’s semiconductor and electronic materials sales rose 13.7% to JPY506.336bn while group revenue declined 3.2%. Sumitomo Bakelite’s semiconductor materials sales grew 16.5% to JPY106.396bn. Both categories covered multiple products, so neither growth rate isolates advanced packaging.
++将技术参照转成客户访谈~Translate benchmarks into customer questions
+味之素的积层膜把基板加工条件带入材料选择，Brewer Science 的薄晶圆方案则把粘接与解键合设备联系起来。与客户讨论替代时，应请工程师指出必须调整的工序，并估算每次变更的停线时间和报废成本。~Ajinomoto’s film links material choice to substrate fabrication. Brewer Science couples temporary bonding with debonding equipment. Ask engineers which process steps would change and who would absorb downtime and scrap.
+>对绑定设备的材料，先验证联合导入能力。对成熟耗材，先测算每片合格晶圆的综合使用成本。~Test joint qualification for tool-dependent materials and cost per good wafer for mature consumables.
+:9,10,11,12,13,15^住友电木财年截至 2026 年 3 月，其余截至 2025 年 12 月。经营现金流率按合并口径重算。~Sumitomo closed in March 2026, others in December 2025. Cash margins use consolidated operating cash flow.
+@中国样本~China peers^八家企业的现金回报为何差异显著？~Why cash generation varied across eight suppliers
+!八家公司收入都实现了增长，其中七家经营现金流为正。能否将集团的现金表现归因于先进封装，要看产品收入和营运资金能否单独拆出。~All eight companies grew and seven generated positive operating cash flow. Attribution to advanced packaging requires product revenue and working capital on the same basis.
+#中国材料公司，2025 年合并报表，收入单位为人民币百万元~Chinese materials companies, FY2025 consolidated results, revenue in RMB m
+%domestic
++三种进入方式需要三套参照~Match the benchmark to the entry route
+华海诚科以塑封材料为主，德邦科技的业务还覆盖新能源和智能终端。对封装胶材项目，应优先取得相同封装结构的销售记录。对联瑞新材一类填料商，则要确认高规格产品在客户配方中的实际添加量。~Hua Hai Cheng Ke focused on moulding compounds. Darbond also supplied energy and device markets. Compare sales within a package design for adhesives, but check loading in the customer recipe for a filler supplier such as Lianrui.
+上海新阳的集成电路材料与飞凯材料的半导体材料分别约占收入的 77.3% 和 20.7%。安集科技与晶瑞电材也覆盖多种工艺。把这些分类全部计入先进封装会放大可比业务规模。~IC materials represented about 77.3% of Sinyang sales and semiconductor materials represented 20.7% at Feikai. Anji and Jingrui also served multiple processes. Counting all of these categories as packaging would inflate the relevant revenue base.
+>优先索取最近八个季度的产品收入、客户回款和存货库龄，并对合并范围变化做同口径调整。~Request eight quarters of product sales, receipts and inventory ageing. Reconcile changes in consolidation scope.
+:1,2,3,4,5,6,7,8^合并口径。经营现金流率为经营现金流净额除以营业收入。~Consolidated data. Cash margin equals operating cash flow divided by revenue.
+@产品经济性~Product economics^艾森股份的两类试剂增量毛利为何不同？~Aisen’s growth masked diverging margins
+!2025 年电镀液及配套试剂收入增速比光刻胶及配套试剂高 3.21 个百分点。但按上年毛利率倒推，后者以更小的收入基数贡献了更多新增毛利。~Plating sales grew 3.21 percentage points faster than photoresist sales in 2025. Yet the smaller photoresist business generated more incremental gross profit on an estimated basis.
+#艾森股份产品毛利率，按披露变动还原上年数据（%）~Aisen gross margins by product, prior year reconstructed from disclosed changes (%)
+%mix
+#两类产品均含配套试剂，人民币百万元，约数~Both categories include reagents, approximate RMB m
+|产品|2025 收入|收入增速|2024 毛利估算|2025 毛利|新增毛利~Product|2025 sales|Growth|2024 GP est.|2025 GP|GP added
+|电镀液|287.76|46.75%|87.9|111.6|23.7~Plating|287.76|46.75%|87.9|111.6|23.7
+|光刻胶|135.92|43.54%|21.0|48.3|27.2~Photoresist|135.92|43.54%|21.0|48.3|27.2
++增量毛利影响扩产顺序~Incremental profit changes capacity priorities
+电镀液及配套试剂成本增长了 62.80%，超过收入增幅。光刻胶及配套试剂成本增长了 18.98%。上年毛利按本年收入除以一加增速，再乘以上年毛利率估算。分项四舍五入会产生小额差异。~Plating costs rose 62.80%, outpacing sales, while photoresist costs rose 18.98%. Prior gross profit equals current sales divided by one plus growth, multiplied by the prior margin. Rounded inputs create small differences.
+>先追问变化来自原料降价、客户结构还是良率改善。若改善只来自暂时性采购折扣，应按正常采购价重估扩产收益。~Separate input discounts, mix and yield. Reprice expansion at normal material costs if the improvement depended on a temporary discount.
+:8^艾森股份第 41 页。产品分类涵盖多种应用，未单列先进封装。~Aisen p. 41. Product lines span several end markets. Prior gross profit is an author estimate.
+@现金流案例~Cash conversion^德邦科技的高毛利业务为何未带来集团净流入？~Why Darbond’s strong IC margins coexisted with cash outflow
+!集成电路封装材料贡献了约 16.2% 的收入和 25.3% 的集团毛利。该业务毛利率达到 43.08%，但集团经营现金流由上年的正 3.79 亿元转为负 1.01 亿元。~IC packaging accounted for 16.2% of sales and 25.3% of consolidated gross profit. Its margin reached 43.08%, yet group operating cash flow moved from positive RMB379m to negative RMB101m.
+#2025 年合并净利润至经营现金流的调节，人民币百万元~FY2025 net income to operating cash flow, RMB m
+%bridge
++现金占用发生在哪一项~What absorbed the cash?
+经营性应收项目增加带来的现金占用达到 3.96 亿元。公司把现金流变化归因于票据托收及贴现减少，以及采购付现增加。应收项目还包括其他经营性余额，不能把全部变动归给封装客户拖欠。~Operating receivables absorbed RMB395.5m. Management cited lower bill collection and discounting, together with higher cash purchases. The adjustment included several operating balances and cannot establish late payment by packaging customers.
++如何核对目标企业~Reconcile a prospective investment
+把主要客户的发票、票据到期日和银行到账日逐笔关联。将附追索权贴现单列，再按产品核对期后回款。如果现金流改善来自提前贴现，测算资金成本后再比较客户的实际利润。~Match invoices to bill maturities and bank credits. Identify discounting with recourse, then reconcile subsequent collections by product. Charge financing costs to the relevant customer before comparing economic margins.
+>合并净利润用于现金流调节。其余调整为扣除存货、经营性应收和应付变动后的调节净额。~The bridge starts with consolidated profit. Other adjustments comprise all reconciling items outside inventory and operating receivables and payables.
+:2^德邦科技第 38–39、213–214 页。毛利贡献由产品收入减成本后除以集团毛利。~Darbond pp. 38–39 and 213–214. Gross profit share uses segment revenue less cost divided by group gross profit.
+@并购与增长~Acquisition effects^华海诚科的收入增量中有多少来自并表？~How much growth came with the acquisition?
+!2025 年华海诚科收入增长 38.12%。衡所华威自购买日至年末的收入相当于集团全年收入增量的 68.8%，因此评估原业务表现时必须先剔除合并范围变化。~Hua Hai Cheng Ke grew revenue 38.12% in 2025. The acquired business reported post-purchase sales equivalent to 68.8% of the group’s annual increase. This makes consolidation scope material to the growth analysis.
+#收入增量的量级检验，人民币百万元~Scale of the acquired business relative to growth, RMB m
+|项目|金额|计算依据~Measure|RMB m|Basis
+|2024 年合并收入|331.63|上年比较数~2024 sales|331.63|Prior consolidated revenue
+|2025 年合并收入|458.06|含购买日后经营成果~2025 sales|458.06|Includes post-acquisition operations
+|集团收入增量|126.42|按未取整数据计算~Increase|126.42|Difference before rounding
+|标的购买日后收入|86.98|购买日为 2025 年 10 月 31 日~Post-purchase sales|86.98|Acquisition date of 31 October 2025
+|简化剔除后的收入|371.07|合并收入扣减标的同期收入~Illustrative balance|371.07|Group sales less post-purchase sales
++11.9% 是核查起点~Interpreting the 11.9% residual
+用简化剔除后的收入与上年相比，增幅约为 11.9%。这一估算没有调整内部交易抵销、其他合并变化和客户转单。正式尽调应索取合并底稿与按月收入明细，重建同一范围的两年收入。~The illustrative balance implies growth of 11.9%. This calculation leaves intercompany eliminations, other scope changes and customer transfers unresolved. Obtain the consolidation schedule and monthly ledgers before presenting like-for-like growth.
++对估值的影响~Pricing implication
+把原客户复购、新客户首单与收购贡献分别建模。若采购从集团内一家公司转给另一家，应合并客户编码并扣除重复部分，再判断协同收益能否覆盖支付溢价。~Model renewals, first orders and acquired sales separately. Consolidate customer IDs across entities before assigning a premium to cross-selling.
+华海诚科在风险披露中区分了不同封装形式。其 QFN 产品已实现小批量销售，但 BGA、SiP 及扇出封装产品当时尚未实现产业化。复核收入时，应将各产品的量产进度与并表增量分列。~The risk section reported small-batch QFN sales, while BGA, SiP and fan-out products had yet to reach industrial scale. Assess production status separately from acquisition growth.
+>持股 70% 并取得控制权后，合并收入按控制口径处理，不按 70% 对标的销售额加权。~Once control was obtained, consolidation included the controlled business. The 70% ownership share is not a revenue weight.
+:1^华海诚科第 50、54、343–344 页。68.8% 和 11.9% 均为作者测算，后者不代表公司披露的内生增速。~Hua Hai Cheng Ke pp. 50, 54 and 343–344. Both percentages are estimates, not reported organic growth.
+@需求测算~Demand model^一条产线能支持多大的材料订单？~How much business can one qualified line support?
+!以晶圆级工艺耗材为例，采购份额从 25% 提升到 50% 能使供应商销量翻倍。若只有一半的工艺批次符合认证条件，新增订单将被完全抵消。~Doubling allocation from 25% to 50% doubles sales at a constant run rate. If qualification covers just half of production lots, that volume benefit disappears.
+#假设项目的年化订单测算，所有输入均为示例~Illustrative annual purchases per line, all inputs hypothetical
+|驱动因素|审慎|基准|扩张~Driver|Downside|Base|Expansion
+|每月实际投入晶圆数|20,000|25,000|30,000~Actual wafer starts per month|20,000|25,000|30,000
+|认证覆盖的批次占比|50%|80%|100%~Share of qualified lots|50%|80%|100%
+|每片耗用（克）|4|4|4~Grams per wafer|4|4|4
+|供应商采购份额|25%|50%|60%~Purchase allocation|25%|50%|60%
+|合同净价（元／千克）|1,800|2,000|2,000~Net price (RMB/kg)|1,800|2,000|2,000
+|年收入（万元）|21.60|96.00|172.80~Annual sales (RMB 10,000)|21.60|96.00|172.80
++用客户数据约束假设~Anchor the inputs in customer records
+基准情形下，月投片 2.5 万片乘以 80% 的认证覆盖率和 4 克单耗，对应每月 80 千克可服务需求。供应商每月分得 40 千克，按每千克 2,000 元计价。月投片已经包含稼动率影响。~At 25,000 monthly starts, 80% coverage and four grams per wafer, eligible consumption is 80 kg per month. The supplier captures 40 kg at RMB2,000/kg. Actual starts already reflect utilisation.
++反推扩张难度~Backsolve the replication burden
+如果商业计划以年收入 3,000 万元为目标，按基准情形需要至少 32 条等效产线。核查时应把每条线对应到具体车间、已通过的工艺和采购负责人，并扣除同一产线的多次申报。~Reaching RMB30m of annual sales would require at least 32 equivalent lines at base productivity. Match each line to a workshop, qualified process and buyer. Remove duplicate submissions for the same capacity.
+>若管理层只能列出十条等效产线，基准模型对应 960 万元。剩余收入需要新的产品、客户或明确的份额提升。~Ten equivalent lines support RMB9.6m. The remaining sales require new products, more customers or documented share gains.
+:^作者假设。年收入为月投入乘以覆盖率、单耗、采购份额、净价及 12 个月，并将克换算为千克。~Author assumptions. Annual sales equal monthly starts × coverage × grams/1,000 × allocation × price × 12.
+@扩产决策~Capacity decision^扩产先看保本销量，再看现金余量~Volume breakeven comes before plant expansion
+!沿用上页的单线收入测算。如果每千克贡献 800 元，一条等效客户线每年贡献 38.4 万元。仅有十条线时，新增固定支出仍可能超过项目贡献。~At RMB800 contribution per kilogram, one equivalent customer line contributes RMB384,000 per year. Ten lines may still leave the supplier short of its incremental fixed costs.
+#示例工厂的经营杠杆，按年计算~Illustrative annual operating leverage
+|项目|基准|净价下降 10%|降价且变动成本上升~Driver|Base|10% price cut|Price cut and cost rise
+|净价（元／千克）|2,000|1,800|1,800~Price (RMB/kg)|2,000|1,800|1,800
+|变动成本（元／千克）|1,200|1,200|1,320~Variable cost (RMB/kg)|1,200|1,200|1,320
+|单线年贡献（万元）|38.40|28.80|23.04~Contribution per line (RMB 10,000)|38.40|28.80|23.04
+|固定现金支出（万元）|600|600|600~Fixed cash costs (RMB 10,000)|600|600|600
+|保本所需等效线数|16|21|27~Lines to break even|16|21|27
++为什么达到保本点仍需融资~Breakeven can still require new capital
+若已获得 20 条基准线，年销售额为 1,920 万元。客户账期延长 60 天会新增约 316 万元应收占用，超过同一情形下 168 万元的年度经营贡献余额。账期变化发生当年需要额外流动性。~Twenty base lines deliver RMB19.2m in sales. An extra 60 collection days ties up about RMB3.16m, above the RMB1.68m annual contribution after fixed cash costs. The transition year requires additional liquidity.
++分期投放的依据~A funding condition
+先以小批产线完成客户认证，再把新增设备订单与已核实的年度采购份额挂钩。若降价后保本线数超过已验证需求，应优先谈判最低采购量或共享产能。~Qualify pilot production first. Release equipment spending against verified annual allocations. If price cuts push breakeven beyond qualified demand, negotiate minimum purchases or shared capacity.
+>模型按每线每年 480 千克计算。固定现金支出不含折旧、利息、税款和建设投资，保本线数向上取整。~Each line consumes 480 kg per year from this supplier. Breakeven rounds up and excludes depreciation, interest, tax and plant investment.
+:^作者压力测试。应收增量按全年收入乘以新增账期除以 365 估算，假设均匀赊销。~Author stress test. Incremental receivables assume uniform credit sales and a 365-day year.
+@项目尽调~Diligence^如何验证客户认证带来了真实采购？~Trace a qualification claim to a paid repeat order
+!以一个主要客户的同一料号为样本，分别向工艺、采购和财务人员核对。三方口径一致后，再评估复制到第二条线所需的时间和费用。~Select one customer and one grade. Compare the process engineer’s, buyer’s and controller’s records before estimating the time and cost of replication.
+#从工艺测试到回款的抽样安排~Sampling plan from engineering trial to receipt
+|对象|关键问题|原始凭据|暂停条件~Contact|Question|Evidence|Pause if
+|工艺工程师|量产配方与样品是否一致|版本变更单与失效批次报告|换配方后未重验~Engineering|Same recipe in production?|Change orders and failed lots|Recipe changed without retest
+|质量部门|放行标准能否跨批次维持|全批次检测、退货及处置单|只展示通过批次~Quality|Stable across lots?|Full lot history and returns|Failed lots excluded
+|客户采购|份额是预算还是实际执行|年度合同、月度叫料与入库|试样被计作复购~Buyer|Allocated or purchased?|Call-offs and receipts|Samples treated as renewals
+|生产负责人|同一设备能否生产多个牌号|排产记录与清洗停机日志|重复计算共用产能~Operations|Shared equipment?|Production and cleaning logs|Capacity counted twice
+|财务负责人|到期票据最终由谁承担|银行流水、追索与贴现协议|融资流入混入回款~Finance|Who bears bill risk?|Bank and recourse records|Financing counted as sales cash
++如何处理一个反例~A counterexample worth testing
+若客户只在主供应商缺货时下单，即使出现多次采购也未必代表稳定份额。将主供应商恢复交付前后的月度采购比例并列，并核对补货时是否以临时降价换取订单。~Repeat purchases may reflect a shortage at the incumbent. Compare monthly allocation before and after normal supply resumed, then check whether temporary discounts supported the extra orders.
+>推进条件为复购可对账、客户确认量产且压力情景有资金覆盖。若只缺少第二客户验证，可保留观察并设定补证期限。~Advance if repeat orders reconcile, the customer confirms production and downside funding is covered. A missing second reference warrants a dated follow-up.
+:2,7,8^作者拟定的尽调程序，未开展非公开客户访谈。~Proposed diligence procedures based on public disclosures. No private interviews were conducted.
+@退出案例~Exit precedent^衡所华威交易中，现金对价仅占 28.6%~Cash represented 28.6% of the agreed consideration
+!华海诚科约定以 11.20 亿元购买衡所华威 70% 股权。交易提供了材料产业整合的实例，也揭示了卖方从签约到取得可分配现金之间的差距。~Hua Hai Cheng Ke agreed to acquire 70% of Hengsuo Huawei Electronics for RMB1.12bn. The deal illustrates both sector consolidation and the distance between signed consideration and cash available for distribution.
+#约定对价拆分，人民币百万元~Agreed purchase consideration, RMB m
+|支付工具|取得标的股权|金额|对价占比~Instrument|Stake acquired|Amount|Share of price
+|发行股份|20%|320|28.6%~Shares|20%|320|28.6%
+|可转换公司债券|30%|480|42.9%~Convertible bonds|30%|480|42.9%
+|现金|20%|320|28.6%~Cash|20%|320|28.6%
+|合计|70%|1,120|100.0%~Total|70%|1,120|100.0%
++从买方能力评估退出可行性~Assess the buyer’s incentives
+按交易比例折算的全部股权价值为 16 亿元。该值没有扣除控制权溢价，也没有反映剩余股份的流动性。对于同类项目，应先查买方缺少的树脂体系、客户认证或产能，再估计自行开发所需时间与收购后的整合成本。~A simple gross-up implies RMB1.6bn for all equity. This ignores control value and minority illiquidity. Identify missing chemistry, qualifications or capacity at each buyer. Compare development time with integration costs.
++卖方的变现安排~Model seller liquidity
+基金需按自身获得的工具拆分现金流，核对股票锁定、可转债转股条件、偿付安排与处置限制。若客户要求在控制权变化后重做验证，还需将收入中断计入谈判底价。~Model the instruments received by the fund. Review lock-ups, conversion conditions, repayment rights and transfer limits. Include lost sales in negotiations if a change of control triggers requalification.
+>按交易总额推算出的估值可以作为谈判参照。计算基金回报时，应使用实际持股、支付顺序与到账日期。~Use the implied value for negotiation. Fund returns depend on actual ownership, payment priority and settlement dates.
+:1^华海诚科第 68、343–344 页。按协议金额列示，尾差来自取整，各卖方支付组合可能不同。~Hua Hai Cheng Ke pp. 68 and 343–344. Agreed amounts, rounded. Individual sellers may receive different instruments.
+@回报反推~Return threshold^收购报价多高才能实现三倍现金回报？~What acquisition price would return three times cost?
+!假设基金出资 3,000 万元，以 3 亿元投后估值取得 10% 股权。后续稀释 20% 后持股 8%，若按比例全部变现，实现三倍毛回报需要 11.25 亿元股权价值。~An illustrative RMB30m investment at RMB300m post-money buys 10%. After 20% dilution the fund holds 8%. A full sale at RMB1.125bn of equity value returns three times cost.
+#不同变现折扣和退出股权价值下的毛回报倍数~Gross multiples by haircut and equity value
+%returns
++将非现金对价折回可分配金额~Adjust non-cash consideration for realisable proceeds
+若交易名义股权价值为 12 亿元，基金按 8% 可分得 9,600 万元。若整体对价的实际变现折扣为 20%，则回收 7,680 万元，毛回报降至 2.56 倍。实现三倍所需名义股权价值升至约 14.06 亿元。~A nominal RMB1.2bn exit gives the fund RMB96m at 8% ownership. A 20% blended haircut reduces proceeds to RMB76.8m, or 2.56x. The nominal equity threshold for 3x rises to RMB1.406bn.
++退出延迟的代价~The cost of waiting
+假设只有期初投入和期末回款，三倍毛回报在五年内对应 24.6% 年化收益率，延至七年则降至 17.0%。若分次回款，应使用实际日期逐笔计算，且需另行处理优先清算权、债务、税费和基金分成。~With a single investment and a single distribution, 3x implies 24.6% annualised over five years and 17.0% over seven. Use dated cash flows for staged proceeds. Separately model preferences, debt, tax, fees and carry.
+>矩阵以股权价值为起点。若报价为企业价值，先扣除净债务并调整非经营性资产，再按持股与分配顺序计算。~The matrix starts with equity value. Convert enterprise value by deducting net debt and adjusting for non-operating assets before the distribution waterfall.
+:^作者假设，未考虑追加出资。毛回报倍数等于可变现对价除以基金投入，三倍为演示门槛。~Illustrative assumptions without follow-on cheques. Gross multiple equals realised proceeds divided by cost. The 3x hurdle is illustrative.
+@立项判断~Decision rules^以实际采购份额决定立项与追加投资~Let actual purchase allocation guide the next cheque
+!优先跟踪量产记录与客户采购相互印证的团队。对仍在联合开发的企业，按下一轮验证需要配置资金，并将扩产承诺留到复购确认后。~Prioritise suppliers whose production records match customer purchases. Fund the next trial for co-development projects and defer commitments to capacity until repeat orders are verified.
+#立项、观察与暂停的证据门槛~Decision thresholds for screening
+|处理方式|现有证据|下一步动作~Decision|Evidence|Action
+|推进尽调|客户确认持续量产，至少两个补货周期可对账|抽查跨批次良率与实际毛利，核对现金缺口~Advance|Customer confirms production and two replenishment cycles reconcile|Check cross-lot yield, margin and funding gap
+|里程碑投资|样品已通过，客户产线排期明确|分期覆盖试产与失效分析，暂缓扩产~Stage funding|Sample passed and trial slot confirmed|Fund trials and failure analysis before expansion
+|保留观察|主供应商缺货带来临时订单|观察正常供货恢复后的采购比例~Monitor|Temporary substitution during shortage|Check allocation after supply normalises
+|暂停|客户否认量产，或共线产能无法支撑订单|重建产能台账与履约预算再评估~Pause|Customer disputes production or shared capacity falls short|Reconcile capacity and rebuild the delivery budget
++什么会改变优先顺序~What would change the priority?
+若新封装结构已锁定联合开发伙伴，并且客户愿意承担部分验证费用，早期介质与键合材料可能比成熟耗材更值得优先投入。相反，若复购依赖持续降价，先核实实际单位贡献。~A dielectric or bonding start-up can move ahead of mature consumables when a customer shares qualification costs on a new design. Where repeat orders require discounts, retest unit contribution first.
++范围与披露~Scope and disclosures
+样本含 12 家财务比较公司与 6 家技术参照。排除通用树脂和纯设备企业。财务数据按实际财年列示，截止日为 2026 年 12 月 1 日。仅供公开研究交流，不构成投资建议。~Coverage includes 12 financial and six technical references. Commodity resins and equipment-only vendors are excluded. Financial periods follow issuer year-ends. Cutoff 1 December 2026. Public research only. No investment advice.
+:^立项条件为作者建议，未代表具体基金政策。情景测算不涉及未上市公司的实际经营数据。~These are proposed screening rules. Scenarios contain no private company operating data.

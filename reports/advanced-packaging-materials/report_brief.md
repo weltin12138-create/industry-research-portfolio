@@ -2,11 +2,11 @@
 
 ## Report title
 
-Advanced Packaging Materials: Process Criticality, Competitive Position and China's Path to Scale
+Advanced Packaging Materials / From production qualification to repeat orders and exit value
 
 ## Report type
 
-- [x] Industry landscape
+- [x] PE / VC sector research
 
 ## Research question
 
@@ -53,3 +53,7 @@ Bilingual report, industry-chain map, company and material tables, financial com
 - [x] Fact check
 - [x] Final
 
+
+## Investment decisions
+
+This study examines project selection, customer verification, cash requirements and exit proceeds for semiconductor investors. The operating scenarios and 3x return test use illustrative assumptions.

@@ -1,154 +1,456 @@
-# Advanced Packaging Materials: Process Criticality, Competitive Position and China's Path to Scale
+# Advanced Packaging Materials / From production qualification to repeat orders and exit value
 
-[中文](README.md) | **English**
+[中文](README.md)  |  **English**
 
-**Report type:** Industry landscape  
-**Author:** Guanqi Shao  
-**Data cutoff:** 1 December 2026  
-**Financial comparison:** Company FY2025  
-**Downloads:** [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Company comparison Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx)  
-**Supporting files:** [Company comparison](company_comparison.csv) · [Source log](source_log.csv) · [Investment memo](investment_memo.md) · [Quality checklist](quality_checklist.md)
+Guanqi Shao   /   Semiconductor research   /   Data as of 1 December 2026
 
-> This report uses public information and is intended for personal research and portfolio demonstration. It is not investment advice, a valuation opinion, or a securities recommendation.
+[中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) · [Source log](source_log.csv) · [Company profiles](company_comparison.csv)
 
-## Summary
+<a name="section-2"></a><a name="user-content-section-2"></a>
 
-The value of advanced-packaging materials comes from the process constraints created by new package architectures, not from the broad label “semiconductor materials.” 2.5D/3D integration, HBM, Chiplets, fan-out wafer-level packaging, and fan-out panel-level packaging shorten interconnect paths while multiplying the number of bumps, redistribution layers, thin-wafer handling steps, underfill interfaces, and thermal boundaries. Each additional interface requires a material to satisfy flow, cure, warpage, thermal expansion, moisture, electrical performance, and long-term reliability requirements at the same time. Customers therefore buy a process solution developed and qualified together with the package, not an isolated chemical product.
+## 01　Summary / Which suppliers can turn qualification into repeat orders?
 
-This report divides the opportunity into six value pools: substrate and build-up dielectrics, molding and fan-out encapsulation, underfill and adhesion, temporary bonding and debonding, thermal interface materials, and process chemistry such as CMP, cleaning, electroplating, and photoresist. The technical barriers and profit structures differ across these pools, so a single localization rate or revenue-growth ranking would obscure the most important distinctions.
+**Growth investors should prioritise process chemicals and adhesives with repeat orders on the same line. For early-stage bonding and dielectric projects, tie the next tranche to a customer production trial.**
 
-Global competition is concentrated at specific process entry points. Ajinomoto Fine-Techno's ABF is an insulating material for high-performance IC substrates. Brewer Science builds a thin-wafer handling platform around temporary bonding, debonding, and permanent bonding. Henkel, Namics, and Indium offer differentiated portfolios in underfill, package protection, and thermal management. Sumitomo Bakelite and Resonac bring long histories in molding compounds and back-end semiconductor materials.[[9]](#user-content-ref-9)[[10]](#user-content-ref-10)[[13]](#user-content-ref-13)[[15]](#user-content-ref-15)[[16]](#user-content-ref-16)[[17]](#user-content-ref-17)[[18]](#user-content-ref-18) These suppliers combine process validation, formulation libraries, and joint optimization with customer equipment, cycle time, and yield.
+### The cost of switching sets the competitive bar
 
-Chinese companies are moving from isolated product qualification toward multi-product platforms. Hua Hai Cheng Ke is highly concentrated in epoxy molding compounds and packaging adhesives. Darbond's integrated-circuit packaging materials generated RMB 250 million, or about 16.2% of group revenue, while the segment gross margin reached 43.1%. Aisen scaled electroplating solutions, related chemicals, and advanced-packaging photoresists in 2025. Lianrui's spherical silica fills applications in EMC, GMC, underfill, CCL, and build-up films.[[1]](#user-content-ref-1)[[2]](#user-content-ref-2)[[7]](#user-content-ref-7)[[8]](#user-content-ref-8) Feikai, Shanghai Sinyang, Anji, and Jingrui cover broader process-chemical portfolios, so their advanced-packaging exposure must be judged from product mix rather than the company label.[[3]](#user-content-ref-3)[[4]](#user-content-ref-4)[[5]](#user-content-ref-5)[[6]](#user-content-ref-6)
+A change of formulation can force a customer to revalidate equipment settings, yield and reliability. Trace one material grade across successive production lots before assigning value to a second line. A sample count says little about either outcome.
 
-Financial outcomes show that growth and profit quality do not move in lockstep. The eight Chinese listed companies generally grew faster than the four overseas comparables in FY2025, yet Hua Hai Cheng Ke and Darbond converted revenue into operating cash flow at only 1.7% and -6.5%, respectively. Capacity additions, customer qualification, and working capital can therefore absorb cash before profits become visible. Anji and Lianrui recorded net margins of 31.3% and 26.2%, demonstrating that high-value formulations, stable yield, and scale can support strong profitability. The overseas companies grew more slowly but maintained steadier gross margins and cash generation.[[1]](#user-content-ref-1)–[[12]](#user-content-ref-12)
+### Similar growth concealed different margin outcomes
 
-The central judgment is that the most relevant companies are not those with the largest number of advanced-packaging concepts. They are the companies that can prove three things: the product occupies a critical process step, revenue has become repeat supply, and cash generation can finance qualification and capacity expansion. The next research stage should focus on 2.5D/3D and HBM-specific revenue, the number of qualified products, customer concentration, capacity utilization, and product-level gross margin.
+Two Aisen product families grew more than 40%. Plating margins fell 6.03 percentage points while photoresist margins rose 13.30 points. Rebuild incremental gross profit by product, then deduct field support and test collection terms.
 
-## 1. Scope and method
+### An acquisition can leave sellers exposed
 
-The report covers materials used in 2.5D/3D, HBM, Chiplet, fan-out wafer-level, and fan-out panel-level packaging, together with directly related CMP, cleaning, electroplating, photoresist, and stripping materials. Ordinary resins, commodity chemicals without a clear packaging use, packaging equipment, and OSAT services are excluded from the core company pool. Equipment and foundry information is used only to validate demand.
+Cash represented 28.6% of the agreed consideration for Hua Hai Cheng Ke’s purchase of 70% of its target. Model each instrument on its own liquidity date and assess any unsold stake separately.
 
-The company pool contains 12 core comparables and six extended watchlist companies. The core pool includes eight Chinese listed companies and four overseas listed companies. All FY2025 financials come from annual reports or regulatory filings. The extended pool consists mainly of global technology specialists that add process knowledge in ABF, temporary bonding, underfill, thermal interface materials, advanced-packaging adhesives, and packaging photoresists. Because fiscal year-ends and reporting currencies differ, the analysis compares growth, gross margin, net margin, R&D intensity, and operating-cash-flow margin rather than ranking absolute revenue.
+[Market scope](#user-content-section-3) · [Process map](#user-content-section-4) · [Global peers](#user-content-section-5) · [China peers](#user-content-section-6) · [Product economics](#user-content-section-7) · [Cash conversion](#user-content-section-8) · [Acquisition effects](#user-content-section-9) · [Demand model](#user-content-section-10) · [Capacity decision](#user-content-section-11) · [Diligence](#user-content-section-12) · [Exit precedent](#user-content-section-13) · [Return threshold](#user-content-section-14) · [Decision rules](#user-content-section-15)
 
-Financial ratios are calculated from the underlying disclosures. Gross margin equals revenue less cost of sales, divided by revenue. Net margin uses profit attributable to owners of the parent. Operating-cash-flow margin uses net cash from operating activities. For Sumitomo Bakelite, FY2025 ends on 31 March 2026. All other core companies report fiscal years ending 31 December 2025.
+*Sources and notes  [[1]](#user-content-ref-1) [[8]](#user-content-ref-8) Hua Hai Cheng Ke p. 343 and Aisen p. 41. Priorities reflect the author’s judgement.*
 
-## 2. Why advanced-packaging materials matter
+<a name="section-3"></a><a name="user-content-section-3"></a>
 
-Demand is driven by the combined constraints of interconnect density, bandwidth, power, and package size. Further system performance increasingly depends on integrating multiple dies, which requires silicon interposers, organic substrates, redistribution layers, micro-bumps, encapsulation, underfill, and thermal structures to work as one package. Lianrui's 2025 annual report cites a Yole forecast that the global advanced-packaging market will reach about USD 80 billion by 2030, representing a 9.4% compound annual growth rate from 2024 to 2030, while the 2.5D/3D share will rise from 27% in 2023 to 40% in 2029. This is a third-party estimate and is used only as market context, not as a company revenue forecast.[[7]](#user-content-ref-7)
+## 02　Market scope / From packaging demand to revenue for one grade
 
-A material supplier benefits when greater package complexity increases consumption or raises value per unit. ABF and build-up dielectrics support higher substrate layer counts and finer lines. Molding compounds must control warpage, flow, and filler distribution in larger packages. Underfills must flow through narrower gaps and survive thermal cycling. Temporary bonding materials must support thin wafers, high- and low-temperature processes, and clean release. Thermal interface materials directly affect the interfacial thermal resistance of high-power devices.[[13]](#user-content-ref-13)–[[20]](#user-content-ref-20)
+**Package architecture determines material consumption. A supplier benefits from higher utilisation only after its grade enters the bill of materials and wins a purchase allocation.**
 
-This structure gives successful materials durable commercial value. Once a customer qualifies a formulation, it expects lot-to-lot consistency, stable supply, and continuing process support. Changing suppliers reintroduces yield risk. A company that enters a volume production platform can therefore convert industry growth into repeat revenue, whereas a company with laboratory performance but no stable production position still needs to demonstrate commercial scale.
+### Separate assembly, formulations and feedstocks
 
-## 3. Industry chain and process position
+Yole projected global advanced packaging growth from about US$46bn in 2024 to US$80bn in 2030, as cited in company reports. That figure covers packaging activity. It cannot size the adhesive market, and adding the value of filler to the compound containing it would double count inputs.
 
-![Advanced packaging materials industry chain](assets/industry-chain.en.svg)
+**Exhibit 01    Demand and pricing by purchasing layer**
 
-*Figure 1. Advanced-packaging materials across the process chain. Source: author's synthesis of company technical pages and annual reports.[[1]](#user-content-ref-1)–[[20]](#user-content-ref-20)*
+| Buyer | Demand driver | Source document | Overlap risk |
+| --- | --- | --- | --- |
+| Substrate maker | Usable area and layers | Lamination and scrap logs | Film embedded in substrate |
+| Fab or assembler | Starts and process passes | Material issues and bath logs | Counting a wafer twice |
+| Assembly plant | Units and dose per unit | Dispense recipe and scrap | Systems counted as chips |
+| Formulator | Batch mass and loading | Recipes and invoices | Filler added to compound |
 
-In process order, packaging materials first enter wafer-compatible operations. Photoresist defines bump, RDL, or dielectric patterns; electroplating chemicals form copper bumps, pillars, and lines; CMP, cleaning, and stripping remove excess material and control surface defects. Dies are then connected through flip-chip, micro-bump, or hybrid bonding. Underfill, corner bond, and molding materials provide mechanical protection and reliability support. Thin wafers are attached to carriers for backside processing and then cleanly released. Finally, lids, stiffeners, and thermal interface materials complete the heat path.[[13]](#user-content-ref-13)–[[20]](#user-content-ref-20)
+### Reconstruct the addressable spend
 
-Customers are not a single group. Substrate makers buy ABF and build-up films, wafer fabs buy lithography, plating, CMP, and cleaning materials, memory and logic fabs jointly define 2.5D/3D structures, OSATs perform bumping, molding, underfill, and final assembly, and system companies influence material selection through reliability standards. A supplier must understand the formulation, equipment window, and downstream package simultaneously, which makes qualification a multi-organization process.
+Estimate annual starts, net consumption and contract price for each accessible line. Apply allocation only to qualified lines. Keep pending trials outside the base case and reconcile the resulting spend to the customer’s procurement ledger.
 
-## 4. Six material value pools
+> When a pitch starts with device sales, request the bill of materials, observed consumption and annual price agreement.
 
-| Material pool | Core function | Main barrier | How value is captured | Representative companies |
-|---|---|---|---|---|
-| ABF and build-up dielectrics | Insulating layers for high-density substrates and fine-line patterning | Low roughness, low CTE, low dielectric loss, and volume consistency | Entry into substrate makers' qualified material lists; usage rises with layer count | Ajinomoto Fine-Techno and substrate-material specialists |
-| EMC, GMC, and fan-out materials | Chip protection and control of flow, warpage, and filler distribution | Filler design, rheology, moisture, and reliability | Repeat consumption as package area and layer count rise | Sumitomo Bakelite, Resonac, Hua Hai Cheng Ke |
-| Underfill, adhesion, and protection | Interconnect reinforcement and buffering of CTE mismatch | Fine-gap flow, cure control, low stress, and long-term reliability | Formulation tied to a specific package platform | Henkel, Namics, Darbond |
-| Temporary bonding and debonding | Carrier support for thin-wafer backside processing and clean separation | Thermal budget, carrier stability, low residue, and automation compatibility | Joint validation with carriers, equipment, and back-end processes | Brewer Science and specialist suppliers |
-| Thermal interface materials | Lower thermal resistance from die to lid and heat sink | Conductivity, pump-out, aging, wetting, and package compatibility | Product upgrades as power density rises | Indium, Henkel, Namics |
-| Process chemistry | Patterning, plating, planarization, cleaning, and stripping | Purity, selectivity, defect control, and recipe integration | Repeat consumption after entry into the process menu | Entegris, Element Solutions, TOK, Anji, Shanghai Sinyang, Feikai, Jingrui, Aisen |
+*Sources and notes  [[1]](#user-content-ref-1) [[7]](#user-content-ref-7) [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[20]](#user-content-ref-20) Yole via Hua Hai Cheng Ke p. 22 and Lianrui p. 12. Purchasing analysis by the author.*
 
-![Material value pools and evidence strength](assets/material-value-map.en.svg)
+<a name="section-4"></a><a name="user-content-section-4"></a>
 
-*Figure 2. Process barriers, demand leverage, and evidence strength across the six material value pools. Ratings are the author's qualitative assessment from primary evidence and do not represent market share or valuation.[[1]](#user-content-ref-1)–[[20]](#user-content-ref-20)*
+## 03　Process map / Six materials face different qualification tests
 
-ABF and build-up dielectrics, temporary bonding, and underfill depend more heavily on co-design across material, equipment, and package structure. The supplier base is narrower and qualification takes longer. Molding compounds and process chemistry address larger markets but also face more competitors, so differentiation comes from purity, application coverage, and customer structure. Thermal interface materials compete on reliability class, where higher power and density require stronger performance in pump-out, aging, and interfacial stability.[[13]](#user-content-ref-13)–[[20]](#user-content-ref-20)
+**Substrate, wafer and assembly processes can be developed in parallel. Identify who can veto a substitution before judging whether existing tests transfer to a new buyer.**
 
-## 5. Global and Chinese competitive positions
+**Exhibit 02    Critical interfaces, failure modes and qualification evidence**
 
-Global leaders tend to expand from a critical process entry into adjacent products. Entegris combines filtration, material purification, and CMP into a process-material platform. Element Solutions addresses interconnect and surface treatment through electronic assembly chemistry. Sumitomo Bakelite's FY2025 semiconductor-materials revenue reached JPY 106.4 billion, up 16.5%, with management explicitly linking AI applications to molding-compound demand. Resonac's Semiconductor and Electronic Materials segment generated JPY 506.3 billion, up 13.7%, and reported higher back-end shipments for AI-related advanced semiconductors.[[9]](#user-content-ref-9)–[[12]](#user-content-ref-12)
+| Material | Failure mode | Evidence to request | Reference |
+| --- | --- | --- | --- |
+| Build-up film | Warpage and adhesion | Yield on the same layer stack | Ajinomoto ABF |
+| Temporary bond | Breakage or residue | Breakage and residue on matched tools | Brewer Science |
+| Plating and resist | Bump and routing defects | Feature spread, bath life and rework | TOK, Aisen |
+| Underfill | Voids and cracking | Flow at fixed pitch and cycling failures | Namics, Henkel |
+| Moulding | Segregation and bow | Panel warpage and lot variation | Sumitomo, Hua Hai |
+| Thermal interface | Pump-out and ageing | Aged resistance at fixed pressure and gap | Indium |
 
-Ajinomoto Fine-Techno describes ABF as an insulating material for high-performance IC package substrates and highlights film benefits in avoiding bubbles, uneven printing, and thin-board warpage associated with liquid coating.[[13]](#user-content-ref-13) Brewer Science combines temporary bonding, debonding, and permanent bonding into a thin-wafer handling platform and integrates materials with equipment automation.[[15]](#user-content-ref-15) Henkel positions underfill as protection for flip-chip and advanced-package interconnects against CTE-driven warpage, thermal cycling, and mechanical shock.[[18]](#user-content-ref-18) These examples show that global competition is built around process-system capability rather than one isolated material property.
+### When a second source can win
 
-Chinese suppliers follow three paths. The first is direct packaging-material specialization. Hua Hai Cheng Ke and Darbond disclose packaging products and revenue with relatively clear business definitions, although scale, customer structure, and cash generation remain under construction.[[1]](#user-content-ref-1)[[2]](#user-content-ref-2) The second is a packaging-process chemistry platform. Feikai, Shanghai Sinyang, Anji, Jingrui, and Aisen cover plating, cleaning, photoresist, CMP, and related chemicals. Their advantage is product breadth and customer access; the limitation is that advanced-packaging revenue is not consistently disclosed on a standalone basis.[[3]](#user-content-ref-3)–[[6]](#user-content-ref-6)[[8]](#user-content-ref-8) The third is upstream functional materials. Lianrui's spherical silica and electronic-grade fillers enter EMC, GMC, underfill, CCL, and build-up films. Its growth depends on the mix of higher-end fillers and customer qualification.[[7]](#user-content-ref-7)
+On a mature line, savings must cover testing downtime, scrap and requalification. A new architecture offers greater design freedom but can extend the period before purchase. Budget technical work and interim funding separately for each route.
 
-## 6. Core company comparison
+> Use customer-approved conditions. If only the best sample is available, make production yield a funding milestone.
 
-| Company | Main position | Advanced-packaging exposure and disclosure boundary | FY2025 revenue growth | Gross margin | Net margin | Operating-cash-flow margin |
-|---|---|---|---:|---:|---:|---:|
-| Hua Hai Cheng Ke | EMC and packaging adhesives | Epoxy molding materials account for 93.5% of revenue; high business purity | 38.1% | 26.7% | 5.3% | 1.7% |
-| Darbond | IC packaging materials | IC packaging is 16.2% of revenue; segment gross margin is 43.1% | 32.6% | 27.5% | 7.0% | -6.5% |
-| Feikai | Solder balls, EMC, photoresist, wet chemicals, temporary bonding | Semiconductor materials are 20.7% of revenue; broad portfolio | 10.6% | 36.4% | 12.1% | 20.7% |
-| Shanghai Sinyang | Plating, cleaning, photoresist, related materials | IC materials are 77.3% of revenue | 31.3% | 41.0% | 15.5% | 24.5% |
-| Anji | CMP slurries and functional wet chemicals | CMP and wet chemicals together account for 99.5% of revenue | 36.5% | 56.7% | 31.3% | 17.6% |
-| Jingrui | Photoresist and high-purity chemicals | Semiconductor and new-energy materials coexist; packaging purity is not separately disclosed | 12.2% | 25.0% | 9.3% | 23.0% |
-| Lianrui | Spherical silica and electronic-grade fillers | Used in EMC, GMC, underfill, CCL, and ABF; packaging purity is not separately disclosed | 16.2% | 40.7% | 26.2% | 22.9% |
-| Aisen | Plating, photoresist, cleaning, related chemicals | Advanced-packaging plating and photoresist scaled in 2025; segment purity is not separately disclosed | 37.1% | 29.0% | 8.6% | 13.7% |
-| Entegris | Process materials, filtration, and CMP | Platform serves wafer manufacturing and advanced packaging; group scope is broad | -1.4% | 44.4% | 7.4% | 21.8% |
-| Element Solutions | Electronic assembly and surface-treatment chemistry | MacDermid Alpha serves interconnect and packaging; group scope is broad | 3.8% | 42.0% | 7.5% | 11.4% |
-| Sumitomo Bakelite | EMC, packaging resins, and substrate materials | FY2025 semiconductor-materials revenue was JPY 106.4 billion, up 16.5% | 5.0% | 31.3% | 8.8% | 18.8% |
-| Resonac | Front-end and back-end semiconductor materials | FY2025 Semiconductor and Electronic Materials revenue was JPY 506.3 billion, up 13.7% | -3.2% | 24.0% | 2.2% | N/A |
+*Sources and notes  [[1]](#user-content-ref-1) [[8]](#user-content-ref-8) [[10]](#user-content-ref-10) [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[15]](#user-content-ref-15) [[16]](#user-content-ref-16) [[17]](#user-content-ref-17) [[18]](#user-content-ref-18) [[19]](#user-content-ref-19) [[20]](#user-content-ref-20) Filings and product documentation. Tests are proposed and imply no supply relationship.*
 
-*Table 1. Core company comparison. Ratios are calculated from FY2025 annual reports. Sumitomo Bakelite's fiscal year ended 31 March 2026. Source: [[1]](#user-content-ref-1)–[[12]](#user-content-ref-12).*
+<a name="section-5"></a><a name="user-content-section-5"></a>
 
-![Core company profitability and cash conversion](assets/financial-comparison.en.svg)
+## 04　Global peers / Where incumbents retain their advantage
 
-*Figure 3. Gross and net margins of core comparables. Source: FY2025 annual reports and regulatory filings; author's calculations.[[1]](#user-content-ref-1)–[[12]](#user-content-ref-12)*
+**A challenger must identify which parts of the incumbent process a customer will keep. Even a successful lab formulation may need to work with existing tools, cleaners or cure cycles.**
 
-The comparison has three layers. Process-platform companies show strong gross margins and cash generation, but they are not pure advanced-packaging companies. Anji, Lianrui, and Entegris demonstrate that stable formulations and process entry can create high profitability, yet their ratios do not translate directly into advanced-packaging revenue share. Direct packaging-material suppliers grow faster, but expansion, qualification, and working capital can suppress current cash flow, as Hua Hai Cheng Ke and Darbond show. Finally, segment growth can be much stronger than group performance. Resonac's semiconductor segment grew 13.7% while group revenue fell 3.2%.[[1]](#user-content-ref-1)–[[12]](#user-content-ref-12)
+**Exhibit 03    International benchmarks, consolidated percentages**
 
-## 7. Extended watchlist
+| Company | FY end | Growth | Gross margin | OCF margin |
+| --- | --- | --- | --- | --- |
+| Entegris | 2025-12 | -1.4% | 44.4% | 21.8% |
+| Element Solutions | 2025-12 | 3.8% | 42.0% | 11.4% |
+| Sumitomo Bakelite | 2026-03 | 5.0% | 31.3% | 10.9% |
+| Resonac Holdings | 2025-12 | -3.2% | 24.0% | 9.7% |
 
-Six companies add specialist process coverage that the financial sample cannot provide. Ajinomoto Fine-Techno is a central ABF supplier and also offers encapsulants for fan-out wafer-level and panel-level packaging. Brewer Science provides temporary bonding, debonding, permanent bonding, and automation for thin-wafer handling. Namics offers flip-chip underfills for low viscosity, narrow gaps, low-k dielectrics, and large dies. Indium supplies solder, phase-change, compressible, and liquid-metal thermal interface materials. Henkel combines underfill, thermal management, lid and stiffener attachment, EMC, and liquid compression molding into an advanced-packaging platform. TOK covers bump and RDL photoresist, plating patterns, cleaning solutions, adhesives, and protective materials.[[13]](#user-content-ref-13)–[[20]](#user-content-ref-20)
+### Compare the segment with the group
 
-The watchlist is used to identify process entry points and potential competition rather than to rank group financials. It provides a product and qualification roadmap for Chinese suppliers, but customer names, qualified product counts, and market share cannot be inferred from product pages. Those claims require prospectuses, customer announcements, patents, conference materials, and subsequent annual reports.
+Resonac’s semiconductor and electronic materials sales rose 13.7% to JPY506.336bn while group revenue declined 3.2%. Sumitomo Bakelite’s semiconductor materials sales grew 16.5% to JPY106.396bn. Both categories covered multiple products, so neither growth rate isolates advanced packaging.
 
-## 8. Investment framework, catalysts, and risks
+### Translate benchmarks into customer questions
 
-The report uses a four-layer screening framework. The first layer is process criticality: whether the material directly affects yield, reliability, or performance. The second is commercial evidence: whether the company discloses volume products and related revenue. The third is financial quality: whether gross margin, cash flow, and working capital support repeat supply. The fourth is expansion capability: whether the company can move from plating, cleaning, fillers, or one molding compound into adjacent high-value steps.
+Ajinomoto’s film links material choice to substrate fabrication. Brewer Science couples temporary bonding with debonding equipment. Ask engineers which process steps would change and who would absorb downtime and scrap.
 
-The main catalysts over the next 12–24 months are higher 2.5D/3D, HBM, and Chiplet volumes; qualification moving from samples into repeat orders; new capacity reaching stable utilization; Chinese suppliers expanding from supporting chemicals into underfill, temporary bonding, RDL photoresist, and higher-end fillers; and companies beginning to disclose advanced-packaging revenue or product-level gross margin separately.
+> Test joint qualification for tool-dependent materials and cost per good wafer for mature consumables.
 
-Risks center on qualification duration, price competition, and cash conversion. A material must pass package structure, equipment window, and reliability tests before entering a customer platform, so qualification can take longer than expected. Price competition may appear before scale benefits when Chinese suppliers enter the same process step. Receivables, inventory, and capacity additions consume cash before profits. Customer concentration, process-route changes, and portfolio complexity can also reduce the explanatory power of reported financials.
+*Sources and notes  [[9]](#user-content-ref-9) [[10]](#user-content-ref-10) [[11]](#user-content-ref-11) [[12]](#user-content-ref-12) [[13]](#user-content-ref-13) [[15]](#user-content-ref-15) Sumitomo closed in March 2026, others in December 2025. Cash margins use consolidated operating cash flow.*
 
-## 9. Verification agenda
+<a name="section-6"></a><a name="user-content-section-6"></a>
 
-Five questions should guide the next stage. First, can advanced-packaging revenue be separated from broader semiconductor or integrated-circuit materials? Second, which product models, package platforms, and qualification stages have entered volume supply? Third, what are customer concentration, capacity utilization, and the ramp of new lines? Fourth, does product-level gross margin support the claim that growth is not being driven by low-margin products or timing effects? Fifth, do receivables, inventory, and operating cash flow show that growth has become repeat cash collection?
+## 05　China peers / Why cash generation varied across eight suppliers
 
-Subsequent quarterly reports, interim reports, investor meetings, customer supply-chain disclosures, and patents should be used to cross-check these questions. Customer names, orders, market shares, and localization rates without primary evidence remain outside the factual conclusions.
+**All eight companies grew and seven generated positive operating cash flow. Attribution to advanced packaging requires product revenue and working capital on the same basis.**
 
-## Conclusion
+**Exhibit 04    Chinese materials companies, FY2025 consolidated results, revenue in RMB m**
 
-Advanced-packaging materials have a clear process basis for value creation. As interconnect structures become more complex, customers demand stronger control of flow, interfaces, warpage, thermal management, and lot consistency, which makes qualified suppliers harder to replace. Global leaders have built positions through long qualification histories and process co-development, while Chinese suppliers are establishing multiple entry points in molding, plating, photoresist, fillers, and process chemicals.
+| Company | Sales | Growth | Gross margin | OCF margin |
+| --- | --- | --- | --- | --- |
+| Hua Hai Cheng Ke | 458.1 | 38.1% | 26.7% | 1.7% |
+| Darbond | 1,547.2 | 32.6% | 27.5% | -6.5% |
+| Feikai Materials | 3,225.7 | 10.6% | 36.4% | 20.7% |
+| Shanghai Sinyang | 1,936.7 | 31.3% | 41.0% | 24.5% |
+| Anji Microelectronics | 2,504.2 | 36.5% | 56.7% | 17.6% |
+| Jingrui Electronic Materials | 1,609.8 | 12.2% | 24.9% | 23.0% |
+| Lianrui New Material | 1,115.5 | 16.1% | 40.7% | 22.9% |
+| Jiangsu Aisen | 592.6 | 37.1% | 29.0% | 13.7% |
 
-The next competitive stage will move from qualification to stable supply and portfolio expansion. Companies that can demonstrate process criticality, volume evidence, cash conversion, and the ability to extend across adjacent products are better positioned to convert packaging adoption into durable profit. The research focus should therefore shift from concept coverage to auditable process position and financial outcomes.
+### Match the benchmark to the entry route
 
-## References
+Hua Hai Cheng Ke focused on moulding compounds. Darbond also supplied energy and device markets. Compare sales within a package design for adhesives, but check loading in the customer recipe for a filler supplier such as Lianrui.
 
-<a name="ref-1"></a><a name="user-content-ref-1"></a>[1] Hua Hai Cheng Ke, *2025 Annual Report*, 18 March 2026.  
-<a name="ref-2"></a><a name="user-content-ref-2"></a>[2] Darbond Technology, *2025 Annual Report*, 11 April 2026.  
-<a name="ref-3"></a><a name="user-content-ref-3"></a>[3] Feikai Materials, *2025 Annual Report*, 22 April 2026.  
-<a name="ref-4"></a><a name="user-content-ref-4"></a>[4] Shanghai Sinyang Semiconductor Materials, *2025 Annual Report*, 13 March 2026.  
-<a name="ref-5"></a><a name="user-content-ref-5"></a>[5] Anji Microelectronics Technology, *2025 Annual Report*, 16 April 2026.  
-<a name="ref-6"></a><a name="user-content-ref-6"></a>[6] Jingrui Electronic Materials, *2025 Annual Report*, 28 April 2026.  
-<a name="ref-7"></a><a name="user-content-ref-7"></a>[7] Lianrui New Material, *2025 Annual Report*, 22 April 2026.  
-<a name="ref-8"></a><a name="user-content-ref-8"></a>[8] Jiangsu Aisen Semiconductor Materials, *2025 Annual Report*, 25 April 2026.  
-<a name="ref-9"></a><a name="user-content-ref-9"></a>[9] Resonac Holdings Corporation, *2025 Consolidated Financial Results (Summary) under IFRS*, 13 February 2026.  
-<a name="ref-10"></a><a name="user-content-ref-10"></a>[10] Sumitomo Bakelite Co., Ltd., *Summary of Consolidated Business Results for the Year Ended March 31, 2026*, 11 May 2026.  
-<a name="ref-11"></a><a name="user-content-ref-11"></a>[11] Entegris, Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 11 February 2026.  
-<a name="ref-12"></a><a name="user-content-ref-12"></a>[12] Element Solutions Inc., *Form 10-K for the fiscal year ended December 31, 2025*, filed 18 February 2026.  
-<a name="ref-13"></a><a name="user-content-ref-13"></a>[13] Ajinomoto Fine-Techno, *Ajinomoto Build-up Film™ (ABF™)*, accessed 21 December 2026.  
-<a name="ref-14"></a><a name="user-content-ref-14"></a>[14] Ajinomoto Fine-Techno, *Semiconductor Encapsulants*, accessed 21 December 2026.  
-<a name="ref-15"></a><a name="user-content-ref-15"></a>[15] Brewer Science, *Packaging Solutions*, accessed 21 December 2026.  
-<a name="ref-16"></a><a name="user-content-ref-16"></a>[16] Namics, *Flip-Chip Underfill (UF/Encapsulant)*, accessed 21 December 2026.  
-<a name="ref-17"></a><a name="user-content-ref-17"></a>[17] Indium Corporation, *Thermal Interface Materials*, accessed 21 December 2026.  
-<a name="ref-18"></a><a name="user-content-ref-18"></a>[18] Henkel Adhesive Technologies, *Underfills*, accessed 21 December 2026.  
-<a name="ref-19"></a><a name="user-content-ref-19"></a>[19] Henkel Adhesive Technologies, *Advanced Semiconductor Packaging*, accessed 21 December 2026.  
-<a name="ref-20"></a><a name="user-content-ref-20"></a>[20] Tokyo Ohka Kogyo, *Semiconductor Packaging Manufacturing Field*, accessed 21 December 2026.
+IC materials represented about 77.3% of Sinyang sales and semiconductor materials represented 20.7% at Feikai. Anji and Jingrui also served multiple processes. Counting all of these categories as packaging would inflate the relevant revenue base.
 
-Full URLs, publication dates, used sections, and definitions are recorded in the [source log](source_log.csv).
+> Request eight quarters of product sales, receipts and inventory ageing. Reconcile changes in consolidation scope.
 
+*Sources and notes  [[1]](#user-content-ref-1) [[2]](#user-content-ref-2) [[3]](#user-content-ref-3) [[4]](#user-content-ref-4) [[5]](#user-content-ref-5) [[6]](#user-content-ref-6) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) Consolidated data. Cash margin equals operating cash flow divided by revenue.*
+
+<a name="section-7"></a><a name="user-content-section-7"></a>
+
+## 06　Product economics / Aisen’s growth masked diverging margins
+
+**Plating sales grew 3.21 percentage points faster than photoresist sales in 2025. Yet the smaller photoresist business generated more incremental gross profit on an estimated basis.**
+
+**Exhibit 05    Aisen gross margins by product, prior year reconstructed from disclosed changes (%)**
+
+![Exhibit 05    Aisen gross margins by product, prior year reconstructed from disclosed changes (%)](assets/mix.en.svg)
+
+**Exhibit 06    Both categories include reagents, approximate RMB m**
+
+| Product | 2025 sales | Growth | 2024 GP est. | 2025 GP | GP added |
+| --- | --- | --- | --- | --- | --- |
+| Plating | 287.76 | 46.75% | 87.9 | 111.6 | 23.7 |
+| Photoresist | 135.92 | 43.54% | 21.0 | 48.3 | 27.2 |
+
+### Incremental profit changes capacity priorities
+
+Plating costs rose 62.80%, outpacing sales, while photoresist costs rose 18.98%. Prior gross profit equals current sales divided by one plus growth, multiplied by the prior margin. Rounded inputs create small differences.
+
+> Separate input discounts, mix and yield. Reprice expansion at normal material costs if the improvement depended on a temporary discount.
+
+*Sources and notes  [[8]](#user-content-ref-8) Aisen p. 41. Product lines span several end markets. Prior gross profit is an author estimate.*
+
+<a name="section-8"></a><a name="user-content-section-8"></a>
+
+## 07　Cash conversion / Why Darbond’s strong IC margins coexisted with cash outflow
+
+**IC packaging accounted for 16.2% of sales and 25.3% of consolidated gross profit. Its margin reached 43.08%, yet group operating cash flow moved from positive RMB379m to negative RMB101m.**
+
+**Exhibit 07    FY2025 net income to operating cash flow, RMB m**
+
+![Exhibit 07    FY2025 net income to operating cash flow, RMB m](assets/bridge.en.svg)
+
+### What absorbed the cash?
+
+Operating receivables absorbed RMB395.5m. Management cited lower bill collection and discounting, together with higher cash purchases. The adjustment included several operating balances and cannot establish late payment by packaging customers.
+
+### Reconcile a prospective investment
+
+Match invoices to bill maturities and bank credits. Identify discounting with recourse, then reconcile subsequent collections by product. Charge financing costs to the relevant customer before comparing economic margins.
+
+> The bridge starts with consolidated profit. Other adjustments comprise all reconciling items outside inventory and operating receivables and payables.
+
+*Sources and notes  [[2]](#user-content-ref-2) Darbond pp. 38–39 and 213–214. Gross profit share uses segment revenue less cost divided by group gross profit.*
+
+<a name="section-9"></a><a name="user-content-section-9"></a>
+
+## 08　Acquisition effects / How much growth came with the acquisition?
+
+**Hua Hai Cheng Ke grew revenue 38.12% in 2025. The acquired business reported post-purchase sales equivalent to 68.8% of the group’s annual increase. This makes consolidation scope material to the growth analysis.**
+
+**Exhibit 08    Scale of the acquired business relative to growth, RMB m**
+
+| Measure | RMB m | Basis |
+| --- | --- | --- |
+| 2024 sales | 331.63 | Prior consolidated revenue |
+| 2025 sales | 458.06 | Includes post-acquisition operations |
+| Increase | 126.42 | Difference before rounding |
+| Post-purchase sales | 86.98 | Acquisition date of 31 October 2025 |
+| Illustrative balance | 371.07 | Group sales less post-purchase sales |
+
+### Interpreting the 11.9% residual
+
+The illustrative balance implies growth of 11.9%. This calculation leaves intercompany eliminations, other scope changes and customer transfers unresolved. Obtain the consolidation schedule and monthly ledgers before presenting like-for-like growth.
+
+### Pricing implication
+
+Model renewals, first orders and acquired sales separately. Consolidate customer IDs across entities before assigning a premium to cross-selling.
+
+The risk section reported small-batch QFN sales, while BGA, SiP and fan-out products had yet to reach industrial scale. Assess production status separately from acquisition growth.
+
+> Once control was obtained, consolidation included the controlled business. The 70% ownership share is not a revenue weight.
+
+*Sources and notes  [[1]](#user-content-ref-1) Hua Hai Cheng Ke pp. 50, 54 and 343–344. Both percentages are estimates, not reported organic growth.*
+
+<a name="section-10"></a><a name="user-content-section-10"></a>
+
+## 09　Demand model / How much business can one qualified line support?
+
+**Doubling allocation from 25% to 50% doubles sales at a constant run rate. If qualification covers just half of production lots, that volume benefit disappears.**
+
+**Exhibit 09    Illustrative annual purchases per line, all inputs hypothetical**
+
+| Driver | Downside | Base | Expansion |
+| --- | --- | --- | --- |
+| Actual wafer starts per month | 20,000 | 25,000 | 30,000 |
+| Share of qualified lots | 50% | 80% | 100% |
+| Grams per wafer | 4 | 4 | 4 |
+| Purchase allocation | 25% | 50% | 60% |
+| Net price (RMB/kg) | 1,800 | 2,000 | 2,000 |
+| Annual sales (RMB 10,000) | 21.60 | 96.00 | 172.80 |
+
+### Anchor the inputs in customer records
+
+At 25,000 monthly starts, 80% coverage and four grams per wafer, eligible consumption is 80 kg per month. The supplier captures 40 kg at RMB2,000/kg. Actual starts already reflect utilisation.
+
+### Backsolve the replication burden
+
+Reaching RMB30m of annual sales would require at least 32 equivalent lines at base productivity. Match each line to a workshop, qualified process and buyer. Remove duplicate submissions for the same capacity.
+
+> Ten equivalent lines support RMB9.6m. The remaining sales require new products, more customers or documented share gains.
+
+*Sources and notes   Author assumptions. Annual sales equal monthly starts × coverage × grams/1,000 × allocation × price × 12.*
+
+<a name="section-11"></a><a name="user-content-section-11"></a>
+
+## 10　Capacity decision / Volume breakeven comes before plant expansion
+
+**At RMB800 contribution per kilogram, one equivalent customer line contributes RMB384,000 per year. Ten lines may still leave the supplier short of its incremental fixed costs.**
+
+**Exhibit 10    Illustrative annual operating leverage**
+
+| Driver | Base | 10% price cut | Price cut and cost rise |
+| --- | --- | --- | --- |
+| Price (RMB/kg) | 2,000 | 1,800 | 1,800 |
+| Variable cost (RMB/kg) | 1,200 | 1,200 | 1,320 |
+| Contribution per line (RMB 10,000) | 38.40 | 28.80 | 23.04 |
+| Fixed cash costs (RMB 10,000) | 600 | 600 | 600 |
+| Lines to break even | 16 | 21 | 27 |
+
+### Breakeven can still require new capital
+
+Twenty base lines deliver RMB19.2m in sales. An extra 60 collection days ties up about RMB3.16m, above the RMB1.68m annual contribution after fixed cash costs. The transition year requires additional liquidity.
+
+### A funding condition
+
+Qualify pilot production first. Release equipment spending against verified annual allocations. If price cuts push breakeven beyond qualified demand, negotiate minimum purchases or shared capacity.
+
+> Each line consumes 480 kg per year from this supplier. Breakeven rounds up and excludes depreciation, interest, tax and plant investment.
+
+*Sources and notes   Author stress test. Incremental receivables assume uniform credit sales and a 365-day year.*
+
+<a name="section-12"></a><a name="user-content-section-12"></a>
+
+## 11　Diligence / Trace a qualification claim to a paid repeat order
+
+**Select one customer and one grade. Compare the process engineer’s, buyer’s and controller’s records before estimating the time and cost of replication.**
+
+**Exhibit 11    Sampling plan from engineering trial to receipt**
+
+| Contact | Question | Evidence | Pause if |
+| --- | --- | --- | --- |
+| Engineering | Same recipe in production? | Change orders and failed lots | Recipe changed without retest |
+| Quality | Stable across lots? | Full lot history and returns | Failed lots excluded |
+| Buyer | Allocated or purchased? | Call-offs and receipts | Samples treated as renewals |
+| Operations | Shared equipment? | Production and cleaning logs | Capacity counted twice |
+| Finance | Who bears bill risk? | Bank and recourse records | Financing counted as sales cash |
+
+### A counterexample worth testing
+
+Repeat purchases may reflect a shortage at the incumbent. Compare monthly allocation before and after normal supply resumed, then check whether temporary discounts supported the extra orders.
+
+> Advance if repeat orders reconcile, the customer confirms production and downside funding is covered. A missing second reference warrants a dated follow-up.
+
+*Sources and notes  [[2]](#user-content-ref-2) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) Proposed diligence procedures based on public disclosures. No private interviews were conducted.*
+
+<a name="section-13"></a><a name="user-content-section-13"></a>
+
+## 12　Exit precedent / Cash represented 28.6% of the agreed consideration
+
+**Hua Hai Cheng Ke agreed to acquire 70% of Hengsuo Huawei Electronics for RMB1.12bn. The deal illustrates both sector consolidation and the distance between signed consideration and cash available for distribution.**
+
+**Exhibit 12    Agreed purchase consideration, RMB m**
+
+| Instrument | Stake acquired | Amount | Share of price |
+| --- | --- | --- | --- |
+| Shares | 20% | 320 | 28.6% |
+| Convertible bonds | 30% | 480 | 42.9% |
+| Cash | 20% | 320 | 28.6% |
+| Total | 70% | 1,120 | 100.0% |
+
+### Assess the buyer’s incentives
+
+A simple gross-up implies RMB1.6bn for all equity. This ignores control value and minority illiquidity. Identify missing chemistry, qualifications or capacity at each buyer. Compare development time with integration costs.
+
+### Model seller liquidity
+
+Model the instruments received by the fund. Review lock-ups, conversion conditions, repayment rights and transfer limits. Include lost sales in negotiations if a change of control triggers requalification.
+
+> Use the implied value for negotiation. Fund returns depend on actual ownership, payment priority and settlement dates.
+
+*Sources and notes  [[1]](#user-content-ref-1) Hua Hai Cheng Ke pp. 68 and 343–344. Agreed amounts, rounded. Individual sellers may receive different instruments.*
+
+<a name="section-14"></a><a name="user-content-section-14"></a>
+
+## 13　Return threshold / What acquisition price would return three times cost?
+
+**An illustrative RMB30m investment at RMB300m post-money buys 10%. After 20% dilution the fund holds 8%. A full sale at RMB1.125bn of equity value returns three times cost.**
+
+**Exhibit 13    Gross multiples by haircut and equity value (RMB m)**
+
+| Haircut | 600 | 900 | 1,125 | 1,200 | 1,500 |
+| --- | --- | --- | --- | --- | --- |
+| 0.0% | 1.60x | 2.40x | 3.00x | 3.20x | 4.00x |
+| 10.0% | 1.44x | 2.16x | 2.70x | 2.88x | 3.60x |
+| 20.0% | 1.28x | 1.92x | 2.40x | 2.56x | 3.20x |
+| 30.0% | 1.12x | 1.68x | 2.10x | 2.24x | 2.80x |
+
+### Adjust non-cash consideration for realisable proceeds
+
+A nominal RMB1.2bn exit gives the fund RMB96m at 8% ownership. A 20% blended haircut reduces proceeds to RMB76.8m, or 2.56x. The nominal equity threshold for 3x rises to RMB1.406bn.
+
+### The cost of waiting
+
+With a single investment and a single distribution, 3x implies 24.6% annualised over five years and 17.0% over seven. Use dated cash flows for staged proceeds. Separately model preferences, debt, tax, fees and carry.
+
+> The matrix starts with equity value. Convert enterprise value by deducting net debt and adjusting for non-operating assets before the distribution waterfall.
+
+*Sources and notes   Illustrative assumptions without follow-on cheques. Gross multiple equals realised proceeds divided by cost. The 3x hurdle is illustrative.*
+
+<a name="section-15"></a><a name="user-content-section-15"></a>
+
+## 14　Decision rules / Let actual purchase allocation guide the next cheque
+
+**Prioritise suppliers whose production records match customer purchases. Fund the next trial for co-development projects and defer commitments to capacity until repeat orders are verified.**
+
+**Exhibit 14    Decision thresholds for screening**
+
+| Decision | Evidence | Action |
+| --- | --- | --- |
+| Advance | Customer confirms production and two replenishment cycles reconcile | Check cross-lot yield, margin and funding gap |
+| Stage funding | Sample passed and trial slot confirmed | Fund trials and failure analysis before expansion |
+| Monitor | Temporary substitution during shortage | Check allocation after supply normalises |
+| Pause | Customer disputes production or shared capacity falls short | Reconcile capacity and rebuild the delivery budget |
+
+### What would change the priority?
+
+A dielectric or bonding start-up can move ahead of mature consumables when a customer shares qualification costs on a new design. Where repeat orders require discounts, retest unit contribution first.
+
+### Scope and disclosures
+
+Coverage includes 12 financial and six technical references. Commodity resins and equipment-only vendors are excluded. Financial periods follow issuer year-ends. Cutoff 1 December 2026. Public research only. No investment advice.
+
+*Sources and notes   These are proposed screening rules. Scenarios contain no private company operating data.*
+
+## Sources and reading notes
+
+<a name="ref-1"></a><a name="user-content-ref-1"></a>
+
+[1] [Hua Hai Cheng Ke — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603171820603967_1.pdf)  2026-03-18
+
+<a name="ref-2"></a><a name="user-content-ref-2"></a>
+
+[2] [Darbond — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604101821125448_1.pdf)  2026-04-11
+
+<a name="ref-3"></a><a name="user-content-ref-3"></a>
+
+[3] [Feikai Materials — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604211821387154_1.pdf)  2026-04-22
+
+<a name="ref-4"></a><a name="user-content-ref-4"></a>
+
+[4] [Shanghai Sinyang — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603121820524999_1.pdf)  2026-03-13
+
+<a name="ref-5"></a><a name="user-content-ref-5"></a>
+
+[5] [Anji Microelectronics — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604151821246234_1.pdf)  2026-04-16
+
+<a name="ref-6"></a><a name="user-content-ref-6"></a>
+
+[6] [Jingrui Electronic Materials — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604271821613187_1.pdf)  2026-04-28
+
+<a name="ref-7"></a><a name="user-content-ref-7"></a>
+
+[7] [Lianrui New Material — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604211821388028_1.pdf)  2026-04-22
+
+<a name="ref-8"></a><a name="user-content-ref-8"></a>
+
+[8] [Jiangsu Aisen — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604241821570150_1.pdf)  2026-04-25
+
+<a name="ref-9"></a><a name="user-content-ref-9"></a>
+
+[9] [Resonac Holdings Corporation — 2025 Consolidated Financial Results (Summary) under IFRS](https://www.resonac.com/sites/default/files/2026-02/e_tanshin2025q4.pdf)  2026-02-13
+
+<a name="ref-10"></a><a name="user-content-ref-10"></a>
+
+[10] [Sumitomo Bakelite Co. Ltd. — Summary of Consolidated Business Results for the Year Ended March 31 2026](https://www.sumibe.co.jp/english/ir/library/result/files/2026/0511_01.pdf)  2026-05-11
+
+<a name="ref-11"></a><a name="user-content-ref-11"></a>
+
+[11] [Entegris Inc. — 10-K  / December 31 2025](https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm)  2026-02-11
+
+<a name="ref-12"></a><a name="user-content-ref-12"></a>
+
+[12] [Element Solutions Inc. — 10-K  / December 31 2025](https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm)  2026-02-18
+
+<a name="ref-13"></a><a name="user-content-ref-13"></a>
+
+[13] [Ajinomoto Fine-Techno — Ajinomoto Build-up Film (ABF)](https://www.aft-website.com/en/products/insulating_film-abf/)
+
+<a name="ref-14"></a><a name="user-content-ref-14"></a>
+
+[14] [Ajinomoto Fine-Techno — Semiconductor Encapsulants](https://www.aft-website.com/en/products/semiconductor_encapsulants/)
+
+<a name="ref-15"></a><a name="user-content-ref-15"></a>
+
+[15] [Brewer Science — Packaging Solutions](https://www.brewerscience.com/products/advanced-packaging/)
+
+<a name="ref-16"></a><a name="user-content-ref-16"></a>
+
+[16] [Namics — Flip-Chip Underfill (UF/Encapsulant)](https://www.namics.co.jp/products/underfill-flipchip/)
+
+<a name="ref-17"></a><a name="user-content-ref-17"></a>
+
+[17] [Indium Corporation — Thermal Interface Materials](https://www.indium.com/products/thermal-interface-materials/)
+
+<a name="ref-18"></a><a name="user-content-ref-18"></a>
+
+[18] [Henkel Adhesive Technologies — Underfills](https://next.henkel-adhesives.com/us/en/applications/electronic-component-protection-solutions/underfills.html)
+
+<a name="ref-19"></a><a name="user-content-ref-19"></a>
+
+[19] [Henkel Adhesive Technologies — Advanced Semiconductor Packaging](https://next.henkel-adhesives.com/us/en/applications/advanced-semiconductor-packaging.html)
+
+<a name="ref-20"></a><a name="user-content-ref-20"></a>
+
+[20] [Tokyo Ohka Kogyo — Semiconductor Packaging Manufacturing Field](https://www.tok.co.jp/eng/products/semiconductor-post)

@@ -1,178 +1,441 @@
-# China's AI Chips and Accelerators: From Single-Chip Breakthroughs to System-Level Competition
+# China’s AI Chips and Accelerators / Underwriting deployment, customer acceptance and cash recovery
 
-[中文](README.md) | **English**
+[中文](README.md)  |  **English**
 
-**Report type:** Industry landscape  
-**Author:** Guanqi Shao  
-**Data cutoff:** 1 December 2026  
-**Financial comparison:** Latest annual fiscal year filed before the cutoff  
-**Downloads:** [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Company comparison Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx)  
-**Supporting files:** [Company comparison](company_comparison.csv) · [Source log](source_log.csv) · [Investment memo](investment_memo.md) · [Quality checklist](quality_checklist.md)
+Guanqi Shao   /   Semiconductor research   /   Data as of 1 December 2026
 
-> This report uses public information and is intended for personal research and portfolio demonstration. It is not investment advice, a valuation opinion, or a securities recommendation.
+[中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) · [Source log](source_log.csv) · [Company profiles](company_comparison.csv)
 
-## Summary
+<a name="section-2"></a><a name="user-content-section-2"></a>
 
-Competition in China's AI chips has moved from peak single-chip compute to system-level capability across processors, memory, interconnect, software, clusters, and delivery. Large-model training and inference require high throughput and energy efficiency, but they also require mainstream models to run on stable clusters with acceptable migration cost. Customers ultimately buy a computing platform that can sustain production workloads, not an isolated chip specification.
+## 01　Summary / Prioritise teams that can repeat the first deployment
 
-This report divides the domestic opportunity into six positions: cloud training and inference accelerators, custom ASIC and interconnect, edge AI SoCs, automotive AI SoCs, NPU IP and design services, and FPGA or heterogeneous compute. Huawei Ascend, Cambricon, Hygon, Biren, and Jingjia address cloud or general-purpose acceleration. Intellifusion, Rockchip, and Allwinner focus on edge and device compute. Horizon Robotics and Black Sesame target automotive intelligence, while VeriSilicon and Fudan Microelectronics provide IP, design services, or FPGA capability.[[1]](#user-content-ref-1)–[[12]](#user-content-ref-12)
+**Growth funds should prioritise inference and edge projects that reuse a software release and collect follow-on payments. A training platform also needs funding for its next tape-out and proof of cluster delivery.**
 
-Chinese suppliers have already created revenue in several segments. Cambricon's FY2025 revenue grew 453.2%, and attributable net profit reached RMB 2.06 billion. Hygon grew 56.9%, with a 17.7% net margin and a 14.6% operating-cash-flow margin. Biren's revenue grew 207.2%, Horizon's grew 57.7%, and Black Sesame's grew 73.4%. These last three companies remain in a phase of high R&D intensity and negative operating cash flow, showing that cloud and automotive high-compute chips require continuous investment in product generations, software, and customer validation.[[1]](#user-content-ref-1)[[2]](#user-content-ref-2)[[9]](#user-content-ref-9)[[10]](#user-content-ref-10)[[11]](#user-content-ref-11)
+### New accounts set the starting point for renewals
 
-Edge AI SoCs follow a different commercialization path. Rockchip and Allwinner already generate scale revenue and positive operating cash flow, although unit prices, customer mix, and gross margins are below those of cloud accelerators. Intellifusion grew quickly and turned operating cash flow positive while remaining loss-making. VeriSilicon and Fudan represent enabling layers in IP, design services, and FPGA; their business models and AI purity differ from direct accelerator designers.[[4]](#user-content-ref-4)–[[8]](#user-content-ref-8)
+Four new customers among Cambricon’s top five generated about 69.6% of annual sales. Build the next year from their installed equipment, accepted deliveries and second orders.
 
-The overseas benchmarks show three mature models. NVIDIA combines GPUs, interconnect, systems, and CUDA into a platform. Broadcom and Marvell use custom ASICs, high-speed connectivity, and joint design to earn high margins. Arm and Synopsys enter the foundation of chip design through architecture, IP, and EDA.[[13]](#user-content-ref-13)–[[18]](#user-content-ref-18) Chinese companies can benefit not only from replacing overseas products, but also from combining domestic models, industry deployment, and local support into systems that fit domestic customer requirements.
+### Product mix changes the valuation base
 
-The central judgment is that the next phase should be evaluated through five types of evidence: volume products, software and model adaptation, repeat customer deployment, cash resources, and supply access. Companies that turn chip specifications into stable workloads are better positioned to convert industry demand into durable revenue.
+Horizon Robotics reported 34.5% gross margin on automotive products and 94.5% on licensing and services. Separate third-party hardware, licensing and implementation before testing whether recurring gross profit can fund engineering.
 
-## 1. Scope and method
+### Financing and liquidity follow different clocks
 
-The report covers cloud training and inference accelerators, edge AI SoCs, automotive AI SoCs, NPU IP, design services, and FPGA. EDA, IP, wafer manufacturing, HBM, advanced packaging, and software are treated as critical dependencies. Pure algorithm companies, server integrators, ordinary CPU or MCU suppliers without a clear AI accelerator product, and equipment or materials companies are excluded from the core pool.
+Biren raised about HK$6.20bn net and earmarked 85% for R&D. Existing shareholders still needed saleable shares, trading depth and an execution window to realise proceeds.
 
-The company pool contains 12 Chinese companies: Huawei Ascend, Cambricon, Hygon, Biren, Jingjia Micro, Intellifusion, Rockchip, Allwinner, VeriSilicon, Fudan Microelectronics, Horizon Robotics, and Black Sesame. Overseas benchmarks are NVIDIA, AMD, Broadcom, Marvell, Arm, and Synopsys. Huawei Ascend is a Huawei business unit without separately audited segment financials, so it participates only in product, software, and system analysis.
+[Market scope](#user-content-section-3) · [Competition](#user-content-section-4) · [Global peers](#user-content-section-5) · [China peers](#user-content-section-6) · [Customer cohorts](#user-content-section-7) · [Cash conversion](#user-content-section-8) · [Revenue mix](#user-content-section-9) · [Delivery model](#user-content-section-10) · [Unit economics](#user-content-section-11) · [Diligence](#user-content-section-12) · [Exit precedent](#user-content-section-13) · [Return threshold](#user-content-section-14) · [Decision rules](#user-content-section-15)
 
-Financial ratios are calculated from annual reports. Gross margin equals revenue less cost of revenue, divided by revenue. R&D intensity uses R&D investment or expense divided by revenue. Operating-cash-flow margin uses net cash from operating activities divided by revenue. Because several companies listed recently, changes in the fair value of preferred shares or redemption liabilities can heavily distort IFRS net income. Net margin is therefore not used as the primary cross-company ranking metric.
+*Sources and notes  [[1]](#user-content-ref-1) [[9]](#user-content-ref-9) [[11]](#user-content-ref-11) Cambricon p. 30, Horizon pp. 11–12 and Biren p. 44. Priorities reflect the author’s judgement.*
 
-## 2. Why competition has shifted to system capability
+<a name="section-3"></a><a name="user-content-section-3"></a>
 
-Effective accelerator performance depends on compute, memory capacity and bandwidth, die-to-die and scale-up interconnect, compilers, and model adaptation. Training emphasizes multi-card scaling, communication overhead, and fault recovery. Inference emphasizes latency, throughput, batching, memory use, and cost per request. A chip with high theoretical peak performance still struggles to enter production if compiler coverage is incomplete, model migration is difficult, or cluster stability is insufficient.[[1]](#user-content-ref-1)[[2]](#user-content-ref-2)[[12]](#user-content-ref-12)–[[18]](#user-content-ref-18)
+## 02　Market scope / Identify the share of customer spend a vendor can earn
 
-Software determines whether hardware performance can be realized. Huawei Ascend provides CANN, MindSpore, MindStudio, MindSpeed, and MindIE. Hygon provides DTK. Biren provides BIRENSUPA. NVIDIA's CUDA and AMD's ROCm offer broader developer ecosystems.[[2]](#user-content-ref-2)[[11]](#user-content-ref-11)[[12]](#user-content-ref-12)[[13]](#user-content-ref-13)[[14]](#user-content-ref-14) A software stack must cover models, operators, frameworks, and performance tuning. This is a long-term investment that cannot be completed through one chip launch.
+**A compute budget covers silicon, servers, networking and infrastructure. Establish the contractual seller and unit of sale before removing duplicated layers of spending.**
 
-Supply determines whether products can be delivered consistently. Cloud accelerators depend on leading logic processes, HBM, and advanced packaging. High-speed interconnect, server thermal design, and cluster networking also affect deployment. Export controls and supply changes raise replacement costs and make customers value continuous availability. The domestic opportunity therefore combines performance improvement with more stable local supply and joint optimization.
+**Exhibit 01    Four purchasing models and revenue boundaries**
 
-## 3. Industry chain and dependencies
+| Customer | Counting unit | Commercial signal | Avoid double counting |
+| --- | --- | --- | --- |
+| Training cluster | Accepted cards or servers | Cluster acceptance and expansion order | Cards inside system price |
+| Inference service | Instances meeting latency targets | Paid usage and renewal | Service billings and chip sales |
+| Device or module | Installed units | Sell-through and channel stock | Module and silicon value |
+| OEM or Tier 1 | Vehicles and trim fit rate | Production and settlement records | Nominations and actual sales |
 
-![China AI chip value chain](assets/value-chain.en.svg)
+### What public disclosures can establish
 
-*Figure 1. China's AI-chip value chain, software stack, and critical dependencies. Source: author's synthesis of company annual reports and official product pages.[[1]](#user-content-ref-1)–[[18]](#user-content-ref-18)*
+The China sample comprises 12 businesses with 11 sets of consolidated financials. Hygon sold CPUs alongside DCUs, while Fudan Microelectronics served several markets. Adding the groups would include unrelated silicon and omit undisclosed activities.
 
-The chain begins with EDA, IP, and architecture, then proceeds through physical design, tape-out, wafer manufacturing, HBM, packaging, and accelerator-card design. After the chip is complete, drivers, compilers, operator libraries, framework adaptation, model migration, and cluster management determine deployment. Customer validation includes performance testing, model adaptation, stable operation, fault recovery, and scale expansion before volume procurement.
+Cambricon cited an IDC forecast of 1,117.4 EFLOPS of Chinese AI compute in 2027 at FP16. Estimating purchases requires a separate installed-base and throughput analysis.
 
-Value does not remain entirely in the chip. NVIDIA combines GPUs, networking, systems, and software. Broadcom and Marvell capture value through custom silicon and high-speed connectivity. Arm and Synopsys participate in every design flow through architecture, IP, and EDA. A Chinese company that delivers only cards or project-based clusters may see revenue constrained by integration costs; a company that combines chips, software, and recurring service has more room to improve profit quality.
+> Start cloud estimates with accepted units running a specified model version. For devices and vehicles, work from shipments, fit rates and chip prices.
 
-## 4. Chinese company positions
+*Sources and notes  [[1]](#user-content-ref-1) [[2]](#user-content-ref-2) [[5]](#user-content-ref-5) [[6]](#user-content-ref-6) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) [[9]](#user-content-ref-9) [[10]](#user-content-ref-10) [[11]](#user-content-ref-11) [[12]](#user-content-ref-12) IDC forecast via Cambricon p. 15. The sample does not establish market shares.*
 
-### 4.1 Cloud training and inference
+<a name="section-4"></a><a name="user-content-section-4"></a>
 
-Huawei Ascend combines processors, Atlas hardware, CANN, MindSpore, and cluster tools, making it one of the most complete domestic platforms. Its strength is joint optimization across chip, software, and system for domestic customers. The limitation for external research is the absence of separately audited financials for each product and business.[[12]](#user-content-ref-12)
+## 03　Competition / Compare systems under the same workload
 
-Cambricon covers cloud, edge, IP licensing, and software. FY2025 revenue grew rapidly and the company became profitable, while operating cash flow remained negative, making revenue recognition, collections, and inventory important follow-up items.[[1]](#user-content-ref-1) Hygon combines CPUs and DCUs for servers and computing. Revenue, profit, and operating cash flow improved together, supported by a broader customer and software base; its AI purity is lower than Cambricon or Biren because CPUs remain part of the business.[[2]](#user-content-ref-2)
+**Training customers pay for completion within a deadline. Inference customers pay for output within a latency constraint. Replicate production conditions in the test design.**
 
-Biren uses BR10X-series GPGPUs and the BIRENSUPA stack for thousand-card clusters. Revenue grew 207.2% in FY2025, but R&D expense equaled 142.7% of revenue and operating cash flow was negative RMB 2.14 billion.[[11]](#user-content-ref-11) Jingjia is expanding from graphics control and GPUs into computing. JM11 strengthens rendering and virtualization, while the company also develops edge AI SoCs; GPU and traditional graphics-control revenue still need to be separated.[[3]](#user-content-ref-3)
+**Exhibit 02    Dependencies from design to deployment**
 
-### 4.2 Edge and device AI
+| Layer | Constraint | Evidence | Deal impact |
+| --- | --- | --- | --- |
+| Design | IP and tool compatibility | Licence scope and renewal | Roadmap restrictions |
+| Production | Yield, memory and packaging | Lot records and delivery dates | Deposits and inventory |
+| Interconnect | Scaling and recovery | Scaling curve and outage log | Acceptance risk |
+| Software | Fallback and porting | Code differences and labour | Repeat project costs |
+| Operations | Stability after updates | Tickets and rollbacks | Service obligations |
 
-Intellifusion, Rockchip, and Allwinner enter edge applications through SoCs or industry solutions. Rockchip integrates its own NPU, ISP, and video IP into intelligent application processors and generates stable revenue and cash flow. Allwinner combines CPU, GPU, NPU, DSP, and RISC-V coprocessors for automotive, industrial, consumer, and robotics applications. Intellifusion is closer to a chip-plus-algorithm-plus-industry-solution model, with stronger project characteristics.[[4]](#user-content-ref-4)[[7]](#user-content-ref-7)[[8]](#user-content-ref-8)
+### Use different tests for training and inference
 
-This group benefits from shipment scale, cash collection, and customer diversification. Competition centers on energy efficiency, AI-ISP, model adaptation, and ecosystem tools. Gross margins are generally below those of cloud accelerators, so investors need to distinguish chip sales, solution integration, and project delivery.
+Hold model, precision and dataset constant for training. Record time to convergence and rerun cost. For inference, fix context length and concurrency, then measure 99th-percentile latency and compliant output under peak and off-peak load.
 
-### 4.3 Automotive AI SoCs
+> If the next buyer still needs major operators rewritten, include the engineering team in delivery costs and revise scale assumptions.
 
-Horizon combines BPU architecture, the Journey family, tools, and HSD software for passenger-vehicle driver assistance. FY2025 revenue was RMB 3.76 billion, automotive accounted for most of the business, and gross margin reached 64.5%, while R&D expense equaled 137.1% of revenue.[[9]](#user-content-ref-9) Black Sesame uses Huashan and Wudang products for vehicle computing and cross-domain SoCs. Revenue grew 73.4%, but the company remains in a scale-building and high-R&D phase.[[10]](#user-content-ref-10)
+*Sources and notes  [[2]](#user-content-ref-2) [[11]](#user-content-ref-11) [[12]](#user-content-ref-12) [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[15]](#user-content-ref-15) [[16]](#user-content-ref-16) [[17]](#user-content-ref-17) [[18]](#user-content-ref-18) Company platform descriptions. The tests are proposed procedures, not reported benchmark results.*
 
-Automotive value depends on qualification, functional safety, algorithm adaptation, software updates, and the life cycle of the vehicle platform. Design wins take time to become production revenue. Once a platform is selected, later models and software upgrades can create recurring revenue. Customer concentration, vehicle sales, and platform transitions are the key research variables.
+<a name="section-5"></a><a name="user-content-section-5"></a>
 
-### 4.4 IP, FPGA, and design enablement
+## 04　Global peers / Platform, custom silicon and IP earn different margins
 
-VeriSilicon provides GPU, NPU, video, and other processor IP plus one-stop custom-chip services. FY2025 revenue grew 35.8%, R&D intensity was 42.8%, and the company remained loss-making.[[5]](#user-content-ref-5) Fudan Microelectronics' FPGA products offer reconfigurable compute for communications, AI, and industrial applications, with a 56.2% gross margin. The company also operates security, memory, and smart-meter businesses, so AI purity must be separated.[[6]](#user-content-ref-6)
+**The reference companies represent compute platforms, custom silicon and design tools. Establish who bears fabrication, inventory and deployment obligations before comparing margins.**
 
-## 5. Overseas benchmarks
+**Exhibit 03    Global consolidated metrics by fiscal year-end**
 
-![AI-chip segment requirements and evidence](assets/segment-scorecard.en.svg)
+| Company | FY end | Growth | Gross margin | OCF margin |
+| --- | --- | --- | --- | --- |
+| NVIDIA | 2026-01 | 65.5% | 71.1% | 47.6% |
+| AMD | 2025-12 | 34.3% | 49.5% | 22.3% |
+| Broadcom | 2025-11 | 23.9% | 67.8% | 43.1% |
+| Marvell | 2026-01 | 42.1% | 51.0% | 21.4% |
+| Arm | 2026-03 | 22.8% | 97.5% | 31.0% |
+| Synopsys | 2025-10 | 15.1% | 77.0% | 21.5% |
 
-*Figure 2. System requirements, supply dependencies, and commercial evidence across AI-chip segments. Ratings are the author's qualitative assessment from primary evidence and do not represent market share or investment ratings.[[1]](#user-content-ref-1)–[[18]](#user-content-ref-18)*
+### What can be reused?
 
-NVIDIA's latest fiscal year generated USD 215.9 billion of revenue, a 71.1% gross margin, and a 47.6% operating-cash-flow margin. Its advantage comes from reinforcing GPUs, networking, systems, software, and developer communities. AMD combines Instinct accelerators with ROCm as a second general-purpose GPU ecosystem, growing revenue 34.3% at a 49.5% gross margin.[[13]](#user-content-ref-13)[[14]](#user-content-ref-14)
+NVIDIA and AMD serve as GPU software references. Measure the share of customer models running unchanged and inspect regression tests after driver updates. For custom programmes like those at Broadcom and Marvell, review development payments and responsibility for a respin.
 
-Broadcom and Marvell represent custom AI infrastructure. Broadcom reported a 67.8% FY2025 gross margin and a 43.1% operating-cash-flow margin. Marvell grew revenue 42.1% with a 51.0% gross margin. Both participate in cloud-company custom-chip programs through ASICs, connectivity, and joint design. Customer concentration is high, but capital efficiency is strong.[[15]](#user-content-ref-15)[[16]](#user-content-ref-16)
+### Licensing has a different cost base
 
-Arm and Synopsys represent foundational IP and tools. Arm reported a 97.5% gross margin and 56.4% R&D intensity. Synopsys reported a 77.0% gross margin and 35.2% R&D intensity. They show that architecture, IP, verification, and tools can create high-margin businesses without bearing all of the hardware manufacturing risk.[[17]](#user-content-ref-17)[[18]](#user-content-ref-18)
+Arm’s group margin approached 98%. A licensing business avoids much of the wafer cost that a chip vendor bears. Synopsys is a reference for tool dependence and sustained engineering expenditure.
 
-## 6. Company comparison
+> Match business model, recognition point and R&D burden. Group margins cannot establish the margin on a single accelerator.
 
-| Chinese company | Position | Latest revenue | Revenue growth | Gross margin | R&D intensity | Operating-cash-flow margin |
-|---|---|---:|---:|---:|---:|---:|
-| Huawei Ascend | Cloud/edge full-stack platform | Not separately disclosed | — | — | — | — |
-| Cambricon | Cloud/edge AI chips and systems | RMB 6.50bn | 453.2% | 55.2% | 18.0% | -7.7% |
-| Hygon | CPU + DCU | RMB 14.38bn | 56.9% | 57.8% | 31.8% | 14.6% |
-| Biren | GPGPU and clusters | RMB 1.03bn | 207.2% | 53.8% | 142.7% | -206.6% |
-| Jingjia Micro | GPU and edge AI SoC | RMB 0.72bn | 54.4% | 47.4% | 59.4% | -7.1% |
-| Intellifusion | Edge AI and industry solutions | RMB 1.34bn | 46.0% | 27.5% | 33.3% | 19.9% |
-| Rockchip | AIoT application processors | RMB 4.40bn | 40.4% | 42.0% | 15.5% | 24.3% |
-| Allwinner | Heterogeneous edge SoCs | RMB 2.84bn | 24.0% | 32.9% | 21.0% | 10.0% |
-| VeriSilicon | NPU/GPU IP and design services | RMB 3.15bn | 35.8% | 34.2% | 42.8% | -7.0% |
-| Fudan Microelectronics | FPGA and programmable SoCs | RMB 3.98bn | 10.9% | 56.2% | 26.9% | 19.7% |
-| Horizon Robotics | Automotive AI SoC and software | RMB 3.76bn | 57.7% | 64.5% | 137.1% | -66.7% |
-| Black Sesame | Automotive AI SoC | RMB 0.82bn | 73.4% | 41.0% | 172.4% | -119.8% |
+*Sources and notes  [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[15]](#user-content-ref-15) [[16]](#user-content-ref-16) [[17]](#user-content-ref-17) [[18]](#user-content-ref-18) Consolidated 10-K and 20-F filings. Reporting periods differ.*
 
-*Table 1. Chinese company comparison. Financials come from the latest annual reports; Huawei Ascend does not disclose separate financials. Source: [[1]](#user-content-ref-1)–[[12]](#user-content-ref-12).*
+<a name="section-6"></a><a name="user-content-section-6"></a>
 
-| Overseas benchmark | Model | Revenue growth | Gross margin | R&D intensity | Operating-cash-flow margin |
-|---|---|---:|---:|---:|---:|
-| NVIDIA | GPU + networking + systems + software | 65.5% | 71.1% | 8.6% | 47.6% |
-| AMD | GPU + ROCm | 34.3% | 49.5% | 23.4% | 22.3% |
-| Broadcom | Custom ASIC + networking | 23.9% | 67.8% | 17.2% | 43.1% |
-| Marvell | Custom silicon + connectivity | 42.1% | 51.0% | 25.3% | 21.4% |
-| Arm | CPU architecture and IP | 22.8% | 97.5% | 56.4% | 31.0% |
-| Synopsys | EDA + semiconductor IP | 15.1% | 77.0% | 35.2% | 21.5% |
+## 05　China peers / Growth and cash diverged across eleven companies
 
-*Table 2. Overseas benchmark comparison. Source: [[13]](#user-content-ref-13)–[[18]](#user-content-ref-18).*
+**Median revenue growth reached 54.4% in 2025, yet six companies reported operating cash outflows. Payment terms and inventory cycles change the financing requirement for similar growth.**
 
-![Revenue growth and gross margin map](assets/growth-margin-map.en.svg)
+**Exhibit 04    Chinese listed companies, FY2025 consolidated results, revenue in RMB m**
 
-*Figure 3. Revenue growth and gross margin of listed companies. The horizontal axis is logarithmic; bubble color distinguishes Chinese companies from overseas benchmarks. Source: company annual reports; author's calculations.[[1]](#user-content-ref-1)–[[18]](#user-content-ref-18)*
+| Company | Sales | Growth | Gross margin | OCF margin |
+| --- | --- | --- | --- | --- |
+| Cambricon | 6,497.2 | 453.2% | 55.2% | -7.7% |
+| Hygon | 14,376.9 | 56.9% | 57.8% | 14.6% |
+| Jingjia Micro | 720.1 | 54.4% | 47.4% | -7.1% |
+| Intellifusion | 1,339.3 | 46.0% | 27.5% | 19.8% |
+| VeriSilicon | 3,152.4 | 35.8% | 34.2% | -7.0% |
+| Fudan Microelectronics | 3,982.3 | 10.9% | 56.2% | 19.7% |
+| Rockchip | 4,402.1 | 40.4% | 41.9% | 24.3% |
+| Allwinner | 2,838.0 | 24.0% | 32.9% | 10.0% |
+| Horizon Robotics | 3,758.3 | 57.7% | 64.5% | -56.0% |
+| Black Sesame | 822.3 | 73.4% | 41.0% | -119.8% |
+| Biren Technology | 1,034.6 | 207.2% | 53.8% | -206.6% |
 
-## 7. What the financial results show
+### Select comparables by product and contract
 
-Eight of the 11 listed Chinese companies grew revenue by more than 40%, showing that AI-chip demand has moved from expectations into revenue. Cambricon, Hygon, Biren, Horizon, and Black Sesame recorded particularly strong growth across cloud accelerators, CPU/DCU, GPGPU, and automotive SoCs.[[1]](#user-content-ref-1)[[2]](#user-content-ref-2)[[9]](#user-content-ref-9)[[10]](#user-content-ref-10)[[11]](#user-content-ref-11)
+Cambricon, Hygon and Biren inform cloud delivery. Separate Jingjia’s graphics exposure and VeriSilicon’s IP services. Rockchip, Allwinner and Intellifusion address edge or enterprise uses. Horizon and Black Sesame illustrate automotive ramps.
 
-Revenue growth has not yet translated uniformly into cash flow. Hygon, Intellifusion, Rockchip, Allwinner, and Fudan generated positive operating cash flow, while Cambricon, Biren, Jingjia, VeriSilicon, Horizon, and Black Sesame remained negative. Cloud and automotive high-compute chips require substantial R&D, inventory, and customer validation, making funding capacity and cash reserves essential to product continuity.[[1]](#user-content-ref-1)–[[11]](#user-content-ref-11)
+Horizon used RMB2.505bn in operations. After interest received and tax paid, net outflow was RMB2.106bn, the basis used here.
 
-Gross margin reflects business-model differences. Cloud GPUs and automotive chips generally earn higher margins than edge SoCs. IP licensing and EDA have the highest margins but require long-term R&D and a global customer base. Overseas leaders earn high margins not only from performance, but also from software, IP, verification tools, scale, and customer switching costs.[[13]](#user-content-ref-13)–[[18]](#user-content-ref-18)
+> Huawei Ascend is the twelfth domestic reference. Atlas and CANN illustrate integration, while standalone financials were unavailable for the median.
 
-Cross-company comparison should therefore examine revenue growth, gross margin, R&D intensity, operating cash flow, and revenue purity together. High growth with persistent cash burn, high margin with concentrated customers, and stable revenue with low AI purity require different explanations and cannot be handled with one valuation multiple.
+*Sources and notes  [[1]](#user-content-ref-1) [[2]](#user-content-ref-2) [[3]](#user-content-ref-3) [[4]](#user-content-ref-4) [[5]](#user-content-ref-5) [[6]](#user-content-ref-6) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) [[9]](#user-content-ref-9) [[10]](#user-content-ref-10) [[11]](#user-content-ref-11) [[12]](#user-content-ref-12) Cash margin equals operating cash flow divided by sales. See Horizon p. 146. The Ascend site is used for terminology.*
 
-## 8. Investment framework, catalysts, and risks
+<a name="section-7"></a><a name="user-content-section-7"></a>
 
-The first layer is product and system: compute, memory and bandwidth, interconnect, energy efficiency, and cluster stability. The second is software: framework support, model coverage, operators, migration cost, and developer activity. The third is commercial validation: volume revenue, repeat purchases, thousand-card delivery, automotive design-to-production conversion, and customer diversification. The fourth is financial resilience: gross margin, R&D intensity, cash, operating cash flow, and financing capacity.
+## 06　Customer cohorts / Four new accounts generated nearly 70% of Cambricon sales
 
-The main catalysts over the next 12–24 months are growth in domestic training and inference workloads; verifiable gains in memory, interconnect, and energy efficiency; broader software support for mainstream models; automotive design wins entering production; disclosure of chip, software, and system revenue; and improving operating cash flow.
+**Cambricon’s revenue rose 453.21% to RMB6.50bn in 2025. Its top five customers accounted for 88.66% of sales. Only the third-ranked customer was a long-standing account.**
 
-Risks include access to leading process, HBM, and advanced packaging; export controls and supply-chain changes; software migration costs; customer concentration; project-based revenue volatility; R&D spending exceeding funding capacity; and premature product-route lock-in. Because several companies listed recently, lock-up shares, redemption liabilities, and share-based compensation can also affect reported profit and valuation definitions.
+**Exhibit 05    FY2025 sales by customer group, RMB m**
 
-## 9. Verification agenda
+![Exhibit 05    FY2025 sales by customer group, RMB m](assets/cohort.en.svg)
 
-Five questions should guide the next stage. First, what are the training and inference revenue mix, and the revenue and gross margin of chips, cards, clusters, and services? Second, how many customers use the products in production, how often do they repurchase, and what is cluster utilization? Third, what are the migration cost, performance retention, and developer adoption for mainstream models? Fourth, which process, HBM, packaging, and interconnect are used in each volume product? Fifth, do operating cash flow, inventory, and receivables match revenue growth?
+### Rebuild the base for repeat purchases
 
-Subsequent annual reports, prospectuses, regulatory filings, developer documentation, product launches, and customer disclosures should be used to verify these questions. Customer names, order values, market shares, and performance rankings without primary evidence remain outside the factual conclusions.
+The first, second, fourth and fifth customers generated RMB4.52bn together. A 30% decline in their purchases with all other sales flat would remove RMB1.36bn, or 20.9% of annual sales. This stress test assigns no probability to a decline.
 
-## Conclusion
+### Concentration can reflect deployment scale
 
-China's AI-chip industry now spans cloud training and inference, edge SoCs, automotive computing, IP, design services, and FPGA. Several companies have moved from R&D spending into scale revenue. The next phase will be defined by system efficiency and commercial closure: chips must be optimized with memory, interconnect, and software; products must prove value in stable workloads; and companies must have enough cash to fund multiple product generations.
+Large buyers can support genuine scale. Trace each purchasing entity to the end user, then review acceptance, utilisation and expansion for that cohort. Multiple resellers may still depend on a single budget.
 
-Companies that can demonstrate product performance, software usability, repeat deployment, and cash resilience are better positioned to convert domestic AI-infrastructure demand into durable profit. The research focus should therefore shift from single-chip specifications to verified workloads, ecosystem position, and financial outcomes.
+> Ask whether purchases replaced hardware, expanded a cluster or built channel stock. Each implies a different renewal cycle.
 
-## References
+*Sources and notes  [[1]](#user-content-ref-1) Cambricon pp. 26 and 30. The long-term account and other sales are derived by subtraction.*
 
-<a name="ref-1"></a><a name="user-content-ref-1"></a>[1] Cambricon, *2025 Annual Report*, 13 March 2026.  
-<a name="ref-2"></a><a name="user-content-ref-2"></a>[2] Hygon Information Technology, *2025 Annual Report*, 8 April 2026.  
-<a name="ref-3"></a><a name="user-content-ref-3"></a>[3] Jingjia Micro, *2025 Annual Report*, 24 April 2026.  
-<a name="ref-4"></a><a name="user-content-ref-4"></a>[4] Intellifusion, *2025 Annual Report*, 29 April 2026.  
-<a name="ref-5"></a><a name="user-content-ref-5"></a>[5] VeriSilicon, *2025 Annual Report*, 31 March 2026.  
-<a name="ref-6"></a><a name="user-content-ref-6"></a>[6] Fudan Microelectronics, *2025 Annual Report*, 28 March 2026.  
-<a name="ref-7"></a><a name="user-content-ref-7"></a>[7] Rockchip Electronics, *2025 Annual Report*, 15 April 2026.  
-<a name="ref-8"></a><a name="user-content-ref-8"></a>[8] Allwinner Technology, *2025 Annual Report*, 27 March 2026.  
-<a name="ref-9"></a><a name="user-content-ref-9"></a>[9] Horizon Robotics, *2025 Annual Report*, 30 April 2026.  
-<a name="ref-10"></a><a name="user-content-ref-10"></a>[10] Black Sesame International Holding Limited, *2025 Annual Report*, 7 May 2026.  
-<a name="ref-11"></a><a name="user-content-ref-11"></a>[11] Shanghai Biren Technology Co., Ltd., *2025 Annual Report*, 30 March 2026.  
-<a name="ref-12"></a><a name="user-content-ref-12"></a>[12] Huawei, *Ascend Community*, accessed 21 December 2026.  
-<a name="ref-13"></a><a name="user-content-ref-13"></a>[13] NVIDIA Corporation, *Form 10-K for the fiscal year ended 25 January 2026*, filed 25 February 2026.  
-<a name="ref-14"></a><a name="user-content-ref-14"></a>[14] Advanced Micro Devices, Inc., *Form 10-K for the fiscal year ended 27 December 2025*, filed 4 February 2026.  
-<a name="ref-15"></a><a name="user-content-ref-15"></a>[15] Broadcom Inc., *Form 10-K for the fiscal year ended 2 November 2025*, filed 18 December 2025.  
-<a name="ref-16"></a><a name="user-content-ref-16"></a>[16] Marvell Technology, Inc., *Form 10-K for the fiscal year ended 31 January 2026*, filed 11 March 2026.  
-<a name="ref-17"></a><a name="user-content-ref-17"></a>[17] Arm Holdings plc, *Form 20-F for the fiscal year ended 31 March 2026*, filed 26 May 2026.  
-<a name="ref-18"></a><a name="user-content-ref-18"></a>[18] Synopsys, Inc., *Form 10-K for the fiscal year ended 31 October 2025*, filed 22 December 2025.
+<a name="section-8"></a><a name="user-content-section-8"></a>
 
-Full URLs, publication dates, used sections, and definitions are recorded in the [source log](source_log.csv).
+## 07　Cash conversion / Inventory absorbed RMB3.30bn as Cambricon turned profitable
 
+**Consolidated profit reached RMB2.06bn while operating cash flow was negative RMB498m. The inventory adjustment exceeded the entire profit-to-cash gap, making purchasing commitments central to diligence.**
+
+**Exhibit 06    FY2025 net income to operating cash flow, RMB m**
+
+![Exhibit 06    FY2025 net income to operating cash flow, RMB m](assets/bridge.en.svg)
+
+### The reason for inventory matters
+
+Early procurement can protect deliveries and convert to cash after acceptance. Obsolete parts or cancellable orders can turn the same cash outlay into a write-down. The cash flow statement alone cannot distinguish the two.
+
+### Link lots to purchase obligations
+
+Sample the largest wafer lots and oldest finished goods. Match them to binding orders, later deliveries and receipts. For unmatched stock, test resale prices, alternative uses and repackaging costs.
+
+> The bridge uses consolidated profit. Attributable income was RMB2.059bn after accounting for minority interests.
+
+*Sources and notes  [[1]](#user-content-ref-1) Cambricon pp. 26 and 186–187. Other items include impairment, depreciation and amortisation.*
+
+<a name="section-9"></a><a name="user-content-section-9"></a>
+
+## 08　Revenue mix / Why volume growth reduced Horizon’s group margin
+
+**Horizon’s gross profit grew 31.7% in 2025 while consolidated margin fell from 77.3% to 64.5%. Automotive product solutions grew from 27.9% to 43.2% of group sales.**
+
+**Exhibit 07    Automotive gross margins by revenue model (%)**
+
+![Exhibit 07    Automotive gross margins by revenue model (%)](assets/mix.en.svg)
+
+**Exhibit 08    Automotive solutions only, RMB m**
+
+| Business | 2024 sales | 2025 sales | 2025 GP | GP added |
+| --- | --- | --- | --- | --- |
+| Products | 664.2 | 1,622.3 | 559.9 | 251.8 |
+| Licensing and services | 1,647.5 | 1,934.9 | 1,829.4 | 312.9 |
+
+### Separate purchased components from proprietary content
+
+Horizon supplied integrated controllers at a small markup on non-core parts and manufacturing. Management reported a 42.5% product margin excluding that effect and also cited pricing. Retain the reported figure alongside any verified adjustment.
+
+Horizon shipped 4.01m Journey hardware units, over 95% through partners. Verify stock and installations with those partners.
+
+> Licensing and services generated about 76.6% of automotive gross profit. Separate upfront fees from ongoing support and per-unit royalties.
+
+*Sources and notes  [[9]](#user-content-ref-9) Horizon PDF pp. 6 and 11–12. The adjusted margin is management’s measure and is excluded from peer comparisons.*
+
+<a name="section-10"></a><a name="user-content-section-10"></a>
+
+## 09　Delivery model / Build the sales case from units that can pass acceptance
+
+**A framework agreement may span years. Restrict demand to current firm orders and cap deliverable volume at the lowest of orders, supply and site installation capacity.**
+
+**Exhibit 09    Illustrative annual inference-card programme, price excluding VAT**
+
+| Driver | Downside | Base | Expansion |
+| --- | --- | --- | --- |
+| Firm orders (cards) | 5,000 | 8,000 | 12,000 |
+| Supply capacity (cards) | 4,000 | 7,000 | 10,000 |
+| Installation capacity (cards) | 3,500 | 6,000 | 9,000 |
+| In-year acceptance | 60% | 80% | 90% |
+| Accepted units | 2,100 | 4,800 | 8,100 |
+| Price (RMB 10,000) | 3.6 | 4.0 | 4.0 |
+| Sales (RMB 10,000) | 7,560 | 19,200 | 32,400 |
+
+### Fund the actual bottleneck
+
+Installation constrains the base case. Another 1,000 cards of supply alone add no sales. Expanding site capacity to 7,000 at the same acceptance rate and price adds 800 accepted units and RMB32m of revenue.
+
+> The model assumes transfer at acceptance. Allocate consideration separately if maintenance or software is a distinct obligation.
+
+*Sources and notes  [[11]](#user-content-ref-11) All model inputs are hypothetical. Biren p. 108 illustrates acceptance terms only.*
+
+<a name="section-11"></a><a name="user-content-section-11"></a>
+
+## 10　Unit economics / How much engineering must the next deployment save?
+
+**At 4,800 accepted cards, RMB12,000 per card after hardware and direct support funds RMB57.6m of fixed costs. Custom engineering changes the breakeven volume.**
+
+**Exhibit 10    Delivery cost sensitivity at a fixed price, RMB per card**
+
+| Driver | Bespoke | Base | Higher reuse |
+| --- | --- | --- | --- |
+| Price | 40,000 | 40,000 | 40,000 |
+| Hardware and production | 24,000 | 24,000 | 24,000 |
+| Direct porting and support | 8,000 | 4,000 | 2,000 |
+| Contribution per unit | 8,000 | 12,000 | 14,000 |
+| Breakeven units | 7,500 | 5,000 | 4,286 |
+
+### Set an engineering budget from breakeven
+
+At RMB60m of annual fixed cash costs, 4,800 units require RMB12,500 each. This caps direct support at RMB3,500, 12.5% below base. Reconcile engineer time to tickets and exclude labour already charged to fixed R&D.
+
+### If acceptance slips
+
+A fall from 80% to 60% acceptance removes 1,200 units. At base contribution the annual shortfall widens from RMB2.4m to RMB16.8m before inventory and collection delays.
+
+> Test reuse with time records for the second customer. Defer savings if a separate code branch remains necessary.
+
+*Sources and notes   Author calculation. Breakeven rounds up and excludes taxes, capital spending and working capital.*
+
+<a name="section-12"></a><a name="user-content-section-12"></a>
+
+## 11　Diligence / Work back from acceptance to orders and reuse
+
+**Select the largest order from the last two quarters and one delayed order. Follow the same serial numbers through deployment, acceptance, invoicing and cash receipt to test both revenue quality and cycle length.**
+
+**Exhibit 11    Checks across buyers, suppliers and engineers**
+
+| Contact | Question | Evidence | Pause if |
+| --- | --- | --- | --- |
+| End user | Which workloads run? | Usage logs and sign-off | Expansion despite idle units |
+| Distributor | Who carries inventory risk? | Stock, returns and rebates | Unrestricted returns |
+| Software | What transferred? | Releases and time sheets | New codebase per buyer |
+| Supplier | Is capacity committed? | Schedules, yield and deposits | Non-binding allocation |
+| Finance | When does control pass? | Side letters and receipts | Shipment replaces acceptance |
+
+### When concentration declines
+
+Biren’s top-five share fell from 90.3% to 71.3% and its largest account fell from 54.5% to 19.1%. Check whether distinct buyers share an end user and whether new projects have produced second payments.
+
+> For automotive designs, verify model, trim, production schedule and cancellation terms. Keep unscheduled nominations in the pipeline.
+
+*Sources and notes  [[9]](#user-content-ref-9) [[10]](#user-content-ref-10) [[11]](#user-content-ref-11) Biren pp. 45 and 108. Procedures are proposed. No private interviews were conducted.*
+
+<a name="section-13"></a><a name="user-content-section-13"></a>
+
+## 12　Exit precedent / Biren’s flotation funded the company first
+
+**Biren listed in Hong Kong on 2 January 2026. The offering financed development. Reconstruct post-offer ownership and sale restrictions before estimating liquidity for earlier investors.**
+
+**Exhibit 12    Global offering and planned R&D allocation**
+
+| Item | Disclosed amount | Implication for proceeds |
+| --- | --- | --- |
+| Offer price | HK$19.60 per share | Reference price at issuance |
+| New shares after overallotment | 327,573,400 | Refresh fully diluted ownership |
+| Net proceeds | HK$6,203.6m | Funds received by issuer |
+| Planned R&D | HK$5,273.1m | 85% of net proceeds, planned |
+
+### How many rounds precede liquidity?
+
+In 2025 Biren reported RMB1.035bn of sales, RMB1.476bn of R&D expense and RMB2.137bn of operating outflow. For a new deal, model tape-out, supplier deposits and receipts monthly to find peak financing needs.
+
+### Prepare an alternative route
+
+If listing is delayed, test strategic interest in the compiler, workload or customer access. Review IP transfer rights, team retention and customer change-of-control clauses.
+
+> Recognise proceeds on sale and stress both price and trading volume after lock-up.
+
+*Sources and notes  [[11]](#user-content-ref-11) Biren PDF pp. 44, 112 and 116. The proceeds are in HKD and operating results in RMB.*
+
+<a name="section-14"></a><a name="user-content-section-14"></a>
+
+## 13　Return threshold / What exit value returns 3x after two funding rounds?
+
+**An illustrative RMB50m investment at RMB500m post-money buys 10%. Two rounds of 20% dilution leave 6.4%. A full sale requires RMB2.344bn of equity value to return three times cost.**
+
+**Exhibit 13    Gross multiples across ownership and exit equity values (RMB m)**
+
+| Exit stake | 1,200 | 1,800 | 2,000 | 2,500 | 3,000 |
+| --- | --- | --- | --- | --- | --- |
+| 5.0% | 1.20x | 1.80x | 2.00x | 2.50x | 3.00x |
+| 6.4% | 1.54x | 2.30x | 2.56x | 3.20x | 3.84x |
+| 8.0% | 1.92x | 2.88x | 3.20x | 4.00x | 4.80x |
+| 10.0% | 2.40x | 3.60x | 4.00x | 5.00x | 6.00x |
+
+### Backsolve the entry ceiling
+
+At RMB2bn of exit equity, 6.4% yields RMB128m or 2.56x. A 3x target with the same dilution caps entry post-money at RMB427m, calculated as RMB2bn times 64% retention divided by three.
+
+### The cost of waiting
+
+With a single investment and a single distribution, 3x implies 24.6% annualised over five years and 17.0% over seven. Use dated cash flows for staged proceeds. Separately model preferences, debt, tax, fees and carry.
+
+> The matrix starts with equity value. Convert enterprise value by deducting net debt and adjusting for non-operating assets before the distribution waterfall.
+
+*Sources and notes   Illustrative assumptions without follow-on cheques. Gross multiple equals realised proceeds divided by cost. The 3x hurdle is illustrative.*
+
+<a name="section-15"></a><a name="user-content-section-15"></a>
+
+## 14　Decision rules / Which teams merit a second diligence round?
+
+**Prioritise paying customers, reusable software and credible supply. Where performance is proven but scaled acceptance is pending, tie funding to a specific deployment milestone.**
+
+**Exhibit 14    Decision thresholds for screening**
+
+| Decision | Evidence | Action |
+| --- | --- | --- |
+| Advance | Two independent paid deployments and lower repeat cost | Retest the workload, speak with buyers and size liquidity |
+| Stage funding | Technical test passed, first production acceptance pending | Tie the tranche to stability, sign-off and payment |
+| Monitor | Custom development dominates | Request release differences and hours for the next client |
+| Pause | End use unverified or supply unsecured | Seek corroboration and rebuild the cash plan |
+
+### What would change the priority?
+
+A training platform could move ahead of a narrow inference vendor if it proves multi-client software reuse and secures the next production run. Strip out third-party hardware if inference sales depend on server resale.
+
+### Scope and disclosures
+
+Coverage includes 12 Chinese businesses and six global references. Pure software algorithms and data centre operators are excluded. Financial periods follow issuer year-ends. Cutoff 1 December 2026. Public research only. No investment advice.
+
+*Sources and notes   These are proposed screening rules. Scenarios contain no private company operating data.*
+
+## Sources and reading notes
+
+<a name="ref-1"></a><a name="user-content-ref-1"></a>
+
+[1] [Cambricon — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603121820526132_1.pdf)  2026-03-13
+
+<a name="ref-2"></a><a name="user-content-ref-2"></a>
+
+[2] [Hygon — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604071821047983_1.pdf)  2026-04-08
+
+<a name="ref-3"></a><a name="user-content-ref-3"></a>
+
+[3] [Jingjia Micro — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604231821510557_1.pdf)  2026-04-24
+
+<a name="ref-4"></a><a name="user-content-ref-4"></a>
+
+[4] [Intellifusion — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604281821695041_1.pdf)  2026-04-29
+
+<a name="ref-5"></a><a name="user-content-ref-5"></a>
+
+[5] [VeriSilicon — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603301820870942_1.pdf)  2026-03-31
+
+<a name="ref-6"></a><a name="user-content-ref-6"></a>
+
+[6] [Fudan Microelectronics — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603271820814306_1.pdf)  2026-03-28
+
+<a name="ref-7"></a><a name="user-content-ref-7"></a>
+
+[7] [Rockchip — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202604141821197102_1.pdf)  2026-04-15
+
+<a name="ref-8"></a><a name="user-content-ref-8"></a>
+
+[8] [Allwinner — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603261820773313_1.pdf)  2026-03-27
+
+<a name="ref-9"></a><a name="user-content-ref-9"></a>
+
+[9] [Horizon Robotics — 2025 Annual Report](https://ir-upload.realxen.net/iis/9660/uploads/iis/2026/12139155-0.PDF)  2026-04-30
+
+<a name="ref-10"></a><a name="user-content-ref-10"></a>
+
+[10] [Black Sesame — 2025 Annual Report](https://ir.blacksesame.com/files/en/202605071011-0.PDF)  2026-05-07
+
+<a name="ref-11"></a><a name="user-content-ref-11"></a>
+
+[11] [Biren Technology — 2025 Annual Report](https://ir.birentech.com/media/jypbrca2/2025-annual-report.pdf)  2026-03-30
+
+<a name="ref-12"></a><a name="user-content-ref-12"></a>
+
+[12] [Huawei — Ascend Community](https://www.hiascend.com/en/)
+
+<a name="ref-13"></a><a name="user-content-ref-13"></a>
+
+[13] [NVIDIA — 10-K  / January 25 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)  2026-02-25
+
+<a name="ref-14"></a><a name="user-content-ref-14"></a>
+
+[14] [AMD — 10-K  / December 27 2025](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)  2026-02-04
+
+<a name="ref-15"></a><a name="user-content-ref-15"></a>
+
+[15] [Broadcom — 10-K  / November 2 2025](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)  2025-12-18
+
+<a name="ref-16"></a><a name="user-content-ref-16"></a>
+
+[16] [Marvell — 10-K  / January 31 2026](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm)  2026-03-11
+
+<a name="ref-17"></a><a name="user-content-ref-17"></a>
+
+[17] [Arm — 20-F  / March 31 2026](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm)  2026-05-26
+
+<a name="ref-18"></a><a name="user-content-ref-18"></a>
+
+[18] [Synopsys — 10-K  / October 31 2025](https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm)  2025-12-22

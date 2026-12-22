@@ -260,7 +260,7 @@ function growthMarginMap(lang) {
   <text x="55" y="99" font-size="16" fill="${C.gray}">${esc(subtitle)}</text>
   <circle cx="790" cy="130" r="7" fill="${C.teal}"/><text x="806" y="135" font-size="13" fill="${C.ink}">${zh ? "中国企业" : "Chinese company"}</text>
   <circle cx="920" cy="130" r="7" fill="${C.coral}"/><text x="936" y="135" font-size="13" fill="${C.ink}">${zh ? "海外基准" : "Overseas benchmark"}</text>
-  <circle cx="1040" cy="130" r="10" fill="#9AA3AD"/><text x="1057" y="135" font-size="13" fill="${C.ink}">${zh ? "研发强度" : "R&D intensity"}</text>
+  <circle cx="1040" cy="130" r="10" fill="#9AA3AD"/><text x="1057" y="135" font-size="13" fill="${C.ink}">${zh ? "研发强度" : "R&amp;D intensity"}</text>
   ${grid}
   <line x1="${left}" y1="${bottom}" x2="${right}" y2="${bottom}" stroke="${C.gray}" stroke-width="2"/>
   <line x1="${left}" y1="${top}" x2="${left}" y2="${bottom}" stroke="${C.gray}" stroke-width="2"/>

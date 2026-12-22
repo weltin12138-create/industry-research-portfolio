@@ -2,7 +2,7 @@
 
 **中文** | [English](README.en.md)
 
-这是一个个人使用的行业研究报告仓库，用于持续整理不同产业、公司、政策和交易主题的公开研究。每份报告都围绕明确的行业问题展开，结合产业链、技术工艺、竞争格局、财务表现和一手资料形成可复核的判断，而不是以单一行业或单一报告作为仓库边界。
+邵观奇的个人行业研究作品集，收录基于公开资料的行业、公司和交易研究。目前的半导体系列从一级市场投资决策出发，分析技术优势如何转化为客户采购、经营现金流和股东回报。
 
 ## 研究方向
 
@@ -19,8 +19,14 @@
 
 | 报告 | 类型 | 方向 | 阅读 | 下载 |
 |---|---|---|---|---|
-| [先进封装材料](reports/advanced-packaging-materials/README.md) | 行业全景 | 半导体材料 | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
-| [国产 AI 芯片与加速器](reports/china-ai-chips/README.md) | 行业全景 | AI 计算芯片与基础设施 | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) |
+| [先进封装材料](reports/advanced-packaging-materials/README.md) | 一级市场行业研究 | 半导体材料 | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
+| [国产 AI 芯片与加速器](reports/china-ai-chips/README.md) | 一级市场行业研究 | AI 计算芯片与基础设施 | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) |
+
+## 半导体系列研究问题
+
+**先进封装材料**　客户认证能否转化为持续采购？报告以艾森股份、德邦科技及华海诚科为例，拆解产品毛利、营运资金和并购对价。
+
+**国产 AI 芯片与加速器**　交付增长需要多少资金？报告以寒武纪、地平线及壁仞科技为例，分析客户复购、硬件与授权收入及上市融资后的股东流动性。
 
 ## 报告内容
 
