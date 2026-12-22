@@ -19,7 +19,7 @@ The portfolio will continue to cover:
 
 | Report | Type | Sector | Reading | Downloads |
 |---|---|---|---|---|
-| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | Industry landscape | Semiconductor materials | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Chinese PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) |
+| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | Industry landscape | Semiconductor materials | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
 
 ## What each report provides
 

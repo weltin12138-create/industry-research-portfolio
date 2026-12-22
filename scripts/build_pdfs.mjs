@@ -4,6 +4,7 @@ import path from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { marked } from "marked";
+import { PDFDocument } from "pdf-lib";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const reportDir = path.join(root, "reports", "advanced-packaging-materials");
@@ -44,11 +45,11 @@ li { margin-bottom: 4pt; }
 `;
 
 const files = [
-  ["README.md", "advanced-packaging-materials-report-zh.pdf"],
-  ["README.en.md", "advanced-packaging-materials-report-en.pdf"]
+  ["README.md", "advanced-packaging-materials-report-zh.pdf", "先进封装材料：工艺关键性、竞争位置与中国企业的规模化路径", "邵观奇"],
+  ["README.en.md", "advanced-packaging-materials-report-en.pdf", "Advanced Packaging Materials: Process Criticality, Competitive Position and China's Path to Scale", "Guanqi Shao"]
 ];
 
-for (const [input, output] of files) {
+for (const [input, output, title, author] of files) {
   const markdown = fs.readFileSync(path.join(reportDir, input), "utf8");
   const body = marked.parse(markdown, { gfm: true });
   const baseHref = pathToFileURL(reportDir + path.sep).href;
@@ -79,6 +80,15 @@ for (const [input, output] of files) {
   if (!fs.existsSync(target) || fs.statSync(target).size <= 1000) {
     throw new Error(`Browser did not create a valid PDF for ${input}`);
   }
+  const pdf = await PDFDocument.load(fs.readFileSync(target), { updateMetadata: false });
+  pdf.setTitle(title);
+  pdf.setAuthor(author);
+  pdf.setSubject("Industry research report");
+  pdf.setCreator("Industry Research Portfolio");
+  pdf.setProducer("pdf-lib");
+  pdf.setCreationDate(new Date("2026-12-01T00:00:00Z"));
+  pdf.setModificationDate(new Date("2026-12-01T00:00:00Z"));
+  fs.writeFileSync(target, await pdf.save({ useObjectStreams: false }));
   fs.copyFileSync(target, path.join(rootOutputDir, output));
   fs.rmSync(tempHtml, { force: true });
   try {

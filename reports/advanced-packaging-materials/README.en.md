@@ -6,7 +6,7 @@
 **Author:** Guanqi Shao  
 **Data cutoff:** 1 December 2026  
 **Financial comparison:** Company FY2025  
-**Downloads:** [Chinese PDF](../../output/advanced-packaging-materials-report-zh.pdf) · [English PDF](../../output/advanced-packaging-materials-report-en.pdf) · [Company comparison Excel](../../output/company_comparison.xlsx)  
+**Downloads:** [Chinese PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Company comparison Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx)  
 **Supporting files:** [Company comparison](company_comparison.csv) · [Source log](source_log.csv) · [Investment memo](investment_memo.md) · [Quality checklist](quality_checklist.md)
 
 > This report uses public information and is intended for personal research and portfolio demonstration. It is not investment advice, a valuation opinion, or a securities recommendation.

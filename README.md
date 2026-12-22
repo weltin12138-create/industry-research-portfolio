@@ -19,7 +19,7 @@
 
 | 报告 | 类型 | 方向 | 阅读 | 下载 |
 |---|---|---|---|---|
-| [先进封装材料](reports/advanced-packaging-materials/README.md) | 行业全景 | 半导体材料 | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [中文 PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) |
+| [先进封装材料](reports/advanced-packaging-materials/README.md) | 行业全景 | 半导体材料 | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
 
 ## 报告内容
 

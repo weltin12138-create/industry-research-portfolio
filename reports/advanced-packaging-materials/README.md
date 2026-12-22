@@ -6,7 +6,7 @@
 **作者：** 邵观奇  
 **数据截止日：** 2026 年 12 月 1 日  
 **财务比较期间：** 各公司 FY2025  
-**下载：** [中文 PDF](../../output/advanced-packaging-materials-report-zh.pdf) · [English PDF](../../output/advanced-packaging-materials-report-en.pdf) · [公司对比 Excel](../../output/company_comparison.xlsx)  
+**下载：** [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [公司对比 Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx)  
 **配套文件：** [公司对比表](company_comparison.csv) · [来源日志](source_log.csv) · [投资备忘录](investment_memo.md) · [质量检查表](quality_checklist.md)
 
 > 本报告基于公开资料完成，仅用于个人研究与作品展示，不构成投资建议、估值结论或证券推荐。

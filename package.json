@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "marked": "^15.0.12",
+    "pdf-lib": "^1.17.1",
     "csv-parse": "^7.0.3",
     "write-excel-file": "^4.1.21"
   }
