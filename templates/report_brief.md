@@ -11,6 +11,10 @@
 - [ ] Policy and industrial cluster study
 - [ ] Other:
 
+## Intended audience
+
+Describe the public reader and the decision or learning objective the report serves.
+
 ## Research question
 
 ## Scope

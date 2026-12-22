@@ -1,30 +1,35 @@
-# Semiconductor Research Portfolio
+# Industry Research Portfolio
 
 [中文](README.md) | **English**
 
-This is a public semiconductor research portfolio built around industry maps, technology validation, company disclosures, and traceable evidence. It covers materials, equipment, components, EDA, manufacturing, packaging and testing, policy, and transactions, while documenting how each conclusion follows from the available evidence.
+This is a personal industry-research repository for public studies across sectors, companies, policies, and transactions. Each report addresses a defined industry question through industry chains, technical processes, competitive positions, financial performance, and primary-source evidence. The repository is designed to expand beyond any single sector or report.
+
+## Research directions
+
+The portfolio will continue to cover:
+
+- materials, consumables, and critical components;
+- equipment, manufacturing processes, and advanced packaging;
+- chip design, IP, EDA, and system integration;
+- policy, industrial clusters, industry funds, and capital allocation;
+- company deep dives, mergers and acquisitions, and transaction case studies; and
+- other industry topics with a clear value chain and an auditable public evidence base.
 
 ## Completed research
 
-| Report | Type | Sector | Status | Main outputs |
+| Report | Type | Sector | Reading | Downloads |
 |---|---|---|---|---|
-| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | Industry landscape | Semiconductor materials | Complete | Bilingual report, industry-chain map, 18-company pool, financial comparison, source log, Excel and PDF |
+| [Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | Industry landscape | Semiconductor materials | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Chinese PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) |
+
+## What each report provides
+
+Each report is available in Chinese and English with the same structure and evidence definitions. Reports typically include the research boundary, an industry-chain map, the distribution of value across materials or products, company or transaction comparisons, financial and operating analysis, catalysts, risks, monitoring items, and a source log. Data files, exhibits, and offline versions are published with the text so readers can verify the analysis.
 
 ## Research standard
 
-The portfolio prioritizes annual reports, prospectuses, regulatory filings, company technical pages, and industry-association materials. Every material number is tied to a period, currency, definition, and source. Third-party forecasts are used only for market context and are kept separate from company disclosures and analyst interpretation. Financial ratios in the charts are calculated from the underlying disclosures, and the raw inputs are stored in each report's `data/` directory.
-
-## How to read the portfolio
-
-Each report has Chinese and English pages with language-switch links at the top. The Chinese page is the default entry point, while the English page preserves the same structure, exhibits, and evidentiary definitions. Each report includes:
-
-- a complete research paper with an explicit scope;
-- an industry-chain map and company-comparison exhibits;
-- auditable data files and a source log;
-- an investment framework with catalysts, risks, and monitoring items;
-- PDF and Excel files for offline use.
+The portfolio prioritizes annual reports, prospectuses, regulatory filings, company technical pages, government documents, industry associations, and original research. Material numbers are tied to period, currency, definition, and source. Third-party forecasts provide market context and are kept separate from company disclosures and the author's interpretation. Customer names, orders, market shares, or localization rates without primary evidence are not presented as facts.
 
 ## Disclaimer
 
-This portfolio is based on public information and is intended for personal learning, research-method demonstration, and public portfolio use. It is not investment advice, a valuation opinion, or a securities recommendation. The views expressed here do not represent any employer, university, fund, or portfolio company.
+This portfolio is based on public information and is intended for personal learning, research-method demonstration, and public discussion. It is not investment advice, a valuation opinion, or a securities recommendation. The views expressed here do not represent any employer, university, fund, or portfolio company.
 
