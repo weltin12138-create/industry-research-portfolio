@@ -1,0 +1,4 @@
+﻿metric,period,value_10000_units,classification,source_url,locator,evidence_id,source_id,original_units
+全球新增工业机器人,2025,60.3,依据IFR原始数/公布约数按万台一位小数表示,https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf#page=4,PDF第4–5页／印刷第15–16页,M-001,M01,603307
+中国境内新增工业机器人,2025,35.4,依据IFR原始数/公布约数按万台一位小数表示,https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf#page=4,PDF第4–5页／印刷第15–16页,M-003,M01,354226
+中国供应商在中国境内安装,2025,19.5,依据IFR原始数/公布约数按万台一位小数表示,https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally,"Asia, 第2段",M-021,M02,195000

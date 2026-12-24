@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img">
+ <defs>
+  <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#242E33"/><stop offset="1" stop-color="#46545A"/></linearGradient>
+  <linearGradient id="machine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0E8D1"/><stop offset=".58" stop-color="#B6BEB8"/><stop offset="1" stop-color="#728087"/></linearGradient>
+  <linearGradient id="table" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78878B"/><stop offset="1" stop-color="#47555C"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E7CB90"/><stop offset="1" stop-color="#8E7445"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#E1CA96" stop-opacity=".21"/><stop offset="1" stop-color="#E1CA96" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect x="14" y="14" width="872" height="372"/></clipPath>
+ </defs>
+ <rect width="900" height="400" fill="url(#wall)"/>
+ <g clip-path="url(#frame)">
+  <!-- Factory cell: architectural surfaces define the floor and separate work areas. -->
+  <path d="M18 239 458 115 880 217 507 394 18 337Z" fill="#354147" stroke="#718087" stroke-width="1.2"/>
+  <path d="M20 270 442 160 878 248M25 303 475 194 850 277M100 356 520 256 780 315" fill="none" stroke="#617178" stroke-width="1" opacity=".65"/>
+  <path d="M128 225 478 368M275 184 610 316M414 146 739 267" fill="none" stroke="#728188" stroke-width="1" opacity=".5"/>
+  <path d="M36 243 455 132 844 222 493 374 58 322Z" fill="none" stroke="#B79B61" stroke-width="2" stroke-dasharray="12 9" opacity=".55"/>
+  <!-- Subtle high-bay architecture. -->
+  <g fill="none" stroke="#829096" opacity=".23"><path d="M0 89 439 22 900 99M0 108 439 43 900 119" stroke-width="2"/><path d="M110 74V218M248 55V179M655 62V183M788 80V214" stroke-width="1.6"/></g>
+  <ellipse cx="455" cy="193" rx="250" ry="162" fill="url(#light)"/>
+  <!-- Input staging shelf with stackable bins, isometric front. -->
+  <g stroke="#151F23" stroke-linejoin="round">
+   <path d="M85 181 186 151 252 169 152 198Z" fill="#879293"/>
+   <path d="M85 181 152 198V300L85 280Z" fill="#424F55"/>
+   <path d="M152 198 252 169V267L152 300Z" fill="#56666D"/>
+   <path d="M91 207 151 225 246 196 246 212 151 242 91 224Z" fill="#A79167" stroke="#29383D"/>
+   <path d="M91 245 151 262 246 235 246 251 151 278 91 261Z" fill="#A79167" stroke="#29383D"/>
+   <path d="M85 181V280M152 198V300M252 169V267" stroke="#A4AFAC" stroke-width="5"/>
+   <g fill="#8E9C9F" stroke="#263238">
+    <path d="M107 194l30 9v17l-30-9Zm0 0 18-5 30 9-18 5Z" /><path d="M166 190l30-9v18l-30 9Zm0 0 15-5 28 7-13 4Z"/>
+    <path d="M110 233l27 8v17l-27-8Zm0 0 16-5 27 8-16 5Z"/><path d="M190 225l30-9v17l-30 9Zm0 0 15-4 28 7-13 4Z"/>
+   </g>
+  </g>
+  <!-- Main assembly station on right: fixture and safety-panel support. -->
+  <g stroke="#243239" stroke-linejoin="round">
+   <ellipse cx="658" cy="334" rx="189" ry="31" fill="#202A2F" opacity=".48" stroke="none"/>
+   <path d="M525 250 695 199 831 240 660 297Z" fill="url(#table)" stroke="#9CABA8" stroke-width="1.4"/>
+   <path d="M525 250 660 297V310L525 263Z" fill="#647278"/>
+   <path d="M660 297 831 240V253L660 310Z" fill="#3D4C52"/>
+   <path d="M537 264v56l14 5v-56M647 308v49l14 3v-53M806 262v45l15-5v-47" fill="#83908E" stroke="#26333A" stroke-width="1"/>
+   <path d="M547 319 663 356 814 306" fill="none" stroke="#929D98" stroke-width="5"/>
+   <path d="M559 244 659 212 740 237 641 269Z" fill="#283139" stroke="#B69A63" stroke-width="2"/>
+   <path d="M580 244 658 220 715 237 639 260Z" fill="#617177" stroke="#94A19D" stroke-width="1.5"/>
+   <path d="M608 237 652 223 679 232 635 247Z" fill="url(#gold)"/>
+   <path d="M635 247 679 232v17l-44 14Zm-27-10 27 10v16l-27-9Z" fill="#938256"/>
+   <path d="M700 208 781 183 793 187 712 213Z" fill="#B6BDB6"/>
+   <path d="M781 183v-75l12 4v75M700 208v-75l12 4v75" fill="#858F8D"/>
+   <path d="M712 137 793 112 793 157 712 183Z" fill="#2D3F45" stroke="#9A9D85" stroke-width="1.3"/>
+   <path d="M721 148 783 128M721 160 783 140M721 172 759 160" fill="none" stroke="#8E9B87" stroke-width="1.1" opacity=".7"/>
+   <circle cx="786" cy="150" r="2.5" fill="#CFB67E"/>
+   <path d="M766 208v-91" stroke="#26333B" stroke-width="7"/>
+  </g>
+  <!-- Industrial humanoid in a neutral manipulator pose. Mechanical shell, exposed joints,
+       stable posture and task-facing wrists; an editorial concept, not a product render. -->
+  <g stroke="#29353A" stroke-width="1.6" stroke-linejoin="round">
+   <ellipse cx="410" cy="340" rx="112" ry="24" fill="#202A2F" opacity=".65" stroke="none"/>
+   <!-- far leg -->
+   <path d="M421 213q24-4 31 14l-7 56-21 38-18-7 13-47-13-34Z" fill="#78888C"/>
+   <path d="M415 305l25 7 28 16q6 7-5 13l-53-4-10-10Z" fill="#7A898B"/>
+   <path d="M417 315l20 6 22 11-43-1Z" fill="#D4D8C8"/>
+   <!-- near leg -->
+   <path d="M385 211q-24 0-29 16l10 52-6 37 19 4 15-48-1-40Z" fill="url(#machine)"/>
+   <path d="M355 312l21 2 20 19-2 7-52 1-8-8Z" fill="#858F8C"/>
+   <path d="M350 321l22-1 12 11-43 3Z" fill="#DFDFCB"/>
+   <g fill="#36464D" stroke="#A0AFAC"><circle cx="378" cy="275" r="11"/><circle cx="430" cy="273" r="9"/></g>
+   <circle cx="378" cy="275" r="4" fill="#C5A873" stroke="none"/>
+   <!-- Hip/torso shells and spine -->
+   <path d="M366 191q33-14 69 0l12 23-14 17-54 0-17-15Z" fill="#64757C"/>
+   <path d="M367 125q25-15 63-2l25 24-10 47q-23 19-64 10l-20-16-9-44Z" fill="url(#machine)"/>
+   <path d="M387 124 418 123 431 133 425 171 391 176 373 151Z" fill="#8E9E9F" stroke="#E6E5D6"/>
+   <path d="M383 183 427 179 428 191 391 196Z" fill="#55666C"/>
+   <path d="M380 202l42 1-3 9-33 1Z" fill="#AEAA91"/>
+   <!-- neck and head -->
+   <path d="M391 106l28-2 3 22-27 5Z" fill="#687A80"/>
+   <path d="M370 83q1-19 21-24l28 0q20 3 26 20l2 17q-9 21-37 23l-24-6q-17-9-16-30Z" fill="url(#machine)"/>
+   <path d="M378 77q19-10 51-3l8 7-4 16q-18 10-47 2l-9-8Z" fill="#34454B" stroke="#A5B1AE" stroke-width="1.1"/>
+   <path d="M385 85l20-3m8-1 13 2" stroke="#CEBC88" stroke-width="1.6" fill="none"/>
+   <path d="M442 83l7 0v9l-5 4" fill="#8F9B97"/>
+   <!-- arms handling parts at station -->
+   <circle cx="365" cy="142" r="14" fill="#B9BFB6"/>
+   <path d="M355 147q-10 8-13 23l5 35 17 6 10-13-8-33 5-9Z" fill="url(#machine)"/>
+   <circle cx="355" cy="205" r="10" fill="#43555D" stroke="#A5B1AB"/>
+   <path d="M351 210q2 8 13 10l28-5 18-9-5-12-29 8-13-2Z" fill="#A4AEA8"/>
+   <path d="M404 193l17-3 8 6-8 8-14 2-5-8Z" fill="#485A60"/>
+   <circle cx="447" cy="142" r="14" fill="#A7B5B3"/>
+   <path d="M446 151l19 38 15-2 4-12-15-35-15-6Z" fill="url(#machine)"/>
+   <circle cx="477" cy="187" r="10" fill="#34454C" stroke="#B3C0B9"/>
+   <path d="M482 180l46 12 11 13-8 10-47-11-8-14Z" fill="url(#machine)"/>
+   <path d="M531 202l15-2 15 5-1 12-18 3-11-6Z" fill="#475B61"/>
+   <path d="M558 205l14 1 7 8-7 5-12-3" stroke="#C9D0C0" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <circle cx="447" cy="142" r="5" fill="#BD9B62" stroke="none"/>
+  </g>
+  <!-- Floating production workpiece rack and tooling behind scene. -->
+  <g fill="none" stroke="#C0A36B" opacity=".73" stroke-width="1.2">
+   <path d="M260 103h57l18 18h24M286 293h40M565 75h73l23 13h21"/>
+   <circle cx="260" cy="103" r="3" fill="#C0A36B"/><circle cx="682" cy="88" r="3" fill="#C0A36B"/>
+  </g>
+ </g>
+ <rect x="14" y="14" width="872" height="372" fill="none" stroke="#8D9A99" opacity=".22"/>
+</svg>

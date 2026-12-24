@@ -233,3 +233,8 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output'/'研究底表与情景复算.xlsx'
             shutil.copy2(src,ROOT/'output'/'semiconductor_substitution_evidence.xlsx')
+        elif report.name=='industrial-humanoid-robots' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output'/'工业人形机器人_研究底表与情景复算.xlsx'
+            shutil.copy2(src,ROOT/'output'/'industrial_humanoid_robots_evidence.xlsx')

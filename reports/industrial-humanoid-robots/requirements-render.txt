@@ -1,0 +1,6 @@
+weasyprint==68.1
+lxml
+xlsxwriter
+openpyxl
+PyMuPDF
+Pillow

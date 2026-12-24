@@ -1,0 +1,5 @@
+﻿metric,shifts,scope,result,unit,boundary
+utilization_required,2,人形机器人,0.6235827664399092970521541950,比例,同需求16万；周期=55秒；成功率98%；排班4000h；现场安全合格为前提
+greenfield_incremental_investment,2,人形机器人相对人工,31,万元,36-5；两套全新互斥方案
+greenfield_annual_opex_saving,2,人形机器人相对人工,10.960,万元/年,18.848-7.888
+greenfield_simple_payback,2,人形机器人相对人工,2.828467153284671532846715328,年,不含融资、税、残值，假定同等产出、需求稳定、5年使用期；不考虑既有沉没资产

@@ -326,8 +326,8 @@ def render(report,lang):
     print(out)
 if __name__=='__main__':
     import argparse
-    ap=argparse.ArgumentParser(description='Render independent semiconductor research reports')
-    ap.add_argument('--report',choices=('advanced-packaging-materials','china-ai-chips','semiconductor-substitution'))
+    ap=argparse.ArgumentParser(description='Render independent industry research reports')
+    ap.add_argument('--report',choices=('advanced-packaging-materials','china-ai-chips','semiconductor-substitution','industrial-humanoid-robots'))
     ap.add_argument('--lang',choices=('zh','en'))
     args=ap.parse_args()
     for report in sorted((ROOT/'reports').iterdir()):
@@ -338,4 +338,10 @@ if __name__=='__main__':
                 subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
                 f=report/'output'/f'semiconductor-substitution-report-{lang}.pdf'
                 shutil.copy2(f,ROOT/'output'/f.name)
+            elif report.name=='industrial-humanoid-robots':
+                import sys,json
+                subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
+                cfg=json.loads((report/'report.json').read_text(encoding='utf-8'))
+                f=report/'output'/cfg['output_'+lang]
+                shutil.copy2(f,ROOT/'output'/f'industrial-humanoid-robots-report-{lang}.pdf')
             else:render(report,lang)
