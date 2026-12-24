@@ -48,3 +48,6 @@ To regenerate the eight views after reviewing changes to the underlying **publis
 
 - 智能手机高端化：[证据底表](../reports/smartphone-premiumization/data/evidence.csv)、[渠道情景](../reports/smartphone-premiumization/data/scenarios.csv)、[编号来源](../reports/smartphone-premiumization/source_log.csv)、[可复算 Excel](../output/smartphone_premiumization_evidence.xlsx)。
 - AI PC：[证据底表](../reports/ai-pc-commercialization/data/evidence.csv)、[PC 出货统计](../reports/ai-pc-commercialization/data/pc_shipments.csv)、[推理成本情景](../reports/ai-pc-commercialization/data/inference_tco.csv)、[编号来源](../reports/ai-pc-commercialization/source_log.csv)、[可复算 Excel](../output/ai_pc_commercialization_evidence.xlsx)。
+
+- AI 智能眼镜：[证据底表](../reports/ai-smart-glasses/data/evidence.csv)、[经营情景](../reports/ai-smart-glasses/data/model_scenarios.csv)、[逐月模型](../reports/ai-smart-glasses/data/model_monthly.csv)、[编号来源](../reports/ai-smart-glasses/source_log.csv)、[可复算 Excel](../output/ai_smart_glasses_evidence.xlsx)。
+- 折叠屏手机：[证据底表](../reports/foldable-smartphones/data/evidence.csv)、[市场资料](../reports/foldable-smartphones/data/foldable_market.csv)、[良率情景](../reports/foldable-smartphones/data/yield_scenarios.csv)、[库存情景](../reports/foldable-smartphones/data/inventory_scenarios.csv)、[编号来源](../reports/foldable-smartphones/source_log.csv)、[可复算 Excel](../output/foldable_smartphones_evidence.xlsx)。

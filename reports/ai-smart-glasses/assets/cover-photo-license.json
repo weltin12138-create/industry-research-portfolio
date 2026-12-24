@@ -1,0 +1,46 @@
+{
+  "title": "Ray-Ban Meta Gen 1 smart glasses with charging case",
+  "creator": "CCadio",
+  "creator_url": "https://commons.wikimedia.org/wiki/User:CCadio",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+  "source_version_url": "https://commons.wikimedia.org/w/index.php?title=File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg&oldid=1285340326",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "verified_on": "2026-12-24",
+  "work_date_or_upload_date": "2026-05-24",
+  "source_evidence": "Wikimedia Commons individual file page identifies the photographer, own work, CC BY 4.0, and matching original image dimensions. Original bytes downloaded from the file link; actual contents visually checked.",
+  "source_sha1": "105e3f517c793454aeb59f25ba5a8718b22a8f45",
+  "published_sha1_match": null,
+  "original_filename": "cover-photo-original.jpg",
+  "cover_ratio": [
+    9,
+    5
+  ],
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "Ray-Ban Meta第一代智能眼镜及充电盒实拍，示意产品形态及充电方式。",
+  "context_en": "Photograph of first-generation Ray-Ban Meta smart glasses and charging case, illustrating the physical product and charging arrangement.",
+  "rights_scope": "The original and cropped photograph retain CC BY 4.0 independently of report/repository licensing; no endorsement implied.",
+  "original_dimensions": [
+    1502,
+    1127
+  ],
+  "oriented_dimensions": [
+    1502,
+    1127
+  ],
+  "crop_box": [
+    4,
+    125,
+    1498,
+    955
+  ],
+  "cropped_dimensions": [
+    1494,
+    830
+  ],
+  "original_sha256": "eca8672d2532c2dc312c2857860d7775eb3e8af2177a87fb03529531b33ce8c0",
+  "cropped_sha256": "73a78162f5f184db39397d0ed23b96b2cce9f19ded20156353dfeb5e12b1ed80",
+  "changes": "Proportional cropping and resizing; original colors retained. Original EXIF image orientation respected."
+}

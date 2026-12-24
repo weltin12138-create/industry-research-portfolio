@@ -1,0 +1,20 @@
+{
+  "short_title": "折叠屏智能手机研究",
+  "short_title_en": "Foldable smartphones",
+  "masthead": "行业研究报告/消费电子",
+  "masthead_en": "Industry Research Report / Consumer Electronics",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "cover_font_en": 21.5,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "foldable-smartphones-report-zh.pdf",
+  "output_en": "foldable-smartphones-report-en.pdf",
+  "cover_break_after": "折叠屏手机的技术升级",
+  "cover_break_after_en": [
+    "Technology Upgrades and",
+    "Scalable Profitability in"
+  ]
+}

@@ -94,6 +94,26 @@
 
 [中文 PDF](output/ai-pc-commercialization-report-zh.pdf) · [English PDF](output/ai-pc-commercialization-report-en.pdf) · [可编辑正文](reports/ai-pc-commercialization/README.md) · [English text](reports/ai-pc-commercialization/README.en.md) · [Excel 研究模型](output/ai_pc_commercialization_evidence.xlsx) · [编号来源](reports/ai-pc-commercialization/source_log.csv)
 
+### 09　消费级 AI 智能眼镜
+
+**消费级 AI 眼镜如何从购买需求转化为持续使用和经营贡献？**
+
+报告对照智能眼镜的产品定义、公开出货、光学验配以及实际使用价值，区分渠道进货与消费者激活和持续使用。图表为作者设定的经营情景，围绕退货、保留订单、逐月活跃、配镜及服务成本复算贡献。
+
+![作者情景：初始订单群体的经营贡献](reports/ai-smart-glasses/assets/cohort-profit.zh.svg)
+
+[中文 PDF](output/ai-smart-glasses-report-zh.pdf) · [English PDF](output/ai-smart-glasses-report-en.pdf) · [可编辑正文](reports/ai-smart-glasses/README.md) · [English text](reports/ai-smart-glasses/README.en.md) · [Excel 研究模型](output/ai_smart_glasses_evidence.xlsx) · [编号来源](reports/ai-smart-glasses/source_log.csv)
+
+### 10　折叠屏手机技术与盈利
+
+**折叠屏技术升级如何通过良率、维修与库存影响规模化盈利？**
+
+报告从折叠屏出货、柔性面板、铰链、制造良率、保修与库存出发分析经营经济性。Omdia 估计 2025 年全球折叠屏手机出货为 1,820 万部；图表将历史估计与 2026、2028、2030 年预测分开标注。
+
+![Omdia全球折叠屏手机出货历史估计与预测](reports/foldable-smartphones/assets/foldable-market.zh.svg)
+
+[中文 PDF](output/foldable-smartphones-report-zh.pdf) · [English PDF](output/foldable-smartphones-report-en.pdf) · [可编辑正文](reports/foldable-smartphones/README.md) · [English text](reports/foldable-smartphones/README.en.md) · [Excel 研究模型](output/foldable_smartphones_evidence.xlsx) · [编号来源](reports/foldable-smartphones/source_log.csv)
+
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
@@ -106,11 +126,11 @@
 
 ## 研究资料与复现
 
-每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代、具身智能及本批消费电子报告资料截至 2026 年 12 月 24 日。
+每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代、具身智能及消费电子报告资料截至 2026 年 12 月 24 日。
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
@@ -126,3 +146,5 @@
 - [embodied-ai-model-data-software · 图片来源](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md)：Nenad Stojković (Shixart1985)；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
 - [smartphone-premiumization · 图片来源](reports/smartphone-premiumization/PHOTO-CREDIT.md)：Padgriffin；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [ai-pc-commercialization · 图片来源](reports/ai-pc-commercialization/PHOTO-CREDIT.md)：DigitalIceAge；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [ai-smart-glasses · 图片来源](reports/ai-smart-glasses/PHOTO-CREDIT.md)：CCadio；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [foldable-smartphones · 图片来源](reports/foldable-smartphones/PHOTO-CREDIT.md)：X-SHLIED；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

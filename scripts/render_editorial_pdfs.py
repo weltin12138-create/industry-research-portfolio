@@ -331,11 +331,11 @@ def render(report,lang):
 if __name__=='__main__':
     import argparse
     ap=argparse.ArgumentParser(description='Render independent industry research reports')
-    ap.add_argument('--report',choices=('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software', 'smartphone-premiumization', 'ai-pc-commercialization'))
+    ap.add_argument('--report',choices=('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software', 'smartphone-premiumization', 'ai-pc-commercialization','ai-smart-glasses','foldable-smartphones'))
     ap.add_argument('--lang',choices=('zh','en'))
     args=ap.parse_args()
     for report in sorted((ROOT/'reports').iterdir()):
-        if report.name not in ('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software', 'smartphone-premiumization', 'ai-pc-commercialization') or not report.is_dir() or not (report/'README.md').exists() or (args.report and report.name!=args.report):continue
+        if report.name not in ('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software', 'smartphone-premiumization', 'ai-pc-commercialization','ai-smart-glasses','foldable-smartphones') or not report.is_dir() or not (report/'README.md').exists() or (args.report and report.name!=args.report):continue
         for lang in ([args.lang] if args.lang else ['zh','en']):
             if report.name in ('substitution','semiconductor-substitution'):
                 import sys
@@ -343,7 +343,7 @@ if __name__=='__main__':
                 f=report/'output'/f'semiconductor-substitution-report-{lang}.pdf'
                 (ROOT/'output').mkdir(exist_ok=True)
                 shutil.copy2(f,ROOT/'output'/f.name)
-            elif report.name in ('industrial-humanoid-robots','humanoid-components-cost','embodied-ai-model-data-software','smartphone-premiumization','ai-pc-commercialization'):
+            elif report.name in ('industrial-humanoid-robots','humanoid-components-cost','embodied-ai-model-data-software','smartphone-premiumization','ai-pc-commercialization','ai-smart-glasses','foldable-smartphones'):
                 import sys,json
                 subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
                 cfg=json.loads((report/'report.json').read_text(encoding='utf-8'))

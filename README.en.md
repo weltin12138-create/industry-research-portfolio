@@ -94,6 +94,26 @@ The study distinguishes the replacement cycle from incremental on-device AI valu
 
 [English PDF](output/ai-pc-commercialization-report-en.pdf) · [中文 PDF](output/ai-pc-commercialization-report-zh.pdf) · [Editable English text](reports/ai-pc-commercialization/README.en.md) · [中文正文](reports/ai-pc-commercialization/README.md) · [Excel model](output/ai_pc_commercialization_evidence.xlsx) · [Numbered sources](reports/ai-pc-commercialization/source_log.csv)
 
+### 09　Consumer AI smart glasses
+
+**How can purchase demand for AI smart glasses turn into sustained use and operating contribution?**
+
+The report compares market definitions, shipments, optical fitting and everyday utility, separating channel shipments from consumer activation and continued use. The chart shows illustrative author scenarios for returns, retained orders, monthly activity, fitting and service costs.
+
+![Illustrative scenarios: contribution from an initial order cohort](reports/ai-smart-glasses/assets/cohort-profit.en.svg)
+
+[English PDF](output/ai-smart-glasses-report-en.pdf) · [中文 PDF](output/ai-smart-glasses-report-zh.pdf) · [Editable English text](reports/ai-smart-glasses/README.en.md) · [中文正文](reports/ai-smart-glasses/README.md) · [Excel model](output/ai_smart_glasses_evidence.xlsx) · [Numbered sources](reports/ai-smart-glasses/source_log.csv)
+
+### 10　Foldable smartphone economics
+
+**How do yield, repairs and inventory shape scalable foldable smartphone profitability?**
+
+The study connects foldable shipments, flexible displays, hinges, manufacturing yield, warranty and inventory with operating economics. Omdia estimated 18.2 million global foldable smartphone shipments in 2025; the chart distinguishes this historical estimate from its 2026, 2028 and 2030 forecasts.
+
+![Omdia foldable smartphone shipment estimates and forecasts](reports/foldable-smartphones/assets/foldable-market.en.svg)
+
+[English PDF](output/foldable-smartphones-report-en.pdf) · [中文 PDF](output/foldable-smartphones-report-zh.pdf) · [Editable English text](reports/foldable-smartphones/README.en.md) · [中文正文](reports/foldable-smartphones/README.md) · [Excel model](output/foldable_smartphones_evidence.xlsx) · [Numbered sources](reports/foldable-smartphones/source_log.csv)
+
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
@@ -106,11 +126,11 @@ The datasets are dated, source-linked research snapshots, not live market feeds.
 
 ## Evidence and reproducibility
 
-Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, embodied AI models/data/software, smartphone premiumization, and AI PC commercialization.
+Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, embodied AI models/data/software, and the consumer electronics studies.
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
@@ -126,3 +146,5 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [embodied-ai-model-data-software — image credit](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md): Nenad Stojković (Shixart1985); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - [smartphone-premiumization — image credit](reports/smartphone-premiumization/PHOTO-CREDIT.md): Padgriffin; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [ai-pc-commercialization — image credit](reports/ai-pc-commercialization/PHOTO-CREDIT.md): DigitalIceAge; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [ai-smart-glasses — image credit](reports/ai-smart-glasses/PHOTO-CREDIT.md): CCadio; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [foldable-smartphones — image credit](reports/foldable-smartphones/PHOTO-CREDIT.md): X-SHLIED; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

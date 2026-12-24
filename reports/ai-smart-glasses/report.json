@@ -1,0 +1,16 @@
+{
+  "short_title": "AI智能眼镜研究",
+  "short_title_en": "AI smart glasses",
+  "masthead": "行业研究报告/消费电子",
+  "masthead_en": "Industry Research Report / Consumer Electronics",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "cover_font_en": 21.5,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "ai-smart-glasses-report-zh.pdf",
+  "output_en": "ai-smart-glasses-report-en.pdf",
+  "cover_break_after": "消费级 AI 智能眼镜"
+}

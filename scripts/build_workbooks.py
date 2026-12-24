@@ -262,3 +262,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output/ai_pc_commercialization_evidence.xlsx'
             shutil.copy2(src,ROOT/'output'/'ai_pc_commercialization_evidence.xlsx')
+
+        elif report.name=='ai-smart-glasses' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/ai_smart_glasses_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'ai_smart_glasses_evidence.xlsx')
+
+        elif report.name=='foldable-smartphones' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/foldable_smartphones_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'foldable_smartphones_evidence.xlsx')

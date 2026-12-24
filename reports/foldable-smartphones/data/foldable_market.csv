@@ -1,0 +1,5 @@
+﻿period,shipments_million,status,source_id
+2025,18.2,Historical estimate,S01
+2026,22,Forecast lower bound: >22,S01
+2028,36,Forecast,S01
+2030,45,Forecast,S01
