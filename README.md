@@ -1,34 +1,63 @@
-# 行业研究报告作品集
+# Guanqi Research · 行业研究作品集
 
 **中文** | [English](README.en.md)
 
-邵观奇的个人行业研究作品集，以公开披露为依据。先进封装材料、AI 加速器报告的数据截止日期为2026年12月1日；半导体国产替代与工业人形机器人报告的数据截止日期为2026年12月24日。
+**独立行业研究 · 产业数据 · 可复算财务模型**
 
-## 行业分类
+邵观奇（Guanqi Shao）的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
-- [半导体行业研究](industries/semiconductors/README.md)
-- [具身智能行业研究](industries/embodied-intelligence/README.md)
+目前公开 **4 篇中英文研究、8 份 PDF、4 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。
 
-## 半导体
+**行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md)
 
-| 行业方向 | 报告 | PDF | 可编辑正文 | 证据与复算模型 |
-|---|---|---|---|---|---|
-| 先进封装材料 | [先进封装材料的商业化质量与扩产价值研究](reports/advanced-packaging-materials/README.md) | [中文 · 19页](output/advanced-packaging-materials-report-zh.pdf) · [English · 21 pp.](output/advanced-packaging-materials-report-en.pdf) | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Excel](output/company_comparison.xlsx) · [Source log](reports/advanced-packaging-materials/source_log.csv) |
-| AI加速器 | [国产 AI 加速器的商业化质量研究](reports/china-ai-chips/README.md) | [中文 · 20页](output/china-ai-chips-report-zh.pdf) · [English · 26 pp.](output/china-ai-chips-report-en.pdf) | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [Excel](output/china_ai_chips_company_comparison.xlsx) · [Source log](reports/china-ai-chips/source_log.csv) |
-| 半导体国产替代 | [半导体国产替代研究：出口管制、算力差距与产业路径](reports/semiconductor-substitution/README.md) | [中文 · 14页](output/semiconductor-substitution-report-zh.pdf) · [English · 21 pp.](output/semiconductor-substitution-report-en.pdf) | [中文](reports/semiconductor-substitution/README.md) · [English](reports/semiconductor-substitution/README.en.md) | [Excel](output/semiconductor_substitution_evidence.xlsx) · [Source log](reports/semiconductor-substitution/source_log.csv) |
+## 精选研究
 
-## 具身智能
+### 01　半导体国产替代
 
-| 行业方向 | 报告 | PDF | 可编辑正文 | 证据与复算模型 |
-|---|---|---|---|---|
-| 工业人形机器人 | [工业人形机器人的商业化研究：从工厂验证到规模交付](reports/industrial-humanoid-robots/README.md) | [中文 · 19页](output/industrial-humanoid-robots-report-zh.pdf) · [English · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) | [中文](reports/industrial-humanoid-robots/README.md) · [English](reports/industrial-humanoid-robots/README.en.md) | [Excel](output/industrial_humanoid_robots_evidence.xlsx) · [Source log](reports/industrial-humanoid-robots/source_log.csv) |
+**设备购价低 25%，为什么每百万达标输出词元的成本仍可能更高？**
 
-## 离线重建
+报告从出口管制、产业链与算力差距出发，以同一推理任务说明软硬件迁移、达标吞吐及交付约束如何影响经济性。**作者情景（不是企业实绩）**：既有方案单位成本 15.00 元，国产候选方案首年 20.30 元，移植完成后 17.21 元。
 
-安装 Python 3.10+、Pandoc、Noto CJK 及 DejaVu 字体。运行 `python -m pip install -r requirements-render.txt`，再执行 `npm run build`（亦可依次执行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。Markdown 为权威可编辑正文，随附 PDF、SVG、CSV/Excel 证据底表及公式。作者情景为可复算假设，并非公司实绩。
+![作者情景：两套推理系统单位成本比较](reports/semiconductor-substitution/assets/tech-model-cost.zh.svg)
 
-工业人形机器人的专题构建与图表、模型复现见[中文复现说明](reports/industrial-humanoid-robots/复现说明.md)，其中记录了该专题采用的依赖版本。
+[中文 PDF · 14 页](output/semiconductor-substitution-report-zh.pdf) · [English PDF · 21 pp.](output/semiconductor-substitution-report-en.pdf) · [可编辑正文](reports/semiconductor-substitution/README.md) · [English text](reports/semiconductor-substitution/README.en.md) · [Excel 复算模型](output/semiconductor_substitution_evidence.xlsx) · [编号来源](reports/semiconductor-substitution/source_log.csv)
 
-研究仅用于学习及交流，不构成投资建议。
+### 02　国产 AI 加速器
 
-引用的第三方财报、公告及其他资料仍适用其原有权利及使用条款；本仓库不另行授予第三方资料的许可。
+**四家新增大客户贡献近七成销售额，如何判断持续采购和经营资金需求？**
+
+寒武纪 2025 年四家新增大客户合计贡献约 69.6% 的年度销售额。报告将客户结构、验收、备货及回款与经营现金流连接，并以地平线、壁仞等样本比较商业化阶段、交付保本及股权回报条件；公司披露与作者测算分别列示。
+
+![寒武纪 2025 年各客户组销售额及占比](reports/china-ai-chips/assets/cohort.zh.svg)
+
+[中文 PDF · 20 页](output/china-ai-chips-report-zh.pdf) · [English PDF · 26 pp.](output/china-ai-chips-report-en.pdf) · [可编辑正文](reports/china-ai-chips/README.md) · [English text](reports/china-ai-chips/README.en.md) · [Excel 复算模型](output/china_ai_chips_company_comparison.xlsx) · [编号来源](reports/china-ai-chips/source_log.csv)
+
+### 03　先进封装材料
+
+**同一家材料供应商的不同产品，为什么毛利率变化方向相反？**
+
+艾森股份 2024–2025 年电镀液及配套试剂毛利率从 44.82% 降至 38.79%，光刻胶及配套试剂则从 22.21% 升至 35.51%。报告结合产品结构、合并范围和成本变化，并以德邦科技、华海诚科为案例研究客户认证、扩产回报、并购及现金转换。
+
+![艾森股份两类主营产品毛利率](reports/advanced-packaging-materials/assets/mix.zh.svg)
+
+[中文 PDF · 19 页](output/advanced-packaging-materials-report-zh.pdf) · [English PDF · 21 pp.](output/advanced-packaging-materials-report-en.pdf) · [可编辑正文](reports/advanced-packaging-materials/README.md) · [English text](reports/advanced-packaging-materials/README.en.md) · [Excel 复算模型](output/company_comparison.xlsx) · [编号来源](reports/advanced-packaging-materials/source_log.csv)
+
+### 04　工业人形机器人
+
+**即使验收量与年度经营贡献不变，回款账期如何改变规模交付所需资金？**
+
+报告从真实工厂部署、同任务经济性、交付验收及供应商资金需求出发。**作者情景（不是企业实绩）**：客户回款从验收后一个月延至三个月，最大月末资金缺口由 1,590 万元增至 2,710 万元，已验收设备的年度经营贡献保持 240 万元。
+
+![作者情景：供应商回款期限与累计现金](reports/industrial-humanoid-robots/assets/supplier-cash-scenarios.zh.svg)
+
+[中文 PDF · 19 页](output/industrial-humanoid-robots-report-zh.pdf) · [English PDF · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) · [可编辑正文](reports/industrial-humanoid-robots/README.md) · [English text](reports/industrial-humanoid-robots/README.en.md) · [Excel 复算模型](output/industrial_humanoid_robots_evidence.xlsx) · [编号来源](reports/industrial-humanoid-robots/source_log.csv)
+
+## 研究资料与复现
+
+每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代和工业人形机器人报告资料截至 2026 年 12 月 24 日。
+
+- 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
+- 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md)。
+
+作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
