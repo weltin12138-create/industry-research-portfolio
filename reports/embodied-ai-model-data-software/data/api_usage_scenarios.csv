@@ -1,0 +1,7 @@
+﻿tariff_period,share_jobs_with_one_extra_retry,monthly_jobs,base_calls_per_job,extra_calls_per_retry_job,monthly_calls,input_tokens_per_call,output_tokens_per_call_incl_thinking,input_tokens_month,output_tokens_month,input_usd_per_million,output_usd_per_million,input_cost_usd_month,output_cost_usd_month,total_usd_month,usd_per_job,classification
+2026_current,0,10000,3,1,30000,2000,400,60000000,12000000,1,5,60,60,120,0.012,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API
+2026_current,0.20,10000,3,1,32000.00,2000,400,64000000.00,12800000.00,1,5,64.00,64.00,128.00,0.0128,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API
+2026_current,0.50,10000,3,1,35000.00,2000,400,70000000.00,14000000.00,1,5,70.00,70.00,140.00,0.014,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API
+2027_announced,0,10000,3,1,30000,2000,400,60000000,12000000,2,10,120,120,240,0.024,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API
+2027_announced,0.20,10000,3,1,32000.00,2000,400,64000000.00,12800000.00,2,10,128.00,128.00,256.00,0.0256,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API
+2027_announced,0.50,10000,3,1,35000.00,2000,400,70000000.00,14000000.00,2,10,140.00,140.00,280.00,0.028,词元用量/重试为作者假设；费率公开；ER2 Preview标准付费；仅高层推理API

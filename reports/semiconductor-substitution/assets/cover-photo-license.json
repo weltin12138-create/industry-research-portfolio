@@ -1,0 +1,60 @@
+{
+  "work_title": "5C2A5960R – Silicon Wafer 20200519",
+  "creator": "Rob Bulmahn",
+  "work_date": "2020-05-19",
+  "work_page": "https://commons.wikimedia.org/wiki/File:5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg",
+  "creator_original_page": "https://www.flickr.com/photos/rbulmahn/49914473856/",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg",
+  "license_code": "CC BY 2.0",
+  "license_full_name": "Creative Commons Attribution 2.0 Generic",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "verified_on": "2026-12-24",
+  "source_evidence": "The linked Wikimedia Commons individual file page identifies the creator, the original file and the above license on the photograph itself.",
+  "rights_scope": "Commercial reuse and modifications allowed with attribution and license link; indicate changes. The photograph retains its CC license independently of repository code.",
+  "local_original": "original.jpg",
+  "original_bytes": 16389636,
+  "original_sha256": "d5f15fb37845c908d2df223eb97ebe8caa5459020269045fb330abed23903207",
+  "original_width": 6720,
+  "original_height": 4480,
+  "rotation_degrees": 0,
+  "crop_box_px_left_top_right_bottom": [
+    3,
+    748,
+    6717,
+    3732
+  ],
+  "suggested_render_size_ratio": "9:4",
+  "subject_zh": "硅晶圆表面的彩色光带；仅示意晶圆，不对应报告中的特定工厂。",
+  "subject_en": "Color gradients across a silicon wafer; not a report case site.",
+  "credit_zh": "Rob Bulmahn，《5C2A5960R – Silicon Wafer 20200519》，CC BY 2.0；已裁切、缩放。",
+  "credit_en": "Rob Bulmahn, “5C2A5960R – Silicon Wafer 20200519”, CC BY 2.0; cropped and resized.",
+  "provenance_note": "Link work title to work_page and license code to license_url in both editions. No visual identification of the report’s case companies is implied.",
+  "title": "5C2A5960R – Silicon Wafer 20200519",
+  "source_url": "https://commons.wikimedia.org/wiki/File:5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg",
+  "license": "CC BY 2.0",
+  "original_filename": "cover-photo-original.jpg",
+  "creator_url": "https://www.flickr.com/photos/rbulmahn/49914473856/",
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "硅晶圆示意照片，非报告案例工厂。",
+  "context_en": "Illustrative wafer photograph; not a case site.",
+  "original_dimensions": [
+    6720,
+    4480
+  ],
+  "oriented_dimensions": [
+    6720,
+    4480
+  ],
+  "crop_box": [
+    3,
+    748,
+    6717,
+    3732
+  ],
+  "cropped_dimensions": [
+    2250,
+    1000
+  ],
+  "cropped_sha256": "b9b8ecb7e5c8e03c7f5b48d4537e6144a1825007743f473843d1e26d0b23512c",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

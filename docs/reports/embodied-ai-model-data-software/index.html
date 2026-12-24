@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="research-source-sha256" content="78d5ca646de3ae024afa4e53bcae781e1640eab02fba233dd68e1eedaf645169"><title>具身智能模型、训练数据与软件平台商业化研究 | Guanqi Research</title><meta name="description" content="从机器人基础模型、训练数据与仿真工具出发，分析模型实验能力、数据采购成本、工业软件收费和多站点交付经济性。"><link rel="canonical" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/embodied-ai-model-data-software/"><link rel="alternate" hreflang="zh-CN" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/embodied-ai-model-data-software/"><link rel="alternate" hreflang="en" href="https://weltin12138-create.github.io/industry-research-portfolio/en/reports/embodied-ai-model-data-software/"><link rel="alternate" hreflang="x-default" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/embodied-ai-model-data-software/"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="article"><meta property="og:site_name" content="Guanqi Research"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="具身智能模型、训练数据与软件平台商业化研究 | Guanqi Research"><meta property="og:description" content="从机器人基础模型、训练数据与仿真工具出发，分析模型实验能力、数据采购成本、工业软件收费和多站点交付经济性。"><meta property="og:url" content="https://weltin12138-create.github.io/industry-research-portfolio/reports/embodied-ai-model-data-software/"><meta property="og:image" content="https://weltin12138-create.github.io/industry-research-portfolio/assets/social/embodied-ai-model-data-software.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="具身智能模型、训练数据与软件平台商业化研究"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="具身智能模型、训练数据与软件平台商业化研究 | Guanqi Research"><meta name="twitter:description" content="从机器人基础模型、训练数据与仿真工具出发，分析模型实验能力、数据采购成本、工业软件收费和多站点交付经济性。"><meta name="twitter:image" content="https://weltin12138-create.github.io/industry-research-portfolio/assets/social/embodied-ai-model-data-software.png"><link rel="stylesheet" href="../../assets/site.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "具身智能模型、训练数据与软件平台商业化研究", "description": "从机器人基础模型、训练数据与仿真工具出发，分析模型实验能力、数据采购成本、工业软件收费和多站点交付经济性。", "inLanguage": "zh-CN", "url": "https://weltin12138-create.github.io/industry-research-portfolio/reports/embodied-ai-model-data-software/", "image": "https://weltin12138-create.github.io/industry-research-portfolio/assets/social/embodied-ai-model-data-software.png", "author": {"@type": "Person", "name": "Guanqi Shao"}, "headline": "具身智能模型、训练数据与软件平台商业化研究"}</script></head><body><a class="skip" href="#main">跳至正文</a>
+<header class="site-header" id="top"><div class="wrap header-inner"><a class="brand" href="../../" aria-label="Guanqi Research 首页"><img class="sig" src="../../assets/mark.svg" width="40" height="40" alt="">Guanqi Research</a><nav class="header-links" aria-label="主导航"><a class="extra-nav" href="../../#library">报告</a><a class="extra-nav" href="../../#resources">数据与模型</a><a href="https://github.com/weltin12138-create/industry-research-portfolio">GitHub</a><a class="lang-link" href="../../en/reports/embodied-ai-model-data-software/" lang="en" hreflang="en">English</a></nav></div></header><main class="wrap" id="main" style="--accent:#427D89"><nav class="bread" aria-label="导航路径"><a href="../../#library">研究目录</a><span aria-hidden="true">/</span><span>具身智能</span></nav><header class="article-intro"><div class="article-hero"><div><div class="eyebrow">具身智能 / 研究报告</div><h1>具身智能模型、训练数据与软件平台商业化研究</h1><div class="article-meta"><strong>邵观奇</strong><span aria-hidden="true">·</span><span>数据截至 <time datetime="2026-12-24">2026年12月24日</time></span></div><p class="keywords">关键词：具身智能、机器人基础模型、视觉语言动作模型、训练数据、仿真验证、工业软件</p></div><figure class="cover-figure"><img src="../../assets/embodied-ai-model-data-software/cover-photo.jpg" width="2250" height="1250" alt="机械臂在实验工作台操作部件，现场配有显示屏。"><figcaption class="photo-credit" id="cover-caption"><a href="https://commons.wikimedia.org/wiki/File:Robot_arm_works_on_a_small_component_in_a_lab_setting.jpg">Robot arm works on a small component in a lab setting</a> · <a href="https://nenadstojkovicart.com/image?id=19431794766a0f68650495b3.36676273">Nenad Stojković (Shixart1985)</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 经等比裁切、缩放；原图色彩保留。 机械臂在实验工作台操作部件，现场配有显示屏。 <a href="#photo-credit">完整图片信息</a></figcaption></figure></div><div class="actions"><a class="button primary" href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/embodied-ai-model-data-software-report-zh.pdf">下载中文 PDF</a><a class="button" href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/embodied_ai_model_data_software_evidence.xlsx">Excel 工作簿</a><a class="button" href="#reader-resources">数据与出处 ↓</a></div></header><div class="doc-layout"><aside class="contents" aria-label="报告目录"><h2>本篇目录</h2><ul class="toc-list"><li><a href="#01-具身智能软件的产业价值">01　具身智能软件的产业价值</a></li><li><a href="#02-模型能力与实验验证">02　模型能力与实验验证</a></li><li><a href="#03-训练数据的构成与采购">03　训练数据的构成与采购</a></li><li><a href="#04-数据采集与仿真验证的经济性">04　数据采集与仿真验证的经济性</a></li><li><a href="#05-开发投入与软件收费">05　开发投入与软件收费</a></li><li><a href="#06-多站点复用的交付经济性">06　多站点复用的交付经济性</a></li><li><a href="#07-数据权利与平台交付">07　数据权利与平台交付</a></li><li><a href="#08-综合结论与展望">08　综合结论与展望</a></li><li><a href="#资料来源">资料来源</a></li><li><a href="#相关监管及交易所披露">相关监管及交易所披露</a></li><li><a href="#图片来源">图片来源</a></li></ul></aside><div><details class="mobile-toc"><summary>展开本篇目录</summary><ul class="toc-list"><li><a href="#01-具身智能软件的产业价值">01　具身智能软件的产业价值</a></li><li><a href="#02-模型能力与实验验证">02　模型能力与实验验证</a></li><li><a href="#03-训练数据的构成与采购">03　训练数据的构成与采购</a></li><li><a href="#04-数据采集与仿真验证的经济性">04　数据采集与仿真验证的经济性</a></li><li><a href="#05-开发投入与软件收费">05　开发投入与软件收费</a></li><li><a href="#06-多站点复用的交付经济性">06　多站点复用的交付经济性</a></li><li><a href="#07-数据权利与平台交付">07　数据权利与平台交付</a></li><li><a href="#08-综合结论与展望">08　综合结论与展望</a></li><li><a href="#资料来源">资料来源</a></li><li><a href="#相关监管及交易所披露">相关监管及交易所披露</a></li><li><a href="#图片来源">图片来源</a></li></ul></details><article class="prose" aria-label="具身智能模型、训练数据与软件平台商业化研究"><h2 id="01-具身智能软件的产业价值">01　具身智能软件的产业价值</h2>
+<p>工业机器人的传统开发通常围绕具体工件、设备和生产环境展开。随着机器视觉、语言模型及机器人控制技术发展，同一模型逐步具备理解指令、识别物体和生成操作动作的能力。2026 年，智元公布了不同训练数据规模下同一世界—动作模型在两种机器人上的实验结果；Google DeepMind 则将具身推理和动作模型分别用于奔驰工厂的零件配套概念验证。在软件商业模式方面，Physical Intelligence 于 10 月开始提供面向机器人开发者的托管微调与推理服务。这些进展使行业的研究对象逐渐从单台机器人的性能，扩展至模型能力能否转化为多工序、多个客户可重复采用的软件与服务。<a href="#user-content-ref-1">[1]</a><a href="#user-content-ref-3">[3]</a><a href="#user-content-ref-15">[15]</a></p>
+<p>通常，视觉—语言—动作模型（VLA）将相机等观察信息和任务指令转化为机器人动作；世界—动作模型（WAM）进一步通过对环境变化的预测辅助动作生成。两类技术可以采用不同的训练方式，也可以与传统控制、视觉及规划模块结合。实际工厂仍需明确工件交付标准、机械系统的动作范围、执行过程中的安全边界，以及异常发生后的处理方式。由此，评价软件企业的商业机会需要区分开发模型、取得有效训练数据、完成现场集成、提供长期运营服务四类业务活动。</p>
+<p class="exhibit"><strong>图表 01 具身智能软件的价值形成环节｜作者产业分析框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">环节</th>
+<th scope="col">主要产品或服务</th>
+<th scope="col">客户需要核验的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>数据与训练基础设施</td>
+<td>采集、标注、数据治理、计算资源及仿真环境</td>
+<td>数据是否覆盖任务、验收记录及有效样本成本</td>
+</tr>
+<tr class="even">
+<td>基础模型与适配</td>
+<td>任务推理、动作生成、微调及模型评估</td>
+<td>是否在指定设备和未见环境完成目标任务</td>
+</tr>
+<tr class="odd">
+<td>工业应用与系统集成</td>
+<td>工位接口、生产系统、流程配置及异常处理</td>
+<td>首次上线工时、改线资源、现场质量和安全</td>
+</tr>
+<tr class="even">
+<td>运行与持续服务</td>
+<td>推理、版本升级、数据反馈、监控和维护</td>
+<td>实际服务频率、人工处置、连续可用及续费</td>
+</tr>
+</tbody>
+</table></div>
+<p>四类业务可以由同一家企业提供，也可能由不同供应商共同交付。基础模型可以减少开发人员重新学习动作表示的工作量，但每家工厂的设备、产品批次及生产要求仍有所不同。因此，模型训练的效率提升只有在设备适配和实地验证所需的时间、费用同时得到改善后，才可能形成客户可以核算的采购收益。本文以公开实验和业务披露为基础，分别讨论模型泛化、数据获取与验证、软件收费及跨站点复用的成本条件。</p>
+<h2 id="02-模型能力与实验验证">02　模型能力与实验验证</h2>
+<h3 id="同一实验中的数据规模与任务成功率">同一实验中的数据规模与任务成功率</h3>
+<p>智元在 GE-Act 2.0 技术报告中研究了不同训练数据规模对机器人操作的影响。研究团队使用相同的预训练组件和训练配方，将后续联合训练的数据规模设置为 300、1,200、5,000、30,000 小时；较小数据池包含于较大数据池内。各档均训练至完成一轮数据或达到该档计算预算允许的训练时长，以先到者为准，并分别在 G1-OP 与 G2-90D 两种机器人上评估模型。每一档均包含 100 个操作任务、20 类操作技能，在每种机器人上对每项任务试验 10 次。测试使用未在训练中出现的物体实例、场景、背景与光照条件，未针对评估任务或本体额外微调。<a href="#user-content-ref-1">[1]</a></p>
+<p class="exhibit"><strong>图表 02 联合训练数据增加后的任务成功率｜GE-Act 2.0 作者实验；单位：小时、%</strong></p>
+<p><a class="chart-link" href="../../assets/embodied-ai-model-data-software/model-scaling.zh.svg" title="打开原图"><img src="../../assets/embodied-ai-model-data-software/model-scaling.zh.svg" loading="lazy" alt="GE-Act 2.0在相同任务组与四档联合训练数据下的成功率" /></a></p>
+<p class="source">资料来源：<a href="#user-content-ref-1">[1]</a>。2026 年 10 月 24 日第 3 版，第 5.2.1 节、图 8–9 与附录 C 表 8。</p>
+<p>G1-OP 在后续联合训练数据由 300 小时增加至 30,000 小时后，平均任务成功率由 17.1% 上升至 44.1%，提高 27.0 个百分点。G2-90D 的成功率由 13.4% 上升至 31.1%，提高 17.7 个百分点；研究团队披露，该本体的轨迹在共同训练数据中占比不足 2%。G2-90D 的提升提示，扩大跨本体共享语料可能为数据较少的本体带来帮助。各档采用相同训练配方下的完整扩展方案，图中反映的是该整体方案的结果。企业可以在此基础上进一步评估不同型号设备共享数据和模型的潜力。<a href="#user-content-ref-1">[1]</a></p>
+<p>即使共同训练规模达到 30,000 小时，两个本体都仍有超过一半的测试尝试未获成功。与某一工件在固定现场通过长期验收相比，作者实验面向广泛的新任务，衡量的是模型从数据中学习并适应不同物体的能力。在商业应用中，还需要选定有持续订单的工序，进一步收集该现场的数据、改善操作和复核长期质量。</p>
+<p>上述 4 档数据是联合训练阶段的规模。该模型的视觉预测组件曾使用 39,000 小时指令与视频数据预训练，动作推断组件曾使用 32,000 小时带动作标签的轨迹预训练，两阶段的数据类别和用途不同，也可能与联合训练语料重叠。完整模型研发成本需要根据不同预训练阶段的实际数据、训练算力及工程投入分别核算。<a href="#user-content-ref-1">[1]</a></p>
+<h3 id="从单个动作到连续任务">从单个动作到连续任务</h3>
+<p>机器人在执行连续任务时，不仅需要完成某一个动作，还可能需要识别操作对象、遵照顺序、根据此前结果重新规划。Physical Intelligence 2026 年 12 月发布 π1，在超过 300 项未见环境的任务指令上比较不同版本。研究团队共执行超过一万次评估试验，累计约 600 小时，统计范围包含多个版本的评估活动。</p>
+<p class="exhibit"><strong>图表 03 连续操作能力的另一种评估口径｜Physical Intelligence 作者实验；单位：秒、分钟</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">模型版本</th>
+<th style="text-align: right;">50% 任务进展对应的专家操作时间</th>
+<th scope="col">评估的经营含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>π0.5</td>
+<td style="text-align: right;">8 秒</td>
+<td>短操作的能力是长任务验证的基础</td>
+</tr>
+<tr class="even">
+<td>π0.7</td>
+<td style="text-align: right;">39 秒</td>
+<td>能够处理较多连续操作步骤</td>
+</tr>
+<tr class="odd">
+<td>π1</td>
+<td style="text-align: right;">接近 7 分钟</td>
+<td>在作者的测试任务中，可处理更复杂的连续操作</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-2">[2]</a>。该团队拟合任务进展与专家使用同一机器人遥操作完成任务所需时间之间的关系，以完成步骤比例达到 50% 的位置估计任务时间范围。</p>
+<p>以专家使用同一机器人遥操作完成任务的时间衡量任务复杂程度，在作者拟合的任务进展曲线上，π1 达到 50% 步骤进展的任务时间接近 7 分钟。它为多步骤模型提供了一种可以随版本变化持续跟踪的实验指标。对工厂而言，若更长的任务能够连续完成，潜在的经济作用在于减少每一操作之间的人工重启和指令配置，但实际效果仍应以工位产出的验收及故障处置时间计量。</p>
+<p class="exhibit"><strong>图表 04 模型、机器人和工厂流程需要分别完成验证｜公开开发及现场案例；单位：任务、%、小时</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">证据</th>
+<th scope="col">公布的能力或进展</th>
+<th scope="col">对工厂部署的意义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gemini Robotics 2.5</td>
+<td>研究方在超过 200 项不同任务上开展评估；在奔驰匈牙利和德国的汽车零件配套概念验证中，Apollo 2 任务成功率为 96%</td>
+<td>需记录真实工序的样本量、周期和人工介入，进一步判断能否稳定服务</td>
+</tr>
+<tr class="even">
+<td>宇树 UnifoLM-WLA-1.0</td>
+<td>2026 年 9 月开放基座权重及微调代码；公司披露约 2,500 小时真机数据训练、同一模型覆盖 64 项任务</td>
+<td>支持开发者研究跨任务和夹具的复用，部署仍需逐项验收</td>
+</tr>
+<tr class="odd">
+<td>NVIDIA GR00T N1.7</td>
+<td>提供可适配不同机器人和任务的开放 VLA，以及数据、仿真和模型训练工具</td>
+<td>企业可选择共用开发框架，需核验目标本体接口和实际操作</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-3">[3]</a><a href="#user-content-ref-4">[4]</a><a href="#user-content-ref-7">[7]</a>。各案例采用各自模型、任务和统计口径。</p>
+<p>奔驰项目将高层具身推理用于跟踪工序进度，把动作模型用于控制手臂等执行机构，完成从料箱中取出汽车金属支架并按指定顺序放入容器的工作。Google DeepMind 对此次概念验证披露了 96% 的成功率；其公开材料未进一步给出试验次数、按厂区拆分的变化、单班合格产出和维护时间。客户若采用相同的模型分层方案，应分别检查工序指令理解、动作执行成功率以及实际控制系统的稳定性。企业也可以在更换某一模型组件时，保留其他已通过验收的部分，从而减少重复测试。</p>
+<p>相比仅对某一构型训练控制模型，宇树所披露的 UnifoLM-WLA-1.0 支持不同夹具和多种操作任务。其开源记录提供开发工具与权重可供进一步验证的证据。开发者的实际工作还包括动作空间映射、传感器与设备接口、任务特殊数据和现场验收。模型覆盖任务数量的增加，只有在这些工作能够逐步复用时，才会降低新增工程项目的成本。</p>
+<h2 id="03-训练数据的构成与采购">03　训练数据的构成与采购</h2>
+<p>机器人训练数据不仅包含普通图像与文本，也可能包括连续视频、机器人关节状态、动作指令和每次任务最终执行结果。前两类数据能够帮助模型理解对象和环境，具有动作记录的实机数据可以进一步用于学习机器人在执行操作时与环境之间的关系。仿真则可以在不占用全部实物工位的情况下生成更多场景和动作记录。企业应根据训练用途决定需要获取的实际数据，并对不同类型的数据采用各自的质量标准。</p>
+<p class="exhibit"><strong>图表 05 公开数据资源的统计单位与实际用途｜项目及厂商披露；单位：条、小时、类、项、台</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">数据或模型</th>
+<th scope="col">公布的数据构成</th>
+<th scope="col">统计单位和适用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Open X-Embodiment</td>
+<td>21 家机构汇集 22 种机器人本体的 100 万条以上真实机器人轨迹，展示 527 类技能</td>
+<td>轨迹为记录序列，技能是数据分类；工厂运行时数须独立记录</td>
+</tr>
+<tr class="even">
+<td>AgiBot World Beta</td>
+<td>100 台机器人采集超过 100 万条轨迹、累计 2,976.4 小时，覆盖 200 多项任务、87 类原子技能</td>
+<td>本版本发布的数据时长；模型训练采用另行披露的阶段数据</td>
+</tr>
+<tr class="odd">
+<td>NVIDIA GR00T N1.7</td>
+<td>约 32,000 小时真实示范及人类第一视角数据，另有约 8,000 小时仿真执行及示范数据</td>
+<td>分别计量真实与仿真数据；真实示范包含人类视频</td>
+</tr>
+<tr class="even">
+<td>GE-Act 2.0</td>
+<td>视觉预测、动作推断和共同训练阶段分别使用 39,000、32,000、30,000 小时数据</td>
+<td>阶段所用数据的时长，可能有重复利用，不合并成唯一实机采集时长</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-5">[5]</a><a href="#user-content-ref-6">[6]</a><a href="#user-content-ref-7">[7]</a><a href="#user-content-ref-1">[1]</a>。不同数据项目的版本、任务和记录格式存在差异。</p>
+<p>Open X-Embodiment 的组织方式显示，机器人数据可以来自不同科研机构及设备，并以统一格式进行汇总；AgiBot World Beta 则提供包含多种操作任务的具体数据资源。对企业而言，统一记录视频、机器人状态和动作信息，使已有轨迹能够进入相同训练流程。LeRobot 的公开工具采用同步视频、状态及动作等结构，便于开发人员记录和处理不同设备的数据。<a href="#user-content-ref-8">[8]</a> 对数据供应商而言，可交付的产品不仅是原始文件，还涉及数据格式转换、质量筛选、任务标注和来源记录的维护。</p>
+<h3 id="有实际支付记录的数据服务">有实际支付记录的数据服务</h3>
+<p>相比规划中的数据规模，采购公告和完成验收的客户项目更能说明企业实际愿意在哪些环节投入预算。数据供应商与客户的合同可能按项目、合格记录或阶段成果结算；训练基础设施还可能按合同服务期限收费。</p>
+<p class="exhibit"><strong>图表 06 数据工程与训练平台已有具体采购需求｜企业及采购方公告；单位：小时、人民币万元</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">采购或服务案例</th>
+<th scope="col">公布的交付情况或中标金额</th>
+<th scope="col">业务阶段</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nexscient / Flipside AI</td>
+<td>2026 年 1–8 月为一家美国机器人 AI 客户采集并标注超过 28,000 小时第一视角家庭活动视频；公司称全部获得验收及付款</td>
+<td>由小规模付费试点转为已交付、已支付项目</td>
+</tr>
+<tr class="even">
+<td>粤港澳大湾区数字经济研究院：具身智能数据采集技术服务</td>
+<td>2026 年 7 月 31 日公布中标金额 294.624 万元，服务期一年</td>
+<td>供应商中标，后续按合同履约</td>
+</tr>
+<tr class="odd">
+<td>同采购方：福田实验室具身智能模型训练平台租用服务</td>
+<td>2026 年 7 月 23 日公布中标金额约 2,847.28 万元，初始服务期一年</td>
+<td>训练平台的租用采购，续约由采购方视履约情况决定</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-9">[9]</a><a href="#user-content-ref-11">[11]</a><a href="#user-content-ref-12">[12]</a>。两项中标公告涉及不同服务和期限安排；公开材料未给可用于计算统一单位价格的交付数量。</p>
+<p>Flipside AI 的项目所交付的是人在真实家庭环境中的第一视角活动视频及相关标注。这些数据可以为模型学习人与物体如何交互提供材料，与机器人本体按照指令执行并记录实际动作的数据属于不同类型。项目的公开数字能够确认交付规模及公司所披露的付款情况，但没有披露该客户的合同金额。</p>
+<p>Nexscient 2026 年第三季度数据工程及内容服务收入为 1,164,761 美元，前九个月合并收入为 2,274,873 美元；由于 4 月 1 日开始并入 Flipside AI，后一个数字在合并报表中实际覆盖收购后期间。该类服务覆盖多个业务客户，公司的收入确认政策为随服务提供确认收入，账期一般为发票开具后 30–60 天。<a href="#user-content-ref-10">[10]</a> 对企业的跟踪应以已交付并收款的项目、独立客户的后续订单及具体项目成本为主，集团合并收入和上述 28,000 小时单项交付不采用相同的客户、期间及业务范围。</p>
+<p>国内采购项目同样体现数据采集和训练平台可以分别产生订单。模型训练平台租用服务在一年合同期满后，最多可视履约情况续签两次。后续若能观察到供应商完成验收及实际续签，将比仅有中标金额更能反映采购需求的持续性。</p>
+<h2 id="04-数据采集与仿真验证的经济性">04　数据采集与仿真验证的经济性</h2>
+<p>在实际工位上收集机器人示范，需要设备、操作人员、复位、质量审核及数据标注；使用仿真则需要构建与真实工位相适应的环境、设计生成规则并筛选记录。仿真可以扩大训练覆盖的场景，但机器人动力学、接触摩擦、夹具差异和视觉环境的变化仍可能令模型在实际设备上表现不同。因此，在估算数据成本时，需要保留独立的真实测试集和现场验证投入。</p>
+<h3 id="同一训练目标的成本比较">同一训练目标的成本比较</h3>
+<p>以下假设某企业为同一类操作任务准备 6,000 条符合内部训练筛选规则的记录。第一种配方全部采用真实机器人采集；第二种配方将其中一半替换为仿真记录，仅将其作为一种可以进一步测试的训练组合。由于两类记录对模型学习的作用可能不同，是否能够以较少真机采集获得同等模型表现，需要在训练之后通过真实工位测试来判断。所有采集、标注和验证费用均为作者假设。</p>
+<p class="exhibit"><strong>图表 07 真实采集记录从工作时数转化为合格训练轨迹｜作者情景；单位：次数、条、分钟、小时、%</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">指标</th>
+<th style="text-align: right;">全真实采集</th>
+<th style="text-align: right;">混合配方中的真实采集部分</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>目标合格真实训练轨迹</td>
+<td style="text-align: right;">6,000</td>
+<td style="text-align: right;">3,000</td>
+</tr>
+<tr class="even">
+<td>真实尝试通过质量筛选的比例</td>
+<td style="text-align: right;">80%</td>
+<td style="text-align: right;">80%</td>
+</tr>
+<tr class="odd">
+<td>需要尝试的次数</td>
+<td style="text-align: right;">7,500</td>
+<td style="text-align: right;">3,750</td>
+</tr>
+<tr class="even">
+<td>每次操作及复位时间</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>每次记录的实际视频时长</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>排班时间用于有效采集的比例</td>
+<td style="text-align: right;">75%</td>
+<td style="text-align: right;">75%</td>
+</tr>
+<tr class="odd">
+<td>真实采集排班小时</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">250</td>
+</tr>
+<tr class="even">
+<td>原始真实视频时长</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">125</td>
+</tr>
+<tr class="odd">
+<td>经过筛选的真实视频时长</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table></div>
+<p>以全真实配方为例，6,000 条合格轨迹需要进行 7,500 次尝试。每次含复位需 3 分钟，75% 的排班时间用于这些尝试，因此总排班时数为 7,500×3÷60÷75%=500 小时。最终经过筛选、可用于训练的真实视频为 200 小时，其余时间对应复位、任务失败、等待等工作。实际数据成本取决于完整的采集资源，不仅由最终保存的视频时长决定。本例筛选的是满足特定训练示范要求的轨迹；对研究异常处理或动作恢复的模型，企业可另外保留有用的失败记录，而不应简单地将所有失败尝试视为废弃数据。</p>
+<p class="exhibit"><strong>图表 08 仿真降低采集量但仍需实际测试｜作者情景；单位：人民币万元、条</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">费用或数量</th>
+<th style="text-align: right;">全真实配方</th>
+<th style="text-align: right;">混合配方</th>
+<th style="text-align: right;">混合配方再增加真实验证</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>合格真实轨迹／仿真记录</td>
+<td style="text-align: right;">6,000／0</td>
+<td style="text-align: right;">3,000／3,000</td>
+<td style="text-align: right;">3,000／3,000</td>
+</tr>
+<tr class="even">
+<td>真实采集：每排班小时 240 元</td>
+<td style="text-align: right;">12.000</td>
+<td style="text-align: right;">6.000</td>
+<td style="text-align: right;">6.000</td>
+</tr>
+<tr class="odd">
+<td>真实标注与筛选：每次尝试 4 元</td>
+<td style="text-align: right;">3.000</td>
+<td style="text-align: right;">1.500</td>
+<td style="text-align: right;">1.500</td>
+</tr>
+<tr class="even">
+<td>仿真生成及筛选：每条原始记录 3 元</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.125</td>
+<td style="text-align: right;">1.125</td>
+</tr>
+<tr class="odd">
+<td>仿真场景构建及校准</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4.000</td>
+<td style="text-align: right;">4.000</td>
+</tr>
+<tr class="even">
+<td>数据治理与存储</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr class="odd">
+<td>独立真实工位验证</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr class="even">
+<td>额外现场验证</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3.000</td>
+</tr>
+<tr class="odd">
+<td>合计</td>
+<td style="text-align: right;">17.000</td>
+<td style="text-align: right;">14.625</td>
+<td style="text-align: right;">17.625</td>
+</tr>
+</tbody>
+</table></div>
+<p>混合配方中的 3,000 条仿真记录，按照 80% 筛选通过率，需要生成 3,750 条原始记录，费用为 11,250 元。数字场景的初始构建及校准另需 4 万元。两种配方的采集、仿真与独立验证总成本分别为 17 万元和 14.625 万元。在两种配方训练完成并达到同一套真实工位质量与安全要求的条件下，混合配方有 2.375 万元的成本优势；若仍需追加 3 万元现场验证，合计增至 17.625 万元，反而高于全面真实采集。</p>
+<p>两类训练记录按各自生成与筛选过程计量，最终由相同的真实工位测试检验两种配方的效果。客户应把未通过的测试、环境校准以及新增工件差异纳入实际工程成本。企业还可以采用仿真发现失败条件，再针对这些条件补充真实数据；如果后续相同类型工位可以复用场景和校准成果，其初始开发成本还有机会分摊到更多项目。</p>
+<h3 id="工程工具能够减少哪些现场工作">工程工具能够减少哪些现场工作</h3>
+<p>在工业机器人领域，仿真与离线编程已具有实际的开发用途。西门子 2026 年 3 月公布的 Valiant TMS 合作概念验证，以汽车车身框架工位的 7 台机器人和 60 个焊点为例。客户过去通常需要约 90 小时的编程工作；在概念验证中，通过自动运动规划及联锁工具，用约 15 小时生成机器人运动路径并展示其避碰能力、达到要求的周期。</p>
+<p class="exhibit"><strong>图表 09 汽车工位离线编程的时间对照｜Valiant TMS 合作概念验证；单位：小时</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">传统工程估计</th>
+<th style="text-align: right;">工具概念验证</th>
+<th style="text-align: right;">时间差</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7 台机器人、60 个焊点的离线编程及路径展示</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">75</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-13">[13]</a>。西门子数字工业软件 2026 年 3 月 17 日客户合作案例；两组数字为客户提供的通常编程时间估计和实际概念验证中的路径创建时间。</p>
+<p>75 小时约占原工程时间的 83.3%。这一结果说明，共享的软件工具能够显著减少特定工作站的离线编程投入；其前提是项目具有可复用的设备模型、路径及约束信息。该案例属于传统工业机器人运动规划的工程应用，为比较开发和集成工时提供了实际参考。在实际购买具身智能平台时，客户同样可以先记录上一套工位的模型适配、控制程序和接口开发时间，再比较下一套工位的重复工作是否减少；只有完成实际工位验收，工程时间的节省才有机会落实为项目成本或交付周期的改善。</p>
+<h2 id="05-开发投入与软件收费">05　开发投入与软件收费</h2>
+<p>软件能力需要持续的研发投入，包括人员、计算资源、数据和设备。在缺乏单独披露具身模型收入的情况下，企业财务报表可以先帮助分析模型相关投入如何变化，但仍须区分集团费用构成与各具体研发项目。</p>
+<h3 id="研发投入的可观察变化">研发投入的可观察变化</h3>
+<p class="exhibit"><strong>图表 10 宇树科技研发投入及其结构｜公司集团费用及模型项目；单位：人民币万元、%</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">指标</th>
+<th style="text-align: right;">2023 年</th>
+<th style="text-align: right;">2024 年</th>
+<th style="text-align: right;">2025 年</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>集团研发费用</td>
+<td style="text-align: right;">4,995.18</td>
+<td style="text-align: right;">7,001.70</td>
+<td style="text-align: right;">14,496.56</td>
+</tr>
+<tr class="even">
+<td>云算力租赁及云服务费</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">122.78</td>
+<td style="text-align: right;">1,515.43</td>
+</tr>
+<tr class="odd">
+<td>上述云服务相关费用占集团研发费用</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1.75%</td>
+<td style="text-align: right;">10.45%</td>
+</tr>
+<tr class="even">
+<td>多模态通用具身智能大模型项目研发投入</td>
+<td style="text-align: right;">243.73</td>
+<td style="text-align: right;">488.31</td>
+<td style="text-align: right;">2,104.24</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-14">[14]</a>。宇树科技 2026 年 8 月 14 日招股说明书，PDF 第 218–219 页；破折号为公司原表未列金额。</p>
+<p>2025 年宇树科技集团研发费用较上年增加 7,494.86 万元，其中云算力租赁及云服务费增加 1,392.65 万元，其在研发费用中的占比从 1.75% 提高至 10.45%。公司说明，2025 年加强了大模型技术研发，云算力相关费用随之增长。从同一财务披露单列的多模态通用具身智能大模型项目看，其年度研发费用也由 488.31 万元增至 2,104.24 万元，该项目预算为 4,300 万元，招股书列为在研项目。集团云服务费和模型项目费用分别按费用性质与项目分类；估算单个模型的算力用量和支出还需要该项目实际账单及分配记录。</p>
+<p>公司随后公布了面向多机器人操作的 WLA 模型及相应开放代码。以上信息分别反映真实的研发投入和阶段性模型发布，对于企业运营者而言，还需要继续观察模型及开发平台是否减少未来的定制工作、产生客户的软件授权或服务收入，才能判断研发投入的商业收益。</p>
+<h3 id="付费方式与收入质量">付费方式与收入质量</h3>
+<p class="exhibit"><strong>图表 11 软件及服务的收费与使用模式｜官方产品与公司披露；单位：许可证倍数、国家数</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">企业或产品</th>
+<th scope="col">实际公布的收费或商业方式</th>
+<th scope="col">需要区分的收入范围</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Physical Intelligence Pi API beta</td>
+<td>2026 年 10 月开启机器人数据上传、托管微调和推理的接口测试</td>
+<td>后续可跟踪收费安排及客户使用量</td>
+</tr>
+<tr class="even">
+<td>Google Gemini Robotics ER 2 Preview</td>
+<td>按标准付费 API 的输入及输出词元计价</td>
+<td>视觉语言推理节点的费用，不是机器人执行全部工序的服务费</td>
+</tr>
+<tr class="odd">
+<td>Agility Robotics</td>
+<td>RaaS 随设备及软件、支持提供；购买设备后亦可提供持续软件和维护</td>
+<td>软件、维护与现场服务可能共同交付，单独收入由财务披露确认</td>
+</tr>
+<tr class="even">
+<td>Siemens Eigen Engineering Agent</td>
+<td>官方披露 2026 年 7–10 月全球付费许可证数量增至原来的 3 倍以上，覆盖 30 多个国家</td>
+<td>工业自动化工程工具的付费采用情况，未披露机器人模型独立收入</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-15">[15]</a><a href="#user-content-ref-16">[16]</a><a href="#user-content-ref-17">[17]</a><a href="#user-content-ref-19">[19]</a>。</p>
+<p>Pi API 的服务方式使设备企业可以上传数据并利用平台进行模型微调，通过托管推理在自己的机器人上使用相应模型，再根据评估结果更新平台所需数据。Google 的具身推理接口则按词元使用量计费。前者涉及研发环境与模型部署的服务流程，后者提供了明确的推理计量方式。客户采购软件时，不同方式的费用需要按实际调用、可用时段、版本升级及支持义务分别比较。</p>
+<p>Agility Robotics 的注册文件中也列有具体的商业安排。较早公布的 Digit 5 管理层单位经济性示例，将 RaaS 月费设置为 8,500 美元（含机器人相关软件与维护），将购买机器后的软件及维护年订阅费估算为每台约 36,000 美元。上述两项均为管理层对未来商业条件的示例假设。在 2026 年前三季度实际财务附注中，公司确认部署与专业服务收入 358,198 美元、维修与维护收入 1,244 美元，此期机器人销售收入为 0 美元。<a href="#user-content-ref-17">[17]</a><a href="#user-content-ref-18">[18]</a> 该财务附注尚未单列软件销售收入，投资者应以实际服务合同、验收上线站点和确认收入衡量业务进度。</p>
+<h3 id="高层推理费用的可复算示例">高层推理费用的可复算示例</h3>
+<p>Google 官方定价表显示，Gemini Robotics ER 2 Preview 是面向环境理解和任务编排的视觉语言端点。标准付费在 2026 年 12 月 31 日及之前，每百万输入词元为 1 美元，每百万输出词元（含思考词元）为 5 美元；公告自 2027 年 1 月 1 日起分别为 2 美元和 10 美元。<a href="#user-content-ref-16">[16]</a> 低层动作模型、现场控制及硬件仍由部署方案承担。</p>
+<p class="exhibit"><strong>图表 12 按词元计费的高层推理成本｜官方费率与作者使用量情景；单位：美元、百万词元</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">截至 2026 年 12 月 31 日标准费率</th>
+<th style="text-align: right;">公告自 2027 年 1 月 1 日标准费率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>每百万输入词元</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>每百万输出词元（含思考）</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>假设每月完成 10,000 个工序，每工序发起 3 个基础请求，0% 额外重试</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">240</td>
+</tr>
+<tr class="even">
+<td>同样工序数，20% 各增加 1 个重试请求</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">256</td>
+</tr>
+<tr class="odd">
+<td>同样工序数，50% 各增加 1 个重试请求</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">280</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-16">[16]</a>。仅费率来自官方；表中工序数、请求量和词元用量均为作者假设。</p>
+<p>假设每次高层推理请求含 2,000 个输入词元及 400 个输出词元（包括思考），在 20% 工序出现一次额外重试的情景下，月调用达到 32,000 次，输入和输出词元分别为 64 百万和 12.8 百万。按 2026 年末适用的标准费率，月费用为 64×1+12.8×5=128 美元，即每个工序约 0.0128 美元。按已公告的下一期费率，则为 256 美元。替换模型或增加现场观察的输入量，都可能改变真实词元用量；企业应通过实际账单和任务验收记录核算。</p>
+<p>该计算只覆盖高层推理接口，不包含底层动作模型、本地设备、互联网连接、集成、人类监控、额外工具调用及现场维护费用。也没有采用缓存或批处理等其他计费条件。在实际方案中，接口的费用与时延、可用性及本地控制能力一样，应纳入完整工序的成本与稳定性评价。</p>
+<h3 id="成熟工业软件的经营参照">成熟工业软件的经营参照</h3>
+<p>已有自动化设备能够形成较长期的软件和维护业务。以仓储自动化企业 Symbotic 为例，公司按主要收入类别披露了软件维护和支持收入及相关直接成本，因此能够较明确地观察这种服务在设备运营之后的经营进展。</p>
+<p class="exhibit"><strong>图表 13 已投入运营的仓储系统可产生持续的软件维护收入｜Symbotic 财务披露；单位：千美元、个、%</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">指标</th>
+<th style="text-align: right;">2025 财年</th>
+<th style="text-align: right;">2026 财年</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>软件维护与支持收入</td>
+<td style="text-align: right;">29,602</td>
+<td style="text-align: right;">51,574</td>
+</tr>
+<tr class="even">
+<td>软件维护与支持收入成本</td>
+<td style="text-align: right;">8,291</td>
+<td style="text-align: right;">12,916</td>
+</tr>
+<tr class="odd">
+<td>对应毛利（计算值）</td>
+<td style="text-align: right;">21,311</td>
+<td style="text-align: right;">38,658</td>
+</tr>
+<tr class="even">
+<td>对应毛利率（计算值）</td>
+<td style="text-align: right;">71.99%</td>
+<td style="text-align: right;">74.96%</td>
+</tr>
+<tr class="odd">
+<td>相关合同覆盖的运营系统</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">59</td>
+</tr>
+<tr class="even">
+<td>软件维护与支持占集团收入比例（计算值）</td>
+<td style="text-align: right;">1.32%</td>
+<td style="text-align: right;">1.84%</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-20">[20]</a>。2026 年 11 月 23 日 Form 10-K，管理层讨论及收入确认政策；2025 及 2026 财年分别截至 9 月 27 日和 9 月 26 日。</p>
+<p>2026 财年，Symbotic 软件维护与支持收入增加 21,972 千美元，约同比增长 74.2%。受该类合同覆盖的运营系统自 48 个增加至 59 个，而对应毛利率提升约 2.97 个百分点。公司说明相关服务包括软件支持、更新和升级，多数维护安排为较长期的合同。对于成熟的自动化平台，这种收入的基础是已进行实际运营并需要长期支持的系统。</p>
+<p>Symbotic 采用的仓储自动化系统与具身智能人形机器人及其基础模型不同，其软件维保金额还包含支持性质的业务；报告使用该实例观察工业软件如何在设备落地后产生持续费用，并不以其毛利率推算其他机器人企业的纯软件业务。新兴企业可以着重验证使用者是否获得了持续的生产收益、原有客户是否续订服务，以及运营系统的增加能否在支持费用得到控制的同时带动软件和服务收入。</p>
+<h2 id="06-多站点复用的交付经济性">06　多站点复用的交付经济性</h2>
+<p>跨站点软件复用可以使一些通用工作不再从头开发，例如数据格式、动作接口、流程配置和故障处理逻辑。但实际部署仍需要核对工件、设备参数、现场网络和验收标准。软件企业可逐步节省能够复用的工程工作与维护资源，同时按各站条件安排实际验收。</p>
+<p>假设某软件集成团队针对同一种已经明确验收标准的工序部署至多个独立站点，有两种研发方式。一种在每站独立开展适配；另一种先投入共用平台和基础功能开发，再分别完成各站适配和现场验证。以下计算比较两种方式在初始部署年度的成本，假定各站均通过同一质量与安全标准，设备购置及客户设备运营等相同项不纳入差额。</p>
+<p class="exhibit"><strong>图表 14 共用平台可以减少重复开发，但现场验收仍保留｜作者情景；单位：人民币万元、小时、元/小时</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">各站独立开发</th>
+<th style="text-align: right;">共享开发与部署</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>项目起初一次性共用开发投入</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">30.0</td>
+</tr>
+<tr class="even">
+<td>单个站点软件适配工时</td>
+<td style="text-align: right;">320</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="odd">
+<td>每站实际工位验证工时</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td>人员综合成本（按工程工时）</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr class="odd">
+<td>每站首年推理及运营支持</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">1.5</td>
+</tr>
+<tr class="even">
+<td>单站新增成本</td>
+<td style="text-align: right;">13.5</td>
+<td style="text-align: right;">6.3</td>
+</tr>
+</tbody>
+</table></div>
+<p>独立开发每个站点工程投入为 400 小时，即 12 万元，另计 1.5 万元首年运营费。共享开发每个站点仍需 160 小时工程工作，即 4.8 万元，另有相同的运营费。其单个新增站点能够减少约 7.2 万元费用，但项目开始时承担 30 万元公共开发成本。随着站点增加，公共投入可由更多项目共同分担。初期如果客户规模仍小，共享方案的单站费用可能更高。</p>
+<p class="exhibit"><strong>图表 15 首次开发投入随复制站点增加而分摊｜作者情景；单位：人民币万元/站</strong></p>
+<p><a class="chart-link" href="../../assets/embodied-ai-model-data-software/software-reuse.zh.svg" title="打开原图"><img src="../../assets/embodied-ai-model-data-software/software-reuse.zh.svg" loading="lazy" alt="各站独立开发及共享软件平台在不同站点数量下的首年平均成本" /></a></p>
+<p>在 5 个站点全部通过相同业务验收的情景下，独立开发总费用为 67.5 万元，共享方案为 30+5×6.3=61.5 万元，平均每站 12.3 万元。若复制至 10 个站点，共享方式的总费用为 93 万元，平均每站降至 9.3 万元；独立方案均为每站 13.5 万元。固定投入需由每站减少的 7.2 万元逐步覆盖，因而至少需要 5 个完成验收的站点，首年共享开发成本才低于独立开发。</p>
+<p class="exhibit"><strong>图表 16 现场差异增加后复用价值下降｜作者情景；单位：小时、人民币万元、站</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">共享平台每站实际适配工时</th>
+<th style="text-align: right;">每个新增站点费用</th>
+<th style="text-align: right;">较独立开发单站节省</th>
+<th style="text-align: right;">首年至少需要复制的站点数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>80</td>
+<td style="text-align: right;">6.3</td>
+<td style="text-align: right;">7.2</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>160</td>
+<td style="text-align: right;">8.7</td>
+<td style="text-align: right;">4.8</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="odd">
+<td>240</td>
+<td style="text-align: right;">11.1</td>
+<td style="text-align: right;">2.4</td>
+<td style="text-align: right;">13</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果换用不同设备、视觉系统或工艺，需要花费额外时间进行适配，公共开发投入的回收要求就会提高。例如，每站适配由 80 小时增至 160 小时后，即使独立现场验证仍为 80 小时，共享方案新增站点的费用也提高至 8.7 万元。按照同样的公共成本，需要至少 7 个站点才能使其总投入低于独立开发模式。企业在预计客户规模尚不确定、需要频繁变更任务时，应先识别哪些模块的开发工作可以复用，保持实际验证和异常处理资源，再决定共享开发的初期投入。</p>
+<p>以上情景独立计算软件工程成本，数据采集和 API 情景采用各自的假设与费用边界。真实项目的成本优势应以已完成站点的工程工时、各站合同收入、仍需定制的费用和后续维护记录共同判断。</p>
+<h2 id="07-数据权利与平台交付">07　数据权利与平台交付</h2>
+<p>采用开放的数据和模型，可以减少企业从头准备训练资源的时间。实际客户的数据还涉及来源、处理权限、合同约定及生产经营信息。Open X-Embodiment 仓库说明其软件代码采用 Apache 2.0，仓库其他材料采用 CC BY 4.0；智元 AgiBot World Beta 数据卡可见的社区许可则标注 CC BY-NC-SA 4.0，含非商业使用限制。NVIDIA 的 GR00T N1.7 仓库分别标注代码使用 Apache 2.0、模型权重使用 NVIDIA Open Model License。企业应逐项确认实际使用的文件、具体数据集来源及许可条件；对于仅获非商业使用许可的数据，如欲开展商业训练，需先取得相应权利人的授权。客户现场数据的再利用还需根据合同约定及实际权利范围确认。<a href="#user-content-ref-22">[22]</a><a href="#user-content-ref-6">[6]</a><a href="#user-content-ref-24">[24]</a></p>
+<p>中国已经发布具身智能数据集质量要求及评价方法行业标准 YD/T 6771—2026，于 2026 年 11 月 1 日实施，为推荐性行业标准，可用于组织数据质量核验及评价工作。对于包含可识别人员影像的信息，还需依据《中华人民共和国个人信息保护法》确认合法处理依据，并按实际处理关系分别判断委托及向其他处理者提供信息时的要求。相关规则的适用需要结合具体合同和数据处理活动确定。<a href="#user-content-ref-21">[21]</a><a href="#user-content-ref-23">[23]</a></p>
+<p class="exhibit"><strong>图表 17 将软件采购与交付要求对应到可核验的责任｜作者合同与交付检查框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">需要约定的事项</th>
+<th scope="col">采购时应取得的资料</th>
+<th scope="col">经营意义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>数据来源和使用范围</td>
+<td>采集授权、数据类别、处理目的及再使用权限</td>
+<td>减少后续无法使用、需要返工或重新取得数据的情况</td>
+</tr>
+<tr class="even">
+<td>数据质量与版本</td>
+<td>任务标签、设备信息、筛选记录、训练数据与保留测试集的划分</td>
+<td>便于重复测试和追查模型变化</td>
+</tr>
+<tr class="odd">
+<td>设备及模型的软件接口</td>
+<td>本体版本、模型更新安排、本地控制与接入的责任</td>
+<td>降低换设备或升级软件时的重复适配</td>
+</tr>
+<tr class="even">
+<td>现场验收及异常处理</td>
+<td>任务通过标准、人工接管记录、故障与维护安排</td>
+<td>明确何时正式进入生产，保障连续运行</td>
+</tr>
+<tr class="odd">
+<td>服务收费及续约</td>
+<td>费用单位、服务期限、额外交付费用、退出后的数据和设备处理</td>
+<td>便于判断客户预算与供应商实际长期义务</td>
+</tr>
+</tbody>
+</table></div>
+<p>研发团队在采集数据时就保留任务和版本记录，有助于后续发现模型在某类物体或现场条件下出现的失败。与此同时，客户应明确自己的工艺数据能否用于其他客户的训练、异常运行记录由谁保留，以及供应商更换模型时如何进行现场回归验证。通过可执行的约定及持续维护，平台企业才能在降低重复集成成本的同时维持客户对数据安全及生产稳定性的要求。</p>
+<h2 id="08-综合结论与展望">08　综合结论与展望</h2>
+<h3 id="综合判断">综合判断</h3>
+<p>当前具身智能软件的商业化进展，可以从模型能力、数据投入与交易、软件部署经济性三个方面加以理解。</p>
+<p><strong>第一，数据和模型共用正在改善机器人对新任务的适应能力，但工业工序仍需独立验证。</strong> 智元 GE-Act 2.0 在联合训练数据增加后，两种本体的实验任务成功率分别提高 27.0 和 17.7 个百分点；Physical Intelligence 的最新模型也改善了作者定义的连续任务能力。奔驰工厂零件配套概念验证则表明，具身推理和动作模型已经能够在具体实际生产任务中结合使用。随着模型能力提高，客户可以优先对重复操作、设备接口相近、工作需求明确的工位开展真实验收，并按适配工时和连续合格产出观察软件复用程度。<a href="#user-content-ref-1">[1]</a><a href="#user-content-ref-2">[2]</a><a href="#user-content-ref-3">[3]</a></p>
+<p><strong>第二，数据工程和训练基础设施已经形成具体的采购及付费案例，投入需要通过可交付数据的质量和客户订单衡量。</strong> Nexscient 披露超过 28,000 小时已验收并支付的视频数据项目，国内科研采购公告分别涉及约 294.62 万元数据采集服务和约 2,847.28 万元训练平台租用服务。宇树科技集团云算力及云服务费用在 2025 年明显增加，并且公司单列的具身模型研发项目支出持续增长。这些事实说明了训练数据与计算资源正在进入实际研发和采购预算。不同数据类型仍需要相应的质量筛选和真实工位验证，持续的商业收益则取决于客户能否在下一期项目继续使用该服务。<a href="#user-content-ref-9">[9]</a><a href="#user-content-ref-11">[11]</a><a href="#user-content-ref-12">[12]</a><a href="#user-content-ref-14">[14]</a></p>
+<p>在作者的数据情景中，混合真实和仿真记录初次开发的费用比全真实采集低 2.375 万元，但若仍需追加 3 万元实际验证，其总成本反而高于全真实方案。这一比较说明，仿真及数据复用的价值不仅取决于生成记录的数量，也取决于重新测量与补充实机训练的工作是否减少。客户可以在同一保留测试和工作站质量标准下，逐步比较不同训练配方的成本。</p>
+<p><strong>第三，软件收入的成长性取决于真实部署与边际服务成本。</strong> 现有具身模型企业通过托管微调与推理、设备销售结合软件支持等形式探索付费，工业工程工具及成熟仓储自动化企业已取得了可以观察的付费许可证、维保收入及运营系统数据。在作者的第一年多站点算例中，共享开发在 5 个站点均完成同任务验收时开始产生成本优势，10 站平均费用降至 9.3 万元；若每站适配工时增加到 240 小时，则需要至少 13 个站点。未来针对具身智能软件的经营研究，应更加关注新站点的实际收入、开发复用程度、技术支持成本与续约。<a href="#user-content-ref-15">[15]</a><a href="#user-content-ref-19">[19]</a><a href="#user-content-ref-20">[20]</a></p>
+<h3 id="未来展望">未来展望</h3>
+<p><strong>近期（未来约一年）：模型评估与实际工序的结合。</strong> 新的模型和训练平台正在提供更多适配工具。客户可以优先在具体重复任务上建立测试集，明确失败、人工接管和有效工作时数，并记录首次上线所需的真实数据及工程费用。模型开发者若取得阶段性提升，应进一步验证这些结果是否可以在客户工位的高峰需求、不同批次和维护安排下持续实现；数据服务商则应以可验收记录及实际复购衡量订单的稳定性。</p>
+<p><strong>中期（约一至三年）：数据和软件模块的复用。</strong> 如果设备接口、数据记录和模型适配能够在相邻工位、相似设备及多个客户之间逐步统一，首个项目形成的训练数据、流程和软件就有机会减少后续工程成本。仿真工具可以持续改进场景再现与异常测试，帮助企业有针对性地采集稀缺的真实样本。与此同时，实际工位仍须对版本变化进行验证。客户可按独立站点完成验收的数量、续约比例及平均支持工时安排增购预算。</p>
+<p><strong>长期（未来三年以上）：完整的平台与持续服务。</strong> 具身软件平台的长期成长需要建立在大量能够持续完成生产任务的运行实例之上。若模型能够在更多设备和任务间复用，并与可靠供货、现场控制及服务能力共同发展，软件企业有机会在一次性开发收入之外形成更稳定的运营服务收入；若不同本体的数据、设备安全或现场环境仍难以适配，共同开发的固定投入及持续维护可能继续限制收益。因此，长期投入应随着实际任务进展、合格产出、设备接入工时、续订与回款的变化持续复核。</p>
+<h3 id="决策与跟踪指标">决策与跟踪指标</h3>
+<p class="exhibit"><strong>图表 18 未来需要持续核验的商业进展｜作者跟踪框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">问题</th>
+<th scope="col">下一阶段可以核验的指标</th>
+<th scope="col">决策</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>新模型是否有实际价值</td>
+<td>同本体同任务的新版本评估、实际工位合格产出、安全及人工介入</td>
+<td>达到同一工位标准后扩大测试</td>
+</tr>
+<tr class="even">
+<td>采购的数据是否有效</td>
+<td>按真实视频、机器人轨迹与仿真分别记录验收、实际成本及在保留测试集的作用</td>
+<td>对带来实际改进且来源可核的数据扩大采购</td>
+</tr>
+<tr class="odd">
+<td>共享平台是否降低工程成本</td>
+<td>后续独立站点的实际适配、集成和实机验证工时</td>
+<td>按真实复用率调整公共平台投入</td>
+</tr>
+<tr class="even">
+<td>客户付费是否可持续</td>
+<td>已确认的服务收入、部署中的客户系统、合同续约和运营成本</td>
+<td>按履约、回款与毛利安排扩张</td>
+</tr>
+<tr class="odd">
+<td>使用数据与软件的责任是否清晰</td>
+<td>授权用途、版本追溯、现场风险评价及模型更新后的回归测试</td>
+<td>在权利与验收条件具备后部署</td>
+</tr>
+</tbody>
+</table></div>
+<p>具身智能软件企业的商业价值最终需要落实到具体工作：数据能够被合法取得并持续用于改善模型，模型能在真实设备和工位上达到验收要求，软件开发、部署和支持成本能够随着更多客户采用而得到分摊。供应商在这些环节取得可以重复验证的进展，才具有扩大研发与商业投入的更充分依据。</p>
+<h3 id="研究范围与说明">研究范围与说明</h3>
+<p>本报告依据截至 2026 年 12 月 24 日可查的模型原始研究、客户案例、企业披露、采购公告和公开规定撰写。不同论文的训练阶段、数据类型、实验任务和评估指标采用原始定义，概念验证与持续生产分别解释。企业收入及费用按各自合并或产品类别披露口径使用。</p>
+<p>采集、推理用量与软件复用模型为相互独立的作者情景；实际工位应按同一质量、安全条件和任务需求复测。示例未计未列出的设备、额外软件及融资等费用，不构成产品报价、商业利润预测或特定投资建议。</p>
+<h2 id="资料来源">资料来源</h2>
+<p class="anchors"><a id="ref-1"></a><a id="user-content-ref-1"></a></p>
+<p>[1] <a href="https://arxiv.org/html/2609.05588v3">智元GE-Act研究团队：GE-Act 2.0：机器人操作世界—动作模型训练与规模化</a> 2026-10-24(v3)</p>
+<p class="anchors"><a id="ref-2"></a><a id="user-content-ref-2"></a></p>
+<p>[2] <a href="https://www.pi.website/blog/pi1">Physical Intelligence：π1：Expanding the Horizon of Physical Autonomy</a> 2026-12-16</p>
+<p class="anchors"><a id="ref-3"></a><a id="user-content-ref-3"></a></p>
+<p>[3] <a href="https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/">Google DeepMind：Gemini Robotics 2.5 accelerates real-world general dexterity</a> 2026-11-10</p>
+<p class="anchors"><a id="ref-4"></a><a id="user-content-ref-4"></a></p>
+<p>[4] <a href="https://github.com/unitreerobotics/unifolm-wla/blob/baa49078de7f600c959b67a32653aa9392609d28/README.md">宇树科技：UnifoLM-WLA-1.0 原始代码及模型README</a> 2026-09-29固定提交</p>
+<p class="anchors"><a id="ref-5"></a><a id="user-content-ref-5"></a></p>
+<p>[5] <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment Collaboration：Open X-Embodiment: Robotic Learning Datasets and RT-X Models</a> 2023-10；ICRA 2024</p>
+<p class="anchors"><a id="ref-6"></a><a id="user-content-ref-6"></a></p>
+<p>[6] <a href="https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta">AgiBot World：AgiBot World Beta 数据集说明</a> 2025-03-01</p>
+<p class="anchors"><a id="ref-7"></a><a id="user-content-ref-7"></a></p>
+<p>[7] <a href="https://developer.nvidia.com/blog/develop-humanoid-robot-policies-end-to-end-with-nvidia-isaac-gr00t/">NVIDIA：Develop Humanoid Robot Policies End-to-End with NVIDIA Isaac GR00T</a> 2026-07-07</p>
+<p class="anchors"><a id="ref-8"></a><a id="user-content-ref-8"></a></p>
+<p>[8] <a href="https://huggingface.co/docs/lerobot/index">Hugging Face：LeRobot 文档</a> 截至2026-12-24</p>
+<p class="anchors"><a id="ref-9"></a><a id="user-content-ref-9"></a></p>
+<p>[9] <a href="https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/nexscient_ex991.htm">Nexscient（SEC）：Form 8-K附公告：完成机器人AI客户第一视角视频项目</a> 2026-12-02</p>
+<p class="anchors"><a id="ref-10"></a><a id="user-content-ref-10"></a></p>
+<p>[10] <a href="https://www.sec.gov/Archives/edgar/data/1976663/000147793226007046/nexscient_10q.htm">Nexscient（SEC）：Form 10-Q（截至2026-09-30）</a> 2026-11-16</p>
+<p class="anchors"><a id="ref-11"></a><a id="user-content-ref-11"></a></p>
+<p>[11] <a href="https://www.idea.edu.cn/news/11549.html">粤港澳大湾区数字经济研究院：具身智能数据采集技术服务采购结果</a> 2026-07-31</p>
+<p class="anchors"><a id="ref-12"></a><a id="user-content-ref-12"></a></p>
+<p>[12] <a href="https://www.idea.edu.cn/news/11533.html">粤港澳大湾区数字经济研究院：福田实验室具身智能模型训练平台租用服务中标公告</a> 2026-07-23</p>
+<p class="anchors"><a id="ref-13"></a><a id="user-content-ref-13"></a></p>
+<p>[13] <a href="https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/">Siemens Digital Industries Software：Valiant TMS shows benefits of Siemens and Realtime Robotics partnership</a> 2026-03-17</p>
+<p class="anchors"><a id="ref-14"></a><a id="user-content-ref-14"></a></p>
+<p>[14] <a href="https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218">宇树科技：招股说明书</a> 2026-08-14</p>
+<p class="anchors"><a id="ref-15"></a><a id="user-content-ref-15"></a></p>
+<p>[15] <a href="https://www.pi.website/blog/api-beta">Physical Intelligence：Frontier Models for Every Robot: Pi API beta</a> 2026-10-13</p>
+<p class="anchors"><a id="ref-16"></a><a id="user-content-ref-16"></a></p>
+<p>[16] <a href="https://ai.google.dev/gemini-api/docs/pricing#gemini-robotics-er-2">Google：Gemini Developer API pricing：Gemini Robotics ER 2 Preview</a> 截至2026-12-24</p>
+<p class="anchors"><a id="ref-17"></a><a id="user-content-ref-17"></a></p>
+<p>[17] <a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm">Agility Robotics（SEC）：Form S-1/A Amendment No.1</a> 2026-11-16</p>
+<p class="anchors"><a id="ref-18"></a><a id="user-content-ref-18"></a></p>
+<p>[18] <a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm">Agility Robotics、Churchill XI（SEC）：Form S-4/A登记材料中的Digit 5 Unit Economics Illustrative</a> 2026-09-30</p>
+<p class="anchors"><a id="ref-19"></a><a id="user-content-ref-19"></a></p>
+<p>[19] <a href="https://press.siemens.com/global/my/node/7506">Siemens：Eigen Engineering Agent triples paid licenses – moves into chemicals and pharma</a> 2026-11-24</p>
+<p class="anchors"><a id="ref-20"></a><a id="user-content-ref-20"></a></p>
+<p>[20] <a href="https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm">Symbotic（SEC）：Form 10-K，FY2026截至2026-09-26</a> 2026-11-23</p>
+<p class="anchors"><a id="ref-21"></a><a id="user-content-ref-21"></a></p>
+<p>[21] <a href="https://std.samr.gov.cn/hb/search/stdHBDetailed?id=5A166B0E8C472BDAE06397BE0A0A0423">全国标准信息公共服务平台：YD/T 6771-2026 人工智能 关键基础技术 具身智能数据集质量要求及评价方法</a> 2026-07-15</p>
+<p class="anchors"><a id="ref-22"></a><a id="user-content-ref-22"></a></p>
+<p>[22] <a href="https://github.com/google-deepmind/open_x_embodiment/blob/main/README.md#license">Google DeepMind / Open X-Embodiment：Open X-Embodiment 代码仓库授权</a> 截至2026-12-24</p>
+<p class="anchors"><a id="ref-23"></a><a id="user-content-ref-23"></a></p>
+<p>[23] <a href="https://wb.flk.npc.gov.cn/flfg/PDF/f67af9f12e1b4c83a998cf5a876ce0e4.pdf#page=3">全国人民代表大会：《中华人民共和国个人信息保护法》</a> 2021-08-20</p>
+<p class="anchors"><a id="ref-24"></a><a id="user-content-ref-24"></a></p>
+<p>[24] <a href="https://github.com/NVIDIA/Isaac-GR00T/blob/1e50c01631e5f0d816b6fb2d8ee40ce11f7362af/README.md#license">NVIDIA：Isaac-GR00T N1.7 代码及权重许可</a> 2026-11-10 固定提交</p>
+<h2 id="相关监管及交易所披露">相关监管及交易所披露</h2>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/nexscient_ex991.htm">Nexscient：2026 年 12 月 2 日数据项目公告（SEC）</a></p>
+<p><a href="https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218">宇树科技：招股说明书（研发费用披露）</a></p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm">Agility Robotics：Form S-1/A（SEC）</a></p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm">Symbotic：2026 财年 Form 10-K（SEC）</a></p>
+<p><a href="https://std.samr.gov.cn/hb/search/stdHBDetailed?id=5A166B0E8C472BDAE06397BE0A0A0423">全国标准信息公共服务平台：具身智能数据集质量要求及评价方法</a></p>
+<a id="photo-credit"></a><h2 id="图片来源">图片来源</h2>
+<p><a href="https://commons.wikimedia.org/wiki/File:Robot_arm_works_on_a_small_component_in_a_lab_setting.jpg">Robot arm works on a small component in a lab setting</a><a href="https://nenadstojkovicart.com/image?id=19431794766a0f68650495b3.36676273"> · Nenad Stojković (Shixart1985)</a><a href="https://creativecommons.org/licenses/by/2.0/"> · CC BY 2.0</a> · 原图经等比裁切与缩放。 机械臂在实验工作台操作部件，现场配有显示屏。</p>
+</article><section class="reading-res" id="reader-resources"><h2>数据与出处</h2><div class="resource-links"><a href="https://github.com/weltin12138-create/industry-research-portfolio/blob/main/reports/embodied-ai-model-data-software/PHOTO-CREDIT.md">图片来源与许可 ↗</a><a href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/reports/embodied-ai-model-data-software/assets/cover-photo-license.json">图片元数据 ↗</a><a href="https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/embodied-ai-model-data-software/data">全部数据文件 ↗</a><a href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/reports/embodied-ai-model-data-software/source_log.csv">来源日志 CSV ↗</a><a href="https://github.com/weltin12138-create/industry-research-portfolio/blob/main/reports/embodied-ai-model-data-software/README.md">可编辑正文 ↗</a><a href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/embodied-ai-model-data-software-report-en.pdf">另一语言 PDF ↗</a></div></section><div class="end-links"><a href="../../#library">← 返回报告目录</a></div></div></div></main><footer class="site-footer"><div class="wrap footer-inner"><div class="footer-meta"><strong>Guanqi Research</strong><p>邵观奇的个人行业研究。报告用于学习与交流。</p></div><nav class="footer-items" aria-label="页脚"><a href="../../#library">报告目录</a><a href="https://github.com/weltin12138-create/industry-research-portfolio">GitHub 仓库 ↗</a><a href="#top">回到顶部 ↑</a></nav></div></footer></body></html>

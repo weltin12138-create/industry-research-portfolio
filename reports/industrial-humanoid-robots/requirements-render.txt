@@ -4,3 +4,4 @@ xlsxwriter
 openpyxl
 PyMuPDF
 Pillow
+fonttools>=4.50

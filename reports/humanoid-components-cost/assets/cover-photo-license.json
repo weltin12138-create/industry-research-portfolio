@@ -1,0 +1,55 @@
+{
+  "work_title": "gear artifact",
+  "creator": "National Institute of Standards and Technology (NIST)",
+  "work_page": "https://www.nist.gov/image/gear-artifact",
+  "original_download_url": "https://www.nist.gov/sites/default/files/images/2022/09/12/big-artifact.png",
+  "license_code": "NIST public-information reuse policy (US government work)",
+  "license_url": "https://www.nist.gov/copyrights-disclaimers",
+  "verified_on": "2026-12-24",
+  "source_evidence": "NIST image page credits NIST without third-party copyright; official NIST policy permits copying and distribution of unmarked public information and requests image credit. No identifiable person or third-party art.",
+  "rights_scope": "Cover illustration only, not evidence for the case studies. Do not imply endorsement. Retain original author and license; source URLs and image license remain distinct from repo license.",
+  "local_original": "original.png",
+  "original_bytes": 23249660,
+  "original_sha256": "7568c6abfbd30e4daebbd1104192ddb5c73e065d134d5553363ad93639b40102",
+  "original_width": 3523,
+  "original_height": 4636,
+  "rotation_degrees": 0,
+  "crop_box_px_left_top_right_bottom": [
+    0,
+    1450,
+    3523,
+    3016
+  ],
+  "license_display_zh": "NIST公共信息再使用政策",
+  "license_display_en": "NIST public-information reuse policy",
+  "subject_zh": "三坐标测量机的红宝石测头与齿轮校准标准件（精密检测示意）。",
+  "subject_en": "Ruby-tipped probe and gear calibration artifact (precision inspection illustration).",
+  "title": "gear artifact",
+  "source_url": "https://www.nist.gov/image/gear-artifact",
+  "license": "NIST public-information reuse policy (US government work)",
+  "original_filename": "cover-photo-original.png",
+  "creator_url": null,
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "齿轮校准标准件的精密检测示意。",
+  "context_en": "Precision inspection of a gear calibration artifact.",
+  "original_dimensions": [
+    3523,
+    4636
+  ],
+  "oriented_dimensions": [
+    3523,
+    4636
+  ],
+  "crop_box": [
+    2,
+    1451,
+    3521,
+    3015
+  ],
+  "cropped_dimensions": [
+    2250,
+    1000
+  ],
+  "cropped_sha256": "f4f8bfe626a9e9069c0613dbc8e855b6c87330375c48be4f3bb3b064ed23002b",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

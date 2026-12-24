@@ -470,3 +470,8 @@ Agility 在 2026 年前九个月没有确认机器人销售收入，但部署与
 - [越疆 2026 年半年报，港交所](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000460.pdf#page=21)，PDF 第 21 页：产品分类收入。
 - [宇树科技招股说明书](https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=146)，PDF 第 146–147、207–208 页：出货、销量、收入及量价变化。
 
+
+
+## 图片来源
+
+[AI and Humanoid Robotics Projects in EU: CRIS iCub Production Lab (P-058324, image P058324-119830)](https://commons.wikimedia.org/wiki/File:P058324-119830.jpg)[ · © European Union, 2026 / Piero Cruciatti](https://audiovisual.ec.europa.eu/en/photo/P-058324~2F00-19)[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图经等比裁切与缩放。 摄于2022年6月；iCub研究实验室，非工业客户交付现场。

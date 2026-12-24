@@ -1,0 +1,59 @@
+{
+  "work_title": "FMN Lab electro-optical integrated modulator",
+  "creator": "FMNLab",
+  "work_date": "2023-03-31",
+  "work_page": "https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg",
+  "creator_original_page": "https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/FMN_Lab_electro-optical_integrated_modulator.jpg",
+  "license_code": "CC BY 4.0",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "verified_on": "2026-12-24",
+  "source_evidence": "The linked Wikimedia Commons individual file page identifies the creator, the original file and the above license on the photograph itself.",
+  "rights_scope": "Commercial reuse and modifications allowed with attribution and license link; indicate changes. The photograph retains its CC license independently of repository code.",
+  "local_original": "original.jpg",
+  "original_bytes": 1898889,
+  "original_sha256": "51dad92302a58a5e50b1dc42ec47444ce03040f1112fa5d57105b9b3ee0fdbc6",
+  "original_width": 3812,
+  "original_height": 2722,
+  "rotation_degrees": 0,
+  "crop_box_px_left_top_right_bottom": [
+    7,
+    678,
+    3805,
+    2366
+  ],
+  "suggested_render_size_ratio": "9:4",
+  "subject_zh": "电光集成调制器芯片的引线键合过程。",
+  "subject_en": "Wire bonding on an electro-optical integrated modulator.",
+  "credit_zh": "FMNLab，《FMN Lab electro-optical integrated modulator》，CC BY 4.0；已裁切、缩放。",
+  "credit_en": "FMNLab, “FMN Lab electro-optical integrated modulator”, CC BY 4.0; cropped and resized.",
+  "provenance_note": "Link work title to work_page and license code to license_url in both editions. No visual identification of the report’s case companies is implied.",
+  "title": "FMN Lab electro-optical integrated modulator",
+  "source_url": "https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg",
+  "license": "CC BY 4.0",
+  "original_filename": "cover-photo-original.jpg",
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "电光集成调制器的芯片引线键合结构；示意照片。",
+  "context_en": "Bond wires on an electro-optical integrated modulator; illustrative.",
+  "original_dimensions": [
+    3812,
+    2722
+  ],
+  "oriented_dimensions": [
+    3812,
+    2722
+  ],
+  "crop_box": [
+    7,
+    678,
+    3805,
+    2366
+  ],
+  "cropped_dimensions": [
+    2250,
+    1000
+  ],
+  "cropped_sha256": "9c657daca03cce079c028216a332ed5f11c9333849efdfb66bb1a7da4f0d3069",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

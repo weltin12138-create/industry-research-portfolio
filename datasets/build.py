@@ -133,6 +133,103 @@ def robots():
     return out
 
 
+
+HARDWARE = "humanoid-components-cost"
+SOFTWARE = "embodied-ai-model-data-software"
+
+
+def components():
+    out=[]
+    p, rows=table(HARDWARE,"data/company_evidence.csv")
+    for n,r in enumerate(rows,1):
+        metric=r["指标"]
+        if "研发" in metric: series="research"
+        elif any(x in metric for x in ("销售量","销量","产量","库存量","送样","月订单量","批量","客户","模组自产","减速器设计","年度订单","部分应用","人形零部件")): series="production_and_sales"
+        elif "采购" in metric: series="procurement"
+        else: series="financial_and_cost"
+        evidence=r["证据性质"]
+        if r["单位"]=="展望": evidence="管理层展望（非实际订单或收入）"
+        out.append(dict(series=series,entity=r["披露主体"],period=r["期间"],metric=metric,
+                        value=r["原始值或计算值"],unit_with_qualifier=r["单位"],stage=evidence,
+                        scope=r["口径"],calculation=r["计算式"],source_id=r["source_id"],document=r["原始文件"],
+                        publication_date=r["发布日期"],source_url=r["原始公开URL"],source_locator="PDF "+r["PDF物理页或章节"],
+                        **provenance(HARDWARE,p,n)))
+    p, rows=table(HARDWARE,"data/market_evidence.csv")
+    for n,r in enumerate(rows,1):
+        calc="收入−营业成本" if r["evidence_id"]=="H-007" else ""
+        series="financial_and_cost" if "财报" in r["status"] or r["evidence_id"]=="H-021" else "production_and_sales"
+        if r["evidence_id"]=="H-020":series="procurement"
+        out.append(dict(series=series,entity=r["publisher"],period=r["period"],metric=r["metric"],
+                        value=r["value"],unit_with_qualifier=r["unit"],stage=r["status"],scope=r["scope"],calculation=calc,
+                        source_id=r["source_id"],document=r["title"],publication_date=r["publication_date"],
+                        source_url=r["url"],source_locator=r["pinpoint"],**provenance(HARDWARE,p,n)))
+    return out
+
+
+def model_benchmarks():
+    out=[]
+    p, rows=table(SOFTWARE,"data/model_scaling.csv")
+    for n,r in enumerate(rows,1):
+        for robot,rate,count in (("G1-OP","g1_op_success_pct","g1_op_success_count"),("G2-90D","g2_90d_success_pct","g2_90d_success_count")):
+            tasks=int(r["tasks_per_robot_per_scale"])
+            trials=int(r["trials_per_task"])
+            total=tasks*trials
+            assert total*Decimal(r[rate])/100==Decimal(r[count])
+            out.append(dict(model="GE-Act 2.0",robot=robot,joint_training_data_hours=r["joint_training_data_hours"],
+                            tasks=tasks,trials_per_task=trials,total_trials=total,successful_trials=r[count],
+                            success_pct=r[rate],classification=r["classification"],source_id=r["source_id"],
+                            source_url=r["source_url"],source_locator=r["location"],**provenance(SOFTWARE,p,n)))
+    return out
+
+
+def software():
+    out=[]
+    p, rows=table(SOFTWARE,"data/market_evidence.csv")
+    for n,r in enumerate(rows,1):
+        eid=int(r["evidence_id"].split("-")[1])
+        series= "data_commercialization" if eid<=7 else "procurement" if eid<=12 else "software_financials" if eid<=23 else "standards_and_rights"
+        out.append(dict(series=series,entity_or_case=r["publisher"],period=r["period"],metric=r["metric"],value=r["value"],
+                        unit_with_qualifier=r["unit"],stage=r["status"],scope=r["scope_and_limits"],source_id=r["source_id"],
+                        document=r["title"],publication_date_or_access=r["publication_date"],
+                        source_url=r["url"],source_locator=r["pinpoint"],**provenance(SOFTWARE,p,n)))
+    p,rows=table(SOFTWARE,"data/technical_evidence.csv")
+    src={r["evidence_id"]:r for r in table(SOFTWARE,"data/technical_sources.csv")[1]}
+    # Dedicated benchmark file covers rows 7-14. Do not repeat the commercial report
+    # market rows (70-73, 75-79, 82-86), Agility figures from an older report (61-63),
+    # or its illustrative management prices (64-65). Keep P04 and Symbotic ratios.
+    selected=set(range(1,7))|set(range(15,61))|set(range(66,70))|{74,80,81,87,88}
+    for n,r in enumerate(rows,1):
+        if n not in selected: continue
+        source=src[r["evidence_id"]];sid=r["evidence_id"]
+        if sid in ("T01","T02","T03","T04"): series="model_evidence"
+        elif sid in ("T05","T06","T07"):series="dataset_evidence"
+        elif sid in ("T09","T15"):series="software_use"
+        elif sid=="T10":series="research_spend"
+        elif sid in ("T11","T12"):series="api_service_and_pricing"
+        elif sid=="T16":series="standards_and_rights"
+        elif sid=="P04":series="procurement"
+        elif sid=="P05":series="software_financials"
+        else:raise ValueError(sid)
+        qualifier=r["boundary"]
+        value=r["value"]
+        if value=="—":
+            value=""
+            qualifier="原表为破折号；"+qualifier
+        period="见原文实验或数据版本；无单列财务期间"
+        if sid=="T10":
+            period="FY"+r["case"][-4:] if r["case"][-4:].isdigit() else "截至招股书披露日"
+        elif sid=="T11":period="2026-10-13"
+        elif sid=="T12":period="2026-12-31前" if "2026-" in r["metric"] else "2027-01-01起（已公布未来费率）"
+        elif sid=="T15":period="2026-07至10月" if "7–10月" in r["metric"] else "截至公告日期"
+        elif sid=="P04":period="2026-07-23（中标公告）"
+        elif sid=="P05":period=r["case"].split()[-1]
+        out.append(dict(series=series,entity_or_case=r["case"],period=period,metric=r["metric"],value=value,
+                        unit_with_qualifier=r["unit"],stage=r["classification"],scope=qualifier,source_id=sid,
+                        document=source["title"],publication_date_or_access=source["publication_date_or_access"],
+                        source_url=r["url"],source_locator=r["locator"],**provenance(SOFTWARE,p,n)))
+    return out
+
+
 def validate(name, rows, key):
     seen = set()
     for r in rows:
@@ -153,7 +250,10 @@ def main():
            ("ai-chip-commercialization",commercial,("company","scope","period","metric")),
            ("ai-inference-benchmarks",benchmark,("platform","requests_per_dp_rank","checkpoint")),
            ("export-control-timeline",policy,("source_id",)),
-           ("robotics-evidence",robots,("evidence_id",))]
+           ("robotics-evidence",robots,("evidence_id",)),
+           ("humanoid-components",components,("entity","period","metric")),
+           ("embodied-ai-software-evidence",software,("entity_or_case","period","metric")),
+           ("embodied-ai-model-benchmarks",model_benchmarks,("model","robot","joint_training_data_hours"))]
     for name,func,key in views:
         rows=func(); validate(name,rows,key)
         # Strict numeric checks on observation and optional financial values.

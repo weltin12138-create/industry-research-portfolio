@@ -544,3 +544,8 @@
 - [华海诚科 2025 年年度报告，第 343–344 页](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=343)：标的收入、合并成本及收购会计处理（与资料来源 [1] 为同一年度报告的公开披露原件）。
 - [华海诚科 2026 年半年度报告，第 35、39–40 页](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF#page=35)：集团财务与主要子公司经营数据。
 
+
+
+## 图片来源
+
+[FMN Lab electro-optical integrated modulator](https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg) · FMNLab[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图经等比裁切与缩放。 电光集成调制器的芯片引线键合结构；示意照片。

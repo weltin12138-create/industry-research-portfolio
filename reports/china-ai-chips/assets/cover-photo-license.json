@@ -1,0 +1,61 @@
+{
+  "work_title": "ROCK 5 Model B",
+  "creator": "Stang",
+  "work_date": "2022-12-25",
+  "work_page": "https://commons.wikimedia.org/wiki/File:ROCK_5_Model_B.jpg",
+  "creator_original_page": "https://commons.wikimedia.org/wiki/File:ROCK_5_Model_B.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/ROCK_5_Model_B.jpg",
+  "license_code": "CC BY 4.0",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "verified_on": "2026-12-24",
+  "source_evidence": "Stang uploaded this photograph as own work and licensed the individual file CC BY 4.0. The file page describes the top view of a ROCK 5 Model B powered by Rockchip RK3588.",
+  "subject_reference": "https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction",
+  "rights_scope": "Commercial reuse and modifications allowed with attribution and license link; indicate changes. No endorsement implied. The photograph retains its independent CC license.",
+  "local_original": "rock5b-original.jpg",
+  "original_bytes": 1794243,
+  "original_sha256": "0c9db27323c8f73159a5c21ffcb8f1854c65844c0e26f78f109517c239cdb83f",
+  "original_sha1": "69864201cc5d05e9f5f3a9c8a9e84339da2b33a9",
+  "original_width": 2500,
+  "original_height": 3340,
+  "rotation_degrees": 0,
+  "crop_box_px_left_top_right_bottom": [
+    8,
+    1505,
+    2492,
+    2609
+  ],
+  "suggested_render_size_ratio": "9:4",
+  "subject_zh": "采用瑞芯微 RK3588（集成 NPU）的 ROCK 5 Model B 单板计算机，展示端侧推理芯片及其板级集成。",
+  "subject_en": "The ROCK 5 Model B single-board computer with a Rockchip RK3588 and integrated NPU; an example of an edge inference chip on a board.",
+  "credit_zh": "Stang，《ROCK 5 Model B》，CC BY 4.0；已裁切、缩放。",
+  "credit_en": "Stang, “ROCK 5 Model B”, CC BY 4.0; cropped and resized.",
+  "provenance_note": "Link the work title and license code separately. No rotation, retouching or change to component markings.",
+  "title": "ROCK 5 Model B",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ROCK_5_Model_B.jpg",
+  "license": "CC BY 4.0",
+  "original_filename": "cover-photo-original.jpg",
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "搭载国产瑞芯微RK3588（集成NPU）的单板计算机；端侧AI示意，非数据中心训练卡。",
+  "context_en": "Single-board computer using China’s Rockchip RK3588 SoC with integrated NPU; edge AI illustration, not a data-center training card.",
+  "original_dimensions": [
+    2500,
+    3340
+  ],
+  "oriented_dimensions": [
+    2500,
+    3340
+  ],
+  "crop_box": [
+    8,
+    1505,
+    2492,
+    2609
+  ],
+  "cropped_dimensions": [
+    2250,
+    1000
+  ],
+  "cropped_sha256": "44ef113a16fadefe8d0b901f44b91694e1caab1614c9dabc8bc955cce3cf9aee",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

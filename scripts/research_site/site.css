@@ -6,3 +6,15 @@
 .spotlight{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(1.3rem,4vw,4rem);padding:clamp(1.1rem,2.8vw,2.35rem);background:#eaf0e9;margin:0 0 3rem;border-top:2px solid #4b685a}.spotlight h2{font:600 clamp(1.4rem,2.4vw,2rem)/1.25 var(--serif);margin:.45rem 0}.spotlight p{margin:.45rem 0}.spotlight figure{margin:0}.spotlight figcaption{font-size:.94rem;font-weight:650;margin-bottom:.65rem}.barline{display:grid;grid-template-columns:4.5rem minmax(25px,1fr) 5.6rem;align-items:center;gap:.4rem;font-size:.82rem;margin:.5rem 0}.barline strong{text-align:right;font-variant-numeric:tabular-nums}.axis{display:block;border-left:1px solid var(--ink);background:#d8e0d8}.axis i{display:block;height:1.05rem;background:#395e51}.barline:nth-of-type(2) i{background:#67887a}.chart-source{font-size:.77rem;line-height:1.55;color:#263d30}.article-hero img,.card-top img{height:auto}
 @media(max-width:680px){.spotlight{grid-template-columns:1fr;margin-bottom:2.1rem}.barline{grid-template-columns:4rem minmax(10px,1fr) 4.7rem}}
 .feature img{height:auto;aspect-ratio:9 / 4}
+
+/* Six-report photo edition. Credits stay visible, including on phones. */
+.feature-wrap{display:flex;flex-direction:column;min-width:0}
+.feature-wrap .feature img{aspect-ratio:auto;width:100%;height:auto}
+.photo-credit{font-size:.72rem;line-height:1.45;color:#43534b;margin:.48rem 0 .66rem;font-weight:400}
+.card .photo-credit{font-size:.69rem;line-height:1.5;border-left:1px solid var(--line);padding-left:.58rem;margin:0 0 .68rem}
+.card-top img{object-fit:contain;aspect-ratio:auto;background:#efefea;align-self:start}
+.cover-figure{margin:0;min-width:0}
+.cover-figure img{display:block;width:100%;height:auto}
+.article-hero{grid-template-columns:minmax(0,1fr) minmax(0,.53fr);align-items:start}
+@media(max-width:850px){.article-hero{grid-template-columns:minmax(0,1fr) minmax(0,.55fr)}}
+@media(max-width:650px){.article-hero{grid-template-columns:1fr;gap:.75rem}.cover-figure img{display:block;max-height:none}.cover-figure{margin:.2rem 0 .5rem}.photo-credit{font-size:.74rem}}

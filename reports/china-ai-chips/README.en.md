@@ -583,3 +583,8 @@ The two financing sensitivities are independent; valuation multiples are illustr
 - [Cambricon Q3 2026 report, CNINFO](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF), PDF pp. 6–7, 11, period-end inventory, prepayments, payables and operating cash flow.
 - [Biren 2025 annual report (Chinese edition), HKEX](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf), PDF p. 137 (major customers and revenue), p. 139 (revenue-recognition policy).
 - [Horizon Robotics 2026 interim report, HKEX](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000842.pdf), PDF pp. 11–14, continuing-operations revenue and gross profit.
+
+
+## Image credit
+
+[ROCK 5 Model B](https://commons.wikimedia.org/wiki/File:ROCK_5_Model_B.jpg) · Stang[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cropped and resized. Single-board computer using China’s Rockchip RK3588 SoC with integrated NPU; edge AI illustration, not a data-center training card.

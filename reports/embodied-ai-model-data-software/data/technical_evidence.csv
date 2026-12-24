@@ -1,0 +1,89 @@
+﻿evidence_id,case,metric,value,unit,classification,boundary,url,locator
+T01,GE-Act 2.0,视觉预测阶段指令—视频训练数据,39000,数据小时,研究披露,可含无动作标签人类视频；各阶段可能复用，不与其他时长加总,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0,动作推断阶段带动作轨迹数据,32000,数据小时,研究披露,含示范、失败和部署轨迹；非工厂有效工作小时,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0,最大联合训练数据池,30000,数据小时,研究披露,嵌套数据池、共同预训练组件及训练配方；至完成一个epoch或计算预算先到者，非严格单变量固定训练资源试验,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0,每本体、每档测试任务,100,项,实验设计,20类技能；未见物体/背景/场景/光照,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0,每任务每档每本体试验数,10,次,实验设计,固定终态标准；无任务或本体专用微调,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G2-90D,本体在共同训练语料占比,不足2,%,研究披露,共同语料占比，非模型费用份额,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G1-OP 300h联合数据,suite-level平均成功率,17.1,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G2-90D 300h联合数据,suite-level平均成功率,13.4,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G1-OP 1200h联合数据,suite-level平均成功率,22.6,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G2-90D 1200h联合数据,suite-level平均成功率,21,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G1-OP 5000h联合数据,suite-level平均成功率,27.3,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G2-90D 5000h联合数据,suite-level平均成功率,23.5,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G1-OP 30000h联合数据,suite-level平均成功率,44.1,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T01,GE-Act 2.0 / G2-90D 30000h联合数据,suite-level平均成功率,31.1,%,同本体作者实验,100项×10试次；不推工厂良率,https://arxiv.org/html/2609.05588v3,第4.3节、5.2.1节及图8–9、附录C表8
+T02,π1评估任务集,生成指令数量,300,项（超过）,研究披露,未见环境，多任务；多模型同组评估,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T02,π1及其他模型评估,评估回合数,10000,回合（超过）,研究披露,多版本合计；非训练轨迹数量,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T02,π1及其他模型评估,评估活动时长,600,小时（约）,研究披露,多版本合计；非训练时数,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T02,π0.5,50%任务进展对应专家遥操时间,8,秒,作者拟合,连续进展比例，不是自主运行时长或完整成功率,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T02,π0.7,50%任务进展对应专家遥操时间,39,秒,作者拟合,同上,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T02,π1,50%任务进展对应专家遥操时间,接近7,分钟,作者拟合,保留原文近似，不添加秒数精度,https://www.pi.website/blog/pi1,Evaluation、Horizon of model generations及任务进展标注说明
+T03,Gemini Robotics 2.5,作者测试任务数,200,项（超过）,模型开发方披露,广泛项目评估，不等于商业任务数,https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/,Testing real-world reliability with Apptronik’s Apollo and Mercedes-Benz
+T03,Apollo 2 / 奔驰汽车零件配套,概念验证任务成功率,96,%,模型开发方披露,Kecskemét与Sindelfingen产线概念验证；分母、持续生产时长和速度未披露,https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/,Testing real-world reliability with Apptronik’s Apollo and Mercedes-Benz
+T04,UnifoLM-WLA-1.0,模型参数,6,B（十亿参数）,公司官方代码说明,不是实际模型性能的单独衡量,https://github.com/unitreerobotics/unifolm-wla/blob/baa49078de7f600c959b67a32653aa9392609d28/README.md,README概要与News（9/28发布基座和微调代码）
+T04,UnifoLM-WLA-1.0,真机训练数据,2500,小时（约）,公司官方代码说明,非真实合格产出运行小时,https://github.com/unitreerobotics/unifolm-wla/blob/baa49078de7f600c959b67a32653aa9392609d28/README.md,README概要与News（9/28发布基座和微调代码）
+T04,UnifoLM-WLA-1.0,单模型覆盖任务数,64,项,公司官方代码说明,未给统一每任务成功分母；非合格完成次数,https://github.com/unitreerobotics/unifolm-wla/blob/baa49078de7f600c959b67a32653aa9392609d28/README.md,README概要与News（9/28发布基座和微调代码）
+T05,Open X-Embodiment,贡献机构,21,家,研究披露,多机构共同收集,https://robotics-transformer-x.github.io/,Abstract与Data
+T05,Open X-Embodiment,机器人本体类别,22,类,研究披露,非商业设备部署台数,https://robotics-transformer-x.github.io/,Abstract与Data
+T05,Open X-Embodiment,公开轨迹数量,1000000,条（超过）,数据项目披露,真实机器人轨迹，不转换为时长,https://robotics-transformer-x.github.io/,Abstract与Data
+T05,Open X-Embodiment,技能数,527,项,数据项目披露,任务类别与技能单位不能横向加总,https://robotics-transformer-x.github.io/,Abstract与Data
+T06,AgiBot World Beta,轨迹来源机器人数量,100,台,发布者数据卡,数据采集设备，不等于客户运行台数,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T06,AgiBot World Beta,轨迹数量,1000000,条（超过）,发布者数据卡,Beta版本,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T06,AgiBot World Beta,累计数据时长,2976.4,小时,发布者数据卡,版本数据规模，与GE-Act后续训练语料不能合并,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T06,AgiBot World Beta,任务类型数,200,项（超过）,发布者数据卡,使用该卡的公开口径,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T06,AgiBot World Beta,原子技能数,87,类,发布者数据卡,不等于完整任务数,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T06,AgiBot World Beta,社区许可提示,CC BY-NC-SA 4.0,文本,数据卡,非商业条款，逐文件及真实许可条件确认，企业商用需权利方授权,https://huggingface.co/datasets/agibot-world/AgiBotWorld-Beta,官方数据卡的 Highlights、News、Community License Agreement、License and Citation
+T07,GR00T N1.7,真实示范与人类第一视角数据,32000,数据小时（约）,模型技术文档,包含人类视频，不能当机器人生产小时,https://developer.nvidia.com/blog/develop-humanoid-robot-policies-end-to-end-with-nvidia-isaac-gr00t/,N1.7预训练数据及平台流程
+T07,GR00T N1.7,仿真执行与示范数据,8000,数据小时（约）,模型技术文档,与真实来源分别列示,https://developer.nvidia.com/blog/develop-humanoid-robot-policies-end-to-end-with-nvidia-isaac-gr00t/,N1.7预训练数据及平台流程
+T09,Valiant TMS / Siemens RTR,概念验证机器人,7,台,客户合作案例,同汽车框架工位离线工程场景,https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/,Proof of concept及客户工程师说明
+T09,Valiant TMS / Siemens RTR,焊点数量,60,个,客户合作案例,同一工位,https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/,Proof of concept及客户工程师说明
+T09,Valiant TMS / Siemens RTR,客户通常离线编程时数,90,小时（约）,客户提供常规工程估计,非实地连续有效产出,https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/,Proof of concept及客户工程师说明
+T09,Valiant TMS / Siemens RTR,概念验证路径制作时间,15,小时（约）,软件商公布客户案例,展示无碰撞及按要求周期，不等于整厂物理验收,https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/,Proof of concept及客户工程师说明
+T09,Valiant TMS / Siemens RTR,工程时间差,75,小时（约）,作者计算,90−15；83.3%基于客户常规估计,https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/,Proof of concept及客户工程师说明
+T10,宇树科技 2023,集团研发费用,4995.18,人民币万元,法定招股书,集团研发费用性质构成，与研发项目维度并行,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2023,云算力租赁及云服务费,—,人民币万元,法定招股书,2023原表破折号，不填0；不全归单模型,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2023,上述云服务占集团研发比,—,%,法定招股书,相同集团年度分母,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2023,多模态通用具身智能大模型项目当年实际研发投入,243.73,人民币万元,法定招股书,项目维度，与费用性质可能交叉,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2024,集团研发费用,7001.7,人民币万元,法定招股书,集团研发费用性质构成，与研发项目维度并行,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2024,云算力租赁及云服务费,122.78,人民币万元,法定招股书,2023原表破折号，不填0；不全归单模型,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2024,上述云服务占集团研发比,1.75,%,法定招股书,相同集团年度分母,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2024,多模态通用具身智能大模型项目当年实际研发投入,488.31,人民币万元,法定招股书,项目维度，与费用性质可能交叉,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2025,集团研发费用,14496.56,人民币万元,法定招股书,集团研发费用性质构成，与研发项目维度并行,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2025,云算力租赁及云服务费,1515.43,人民币万元,法定招股书,2023原表破折号，不填0；不全归单模型,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2025,上述云服务占集团研发比,10.45,%,法定招股书,相同集团年度分母,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树科技 2025,多模态通用具身智能大模型项目当年实际研发投入,2104.24,人民币万元,法定招股书,项目维度，与费用性质可能交叉,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T10,宇树多模态通用具身智能大模型项目,项目预算,4300,人民币万元,法定招股书,在研；预算非实际已发生总额,https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=218,PDF218–219（印217–218）研发费用构成、项目费用；PDF157–158（印156–157）技术
+T11,Physical Intelligence Pi API beta,正式测试服务上线公布,2026-10-13,日期,开发方公告,支持上传数据、托管微调及推理；未见公开单价,https://www.pi.website/blog/api-beta,官方发布/API workflow
+T12,Google Gemini Robotics ER2 Preview,2026-12-31前标准付费输入,1,美元/百万输入词元,公开费率,预览高层推理端点，不是运动动作模型或全服务价,https://ai.google.dev/gemini-api/docs/pricing#gemini-robotics-er-2,Standard paid tier输入、输出（包含思考词元）
+T12,Google Gemini Robotics ER2 Preview,2026-12-31前标准付费输出,5,美元/百万输出词元,公开费率,含思考词元,https://ai.google.dev/gemini-api/docs/pricing#gemini-robotics-er-2,Standard paid tier输入、输出（包含思考词元）
+T12,Google Gemini Robotics ER2 Preview,2027-01-01起公布的标准付费输入,2,美元/百万输入词元,已公布未来费率,非2026当期,https://ai.google.dev/gemini-api/docs/pricing#gemini-robotics-er-2,Standard paid tier输入、输出（包含思考词元）
+T12,Google Gemini Robotics ER2 Preview,2027-01-01起公布的标准付费输出,10,美元/百万输出词元,已公布未来费率,含思考词元；非2026当期,https://ai.google.dev/gemini-api/docs/pricing#gemini-robotics-er-2,Standard paid tier输入、输出（包含思考词元）
+T13,Agility 2026前9个月,部署及专业服务收入,358198,美元,法定申报附注,非纯软件收入,https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm,Business Flexible adoption models / CAP；Note3 Revenue（F-76后）；业务模型和财务附注
+T13,Agility 2026前9个月,维修及维护收入,1244,美元,法定申报附注,非纯软件收入,https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm,Business Flexible adoption models / CAP；Note3 Revenue（F-76后）；业务模型和财务附注
+T13,Agility 2026前9个月,机器人销售收入,0,美元,法定申报附注,附注原表破折号表示该期无收入；不以订单代收入。,https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm,Business Flexible adoption models / CAP；Note3 Revenue（F-76后）；业务模型和财务附注
+T14,Digit 5 RaaS,管理层示例每月费用,8500,美元/月/机器人,管理层illustrative估算,包含软件、维护等，非实际合同,https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm,印132–133 Illustrative RaaS / Ownership model
+T14,Digit 5 Ownership,管理层示例软件及维护年费,36000,美元/年/机器人,管理层illustrative估算,非实际合同及纯软件价格,https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm,印132–133 Illustrative RaaS / Ownership model
+T15,Siemens Eigen 工业工程Agent,全球付费许可证7–10月增幅,增至3倍以上,相对比值,公司披露,绝对数、单价、收入未披露，非VLA,https://press.siemens.com/global/my/node/7506,首段/付费许可证
+T15,Siemens Eigen 工业工程Agent,客户覆盖国家,30,国（超过）,公司披露,非已付费许可证国家数的单独统计,https://press.siemens.com/global/my/node/7506,首段/付费许可证
+T16,GR00T N1.7,代码许可,Apache 2.0,文本,GitHub固定版本,具体第三方组件及数据另查,https://github.com/NVIDIA/Isaac-GR00T/blob/1e50c01631e5f0d816b6fb2d8ee40ce11f7362af/README.md#license,NVIDIA Isaac GR00T段及License
+T16,GR00T N1.7,模型权重许可,NVIDIA Open Model License,文本,GitHub固定版本,具体模型权利及限制查原条款,https://github.com/NVIDIA/Isaac-GR00T/blob/1e50c01631e5f0d816b6fb2d8ee40ce11f7362af/README.md#license,NVIDIA Isaac GR00T段及License
+P01,Nexscient Flipside AI机器人客户,已经验收支付的第一视角视频时长,28000,小时（超过）,企业SEC附件公告,1–8月、匿名客户；金额未披露,https://www.sec.gov/Archives/edgar/data/1976663/000147793226007366/nexscient_ex991.htm,公告首段及项目进度
+P02,Nexscient合并集团,2026Q3 数据工程及内容服务收入,1164761,美元,10-Q财务披露,非机器人客户项目单独收入,https://www.sec.gov/Archives/edgar/data/1976663/000147793226007046/nexscient_10q.htm,Note 2 Revenue recognition；收购业务及合并范围
+P02,Nexscient合并集团,2026前九月数据工程及内容服务收入,2274873,美元,10-Q财务披露,"实际4/1并表后；非28,000h项目单独收入",https://www.sec.gov/Archives/edgar/data/1976663/000147793226007046/nexscient_10q.htm,Note 2 Revenue recognition；收购业务及合并范围
+P03,IDEA数据采集技术服务,中标金额,2946240,人民币元,采购方中标公告,服务期一年；非已履行/收入回款,https://www.idea.edu.cn/news/11549.html,五、六项中标金额和服务时限
+P04,IDEA福田实验室模型训练平台租用,中标金额,28472785.92,人民币元,采购方中标公告,生效一年；按履约续签，不能乘3当确定额,https://www.idea.edu.cn/news/11533.html,三、四项中标金额和服务时限
+P05,Symbotic FY2025,软件维护与支持收入,29602,千美元,10-K财务披露,既有仓储自动化系统；非具身VLA收入,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,软件维护与支持收入成本,8291,千美元,10-K财务披露,含软件支持及相关服务,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,软件维护与支持毛利,21311,千美元,作者计算,收入−直接成本,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,相关合同覆盖运营系统,48,个,10-K财务披露,期间受合同覆盖的系统；非完整每机单价分母,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,合并总收入,2246922,千美元,10-K财务披露,与软件维保收入同财年,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,软件维保占合并收入,1.3174,%,作者计算,不是纯软件行业收入估计,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2025,该类收入毛利率,71.9918,%,作者计算,不等于集团毛利率或新兴模型厂商毛利,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,软件维护与支持收入,51574,千美元,10-K财务披露,既有仓储自动化系统；非具身VLA收入,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,软件维护与支持收入成本,12916,千美元,10-K财务披露,含软件支持及相关服务,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,软件维护与支持毛利,38658,千美元,作者计算,收入−直接成本,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,相关合同覆盖运营系统,59,个,10-K财务披露,期间受合同覆盖的系统；非完整每机单价分母,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,合并总收入,2804909,千美元,10-K财务披露,与软件维保收入同财年,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,软件维保占合并收入,1.8387,%,作者计算,不是纯软件行业收入估计,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support
+P05,Symbotic FY2026,该类收入毛利率,74.9564,%,作者计算,不等于集团毛利率或新兴模型厂商毛利,https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm,MD&A revenue/cost; revenue recognition Software maintenance/support

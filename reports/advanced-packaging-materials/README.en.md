@@ -543,3 +543,8 @@ Customer cost, consumption, pricing, allocation, financing and exit multiples ar
 - [Darbond Q3 2026 report, pp. 6–7, 11–12](https://static.cninfo.com.cn/finalpage/2026-10-24/1225619255.PDF#page=6): consolidated balance sheet and operating cash flow.
 - [Hua Hai Cheng Ke 2025 annual report, pp. 343–344](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=343): target revenue, combination cost and acquisition accounting (original public disclosure of the same annual report cited in source [1]).
 - [Hua Hai Cheng Ke H1 2026 report, pp. 35, 39–40](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF#page=35): consolidated financial results and key subsidiary operating data.
+
+
+## Image credit
+
+[FMN Lab electro-optical integrated modulator](https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg) · FMNLab[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cropped and resized. Bond wires on an electro-optical integrated modulator; illustrative.

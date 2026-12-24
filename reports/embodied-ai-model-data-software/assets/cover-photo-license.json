@@ -1,0 +1,58 @@
+{
+  "work_title": "Robot arm works on a small component in a lab setting",
+  "creator": "Nenad Stojković (Shixart1985)",
+  "work_page": "https://commons.wikimedia.org/wiki/File:Robot_arm_works_on_a_small_component_in_a_lab_setting.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Robot_arm_works_on_a_small_component_in_a_lab_setting.jpg",
+  "license_code": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "verified_on": "2026-12-24",
+  "source_evidence": "Commons uploader explicitly licenses own photo under CC BY 2.0; matching creator and license in photo metadata; archive source, credit and crop disclosure. Photo is a workcell illustration; no identified individuals.",
+  "rights_scope": "Cover illustration only, not evidence for the case studies. Do not imply endorsement. Retain original author and license; source URLs and image license remain distinct from repo license.",
+  "local_original": "original.jpg",
+  "original_bytes": 8733581,
+  "original_sha256": "5dc1ab6cb3a808a57670ba1b829d4b4aaa056ef5830d4430bb2e87309248324a",
+  "original_width": 6048,
+  "original_height": 4024,
+  "rotation_degrees": 0,
+  "crop_box_px_left_top_right_bottom": [
+    0,
+    140,
+    6048,
+    3500
+  ],
+  "subject_zh": "机械臂在实验工作台操作部件，现场配有显示屏。",
+  "subject_en": "Robot arm handling a component at a lab bench equipped with a monitor.",
+  "creator_original_page": "https://nenadstojkovicart.com/image?id=19431794766a0f68650495b3.36676273",
+  "cover_ratio": [
+    9,
+    5
+  ],
+  "title": "Robot arm works on a small component in a lab setting",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Robot_arm_works_on_a_small_component_in_a_lab_setting.jpg",
+  "license": "CC BY 2.0",
+  "original_filename": "cover-photo-original.jpg",
+  "creator_url": "https://nenadstojkovicart.com/image?id=19431794766a0f68650495b3.36676273",
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "机械臂在实验工作台操作部件，现场配有显示屏。",
+  "context_en": "A robot arm handles a component at a lab bench equipped with a monitor.",
+  "original_dimensions": [
+    6048,
+    4024
+  ],
+  "oriented_dimensions": [
+    6048,
+    4024
+  ],
+  "crop_box": [
+    0,
+    140,
+    6048,
+    3500
+  ],
+  "cropped_dimensions": [
+    2250,
+    1250
+  ],
+  "cropped_sha256": "0a4aacf5aca357c02be52d9510227cd068d2f083f2a15da5401a0d35cc6364d2",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

@@ -1,0 +1,17 @@
+{
+  "short_title": "具身智能模型与数据软件研究",
+  "short_title_en": "Embodied AI software",
+  "masthead": "行业研究报告/具身智能",
+  "masthead_en": "Industry Research Report / Embodied Intelligence",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "具身智能模型与数据软件研究_中文版.pdf",
+  "output_en": "embodied-ai-software-report-en.pdf",
+  "cover_break_after": "具身智能模型、训练数据",
+  "cover_font_en": 22.0,
+  "cover_break_after_en": "Commercializing Embodied AI Models,"
+}

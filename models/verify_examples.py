@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the worked examples against the four published XLSX files. Python standard library."""
+"""Verify the worked examples against the six published XLSX files. Python standard library."""
 import csv
 import posixpath
 import zipfile
@@ -86,5 +86,104 @@ def robotics():
         near(annual,r["annual_total_wanyuan"],"0.000001"); near(annual*10000/good,r["cost_rmb_per_good_unit"],"0.0000001")
     print("Robotics: all ten TCO scenarios; one-shift manual case: 80,000 accepted units, CNY 1.353 per unit")
 
+
+HARDWARE_FILE = "humanoid_components_cost_evidence.xlsx"
+SOFTWARE_FILE = "embodied_ai_model_data_software_evidence.xlsx"
+
+
+def components():
+    s=Sheet(HARDWARE_FILE,"自制外购复算")
+    rows=table("reports/humanoid-components-cost/data/make-buy-scenario.csv")
+    fields=list(rows[0])[1:20]
+    for i,r in enumerate(rows,2):
+        j=str(i); v=lambda c:s.value(c+j)
+        for c,k in zip("BCDEFGHIJKLMNOPQRST",fields):near(v(c),r[k],"0.000000001")
+        f={"U":"(1-C{j})*N{j}","V":"C{j}+U{j}*O{j}","W":"P{j}+Q{j}+U{j}*R{j}+(1-V{j})*S{j}",
+           "X":"E{j}/F{j}+G{j}/H{j}+I{j}","Y":"L{j}+U{j}*M{j}",
+           "Z":"ROUNDDOWN(ROUND(J{j}*K{j}*60/Y{j},9),0)","AA":"ROUNDDOWN(ROUND(Z{j}*V{j},9),0)",
+           "AB":"MIN(B{j},AA{j})","AC":"B{j}-AB{j}","AD":"ROUNDUP(ROUND(AB{j}/V{j},9),0)",
+           "AE":"AC{j}=0","AF":"X{j}+AD{j}*W{j}","AG":"AF{j}/AB{j}","AH":"B{j}*AI{j}","AI":"D{j}+T{j}",
+           "AJ":'IF(AE{j},AH{j}-AF{j},"")'}
+        s.formulas({c+j: formula.format(j=j) for c,formula in f.items()})
+        rework=(1-v("C"))*v("N"); y=v("C")+rework*v("O")
+        variable=v("P")+v("Q")+rework*v("R")+(1-y)*v("S")
+        fixed=v("E")/v("F")+v("G")/v("H")+v("I")
+        minutes=v("L")+rework*v("M")
+        attempts=(v("J")*v("K")*60/minutes).quantize(D(".000000001")).to_integral_value(rounding=ROUND_FLOOR)
+        capacity=(attempts*y).quantize(D(".000000001")).to_integral_value(rounding=ROUND_FLOOR)
+        output=min(v("B"),capacity); required=(output/y).quantize(D(".000000001")).to_integral_value(rounding=ROUND_CEILING)
+        make=fixed+required*variable; buy=v("B")*(v("D")+v("T"))
+        for key,value in dict(final_yield=y,expected_variable_cost_per_initial_cny=variable,annual_fixed_cost_cny=fixed,
+            initial_attempt_capacity=attempts,good_unit_capacity=capacity,planned_good_output=output,unfilled_demand=v("B")-output,
+            initial_attempts_required=required,make_cost_for_planned_output_cny=make,make_cost_per_planned_good_cny=make/output,
+            buy_total_cost_for_demand_cny=buy).items():near(value,r[key],"0.000001")
+        feasible=output==v("B")
+        assert feasible==(r["make_full_demand_feasible"]=="TRUE")
+        if feasible: near(buy-make,r["buy_minus_make_cost_if_both_feasible_cny"],"0.000001")
+        else: assert not r["buy_minus_make_cost_if_both_feasible_cny"]
+        if r["scenario"]=="base":
+            near(make,7418092); near(buy-make,921908)
+    print("Components: all 15 make/buy scenarios; base CNY 7,418,092 vs 8,340,000; infeasible rows omit full-demand savings")
+
+
+def embodied_software():
+    s=Sheet(SOFTWARE_FILE,"API费用复算")
+    for i,r in enumerate(table("reports/embodied-ai-model-data-software/data/api_usage_scenarios.csv"),2):
+        j=str(i);v=lambda c:s.value(c+j)
+        cols={"B":"share_jobs_with_one_extra_retry","C":"monthly_jobs","D":"base_calls_per_job","E":"extra_calls_per_retry_job",
+              "G":"input_tokens_per_call","H":"output_tokens_per_call_incl_thinking","K":"input_usd_per_million","L":"output_usd_per_million"}
+        for c,k in cols.items():near(v(c),r[k])
+        s.formulas({c+j:x.format(j=j) for c,x in {"F":"C{j}*(D{j}+B{j}*E{j})","I":"F{j}*G{j}","J":"F{j}*H{j}","M":"I{j}*K{j}/1000000","N":"J{j}*L{j}/1000000","O":"M{j}+N{j}","P":"O{j}/C{j}"}.items()})
+        calls=v("C")*(v("D")+v("B")*v("E")); cost=calls*(v("G")*v("K")+v("H")*v("L"))/1000000
+        near(calls,r["monthly_calls"]);near(cost,r["total_usd_month"])
+        near(cost/v("C"),r["usd_per_job"])
+        if r["tariff_period"]=="2026_current" and v("B")==D(".2"):near(cost,128)
+
+    s=Sheet(SOFTWARE_FILE,"数据采集复算")
+    base=None
+    for i,r in enumerate(table("reports/embodied-ai-model-data-software/data/data_collection_scenarios.csv"),2):
+        j=str(i);v=lambda c:s.value(c+j)
+        cols={"B":"real_accepted_episodes","C":"sim_accepted_episodes","D":"cycle_min_per_real_attempt_incl_reset",
+              "E":"video_min_per_real_attempt_excl_reset","F":"scheduled_collection_share","G":"real_quality_pass_share",
+              "L":"collection_rmb_per_scheduled_hour","M":"label_rmb_per_raw_real_attempt","P":"sim_screen_pass_share",
+              "R":"sim_generation_screen_rmb_each","T":"sim_scene_setup_rmb","U":"governance_storage_rmb",
+              "V":"holdout_real_validation_rmb","W":"extra_validation_rmb"}
+        for c,k in cols.items():near(v(c),r[k])
+        s.formulas({c+j:x.format(j=j) for c,x in {"H":"ROUNDUP(ROUND(B{j}/G{j},9),0)","I":"H{j}*D{j}/60/F{j}",
+            "N":"I{j}*L{j}","O":"H{j}*M{j}","Q":"ROUNDUP(ROUND(C{j}/P{j},9),0)","S":"Q{j}*R{j}","X":"N{j}+O{j}+S{j}+T{j}+U{j}+V{j}+W{j}","Y":"$X$2-X{j}"}.items()})
+        a=(v("B")/v("G")).quantize(D(".000000001")).to_integral_value(rounding=ROUND_CEILING)
+        h=a*v("D")/60/v("F"); sim=(v("C")/v("P")).quantize(D(".000000001")).to_integral_value(rounding=ROUND_CEILING)
+        total=h*v("L")+a*v("M")+sim*v("R")+v("T")+v("U")+v("V")+v("W")
+        if base is None:base=total
+        near(a,r["raw_real_attempts"]);near(sim,r["raw_sim_generated_episodes"])
+        near(total,r["total_rmb"]);near(base-total,r["saving_relative_all_real_rmb"])
+        if r["scenario"]=="Hybrid": near(total,146250)
+        elif r["scenario"]=="Hybrid_extra_validation":near(total,176250)
+
+    s=Sheet(SOFTWARE_FILE,"多站复用复算")
+    for i,r in enumerate(table("reports/embodied-ai-model-data-software/data/software_reuse_scenarios.csv"),2):
+        j=str(i);v=lambda c:s.value(c+j)
+        for c,k in zip("ABCDEFG",list(r)[:7]):near(v(c),r[k])
+        s.formulas({c+j:x.format(j=j) for c,x in {"H":"(B{j}+D{j})*E{j}+F{j}","I":"(C{j}+D{j})*E{j}+F{j}",
+             "J":"A{j}*H{j}","K":"G{j}+A{j}*I{j}","N":"J{j}-K{j}", "O":'IF(H{j}>I{j},ROUNDUP(ROUND(G{j}/(H{j}-I{j}),9),0),"")'}.items()})
+        independent=(v("B")+v("D"))*v("E")+v("F")
+        shared=(v("C")+v("D"))*v("E")+v("F")
+        saving=v("A")*(independent-shared)-v("G")
+        near(independent,r["independent_per_site_rmb"]);near(shared,r["shared_marginal_rmb_per_site"]);near(saving,r["total_savings_shared_rmb"])
+        if independent>shared:
+            need=(v("G")/(independent-shared)).quantize(D(".000000001")).to_integral_value(rounding=ROUND_CEILING)
+            near(need,r["min_sites_nonnegative_savings"])
+            if v("C")==80:near(need,5)
+        else:assert not r["min_sites_nonnegative_savings"]
+
+    s=Sheet(SOFTWARE_FILE,"作者实验读数复算")
+    raw=Sheet(SOFTWARE_FILE,"模型实验原表")
+    for i,r in enumerate(table("reports/embodied-ai-model-data-software/data/model_scaling.csv"),2):
+        j=str(i)
+        s.formulas({c+j:x.format(j=j) for c,x in {"F":"B{j}/(D{j}*E{j})*100","G":"C{j}/(D{j}*E{j})*100"}.items()})
+        v=lambda c:raw.value(c+j)
+        near(v("F")/(v("D")*v("E"))*100,r["g1_op_success_pct"]);near(v("G")/(v("D")*v("E"))*100,r["g2_90d_success_pct"])
+    print("Embodied AI: 6 API, 3 data collection and 45 software reuse scenarios; 4 benchmark settings, 8 rates checked")
+
 if __name__=="__main__":
-    materials(); ai_chips(); inference(); robotics()
+    materials(); ai_chips(); inference(); robotics(); components(); embodied_software()

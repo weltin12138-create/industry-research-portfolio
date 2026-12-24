@@ -1,6 +1,6 @@
 # 可复算模型 · Financial and operating models
 
-四份 Excel 对应四篇公开研究，不另存一套数字。下载工作簿后，先另存副本，再改输入格，保留公式格和原始披露页。请用支持公式重算的电子表格软件打开；GitHub 的文件预览不计算公式。以下算例均为**作者设定的情景**，不是订单、报价、公司业绩或收益预测。
+六份 Excel 对应六篇公开研究，不另存一套数字。下载工作簿后，先另存副本，再改输入格，保留公式格和原始披露页。请用支持公式重算的电子表格软件打开；GitHub 的文件预览不计算公式。以下算例均为**作者设定的情景**，不是订单、报价、公司业绩或收益预测。
 
 | 问题 / Model | 工作表、输入与输出 |
 |---|---|
@@ -8,14 +8,19 @@
 | [国产 AI 芯片：验收、现金流与退出](../output/china_ai_chips_company_comparison.xlsx) | 在 `AI unit economics` 的 B2:D9 调整订单、供货及交付能力、验收率、净售价与成本；第 10、13、14 行分别给出验收量、扣除固定支出后的贡献和盈亏平衡验收量。`AI exit sensitivity` 的 B2:B12 是用于比较融资和退出条件的情景输入。 |
 | [半导体国产替代：单位推理成本](../output/semiconductor_substitution_evidence.xlsx) | 在 `情景复算` 的 B:I 输入设备价、折旧年限、年运维、设施功率、有效机时、电价、适配费和达标吞吐；J:M 输出电费、年总成本、全年达标输出和每百万达标词元的成本。先固定任务、质量和时延，再比较两套系统。 |
 | [工业人形机器人：工位成本、交付缺口和回款](../output/industrial_humanoid_robots_evidence.xlsx) | 在 `TCO情景复算` 的 C:R 输入班次、需求、设备及运营成本、工时、节拍和验收率；V、W、AC、AD 列分别是实际合格产量、数量缺口、每件成本和需求是否满足。`供应商现金假设` 与 `供应商现金月度复算` 将安装、验收、回款三件事分开计算。 |
+| [核心零部件：自制与外购成本](../output/humanoid_components_cost_evidence.xlsx) | 在 `自制外购复算` 的 B:T 列修改年需求、一次良率、外购价、设备工装投入、返工率与成本；V、AA、AC、AF、AH 列给出最终良率、合格产能、未满足需求、自制计划产出总成本、外购总成本。AJ 列只有自制满足全部需求时才比较两者的全量差额。 |
+| [具身智能模型、数据与软件：采集、API 与多站复用](../output/embodied_ai_model_data_software_evidence.xlsx) | `数据采集复算` 的 B:G、L:M、P、R、T:W 为采集及验证输入，X:Y 为总费用及省下的金额；`API费用复算` 的 B:E、G:H、K:L 为请求、词元和费率输入，O:P 为月账单和任务单位费用；`多站复用复算` 的 A:G 输入站数、工时和共同开发费，N:O 输出节省金额及最低站数。 |
 
-### 从输入走到结果 · Four worked checks
+### 从输入走到结果 · Six worked checks
 
 1. **材料：认证成本怎样影响首年账单？** 在客户成本表的候选方案中，25,000 片/月 × 80% × 12 个月 × 4 克/片 = 960 公斤/年。以 2,000 元/公斤计，材料采购是 192 万元；加上 12 万元认证费和 8 万元切换损失，首年是 **212 万元**。合格晶圆数为 235,200 片，折合 **9.01 元/合格片**。这是选定材料的成本，不是整片晶圆的制造成本。
 2. **芯片：4,800 张验收卡能覆盖固定支出吗？** 8,000 张订单、7,000 张供货能力和 6,000 张安装能力中，安装量先构成瓶颈；80% 验收率对应 4,800 张。每张贡献 12,000 元，合计 5,760 万元，比 6,000 万元固定现金支出少 **240 万元**；盈亏平衡量为 **5,000 张验收卡**。若初始持股 10% 且被两轮融资各稀释 20%，终局持股为 6.4%；5,000 万元投入要回收 3 倍，所需退出股权价值约 **23.44 亿元**。这是静态毛回款倍数计算，非年化回报。
 3. **推理：设备便宜，单位成本会怎样？** 首年候选设备采购 90 万元，折旧 3 年，年运维 20 万元，适配费 10 万元，电费 5.76 万元。年总成本 **65.76 万元**，除以 6,000 小时 × 3,600 秒 × 1,500 达标词元/秒，得到 **20.30 元/百万达标输出词元**。同年基准为 15.00 元；候选后续年度不再计首年适配费，降至 17.21 元。底表见[推理成本四组情景](../reports/semiconductor-substitution/data/technical_scenarios.csv)。
 4. **工位：用实际合格数还是理论产能？** 单班人工方案年排班 2,000 小时，理论达标产能 127,360 件，需求仅 80,000 件，因此分母为 80,000。10.824 万元年总成本，对应 **1.353 元/合格件**。若产能低于需求，还要查看缺口；只比每件成本会漏掉无法交付的订单。底表见[工位情景表](../reports/industrial-humanoid-robots/data/tco_scenarios.csv)。
 
-**English quick start.** Copy the original workbook; change the assumptions in the input ranges above, not the recorded filings or output formulas. Start with delivered and accepted units when comparing operating economics; use actual receipts when measuring cash. The four examples cover cost per qualified wafer, break-even card acceptance and dilution, inference cost per million qualified output tokens, and cost per accepted factory unit. Values are illustrative, with currencies and physical units as indicated. See the [source-linked datasets](../datasets/README.md) for observations rather than scenarios.
+5. **零部件：需求足够，自制一定便宜吗？** 在基准情景，一次良率 92%，初次不良件中一半返工、返工成功率 75%，最终良率为 95%。需求 6,000 件，需要 6,316 次初始加工，期内最大合格产能为 17,943 件。自制总成本 741.8092 万元，外购总成本 834 万元，前者低 **92.1908 万元**。若将需求提至 18,000 件，产能缺口 57 件；此时不比较覆盖不同产量的两个全量成本。底表见[自制外购情景](../reports/humanoid-components-cost/data/make-buy-scenario.csv)。
+6. **软件：重复站点与数据复用能否降低费用？** 混合采集假设 3,000 条真实合格记录及 3,000 条仿真合格记录，总成本 **146,250 元**，较全真实采集 170,000 元节省 23,750 元；若增加 30,000 元真实验证，成本升至 176,250 元。仅在同一未参与训练的真实测试集达标时才比较。另一个多站情景中，独立适配成本 135,000 元/站，共享后的边际成本 63,000 元/站，共同开发费 300,000 元，至少 **5 个达标站点** 才会节省总费用。API 的 10,000 项月任务、基础每项 3 次调用，其中 20% 额外调用一次，对应 32,000 次调用；按当期公开费率及设定词元量，月账单 128 美元。详见[数据采集](../reports/embodied-ai-model-data-software/data/data_collection_scenarios.csv)、[复用情景](../reports/embodied-ai-model-data-software/data/software_reuse_scenarios.csv)、[API 费用](../reports/embodied-ai-model-data-software/data/api_usage_scenarios.csv)。
 
-**复核 / Verification.** 在仓库根目录运行 `python models/verify_examples.py`。脚本读取这四个 Excel 的实际输入及对应公式单元格，用独立算式核对上面的结果，并与原情景 CSV 对照。仅需 Python 3.8+，不调用网络，也不修改工作簿。这是指定算例的核验，不是对每个电子表格单元格的审计。
+**English quick start.** Copy the original workbook; change the assumptions in the input ranges above, not the recorded filings or output formulas. Start with delivered and accepted units when comparing operating economics; use actual receipts when measuring cash. The six examples cover cost per qualified wafer, break-even card acceptance and dilution, inference cost per million qualified output tokens, cost per accepted factory unit, make-or-buy decisions subject to yield and throughput, and data/API/multi-site software cost. The latter two compare equivalent qualified output; announced tariffs or contracts are not actual deployment costs. Values are illustrative, with currencies and physical units as indicated. See the [source-linked datasets](../datasets/README.md) for observations rather than scenarios.
+
+**复核 / Verification.** 在仓库根目录运行 `python models/verify_examples.py`。脚本读取这六个 Excel 的实际输入及对应公式单元格，用独立算式核对上面的结果，并与原情景 CSV 对照。仅需 Python 3.8+，不调用网络，也不修改工作簿。这是指定算例和新增工作簿中多组情景的核验，不是对每个电子表格单元格的审计。

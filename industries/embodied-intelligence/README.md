@@ -4,5 +4,6 @@
 
 | 报告 | 阅读 | 下载资料 |
 | --- | --- | --- |
-| [工业人形机器人的商业化研究：从工厂验证到规模交付](../../reports/industrial-humanoid-robots/README.md) | [中文](../../reports/industrial-humanoid-robots/README.md) · [English](../../reports/industrial-humanoid-robots/README.en.md) | [中文 PDF（19页）](../../output/industrial-humanoid-robots-report-zh.pdf) · [英文 PDF（23页）](../../output/industrial-humanoid-robots-report-en.pdf) · [Excel](../../output/industrial_humanoid_robots_evidence.xlsx) |
-
+| [工业人形机器人的商业化研究：从工厂验证到规模交付](../../reports/industrial-humanoid-robots/README.md) | [中文](../../reports/industrial-humanoid-robots/README.md) · [English](../../reports/industrial-humanoid-robots/README.en.md) | [中文 PDF](../../output/industrial-humanoid-robots-report-zh.pdf) · [英文 PDF](../../output/industrial-humanoid-robots-report-en.pdf) · [Excel](../../output/industrial_humanoid_robots_evidence.xlsx) |
+| [具身智能核心零部件产业链与成本研究](../../reports/humanoid-components-cost/README.md) | [中文](../../reports/humanoid-components-cost/README.md) · [English](../../reports/humanoid-components-cost/README.en.md) | [中文 PDF](../../output/humanoid-components-cost-report-zh.pdf) · [英文 PDF](../../output/humanoid-components-cost-report-en.pdf) · [Excel](../../output/humanoid_components_cost_evidence.xlsx) |
+| [具身智能模型、训练数据与软件平台商业化研究](../../reports/embodied-ai-model-data-software/README.md) | [中文](../../reports/embodied-ai-model-data-software/README.md) · [English](../../reports/embodied-ai-model-data-software/README.en.md) | [中文 PDF](../../output/embodied-ai-model-data-software-report-zh.pdf) · [英文 PDF](../../output/embodied-ai-model-data-software-report-en.pdf) · [Excel](../../output/embodied_ai_model_data_software_evidence.xlsx) |

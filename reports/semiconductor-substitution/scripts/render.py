@@ -5,6 +5,7 @@ from html import escape
 from lxml import html, etree
 from weasyprint import HTML, CSS
 from theme import load_theme
+from cover_photo import strip_credit, finish_render
 ROOT=Path(__file__).resolve().parents[1]
 CSS_BASE=r'''
 @page {size:A4;margin:20mm 19mm 18mm;
@@ -163,7 +164,7 @@ def render(lang="zh"):
     DOC=ROOT/("README.en.md" if en else "README.md")
     cfg=json.loads((ROOT/'report.json').read_text())
     OUT=ROOT/"output"/cfg.get("output_"+lang,"semiconductor-substitution-report-en.pdf" if en else "半导体国产替代研究_中文版_V2.pdf")
-    md=DOC.read_text()
+    md=strip_credit(DOC.read_text())
     raw=subprocess.check_output(['pandoc','-f','gfm+raw_html-tex_math_dollars','-t','html5','--wrap=none'],input=md.encode()).decode()
     doc=html.fragment_fromstring(raw,create_parent='div')
     title=text(next(e for e in doc if e.tag=='h1'))
@@ -239,6 +240,7 @@ def render(lang="zh"):
     (qa/'render-metadata.json').write_text(json.dumps(dict(lang=lang,title=title,keywords=kw,titles=titles,units=units,figure_sources=srcs),ensure_ascii=False,indent=2))
     OUT.parent.mkdir(exist_ok=True)
     HTML(string=full,base_url=ROOT.as_uri()+'/').write_pdf(OUT,stylesheets=[CSS(string=CSS_BASE+CSS_V6+CSS_V8+CSS_V11+XCSS+theme_css)])
+    finish_render(OUT,ROOT,lang)
     print(OUT,OUT.stat().st_size)
 if __name__=='__main__':
     import argparse

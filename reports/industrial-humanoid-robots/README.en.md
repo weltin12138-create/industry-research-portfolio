@@ -470,3 +470,8 @@ Customer cost and supplier delivery scenarios use the author's assumptions and d
 - [Unitree prospectus](https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=146): PDF pages 146–147 and 207–208: shipments, sales volume, revenue and volume-price changes.
 
 
+
+
+## Image credit
+
+[AI and Humanoid Robotics Projects in EU: CRIS iCub Production Lab (P-058324, image P058324-119830)](https://commons.wikimedia.org/wiki/File:P058324-119830.jpg)[ · © European Union, 2026 / Piero Cruciatti](https://audiovisual.ec.europa.eu/en/photo/P-058324~2F00-19)[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cropped and resized. Photographed June 2022 in the iCub research lab, not a customer deployment.

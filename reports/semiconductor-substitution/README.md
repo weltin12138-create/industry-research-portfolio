@@ -429,3 +429,8 @@ DDR 与 LPDDR 合计占长鑫 2026 年上半年营业收入的 98.24%，反映�
 - [英伟达：截至 2026 年 10 月 25 日的季度报告](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)，见经营分析与风险因素中 H200 对华销售情况。
 - [中芯国际：2026 年第三季度业绩](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf#page=4)，PDF 第 4–5 页列示合并业绩、标准晶圆出货量和产能利用率。
 
+
+
+## 图片来源
+
+[5C2A5960R – Silicon Wafer 20200519](https://commons.wikimedia.org/wiki/File:5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg)[ · Rob Bulmahn](https://www.flickr.com/photos/rbulmahn/49914473856/)[ · CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 原图经等比裁切与缩放。 硅晶圆示意照片，非报告案例工厂。

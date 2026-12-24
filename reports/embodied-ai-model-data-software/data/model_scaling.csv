@@ -1,0 +1,5 @@
+﻿joint_training_data_hours,g1_op_success_pct,g2_90d_success_pct,tasks_per_robot_per_scale,trials_per_task,g1_op_success_count,g2_90d_success_count,source_id,source_url,location,classification
+300,17.1,13.4,100,10,171,134,T01,https://arxiv.org/html/2609.05588v3,"Section 5.2.1, Figure 9, Appendix C Table 8",作者未见场景真实机器人零样本实验；联合训练数据时长；非总训练投入、工厂产出
+1200,22.6,21.0,100,10,226,210,T01,https://arxiv.org/html/2609.05588v3,"Section 5.2.1, Figure 9, Appendix C Table 8",作者未见场景真实机器人零样本实验；联合训练数据时长；非总训练投入、工厂产出
+5000,27.3,23.5,100,10,273,235,T01,https://arxiv.org/html/2609.05588v3,"Section 5.2.1, Figure 9, Appendix C Table 8",作者未见场景真实机器人零样本实验；联合训练数据时长；非总训练投入、工厂产出
+30000,44.1,31.1,100,10,441,311,T01,https://arxiv.org/html/2609.05588v3,"Section 5.2.1, Figure 9, Appendix C Table 8",作者未见场景真实机器人零样本实验；联合训练数据时长；非总训练投入、工厂产出

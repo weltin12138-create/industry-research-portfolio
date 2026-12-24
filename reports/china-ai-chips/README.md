@@ -583,3 +583,8 @@
 - [寒武纪 2026 年三季报，巨潮资讯](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF)，PDF 第 6–7、11 页，期末存货、预付款项、应付项目及经营现金流。
 - [壁仞 2025 年年报中文版，港交所](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf)，PDF 第 137 页为大客户与收入披露，第 139 页为收入确认政策。
 - [地平线 2026 年半年报，港交所](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000842.pdf)，PDF 第 11–14 页，持续经营业务收入及毛利。
+
+
+## 图片来源
+
+[ROCK 5 Model B](https://commons.wikimedia.org/wiki/File:ROCK_5_Model_B.jpg) · Stang[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图经等比裁切与缩放。 搭载国产瑞芯微RK3588（集成NPU）的单板计算机；端侧AI示意，非数据中心训练卡。

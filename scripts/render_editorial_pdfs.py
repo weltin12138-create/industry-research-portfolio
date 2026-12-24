@@ -8,6 +8,7 @@ from html import escape
 from lxml import html, etree
 from weasyprint import HTML, CSS
 from theme import load_theme
+from cover_photo import strip_credit, finish_render
 ROOT=Path(__file__).resolve().parents[1]
 CSS_BASE=r'''
 @page {size:A4;margin:20mm 19mm 18mm;
@@ -143,8 +144,9 @@ def classadd(e,c):e.set('class',((e.get('class') or '')+' '+c).strip())
 
 def text(el):return ' '.join(el.text_content().split())
 def render(report,lang):
+    canonical={'packaging':'advanced-packaging-materials','ai-chips':'china-ai-chips'}.get(report.name,report.name)
     en=lang=='en'; inp=report/('README.en.md' if en else 'README.md')
-    md=inp.read_text(encoding='utf-8');v6=True;v11=en or report.name!='china-ai-chips';keywords=''
+    md=strip_credit(inp.read_text(encoding='utf-8'));v6=True;v11=en or canonical!='china-ai-chips';keywords=''
     # Pandoc leaves explicit named anchors and builds stable HTML for existing tables and vector charts.
     raw=subprocess.check_output(['pandoc','-f','gfm+raw_html-tex_math_dollars','-t','html5','--wrap=none'],input=md.encode()).decode()
     doc=html.fragment_fromstring(raw,create_parent='div'); nodes=list(doc)
@@ -203,7 +205,7 @@ def render(report,lang):
                 # Citation anchors and public evidence URLs remain clickable.
                 a.attrib.pop('href',None)
             elif href in ('source_log.csv','data/company_financials.csv','company_comparison.csv'):
-                a.set('href',f'https://github.com/weltin12138-create/industry-research-portfolio/blob/cfe75236e4f8bfd8940f03042369106de8dffde1/reports/{report.name}/{href}')
+                a.set('href',f'https://github.com/weltin12138-create/industry-research-portfolio/blob/cfe75236e4f8bfd8940f03042369106de8dffde1/reports/{canonical}/{href}')
         cur=None
         for e in list(s):
             t=text(e)
@@ -239,7 +241,7 @@ def render(report,lang):
             if (not v11 and num in ('03','04','05','07','08','09','12','13','19','24')) or v11:
                 # Keep the newly combined explanation of the data bridge with its real exhibit.
                 follow=ex.getnext()
-                if follow is not None and follow.tag=='p' and text(follow) and not text(follow).startswith(('资料来源：','Sources:','Source:')) and ((not v11 and (num in ('04','13') or len(text(follow))<=330)) or (v11 and ((en and report.name=='china-ai-chips' and num in ('03','04','05','06','07','10')) or (report.name=='advanced-packaging-materials' and num=='07') or len(text(follow))<=(480 if en else 300) or (report.name=='china-ai-chips' and num=='04')))):
+                if follow is not None and follow.tag=='p' and text(follow) and not text(follow).startswith(('资料来源：','Sources:','Source:')) and ((not v11 and (num in ('04','13') or len(text(follow))<=330)) or (v11 and ((en and canonical=='china-ai-chips' and num in ('03','04','05','06','07','10')) or (canonical=='advanced-packaging-materials' and num=='07') or len(text(follow))<=(480 if en else 300) or (canonical=='china-ai-chips' and num=='04')))):
                     follow.set('class','readout');ex.append(follow)
 
         first=sec.find('h2');nxt=first.getnext() if first is not None else None
@@ -266,8 +268,8 @@ def render(report,lang):
                 if newhtml!=oldhtml:sec.replace(el,html.fragment_fromstring(newhtml))
         for sec in sections:
             h=sec.find('h2')
-            if h is None or not re.match(r'^(03|04|05|06|07|08)\s+' if en and report.name=='china-ai-chips' else r'^(03|04|05)\s+' if report.name!='china-ai-chips' else r'^(04|05|07)\s+',text(h)):continue
-            if v11 and report.name!='china-ai-chips' and not re.match(r'^(03|04|05)\s+',text(h)):continue
+            if h is None or not re.match(r'^(03|04|05|06|07|08)\s+' if en and canonical=='china-ai-chips' else r'^(03|04|05)\s+' if canonical!='china-ai-chips' else r'^(04|05|07)\s+',text(h)):continue
+            if v11 and canonical!='china-ai-chips' and not re.match(r'^(03|04|05)\s+',text(h)):continue
             children=list(sec);pos=children.index(h)
             end=next((i for i,x in enumerate(children[pos:],pos) if 'exhibit' in x.get('class','').split()),None)
             if end is None:continue
@@ -298,7 +300,7 @@ def render(report,lang):
         bdy=etree.Element('div',{'class':'article-intro'});
         for el in intros:bdy.append(el)
     else:bdy=None
-    is_chip=report.name=='china-ai-chips';short=(('China’s AI chips and accelerators' if en else '国产 AI 芯片与加速器') if is_chip else ('Advanced packaging materials' if en else '先进封装材料'))
+    is_chip=canonical=='china-ai-chips';short=(('China’s AI chips and accelerators' if en else '国产 AI 芯片与加速器') if is_chip else ('Advanced packaging materials' if en else '先进封装材料'))
     # Set deliberate headline breaks at clause boundaries, rather than splitting a Chinese word.
     headline=escape(title)
     if not en:
@@ -320,28 +322,32 @@ def render(report,lang):
     if bdy is not None:cover+=etree.tostring(bdy,encoding='unicode',method='html')
     bodyclass=' class="v6-preview v8-preview v11-preview"' if v11 else ' class="v6-preview v8-preview"'
     htmltext=f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="UTF-8"><title>{escape(title)}</title><meta name="author" content="Guanqi Shao"><meta name="description" content="Independent industry research; data as of 1 December 2026"></head><body{bodyclass}>'+cover+''.join(etree.tostring(s,encoding='unicode',method='html') for s in sections)+'</body></html>'
-    out=report/'output'/f'{report.name}-report-{lang}.pdf';out.parent.mkdir(exist_ok=True)
+    out=report/'output'/f'{canonical}-report-{lang}.pdf';out.parent.mkdir(exist_ok=True)
     HTML(string=htmltext,base_url=report.as_uri()+'/').write_pdf(out,stylesheets=[CSS(string=CSS_BASE+CSS_V6+CSS_V8+(CSS_V11 if v11 else '')+theme_css)])
+    finish_render(out,report,lang)
+    (ROOT/'output').mkdir(exist_ok=True)
     shutil.copy2(out, ROOT/'output'/out.name)
     print(out)
 if __name__=='__main__':
     import argparse
     ap=argparse.ArgumentParser(description='Render independent industry research reports')
-    ap.add_argument('--report',choices=('advanced-packaging-materials','china-ai-chips','semiconductor-substitution','industrial-humanoid-robots'))
+    ap.add_argument('--report',choices=('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software'))
     ap.add_argument('--lang',choices=('zh','en'))
     args=ap.parse_args()
     for report in sorted((ROOT/'reports').iterdir()):
-        if not report.is_dir() or not (report/'README.md').exists() or (args.report and report.name!=args.report):continue
+        if report.name not in ('advanced-packaging-materials', 'china-ai-chips', 'semiconductor-substitution', 'industrial-humanoid-robots', 'humanoid-components-cost', 'embodied-ai-model-data-software') or not report.is_dir() or not (report/'README.md').exists() or (args.report and report.name!=args.report):continue
         for lang in ([args.lang] if args.lang else ['zh','en']):
-            if report.name=='semiconductor-substitution':
+            if report.name in ('substitution','semiconductor-substitution'):
                 import sys
                 subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
                 f=report/'output'/f'semiconductor-substitution-report-{lang}.pdf'
+                (ROOT/'output').mkdir(exist_ok=True)
                 shutil.copy2(f,ROOT/'output'/f.name)
-            elif report.name=='industrial-humanoid-robots':
+            elif report.name in ('industrial-humanoid-robots','humanoid-components-cost','embodied-ai-model-data-software'):
                 import sys,json
                 subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
                 cfg=json.loads((report/'report.json').read_text(encoding='utf-8'))
                 f=report/'output'/cfg['output_'+lang]
-                shutil.copy2(f,ROOT/'output'/f'industrial-humanoid-robots-report-{lang}.pdf')
+                (ROOT/'output').mkdir(exist_ok=True)
+                shutil.copy2(f,ROOT/'output'/f'{report.name}-report-{lang}.pdf')
             else:render(report,lang)

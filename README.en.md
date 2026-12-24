@@ -6,7 +6,7 @@
 
 A personal research portfolio by Guanqi Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
 
-The portfolio currently contains **four bilingual studies, eight PDFs and four editable Excel workbooks**, with traceable sources, original charts and editable report text. Five standalone CSV datasets contain 181 records.
+The portfolio currently contains **six bilingual studies, twelve PDFs and six editable Excel workbooks**, with traceable sources, original charts and editable report text. Eight standalone CSV datasets contain 450 records.
 
 **Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md)
 
@@ -22,7 +22,7 @@ This study follows export controls, supply-chain capabilities and computing gaps
 
 ![Illustrative scenario: unit inference costs for two systems](reports/semiconductor-substitution/assets/tech-model-cost.en.svg)
 
-[English PDF · 21 pp.](output/semiconductor-substitution-report-en.pdf) · [中文 PDF · 14 页](output/semiconductor-substitution-report-zh.pdf) · [Editable English text](reports/semiconductor-substitution/README.en.md) · [中文正文](reports/semiconductor-substitution/README.md) · [Excel model](output/semiconductor_substitution_evidence.xlsx) · [Numbered sources](reports/semiconductor-substitution/source_log.csv)
+[English PDF](output/semiconductor-substitution-report-en.pdf) · [中文 PDF](output/semiconductor-substitution-report-zh.pdf) · [Editable English text](reports/semiconductor-substitution/README.en.md) · [中文正文](reports/semiconductor-substitution/README.md) · [Excel model](output/semiconductor_substitution_evidence.xlsx) · [Numbered sources](reports/semiconductor-substitution/source_log.csv)
 
 ### 02　China’s domestic AI accelerators
 
@@ -32,7 +32,7 @@ Cambricon reported that four new major customers collectively made up about 69.6
 
 ![Cambricon 2025 sales by customer group](reports/china-ai-chips/assets/cohort.en.svg)
 
-[English PDF · 26 pp.](output/china-ai-chips-report-en.pdf) · [中文 PDF · 20 页](output/china-ai-chips-report-zh.pdf) · [Editable English text](reports/china-ai-chips/README.en.md) · [中文正文](reports/china-ai-chips/README.md) · [Excel model](output/china_ai_chips_company_comparison.xlsx) · [Numbered sources](reports/china-ai-chips/source_log.csv)
+[English PDF](output/china-ai-chips-report-en.pdf) · [中文 PDF](output/china-ai-chips-report-zh.pdf) · [Editable English text](reports/china-ai-chips/README.en.md) · [中文正文](reports/china-ai-chips/README.md) · [Excel model](output/china_ai_chips_company_comparison.xlsx) · [Numbered sources](reports/china-ai-chips/source_log.csv)
 
 ### 03　Advanced packaging materials
 
@@ -42,7 +42,7 @@ Aisen’s plating solutions and related reagents margin fell from 44.82% to 38.7
 
 ![Gross margins for two Aisen product categories](reports/advanced-packaging-materials/assets/mix.en.svg)
 
-[English PDF · 21 pp.](output/advanced-packaging-materials-report-en.pdf) · [中文 PDF · 19 页](output/advanced-packaging-materials-report-zh.pdf) · [Editable English text](reports/advanced-packaging-materials/README.en.md) · [中文正文](reports/advanced-packaging-materials/README.md) · [Excel model](output/company_comparison.xlsx) · [Numbered sources](reports/advanced-packaging-materials/source_log.csv)
+[English PDF](output/advanced-packaging-materials-report-en.pdf) · [中文 PDF](output/advanced-packaging-materials-report-zh.pdf) · [Editable English text](reports/advanced-packaging-materials/README.en.md) · [中文正文](reports/advanced-packaging-materials/README.md) · [Excel model](output/company_comparison.xlsx) · [Numbered sources](reports/advanced-packaging-materials/source_log.csv)
 
 ### 04　Industrial humanoid robots
 
@@ -52,23 +52,55 @@ The report starts from real factory deployments, same-task economics, delivery a
 
 ![Illustrative scenario: supplier cash position under alternative payment delays](reports/industrial-humanoid-robots/assets/supplier-cash-scenarios.en.svg)
 
-[English PDF · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) · [中文 PDF · 19 页](output/industrial-humanoid-robots-report-zh.pdf) · [Editable English text](reports/industrial-humanoid-robots/README.en.md) · [中文正文](reports/industrial-humanoid-robots/README.md) · [Excel model](output/industrial_humanoid_robots_evidence.xlsx) · [Numbered sources](reports/industrial-humanoid-robots/source_log.csv)
+[English PDF](output/industrial-humanoid-robots-report-en.pdf) · [中文 PDF](output/industrial-humanoid-robots-report-zh.pdf) · [Editable English text](reports/industrial-humanoid-robots/README.en.md) · [中文正文](reports/industrial-humanoid-robots/README.md) · [Excel model](output/industrial_humanoid_robots_evidence.xlsx) · [Numbered sources](reports/industrial-humanoid-robots/source_log.csv)
+
+### 05　Core components and manufacturing costs for embodied AI
+
+**How do component procurement, qualification and the make-or-buy decision affect manufacturing economics?**
+
+Using public disclosures from Unitree, Leader Harmonious Drive and component suppliers, this study examines transmission, sensing and actuation supply chains, supplier qualification and production economics. Unitree's disclosed 2025 group raw-material procurement mix covers all products; the chart presents this company-wide measure alongside an independently reproducible make-or-buy scenario for a qualified component.
+
+![Unitree's 2025 raw-material procurement mix for all product lines](reports/humanoid-components-cost/assets/unitree-procurement.en.svg)
+
+[English PDF](output/humanoid-components-cost-report-en.pdf) · [中文 PDF](output/humanoid-components-cost-report-zh.pdf) · [Editable English text](reports/humanoid-components-cost/README.en.md) · [中文正文](reports/humanoid-components-cost/README.md) · [Excel model](output/humanoid_components_cost_evidence.xlsx) · [Numbered sources](reports/humanoid-components-cost/data/source_log.csv)
+
+### 06　Embodied AI models, training data and software platforms
+
+**How can improvements in models and data become repeatable deployments and commercial revenue?**
+
+The study compares model experiment results, data procurement, simulation and validation, platform pricing and cross-site software reuse. The GE-Act 2.0 authors' published joint-training experiment reports unseen-task success rates on two robots at four training-data durations, providing a defined experimental comparison. The workbook explores illustrative API usage, data collection and software reuse scenarios separately.
+
+![GE-Act 2.0 published experiment: training data duration and unseen-task success rate](reports/embodied-ai-model-data-software/assets/model-scaling.en.svg)
+
+[English PDF](output/embodied-ai-model-data-software-report-en.pdf) · [中文 PDF](output/embodied-ai-model-data-software-report-zh.pdf) · [Editable English text](reports/embodied-ai-model-data-software/README.en.md) · [中文正文](reports/embodied-ai-model-data-software/README.md) · [Excel model](output/embodied_ai_model_data_software_evidence.xlsx) · [Numbered sources](reports/embodied-ai-model-data-software/source_log.csv)
 
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
 - [Inference benchmark readings](datasets/ai-inference-benchmarks.csv) (6 approximate chart observations), [export-control records](datasets/export-control-timeline.csv) (15 records) and [robotics evidence](datasets/robotics-evidence.csv) (26 observations)
-- [Editable financial models and four worked checks](models/README.md): material qualification economics, card acceptance and equity return, inference unit costs, and factory-task TCO
+- [Humanoid component supply-chain evidence](datasets/humanoid-components.csv) (174 records), [embodied AI software evidence](datasets/embodied-ai-software-evidence.csv) (87 records) and [model benchmark readings](datasets/embodied-ai-model-benchmarks.csv) (8 records)
+- [Editable financial models and six worked checks](models/README.md): material qualification economics, card acceptance and equity return, inference unit costs, factory-task TCO, component make-or-buy economics, and model/data/software commercialization
 - [Investment research toolkit](templates/research-toolkit.md): due-diligence checklist, investment memo, source log and company comparison
 
 The datasets are dated, source-linked research snapshots, not live market feeds. Each row retains its evidence locator and definitions. Run `python datasets/build.py --check` and `python models/verify_examples.py` to reproduce dataset outputs and model examples offline.
 
 ## Evidence and reproducibility
 
-Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution and industrial humanoid robots.
+Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, and embodied AI models/data/software.
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
+
+## Cover photographs and permissions
+
+All six reports use a sourced real photograph as a cover illustration, not as evidence of a particular case company or deployment. Each report’s photo credit identifies the original author, work, license or public-information reuse policy, and modifications. These rights are separate from other repository materials.
+
+- [advanced-packaging-materials — image credit](reports/advanced-packaging-materials/PHOTO-CREDIT.md): FMNLab; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [china-ai-chips — image credit](reports/china-ai-chips/PHOTO-CREDIT.md): Stang; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [semiconductor-substitution — image credit](reports/semiconductor-substitution/PHOTO-CREDIT.md): Rob Bulmahn; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- [industrial-humanoid-robots — image credit](reports/industrial-humanoid-robots/PHOTO-CREDIT.md): © European Union, 2026 / Piero Cruciatti; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [humanoid-components-cost — image credit](reports/humanoid-components-cost/PHOTO-CREDIT.md): National Institute of Standards and Technology (NIST); [NIST public-information reuse policy (US government work)](https://www.nist.gov/copyrights-disclaimers).
+- [embodied-ai-model-data-software — image credit](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md): Nenad Stojković (Shixart1985); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).

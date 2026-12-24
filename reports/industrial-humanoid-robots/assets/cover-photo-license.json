@@ -1,0 +1,60 @@
+{
+  "work_title": "AI and Humanoid Robotics Projects in EU: CRIS iCub Production Lab (P-058324, image P058324-119830)",
+  "creator": "© European Union, 2026 / Piero Cruciatti",
+  "work_page": "https://commons.wikimedia.org/wiki/File:P058324-119830.jpg",
+  "creator_original_page": "https://audiovisual.ec.europa.eu/en/photo/P-058324~2F00-19",
+  "original_first_party_record": "https://audiovisual.ec.europa.eu/en/photo/P-058324~2F00-19",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/P058324-119830.jpg",
+  "license_code": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "verified_on": "2026-12-24",
+  "work_date": "2022-06-14",
+  "source_evidence": "Photographer named in original image rights metadata as EU/Piero Cruciatti and © EU. Wikimedia Commons reviewer Sikander checked the original EU audiovisual report and confirmed license 2024-01-21. EC official copyright policy: https://commission.europa.eu/legal-notice_en and https://audiovisual.ec.europa.eu/en/copyrights. Do not imply endorsement or that this R&D photo is a deployment at a customer. Independent review visually and numerically matched the official EU thumbnail of record P-058324/00-19 to this file.",
+  "rights_scope": "Cover illustration only, not evidence for the case studies. Do not imply endorsement. Retain original author and license; source URLs and image license remain distinct from repo license.",
+  "local_original": "original.jpg",
+  "original_bytes": 9193847,
+  "original_sha256": "dfad4f9b79dab73aeb364b4fc2c1ddbba87c59322ae9d9aecd513670093a9e20",
+  "original_width": 4500,
+  "original_height": 3000,
+  "rotation_degrees": 0,
+  "cover_ratio": [
+    9,
+    5
+  ],
+  "crop_box_px_left_top_right_bottom": [
+    0,
+    180,
+    4500,
+    2680
+  ],
+  "subject_zh": "意大利热那亚iCub机器人实验室研究场景，非工业客户交付现场。",
+  "subject_en": "iCub research lab in Genoa, not a customer deployment.",
+  "title": "AI and Humanoid Robotics Projects in EU: CRIS iCub Production Lab (P-058324, image P058324-119830)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:P058324-119830.jpg",
+  "license": "CC BY 4.0",
+  "original_filename": "cover-photo-original.jpg",
+  "creator_url": "https://audiovisual.ec.europa.eu/en/photo/P-058324~2F00-19",
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "摄于2022年6月；iCub研究实验室，非工业客户交付现场。",
+  "context_en": "Photographed June 2022 in the iCub research lab, not a customer deployment.",
+  "original_dimensions": [
+    4500,
+    3000
+  ],
+  "oriented_dimensions": [
+    4500,
+    3000
+  ],
+  "crop_box": [
+    0,
+    180,
+    4500,
+    2680
+  ],
+  "cropped_dimensions": [
+    2250,
+    1250
+  ],
+  "cropped_sha256": "a54fb698ece3ed5ee8e2b9bee2c31e18af58e77567995f608e3a96886af244bb",
+  "changes": "Proportional cropping and resizing; original colors retained."
+}

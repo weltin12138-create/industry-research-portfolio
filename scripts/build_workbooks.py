@@ -238,3 +238,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output'/'工业人形机器人_研究底表与情景复算.xlsx'
             shutil.copy2(src,ROOT/'output'/'industrial_humanoid_robots_evidence.xlsx')
+
+        elif report.name=='humanoid-components-cost' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/核心零部件与成本_研究底表与情景复算.xlsx'
+            shutil.copy2(src,ROOT/'output'/'humanoid_components_cost_evidence.xlsx')
+
+        elif report.name=='embodied-ai-model-data-software' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/具身智能模型与数据软件_研究底表与情景复算.xlsx'
+            shutil.copy2(src,ROOT/'output'/'embodied_ai_model_data_software_evidence.xlsx')

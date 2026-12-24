@@ -1,0 +1,18 @@
+{
+  "short_title": "人形机器人核心零部件研究",
+  "short_title_en": "Humanoid components",
+  "masthead": "行业研究报告/具身智能",
+  "masthead_en": "Industry Research Report / Embodied Intelligence",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [
+    "16",
+    "21"
+  ],
+  "break_before_section": [],
+  "output_zh": "核心零部件与成本研究_中文版.pdf",
+  "output_en": "humanoid-components-report-en.pdf",
+  "cover_font_en": 24.5
+}

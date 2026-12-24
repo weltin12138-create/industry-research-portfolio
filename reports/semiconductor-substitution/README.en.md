@@ -430,3 +430,8 @@ Open-source benchmark values are approximate readings; training device-hours, ra
 - [SMIC: Q3 2026 results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf#page=4): PDF pages 4–5 show consolidated results, equivalent wafer shipments and capacity utilization.
 
 
+
+
+## Image credit
+
+[5C2A5960R – Silicon Wafer 20200519](https://commons.wikimedia.org/wiki/File:5C2A5960R_%E2%80%93_Silicon_Wafer_20200519.jpg)[ · Rob Bulmahn](https://www.flickr.com/photos/rbulmahn/49914473856/)[ · CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Cropped and resized. Illustrative wafer photograph; not a case site.

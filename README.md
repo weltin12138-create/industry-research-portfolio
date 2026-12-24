@@ -6,7 +6,7 @@
 
 邵观奇（Guanqi Shao）的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
-目前公开 **4 篇中英文研究、8 份 PDF、4 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。五张独立数据 CSV 另收录 181 行记录。
+目前公开 **6 篇中英文研究、12 份 PDF、6 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。八张独立数据 CSV 另收录 450 行记录。
 
 **行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md)
 
@@ -22,7 +22,7 @@
 
 ![作者情景：两套推理系统单位成本比较](reports/semiconductor-substitution/assets/tech-model-cost.zh.svg)
 
-[中文 PDF · 14 页](output/semiconductor-substitution-report-zh.pdf) · [English PDF · 21 pp.](output/semiconductor-substitution-report-en.pdf) · [可编辑正文](reports/semiconductor-substitution/README.md) · [English text](reports/semiconductor-substitution/README.en.md) · [Excel 复算模型](output/semiconductor_substitution_evidence.xlsx) · [编号来源](reports/semiconductor-substitution/source_log.csv)
+[中文 PDF](output/semiconductor-substitution-report-zh.pdf) · [English PDF](output/semiconductor-substitution-report-en.pdf) · [可编辑正文](reports/semiconductor-substitution/README.md) · [English text](reports/semiconductor-substitution/README.en.md) · [Excel 复算模型](output/semiconductor_substitution_evidence.xlsx) · [编号来源](reports/semiconductor-substitution/source_log.csv)
 
 ### 02　国产 AI 加速器
 
@@ -32,7 +32,7 @@
 
 ![寒武纪 2025 年各客户组销售额及占比](reports/china-ai-chips/assets/cohort.zh.svg)
 
-[中文 PDF · 20 页](output/china-ai-chips-report-zh.pdf) · [English PDF · 26 pp.](output/china-ai-chips-report-en.pdf) · [可编辑正文](reports/china-ai-chips/README.md) · [English text](reports/china-ai-chips/README.en.md) · [Excel 复算模型](output/china_ai_chips_company_comparison.xlsx) · [编号来源](reports/china-ai-chips/source_log.csv)
+[中文 PDF](output/china-ai-chips-report-zh.pdf) · [English PDF](output/china-ai-chips-report-en.pdf) · [可编辑正文](reports/china-ai-chips/README.md) · [English text](reports/china-ai-chips/README.en.md) · [Excel 复算模型](output/china_ai_chips_company_comparison.xlsx) · [编号来源](reports/china-ai-chips/source_log.csv)
 
 ### 03　先进封装材料
 
@@ -42,7 +42,7 @@
 
 ![艾森股份两类主营产品毛利率](reports/advanced-packaging-materials/assets/mix.zh.svg)
 
-[中文 PDF · 19 页](output/advanced-packaging-materials-report-zh.pdf) · [English PDF · 21 pp.](output/advanced-packaging-materials-report-en.pdf) · [可编辑正文](reports/advanced-packaging-materials/README.md) · [English text](reports/advanced-packaging-materials/README.en.md) · [Excel 复算模型](output/company_comparison.xlsx) · [编号来源](reports/advanced-packaging-materials/source_log.csv)
+[中文 PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [可编辑正文](reports/advanced-packaging-materials/README.md) · [English text](reports/advanced-packaging-materials/README.en.md) · [Excel 复算模型](output/company_comparison.xlsx) · [编号来源](reports/advanced-packaging-materials/source_log.csv)
 
 ### 04　工业人形机器人
 
@@ -52,23 +52,55 @@
 
 ![作者情景：供应商回款期限与累计现金](reports/industrial-humanoid-robots/assets/supplier-cash-scenarios.zh.svg)
 
-[中文 PDF · 19 页](output/industrial-humanoid-robots-report-zh.pdf) · [English PDF · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) · [可编辑正文](reports/industrial-humanoid-robots/README.md) · [English text](reports/industrial-humanoid-robots/README.en.md) · [Excel 复算模型](output/industrial_humanoid_robots_evidence.xlsx) · [编号来源](reports/industrial-humanoid-robots/source_log.csv)
+[中文 PDF](output/industrial-humanoid-robots-report-zh.pdf) · [English PDF](output/industrial-humanoid-robots-report-en.pdf) · [可编辑正文](reports/industrial-humanoid-robots/README.md) · [English text](reports/industrial-humanoid-robots/README.en.md) · [Excel 复算模型](output/industrial_humanoid_robots_evidence.xlsx) · [编号来源](reports/industrial-humanoid-robots/source_log.csv)
+
+### 05　具身智能核心零部件与成本
+
+**零部件采购、客户验证与自制外购的选择，如何影响制造成本？**
+
+报告结合宇树、绿的谐波等企业的公开资料，分析传动、感知、执行等关键零部件的产业链与制造成本。图表采用宇树 2025 年集团原材料采购构成（全部产品口径），并在研究底表中设置同等规格、质量及交付要求下的自制外购情景。
+
+![宇树科技 2025 年集团原材料采购构成](reports/humanoid-components-cost/assets/unitree-procurement.zh.svg)
+
+[中文 PDF](output/humanoid-components-cost-report-zh.pdf) · [English PDF](output/humanoid-components-cost-report-en.pdf) · [可编辑正文](reports/humanoid-components-cost/README.md) · [English text](reports/humanoid-components-cost/README.en.md) · [Excel 研究模型](output/humanoid_components_cost_evidence.xlsx) · [编号来源](reports/humanoid-components-cost/data/source_log.csv)
+
+### 06　具身智能模型、训练数据与软件平台
+
+**模型与数据能力的提升，如何转化为可重复的交付与商业收入？**
+
+报告从模型实验、数据采购、仿真验证、平台收费与跨站点软件复用等维度展开分析。图表采用 GE-Act 2.0 作者公开的联合训练实验，展示四档数据时长下两种机器人未见任务的成功率。研究底表分别复算 API 调用、数据采集和软件复用情景。
+
+![GE-Act 2.0 公开实验：训练数据时长与未见任务成功率](reports/embodied-ai-model-data-software/assets/model-scaling.zh.svg)
+
+[中文 PDF](output/embodied-ai-model-data-software-report-zh.pdf) · [English PDF](output/embodied-ai-model-data-software-report-en.pdf) · [可编辑正文](reports/embodied-ai-model-data-software/README.md) · [English text](reports/embodied-ai-model-data-software/README.en.md) · [Excel 研究模型](output/embodied_ai_model_data_software_evidence.xlsx) · [编号来源](reports/embodied-ai-model-data-software/source_log.csv)
 
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
 - [推理实测对照](datasets/ai-inference-benchmarks.csv)（6项原图近似读数）、[出口管制记录](datasets/export-control-timeline.csv)（15条）和 [机器人现场与市场证据](datasets/robotics-evidence.csv)（26项）
-- [可复算模型与四组算例](models/README.md)：材料认证成本、板卡盈亏平衡与股权回报、推理成本、工厂作业 TCO
+- [具身智能零部件产业链证据](datasets/humanoid-components.csv)（174 项）、[具身智能软件证据](datasets/embodied-ai-software-evidence.csv)（87 项）与[模型实验基准数据](datasets/embodied-ai-model-benchmarks.csv)（8 项）
+- [可复算模型与六组算例](models/README.md)：材料认证成本、板卡盈亏平衡与股权回报、推理成本、工厂作业 TCO、零部件自制外购及模型、数据与软件商业化
 - [投资研究工具箱](templates/research-toolkit.md)：尽调清单、投资备忘录、来源台账与公司比较表
 
 数据集是指定日期的公开资料整理，不是实时数据库。每行保留原底表定位与出处，情景假设与披露区分。运行 `python datasets/build.py --check` 和 `python models/verify_examples.py` 可离线核对数据与示例。
 
 ## 研究资料与复现
 
-每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代和工业人形机器人报告资料截至 2026 年 12 月 24 日。
+每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代及三篇具身智能报告资料截至 2026 年 12 月 24 日。
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
+
+## 封面照片及授权
+
+六篇报告均使用有来源及授权依据的实拍照片；照片仅用于行业场景展示，不代表报告所涉企业的实际设备或部署。各报告独立的图片来源说明包含原作者、作品、许可或公共信息使用政策及裁剪记录，不改变仓库其他材料的权利归属。
+
+- [advanced-packaging-materials · 图片来源](reports/advanced-packaging-materials/PHOTO-CREDIT.md)：FMNLab；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [china-ai-chips · 图片来源](reports/china-ai-chips/PHOTO-CREDIT.md)：Stang；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [semiconductor-substitution · 图片来源](reports/semiconductor-substitution/PHOTO-CREDIT.md)：Rob Bulmahn；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
+- [industrial-humanoid-robots · 图片来源](reports/industrial-humanoid-robots/PHOTO-CREDIT.md)：© European Union, 2026 / Piero Cruciatti；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [humanoid-components-cost · 图片来源](reports/humanoid-components-cost/PHOTO-CREDIT.md)：National Institute of Standards and Technology (NIST)；[NIST public-information reuse policy (US government work)](https://www.nist.gov/copyrights-disclaimers)。
+- [embodied-ai-model-data-software · 图片来源](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md)：Nenad Stojković (Shixart1985)；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
