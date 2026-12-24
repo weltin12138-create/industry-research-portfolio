@@ -6,7 +6,7 @@
 
 A personal research portfolio by Guanqi Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
 
-The portfolio currently contains **six bilingual studies, twelve PDFs and six editable Excel workbooks**, with traceable sources, original charts and editable report text. Eight standalone CSV datasets contain 450 records.
+The portfolio brings together a growing collection of industry research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
 **Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md)
 
@@ -79,7 +79,7 @@ The study compares model experiment results, data procurement, simulation and va
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
 - [Inference benchmark readings](datasets/ai-inference-benchmarks.csv) (6 approximate chart observations), [export-control records](datasets/export-control-timeline.csv) (15 records) and [robotics evidence](datasets/robotics-evidence.csv) (26 observations)
 - [Humanoid component supply-chain evidence](datasets/humanoid-components.csv) (174 records), [embodied AI software evidence](datasets/embodied-ai-software-evidence.csv) (87 records) and [model benchmark readings](datasets/embodied-ai-model-benchmarks.csv) (8 records)
-- [Editable financial models and six worked checks](models/README.md): material qualification economics, card acceptance and equity return, inference unit costs, factory-task TCO, component make-or-buy economics, and model/data/software commercialization
+- [Editable financial models and worked examples](models/README.md): material qualification economics, card acceptance and equity return, inference unit costs, factory-task TCO, component make-or-buy economics, and model/data/software commercialization
 - [Investment research toolkit](templates/research-toolkit.md): due-diligence checklist, investment memo, source log and company comparison
 
 The datasets are dated, source-linked research snapshots, not live market feeds. Each row retains its evidence locator and definitions. Run `python datasets/build.py --check` and `python models/verify_examples.py` to reproduce dataset outputs and model examples offline.
@@ -96,7 +96,7 @@ Scenario inputs are illustrative, not disclosed operating results or forecasts. 
 
 ## Cover photographs and permissions
 
-All six reports use a sourced real photograph as a cover illustration, not as evidence of a particular case company or deployment. Each report’s photo credit identifies the original author, work, license or public-information reuse policy, and modifications. These rights are separate from other repository materials.
+The reports use a sourced real photograph as a cover illustration, not as evidence of a particular case company or deployment. Each report’s photo credit identifies the original author, work, license or public-information reuse policy, and modifications. These rights are separate from other repository materials.
 
 - [advanced-packaging-materials — image credit](reports/advanced-packaging-materials/PHOTO-CREDIT.md): FMNLab; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [china-ai-chips — image credit](reports/china-ai-chips/PHOTO-CREDIT.md): Stang; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

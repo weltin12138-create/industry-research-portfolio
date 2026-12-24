@@ -6,7 +6,7 @@
 
 邵观奇（Guanqi Shao）的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
-目前公开 **6 篇中英文研究、12 份 PDF、6 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。八张独立数据 CSV 另收录 450 行记录。
+持续发布中英文行业研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
 **行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md)
 
@@ -79,7 +79,7 @@
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
 - [推理实测对照](datasets/ai-inference-benchmarks.csv)（6项原图近似读数）、[出口管制记录](datasets/export-control-timeline.csv)（15条）和 [机器人现场与市场证据](datasets/robotics-evidence.csv)（26项）
 - [具身智能零部件产业链证据](datasets/humanoid-components.csv)（174 项）、[具身智能软件证据](datasets/embodied-ai-software-evidence.csv)（87 项）与[模型实验基准数据](datasets/embodied-ai-model-benchmarks.csv)（8 项）
-- [可复算模型与六组算例](models/README.md)：材料认证成本、板卡盈亏平衡与股权回报、推理成本、工厂作业 TCO、零部件自制外购及模型、数据与软件商业化
+- [可复算模型与算例](models/README.md)：材料认证成本、板卡盈亏平衡与股权回报、推理成本、工厂作业 TCO、零部件自制外购及模型、数据与软件商业化
 - [投资研究工具箱](templates/research-toolkit.md)：尽调清单、投资备忘录、来源台账与公司比较表
 
 数据集是指定日期的公开资料整理，不是实时数据库。每行保留原底表定位与出处，情景假设与披露区分。运行 `python datasets/build.py --check` 和 `python models/verify_examples.py` 可离线核对数据与示例。
@@ -96,7 +96,7 @@
 
 ## 封面照片及授权
 
-六篇报告均使用有来源及授权依据的实拍照片；照片仅用于行业场景展示，不代表报告所涉企业的实际设备或部署。各报告独立的图片来源说明包含原作者、作品、许可或公共信息使用政策及裁剪记录，不改变仓库其他材料的权利归属。
+报告均使用有来源及授权依据的实拍照片；照片仅用于行业场景展示，不代表报告所涉企业的实际设备或部署。各报告独立的图片来源说明包含原作者、作品、许可或公共信息使用政策及裁剪记录，不改变仓库其他材料的权利归属。
 
 - [advanced-packaging-materials · 图片来源](reports/advanced-packaging-materials/PHOTO-CREDIT.md)：FMNLab；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [china-ai-chips · 图片来源](reports/china-ai-chips/PHOTO-CREDIT.md)：Stang；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
