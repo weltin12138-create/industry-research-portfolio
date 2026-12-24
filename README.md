@@ -1,14 +1,16 @@
 # Guanqi Research · 行业研究作品集
 
-**中文** | [English](README.en.md)
+**中文** | [English](README.en.md) | [在线阅读网站](https://weltin12138-create.github.io/industry-research-portfolio/)
 
 **独立行业研究 · 产业数据 · 可复算财务模型**
 
 邵观奇（Guanqi Shao）的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
-目前公开 **4 篇中英文研究、8 份 PDF、4 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。
+目前公开 **4 篇中英文研究、8 份 PDF、4 份可编辑 Excel 工作簿**，正文、图表、数据及编号来源均可核查。五张独立数据 CSV 另收录 181 行记录。
 
 **行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md)
+
+**研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
 ## 精选研究
 
@@ -51,6 +53,15 @@
 ![作者情景：供应商回款期限与累计现金](reports/industrial-humanoid-robots/assets/supplier-cash-scenarios.zh.svg)
 
 [中文 PDF · 19 页](output/industrial-humanoid-robots-report-zh.pdf) · [English PDF · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) · [可编辑正文](reports/industrial-humanoid-robots/README.md) · [English text](reports/industrial-humanoid-robots/README.en.md) · [Excel 复算模型](output/industrial_humanoid_robots_evidence.xlsx) · [编号来源](reports/industrial-humanoid-robots/source_log.csv)
+
+## 可复用研究资料
+
+- [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
+- [推理实测对照](datasets/ai-inference-benchmarks.csv)（6项原图近似读数）、[出口管制记录](datasets/export-control-timeline.csv)（15条）和 [机器人现场与市场证据](datasets/robotics-evidence.csv)（26项）
+- [可复算模型与四组算例](models/README.md)：材料认证成本、板卡盈亏平衡与股权回报、推理成本、工厂作业 TCO
+- [投资研究工具箱](templates/research-toolkit.md)：尽调清单、投资备忘录、来源台账与公司比较表
+
+数据集是指定日期的公开资料整理，不是实时数据库。每行保留原底表定位与出处，情景假设与披露区分。运行 `python datasets/build.py --check` 和 `python models/verify_examples.py` 可离线核对数据与示例。
 
 ## 研究资料与复现
 

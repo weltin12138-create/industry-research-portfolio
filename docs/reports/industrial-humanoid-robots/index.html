@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工业人形机器人的商业化研究：从工厂验证到规模交付 | Guanqi Research</title><meta name="description" content="一次工厂试点，离规模交付还有多远？从宝马、上汽和优必选的公开记录出发，对照工位节拍、合格产出、单件成本与回款。"><link rel="canonical" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/industrial-humanoid-robots/"><link rel="alternate" hreflang="zh-CN" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/industrial-humanoid-robots/"><link rel="alternate" hreflang="en" href="https://weltin12138-create.github.io/industry-research-portfolio/en/reports/industrial-humanoid-robots/"><link rel="alternate" hreflang="x-default" href="https://weltin12138-create.github.io/industry-research-portfolio/reports/industrial-humanoid-robots/"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="article"><meta property="og:site_name" content="Guanqi Research"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="工业人形机器人的商业化研究：从工厂验证到规模交付 | Guanqi Research"><meta property="og:description" content="一次工厂试点，离规模交付还有多远？从宝马、上汽和优必选的公开记录出发，对照工位节拍、合格产出、单件成本与回款。"><meta property="og:url" content="https://weltin12138-create.github.io/industry-research-portfolio/reports/industrial-humanoid-robots/"><meta property="og:image" content="https://weltin12138-create.github.io/industry-research-portfolio/assets/social/industrial-humanoid-robots.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="工业人形机器人的商业化研究：从工厂验证到规模交付"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="工业人形机器人的商业化研究：从工厂验证到规模交付 | Guanqi Research"><meta name="twitter:description" content="一次工厂试点，离规模交付还有多远？从宝马、上汽和优必选的公开记录出发，对照工位节拍、合格产出、单件成本与回款。"><meta name="twitter:image" content="https://weltin12138-create.github.io/industry-research-portfolio/assets/social/industrial-humanoid-robots.png"><link rel="stylesheet" href="../../assets/site.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "工业人形机器人的商业化研究：从工厂验证到规模交付", "description": "一次工厂试点，离规模交付还有多远？从宝马、上汽和优必选的公开记录出发，对照工位节拍、合格产出、单件成本与回款。", "inLanguage": "zh-CN", "url": "https://weltin12138-create.github.io/industry-research-portfolio/reports/industrial-humanoid-robots/", "image": "https://weltin12138-create.github.io/industry-research-portfolio/assets/social/industrial-humanoid-robots.png", "author": {"@type": "Person", "name": "Guanqi Shao"}, "headline": "工业人形机器人的商业化研究：从工厂验证到规模交付"}</script></head><body><a class="skip" href="#main">跳至正文</a>
+<header class="site-header" id="top"><div class="wrap header-inner"><a class="brand" href="../../" aria-label="Guanqi Research 首页"><img class="sig" src="../../assets/mark.svg" width="40" height="40" alt="">Guanqi Research</a><nav class="header-links" aria-label="主导航"><a class="extra-nav" href="../../#library">报告</a><a class="extra-nav" href="../../#resources">数据与模型</a><a href="https://github.com/weltin12138-create/industry-research-portfolio">GitHub</a><a class="lang-link" href="../../en/reports/industrial-humanoid-robots/" lang="en" hreflang="en">English</a></nav></div></header><main class="wrap" id="main" style="--accent:#53646C"><nav class="bread" aria-label="导航路径"><a href="../../#library">研究目录</a><span aria-hidden="true">/</span><span>具身智能</span></nav><header class="article-intro"><div class="article-hero"><div><div class="eyebrow">具身智能 / 研究报告</div><h1>工业人形机器人的商业化研究：从工厂验证到规模交付</h1><div class="article-meta"><strong>邵观奇</strong><span aria-hidden="true">·</span><span>数据截至 <time datetime="2026-12-24">2026年12月24日</time></span></div><p class="keywords">关键词：具身智能、人形机器人、工业自动化、双足移动操作、机器人即服务、规模交付</p></div><img src="../../assets/industrial-humanoid-robots/cover.svg" width="900" height="400" alt=""></div><div class="actions"><a class="button primary" href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/industrial-humanoid-robots-report-zh.pdf">下载中文 PDF</a><a class="button" href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/industrial_humanoid_robots_evidence.xlsx">Excel 工作簿</a><a class="button" href="#reader-resources">数据与出处 ↓</a></div></header><div class="doc-layout"><aside class="contents" aria-label="报告目录"><h2>本篇目录</h2><ul class="toc-list"><li><a href="#01-工业自动化的需求基础">01　工业自动化的需求基础</a></li><li><a href="#02-工厂任务与自动化方案选择">02　工厂任务与自动化方案选择</a></li><li><a href="#03-真实客户的部署进展">03　真实客户的部署进展</a></li><li><a href="#04-技术适用性与持续运行">04　技术适用性与持续运行</a></li><li><a href="#05-从订单到收入与经营现金">05　从订单到收入与经营现金</a></li><li><a href="#06-同任务经济性与供应商保本">06　同任务经济性与供应商保本</a></li><li><a href="#07-企业与投资者的分阶段推进策略">07　企业与投资者的分阶段推进策略</a></li><li><a href="#08-综合结论与展望">08　综合结论与展望</a></li><li><a href="#资料来源">资料来源</a></li><li><a href="#相关监管及交易所披露">相关监管及交易所披露</a></li></ul></aside><div><details class="mobile-toc"><summary>展开本篇目录</summary><ul class="toc-list"><li><a href="#01-工业自动化的需求基础">01　工业自动化的需求基础</a></li><li><a href="#02-工厂任务与自动化方案选择">02　工厂任务与自动化方案选择</a></li><li><a href="#03-真实客户的部署进展">03　真实客户的部署进展</a></li><li><a href="#04-技术适用性与持续运行">04　技术适用性与持续运行</a></li><li><a href="#05-从订单到收入与经营现金">05　从订单到收入与经营现金</a></li><li><a href="#06-同任务经济性与供应商保本">06　同任务经济性与供应商保本</a></li><li><a href="#07-企业与投资者的分阶段推进策略">07　企业与投资者的分阶段推进策略</a></li><li><a href="#08-综合结论与展望">08　综合结论与展望</a></li><li><a href="#资料来源">资料来源</a></li><li><a href="#相关监管及交易所披露">相关监管及交易所披露</a></li></ul></details><article class="prose" aria-label="工业人形机器人的商业化研究：从工厂验证到规模交付"><h2 id="01-工业自动化的需求基础">01　工业自动化的需求基础</h2>
+<p>工业企业已经在搬运、焊接、装配、检测等工序使用不同形式的机器人。国际机器人联合会（IFR）披露，2025 年全球工厂新增工业机器人 60.3 万台，同比增长 11%；在用数量达到 507.9 万台，同比增长 9%。中国工厂同期新增 35.4 万台，同比增长 20%，约占全球新增量的 59%。这些数字反映现有工业自动化设备的采购基础，也说明不同工厂已经积累了设备集成、安全管理和生产数据等经验。<a href="#user-content-ref-1">[1]</a><a href="#user-content-ref-2">[2]</a></p>
+<p class="exhibit"><strong>图表 01 中国是工业机器人的重要安装市场｜2025 年工业机器人新增安装量；单位：万台</strong></p>
+<p><a class="chart-link" href="../../assets/industrial-humanoid-robots/ifr-industrial-installations.zh.svg" title="打开原图"><img src="../../assets/industrial-humanoid-robots/ifr-industrial-installations.zh.svg" loading="lazy" alt="全球及中国工业机器人新增安装量" /></a></p>
+<p class="source">资料来源：<a href="#user-content-ref-1">[1]</a><a href="#user-content-ref-2">[2]</a>。国际机器人联合会《World Robotics 2026》发布数据及中国市场相关披露。</p>
+<p>在中国市场，国内厂商供应的工业机器人新增安装量约为 19.5 万台，占当地新增量 55%。这一份额较上年 57% 有所下降。<a href="#user-content-ref-1">[1]</a>IFR 首次将人形机器人纳入相关统计：2025 年，全球供应商报告售出近 6,900 台全尺寸人形机器人（新闻稿约 7,000 台，身高超过 140 厘米，面向商用及专业应用），多个厂商的产品仍主要用于测试、科研与试点。这一销量口径与工业机器人新增安装量不同，且包含非工业应用。同期，专业运输及物流服务机器人销量约 11.75 万台，同比增长 21%。在这些已有自动化需求的基础上，分析人形机器人市场应围绕能够带来经济收益的具体工序，考察哪些任务可以采用人形方案。<a href="#user-content-ref-2">[2]</a><a href="#user-content-ref-3">[3]</a><a href="#user-content-ref-4">[4]</a></p>
+<p>一方面，客户需要提高生产效率，在工序之间实现稳定搬运和上下料；另一方面，不同年代、不同工序的工厂拥有各自的空间布局，既有工位更换和产品规格变化可能增加固定自动化设备的产线改造费用。具备移动和操作能力的人形机器人提供了一种可考察的替代路径。2025 年，宝马在美国斯帕坦堡工厂完成了历时约 10 个月的人形机器人试点，机器人参与超过 3 万辆 X3 的生产。物流运营商 GXO 则在此前概念验证后，与供应商 Agility Robotics 签订多年期机器人即服务合同。这些案例使行业研究能够从产品展示进入真实工序和采购合同层面。<a href="#user-content-ref-5">[5]</a><a href="#user-content-ref-6">[6]</a></p>
+<p class="exhibit"><strong>图表 02 工业人形机器人由开发走向经营的关键阶段｜研究与采购框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">发展阶段</th>
+<th scope="col">工厂或机器人供应商实际完成的工作</th>
+<th scope="col">相应可核验的资料</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>场景验证</td>
+<td>在指定工位完成若干种任务，记录工件、障碍和安全条件</td>
+<td>现场测试记录、任务完成率、人工干预和异常日志</td>
+</tr>
+<tr class="even">
+<td>付费试点</td>
+<td>客户为限定工序或服务期间支付费用，并约定测试目标</td>
+<td>合同约定、费用、验收与退出条件</td>
+</tr>
+<tr class="odd">
+<td>批量交付</td>
+<td>在约定日期发运、安装、集成，并通过各工位验收</td>
+<td>实际台数、交付单据、验收记录与收入确认</td>
+</tr>
+<tr class="even">
+<td>持续采购</td>
+<td>既有客户新增独立订单，设备在日常运营中持续达标</td>
+<td>后续合同、稳定运行时数、维修记录与实际回款</td>
+</tr>
+<tr class="odd">
+<td>跨客户复制</td>
+<td>在另一独立客户复用产品、软件和交付服务</td>
+<td>跨客户部署时间、交付成本、质量、安全及售后结果</td>
+</tr>
+</tbody>
+</table></div>
+<p>以上阶段分别回答产品能否运行、客户是否愿意付费、供应商能否持续交货和服务能否扩大等问题。一家机器人企业若能在第二家工厂沿用已有软件和操作流程，每新增一台设备所需的现场开发资源就可能下降。客户则可以据此比较整套自动化方案在采购、改造、运行及维护上的成本。本报告围绕工厂实际任务、客户部署、技术验收、企业经营及同任务经济性展开讨论，并据此分析工业人形机器人的规模化商业前提。</p>
+<h2 id="02-工厂任务与自动化方案选择">02　工厂任务与自动化方案选择</h2>
+<p>工业具身智能强调机器通过传感器感知环境，并依靠控制、规划和操作能力完成物理任务。对工厂而言，购买的是能够安全、稳定生产的设备或服务。2025 年全球新增安装的工业机器人中，电子电气、汽车及金属机械行业分别为 142,235、138,429 和 108,571 台，合计占新增量约 64.5%。这些工业设备已经服务于不同工序，采购人形机器人的企业往往也能选择成熟自动化方案。<a href="#user-content-ref-2">[2]</a>同样的转运任务可以通过人工、自动导引车或自主移动机器人（AMR）、固定式机械臂，以及同时具备移动与操作能力的机器人完成。人形机器人只是自动化系统中的一种设备形态。</p>
+<p class="exhibit"><strong>图表 03 同一工厂任务可采用不同自动化形态｜作者采购分析框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">任务及环境</th>
+<th scope="col">可选方案</th>
+<th scope="col">需要比较的经济和运行指标</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>固定节拍、工件位置一致的重复上下料</td>
+<td>固定机械臂、夹具和专用输送设备</td>
+<td>合格件/小时、夹具费用、停机维护、产品换型时间</td>
+</tr>
+<tr class="even">
+<td>多工位之间的周转箱运输</td>
+<td>AMR、移动平台与固定工位的机械臂组合</td>
+<td>路线通行、装卸的衔接、有效运转率与改造费用</td>
+</tr>
+<tr class="odd">
+<td>既有线体、多种工位的取放和操作</td>
+<td>人形机器人或其他移动操作设备</td>
+<td>跨工位成功率、现场适配工时、人工恢复次数、维护成本</td>
+</tr>
+<tr class="even">
+<td>少量订单、频繁变化或需要复杂人工判断</td>
+<td>人工、辅助工具或分工自动化</td>
+<td>单位合格件人工成本、培训时间、职业安全与产能弹性</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如，在大量重复的固定工位上，一套成熟机械臂和专用夹具可以按照预设节拍运行；如果相邻工位的动作、路径与产品规格经常变化，则需要评估每次改造的时间和费用。同样的可移动操作能力，在固定大批量工序可能增加不必要的复杂性，在多工位、重复改造成本较高的场景则可能更有价值。实际选型应比较完整工序的合格产出、设备成本与自由度的具体价值。以 DHL 的装卸业务为例，其 2025 年公开披露用于箱件卸货的 Stretch 设备最高可达每小时 700 箱，并签署了进一步采购的意向协议；该设备在 2023 年已正式商业部署。由于最高卸箱速度对应专门的任务及操作条件，客户需要采用同一装卸工况核对各套设备的实际合格产出。<a href="#user-content-ref-7">[7]</a><a href="#user-content-ref-8">[8]</a></p>
+<p class="exhibit"><strong>图表 04 从实际任务估计可服务需求｜作者分层核验框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">递进条件</th>
+<th scope="col">核验单位</th>
+<th scope="col">对采购安排的意义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>工厂有持续的重复工作</td>
+<td>按工位、产品和班次记录任务量</td>
+<td>确定稳定需求及高峰工作量</td>
+</tr>
+<tr class="even">
+<td>机器可以在现有生产环境中完成任务</td>
+<td>同一工件和流程的现场演示、跨班次复测</td>
+<td>判断是否需要工位、夹具、输送系统和安全设施改造</td>
+</tr>
+<tr class="odd">
+<td>连续生产符合质量及安全要求</td>
+<td>首次通过率、故障和人工介入、有效生产时数</td>
+<td>由试点转入真正可用的生产能力</td>
+</tr>
+<tr class="even">
+<td>采购或运营预算能够覆盖完整成本</td>
+<td>设备、租用、运行、现场集成和售后费用</td>
+<td>判断是否扩大采购以及采用何种付款或租用模式</td>
+</tr>
+</tbody>
+</table></div>
+<p>工厂日常生产中，一台机器人完成动作的比例、动作完成后工件是否经过检验以及工序是否因此停线，都会影响实际产出。以既有生产任务为出发点，可以先核实任务频率和可接受的停机时间，再估算适合自动化的工位。若每种工序都需要重新开发软件和工具，供应商还应将每个客户所需的现场投入纳入实际交付成本。</p>
+<h2 id="03-真实客户的部署进展">03　真实客户的部署进展</h2>
+<p>人形机器人行业公开的技术演示已经较多，但能够说明工厂真实生产状况的资料主要来自客户自身的披露。宝马、GXO 以及上汽集团等案例，分别从工序运行、服务合同和产线改造三个角度展示了机器人采用过程。</p>
+<p class="exhibit"><strong>图表 05 宝马工厂的试点记录｜美国斯帕坦堡工厂，2025 年；单位：月、运行小时、件、辆、步</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">已披露的工序及运行指标</th>
+<th style="text-align: right;">客户公开的记录</th>
+<th scope="col">对应的验证内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Figure 02 试点期间</td>
+<td style="text-align: right;">约 10 个月</td>
+<td>持续学习、改进与工序运行</td>
+</tr>
+<tr class="even">
+<td>机器人运行时数</td>
+<td style="text-align: right;">约 1,250 小时</td>
+<td>实际累计运行规模</td>
+</tr>
+<tr class="odd">
+<td>处理金属零件</td>
+<td style="text-align: right;">超过 90,000 件</td>
+<td>将零件取放至焊接等相关工序</td>
+</tr>
+<tr class="even">
+<td>参与生产的车型 X3</td>
+<td style="text-align: right;">超过 30,000 辆</td>
+<td>已进入汽车生产流程</td>
+</tr>
+<tr class="odd">
+<td>累计行走</td>
+<td style="text-align: right;">约 120 万步</td>
+<td>实际工厂内移动与操作经验</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-5">[5]</a>。宝马集团关于美国工厂及德国莱比锡人形机器人试点的公开说明。</p>
+<p>按照披露的约 9 万件和约 1,250 运行小时粗略估算，这一项目平均每累计运行小时处理约 72 件金属零件。这一计算描述的是试点运行规模。实际采购评价还需要获取排班总时数、参与设备数、一次检验合格率及停机时间等数据。宝马也指出，现场实施涉及增加安全隔栏或分区、改善 5G 连接等配套工作。这表明即使机器人能完成零件取放，在原有工厂部署时仍要考虑生产线的安全、通信与管理系统。2026 年宝马在德国莱比锡开展新的 AEON 人形机器人试点，后续应观察新工厂能否复用此前的生产验证与安全管理经验。</p>
+<p class="exhibit"><strong>图表 06 GXO 由验证走向多年服务合同｜客户对外披露；单位：周转箱、站点</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">时间</th>
+<th scope="col">项目进展</th>
+<th scope="col">可进一步观察的业务结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2023 年</td>
+<td>GXO 与 Agility 开展概念验证</td>
+<td>机器是否适合物流作业场景</td>
+</tr>
+<tr class="even">
+<td>2024 年</td>
+<td>双方签署多年期机器人即服务（RaaS）合同</td>
+<td>约定设备或服务供应、运行与支持安排</td>
+</tr>
+<tr class="odd">
+<td>2026 年客户披露</td>
+<td>在美国 Flowery Branch 运营场景累计转运超过 10 万个周转箱</td>
+<td>已投入具体物流运行，仍需补充同址运行时数、设备数量和计费记录</td>
+</tr>
+<tr class="even">
+<td>新增业务范围</td>
+<td>双方扩展合作至美国两个新增运营站点，计划 2027 年初开始部署</td>
+<td>新地点何时开始交付、验收、产生服务收入</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-6">[6]</a><a href="#user-content-ref-9">[9]</a>。GXO 对多年服务合同及合作扩展的公开公告。</p>
+<p>RaaS 即机器人即服务，由机器人供应商或服务方按合同提供设备及相应运营支持，客户按约定付费。相较于采购设备后自行维护，这种安排可以减少客户最初一次性投入；对供应商而言，则需要长期维持所承诺的设备和服务能力。GXO 的多年服务合同和超过 10 万个周转箱的累计转运，提供了一个从试验进入实际运营的案例。新增两个站点仍有待 2027 年的交付执行，因此，可在其正式运行后对比原站点和新站点的安装时间、人工干预及服务收益，观察这类订单是否具备较高的跨客户或跨站点复用价值。</p>
+<p class="exhibit"><strong>图表 07 中国工厂的移动操作与场地验证｜客户或制造企业披露；单位：秒/件、%、颗、月、小时</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">应用</th>
+<th scope="col">公开运行或工序信息</th>
+<th scope="col">对商业化的意义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>上汽通用与智元合作的能仔 1 号</td>
+<td>轮式人形设备进入别克至境 E7 电池量产线开展电芯抓取上料；上汽披露约 2 秒/件，占地不足传统自动化工位的 15%</td>
+<td>产线合作应用展示了特定工位的节拍和空间潜力；仍需核验连续运行、付费合同和复制订单</td>
+</tr>
+<tr class="even">
+<td>龙旗科技与智元合作应用</td>
+<td>2026 年初通过概念验证验收，3 月 16 日接入南昌平板量产主线；截至 4 月 14 日累计运行超过 200 小时，平均每天连续运行超过 10 小时，披露停机损失率 4%</td>
+<td>消费电子产品检测已接入量产流程；可进一步考察长期运行率、检测合格率及复制订单</td>
+</tr>
+<tr class="odd">
+<td>美的集团内部美罗系列应用</td>
+<td>荆州、无锡洗衣机工厂及高端园区已有相关物料上料；美罗 U 在园区运行已超过 2 个月、累计锁附超过 10 万颗螺钉，工位设备占用减少超过 50%</td>
+<td>移动操作和工序集成可带来生产价值；作为集团内部应用及特定形态，应比较其与其他设备形态的实际运营表现</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-10">[10]</a><a href="#user-content-ref-11">[11]</a><a href="#user-content-ref-12">[12]</a>。上汽集团 2026 年 3 月 27 日公告、龙旗科技 2026 年 4 月 15 日公告及美的集团 2026 年半年报 PDF 第 18–19 页。</p>
+<p>上汽集团披露的应用由其旗下车企与集团投资的机器人企业联合开发，其中，轮式应用已进入指定量产线，其他双足方案需按相同工况另行验证。约 2 秒/件和较小的占地，说明部分既有工位有机会通过移动操作设备减少现场设备空间，但持续达到该节拍的生产时数、当前交付台数和商业合同仍需后续披露。龙旗科技公开了现场验收、主线接入及截至 4 月 14 日的一组运行记录，提供了从概念验证到实际产线的阶段证据。该应用为双方联合研发，4% 停机损失率应在这段已披露运行期间及客户统计口径内理解；后续可以独立记录有效产出和正常生产要求，检验其他工序能否复制。美的的内部工厂应用则进一步展示了在不同形态设备之间进行工序选择的价值。客户验收的核心是具体作业能否稳定完成，因此应将人形、移动机械臂以及其他工业机器人形态纳入同一现场条件下的比较。</p>
+<h2 id="04-技术适用性与持续运行">04　技术适用性与持续运行</h2>
+<p>人形机器人的行走及双臂操作，为需要跨工位移动的任务提供了潜在的灵活性。工厂内的应用还需要考虑工件是否放置准确、相机和传感器能否持续获取信息、执行设备是否平稳，以及故障发生时能否安全停机并恢复。某一次演示中的较快动作可以展示设备能力，但客户日常生产需要连续工作和可预期的结果。</p>
+<p class="exhibit"><strong>图表 08 工厂验收应衡量的生产指标｜作者建议的统一任务记录表</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">验收维度</th>
+<th scope="col">可执行的测量口径</th>
+<th scope="col">经营影响</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>实际节拍</td>
+<td>同一产品完成一次完整操作所需时间，包括取放、移位和确认</td>
+<td>决定一小时可完成的最大任务量</td>
+</tr>
+<tr class="even">
+<td>有效运行率</td>
+<td>实际有效任务尝试时数除以排班时数</td>
+<td>充电、维护和等待状态占用排班资源</td>
+</tr>
+<tr class="odd">
+<td>首次验收合格率</td>
+<td>第一次完成后符合质量及位置约定的数量 ÷ 尝试次数</td>
+<td>决定返工和重复检验的资源需求</td>
+</tr>
+<tr class="even">
+<td>现场安全与异常</td>
+<td>记录停止、人工介入、故障及重启的次数和持续时间</td>
+<td>影响工人安全及产线停机风险</td>
+</tr>
+<tr class="odd">
+<td>部署复用</td>
+<td>同一类工件在下一工位或客户的部署时间及相关费用</td>
+<td>决定扩大部署后的边际交付成本</td>
+</tr>
+</tbody>
+</table></div>
+<p>技术能力与服务能力之间可以通过一组相互关联的指标衡量。例如，机械臂的动作执行较快，但若多次出现商品放置不准确或需要人工重新定位，实际合格产出仍会减少。人形机器人在多个工位之间切换时，也需观察导航、抓取和任务切换时间；在固定位置作业，则需与专用设备比较持续性和维护投入。设定一致的产出与安全标准，有助于客户将不同供应商的试点结果转化为可比较的经营数据。</p>
+<p>从软硬件配套来看，驱动、电机及减速机构承受重复负载，采购时应检验寿命与维修间隔；传感器和末端执行器则影响抓取准确性与换件时间。计算控制、数据与软件接口需要支持可靠识别、异常恢复及跨工位复用。电池、热管理和充换电安排决定部分有效作业时数，现场用电应统一测量边界。另外，移动和操作产生的危险需要通过具体现场的风险评估、作业区保护与安全处置予以管理。供应商可据此分别记录合格率、停机原因、维护成本与实际交付投入，找出影响整体服务能力的环节。</p>
+<p>例如，优必选半年报披露其视觉—语言—动作模型在加载和卸载作业实验室测试的成功率达 75%。这一阶段证据展示模型能力；实际工厂在不同班次、工件和工作环境仍要记录合格产出、故障恢复和人工干预。<a href="#user-content-ref-13">[13]</a></p>
+<p>2025 年修订版 ISO 10218 分别讨论工业机器人本体安全及工业机器人应用和集成系统；第一部分未覆盖移动平台相关运动危险。ISO 3691-4:2023 则针对无人驾驶工业车辆及其系统。新形态设备还要结合自身移动、操作方式和工厂环境评估整套系统的安全责任。中国发布的 GB/T 48317.5—2026 作业操作推荐性标准预计于 2027 年 4 月 1 日实施。客户现场既要核对当前适用标准，也应记录实际风险评估和验收结果。<a href="#user-content-ref-14">[14]</a><a href="#user-content-ref-15">[15]</a><a href="#user-content-ref-16">[16]</a><a href="#user-content-ref-17">[17]</a></p>
+<h2 id="05-从订单到收入与经营现金">05　从订单到收入与经营现金</h2>
+<p>客户部署的进展最终会反映在供应商的收入、备货和回款中。即使同为工业人形机器人，设备出售和多年期服务合同的收入时间也可能不同。对于正在扩大销售的企业，有时还要提前为生产和现场服务投入资金。</p>
+<p class="exhibit"><strong>图表 09 Agility Robotics 的收入及现金支出｜截至 9 月末的前九个月，合并口径；单位：万美元</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">2025 年同期</th>
+<th style="text-align: right;">2026 年同期</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>机器人销售</td>
+<td style="text-align: right;">156.00</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="even">
+<td>部署与专业服务收入</td>
+<td style="text-align: right;">16.65</td>
+<td style="text-align: right;">35.82</td>
+</tr>
+<tr class="odd">
+<td>维修及维护收入</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">0.12</td>
+</tr>
+<tr class="even">
+<td>其他收入</td>
+<td style="text-align: right;">0.40</td>
+<td style="text-align: right;">0.14</td>
+</tr>
+<tr class="odd">
+<td>总净销售额</td>
+<td style="text-align: right;">173.95</td>
+<td style="text-align: right;">36.09</td>
+</tr>
+<tr class="even">
+<td>营业成本</td>
+<td style="text-align: right;">394.22</td>
+<td style="text-align: right;">578.30</td>
+</tr>
+<tr class="odd">
+<td>毛亏损金额</td>
+<td style="text-align: right;">220.27</td>
+<td style="text-align: right;">542.22</td>
+</tr>
+<tr class="even">
+<td>研发支出</td>
+<td style="text-align: right;">6,247.18</td>
+<td style="text-align: right;">24,474.61</td>
+</tr>
+<tr class="odd">
+<td>经营现金净流出金额</td>
+<td style="text-align: right;">7,035.80</td>
+<td style="text-align: right;">13,164.01</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-18">[18]</a>。Agility Robotics Form S-1/A，财务报表 F-69、F-72、F-77 及经营分析，原美元数据折算，分项可能因四舍五入产生尾差。</p>
+<p>Agility 在 2026 年前九个月没有确认机器人销售收入，但部署与专业服务收入由上年同期 16.65 万美元增加至 35.82 万美元；集团净销售额则由 173.95 万美元降至 36.09 万美元，同时研发支出和经营现金流出扩大。2026 年 9 月末，公司披露剩余履约义务为 44.48 万美元，主要与相关合同的分阶段递延款有关，并按会计政策排除部分较短期限合同及特定可变对价。</p>
+<p>另一方面，同一份注册申报文件披露，公司已与一个客户取得约 3 亿美元的多年度 RaaS 订单，涉及以三年期限供应 1,000 台 Digit 5 机器人，并有随实际部署分期归属的认股权证安排。该合同仍涉及里程碑、功能和规格等条件。约 3 亿美元的合同商业价值、44.48 万美元的剩余履约义务及 36.09 万美元已经确认的收入，分别描述商业承诺、特定会计口径的未履行义务与报告期经营结果。规模交付时，公司要按照合同要求形成实际服务，才能取得相应收益。11 月 4 日，公司完成与特殊目的收购公司的合并，11 月 5 日股票开始在纳斯达克交易。上表财务数字来自合并前的机器人经营实体。注册文件披露合并及相关融资净现金约 3.341 亿美元（不含此前 7 月已收到的 1 亿美元款项）。<a href="#user-content-ref-19">[19]</a>这项融资为后续开发和交付提供资金，经营收入仍来自实际设备及服务的履约。<a href="#user-content-ref-18">[18]</a></p>
+<p class="exhibit"><strong>图表 10 国内样本企业产品收入增长与现金需求｜2025 至 2026 年上半年，合并或分类披露；单位：人民币百万元</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">指标</th>
+<th style="text-align: right;">优必选 2025 H1</th>
+<th style="text-align: right;">优必选 2026 H1</th>
+<th style="text-align: right;">越疆 2025 H1</th>
+<th style="text-align: right;">越疆 2026 H1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>合并营业收入</td>
+<td style="text-align: right;">621.46</td>
+<td style="text-align: right;">1,269.13</td>
+<td style="text-align: right;">153.09</td>
+<td style="text-align: right;">316.32</td>
+</tr>
+<tr class="even">
+<td>相关产品及服务收入</td>
+<td style="text-align: right;">38.21</td>
+<td style="text-align: right;">590.30</td>
+<td style="text-align: right;">2.11</td>
+<td style="text-align: right;">45.23</td>
+</tr>
+<tr class="odd">
+<td>合并毛利</td>
+<td style="text-align: right;">217.31</td>
+<td style="text-align: right;">566.88</td>
+<td style="text-align: right;">71.92</td>
+<td style="text-align: right;">149.83</td>
+</tr>
+<tr class="even">
+<td>合并净亏损金额</td>
+<td style="text-align: right;">439.99</td>
+<td style="text-align: right;">338.83</td>
+<td style="text-align: right;">40.87</td>
+<td style="text-align: right;">107.94</td>
+</tr>
+<tr class="odd">
+<td>研发费用／成本</td>
+<td style="text-align: right;">218.3</td>
+<td style="text-align: right;">303.1</td>
+<td style="text-align: right;">40.89</td>
+<td style="text-align: right;">101.60</td>
+</tr>
+<tr class="even">
+<td>经营现金净额</td>
+<td style="text-align: right;">−370.81</td>
+<td style="text-align: right;">−749.49</td>
+<td style="text-align: right;">−64.92</td>
+<td style="text-align: right;">−259.19</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-13">[13]</a><a href="#user-content-ref-20">[20]</a>。优必选半年报 PDF 第 7–9、16、24、48–51、124、132、135 页；越疆半年报第 7、19、21、48、57 页。优必选分类为全尺寸具身智能人形产品及服务，越疆分类为具身智能产品（包含人形及多足产品），分别采用自身披露口径。</p>
+<p>优必选的全尺寸具身人形产品及服务收入由 38.21 百万元增至 590.30 百万元，占集团收入的比例由 6.1% 增至 46.5%。这类业务包括教育及其他行业定制产品与服务；同期集团还因收购新增园林机械、汽车及液压零部件相关业务，分别观察新增业务和人形产品收入有助于分析集团增长来源。同一期间公司披露相关销量为 921 台，同比增长 1,946.7%；按披露增幅反推，上年同期约为 45 台。销量涵盖不同应用场景。2026 年上半年，单一客户贡献集团收入约 308.54 百万元，占合并收入约 24.31%。客户身份及所采购的具体产品分类仍需更多信息。对判断工业人形机器人的业务质量而言，上述数据说明销售规模已经扩大；下一阶段还应该区分工业客户实际采用的产品、后续独立订单和真实回款。<a href="#user-content-ref-13">[13]</a></p>
+<p>在海外渠道案例中，德国零售商 ROSSMANN 自身披露 2026 年 3 月 17 日收到首台 Walker S2，计划全年开展分阶段物流试点。7 月优必选则披露，合作经销商 Terra Robotics 已采购首批数十台全尺寸具身机器人，并应用于包括 ROSSMANN 在内的工业环境。两个数量分别对应一个终端客户的首台试点与经销商面向多个客户的采购；后续可以据终端实际验收、持续使用及增购情况，判断渠道采购能够形成多少真实客户需求。<a href="#user-content-ref-21">[21]</a><a href="#user-content-ref-22">[22]</a></p>
+<p>越疆同期具身智能产品收入增加约 43.12 百万元，占集团新增营业收入约 26.42%；其六轴协作机器人收入由 93.65 百万元增至 196.87 百万元，占集团新增收入约 63.24%。这意味着已有协作机器人业务与新兴具身智能产品共同推动集团营收增长。对具有成熟自动化产品线的供应商，可以考察既有渠道、软件和售后服务能否应用于新的机器人形态，并跟踪这部分收入对应的实际交付成本。<a href="#user-content-ref-20">[20]</a></p>
+<p class="exhibit"><strong>图表 11 宇树科技出货、销售与收入增长｜人形机器人产品；单位：台、人民币万元、万元/台</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">2024 年</th>
+<th style="text-align: right;">2025 年</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>产量</td>
+<td style="text-align: right;">545</td>
+<td style="text-align: right;">5,716</td>
+</tr>
+<tr class="even">
+<td>出货量</td>
+<td style="text-align: right;">537</td>
+<td style="text-align: right;">5,511</td>
+</tr>
+<tr class="odd">
+<td>销售量</td>
+<td style="text-align: right;">412</td>
+<td style="text-align: right;">5,215</td>
+</tr>
+<tr class="even">
+<td>人形产品销售收入</td>
+<td style="text-align: right;">10,729.76</td>
+<td style="text-align: right;">86,783.19</td>
+</tr>
+<tr class="odd">
+<td>平均销售单价</td>
+<td style="text-align: right;">26.04</td>
+<td style="text-align: right;">16.64</td>
+</tr>
+</tbody>
+</table></div>
+<p class="source">资料来源：<a href="#user-content-ref-23">[23]</a>。宇树科技招股说明书 PDF 第 146–147、208 页。</p>
+<p>宇树科技 2025 年人形机器人出货量为 5,511 台，销售量为 5,215 台，两者相差 296 台。公司解释，其中部分已经发货的产品尚未完成签收或验收等收入确认手续。由于不同机型还面向科研、消费及其他场景，这一销售量也需要进一步按客户应用分类。2025 年平均售价较 2024 年下降约 36.10%，同期人形机器人收入增加约 76,053.43 万元。招股书对收入增长的拆分显示，销量变化贡献增加 125,085.09 万元，平均单价变化使其减少 49,031.66 万元。由此可以观察到，销量扩大推动收入增长，但经营质量还需要结合售价变化、实际制造与交付成本一并分析。</p>
+<p>宇树科技上市公告披露，2026 年上半年集团营业收入由上年同期 77,571.92 万元增至 115,224.56 万元，经营现金净额则由 34,319.36 万元降至 23,154.53 万元，同比下降约 32.53%，但仍为正值。公司将现金净额下降归因于采购、期间费用及职工支付增长快于销售收现。比较收入和现金结果，可以了解企业在扩张中的资金回收能力；若要核算工业人形机器人业务本身的利润，还需取得该产品与具体客户合同对应的成本及回款。<a href="#user-content-ref-24">[24]</a></p>
+<p>宇树最新未经审计的三季报进一步显示，2026 年前九个月集团营业收入约 18.1729 亿元，同比增长 55.71%；经营现金净额约 1.9371 亿元，同比下降 54.69%，仍保持正值。期内收入增长与经营收现的变化，进一步说明扩大业务规模时需要跟踪付款及营运资金。<a href="#user-content-ref-25">[25]</a></p>
+<p class="exhibit"><strong>图表 12 优必选利润与现金之间的营运资金占用｜2026 年上半年合并现金流调节；单位：人民币百万元</strong></p>
+<p><a class="chart-link" href="../../assets/industrial-humanoid-robots/ubtech-cash-bridge.zh.svg" title="打开原图"><img src="../../assets/industrial-humanoid-robots/ubtech-cash-bridge.zh.svg" loading="lazy" alt="优必选合并净亏损至经营现金净流量的累计调节" /></a></p>
+<p class="source">资料来源：<a href="#user-content-ref-13">[13]</a>。优必选 2026 年半年报 PDF 第 132 页。根据原精确数计算归并余项；累计值按原数四舍五入。</p>
+<p>图中金额以人民币百万元计。从优必选上半年的合并净亏损 −338.8 开始，存货增加形成 −268.4 的现金流调节，累计至 −607.3；经营性应收项目变化进一步调节 −407.5，累计至 −1,014.8；经营性应付项目调节 +2.8，累计至 −1,012.0。将现金流量表中其余调整项目合并计算为 +262.5 后，最终经营现金净额为 −749.5。集团亏损与收入确认之外，备货和经营性应收变动需要更多经营资金支持。客户从小批测试转为大规模部署后，供应商需要在产能、库存和售后服务扩大之前安排相应资金，并按照合同实际收付款时间确定融资规模。</p>
+<p>三家国内企业与 Agility 的具体业务范围、收入确认安排与研发阶段有所不同。通过对照机器人销量、出货与验收、业务分类和现金流，可以分别判断订单增长、服务收入以及生产资金所需要的证据。对涉及多年租用的企业，还应按单套机器人实际投运日期及服务合同计费周期分析现金收入，避免长期合同规模与当前可用于经营的现金出现混淆。</p>
+<h2 id="06-同任务经济性与供应商保本">06　同任务经济性与供应商保本</h2>
+<h3 id="客户采购和单位合格产出">客户采购和单位合格产出</h3>
+<p>制造业用工成本存在明显的行业、地区和岗位差异。国家统计局披露，2025 年规模以上企业制造业生产制造及有关人员平均工资为 79,182 元/年。美国劳工统计局（BLS）公布的 2026 年 9 月私营制造业生产岗位雇主总薪酬成本为每实际工作小时 39.51 美元，其中工资 25.84 美元、福利 13.67 美元；制造业运输及物料搬运岗位为 34.69 美元/小时，其中工资 23.14 美元、福利 11.55 美元。上述中国数据是年度工资，美国数据是含福利的每工时雇主成本。客户在估算自动化经济性时，应按所在地真实班次、工资及附加成本核算被替代工时，并结合比较岗位的成本构成。<a href="#user-content-ref-26">[26]</a><a href="#user-content-ref-27">[27]</a></p>
+<p>以下设置一项平地相邻工位间的标准周转箱（不超过 5 千克）搬运、取放和扫码确认作业，三种方案使用相同质量、位置及安全要求。产出以通过客户验收的箱数计量；各方案每次完整尝试包括往返及取放，只计一个周转箱。场景和所有参数均为作者假设，与此前宝马、GXO 等客户披露的实测数据相互独立。</p>
+<p class="exhibit"><strong>图表 13 相同工序下三种方案的采购及作业假设｜作者情景；单位：万元、年、人、秒、千瓦、元/千瓦时、%</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">项目</th>
+<th style="text-align: right;">人工工位</th>
+<th style="text-align: right;">移动机械臂</th>
+<th style="text-align: right;">人形机器人</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>设备及一次性现场集成费用</td>
+<td style="text-align: right;">3+2</td>
+<td style="text-align: right;">26+15</td>
+<td style="text-align: right;">28+8</td>
+</tr>
+<tr class="even">
+<td>设备与集成费用分摊年限</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>每班工人或共享监控折合人数</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">0.10</td>
+<td style="text-align: right;">0.20</td>
+</tr>
+<tr class="even">
+<td>每人每班年全成本</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td>年维护费用</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">2.0</td>
+<td style="text-align: right;">3.0</td>
+</tr>
+<tr class="even">
+<td>年安全管理与软件费用</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.9</td>
+<td style="text-align: right;">1.0</td>
+</tr>
+<tr class="odd">
+<td>排班期间平均设施用电功率</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.90</td>
+</tr>
+<tr class="even">
+<td>电价</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.8</td>
+</tr>
+<tr class="odd">
+<td>每次操作周期</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">55</td>
+</tr>
+<tr class="even">
+<td>有效作业时间占排班时间</td>
+<td style="text-align: right;">80%</td>
+<td style="text-align: right;">82%</td>
+<td style="text-align: right;">70%</td>
+</tr>
+<tr class="odd">
+<td>每次尝试的验收合格率</td>
+<td style="text-align: right;">99.5%</td>
+<td style="text-align: right;">99.5%</td>
+<td style="text-align: right;">98.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>按照上述假设，人形机器人在设备与一次集成方面的初期投入为 36 万元，较移动机械臂的 41 万元低，但人形方案的每次操作周期更长、有效作业比例较低。两种自动化方案仍需要部分人工监控和异常处置时间，因此在成本测算中仍设置折合人工费用。三种方案采用相同每班工作安排和验收定义，每年运行 250 日、每班 8 小时；设施平均用电包括充电和待机期间的耗电。实际有效作业时间包含进行合格及未达标操作尝试所用的时数，验收合格率另行计算。</p>
+<p class="exhibit"><strong>图表 14 产能通过需求门槛后才比较服务成本｜作者情景；单位：小时、合格箱/年</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">年度排班与需求</th>
+<th style="text-align: right;">人工工位</th>
+<th style="text-align: right;">移动机械臂</th>
+<th style="text-align: right;">人形机器人</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>单班：2,000 小时；需求 80,000 箱</td>
+<td style="text-align: right;">127,360</td>
+<td style="text-align: right;">139,868</td>
+<td style="text-align: right;">89,803</td>
+</tr>
+<tr class="even">
+<td>双班：4,000 小时；需求 160,000 箱</td>
+<td style="text-align: right;">254,720</td>
+<td style="text-align: right;">279,737</td>
+<td style="text-align: right;">179,607</td>
+</tr>
+</tbody>
+</table></div>
+<p>年潜在合格转运量按排班小时×3,600×有效作业比例÷周期秒数×验收合格率计算，并向下取整。以人形双班为例，4,000×3,600×70%÷55×98% 得到约 179,607 箱。三种方案都能达到设定的单班 8 万箱和双班 16 万箱的需求，因此以下按共同实际需求量分摊成本。产能表中的更高潜在产出用于判断是否具备服务条件，未使用的潜在产能不计入实际成本分母。</p>
+<p class="exhibit"><strong>图表 15 运行规模影响不同采购方案的单位成本｜作者情景；单位：人民币元/合格箱</strong></p>
+<p><a class="chart-link" href="../../assets/industrial-humanoid-robots/workload-cost.zh.svg" title="打开原图"><img src="../../assets/industrial-humanoid-robots/workload-cost.zh.svg" loading="lazy" alt="单班与双班下三种方案完成一箱合格转运的成本" /></a></p>
+<p>设备及一次性集成投入按五年平均分摊。人形方案单班年费用为 13.144 万元：设备与集成分摊 7.2 万元、人工监控 1.8 万元、维护 3 万元、安全与软件 1 万元、用电 0.144 万元。按年实际转运 8 万箱计算，单位成本约 1.643 元，高于人工工位的 1.353 元，也高于移动机械臂的 1.514 元。</p>
+<p>双班模式下，部分固定费用由更多需求分担，三种方案年费用分别为 19.848、13.124 和 15.088 万元，对应每合格箱约 1.241、0.820 和 0.943 元。在此设定的稳定转运工序下，人形方案的成本已经低于人工，但移动机械臂的单位成本更低。人形机器人若能够减少其他工位重复集成和改线费用，应将该收益与实际多工位交付能力另行核算。</p>
+<p class="exhibit"><strong>图表 16 人形方案取得经济性的条件与敏感性｜作者情景；单位：万元、元/合格箱、箱、%、年</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">情景或比较条件</th>
+<th scope="col">结果</th>
+<th scope="col">对采购决策的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>单班需求减至 4 万箱，保持原排班及费用</td>
+<td>单位成本升至约 3.286 元</td>
+<td>订单不足时固定费用由较少产出分摊</td>
+</tr>
+<tr class="even">
+<td>双班需求 16 万箱；周期 55 秒、验收率 98%</td>
+<td>有效作业率至少需达到 62.36%</td>
+<td>低于门槛需改善工序或补充能力</td>
+</tr>
+<tr class="odd">
+<td>双班有效作业率降至 55%</td>
+<td>仅能完成 141,120 箱，短缺 18,880 箱</td>
+<td>即使单位费用较低，也须先确保完成目标需求</td>
+</tr>
+<tr class="even">
+<td>双班年维护费由 3 万升至 4.5 万元</td>
+<td>单位成本增至约 1.037 元</td>
+<td>设备维护与售后安排影响持续运营成本</td>
+</tr>
+<tr class="odd">
+<td>双班人形本体价格与人工、移动机械臂分别成本持平</td>
+<td>最高约 51.80 万元、18.18 万元</td>
+<td>比较不同替代方案时，能够接受的价格上限不同</td>
+</tr>
+<tr class="even">
+<td>单班与人工成本持平</td>
+<td>本体最高约 16.40 万元</td>
+<td>低需求场景下，需要更低的硬件及运营成本</td>
+</tr>
+<tr class="odd">
+<td>由零开始建设双班人形工位，与新建人工工位比较</td>
+<td>初始投入多 31 万元，年运行支出少 10.96 万元，静态回收约 2.83 年</td>
+<td>回收期需要稳定需求与实际运行效率支持</td>
+</tr>
+</tbody>
+</table></div>
+<p>达到双班产出目标时，人形有效作业率若从 70% 降到 55%，设定需求出现约 1.89 万箱的短缺。因此，在客户遇到维护增多或高峰排队等情形时，需要先恢复持续服务能力，再讨论单位成本。初始投入静态回收期间也依赖稳定的年产出及支出差额；实际客户使用原有工位时，已有设备价值与改造支出应按具体项目另行计入。</p>
+<h3 id="供应商的规模交付及现金需要">供应商的规模交付及现金需要</h3>
+<p>机器人本体的材料与装配只是全套交付的一部分。Agility 在注册申报文件中披露，经工程优化、供应链合作、制造经验及规模改善，其 Digit v4 的物料清单（BOM）已降至每台约 12.5 万美元。这是组成产品的材料清单成本，整机生产仍有人工、测试以及管理费用，完成客户交付还需安装与服务支出。<a href="#user-content-ref-18">[18]</a> 供应商在确定设备销售价格时，应关注这些直接支出与固定研发、服务能力之间的关系。</p>
+<p>为说明批量交付的经济性，假设一家设备销售企业以每验收台 28 万元销售本体，制造支出 20 万元/安装台、部署服务现金支出 2 万元/验收台，年度固定现金支出 1,200 万元。其中供应商部署费用是供应商为履行设备销售合同承担的成本，前述客户 TCO 的一次现场集成费用是客户侧额外设施及整合费用，两者各自用于不同主体的算例。</p>
+<p class="exhibit"><strong>图表 17 验收数量决定项目年度贡献｜作者供应商销售情景；单位：万元、台、%</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">指标</th>
+<th style="text-align: right;">假设或计算</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>每验收台售价</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td>每安装台制造现金支出／每验收台部署服务</td>
+<td style="text-align: right;">20／2</td>
+</tr>
+<tr class="odd">
+<td>每验收台销售贡献（按已验收设备成本）</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>年固定现金支出</td>
+<td style="text-align: right;">1,200</td>
+</tr>
+<tr class="odd">
+<td>年度贡献覆盖固定支出所需验收量</td>
+<td style="text-align: right;">200</td>
+</tr>
+<tr class="even">
+<td>按 80% 当期验收率反推安装量</td>
+<td style="text-align: right;">250</td>
+</tr>
+<tr class="odd">
+<td>基准每月安装／验收数量</td>
+<td style="text-align: right;">25／20</td>
+</tr>
+<tr class="even">
+<td>基准全年安装／验收数量</td>
+<td style="text-align: right;">300／240</td>
+</tr>
+<tr class="odd">
+<td>全年确认的销售收入</td>
+<td style="text-align: right;">6,720</td>
+</tr>
+<tr class="even">
+<td>全年已验收设备销售贡献</td>
+<td style="text-align: right;">1,440</td>
+</tr>
+<tr class="odd">
+<td>扣固定支出后年度经营贡献</td>
+<td style="text-align: right;">240</td>
+</tr>
+</tbody>
+</table></div>
+<p>销售贡献为 28−20−2=6 万元/验收台。在 80% 验收率且未验收设备制造费用未转入已验收设备贡献的假设下，200 台验收的贡献可以覆盖固定现金支出，所需的安装量为 250 台。基准情景全年验收 240 台，年度贡献扣除固定支出后还有 240 万元；但未验收设备仍会占用现金，而部分已验收款项可能尚未收回。</p>
+<p class="exhibit"><strong>图表 18 验收贡献为正仍可能需要流动资金｜作者供应商销售情景；单位：万元</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">现金期间</th>
+<th style="text-align: right;">当期现金净变动</th>
+<th style="text-align: right;">累计现金净变动（零期初，不含融资）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>启动月（下一月制造预付款）</td>
+<td style="text-align: right;">−150</td>
+<td style="text-align: right;">−150</td>
+</tr>
+<tr class="even">
+<td>第 1 月</td>
+<td style="text-align: right;">−640</td>
+<td style="text-align: right;">−790</td>
+</tr>
+<tr class="odd">
+<td>第 2–11 月，每月</td>
+<td style="text-align: right;">−80</td>
+<td style="text-align: right;">第 11 月末 −1,590</td>
+</tr>
+<tr class="even">
+<td>第 12 月</td>
+<td style="text-align: right;">+70</td>
+<td style="text-align: right;">−1,520</td>
+</tr>
+</tbody>
+</table></div>
+<p>在这一模型中，制造支出前月预付 30%、安装月付余下 70%；部署支出在验收月支付，客户在验收次月一次性付清货款，无客户预付款。假设第 12 月无需为次年生产预付货款。以第一月为例，需支付当月制造尾款 350 万元、下月制造预付款 150 万元、部署服务支出 40 万元、固定支出 100 万元，共 640 万元，当月尚未收到客户货款。第二月至第十一月每月收款 560 万元，现金仍净减少 80 万元。第十一月末累计资金缺口达到 1,590 万元。</p>
+<p>从全年角度看，期末 60 台未验收设备所占制造资金为 1,200 万元，最后一月已验收但未收款的 20 台应收款为 560 万元。全年经营贡献 240 万元扣除两项后，对应累计现金净变动 −1,520 万元，与月度情景一致。这也是为什么供应商即使达到年度贡献保本，仍需按备货、实际验收和收款节奏安排流动资金。该情景未计融资、税费、资本开支及月内收支顺序，实际融资安排应依据合同和必要的安全现金储备另行估算。</p>
+<p class="exhibit"><strong>图表 19 回款延后会增加同一交付项目的资金需求｜作者供应商销售情景；单位：人民币万元</strong></p>
+<p><a class="chart-link" href="../../assets/industrial-humanoid-robots/supplier-cash-scenarios.zh.svg" title="打开原图"><img src="../../assets/industrial-humanoid-robots/supplier-cash-scenarios.zh.svg" loading="lazy" alt="回款分别在验收后一个月、两个月、三个月到账的月末现金情况" /></a></p>
+<p>保持基准每月安装 25 台、验收 20 台及其他成本不变。如果客户由验收次月付款延后至验收后第二个月或第三个月，期末应收款将由 560 万元增加至 1,120 万和 1,680 万元；三种情景的最大月末资金缺口分别为 1,590 万、2,150 万和 2,710 万元，均出现在第十一月末。年末累计现金净额相应为 −1,520 万、−2,080 万和 −2,640 万元，已验收设备的年度经营贡献仍为 240 万元。若进一步假设当月款项均先于客户收款支付，月内潜在资金缺口可分别达到 2,150 万、2,710 万和 3,270 万元。由此可见，供应商扩大交付前需要按照真实收款账期及支付顺序测算资金峰值，并将资金峰值与年度贡献结合，评估生产能力。</p>
+<h2 id="07-企业与投资者的分阶段推进策略">07　企业与投资者的分阶段推进策略</h2>
+<p>工业人形机器人企业将试点转为规模销售，需要同时解决客户的技术验收和自身的交付资金问题。已经形成较稳定的应用，可以减少反复进行同一动作演示所占用的开发资源，将更多精力投入现场持续运行、产品可靠性和服务流程。尚处于测试中的场景，则应以能够改善客户真实工序为边界，逐步投入。</p>
+<p class="exhibit"><strong>图表 20 客户及供应商不同阶段的推进重点｜作者经营与投资核验框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">发展阶段</th>
+<th scope="col">客户或产业方行动</th>
+<th scope="col">供应商与投资者需要获得的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>场景选择与小批测试</td>
+<td>与现有人工、专机及移动操作方案同时比较；明确安全责任、验收口径与中止条件</td>
+<td>真实工件与工作环境的测试记录、客户试用费用和现有替代方式</td>
+</tr>
+<tr class="even">
+<td>已有工位付费运行</td>
+<td>汇总跨班次运行、故障、停机和实际售后记录，先明确同一场地是否有增购需求</td>
+<td>已验收和付费的服务、月度合格产出、售后占用的工时</td>
+</tr>
+<tr class="odd">
+<td>批量交付及新站点</td>
+<td>按安装、验收及付费进度分批扩大采购；优先复用已验证的工件和工作流程</td>
+<td>同一客户的新合同、跨站点交付成本及设备数量、供应商月度资金缺口</td>
+</tr>
+<tr class="even">
+<td>标准产品和持续服务</td>
+<td>在多客户条件下检验接口、故障处理和配件供应，形成可复制服务流程</td>
+<td>独立客户复购、统一版本的部署时数、单台贡献、持续经营现金回收</td>
+</tr>
+</tbody>
+</table></div>
+<p>对工业客户，适宜优先选择日常任务明确、改造收益可测、能够安排安全测试的工位。在需要不同设备协作的工序中，可采用开放的通信与数据接口，并将设备的安全职责和人工异常处理纳入现场方案。对于满足同一生产要求的方案，客户可以以预计年合格产出核对五年总成本及设备更新安排，再决定采用购买或持续付费服务。</p>
+<p>对机器人企业，核心部件和控制软件研发可以随着客户验证形成更明确的规格和需求。重复订单形成之后，应继续改善制造一致性、维修便利性和交付周期。在不同客户都出现同类适配需求时，推动共用软硬件平台，可以减少每台设备额外开发费用。根据实收预付款、验收与回款节点安排资金，同时为未验收设备及月内付款准备现金，有利于使生产规模与财务承受能力相匹配。</p>
+<p>对成长阶段的投资者，试用记录和客户签约可提供早期验证；对于已经进入生产与交付的企业，则应进一步分析其收入来源是否能支撑真实的生产投入、固定研发与售后团队。投资可以按已通过的验收、已收首批款项、实际复购及产品成本下降分阶段安排。附带里程碑的合同应按条件满足的具体进度评价；对于服务模式，还应核对每台投入运营的设备实际承担的费用与月度收入。</p>
+<h2 id="08-综合结论与展望">08　综合结论与展望</h2>
+<h3 id="综合判断">综合判断</h3>
+<p>工业人形机器人正在由技术展示进入部分真实工厂的使用验证。结合已有自动化基础、客户部署事实和企业经营披露，产业目前的主要机会是将已验证的产品能力转化为可持续的工序服务。</p>
+<p><strong>第一，已有工业自动化市场提供了大量具体任务，但不同任务适合的机器人形态不同。</strong> 2025 年全球工业机器人新增安装超过 60 万台，电子、汽车和金属机械是主要应用行业。同年，IFR 报告的全尺寸人形机器人销售量约为 6,900 台，产品面向商业及专业应用，但其中仍包含测试等用途。在固定大批量工序中，传统自动化已经形成成熟方案；存在频繁工位切换和现场改造需求的作业，可以进一步检验人形机器人的灵活性是否能够产生实际成本收益。采购潜力应逐步从工厂实际工作量、可自动化任务及验收结果推导。<a href="#user-content-ref-1">[1]</a><a href="#user-content-ref-3">[3]</a><a href="#user-content-ref-4">[4]</a><a href="#user-content-ref-2">[2]</a></p>
+<p><strong>第二，真实客户案例已经提供试点运行、服务付费合同及生产线接入的不同证据，商业模式的下一步要检验规模交付。</strong> 宝马试点累计处理超过 9 万件金属零件，GXO 在多年期服务安排下已转运超过 10 万个周转箱，龙旗科技的合作应用已接入平板量产线并披露实际运行时数。这些记录使客户可以针对具体任务比较不同方案，却仍需结合生产周期、合格标准、设备数量和售后投入，才能形成可复算的采购经济性。Agility 的多年度千台订单与前三季度收入的差异进一步说明，实际收入仍需依据合同履约。<a href="#user-content-ref-5">[5]</a><a href="#user-content-ref-9">[9]</a><a href="#user-content-ref-11">[11]</a><a href="#user-content-ref-18">[18]</a></p>
+<p><strong>第三，扩张速度将取决于供应商实际收入、交付成本和资金安排是否相匹配。</strong> 优必选 2026 年上半年相关全尺寸人形产品及服务收入约 590.30 百万元，但同期集团经营现金净流出约 749.49 百万元；宇树科技 2025 年人形机器人出货与销售量相差 296 台，且销量增长伴随单价下降。这些事实分别体现订单增长过程中的营运资金、验收时间和销售价格的影响。在作者的客户成本情景中，人形方案单班单位成本约 1.643 元，双班降至 0.943 元，后者低于人工工位，但仍高于移动机械臂约 0.820 元。投资在持续生产效率和交付能力上的改善，能够为更多客户形成真实的替代收益；企业同时需要把相应资金安排进合同备货和验收周期。<a href="#user-content-ref-13">[13]</a><a href="#user-content-ref-23">[23]</a></p>
+<p>以作者供应商模型为例，全年验收 240 台、年度经营贡献余额 240 万元的情况下，仍出现最大月末资金缺口 1,590 万元。为了实现长期商业化，分析选型时需要将合格产出、客户实际节省与供应商现金回收三者相互联系。仅提高设备产量，会在检验、验收或回款周期没有同步改善时增加未回收的生产投入。</p>
+<h3 id="未来展望">未来展望</h3>
+<p><strong>近期（未来约一年）：试点兑现与已验证工序扩展。</strong> 一些设备已进入汽车、消费电子和物流作业现场，后续可以观察新增站点是否开始按计划部署，以及客户能否获得稳定的验收产出。已有付费运行记录的项目，可以优先验证跨班次使用与备件、售后保障；仍处于现场测试的项目，应先解决任务失败和人工干预频率，再扩大设备数量。若客户仍无法取得足够的运行和采购成本记录，就需要延长验证窗口，避免设备采购后无法形成实际产能。</p>
+<p><strong>中期（约一至三年）：产品复用与服务经营。</strong> 如果机器人供应商能够在同类工厂复用工序软件、执行器和现场部署流程，每新增客户的集成费用就有可能下降。实际运行率提高及维护费用下降，也有利于改善客户的单位产出成本。从设备销售转向 RaaS 的项目，我们还应关注机器人真正投入运营后形成的服务收入、合同期间的运行义务及设备资产占用。若细分工序的专用自动化设备依然拥有较大的效率优势，人形供应商可继续围绕有移动操作及换型需求的场景积累真实订单。</p>
+<p><strong>长期（未来三年以上）：跨工序能力与完整产业体系。</strong> 具身智能只有在多种生产环境仍能安全可靠地完成工作，并将相应适配经验标准化，才更可能实现跨客户和跨工厂复制。届时，零部件产能、控制软件、现场集成及维护服务等环节需要同步提高供给能力。若关键零部件制造一致性、机器人自主作业及异常恢复能力改善较慢，行业扩张则可能继续受到维护与实际产出约束。此处时期用于观察产业进展和修正判断，实际商业规模应以客户验收、单位服务成本与持续采购数据衡量。</p>
+<h3 id="决策与跟踪指标">决策与跟踪指标</h3>
+<p class="exhibit"><strong>图表 21 未来哪些证据可以改变对行业进度的判断｜作者跟踪框架</strong></p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="数据表，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th scope="col">待回答的问题</th>
+<th scope="col">后续更新的核心指标</th>
+<th scope="col">触发的决策</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>客户试点能否转为持续使用</td>
+<td>同一工位付费验收、连续多班有效运行、复购及新站点交付</td>
+<td>有持续业务基础时扩大验证或采购；未达到验收目标时先解决工序问题</td>
+</tr>
+<tr class="even">
+<td>人形方案是否具备实际优势</td>
+<td>相同任务下的合格产出、维护费用、人工恢复时间、换型成本及安全要求</td>
+<td>同任务达到成本目标后推进；其他设备效率更高时重新选择方案</td>
+</tr>
+<tr class="odd">
+<td>制造与交付是否可持续</td>
+<td>按产品记录产量、发货、验收和库存，结合实际回款及月度支出</td>
+<td>备货和资金安排随验收计划调整；确认订单后分批投入</td>
+</tr>
+<tr class="even">
+<td>新增投入是否能形成复用</td>
+<td>第二个独立客户的开发及安装时间、单位交付成本、连续运行表现</td>
+<td>能稳定复用时扩大共用平台与售后服务能力</td>
+</tr>
+</tbody>
+</table></div>
+<p>工业人形机器人商业化应从具有真实需求的工序出发，提高持续运行的质量，并通过复用软件、稳定供货和及时回款改善经营效率。随着更多工厂能够验证同任务下的经济收益，新增产能投入才有更明确的客户采购和资金回收基础。</p>
+<h3 id="研究范围与说明">研究范围与说明</h3>
+<p>本报告根据截至 2026 年 12 月 24 日可查的民用工业自动化统计、客户披露、企业定期报告及监管文件撰写。工业机器人安装与在用数量、人形机器人及专业服务机器人销量、企业出货与销售分别采用原始统计口径；部分企业披露涵盖科研、服务或其他非工业场景。公开案例使用客户公布的特定项目和统计期间，各公司的合并财务及产品分类收入不等同于工业人形产品单独经营结果。</p>
+<p>客户成本及供应商交付情景均采用作者假设，不构成企业报价、经营预测或投资回报保证。设备和集成费用按五年分摊；模型未计融资、税费、残值及独立新增损件返工费用，基准按月汇总并另列先支付压力，未考虑实际逐笔收支时点。实际采购应按同一工位、安全和合格标准测量，实际资金能力还需依据合同及月内付款安排核实。</p>
+<h2 id="资料来源">资料来源</h2>
+<p class="anchors"><a id="ref-1"></a><a id="user-content-ref-1"></a></p>
+<p>[1] <a href="https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally">国际机器人联合会（IFR）：全球工厂在用工业机器人超过500万台</a> 2026-09-24</p>
+<p class="anchors"><a id="ref-2"></a><a id="user-content-ref-2"></a></p>
+<p>[2] <a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf#page=4">国际机器人联合会（IFR）：World Robotics 2026 工业机器人执行摘要</a> 2026-09-24</p>
+<p class="anchors"><a id="ref-3"></a><a id="user-content-ref-3"></a></p>
+<p>[3] <a href="https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent">国际机器人联合会（IFR）：全球专业服务机器人销量增长24%</a> 2026-09-30</p>
+<p class="anchors"><a id="ref-4"></a><a id="user-content-ref-4"></a></p>
+<p>[4] <a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Service_Robots.pdf#page=6">国际机器人联合会（IFR）：World Robotics 2026 服务机器人执行摘要</a> 2026-09-24</p>
+<p class="anchors"><a id="ref-5"></a><a id="user-content-ref-5"></a></p>
+<p>[5] <a href="https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html">宝马集团：莱比锡工厂的人形机器人试点与美国工厂运行记录</a> 2026-09-21</p>
+<p class="anchors"><a id="ref-6"></a><a id="user-content-ref-6"></a></p>
+<p>[6] <a href="https://gxo.com/news_article/gxo-signs-industry-first-multi-year-agreement-with-agility-robotics/">GXO：与Agility Robotics签署多年期机器人即服务协议</a> 2024-06-27</p>
+<p class="anchors"><a id="ref-7"></a><a id="user-content-ref-7"></a></p>
+<p>[7] <a href="https://group.dhl.com/en/media-relations/press-releases/2025/dhl-group-signs-mou-with-boston-dynamics-and-accelerates-cross-business-automation-strategy.html">DHL集团：与Boston Dynamics签订进一步自动化合作意向协议</a> 2025-05-13</p>
+<p class="anchors"><a id="ref-8"></a><a id="user-content-ref-8"></a></p>
+<p>[8] <a href="https://www.dhl.com/us-en/home/press/press-archive/2023/dhl-supply-chain-achieves-first-commercial-deployment-of-boston-dynamics-stretch-robot.html">DHL：Stretch设备首次商业部署</a> 2023-01-31</p>
+<p class="anchors"><a id="ref-9"></a><a id="user-content-ref-9"></a></p>
+<p>[9] <a href="https://gxo.com/news_article/gxo-and-agility-robotics-expand-partnership-to-accelerate-deployment-of-humanoids-in-u-s-operations/">GXO：与Agility Robotics扩大合作</a> 2026-10-26</p>
+<p class="anchors"><a id="ref-10"></a><a id="user-content-ref-10"></a></p>
+<p>[10] <a href="https://www.saicmotor.com/chinese/xwzx/xwk/2026/64051.shtml">上汽集团：能仔1号在别克至境E7电池产线应用</a> 2026-03-27</p>
+<p class="anchors"><a id="ref-11"></a><a id="user-content-ref-11"></a></p>
+<p>[11] <a href="https://us.longcheer.com/en/col76/260.html">龙旗科技：人形机器人平板检测产线验证</a> 2026-04-15</p>
+<p class="anchors"><a id="ref-12"></a><a id="user-content-ref-12"></a></p>
+<p>[12] <a href="https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/df25443f-d67a-4cc5-8bd6-6c3e681a9575.PDF#page=18">美的集团：2026年半年度报告</a> 2026-08-29</p>
+<p class="anchors"><a id="ref-13"></a><a id="user-content-ref-13"></a></p>
+<p>[13] <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401451.pdf">优必选科技：2026年半年度报告</a> 2026-09-24</p>
+<p class="anchors"><a id="ref-14"></a><a id="user-content-ref-14"></a></p>
+<p>[14] <a href="https://www.iso.org/standard/73933.html">国际标准化组织（ISO）：ISO 10218-1:2025 工业机器人安全要求 第一部分</a> 2025-02</p>
+<p class="anchors"><a id="ref-15"></a><a id="user-content-ref-15"></a></p>
+<p>[15] <a href="https://www.iso.org/standard/73934.html">国际标准化组织（ISO）：ISO 10218-2:2025 工业机器人安全要求 第二部分</a> 2025-02</p>
+<p class="anchors"><a id="ref-16"></a><a id="user-content-ref-16"></a></p>
+<p>[16] <a href="https://www.iso.org/standard/83545.html">国际标准化组织（ISO）：ISO 3691-4:2023 无人驾驶工业车辆及系统</a> 2023-06</p>
+<p class="anchors"><a id="ref-17"></a><a id="user-content-ref-17"></a></p>
+<p>[17] <a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=59B65B90DE80877734A66BDF7E02A810">国家标准化管理委员会：GB/T 48317.5-2026《人形机器人技术要求 第5部分：作业操作》</a> 2026-09-28</p>
+<p class="anchors"><a id="ref-18"></a><a id="user-content-ref-18"></a></p>
+<p>[18] <a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm">Agility Robotics（SEC存档）：Form S-1/A 证券登记文件</a> 2026-11-16</p>
+<p class="anchors"><a id="ref-19"></a><a id="user-content-ref-19"></a></p>
+<p>[19] <a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026119809/ea031195901ex99-4.htm">Agility Robotics（SEC存档）：Form 8-K/A Exhibit 99.4：Legacy Agility 经营分析</a> 2026-11-13</p>
+<p class="anchors"><a id="ref-20"></a><a id="user-content-ref-20"></a></p>
+<p>[20] <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000460.pdf">越疆科技：2026年半年度报告</a> 2026-09-30</p>
+<p class="anchors"><a id="ref-21"></a><a id="user-content-ref-21"></a></p>
+<p>[21] <a href="https://unternehmen.rossmann.de/presse/pressemeldung/rossmann-testet-ersten-humanoiden-roboter.html">ROSSMANN：首台人形机器人进入物流试点</a> 2026-03-26</p>
+<p class="anchors"><a id="ref-22"></a><a id="user-content-ref-22"></a></p>
+<p>[22] <a href="https://www.ubtrobot.com/en/about/news/826574022332485">优必选科技：与合作伙伴拓展欧洲零售物流</a> 2026-07-13</p>
+<p class="anchors"><a id="ref-23"></a><a id="user-content-ref-23"></a></p>
+<p>[23] <a href="https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=146">宇树科技：首次公开发行股票并上市招股说明书</a> 2026-08-14</p>
+<p class="anchors"><a id="ref-24"></a><a id="user-content-ref-24"></a></p>
+<p>[24] <a href="https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF#page=36">宇树科技：首次公开发行股票上市公告书</a> 2026-08-18</p>
+<p class="anchors"><a id="ref-25"></a><a id="user-content-ref-25"></a></p>
+<p>[25] <a href="https://static.cninfo.com.cn/finalpage/2026-10-29/1225637442.PDF#page=9">宇树科技：2026年第三季度报告</a> 2026-10-29</p>
+<p class="anchors"><a id="ref-26"></a><a id="user-content-ref-26"></a></p>
+<p>[26] <a href="https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html">国家统计局：2025年城镇单位就业人员年平均工资情况</a> 2026-05-15</p>
+<p class="anchors"><a id="ref-27"></a><a id="user-content-ref-27"></a></p>
+<p>[27] <a href="https://www.bls.gov/news.release/archives/ecec_12162026.htm">美国劳工统计局（BLS）：Employer Costs for Employee Compensation – September 2026</a> 2026-12-16</p>
+<h2 id="相关监管及交易所披露">相关监管及交易所披露</h2>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm">Agility Robotics 证券登记文件（Form S-1/A）</a>，印刷页 67–69、F-69、F-72–77：制造、经营与收入确认。</li>
+<li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401451.pdf#page=132">优必选 2026 年半年报，港交所</a>，PDF 第 132 页：现金流量表补充资料。</li>
+<li><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093000460.pdf#page=21">越疆 2026 年半年报，港交所</a>，PDF 第 21 页：产品分类收入。</li>
+<li><a href="https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=146">宇树科技招股说明书</a>，PDF 第 146–147、207–208 页：出货、销量、收入及量价变化。</li>
+</ul>
+</article><section class="reading-res" id="reader-resources"><h2>数据与出处</h2><div class="resource-links"><a href="https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/industrial-humanoid-robots/data">全部数据文件 ↗</a><a href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/reports/industrial-humanoid-robots/source_log.csv">来源日志 CSV ↗</a><a href="https://github.com/weltin12138-create/industry-research-portfolio/blob/main/reports/industrial-humanoid-robots/README.md">可编辑正文 ↗</a><a href="https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/output/industrial-humanoid-robots-report-en.pdf">另一语言 PDF ↗</a></div></section><div class="end-links"><a href="../../#library">← 返回报告目录</a></div></div></div></main><footer class="site-footer"><div class="wrap footer-inner"><div class="footer-meta"><strong>Guanqi Research</strong><p>邵观奇的个人行业研究。报告用于学习与交流。</p></div><nav class="footer-items" aria-label="页脚"><a href="../../#library">报告目录</a><a href="https://github.com/weltin12138-create/industry-research-portfolio">GitHub 仓库 ↗</a><a href="#top">回到顶部 ↑</a></nav></div></footer></body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weltin12138-create.github.io/industry-research-portfolio/sitemap.xml

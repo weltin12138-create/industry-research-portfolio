@@ -1,14 +1,16 @@
 # Guanqi Research · Industry Research Portfolio
 
-[中文](README.md) | **English**
+[中文](README.md) | **English** | [Online research site](https://weltin12138-create.github.io/industry-research-portfolio/en/)
 
 **Independent industry research · Public-source data · Reproducible financial models**
 
 A personal research portfolio by Guanqi Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
 
-The portfolio currently contains **four bilingual studies, eight PDFs and four editable Excel workbooks**, with traceable sources, original charts and editable report text.
+The portfolio currently contains **four bilingual studies, eight PDFs and four editable Excel workbooks**, with traceable sources, original charts and editable report text. Five standalone CSV datasets contain 181 records.
 
 **Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md)
+
+**Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
 ## Featured research
 
@@ -51,6 +53,15 @@ The report starts from real factory deployments, same-task economics, delivery a
 ![Illustrative scenario: supplier cash position under alternative payment delays](reports/industrial-humanoid-robots/assets/supplier-cash-scenarios.en.svg)
 
 [English PDF · 23 pp.](output/industrial-humanoid-robots-report-en.pdf) · [中文 PDF · 19 页](output/industrial-humanoid-robots-report-zh.pdf) · [Editable English text](reports/industrial-humanoid-robots/README.en.md) · [中文正文](reports/industrial-humanoid-robots/README.md) · [Excel model](output/industrial_humanoid_robots_evidence.xlsx) · [Numbered sources](reports/industrial-humanoid-robots/source_log.csv)
+
+## Reusable research resources
+
+- [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
+- [Inference benchmark readings](datasets/ai-inference-benchmarks.csv) (6 approximate chart observations), [export-control records](datasets/export-control-timeline.csv) (15 records) and [robotics evidence](datasets/robotics-evidence.csv) (26 observations)
+- [Editable financial models and four worked checks](models/README.md): material qualification economics, card acceptance and equity return, inference unit costs, and factory-task TCO
+- [Investment research toolkit](templates/research-toolkit.md): due-diligence checklist, investment memo, source log and company comparison
+
+The datasets are dated, source-linked research snapshots, not live market feeds. Each row retains its evidence locator and definitions. Run `python datasets/build.py --check` and `python models/verify_examples.py` to reproduce dataset outputs and model examples offline.
 
 ## Evidence and reproducibility
 
