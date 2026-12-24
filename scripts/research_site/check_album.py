@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Browser interaction tests for autoplay, circular slides and accessible controls."""
-import os, threading, time
+import os, threading, time, json
 from pathlib import Path
 from http.server import ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
-from check_browser import Handler, PREFIX
+from check_browser import Handler, PREFIX, ROOT
 def run():
     server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
     threading.Thread(target=server.serve_forever,daemon=True).start()
     base=f'http://127.0.0.1:{server.server_port}'+PREFIX
+    n=len(json.loads((ROOT/'scripts/research_site/catalog.json').read_text()))
     args={}
     chrome=os.environ.get('CHROMIUM_BIN')
     if chrome:args['executable_path']=chrome
@@ -33,13 +34,13 @@ def run():
         started=time.monotonic();p.wait_for_timeout(4400);assert active(p)==0
         wait(p,1);assert 4.8<=time.monotonic()-started<7.8
         # Mouseover freezes autoplay across a full interval.
-        p.locator('.album-photo').nth(7).hover();p.wait_for_timeout(5400);assert active(p)==1
+        p.locator('.album-photo').nth(n+1).hover();p.wait_for_timeout(5400);assert active(p)==1
         p.mouse.move(0,0);p.locator('[data-album-play]').click()
         assert p.locator('[data-album]').get_attribute('data-playing')=='false'
         # Forward wrap 1->...->5->0 and backward wrap 0->5, repeat.
-        for k in (2,3,4,5,0,1,2,3,4,5,0):
+        for k in [*range(2,n),*range(n),0]:
             p.locator('[data-album-next]').click();wait(p,k)
-        for k in (5,4,3,2,1,0,5):
+        for k in [*range(n-1,-1,-1),n-1]:
             p.locator('[data-album-prev]').click();wait(p,k)
         p.locator('[data-album-go="0"]').click();wait(p,0)
         p.locator('[data-album-go="3"]').click();wait(p,3)
@@ -78,9 +79,9 @@ def run():
         wait(p,2)
         p.goto(base+'en/');wait(p,0);assert p.locator('.brand').inner_text()=='Weltin Research'
         p.locator('.site-footer a').first.click();assert p.url.endswith('/en/photo-credits/')
-        assert p.locator('.credit-item').count()==6
+        assert p.locator('.credit-item').count()==n
         p.locator('a.lang-link').click();assert p.url.endswith('/photo-credits/') and '/en/photo-credits/' not in p.url
-        assert p.locator('.credit-item').count()==6
+        assert p.locator('.credit-item').count()==n
         assert not errors,errors;ctx.close()
         # Actual mobile pointer sequence via Chromium touch events.
         ctx=b.new_context(viewport={'width':390,'height':844},has_touch=True,is_mobile=True,device_scale_factor=1)
@@ -103,11 +104,11 @@ def run():
         p=ctx.new_page();p.goto(base);wait(p,0);assert p.locator('[data-album]').get_attribute('data-playing')=='false'
         p.locator('[data-album-next]').click();wait(p,1)
         assert float(p.locator('.album-track').evaluate("s=>parseFloat(getComputedStyle(s).transitionDuration)"))==0;ctx.close()
-        # No JS: single lead image still links correctly, full six-report index and credits remain available.
+        # No JS: single lead image still links correctly, full report index and credits remain available.
         ctx=b.new_context(java_script_enabled=False,viewport={'width':360,'height':800})
-        p=ctx.new_page();p.goto(base);assert p.locator('.album-slide:visible').count()==1 and p.locator('.card:visible').count()==6
+        p=ctx.new_page();p.goto(base);assert p.locator('.album-slide:visible').count()==1 and p.locator('.card:visible').count()==n
         assert not p.locator('.album-controls').is_visible()
-        p.locator('.site-footer a').first.click();assert p.locator('.credit-item').count()==6
+        p.locator('.site-footer a').first.click();assert p.locator('.credit-item').count()==n
         ctx.close();b.close()
     server.shutdown()
     print('Album passed: measured autoplay, hover/focus pause, simulated visibility state, explicit pause, repeated forward/back wraps, dots, keyboard/focus, side hover/click, working article links, CDP touchscreen swipe, reduced motion, no-JS and bilingual attribution pages.')

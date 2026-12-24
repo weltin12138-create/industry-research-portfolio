@@ -1,5 +1,37 @@
 [
   {
+    "slug": "ai-pc-commercialization",
+    "industry": "consumer",
+    "number": "08",
+    "date": "2026-12-24",
+    "short": [
+      "AI PC 换机与端侧智能",
+      "AI PC commercialization"
+    ],
+    "desc": [
+      "结合公开 PC 出货及整机厂商披露，分析换机周期、端侧智能的商业化及同任务本地与云端推理成本。",
+      "Compare PC shipments and OEM disclosures with replacement demand, on-device AI and the economics of local versus cloud inference."
+    ],
+    "search": "消费电子 个人电脑 笔记本 AI PC 换机 端侧智能 NPU 联想 惠普 戴尔 苹果 Gartner Omdia IDC Lenovo HP Dell Apple PC on-device inference neural processing unit",
+    "excel": "ai_pc_commercialization_evidence.xlsx"
+  },
+  {
+    "slug": "smartphone-premiumization",
+    "industry": "consumer",
+    "number": "07",
+    "date": "2026-12-24",
+    "short": [
+      "智能手机高端化",
+      "Smartphone premiumization"
+    ],
+    "desc": [
+      "以苹果、小米、三星公开披露和市场统计为依据，从出货量、平均销售单价、产品组合及渠道贡献考察手机业务盈利能力。",
+      "Study smartphone profitability through shipments, selling prices, product mix and channel contribution using public disclosures from Apple, Xiaomi and Samsung."
+    ],
+    "search": "消费电子 智能手机 高端市场 平均销售单价 产品组合 零售渠道 售后服务 苹果 小米 三星 Apple Xiaomi Samsung average selling price smartphone premiumization retail channel",
+    "excel": "smartphone_premiumization_evidence.xlsx"
+  },
+  {
     "slug": "embodied-ai-model-data-software",
     "industry": "embodied",
     "number": "06",

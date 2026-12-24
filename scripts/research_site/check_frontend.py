@@ -30,12 +30,12 @@ def run():
                 if w>760:
                     summary=p.locator('.nav-desktop details').first.locator('summary')
                     summary.hover();p.wait_for_function("document.querySelector('.nav-desktop details').open")
-                    assert p.locator('.nav-research .nav-item:visible').count()==6
+                    assert p.locator('.nav-research .nav-item:visible').count()==len(catalog)
                     summary.focus();p.keyboard.press('Escape');assert not p.locator('.nav-desktop details').first.evaluate('x=>x.open')
                 else:
                     m=p.locator('.nav-mobile summary');m.click()
                     assert p.locator('.nav-mobile details').count()==0
-                    assert p.locator('.nav-mobile .nav-item:visible').count()>=6
+                    assert p.locator('.nav-mobile .nav-item:visible').count()>=len(catalog)
                     m.click();assert not p.locator('.nav-mobile').evaluate('x=>x.open')
                 p.locator('.insight').scroll_into_view_if_needed();p.locator('#tab-market').click()
                 assert '603,307' in p.locator('#panel-market').inner_text() and '354,226' in p.locator('#panel-market').inner_text()
@@ -55,7 +55,7 @@ def run():
                 p.locator('#panel-cost .insight-report').click();assert p.url.endswith(locale+'reports/humanoid-components-cost/')
                 assert p.locator('.prose').is_visible()
             assert not errors,errors;ctx.close()
-        # Ensure all six photos, in both languages, really link to the same slug as the actual slide photo.
+        # Ensure all catalog photos, in both languages, really link to the same slug as the actual slide photo.
         ctx=b.new_context(viewport={'width':1440,'height':920},reduced_motion='reduce')
         p=ctx.new_page()
         for locale in ['', 'en/']:
@@ -71,7 +71,7 @@ def run():
         ctx.close()
         # Progressive enhancement: native details opens, each data panel and all report cards accessible without JS.
         ctx=b.new_context(viewport={'width':360,'height':800},java_script_enabled=False,reduced_motion='reduce')
-        p=ctx.new_page();p.goto(base);assert p.locator('.insight-panel:visible').count()==3 and p.locator('.card:visible').count()==6
+        p=ctx.new_page();p.goto(base);assert p.locator('.insight-panel:visible').count()==3 and p.locator('.card:visible').count()==len(catalog)
         p.locator('.nav-mobile summary').click();assert p.locator('.nav-mobile').evaluate('x=>x.open')
         p.locator('.nav-mobile .nav-item').first.click();assert '/reports/' in p.url
         ctx.close();b.close()
