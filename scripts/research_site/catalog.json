@@ -1,5 +1,37 @@
 [
   {
+    "slug": "foldable-smartphones",
+    "industry": "consumer",
+    "number": "10",
+    "date": "2026-12-24",
+    "short": [
+      "折叠屏手机技术与盈利",
+      "Foldable smartphone economics"
+    ],
+    "desc": [
+      "从折叠屏出货与价格、柔性面板和铰链出发，分析制造良率、维修保修、库存及规模化盈利条件。",
+      "Examine foldable shipments, prices, flexible displays and hinges alongside manufacturing yield, repair, warranty, inventory and scalable profitability."
+    ],
+    "search": "消费电子 折叠屏手机 折叠屏 柔性OLED UTG 超薄玻璃 铰链 良率 保修 维修 华为 三星 苹果 Omdia IDC Counterpoint foldable smartphone flexible display hinge yield warranty Huawei Samsung Apple",
+    "excel": "foldable_smartphones_evidence.xlsx"
+  },
+  {
+    "slug": "ai-smart-glasses",
+    "industry": "consumer",
+    "number": "09",
+    "date": "2026-12-24",
+    "short": [
+      "消费级 AI 智能眼镜",
+      "Consumer AI smart glasses"
+    ],
+    "desc": [
+      "从公开出货、产品类型及验配出发，分析消费者激活、使用留存、售后和服务费用对商业化的影响。",
+      "Study market shipments, eyewear design and optical fitting alongside activation, retained use, after-sales support and recurring service costs."
+    ],
+    "search": "消费电子 AI 智能眼镜 音频眼镜 近眼显示 光学验配 用户留存 Meta Ray-Ban EssilorLuxottica 小米 雷鸟 智能穿戴 smart glasses optical fitting near-eye display user retention audio wearable",
+    "excel": "ai_smart_glasses_evidence.xlsx"
+  },
+  {
     "slug": "ai-pc-commercialization",
     "industry": "consumer",
     "number": "08",
