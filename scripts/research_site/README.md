@@ -31,3 +31,12 @@ python scripts/research_site/check_browser.py
 指定浏览器可执行文件时设置 `CHROMIUM_BIN`；如需截图，设置 `SITE_SCREENSHOTS` 到测试输出目录。浏览器测试在本机回环地址模拟真实仓库前缀，不需要 GitHub 账户；覆盖 360、768、1440 像素视口、语言切换、无结果反馈、引文定位、图像解码、无 JavaScript 阅读和整页越界。
 
 GitHub Settings → Pages → **Deploy from a branch → main /docs**。发布时提交 `docs/` 及相应源文件，并在真实站点核对两个首页、文章、资源下载和 sitemap。站点的 `docs/robots.txt` 是项目内说明文件；GitHub Pages 项目站无法代替域名根路径管理全站爬虫策略。静态部署本身不保证收录、流量或 Google Scholar 资格。
+
+
+## Weltin Research 网页交互
+
+- 浏览器原生的分组导航通过 `nav.js` 增强悬停、键盘 Escape、点击及退出行为；关闭 JavaScript 时仍可用原生 details/summary 展开。
+- 相册以真实卡片三组副本实现连续双向循环，5秒自动切换；鼠标进入、键盘焦点、隐藏选项卡自动暂停，明确点击播放/暂停可覆盖当前悬停/焦点暂停。箭头、圆点、键盘及触摸控制翻动，中央与两侧可见照片均直接链接到其对应报告。减弱动画偏好默认暂停，关闭 JavaScript 时保留第一张可点击照片及下方全部报告索引。六张封面分别适用独立许可和裁切记录，首页和页尾提供集中图片权利入口。
+- 数据选读读取已公开报告的 CSV，不为网页另外生成结果数据，以市场需求、模型离线基准、作者成本情景分组。每项公开真实口径与情景有明确标记，并有对应研究、CSV及原始公开来源（适用时）。无 JS 时三组全部显示。仅界面表现、布局和交互借鉴用户指定的参考方式，不引用其他网站品牌、文案、图片、代码、跟踪服务。
+- 全量验收：`python scripts/research_site/verify.py` 验证报告正文 SHA、图表字节、封面许可及所有16网页；本地浏览器的 `check_browser.py`、`check_album.py`、`check_frontend.py` 分别验证全文阅读/筛选、相册真实交互、导航与数据选择。三类脚本接受 `CHROMIUM_BIN`，两种截图测试接受 `SITE_SCREENSHOTS`。运行记录仅为本地测试，不代表外部网站已部署状态。
+

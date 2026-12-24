@@ -20,7 +20,10 @@ class Read(HTMLParser):
 def verify(skip_companions=False):
     pages={}; catalog=json.loads((ROOT/'scripts/research_site/catalog.json').read_text())
     for f in OUT.rglob('*.html'):
-        h=Read();h.feed(f.read_text(encoding='utf8'));pages[f]=h
+        raw_html=f.read_text(encoding='utf8'); h=Read();h.feed(raw_html);pages[f]=h
+        assert 'Weltin Research' in raw_html and 'Guanqi Research' not in raw_html,('Brand',f)
+        assert any(t=='meta' and a.get('property')=='og:site_name' and a.get('content')=='Weltin Research' for t,a in h.tags),('OG brand',f)
+        assert any(x.endswith('photo-credits/') for x in h.links),('Photo rights link',f)
         assert h.count['h1']==1 and h.count['main']==1,(f,h.count)
         assert len(set(h.ids))==len(h.ids),(f,[k for k,n in collections.Counter(h.ids).items() if n>1])
         assert any(t=='meta' and a.get('property')=='og:image' and a['content'].endswith('.png') for t,a in h.tags),f
@@ -37,7 +40,22 @@ def verify(skip_companions=False):
             refs=set(re.findall(r'<a name="(user-content-ref-\d+)"></a>',md))
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.svg\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
-    assert len(pages)==2*(1+len(catalog)),len(pages)
+    assert len(pages)==2*(2+len(catalog)),len(pages)
+    # Both languages contain all three data panels and the same public source data.
+    import csv
+    def rows(path):
+        return list(csv.DictReader((ROOT/path).open(encoding='utf-8-sig')))
+    ifr=rows('reports/industrial-humanoid-robots/data/chart_ifr_installations.csv')
+    w,c=[int(row['original_units']) for row in ifr[:2]]
+    benchmark=rows('reports/semiconductor-substitution/data/technical_decode.csv')
+    cost=rows('reports/humanoid-components-cost/data/make-buy-scenario.csv')
+    values=[f'{w:,}',f'{c:,}',f'{w-c:,}',f'{100*c/w:.1f}%']+[f'≈{int(rr[key]):,}' for rr in benchmark for key in ('ascend950dt_output_toks_sec_device','sm100_output_toks_sec_device')]+[f'{float(rr[key]):,.2f}' for rr in cost if rr['scenario'] in ('low-demand','base','high-feasible') for key in ('make_cost_per_planned_good_cny','buy_cost_per_good_cny')]
+    for f in (OUT/'index.html',OUT/'en/index.html'):
+        h=pages[f];raw=f.read_text(encoding='utf8')
+        assert {a['data-insight-panel'] for t,a in h.tags if 'data-insight-panel' in a}=={'market','compute','cost'},f
+        assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
+        assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
+        assert all(any(x.endswith(rel) for x in h.links) for rel in ['chart_ifr_installations.csv','technical_decode.csv','make-buy-scenario.csv']),('Data source links',f)
     url_count=collections.Counter()
     for f,h in pages.items():
         base=SITE+f.relative_to(OUT).parent.as_posix().strip('.')+'/'
@@ -57,7 +75,7 @@ def verify(skip_companions=False):
                 url_count['repository']+=1
     for name in ['library']+[r['slug'] for r in catalog]:
         f=OUT/'assets/social'/(name+'.png');b=f.read_bytes();assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
-    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/filter.js','assets/mark.svg','assets/social/library.png']}
+    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
     for r in catalog:
         slug=r['slug'];report=ROOT/'reports'/slug
         image=OUT/'assets'/slug/'cover-photo.jpg'
@@ -65,12 +83,17 @@ def verify(skip_companions=False):
         assert hashlib.sha256(image.read_bytes()).hexdigest()==cred['cropped_sha256'],('Photo hash',slug)
         assert (report/'PHOTO-CREDIT.md').is_file(),slug
         for f in (OUT/'index.html',OUT/'en/index.html'):
-            h=pages[f]; assert cred['license_url'] in h.links
-            assert any(x.endswith('/'+slug+'/#photo-credit') for x in h.links),('Missing direct thumbnail attribution',f,slug)
-        if r is catalog[0]:
-            for f in (OUT/'index.html',OUT/'en/index.html'):
-                assert cred['source_url'] in pages[f].links,('Missing featured photo source',f)
-                assert len(re.findall(r'<p class="photo-credit">',f.read_text(encoding='utf8')))==len(catalog)+1,'Missing featured or thumbnail credit'
+            h=pages[f]
+            assert any(x.endswith('/'+slug+'/') for x in h.links),('Missing album or report link',f,slug)
+            assert sum(1 for x in h.images if '/'+slug+'/cover-photo.jpg' in x)==2,('Missing album or grid photo',f,slug)
+            assert len([a for t,a in h.tags if 'data-album-slide' in a])==len(catalog),('Album originals',f)
+            assert not any(a.get('class') in ('photo-credit','stats','footer-meta') for t,a in h.tags),('Unexpected homepage disclosure block',f)
+        for f in (OUT/'photo-credits/index.html',OUT/'en/photo-credits/index.html'):
+            h=pages[f]
+            raw=f.read_text(encoding='utf8')
+            assert slug in h.ids and cred['source_url'] in h.links and cred['license_url'] in h.links,('Complete photo credit page',slug,f)
+            from html import escape
+            assert escape(cred['creator']) in raw and escape(cred['title']) in raw,('Credit author/work',slug,f)
         for f,h in pages.items():
             if f.parent.name!=slug:continue
             assert 'photo-credit' in h.ids and 'cover-caption' in h.ids

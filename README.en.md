@@ -1,4 +1,4 @@
-# Guanqi Research · Industry Research Portfolio
+# Weltin Research · Industry Research Portfolio
 
 [中文](README.md) | **English** | [Online research site](https://weltin12138-create.github.io/industry-research-portfolio/en/)
 

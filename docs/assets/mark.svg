@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" fill="#193d35" rx="5"/><path fill="none" stroke="#f6f5eb" stroke-width="2.5" d="m8 25 8-12 7 9 8-11M8 31h24"/><circle cx="31" cy="11" r="2" fill="#f1bc70"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Weltin Research monogram">
+  <rect width="64" height="64" rx="15" fill="#264d50"/>
+  <path d="M9 18 16 44 23 29 30 44 38 18M38 44V18h10a6 6 0 0 1 0 12h-6" fill="none" stroke="#f7faf6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.1"/>
+  <path d="m43 30 12 14" stroke="#a3d1c4" stroke-linecap="round" stroke-width="4.1"/>
+  <path d="M12 52h40" stroke="#a3d1c4" stroke-opacity=".63" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

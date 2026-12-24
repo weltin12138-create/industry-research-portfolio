@@ -1,4 +1,4 @@
-# Guanqi Research · 行业研究作品集
+# Weltin Research · 行业研究作品集
 
 **中文** | [English](README.en.md) | [在线阅读网站](https://weltin12138-create.github.io/industry-research-portfolio/)
 
