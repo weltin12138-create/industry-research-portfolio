@@ -1,42 +1,24 @@
-# 行业研究报告仓库
+# 行业研究报告作品集
 
 **中文** | [English](README.en.md)
 
-邵观奇的个人行业研究作品集，收录基于公开资料的行业、公司和交易研究。目前的半导体系列从一级市场投资决策出发，分析技术优势如何转化为客户采购、经营现金流和股东回报。
+邵观奇的个人行业研究作品集，以公开披露为依据。研究数据截止日期：2026年12月1日。
 
-## 研究方向
+## 行业分类
 
-仓库会持续扩展以下方向：
+- [半导体行业研究](industries/semiconductors/README.md)
 
-- 材料、耗材与关键零部件
-- 设备、制造工艺与先进封装
-- 芯片设计、IP、EDA 与系统集成
-- 政策、产业集群、产业基金与资本配置
-- 公司深度、并购重组与交易案例
-- 其他具备清晰产业链和公开证据基础的行业主题
+## 半导体
 
-## 已完成报告
+| 行业方向 | 报告 | PDF | 可编辑正文 | 证据与复算模型 |
+|---|---|---|---|---|---|
+| 先进封装材料 | [先进封装材料的商业化质量与扩产价值研究](reports/advanced-packaging-materials/README.md) | [中文 · 19页](output/advanced-packaging-materials-report-zh.pdf) · [English · 21 pp.](output/advanced-packaging-materials-report-en.pdf) | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Excel](output/company_comparison.xlsx) · [Source log](reports/advanced-packaging-materials/source_log.csv) |
+| AI加速器 | [国产 AI 加速器的商业化质量研究](reports/china-ai-chips/README.md) | [中文 · 20页](output/china-ai-chips-report-zh.pdf) · [English · 26 pp.](output/china-ai-chips-report-en.pdf) | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [Excel](output/china_ai_chips_company_comparison.xlsx) · [Source log](reports/china-ai-chips/source_log.csv) |
 
-| 报告 | 类型 | 方向 | 阅读 | 下载 |
-|---|---|---|---|---|
-| [先进封装材料](reports/advanced-packaging-materials/README.md) | 一级市场行业研究 | 半导体材料 | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) |
-| [国产 AI 芯片与加速器](reports/china-ai-chips/README.md) | 一级市场行业研究 | AI 计算芯片与基础设施 | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) |
+## 离线重建
 
-## 半导体系列研究问题
+安装 Python 3.10+、Pandoc、Noto CJK 及 DejaVu 字体。运行 `python -m pip install -r requirements-render.txt`，再执行 `npm run build`（亦可依次执行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。Markdown 为权威可编辑正文，随附 PDF、SVG、CSV/Excel 证据底表及公式。作者情景为可复算假设，并非公司实绩。
 
-**先进封装材料**　客户认证能否转化为持续采购？报告以艾森股份、德邦科技及华海诚科为例，拆解产品毛利、营运资金和并购对价。
+研究仅用于学习及交流，不构成投资建议。
 
-**国产 AI 芯片与加速器**　交付增长需要多少资金？报告以寒武纪、地平线及壁仞科技为例，分析客户复购、硬件与授权收入及上市融资后的股东流动性。
-
-## 报告内容
-
-每份报告以中文作为默认版本，并提供内容结构一致的英文版本。报告通常包括研究边界、产业链图、材料或产品价值分布、公司或交易比较、财务与经营分析、催化剂、风险、跟踪清单和来源日志。数据文件、图表和离线版本会与正文一并公开，便于复核。
-
-## 研究标准
-
-报告优先使用公司年报、招股书、监管文件、公司技术页面、政府文件、行业协会和原始论文。关键数字均注明期间、币种、定义与来源；第三方预测用于市场背景，并与公司披露和研究者判断分开呈现。没有一手证据支持的客户、订单、市场份额或国产化率不会作为事实使用。
-
-## 声明
-
-本仓库基于公开资料完成，仅用于个人学习、研究方法展示和公开交流，不构成投资建议、估值结论或证券推荐。报告不代表任何雇主、学校、基金或被投企业的观点。
-
+引用的第三方财报、公告及其他资料仍适用其原有权利及使用条款；本仓库不另行授予第三方资料的许可。

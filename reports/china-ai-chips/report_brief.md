@@ -2,57 +2,28 @@
 
 ## Report title
 
-China’s AI Chips and Accelerators / Underwriting deployment, customer acceptance and cash recovery
+Commercialization Quality of China's Domestic AI Accelerators / 国产 AI 加速器的商业化质量研究
 
-## Report type
+## Research scope
 
-- [x] PE / VC sector research
+Growth-stage investment research using public information available by 1 December 2026. The report focuses on actual commercial deployment and the links between customer purchasing, costs, cash flow, financing and equity returns. The domestic sample contains 12 companies or business units (11 with comparable consolidated statements); six international companies provide business-model comparisons. Huawei Ascend is a technical reference. Pure algorithm businesses and data-center operators fall outside the sample.
 
-## Intended audience
+## Analytical questions
 
-Public readers interested in China's AI compute industry, product positioning, commercialization, and evidence-based company comparison.
+1. How do independent paying customers, separate follow-on orders and cross-customer software reuse establish scalable deployment?
+2. What do Cambricon's inventory and payments, Biren's customer concentration and Horizon's business mix reveal about commercial quality?
+3. How do customer switching costs affect the supplier's achievable price, unit contribution and break-even volume?
+4. How do procurement, acceptance and collection affect monthly cash needs, dilution and the operating scale required for an investor exit?
 
-## Research question
+## Evidence and methodology
 
-Where do Chinese AI chip companies have a durable commercial position, what capabilities beyond peak chip performance determine success, and which companies have converted product progress into revenue and financial resilience?
+The report uses consolidated and segment-level public disclosures with explicit period and currency definitions. The customer cost comparison, deployment and break-even model, monthly cash budget and equity-return scenarios are author assumptions, kept distinct from actual company figures. It uses two independent dilution sensitivities and does not treat assumed exit multiples as market forecasts.
 
-## Scope
+## Supporting materials
 
-### Included
-
-- Cloud GPGPU, AI ASIC, NPU, and general-purpose accelerator designers
-- Edge and automotive AI SoC companies
-- AI processor IP, FPGA, heterogeneous compute, and design enablement
-- Critical dependencies in EDA, IP, wafer manufacturing, HBM, interconnect, and software
-- Six overseas benchmarks for architecture, software, custom silicon, and IP/EDA
-
-### Excluded
-
-- Pure algorithms, server integrators, and data centers without an AI chip product
-- Ordinary CPU and MCU companies without a clear AI accelerator position
-- Equipment and materials, except as dependencies
-
-## Time range
-
-Financial comparison: each company's latest annual fiscal year filed before the cutoff. Industry information: through 1 December 2026. Data cutoff: 1 December 2026.
-
-## Key questions
-
-1. Which Chinese companies offer training and inference accelerators, edge AI SoCs, automotive AI SoCs, or enabling IP?
-2. How do software, memory, interconnect, manufacturing, and system delivery affect commercialization?
-3. What evidence shows repeat revenue rather than one-off project delivery?
-4. How should companies be compared when scale, business model, and accounting treatment differ?
-
-## Status
-
-- [x] Outline
-- [x] Source collection
-- [x] Analysis
-- [x] Draft
-- [x] Fact check
-- [x] Final
-
-
-## Investment decisions
-
-This study examines project selection, customer verification, cash requirements and exit proceeds for semiconductor investors. The operating scenarios and 3x return test use illustrative assumptions.
+- [Chinese report](README.md)
+- [English report](README.en.md)
+- [Bilingual investment brief](investment_memo.md)
+- [Original consolidated financial comparison data](data/company_financials.csv)
+- [Case evidence and calculations](data/case_evidence_2026.csv)
+- [Source log](source_log.csv)

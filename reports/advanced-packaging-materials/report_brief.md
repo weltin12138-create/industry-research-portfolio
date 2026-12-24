@@ -2,58 +2,29 @@
 
 ## Report title
 
-Advanced Packaging Materials / From production qualification to repeat orders and exit value
+Commercialization Quality and the Value of Capacity Expansion in Advanced Packaging Materials / 先进封装材料的商业化质量与扩产价值研究
 
-## Report type
+## Research scope
 
-- [x] PE / VC sector research
+Independent growth-stage investment research using public disclosures available by 1 December 2026. The report examines materials qualification, customer procurement, repeated supply and line replication. Eight domestic and four international companies provide consolidated financial comparisons; six firms' technical products serve as process references. Group and product-level disclosures follow their actual reporting scopes.
 
-## Research question
+## Analytical questions
 
-Which advanced-packaging material segments create durable value, how do global and Chinese suppliers compete across qualification and scale, and what evidence should determine the next stage of company diligence?
+1. What do customer qualification, repeat replenishment cycles and successful qualification of a second line establish about sustainable commercial demand?
+2. How do Jiangsu Aisen's product gross-profit growth, Darbond's operating cash flow and Hua Hai Cheng Ke's acquisition and consideration structure inform investment assessment?
+3. How do switching expenses, qualified wafer inputs, purchasing share and per-unit contribution determine demand, break-even volume and cash for expansion?
+4. How do collection terms, new financing, dilution and exit realization discounts affect investor returns?
 
-## Scope
+## Evidence and methodology
 
-### Included
+Company figures come from publicly disclosed financial statements and material qualification information. Switching-cost, line revenue, break-even, monthly working-capital and equity-return models use separately identified author assumptions. The two dilution sensitivities are independent, and the exit valuations and consideration discounts are illustrative rather than market forecasts.
 
-- Build-up films and substrate/interposer dielectrics
-- Epoxy molding compounds and advanced encapsulation materials
-- Underfill and die-attach/adhesion materials
-- Temporary bonding and debonding materials
-- Thermal interface materials
-- CMP, cleaning, electroplating and photoresist materials used in advanced-packaging processes
+## Supporting materials
 
-### Excluded
-
-- Ordinary resins and commodity chemicals without a clear advanced-packaging use case
-- Packaging equipment, foundry capacity and OSAT services, except as demand validation
-- Unverified customer names, order values, market shares and localization rates
-
-## Time range
-
-Financial comparison: FY2025 for each company. Data cutoff: 1 December 2026.
-
-## Key questions
-
-1. Where does each material enter the 2.5D/3D, HBM, Chiplet and wafer/panel-level packaging process?
-2. Which capabilities create qualification barriers and repeat revenue?
-3. How pure, profitable and cash-generative is each company's exposure?
-4. Which claims are supported by filings and which still require customer or product-level verification?
-
-## Required deliverables
-
-Bilingual report, industry-chain map, company and material tables, financial comparison, source log, investment framework, PDF and Excel.
-
-## Status
-
-- [x] Outline
-- [x] Source collection
-- [x] Analysis
-- [x] Draft
-- [x] Fact check
-- [x] Final
-
-
-## Investment decisions
-
-This study examines project selection, customer verification, cash requirements and exit proceeds for semiconductor investors. The operating scenarios and 3x return test use illustrative assumptions.
+- [Chinese report](README.md)
+- [English report](README.en.md)
+- [Bilingual investment brief](investment_memo.md)
+- [Original financial comparison data](data/company_financials.csv)
+- [Case evidence and calculations](data/case_evidence_2026.csv)
+- [Scenario model](data/scenario_model.csv)
+- [Source log](source_log.csv)

@@ -1,121 +1,358 @@
-# Advanced Packaging Materials / From production qualification to repeat orders and exit value
+# Commercialization Quality and the Value of Capacity Expansion in Advanced Packaging Materials
 
-[中文](README.md)  |  **English**
+[中文](README.md) | **English**
 
-Guanqi Shao   /   Semiconductor research   /   Data as of 1 December 2026
+Guanqi Shao | Data cutoff: 1 December 2026
 
-[中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/advanced-packaging-materials-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/company_comparison.xlsx) · [Source log](source_log.csv) · [Company profiles](company_comparison.csv)
+Keywords: Semiconductors; Advanced packaging; Packaging materials; Material qualification; Capacity investment; Equity investment
+
+[Chinese PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) · [Source log](source_log.csv) · [Company comparison](company_comparison.csv) · [Financial data CSV](data/company_financials.csv) · [Case data](data/case_evidence_2026.csv) · [Scenario model](data/scenario_model.csv)
 
 <a name="section-2"></a><a name="user-content-section-2"></a>
 
-## 01　Summary / Which suppliers can turn qualification into repeat orders?
+## 01　Market progress and investment implications
 
-**Growth investors should prioritise process chemicals and adhesives with repeat orders on the same line. For early-stage bonding and dielectric projects, tie the next tranche to a customer production trial.**
+**Developments in advanced packaging are broadening the applications of electroplating, photoresist, molding and underfill materials. In 2025, revenue from plating solutions and related reagents at Jiangsu Aisen Semiconductor Material Co., Ltd. (Jiangsu Aisen) rose 46.75%, and revenue from photoresists and related reagents increased 43.54%. The first category's gross margin fell 6.03 percentage points, while the second increased 13.30 percentage points, illustrating different profit outcomes from revenue growth within the same company.**
 
-### The cost of switching sets the competitive bar
+At the consolidated level, Darbond's IC packaging materials earned a 43.08% gross margin in 2025 and contributed approximately one-quarter of group gross profit; meanwhile, the group reported an operating cash outflow of approximately RMB101 million. Jiangsu HHCK Advanced Materials Co., Ltd. (Hua Hai Cheng Ke) expanded by acquiring the remaining 70% of Hysol Huawei Electronics Co., Ltd. (Hysol Huawei), whose revenue from the acquisition date to year-end equaled 68.8% of the group's annual increase in revenue. The three companies provide financial case studies for analyzing product profitability, working capital and acquisition-led growth, respectively.
 
-A change of formulation can force a customer to revalidate equipment settings, yield and reliability. Trace one material grade across successive production lots before assigning value to a second line. A sample count says little about either outcome.
+Commercialization among packaging materials suppliers is tied closely to customers' production plans. At comparable stages of development, the report focuses on the qualification scope for an individual material specification and production line, repeat purchases, per-unit supply contribution and the cash recovery cycle. For companies in joint development or pilot production, customer qualification schedules and subsequent volume-production conditions also inform funding needs.
 
-### Similar growth concealed different margin outcomes
+**Exhibit 01    Three indicators of supplying materials at scale｜Suggested evidence to assess**
 
-Two Aisen product families grew more than 40%. Plating margins fell 6.03 percentage points while photoresist margins rose 13.30 points. Rebuild incremental gross profit by product, then deduct field support and test collection terms.
+| Indicator | Evidence favoring progression | Other conditions to verify |
+| --- | --- | --- |
+| Customer qualification | The same material grade qualifies on the specified line and meets process and lot requirements | Whether sample testing and production release standards match |
+| Repeat procurement | At least two independent replenishment cycles on the same customer line, accepted and paid | Temporary substitute purchases; installments on the initial order |
+| Deployment across lines | A second independent line is qualified, lot consistency demonstrated and added technical service costs measurable | Number of test samples; purchasing share not yet implemented |
 
-### An acquisition can leave sellers exposed
+In investment analysis, these indicators distinguish technical qualification, sustained customer consumption and the supplier's ability to replicate supply. The same material may require separate qualification for different equipment, packaging structures or process conditions. The analysis first examines customer procurement economics, then uses disclosed gross margins, cash flows and acquisition results to link capacity expansion with investment returns.
 
-Cash represented 28.6% of the agreed consideration for Hua Hai Cheng Ke’s purchase of 70% of its target. Model each instrument on its own liquidity date and assess any unsold stake separately.
-
-[Market scope](#user-content-section-3) · [Process map](#user-content-section-4) · [Global peers](#user-content-section-5) · [China peers](#user-content-section-6) · [Product economics](#user-content-section-7) · [Cash conversion](#user-content-section-8) · [Acquisition effects](#user-content-section-9) · [Demand model](#user-content-section-10) · [Capacity decision](#user-content-section-11) · [Diligence](#user-content-section-12) · [Exit precedent](#user-content-section-13) · [Return threshold](#user-content-section-14) · [Decision rules](#user-content-section-15)
-
-*Sources and notes  [[1]](#user-content-ref-1) [[8]](#user-content-ref-8) Hua Hai Cheng Ke p. 343 and Aisen p. 41. Priorities reflect the author’s judgement.*
+Sources: [\[8\]](#user-content-ref-8)[\[2\]](#user-content-ref-2)[\[1\]](#user-content-ref-1)[\[21\]](#user-content-ref-21).
 
 <a name="section-3"></a><a name="user-content-section-3"></a>
-
-## 02　Market scope / From packaging demand to revenue for one grade
-
-**Package architecture determines material consumption. A supplier benefits from higher utilisation only after its grade enters the bill of materials and wins a purchase allocation.**
-
-### Separate assembly, formulations and feedstocks
-
-Yole projected global advanced packaging growth from about US$46bn in 2024 to US$80bn in 2030, as cited in company reports. That figure covers packaging activity. It cannot size the adhesive market, and adding the value of filler to the compound containing it would double count inputs.
-
-**Exhibit 01    Demand and pricing by purchasing layer**
-
-| Buyer | Demand driver | Source document | Overlap risk |
-| --- | --- | --- | --- |
-| Substrate maker | Usable area and layers | Lamination and scrap logs | Film embedded in substrate |
-| Fab or assembler | Starts and process passes | Material issues and bath logs | Counting a wafer twice |
-| Assembly plant | Units and dose per unit | Dispense recipe and scrap | Systems counted as chips |
-| Formulator | Batch mass and loading | Recipes and invoices | Filler added to compound |
-
-### Reconstruct the addressable spend
-
-Estimate annual starts, net consumption and contract price for each accessible line. Apply allocation only to qualified lines. Keep pending trials outside the base case and reconcile the resulting spend to the customer’s procurement ledger.
-
-> When a pitch starts with device sales, request the bill of materials, observed consumption and annual price agreement.
-
-*Sources and notes  [[1]](#user-content-ref-1) [[7]](#user-content-ref-7) [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[20]](#user-content-ref-20) Yole via Hua Hai Cheng Ke p. 22 and Lianrui p. 12. Purchasing analysis by the author.*
-
 <a name="section-4"></a><a name="user-content-section-4"></a>
 
-## 03　Process map / Six materials face different qualification tests
+## 02　Customer procurement, qualification and material switching costs
 
-**Substrate, wafer and assembly processes can be developed in parallel. Identify who can veto a substitution before judging whether existing tests transfer to a new buyer.**
+### From packaging output to materials procurement
 
-**Exhibit 02    Critical interfaces, failure modes and qualification evidence**
+Hua Hai Cheng Ke and Lianrui New Material's annual reports cite Yole's forecast that the global advanced packaging market will grow from approximately USD46 billion in 2024 to USD80 billion in 2030. That forecast covers the packaging market, with materials representing one category of production input. A supplier's actual revenue depends on its customer's package structure, wafer starts, net material consumption, qualification scope and supplier share. Inputs at different production stages require separate measurement; for example, the value of filler is included in the purchase price of molding compound.
 
-| Material | Failure mode | Evidence to request | Reference |
+**Exhibit 02    Material consumption and verification by purchaser｜Purchasing entities and measurement methods**
+
+| Purchaser | Consumption basis | Evidence to verify | Double-counting risk |
 | --- | --- | --- | --- |
-| Build-up film | Warpage and adhesion | Yield on the same layer stack | Ajinomoto ABF |
-| Temporary bond | Breakage or residue | Breakage and residue on matched tools | Brewer Science |
-| Plating and resist | Bump and routing defects | Feature spread, bath life and rework | TOK, Aisen |
-| Underfill | Voids and cracking | Flow at fixed pitch and cycling failures | Namics, Henkel |
-| Moulding | Segregation and bow | Panel warpage and lot variation | Sumitomo, Hua Hai |
-| Thermal interface | Pump-out and ageing | Aged resistance at fixed pressure and gap | Indium |
+| Substrate maker | Effective area and build-up layers | Lamination records, cutting losses | Dielectric included in substrate price |
+| Foundry and packaging/test provider | Wafer inputs and actual passes | Material issue slips, plating-bath replacement records | Counting repeat passes as separate wafers |
+| Package assembly provider | Packages and dispense volume per unit | Dispensing procedure, scrap records | Equating finished systems with chip count |
+| Compound formulator | Compound output and filler loading | Lot recipes and purchase invoices | Counting both filler and finished compound |
 
-### When a second source can win
+Sources: [\[1\]](#user-content-ref-1)[\[7\]](#user-content-ref-7)[\[13\]](#user-content-ref-13)[\[14\]](#user-content-ref-14)[\[20\]](#user-content-ref-20) Company annual reports and product materials; purchasing hierarchy compiled by the author. Yole forecasts: Hua Hai Cheng Ke annual report, p. 22, and Lianrui New Material, p. 12.
 
-On a mature line, savings must cover testing downtime, scrap and requalification. A new architecture offers greater design freedom but can extend the period before purchase. Budget technical work and interim funding separately for each route.
+For process chemicals purchased on the basis of wafer output, start with actual line wafer inputs and net material consumption per wafer, then use the share of qualifying wafers and the supplier's allocation to estimate revenue. Qualification confirms that the material specification meets defined customer process requirements. For a new package structure, equipment, cleaning procedures and reliability requirements may change, making it important to align previous qualification records with conditions on the new production line.
 
-> Use customer-approved conditions. If only the best sample is available, make production yield a funding milestone.
+### Total cost of use and the switching threshold
 
-*Sources and notes  [[1]](#user-content-ref-1) [[8]](#user-content-ref-8) [[10]](#user-content-ref-10) [[13]](#user-content-ref-13) [[14]](#user-content-ref-14) [[15]](#user-content-ref-15) [[16]](#user-content-ref-16) [[17]](#user-content-ref-17) [[18]](#user-content-ref-18) [[19]](#user-content-ref-19) [[20]](#user-content-ref-20) Filings and product documentation. Tests are proposed and imply no supply relationship.*
+Purchasing mature materials commonly involves equipment adaptation, line downtime during testing, yield and failure risk. Consider a line processing 25,000 wafers per month. Assume that both compared materials have passed qualification for the process and apply to 80% of its wafer inputs, at net consumption of 4 grams per wafer, producing annual demand of 960 kilograms. Both alternatives are assumed to achieve 98% yield, with the 240,000 applicable wafer inputs producing 235,200 good wafers per year. The following comparison models switching the full applicable volume, excluding other manufacturing expenses common to both options.
+
+**Exhibit 03    Lower material prices versus the cost of switching in year one｜Illustrative assumptions; Unit: RMB/kg, RMB10,000, RMB/good wafer**
+
+| Item | Incumbent material | Candidate material |
+| --- | --- | --- |
+| Net material price (RMB/kg) | 2,200 | 2,000 |
+| Annual procurement (RMB10,000) | 211.20 | 192.00 |
+| Initial qualification and testing (RMB10,000) | 0 | 12.00 |
+| Downtime and switching losses (RMB10,000) | 0 | 8.00 |
+| Relevant first-year total cost (RMB10,000) | 211.20 | 212.00 |
+| Relevant first-year cost per good wafer (RMB) | 8.98 | 9.01 |
+
+At the same consumption volume and yield, the candidate material saves RMB192,000 in annual procurement expenditure but entails RMB200,000 in initial qualification and switching costs. To reach first-year cost parity, its maximum net price per kilogram is (RMB2.112 million − RMB0.20 million) ÷ 960, or approximately RMB1,991.67. At the assumed price of RMB2,000 per kilogram, qualification and switching expenses need to stay at or below RMB192,000. If operating conditions remain stable and these one-off expenses do not recur, savings in subsequent years can support the customer's switching decision.
+
+The scenario compares costs associated with switching, assuming first-year qualification finishes before the customer's required supply date. A procurement decision should also account for expected losses from yield variation, reliability testing, existing material inventory and line disruptions, alongside the value the customer places on having a second supplier. For the supplier, net material prices, contract allocation and on-site service costs all influence contribution from each production line.
+
+<a name="section-7"></a><a name="user-content-section-7"></a>
+
+## 03　Jiangsu Aisen: product growth and gross-profit sources
+
+### Revenue, costs and incremental gross profit by product category
+
+Jiangsu Aisen's 2026 offering prospectus discloses main-business revenue, costs and gross profit for plating solutions and related reagents, and for photoresists and related reagents, across 2023–2025. The analysis uses actual amounts reported in the prospectus and calculates incremental gross profit as the difference between reported years. These product categories also serve wafer manufacturing, conventional packaging, displays and other processes; figures follow the issuer's main-business product definitions.
+
+**Exhibit 04    Photoresists generated more incremental gross profit from a smaller revenue base｜Jiangsu Aisen main business; Unit: RMB10,000**
+
+| Item | 2024 plating | 2025 plating | 2024 photoresist | 2025 photoresist |
+| --- | --- | --- | --- | --- |
+| Product revenue | 19,608.44 | 28,775.70 | 9,468.74 | 13,591.69 |
+| Product costs | 10,820.09 | 17,614.63 | 7,366.19 | 8,764.64 |
+| Product gross profit | 8,788.35 | 11,161.07 | 2,102.55 | 4,827.05 |
+| 2025 incremental gross profit | — | 2,372.72 | — | 2,724.50 |
+
+Sources: [\[21\]](#user-content-ref-21) [2026 offering prospectus, pp. 139–140, 142–143](https://static.cninfo.com.cn/finalpage/2026-08-15/1225476033.PDF#page=139).
+
+In 2025, incremental revenue for the two product categories was RMB91.6726 million and RMB41.2295 million, respectively. Plating-related costs rose approximately 62.80%, faster than revenue; photoresist-related costs rose approximately 18.98%, slower than revenue. Although incremental photoresist revenue was less than half the plating category's increase, photoresists generated approximately RMB27.245 million in incremental gross profit, RMB3.5178 million more than plating products. Changes in sales mix, input costs and production efficiency explain why different products can generate different incremental profits from sales growth.
+
+**Exhibit 05    Gross margins moved in opposite directions for the two reagent categories｜Main-business product categories, 2024–2025; Unit: %**
+
+![Gross margins of Jiangsu Aisen's two main product categories](assets/mix.en.svg)
+
+Sources: [\[21\]](#user-content-ref-21) [2026 offering prospectus, pp. 143–144](https://static.cninfo.com.cn/finalpage/2026-08-15/1225476033.PDF#page=143).
+
+The gross margin on plating solutions and related reagents declined from 44.82% to 38.79%, while photoresists and related reagents increased from 22.21% to 35.51%. According to the company, plating revenue growth largely reflected the inclusion of INOFINE in consolidation; its distribution business earned lower margins than products manufactured in-house, and rising sales to new-energy customers also changed the sales mix. Higher photoresist margins were associated with customer adoption of negative-tone photoresists for advanced packaging, changes in the share of in-house manufacturing and development, expanded production and lower raw-material prices. Product profit forecasts should distinguish changes in consolidation, sales mix and costs, and assess contribution under normal procurement costs for comparable products.
+
+### Technical progress and scaled supply
+
+**Exhibit 06    Different products at one materials supplier are at different adoption stages｜Jiangsu Aisen H1 2026 report**
+
+| Disclosed product | Stage reported by issuer | Commercial evidence to verify next |
+| --- | --- | --- |
+| IC-substrate plating reagents for MSAP (modified semi-additive process) | Volume supply | Repeat replenishment volumes, procurement prices and subsequent receipts from same customer |
+| Low-temperature PSPI (photosensitive polyimide) for advanced packaging | Small-scale volume production at customer site | Yield, lot stability and realized procurement share at larger volumes |
+| Low-stress, high-reliability, high-resolution PSPI | Customer qualification | Qualification conditions, pass date and volume-production schedule |
+| MSAP copper via-fill and TGV (through-glass via) copper-plating additives | Customer testing | Process compatibility, reliability and subsequent purchasing decision |
+
+Sources: [\[22\]](#user-content-ref-22) [Jiangsu Aisen H1 2026 report, pp. 15–16](https://static.cninfo.com.cn/finalpage/2026-08-26/1225505856.PDF#page=15); Verification criteria suggested by the author.
+
+These products are at distinct stages of customer testing, qualification, small-scale volume production and batch supply, illustrating variation in commercial maturity within one company. For products already supplied in volume, repeat purchases and cash collection can be checked to estimate sustainable annual sales. For products still undergoing qualification, funding milestones can be linked to customers' defined process requirements and schedules. The interim report describes progress without separately disclosing revenue, margins or repeat-purchase amounts for each of these specifications; the relevant operating estimates are best grounded in actual product-level records.
+
+<a name="section-8"></a><a name="user-content-section-8"></a>
+
+## 04　Darbond: product profitability and operating cash flow
+
+Darbond's IC packaging materials generated RMB250 million in revenue and RMB143 million in cost of revenue in 2025, for a gross margin of 43.08%, above the group's approximate gross margin of 27.5%. Using reported figures, the category accounted for approximately 16.2% of group revenue and 25.3% of group gross profit. The group also serves smart devices, new energy and high-end equipment, so cash flow is examined across its applicable consolidated business scope.
+
+**Exhibit 07    Movements in operating receivables explain the gap between profit and cash flow｜Darbond FY2025 reconciliation of net profit to operating cash flow; Unit: RMB million**
+
+![Darbond cumulative reconciliation from consolidated net profit to net operating cash flow](assets/bridge.en.svg)
+
+Sources: [\[2\]](#user-content-ref-2) [Darbond 2025 annual report, pp. 213–214](https://pdf.dfcfw.com/pdf/H2_AN202604101821125448_1.pdf#page=213).
+
+The chart presents amounts in RMB millions, and the discussion below follows the cumulative changes along the horizontal axis in the same units. The reconciliation starts with approximately RMB109 million of consolidated net profit. The inventory adjustment reduces it by approximately RMB53 million, leaving a running total of RMB56 million. Operating receivables then subtract approximately RMB396 million, taking the running total to negative RMB339 million; this orange bar therefore crosses the zero line. Operating payables contribute approximately RMB159 million, raising it to negative RMB180 million, and the remaining adjustments add approximately RMB80 million, bringing the total to the net operating cash outflow of approximately RMB101 million. Each step is calculated from unrounded original figures before rounding. The remaining adjustment is calculated as net operating cash flow less consolidated net profit and the signed sum of the three working-capital adjustments. This includes approximately RMB20 million of asset and credit impairment, RMB77 million of depreciation and amortization, and a combined negative RMB17 million of other movements.
+
+The reconciliation reflects the group's consolidated operating cash flow. The company's annual report associates the decrease in cash flow with reduced bill collection and discounting and higher cash payments for procurement. To assess collections from materials sales, individual customer revenue by product, bill maturity and bank receipt records can be reconciled. When bills are discounted with recourse, the funding cost associated with the repayment obligation if a bill is unpaid also enters the assessment.
+
+### Collections and procurement in the first three quarters of 2026
+
+**Exhibit 08    Operating cash flow turned positive while inventory and key receivable and payable balances increased｜Darbond consolidated statements; Unit: RMB million**
+
+| Item | End of 2025 | End-Sept 2026 | Change |
+| --- | --- | --- | --- |
+| Accounts receivable | 420.23 | 492.18 | +71.95 |
+| Notes receivable | 137.51 | 135.86 | −1.65 |
+| Receivables financing | 72.23 | 123.09 | +50.86 |
+| Inventory | 218.74 | 274.96 | +56.21 |
+| Prepayments | 25.92 | 17.95 | −7.97 |
+| Notes payable | 136.15 | 158.73 | +22.58 |
+| Accounts payable | 358.17 | 424.51 | +66.34 |
+
+Sources: [\[23\]](#user-content-ref-23) [Darbond Q3 2026 report, pp. 6–7](https://static.cninfo.com.cn/finalpage/2026-10-24/1225619255.PDF#page=6). Quarterly report unaudited; changes calculated from reported amounts.
+
+During January–September 2026, Darbond generated consolidated revenue of approximately RMB1.423 billion, up 30.54%, and net operating cash inflow of approximately RMB103 million, compared with net outflow of approximately RMB10 million in the prior-year period. At the end of September 2026 compared with the previous year-end, accounts receivable and receivables financing increased approximately RMB72 million and RMB51 million, inventory rose approximately RMB56 million, and accounts and notes payable rose approximately RMB89 million combined. Balance-sheet items describe inventory and settlement obligations at the reporting date, whereas the cash-flow statement measures actual cash movements over the period. Balance changes and individual cash-flow adjustments are measured separately and reconciled within the applicable consolidation scope.
+
+The improvement in group cash flow is best interpreted against actual orders, receivables ageing, bill maturities and procurement payment cycles. For a supplier planning expansion, complete order records and actual cash transactions establish both the advance expenditure required to prepare a sale and when the customer ultimately pays.
+
+Sources: [\[2\]](#user-content-ref-2) [2025 annual report, pp. 38–39, 213–214](https://pdf.dfcfw.com/pdf/H2_AN202604101821125448_1.pdf#page=39); [\[23\]](#user-content-ref-23) [Q3 2026 report, pp. 1, 11–12](https://static.cninfo.com.cn/finalpage/2026-10-24/1225619255.PDF#page=11).
+
+<a name="section-9"></a><a name="user-content-section-9"></a>
+<a name="section-13"></a><a name="user-content-section-13"></a>
+
+## 05　Hua Hai Cheng Ke: consolidation scope and acquisition consideration
+
+### Revenue and operating changes from the acquisition
+
+In 2025, Hua Hai Cheng Ke generated consolidated revenue of RMB458 million, up 38.12%. It acquired the outstanding 70% of Hysol Huawei Electronics during the year. Combined with the previously held 30% interest, ownership reached 100%, and the company obtained control on 29 October 2025. Its annual report identified 31 October as the accounting acquisition date and included the target in consolidated results from 1 November.
+
+**Exhibit 09    Revenue from the target after acquisition was equivalent to 68.8% of the group's annual revenue increase｜2025 business combination disclosures; Unit: RMB million**
+
+| Item | Amount |
+| --- | --- |
+| 2024 consolidated revenue | 331.63 |
+| 2025 consolidated revenue | 458.06 |
+| Annual increase in consolidated revenue | 126.42 |
+| Hysol Huawei revenue from acquisition date to year-end | 86.98 |
+| Simplified revenue after deducting the target | 371.07 |
+
+Sources: [\[24\]](#user-content-ref-24) [Hua Hai Cheng Ke 2025 annual report, pp. 54, 343–344](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=343).
+
+Group revenue increased approximately RMB126 million year on year, while the acquired company's revenue from the acquisition date to year-end was approximately RMB87 million. Dividing the latter by the group's full-year revenue increase gives about 68.8%. A simple subtraction of the target's revenue leaves approximately RMB371 million, 11.9% above the previous year's consolidated revenue. Actual like-for-like growth of the original business needs adjustments for intercompany eliminations, other consolidation changes and customer-order transfers. The company also reported a 39.47% decline in net profit attributable to shareholders in 2025, illustrating why expansion in sales and changes in shareholder profit warrant separate analysis.
+
+For new packaging products, the risk disclosure on p. 50 of the 2025 annual report indicated small-batch sales of QFN (quad flat no-lead package) materials, and indicated that BGA (ball-grid array), SiP (system-in-package) and fan-out materials had yet to reach industrial production. The management discussion on p. 21 also reported markedly higher year-on-year sales volume for QFN, BGA and MUF (molded underfill) related products. These disclosures may refer to different specifications, entities or applications. Volume-production status is best checked against actual product identifiers, customers and lines, separating product adoption from growth in consolidated revenue.
+
+**Exhibit 10    Subsequent half-year group growth and separate disclosures for the acquired business｜Hua Hai Cheng Ke consolidated and subsidiary data; Unit: RMB million**
+
+| Item | H1 2025 | H1 2026 |
+| --- | --- | --- |
+| Group revenue | 179.08 | 468.78 |
+| Group cost of revenue | 131.78 | 326.56 |
+| Group gross profit | 47.29 | 142.22 |
+| Group net operating cash flow | −2.73 | 11.13 |
+| Hysol Huawei subsidiary revenue (separate current-period disclosure) | — | 263.76 |
+| Hysol Huawei subsidiary net profit (separate current-period disclosure) | — | 37.18 |
+
+Sources: [\[25\]](#user-content-ref-25) [Hua Hai Cheng Ke H1 2026 report, pp. 8–9, 35, 39–40](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF#page=35).
+
+In H1 2026, group revenue increased 161.77% year on year and group gross profit reached approximately RMB142 million. The interim report separately disclosed revenue of approximately RMB264 million and net profit of approximately RMB37 million for Hysol Huawei Electronics. Consolidation scope differs between the comparative group periods, and subsidiary-level revenue is also subject to intercompany eliminations and other consolidation adjustments. The issuer attributed improved net operating cash flow primarily to stronger customer collections and increased government grants ([p. 9](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF#page=9)). The benefits of shared capacity, overlapping customer orders and new-market sales can therefore be estimated separately from actual post-acquisition consolidation details and customer purchasing records.
+
+### Consideration structure and exit liquidity
+
+**Exhibit 11    Agreed consideration and payment arrangements for acquiring the remaining 70% interest｜Hua Hai Cheng Ke's acquisition of Hysol Huawei Electronics; Unit: RMB million, %**
+
+| Payment instrument | Target equity acquired | Agreed amount | Approx. share of consideration |
+| --- | --- | --- | --- |
+| Share issuance | 20% | 320 | 28.6% |
+| Convertible bonds | 30% | 480 | 42.9% |
+| Cash | 20% | 320 | 28.6% |
+| Total | 70% | 1,120 | 100.0% |
+
+Sources: [\[24\]](#user-content-ref-24) [Hua Hai Cheng Ke 2025 annual report, pp. 65–66, 343–344](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=66). Shares calculated from agreed amounts and rounded.
+
+The transaction acquired the remaining 70% interest for an agreed price of RMB1.12 billion, implying an equity value of RMB1.60 billion for the full company by simple proportion. Accounting combination cost was approximately RMB1.6174 billion, including RMB497.4 million for the fair value of the previously held 30% stake. The proportional equity value and the accounting acquisition cost are measured on different bases and serve distinct analytical purposes.
+
+The company obtained control on 29 October 2025, with approximately RMB800 million in consideration paid in shares and convertible bonds. The new shares were registered on 12 November ([p. 179](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=179)), the convertible bonds were registered on 18 December ([p. 184](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=184)), and the remaining cash consideration was paid in December 2025. Cash represented 28.6% of the total agreed consideration, with the balance in securities; each seller's actual mix depends on the transaction agreement. When estimating fund exit proceeds, assess the saleable share volume and price, conversion or redemption terms of any convertible bonds, and applicable restrictions and timelines separately.
+
+In similar strategic acquisitions, a target's customer qualifications, material formulations and capacity may shorten the acquirer's development cycle. The acquisition price nevertheless depends on the incremental profits those capabilities could support, integration costs and customer requalification risk. Actual shareholder receipts are estimated using the consideration received and its realizability.
+
+Sources: [\[24\]](#user-content-ref-24) Annual report pp. 21, 50, 54, 65–66, 179, 184, 343–344; [\[25\]](#user-content-ref-25) Interim report pp. 9, 35, 39–40.
+
+<a name="section-10"></a><a name="user-content-section-10"></a>
+<a name="section-11"></a><a name="user-content-section-11"></a>
+
+## 06　Qualified demand, capacity-expansion contribution and cash arrangements
+
+This section uses the wafer-process consumables from Section 02 and estimates a supplier's revenue from actual wafer inputs, qualification coverage and purchasing share. Monthly wafer starts reflect equipment utilization. Qualification coverage is measured by number of input wafers; where process lots differ in size, using the number of lots instead can distort demand estimates.
+
+**Exhibit 12    Wafer inputs, qualification coverage and purchasing allocation jointly determine revenue per line｜Illustrative assumptions; Unit: wafers, %, grams, RMB/kg, kg, RMB10,000**
+
+| Driver | Conservative | Base | Expansion |
+| --- | --- | --- | --- |
+| Actual monthly wafer inputs per line (wafers) | 20,000 | 25,000 | 30,000 |
+| Qualified share of wafer inputs | 50% | 80% | 100% |
+| Material per wafer (grams) | 4 | 4 | 4 |
+| Supplier purchasing allocation | 25% | 50% | 60% |
+| Net contract price (RMB/kg) | 1,800 | 2,000 | 2,000 |
+| Annual supplier volume (kg) | 120 | 480 | 864 |
+| Corresponding annual revenue (RMB10,000) | 21.60 | 96.00 | 172.80 |
+
+In the base case, the line processes 25,000 wafers a month, 80% of which meet the relevant process qualification. Net consumption is 4 grams per wafer, yielding 80 kilograms of monthly demand for that application. A supplier receiving 50% of the allocation supplies 40 kilograms a month; at the net price of RMB2,000 per kilogram, annual revenue from a base production line is RMB960,000. Under the two alternative demand assumptions, annual line revenue is RMB216,000 and RMB1.728 million, respectively. For a prospective investment, estimated annual demand should be tied to specific customer manufacturing lines, qualified wafer inputs and actual purchasing share.
+
+A business plan targeting annual sales of RMB30 million requires at least 32 equivalent base lines. With only ten base-equivalent lines, forecast revenue is RMB9.60 million. The remaining volume needs to come from new customers, other products or a verified increase in purchasing allocation.
+
+### Effect of pricing and costs on the required number of lines
+
+**Exhibit 13    Lower prices and higher variable costs increase the break-even line count｜Illustrative assumptions, annual contribution; Unit: RMB/kg, RMB10,000, lines**
+
+| Item | Base | 10% price reduction | Lower price and higher cost |
+| --- | --- | --- | --- |
+| Net selling price (RMB/kg) | 2,000 | 1,800 | 1,800 |
+| Direct variable cost per unit (RMB/kg) | 1,200 | 1,200 | 1,320 |
+| Annual contribution per line (RMB10,000) | 38.40 | 28.80 | 23.04 |
+| Annual fixed cash expenditure (RMB10,000) | 600 | 600 | 600 |
+| Break-even equivalent lines | 16 | 21 | 27 |
+
+With demand unchanged, each base line requires 480 kilograms of annual supply. At a net price of RMB2,000 per kilogram and direct variable cost of RMB1,200, annual contribution is RMB384,000 per equivalent line. Covering RMB6 million of annual fixed cash expenditure therefore requires at least 16 lines. If the selling price declines by 10%, annual line contribution falls to RMB288,000 and the break-even line count rises to 21; if direct variable cost also increases to RMB1,320 per kilogram, 27 lines are required. These thresholds measure the contribution of sold materials available for fixed expenditure; working capital, initial equipment investment and additional taxes are assessed separately.
+
+### Monthly cash requirements and the impact of longer payment terms
+
+With 20 base lines, annual sales amount to RMB19.2 million, leaving annual contribution of RMB1.68 million after variable costs for sales and fixed cash expenditure. Assuming sales occur evenly throughout the year, a 60-day extension in customer collection terms would add approximately RMB3.1562 million to receivables (RMB19.2 million × 60 ÷ 365), exceeding annual contribution by approximately RMB1.4762 million.
+
+To construct a monthly cash budget, assume 20 equivalent lines sell and complete customer acceptance of 800 kilograms per month, generating monthly revenue of RMB1.6 million. Production is 840 kilograms per month, with the additional 40 kilograms remaining in inventory awaiting acceptance and revenue recognition. Variable manufacturing cost is RMB1,200/kg, of which 30% is paid the month before production and 70% in the production month. Fixed cash expenditure is RMB500,000 per month. Customers pay in full in the month after acceptance under the base case, and in the third month after acceptance under the extended case, a two-model-month difference. Production and payment follow this schedule throughout the year, without prepaying the following year's manufacturing spending. There is no opening cash or customer advance in either scenario.
+
+**Exhibit 14    Customer collection terms change peak funding needs at the same sales volume｜Illustrative assumptions, before financing; Unit: RMB10,000**
+
+| Month | Manufacturing payments | Fixed cash expenditure | Next-month receipts: cumulative cash | Receipts in third month after acceptance: cumulative cash |
+| --- | --- | --- | --- | --- |
+| Month 0 (initial advance) | 30.24 | 0 | −30.24 | −30.24 |
+| Month 1 | 100.80 | 50 | −181.04 | −181.04 |
+| Month 2 | 100.80 | 50 | −171.84 | −331.84 |
+| Month 3 | 100.80 | 50 | −162.64 | −482.64 |
+| Month 4 | 100.80 | 50 | −153.44 | −473.44 |
+| Month 5 | 100.80 | 50 | −144.24 | −464.24 |
+| Month 6 | 100.80 | 50 | −135.04 | −455.04 |
+| Month 7 | 100.80 | 50 | −125.84 | −445.84 |
+| Month 8 | 100.80 | 50 | −116.64 | −436.64 |
+| Month 9 | 100.80 | 50 | −107.44 | −427.44 |
+| Month 10 | 100.80 | 50 | −98.24 | −418.24 |
+| Month 11 | 100.80 | 50 | −89.04 | −409.04 |
+| Month 12 | 70.56 | 50 | −49.60 | −369.60 |
+
+In the base case, month-end financing needs peak at RMB1.8104 million in month one, and receipts of RMB1.6 million per month begin in month two. In the extended case, receipts begin in month four, increasing peak month-end financing needs to RMB4.8264 million in month three. If payments precede receipts, the base case requires RMB3.3184 million within month two, while the extended case needs RMB6.3344 million within month four. This peak financing requirement depends on the order of payments and receipts, making actual payment dates an important consideration in planning expansion.
+
+At year-end, 480 kilograms of materials await acceptance, tying up RMB576,000 of manufacturing cost. Closing trade receivables for the two cases are RMB1.60 million and RMB4.80 million, respectively. Accordingly, both scenarios generate annual contribution after fixed expenditure of RMB1.68 million, but year-end cumulative cash is negative RMB496,000 (RMB1.68 million − RMB576,000 − RMB1.60 million) and negative RMB3.696 million (RMB1.68 million − RMB576,000 − RMB4.80 million), respectively. Additional receivables in the monthly model are RMB3.20 million, slightly above the RMB3.1562 million based on 365 days; both estimates can be adjusted to actual contract terms, invoicing and payment dates. The model assumes no subsequent sale or collection from inventory awaiting acceptance.
+
+For a materials supplier, actual order allocation, lot release and customer payment progress determine operating revenue and funding needs. Capacity expansion can be staged around minimum purchase commitments, customer advances and corresponding supplier-payment arrangements, with further equipment investment linked to verified demand and cash conditions.
+
+<a name="section-14"></a><a name="user-content-section-14"></a>
+
+## 07　Financing dilution and the operating scale required for equity returns
+
+### Revenue required to meet target equity returns
+
+Assume a fund invests RMB30 million at a post-money valuation of RMB300 million, giving it an initial stake of 10%. One follow-on financing round dilutes existing holdings by 20%, reducing the fund's stake to 8%, with no additional investment by the fund. If proceeds are realized in full in proportion to ownership, a threefold gross investment return (RMB90 million of proceeds) requires an exit equity value of RMB1.125 billion. If the aggregate consideration realizes at a 20% discount to nominal value, the target nominal equity value rises to RMB1.40625 billion.
+
+Enterprise value of 5x or 3x annual revenue provides two independent valuation sensitivities, assuming zero net debt and non-operating asset adjustments. Using RMB960,000 of annual revenue per equivalent line from Section 06, the model estimates the operating scale required at exit. The assumptions test the link between entry valuation and operating scale.
+
+**Exhibit 15    Realization discounts and revenue multiples change the volume of production lines required｜Illustrative assumptions; Unit: RMB100 million, multiples, lines**
+
+| Realization assumption | Target equity value | EV/revenue | Required annual revenue | Base-equivalent lines |
+| --- | --- | --- | --- | --- |
+| No realization discount | 11.2500 | 5x | 2.2500 | 235 |
+| No realization discount | 11.2500 | 3x | 3.7500 | 391 |
+| 20% realization discount | 14.0625 | 5x | 2.8125 | 293 |
+| 20% realization discount | 14.0625 | 3x | 4.6875 | 489 |
+
+At base demand conditions, a 5x revenue valuation with no realization discount requires approximately RMB225 million in annual revenue, equivalent to at least 235 production lines, approximately 11.8 times the 20-line scenario in Section 06. If the exit revenue multiple is 3x and consideration is realized at a 20% discount, the requirement increases to 489 base-equivalent lines. Expanded operations depend on actual customer qualification, supply share and material consumption. Suppliers may also grow revenue through a broader product offering or higher value per unit, with related capital investment assessed separately.
+
+### Cash requirements and a separate financing sensitivity
+
+Continuing the monthly budget for 20 base-equivalent lines, suppose RMB2 million of the original RMB30 million equity financing is allocated as available working capital for the project and the remaining funds and equipment investment are planned separately. With only RMB2 million in opening available cash, the financing shortfall can reach RMB4.3344 million under extended collection terms with payments preceding collections within a month. Assume a new investor contributes RMB5 million before production expansion at a pre-money valuation of RMB250 million, and the original fund makes no follow-on investment. The following presents this independent financing scenario.
+
+**Exhibit 16    Financing amount, dilution and exit objectives｜Illustrative assumptions; Unit: RMB10,000, RMB100 million, %, lines**
+
+| Item | Independent financing sensitivity |
+| --- | --- |
+| Project opening available cash (RMB10,000) | 200 |
+| Peak intramonth cash need, extended terms (RMB10,000) | 633.44 |
+| Proposed equity injection from new investor (RMB10,000) | 500 |
+| Lowest intramonth project cash after injection (RMB10,000) | 66.56 |
+| Pre-money valuation (RMB100 million) | 2.50 |
+| Original fund ownership after injection | 9.804% |
+| Equity value for threefold gross return (no discount; RMB100 million) | 9.180 |
+| Equity value for threefold gross return (20% discount; RMB100 million) | 11.475 |
+| Required equivalent lines at 5x revenue valuation under discount scenario | 240 |
+
+Under these assumptions, the original fund's holding is 10% × 2.5 ÷ 2.55 ≈ 9.804%, separate from the earlier sensitivity that assumes dilution by 20% to an 8% stake. The RMB5 million round is intended to cover the project's current cash gap; the actual amount and dilution depend on fundraising valuations, further production financing and equipment plans. If all of the initial investment remained available for the project, existing funds could cover the 20-line project's modeled requirements. Additional financing therefore needs to be assessed in light of the company's full use of funds.
+
+Estimate shareholders' actual exit proceeds from cash, shares and convertible bonds separately using realizable values, timing and transaction terms. If a price is quoted on an enterprise-value basis, subtract net debt and adjust non-operating assets, then allocate proceeds according to actual shareholding and distribution priority. Assuming a single investment and one receipt of three times the initial amount five years later, the gross annualized return is approximately 24.6%; for the same amount seven years later, it is approximately 17.0%. Valuation, dilution, realization mechanics and time to exit jointly determine investment returns.
+
+<a name="section-12"></a><a name="user-content-section-12"></a>
+<a name="section-15"></a><a name="user-content-section-15"></a>
+
+## 08　Investment progression and risk mitigation
+
+In growth-stage materials projects, customer qualification and procurement records support estimates of revenue scale, while actual product contribution, stockholding and settlement arrangements provide the financial basis for capacity expansion. For projects at comparable maturity, initial diligence can focus on material specifications actually used, purchases and payments from two replenishment cycles, qualification conditions for a second production line, and incremental technical service costs, cross-checked against relevant lot-level quality and financial records.
+
+**Exhibit 17    Investment progression by stage of commercialization｜Suggested framework**
+
+| Decision | Current evidence | Next step |
+| --- | --- | --- |
+| Proceed to investment diligence | Customer confirms ongoing volume production; at least two replenishment cycles delivered and paid | Check normal purchasing price, line contribution, second-line qualification and funding budget |
+| Milestone-based investment | Samples passed required tests; customer-line qualification schedule established | Stage spending on qualification, trial production and failure analysis; link expansion to purchase records |
+| Continue monitoring | Orders reflect temporary replenishment; future purchasing share remains to be established | Track procurement and settlement when other suppliers resume deliveries |
+| Pause | Limited evidence of customer volume-production status, supply capability or funding arrangements | Obtain qualification evidence, revise payment contracts or adjust valuation and investment amount |
+
+Early-stage dielectric and bonding materials projects may have an attractive path forward where customers commit to jointly developing new packaging structures and share qualification expenses. For established consumables suppliers with repeat customers, attention should also turn to whether incremental contribution after changes in procurement prices covers fixed expenditure and working capital. Funding for the two types of projects can be structured according to the available customer evidence, with future operating scale, follow-on financing prices and exit terms applied to the same return framework.
+
 
 <a name="section-5"></a><a name="user-content-section-5"></a>
-
-## 04　Global peers / Where incumbents retain their advantage
-
-**A challenger must identify which parts of the incumbent process a customer will keep. Even a successful lab formulation may need to work with existing tools, cleaners or cure cycles.**
-
-**Exhibit 03    International benchmarks, consolidated percentages**
-
-| Company | FY end | Growth | Gross margin | OCF margin |
-| --- | --- | --- | --- | --- |
-| Entegris | 2025-12 | -1.4% | 44.4% | 21.8% |
-| Element Solutions | 2025-12 | 3.8% | 42.0% | 11.4% |
-| Sumitomo Bakelite | 2026-03 | 5.0% | 31.3% | 10.9% |
-| Resonac Holdings | 2025-12 | -3.2% | 24.0% | 9.7% |
-
-### Compare the segment with the group
-
-Resonac’s semiconductor and electronic materials sales rose 13.7% to JPY506.336bn while group revenue declined 3.2%. Sumitomo Bakelite’s semiconductor materials sales grew 16.5% to JPY106.396bn. Both categories covered multiple products, so neither growth rate isolates advanced packaging.
-
-### Translate benchmarks into customer questions
-
-Ajinomoto’s film links material choice to substrate fabrication. Brewer Science couples temporary bonding with debonding equipment. Ask engineers which process steps would change and who would absorb downtime and scrap.
-
-> Test joint qualification for tool-dependent materials and cost per good wafer for mature consumables.
-
-*Sources and notes  [[9]](#user-content-ref-9) [[10]](#user-content-ref-10) [[11]](#user-content-ref-11) [[12]](#user-content-ref-12) [[13]](#user-content-ref-13) [[15]](#user-content-ref-15) Sumitomo closed in March 2026, others in December 2025. Cash margins use consolidated operating cash flow.*
-
 <a name="section-6"></a><a name="user-content-section-6"></a>
 
-## 05　China peers / Why cash generation varied across eight suppliers
+## Appendix I　Domestic and international peer groups and financial scope
 
-**All eight companies grew and seven generated positive operating cash flow. Attribution to advanced packaging requires product revenue and working capital on the same basis.**
+The study compares consolidated financial results of eight domestic and four foreign companies, using technical product information from six firms as additional process references. Domestic peers cover molding compounds, adhesives, wet-process chemicals, photoresists and fillers. Consolidated public disclosures can also include wafer manufacturing, conventional packaging and new-energy businesses. Selecting peers by relevant purchaser and process scope helps define the market and cost boundaries of advanced packaging applications.
 
-**Exhibit 04    Chinese materials companies, FY2025 consolidated results, revenue in RMB m**
+**Exhibit 18    Domestic peer revenue increased, while operating cash flow diverged｜2025 consolidated results; Unit: RMB million, %**
 
-| Company | Sales | Growth | Gross margin | OCF margin |
+| Company | Revenue | YoY growth | Gross margin | Operating cash-flow margin |
 | --- | --- | --- | --- | --- |
 | Hua Hai Cheng Ke | 458.1 | 38.1% | 26.7% | 1.7% |
 | Darbond | 1,547.2 | 32.6% | 27.5% | -6.5% |
@@ -126,254 +363,78 @@ Ajinomoto’s film links material choice to substrate fabrication. Brewer Scienc
 | Lianrui New Material | 1,115.5 | 16.1% | 40.7% | 22.9% |
 | Jiangsu Aisen | 592.6 | 37.1% | 29.0% | 13.7% |
 
-### Match the benchmark to the entry route
+Sources: [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6)[\[7\]](#user-content-ref-7)[\[8\]](#user-content-ref-8) Company 2025 annual reports; [Financial data table](data/company_financials.csv), [Source log](source_log.csv).
 
-Hua Hai Cheng Ke focused on moulding compounds. Darbond also supplied energy and device markets. Compare sales within a package design for adhesives, but check loading in the customer recipe for a filler supplier such as Lianrui.
+All eight domestic peers achieved revenue growth in 2025; seven reported positive operating cash flow. Darbond's revenue rose 32.6% but operating cash-flow margin was negative 6.5%; Shanghai Sinyang's revenue grew 31.3% and it posted a 24.5% operating cash-flow margin. Companies with similar revenue growth thus show substantially different cash conversion. Integrated-circuit materials accounted for approximately 77.3% of Shanghai Sinyang's revenue, while semiconductor materials accounted for approximately 20.7% of Feikai Materials' revenue. These categories span multiple manufacturing processes, with product-level disclosures providing the relevant basis for assessing advanced packaging activities.
 
-IC materials represented about 77.3% of Sinyang sales and semiconductor materials represented 20.7% at Feikai. Anji and Jingrui also served multiple processes. Counting all of these categories as packaging would inflate the relevant revenue base.
+**Exhibit 19    Growth and cash conversion among international materials groups｜Respective fiscal years; Unit: %**
 
-> Request eight quarters of product sales, receipts and inventory ageing. Reconcile changes in consolidation scope.
+| Company | Fiscal year-end | YoY growth | Gross margin | Operating cash-flow margin |
+| --- | --- | --- | --- | --- |
+| Entegris | 2025-12 | -1.4% | 44.4% | 21.8% |
+| Element Solutions | 2025-12 | 3.8% | 42.0% | 11.4% |
+| Sumitomo Bakelite | 2026-03 | 5.0% | 31.3% | 10.9% |
+| Resonac Holdings | 2025-12 | -3.2% | 24.0% | 9.7% |
 
-*Sources and notes  [[1]](#user-content-ref-1) [[2]](#user-content-ref-2) [[3]](#user-content-ref-3) [[4]](#user-content-ref-4) [[5]](#user-content-ref-5) [[6]](#user-content-ref-6) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) Consolidated data. Cash margin equals operating cash flow divided by revenue.*
+Gross margin is revenue less cost of revenue, divided by revenue; operating cash-flow margin is consolidated net operating cash flow divided by revenue. Resonac's group revenue fell 3.2% in 2025, whereas Semiconductor and Electronic Materials segment sales increased 13.7% to JPY506.336 billion. Sumitomo Bakelite's semiconductor-materials revenue increased 16.5% to JPY106.396 billion in the fiscal year ended March 2026. Group and relevant segment revenues can move differently, so product valuation should use relevant segment profitability and cash requirements.
 
-<a name="section-7"></a><a name="user-content-section-7"></a>
+Sources: [\[9\]](#user-content-ref-9)[\[10\]](#user-content-ref-10)[\[11\]](#user-content-ref-11)[\[12\]](#user-content-ref-12) Company periodic reports; [Financial data table](data/company_financials.csv), [Source log](source_log.csv) (matched by source_id). Sumitomo Bakelite: fiscal year ended March 2026; other groups: fiscal year ended December 2025.
 
-## 06　Product economics / Aisen’s growth masked diverging margins
+## Appendix II　Material processes and customer validation records
 
-**Plating sales grew 3.21 percentage points faster than photoresist sales in 2025. Yet the smaller photoresist business generated more incremental gross profit on an estimated basis.**
+**Exhibit 20    Process risks and validation criteria for six material categories｜Technical product references**
 
-**Exhibit 05    Aisen gross margins by product, prior year reconstructed from disclosed changes (%)**
-
-![Exhibit 05    Aisen gross margins by product, prior year reconstructed from disclosed changes (%)](assets/mix.en.svg)
-
-**Exhibit 06    Both categories include reagents, approximate RMB m**
-
-| Product | 2025 sales | Growth | 2024 GP est. | 2025 GP | GP added |
-| --- | --- | --- | --- | --- | --- |
-| Plating | 287.76 | 46.75% | 87.9 | 111.6 | 23.7 |
-| Photoresist | 135.92 | 43.54% | 21.0 | 48.3 | 27.2 |
-
-### Incremental profit changes capacity priorities
-
-Plating costs rose 62.80%, outpacing sales, while photoresist costs rose 18.98%. Prior gross profit equals current sales divided by one plus growth, multiplied by the prior margin. Rounded inputs create small differences.
-
-> Separate input discounts, mix and yield. Reprice expansion at normal material costs if the improvement depended on a temporary discount.
-
-*Sources and notes  [[8]](#user-content-ref-8) Aisen p. 41. Product lines span several end markets. Prior gross profit is an author estimate.*
-
-<a name="section-8"></a><a name="user-content-section-8"></a>
-
-## 07　Cash conversion / Why Darbond’s strong IC margins coexisted with cash outflow
-
-**IC packaging accounted for 16.2% of sales and 25.3% of consolidated gross profit. Its margin reached 43.08%, yet group operating cash flow moved from positive RMB379m to negative RMB101m.**
-
-**Exhibit 07    FY2025 net income to operating cash flow, RMB m**
-
-![Exhibit 07    FY2025 net income to operating cash flow, RMB m](assets/bridge.en.svg)
-
-### What absorbed the cash?
-
-Operating receivables absorbed RMB395.5m. Management cited lower bill collection and discounting, together with higher cash purchases. The adjustment included several operating balances and cannot establish late payment by packaging customers.
-
-### Reconcile a prospective investment
-
-Match invoices to bill maturities and bank credits. Identify discounting with recourse, then reconcile subsequent collections by product. Charge financing costs to the relevant customer before comparing economic margins.
-
-> The bridge starts with consolidated profit. Other adjustments comprise all reconciling items outside inventory and operating receivables and payables.
-
-*Sources and notes  [[2]](#user-content-ref-2) Darbond pp. 38–39 and 213–214. Gross profit share uses segment revenue less cost divided by group gross profit.*
-
-<a name="section-9"></a><a name="user-content-section-9"></a>
-
-## 08　Acquisition effects / How much growth came with the acquisition?
-
-**Hua Hai Cheng Ke grew revenue 38.12% in 2025. The acquired business reported post-purchase sales equivalent to 68.8% of the group’s annual increase. This makes consolidation scope material to the growth analysis.**
-
-**Exhibit 08    Scale of the acquired business relative to growth, RMB m**
-
-| Measure | RMB m | Basis |
-| --- | --- | --- |
-| 2024 sales | 331.63 | Prior consolidated revenue |
-| 2025 sales | 458.06 | Includes post-acquisition operations |
-| Increase | 126.42 | Difference before rounding |
-| Post-purchase sales | 86.98 | Acquisition date of 31 October 2025 |
-| Illustrative balance | 371.07 | Group sales less post-purchase sales |
-
-### Interpreting the 11.9% residual
-
-The illustrative balance implies growth of 11.9%. This calculation leaves intercompany eliminations, other scope changes and customer transfers unresolved. Obtain the consolidation schedule and monthly ledgers before presenting like-for-like growth.
-
-### Pricing implication
-
-Model renewals, first orders and acquired sales separately. Consolidate customer IDs across entities before assigning a premium to cross-selling.
-
-The risk section reported small-batch QFN sales, while BGA, SiP and fan-out products had yet to reach industrial scale. Assess production status separately from acquisition growth.
-
-> Once control was obtained, consolidation included the controlled business. The 70% ownership share is not a revenue weight.
-
-*Sources and notes  [[1]](#user-content-ref-1) Hua Hai Cheng Ke pp. 50, 54 and 343–344. Both percentages are estimates, not reported organic growth.*
-
-<a name="section-10"></a><a name="user-content-section-10"></a>
-
-## 09　Demand model / How much business can one qualified line support?
-
-**Doubling allocation from 25% to 50% doubles sales at a constant run rate. If qualification covers just half of production lots, that volume benefit disappears.**
-
-**Exhibit 09    Illustrative annual purchases per line, all inputs hypothetical**
-
-| Driver | Downside | Base | Expansion |
+| Material/process | Main failure risks | Priority evidence | Technical reference |
 | --- | --- | --- | --- |
-| Actual wafer starts per month | 20,000 | 25,000 | 30,000 |
-| Share of qualified lots | 50% | 80% | 100% |
-| Grams per wafer | 4 | 4 | 4 |
-| Purchase allocation | 25% | 50% | 60% |
-| Net price (RMB/kg) | 1,800 | 2,000 | 2,000 |
-| Annual sales (RMB 10,000) | 21.60 | 96.00 | 172.80 |
+| Build-up insulating film | Warpage; fine-line adhesion failure | Lamination, processing and yield records for same stack-up | Ajinomoto ABF |
+| Temporary bonding material | Thin-wafer breakage; residue after debonding | Breakage and residue using same carrier and equipment | Brewer Science |
+| Plating and lithography materials | Bump non-uniformity; redistribution-layer defects | Pattern dimensions, bath life and rework rate | TOK, Jiangsu Aisen |
+| Underfill | Voids; thermal-cycle cracking | Flow time at same pitch; post-cycle failures | Namics, Henkel |
+| Molding and fan-out materials | Filler segregation; cure-induced warpage | Warpage distribution after large-area molding, lot variability | Sumitomo Bakelite, Hua Hai Cheng Ke |
+| Thermal interface materials | Ageing, pump-out and rising thermal resistance | Thermal resistance before/after ageing at fixed thickness and pressure | Indium |
 
-### Anchor the inputs in customer records
+Sources: [\[1\]](#user-content-ref-1)[\[8\]](#user-content-ref-8)[\[10\]](#user-content-ref-10)[\[13\]](#user-content-ref-13)[\[14\]](#user-content-ref-14)[\[15\]](#user-content-ref-15)[\[16\]](#user-content-ref-16)[\[17\]](#user-content-ref-17)[\[18\]](#user-content-ref-18)[\[19\]](#user-content-ref-19)[\[20\]](#user-content-ref-20) Company annual reports and technical product materials; suggested verification indicators by the author.
 
-At 25,000 monthly starts, 80% coverage and four grams per wafer, eligible consumption is 80 kg per month. The supplier captures 40 kg at RMB2,000/kg. Actual starts already reflect utilisation.
+Ajinomoto insulating build-up films are matched to substrate lamination processes; Brewer Science temporary-bonding materials and debonding technologies must be compatible with wafer-processing equipment. Materials suppliers can be evaluated through defect rates following pattern or interconnect formation, thin-wafer processing reliability, underfill performance after thermal cycling, and lot-to-lot consistency. For new packaging structures, joint development and qualification time enter investment funding requirements. For existing volume consumables, purchasing volume, actual good yield and total cost can be compared under the same structure and process. The listed technical products serve as references for the applicable processes.
 
-### Backsolve the replication burden
+**Exhibit 21    Testing, purchasing and cash-collection records by material specification｜Suggested sampling procedure**
 
-Reaching RMB30m of annual sales would require at least 32 equivalent lines at base productivity. Match each line to a workshop, qualified process and buyer. Remove duplicate submissions for the same capacity.
-
-> Ten equivalent lines support RMB9.6m. The remaining sales require new products, more customers or documented share gains.
-
-*Sources and notes   Author assumptions. Annual sales equal monthly starts × coverage × grams/1,000 × allocation × price × 12.*
-
-<a name="section-11"></a><a name="user-content-section-11"></a>
-
-## 10　Capacity decision / Volume breakeven comes before plant expansion
-
-**At RMB800 contribution per kilogram, one equivalent customer line contributes RMB384,000 per year. Ten lines may still leave the supplier short of its incremental fixed costs.**
-
-**Exhibit 10    Illustrative annual operating leverage**
-
-| Driver | Base | 10% price cut | Price cut and cost rise |
+| Party to check | Key question | Primary records | Trigger to pause |
 | --- | --- | --- | --- |
-| Price (RMB/kg) | 2,000 | 1,800 | 1,800 |
-| Variable cost (RMB/kg) | 1,200 | 1,200 | 1,320 |
-| Contribution per line (RMB 10,000) | 38.40 | 28.80 | 23.04 |
-| Fixed cash costs (RMB 10,000) | 600 | 600 | 600 |
-| Lines to break even | 16 | 21 | 27 |
+| Process engineer | Whether production formulation matches tested sample | Change orders and failed-lot reports | Formulation changed without requalification |
+| Quality control | Whether release criteria hold across lots | Full-lot testing, returns and disposition records | Only successful lots shown |
+| Customer procurement | Budgeted share or actual allocation | Annual contracts, monthly material call-offs and goods receipt | Test samples counted as repeat purchases |
+| Production manager | Whether equipment can produce multiple grades | Scheduling records, cleaning/downtime logs | Double counting shared equipment capacity |
+| Finance lead | Party ultimately responsible for maturing bills | Bank transactions, recourse and discounting agreements | Financing inflows treated as customer receipts |
 
-### Breakeven can still require new capital
+Sources: [\[2\]](#user-content-ref-2)[\[7\]](#user-content-ref-7)[\[8\]](#user-content-ref-8)[\[22\]](#user-content-ref-22) Public company disclosures; diligence procedure suggested by the author.
 
-Twenty base lines deliver RMB19.2m in sales. An extra 60 collection days ties up about RMB3.16m, above the RMB1.68m annual contribution after fixed cash costs. The transition year requires additional liquidity.
+## Appendix III　Model formulas and equity-return sensitivities
 
-### A funding condition
+Annual line revenue = actual monthly wafer inputs × qualification coverage × net material use per wafer (grams) ÷ 1,000 × purchasing share × net price per kilogram × 12. Unit contribution = net price less direct variable cost; equivalent break-even lines = annual fixed cash expenditure ÷ annual line contribution, rounded up. Monthly cash balance equals the previous month's closing cash plus actual customer receipts and financing, less current manufacturing payments, manufacturing advances for the next month, and fixed expenditure. Annual contribution is calculated on materials sold and accepted; paid costs of inventory awaiting acceptance are included separately in the cash budget.
 
-Qualify pilot production first. Release equipment spending against verified annual allocations. If price cuts push breakeven beyond qualified demand, negotiate minimum purchases or shared capacity.
+**Exhibit 22    Realization discounts affect gross investment multiples｜Illustrative assumptions, 8% exit stake; Unit: RMB million, %, multiples**
 
-> Each line consumes 480 kg per year from this supplier. Breakeven rounds up and excludes depreciation, interest, tax and plant investment.
-
-*Sources and notes   Author stress test. Incremental receivables assume uniform credit sales and a 365-day year.*
-
-<a name="section-12"></a><a name="user-content-section-12"></a>
-
-## 11　Diligence / Trace a qualification claim to a paid repeat order
-
-**Select one customer and one grade. Compare the process engineer’s, buyer’s and controller’s records before estimating the time and cost of replication.**
-
-**Exhibit 11    Sampling plan from engineering trial to receipt**
-
-| Contact | Question | Evidence | Pause if |
-| --- | --- | --- | --- |
-| Engineering | Same recipe in production? | Change orders and failed lots | Recipe changed without retest |
-| Quality | Stable across lots? | Full lot history and returns | Failed lots excluded |
-| Buyer | Allocated or purchased? | Call-offs and receipts | Samples treated as renewals |
-| Operations | Shared equipment? | Production and cleaning logs | Capacity counted twice |
-| Finance | Who bears bill risk? | Bank and recourse records | Financing counted as sales cash |
-
-### A counterexample worth testing
-
-Repeat purchases may reflect a shortage at the incumbent. Compare monthly allocation before and after normal supply resumed, then check whether temporary discounts supported the extra orders.
-
-> Advance if repeat orders reconcile, the customer confirms production and downside funding is covered. A missing second reference warrants a dated follow-up.
-
-*Sources and notes  [[2]](#user-content-ref-2) [[7]](#user-content-ref-7) [[8]](#user-content-ref-8) Proposed diligence procedures based on public disclosures. No private interviews were conducted.*
-
-<a name="section-13"></a><a name="user-content-section-13"></a>
-
-## 12　Exit precedent / Cash represented 28.6% of the agreed consideration
-
-**Hua Hai Cheng Ke agreed to acquire 70% of Hengsuo Huawei Electronics for RMB1.12bn. The deal illustrates both sector consolidation and the distance between signed consideration and cash available for distribution.**
-
-**Exhibit 12    Agreed purchase consideration, RMB m**
-
-| Instrument | Stake acquired | Amount | Share of price |
-| --- | --- | --- | --- |
-| Shares | 20% | 320 | 28.6% |
-| Convertible bonds | 30% | 480 | 42.9% |
-| Cash | 20% | 320 | 28.6% |
-| Total | 70% | 1,120 | 100.0% |
-
-### Assess the buyer’s incentives
-
-A simple gross-up implies RMB1.6bn for all equity. This ignores control value and minority illiquidity. Identify missing chemistry, qualifications or capacity at each buyer. Compare development time with integration costs.
-
-### Model seller liquidity
-
-Model the instruments received by the fund. Review lock-ups, conversion conditions, repayment rights and transfer limits. Include lost sales in negotiations if a change of control triggers requalification.
-
-> Use the implied value for negotiation. Fund returns depend on actual ownership, payment priority and settlement dates.
-
-*Sources and notes  [[1]](#user-content-ref-1) Hua Hai Cheng Ke pp. 68 and 343–344. Agreed amounts, rounded. Individual sellers may receive different instruments.*
-
-<a name="section-14"></a><a name="user-content-section-14"></a>
-
-## 13　Return threshold / What acquisition price would return three times cost?
-
-**An illustrative RMB30m investment at RMB300m post-money buys 10%. After 20% dilution the fund holds 8%. A full sale at RMB1.125bn of equity value returns three times cost.**
-
-**Exhibit 13    Gross multiples by haircut and equity value (RMB m)**
-
-| Haircut | 600 | 900 | 1,125 | 1,200 | 1,500 |
+| Realization discount | 600 | 900 | 1,125 | 1,200 | 1,500 |
 | --- | --- | --- | --- | --- | --- |
 | 0.0% | 1.60x | 2.40x | 3.00x | 3.20x | 4.00x |
 | 10.0% | 1.44x | 2.16x | 2.70x | 2.88x | 3.60x |
 | 20.0% | 1.28x | 1.92x | 2.40x | 2.56x | 3.20x |
 | 30.0% | 1.12x | 1.68x | 2.10x | 2.24x | 2.80x |
 
-### Adjust non-cash consideration for realisable proceeds
+In the separate scenario with initial investment of RMB30 million, ownership of 8% after dilution and no additional capital from the fund, a nominal exit equity value of RMB1.20 billion corresponds to RMB96 million in proceeds before any discount. If the aggregate consideration is realized at a discount of 20%, receipts fall to RMB76.8 million, a gross return of 2.56x. The same nominal equity value can therefore produce different realized proceeds. The model uses actual consideration distributable to shareholders and values installment payments or securities separately by realizable amounts and timing.
 
-A nominal RMB1.2bn exit gives the fund RMB96m at 8% ownership. A 20% blended haircut reduces proceeds to RMB76.8m, or 2.56x. The nominal equity threshold for 3x rises to RMB1.406bn.
+Original case figures and model parameters are available in the [case data](data/case_evidence_2026.csv), [scenario model](data/scenario_model.csv) and [financial data tables](data/company_financials.csv).
 
-### The cost of waiting
+### Research scope and methodology
 
-With a single investment and a single distribution, 3x implies 24.6% annualised over five years and 17.0% over seven. Use dated cash flows for staged proceeds. Separately model preferences, debt, tax, fees and carry.
+This report uses public information available by 1 December 2026 and focuses on commercialization and capacity expansion in advanced packaging materials. Cases use the issuers' disclosed product and consolidation scopes across applications; third-party forecasts provide context, not company rankings or market-share estimates.
 
-> The matrix starts with equity value. Convert enterprise value by deducting net debt and adjusting for non-operating assets before the distribution waterfall.
+Testing, qualification, production and repeat procurement require separate verification. Consolidated cash flow and product margins follow their respective reporting bases; period-end balances are distinct from period cash movements. Acquisition revenue follows control, accounting acquisition dates and consolidation scope, with simplified comparisons subject to like-for-like verification. Security consideration is assessed on realizable proceeds.
 
-*Sources and notes   Illustrative assumptions without follow-on cheques. Gross multiple equals realised proceeds divided by cost. The 3x hurdle is illustrative.*
+Customer cost, consumption, pricing, allocation, financing and exit multiples are illustrative assumptions; no proprietary interviews or performance tests were conducted. Break-even uses accepted sales contribution, and cash modelling includes inventory and collection timing. Equipment, taxes, incremental service and liquidity reserves require separate assessment. Financing sensitivities are independent. Actual equity returns depend on realizable proceeds, distribution priority and holding period. Independent research only; not specific investment advice.
 
-<a name="section-15"></a><a name="user-content-section-15"></a>
-
-## 14　Decision rules / Let actual purchase allocation guide the next cheque
-
-**Prioritise suppliers whose production records match customer purchases. Fund the next trial for co-development projects and defer commitments to capacity until repeat orders are verified.**
-
-**Exhibit 14    Decision thresholds for screening**
-
-| Decision | Evidence | Action |
-| --- | --- | --- |
-| Advance | Customer confirms production and two replenishment cycles reconcile | Check cross-lot yield, margin and funding gap |
-| Stage funding | Sample passed and trial slot confirmed | Fund trials and failure analysis before expansion |
-| Monitor | Temporary substitution during shortage | Check allocation after supply normalises |
-| Pause | Customer disputes production or shared capacity falls short | Reconcile capacity and rebuild the delivery budget |
-
-### What would change the priority?
-
-A dielectric or bonding start-up can move ahead of mature consumables when a customer shares qualification costs on a new design. Where repeat orders require discounts, retest unit contribution first.
-
-### Scope and disclosures
-
-Coverage includes 12 financial and six technical references. Commodity resins and equipment-only vendors are excluded. Financial periods follow issuer year-ends. Cutoff 1 December 2026. Public research only. No investment advice.
-
-*Sources and notes   These are proposed screening rules. Scenarios contain no private company operating data.*
-
-## Sources and reading notes
+## Sources
 
 <a name="ref-1"></a><a name="user-content-ref-1"></a>
 
@@ -389,7 +450,7 @@ Coverage includes 12 financial and six technical references. Commodity resins an
 
 <a name="ref-4"></a><a name="user-content-ref-4"></a>
 
-[4] [Shanghai Sinyang — 2025 Annual Report](https://pdf.dfcfw.com/pdf/H2_AN202603121820524999_1.pdf)  2026-03-13
+[4] [Shanghai Sinyang — 2025 Annual Report](https://static.cninfo.com.cn/finalpage/2026-03-13/1225006867.PDF)  2026-03-13
 
 <a name="ref-5"></a><a name="user-content-ref-5"></a>
 
@@ -454,3 +515,31 @@ Coverage includes 12 financial and six technical references. Commodity resins an
 <a name="ref-20"></a><a name="user-content-ref-20"></a>
 
 [20] [Tokyo Ohka Kogyo — Semiconductor Packaging Manufacturing Field](https://www.tok.co.jp/eng/products/semiconductor-post)
+
+<a name="ref-21"></a><a name="user-content-ref-21"></a>
+
+[21] [Jiangsu Aisen — 2026 offering prospectus](https://static.cninfo.com.cn/finalpage/2026-08-15/1225476033.PDF)  2026-08-15
+
+<a name="ref-22"></a><a name="user-content-ref-22"></a>
+
+[22] [Jiangsu Aisen — H1 2026 report](https://static.cninfo.com.cn/finalpage/2026-08-26/1225505856.PDF)  2026-08-26
+
+<a name="ref-23"></a><a name="user-content-ref-23"></a>
+
+[23] [Darbond — Q3 2026 report](https://static.cninfo.com.cn/finalpage/2026-10-24/1225619255.PDF)  2026-10-24
+
+<a name="ref-24"></a><a name="user-content-ref-24"></a>
+
+[24] [Hua Hai Cheng Ke — 2025 annual report (original CNINFO disclosure)](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF)  2026-03-18
+
+<a name="ref-25"></a><a name="user-content-ref-25"></a>
+
+[25] [Hua Hai Cheng Ke — H1 2026 report](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF)  2026-08-29
+
+## Related Exchange Filings
+
+- [Jiangsu Aisen 2026 offering prospectus, pp. 139–143](https://static.cninfo.com.cn/finalpage/2026-08-15/1225476033.PDF#page=139): product-category revenue, costs and gross profit.
+- [Jiangsu Aisen H1 2026 report, pp. 15–16](https://static.cninfo.com.cn/finalpage/2026-08-26/1225505856.PDF#page=15): customer qualification and volume-production progress across materials.
+- [Darbond Q3 2026 report, pp. 6–7, 11–12](https://static.cninfo.com.cn/finalpage/2026-10-24/1225619255.PDF#page=6): consolidated balance sheet and operating cash flow.
+- [Hua Hai Cheng Ke 2025 annual report, pp. 343–344](https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF#page=343): target revenue, combination cost and acquisition accounting (original public disclosure of the same annual report cited in source [1]).
+- [Hua Hai Cheng Ke H1 2026 report, pp. 35, 39–40](https://static.cninfo.com.cn/finalpage/2026-08-29/1225529572.PDF#page=35): consolidated financial results and key subsidiary operating data.

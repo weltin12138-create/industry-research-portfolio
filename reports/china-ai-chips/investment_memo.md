@@ -1,53 +1,25 @@
-# 国产 AI 芯片与加速器 / 从集群验收到现金回收的项目筛选
+# 国产 AI 加速器的商业化质量研究｜投资摘要
 
-**中文**  |  [English](README.en.md)
+邵观奇 · 独立行业研究 · 数据截至 2026 年 12 月 1 日
 
-邵观奇　　半导体行业研究　　数据截至 2026 年 12 月 1 日
+2025 年寒武纪、壁仞收入分别同比增长 453.21% 和 207.2%。但商业化成长阶段的经营判断需要把客户覆盖、付费复购、跨客户交付成本及资金安排放在一起分析。
 
-[中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) · [来源日志](source_log.csv) · [公司比较](company_comparison.csv)
+- **客户与现金流。** 寒武纪的存货及预付款项截至 2026 年 9 月末较上年末增加约 90.21 亿元，应付票据及应付账款增加约 56.77 亿元。壁仞前五大客户收入占比从 90.3% 下降至 71.3%，而原最大客户 F 的收入降幅至少约为 43.6%。应以终端客户、独立后续订单、验收及实际付款记录检验增长的持续性。[寒武纪三季报第 6–7 页](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6) · [壁仞年报附注 5](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137)
+- **收入与利润。** 2025 年地平线汽车产品解决方案贡献汽车业务新增收入的 76.9%，授权与服务贡献新增毛利的 55.4%。分业务收入与毛利有助于判断商业化增长的盈利来源。[地平线业绩公告第 7–8 页](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900928_c.pdf#page=7)
+- **经营与回报模型。** 作者情景中，假设单卡贡献 1.2 万元、年度固定现金支出 6,000 万元，保本需验收 5,000 张。基准项目的资金缺口需要按硬件预付、未验收成本及应收款逐月测算。融资及退出估值均采用敏感性假设，应按实际融资条件和股权出售价格评估项目的投资回报。
 
-## 01　摘要 / 优先寻找能把首单复制到第二个客户的团队
-
-**对成长期基金，优先尽调可复用同一软件版本、并已取得后续付款的推理与端侧项目。对通用训练芯片，先核实下一代流片资金和集群交付能力，再讨论长期平台价值。**
-
-### 新增客户的质量决定下一年的收入起点
-
-寒武纪前五名客户中有四家为当期新增，合计贡献约 69.6% 的全年销售额。判断下一年收入时，先看这批客户的二次采购、在用设备与合同验收情况。
-
-### 产品结构影响估值基数
-
-地平线汽车产品解决方案的毛利率为 34.5%，授权及服务业务达到 94.5%。比较项目时要单列外购硬件、软件授权与实施服务，按可持续毛利测算研发覆盖能力。
-
-### 融资窗口与退出窗口需要分开判断
-
-壁仞科技上市募集资金净额约为 62.04 亿港元，其中 85% 计划用于研发。新股发行补充了公司资金，原股东的现金回收还取决于可售股份、成交深度和卖出时点。
-
-*资料与口径　[[1]](README.md#user-content-ref-1) [[9]](README.md#user-content-ref-9) [[11]](README.md#user-content-ref-11) 寒武纪第 30 页、地平线第 11–12 页、壁仞第 44 页。投资优先级为作者判断。*
+[中文全文](README.md) · [财务底表](data/company_financials.csv) · [案例证据与计算](data/case_evidence_2026.csv) · [来源日志](source_log.csv)
 
 ---
 
-# China’s AI Chips and Accelerators / Underwriting deployment, customer acceptance and cash recovery
+# Commercialization Quality of China's Domestic AI Accelerators | Investment brief
 
-[中文](README.md)  |  **English**
+Guanqi Shao · Independent industry research · Data cutoff: 1 December 2026
 
-Guanqi Shao   /   Semiconductor research   /   Data as of 1 December 2026
+Cambricon and Biren reported year-on-year revenue growth of 453.21% and 207.2% in 2025. Assessing growth-stage commercialization brings together independent customer breadth, paid follow-on purchases, deployment costs across customers and funding arrangements.
 
-[中文 PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-zh.pdf) · [English PDF](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china-ai-chips-report-en.pdf) · [Excel](https://github.com/weltin12138-create/industry-research-portfolio/raw/main/output/china_ai_chips_company_comparison.xlsx) · [Source log](source_log.csv) · [Company profiles](company_comparison.csv)
+- **Customers and cash flow.** At the end of September 2026, Cambricon's combined inventory and prepayments had risen approximately RMB9.021 billion from the previous year-end, while notes payable and accounts payable increased RMB5.677 billion. Biren's top-five customer revenue share fell from 90.3% to 71.3%, while revenue from its former largest account, Customer F, declined by more than 43.58% (about 43.6%). Assess continuity using end-user identities, separate follow-on orders, acceptance and payment records. [Cambricon Q3 2026 report, pp. 6–7](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6) · [Biren annual report, note 5](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137)
+- **Revenue and profit.** In 2025, Horizon Robotics' automotive product solutions accounted for 76.9% of incremental automotive revenue, while licensing and services generated 55.4% of incremental gross profit. Segment revenue and gross profit reveal where commercial growth translates into profitability. [Horizon Robotics 2025 results, pp. 7–8](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900928_c.pdf#page=7)
+- **Operating and return models.** The illustrative card project requires 5,000 accepted units to break even at RMB12,000 contribution per card and RMB60 million fixed annual cash expenditure. The base project's funding needs are then modelled monthly, including supplier advances, unaccepted hardware and receivables. Financing scenarios and exit valuations are sensitivities; investment returns depend on actual funding terms and realizable share-sale proceeds.
 
-## 01　Summary / Prioritise teams that can repeat the first deployment
-
-**Growth funds should prioritise inference and edge projects that reuse a software release and collect follow-on payments. A training platform also needs funding for its next tape-out and proof of cluster delivery.**
-
-### New accounts set the starting point for renewals
-
-Four new customers among Cambricon’s top five generated about 69.6% of annual sales. Build the next year from their installed equipment, accepted deliveries and second orders.
-
-### Product mix changes the valuation base
-
-Horizon Robotics reported 34.5% gross margin on automotive products and 94.5% on licensing and services. Separate third-party hardware, licensing and implementation before testing whether recurring gross profit can fund engineering.
-
-### Financing and liquidity follow different clocks
-
-Biren raised about HK$6.20bn net and earmarked 85% for R&D. Existing shareholders still needed saleable shares, trading depth and an execution window to realise proceeds.
-
-*Sources and notes  [[1]](README.en.md#user-content-ref-1) [[9]](README.en.md#user-content-ref-9) [[11]](README.en.md#user-content-ref-11) Cambricon p. 30, Horizon pp. 11–12 and Biren p. 44. Priorities reflect the author’s judgement.*
+[English report](README.en.md) · [Financial data](data/company_financials.csv) · [Case evidence and calculations](data/case_evidence_2026.csv) · [Source log](source_log.csv)

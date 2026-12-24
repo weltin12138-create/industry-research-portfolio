@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="290" viewBox="0 0 1020 290" font-family="Noto Sans CJK SC,Microsoft YaHei,Arial,sans-serif" role="img" aria-labelledby="growth-title growth-desc">
+  <title id="growth-title">Horizon Robotics: Contributors to automotive revenue and gross-profit growth</title>
+  <desc id="growth-desc">Total automotive growth from 2024 to 2025 is indexed to 100%. Products contributed 76.9% of revenue growth and 44.6% of gross-profit growth; licensing and services contributed 23.1% and 55.4%, respectively.</desc>
+  <rect width="1020" height="290" fill="#FFFFFF"/>
+  <rect x="202" y="83" width="576.9064476139397" height="40" fill="#345E96"/>
+  <rect x="778.9064476139397" y="83" width="173.0935523860603" height="40" fill="#ACB9C1"/>
+  <text x="8" y="107" font-size="22" font-weight="600" text-anchor="start" fill="#000000">Revenue growth</text>
+  <text x="8" y="131" font-size="16" font-weight="400" text-anchor="start" fill="#000000">Total 12.455</text>
+  <text x="490.45322380696985" y="75" font-size="22" font-weight="650" text-anchor="middle" fill="#000000">76.9%</text>
+  <text x="865.4532238069698" y="75" font-size="22" font-weight="650" text-anchor="middle" fill="#000000">23.1%</text>
+  <rect x="202" y="170" width="334.42681728445336" height="40" fill="#345E96"/>
+  <rect x="536.4268172844534" y="170" width="415.57318271554664" height="40" fill="#ACB9C1"/>
+  <text x="8" y="194" font-size="18" font-weight="600" text-anchor="start" fill="#000000">Gross-profit growth</text>
+  <text x="8" y="218" font-size="16" font-weight="400" text-anchor="start" fill="#000000">Total 5.648</text>
+  <text x="369.2134086422267" y="162" font-size="22" font-weight="650" text-anchor="middle" fill="#000000">44.6%</text>
+  <text x="744.2134086422267" y="162" font-size="22" font-weight="650" text-anchor="middle" fill="#000000">55.4%</text>
+  <line x1="202" x2="202" y1="66" y2="231" stroke="#53656D" stroke-width="1.2"/>
+  <line x1="202" x2="952" y1="231" y2="231" stroke="#53656D" stroke-width="1"/>
+  <line x1="202.0" x2="202.0" y1="231" y2="237" stroke="#53656D" stroke-width="1"/>
+  <text x="202.0" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#000000">0%</text>
+  <line x1="389.5" x2="389.5" y1="231" y2="237" stroke="#53656D" stroke-width="1"/>
+  <text x="389.5" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#000000">25%</text>
+  <line x1="577.0" x2="577.0" y1="231" y2="237" stroke="#53656D" stroke-width="1"/>
+  <text x="577.0" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#000000">50%</text>
+  <line x1="764.5" x2="764.5" y1="231" y2="237" stroke="#53656D" stroke-width="1"/>
+  <text x="764.5" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#000000">75%</text>
+  <line x1="952.0" x2="952.0" y1="231" y2="237" stroke="#53656D" stroke-width="1"/>
+  <text x="952.0" y="253" font-size="15" font-weight="400" text-anchor="middle" fill="#000000">100%</text>
+  <rect x="202" y="272" width="20" height="11" fill="#345E96"/>
+  <text x="230" y="283" font-size="18" font-weight="400" text-anchor="start" fill="#000000">Product solutions</text>
+  <rect x="416" y="272" width="20" height="11" fill="#ACB9C1"/>
+  <text x="444" y="283" font-size="18" font-weight="400" text-anchor="start" fill="#000000">Licensing &amp; services</text>
+</svg>

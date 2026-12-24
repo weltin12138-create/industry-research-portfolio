@@ -1,17 +1,11 @@
 {
   "name": "industry-research-portfolio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "assets": "python scripts/research.py",
-    "pdfs": "python scripts/research.py",
-    "build": "npm run pdfs"
-  },
-  "dependencies": {
-    "marked": "^15.0.12",
-    "pdf-lib": "^1.17.1",
-    "csv-parse": "^7.0.3",
-    "write-excel-file": "^4.1.21"
+    "pdfs": "python scripts/render_editorial_pdfs.py",
+    "workbooks": "python scripts/build_workbooks.py",
+    "build": "npm run pdfs && npm run workbooks"
   }
 }

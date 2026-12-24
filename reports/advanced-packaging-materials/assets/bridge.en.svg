@@ -1,1 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="344" viewBox="-2 0 513.2755905511812 172" font-family="Arial,Microsoft YaHei,sans-serif"><rect x="-2" width="100%" height="100%" fill="white"/><rect x="361.8627450980392" y="4" width="0.65" height="163" fill="#8FA4AF"/><text x="0" y="19" text-anchor="start" font-size="10" fill="#233A4B">Net profit</text><rect x="361.8627450980392" y="9" width="66.41300743137253" height="14" fill="#102A40"/><rect x="428.27575252941176" y="23" width="0.6" height="13" fill="#7992A5"/><text x="507.27559055118115" y="19" text-anchor="end" font-size="10" fill="#102A40">109.3</text><text x="0" y="46" text-anchor="start" font-size="10" fill="#233A4B">Inventory</text><rect x="396.0530882156863" y="36" width="32.22266431372549" height="14" fill="#A74828"/><rect x="396.0530882156863" y="50" width="0.6" height="13" fill="#7992A5"/><text x="507.27559055118115" y="46" text-anchor="end" font-size="10" fill="#102A40">-53.0</text><text x="0" y="73" text-anchor="start" font-size="10" fill="#233A4B">Receivables</text><rect x="155.64462654901962" y="63" width="240.40846166666665" height="14" fill="#A74828"/><rect x="155.64462654901962" y="77" width="0.6" height="13" fill="#7992A5"/><text x="507.27559055118115" y="73" text-anchor="end" font-size="10" fill="#102A40">-395.5</text><text x="0" y="100" text-anchor="start" font-size="10" fill="#233A4B">Payables</text><rect x="155.64462654901962" y="90" width="96.55044580392158" height="14" fill="#006D68"/><rect x="252.1950723529412" y="104" width="0.6" height="13" fill="#7992A5"/><text x="507.27559055118115" y="100" text-anchor="end" font-size="10" fill="#102A40">+158.8</text><text x="0" y="127" text-anchor="start" font-size="10" fill="#233A4B">Other items</text><rect x="252.1950723529412" y="117" width="48.49774211764705" height="14" fill="#006D68"/><text x="507.27559055118115" y="127" text-anchor="end" font-size="10" fill="#102A40">+79.8</text><text x="0" y="154" text-anchor="start" font-size="10" fill="#233A4B">Operating CF</text><rect x="300.69281447058825" y="144" width="61.16993062745098" height="14" fill="#102A40"/><text x="507.27559055118115" y="154" text-anchor="end" font-size="10" fill="#102A40">-100.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="465" viewBox="0 0 1200 465" font-family="Noto Sans CJK SC,Arial,Microsoft YaHei,sans-serif" role="img" aria-labelledby="bridge-title bridge-desc">
+  <title id="bridge-title">Darbond: consolidated net profit to operating cash flow</title>
+  <desc id="bridge-desc">Dark bars are total amounts; orange arrows reduce and blue arrows add to the running balance on a common linear scale.</desc>
+  <rect width="1200" height="465" fill="#FFFFFF"/>
+  <g id="grid">
+    <line x1="285.0" y1="43" x2="285.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="343.8" y1="43" x2="343.8" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="402.6" y1="43" x2="402.6" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="461.4" y1="43" x2="461.4" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="520.2" y1="43" x2="520.2" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="579.0" y1="43" x2="579.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="637.8" y1="43" x2="637.8" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="696.6" y1="43" x2="696.6" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="755.4" y1="43" x2="755.4" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="814.2" y1="43" x2="814.2" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="873.0" y1="43" x2="873.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
+    <line x1="285" y1="356" x2="873" y2="356" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="892" y1="5" x2="892" y2="355" stroke="#BBC5C9" stroke-width="1"/>
+    <line x1="0" y1="37" x2="1192" y2="37" stroke="#A9B6B9" stroke-width="1"/>
+  </g>
+  <g id="connectors">
+    <line x1="643.24494410376" y1="84" x2="643.24494410376" y2="111" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="612.07419362268" y1="135" x2="612.07419362268" y2="162" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="379.5139051332" y1="186" x2="379.5139051332" y2="213" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="472.91244586716" y1="237" x2="472.91244586716" y2="264" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="519.82697157696" y1="288" x2="519.82697157696" y2="315" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+  </g>
+  <g id="bars">
+    <rect id="start" x="579.00000" y="60" width="64.24494" height="24" fill="#102A40" data-start-x="579.00000" data-end-x="643.24494"/>
+    <polygon id="inventory" points="643.24494,111.00000 622.07419,111.00000 612.07419,123.00000 622.07419,135.00000 643.24494,135.00000" fill="#A74828" data-start-x="643.24494" data-end-x="612.07419"/>
+    <polygon id="receivables" points="612.07419,162.00000 389.51391,162.00000 379.51391,174.00000 389.51391,186.00000 612.07419,186.00000" fill="#A74828" data-start-x="612.07419" data-end-x="379.51391"/>
+    <polygon id="payables" points="379.51391,213.00000 462.91245,213.00000 472.91245,225.00000 462.91245,237.00000 379.51391,237.00000" fill="#2259A4" data-start-x="379.51391" data-end-x="472.91245"/>
+    <polygon id="remaining" points="472.91245,264.00000 509.82697,264.00000 519.82697,276.00000 509.82697,288.00000 472.91245,288.00000" fill="#2259A4" data-start-x="472.91245" data-end-x="519.82697"/>
+    <rect id="end" x="519.82697" y="315" width="59.17303" height="24" fill="#102A40" data-start-x="579.00000" data-end-x="519.82697"/>
+  </g>
+  <g id="foreground-zero">
+    <line x1="579.0" y1="43" x2="579.0" y2="360" stroke="#FFFFFF" stroke-width="3.6"/>
+    <line x1="579.0" y1="43" x2="579.0" y2="360" stroke="#47585E" stroke-width="1.7" stroke-dasharray="5,3"/>
+  </g>
+  <g id="labels">
+    <text x="6" y="24" font-size="20" text-anchor="start" font-weight="650" fill="#000000">Reconciliation item</text>
+    <text x="1015" y="24" font-size="19" text-anchor="end" font-weight="650" fill="#000000">Adjustment</text>
+    <text x="1193" y="24" font-size="19" text-anchor="end" font-weight="650" fill="#000000">Running total</text>
+    <text x="6" y="79" font-size="20" text-anchor="start" font-weight="650" fill="#000000">Consolidated net profit</text>
+    <text x="1014" y="79" font-size="21" text-anchor="end" font-weight="500" fill="#000000">–</text>
+    <text x="1193" y="79" font-size="21" text-anchor="end" font-weight="650" fill="#000000">+109.3</text>
+    <text x="6" y="130" font-size="20" text-anchor="start" font-weight="400" fill="#000000">Inventory</text>
+    <text x="1014" y="130" font-size="21" text-anchor="end" font-weight="500" fill="#000000">−53.0</text>
+    <text x="1193" y="130" font-size="21" text-anchor="end" font-weight="400" fill="#000000">+56.2</text>
+    <text x="6" y="181" font-size="20" text-anchor="start" font-weight="400" fill="#000000">Operating receivables</text>
+    <text x="1014" y="181" font-size="21" text-anchor="end" font-weight="500" fill="#000000">−395.5</text>
+    <text x="1193" y="181" font-size="21" text-anchor="end" font-weight="400" fill="#000000">−339.3</text>
+    <text x="6" y="232" font-size="20" text-anchor="start" font-weight="400" fill="#000000">Operating payables</text>
+    <text x="1014" y="232" font-size="21" text-anchor="end" font-weight="500" fill="#000000">+158.8</text>
+    <text x="1193" y="232" font-size="21" text-anchor="end" font-weight="400" fill="#000000">−180.4</text>
+    <text x="6" y="283" font-size="20" text-anchor="start" font-weight="400" fill="#000000">Remaining adjustments</text>
+    <text x="1014" y="283" font-size="21" text-anchor="end" font-weight="500" fill="#000000">+79.8</text>
+    <text x="1193" y="283" font-size="21" text-anchor="end" font-weight="400" fill="#000000">−100.6</text>
+    <text x="6" y="334" font-size="20" text-anchor="start" font-weight="650" fill="#000000">Net operating cash flow</text>
+    <text x="1014" y="334" font-size="21" text-anchor="end" font-weight="500" fill="#000000">–</text>
+    <text x="1193" y="334" font-size="21" text-anchor="end" font-weight="650" fill="#000000">−100.6</text>
+    <line x1="285.0" y1="356" x2="285.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="285.0" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−500</text>
+    <line x1="343.8" y1="356" x2="343.8" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="343.8" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−400</text>
+    <line x1="402.6" y1="356" x2="402.6" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="402.6" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−300</text>
+    <line x1="461.4" y1="356" x2="461.4" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="461.4" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−200</text>
+    <line x1="520.2" y1="356" x2="520.2" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="520.2" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−100</text>
+    <line x1="579.0" y1="356" x2="579.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="579.0" y="387" font-size="18" text-anchor="middle" font-weight="650" fill="#000000">0</text>
+    <line x1="637.8" y1="356" x2="637.8" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="637.8" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+100</text>
+    <line x1="696.6" y1="356" x2="696.6" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="696.6" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+200</text>
+    <line x1="755.4" y1="356" x2="755.4" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="755.4" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+300</text>
+    <line x1="814.2" y1="356" x2="814.2" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="814.2" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+400</text>
+    <line x1="873.0" y1="356" x2="873.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <text x="873.0" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+500</text>
+    <text x="6" y="387" font-size="19" text-anchor="start" font-weight="500" fill="#000000">Axis: running total</text>
+    <text x="579.0" y="411" font-size="18" text-anchor="middle" font-weight="600" fill="#000000">Zero balance</text>
+    <rect x="6" y="432" width="26" height="14" fill="#102A40"/>
+    <text x="42" y="445" font-size="17" text-anchor="start" font-weight="400" fill="#000000">Opening/closing totals</text>
+    <polygon points="278,432 296,432 296,446 278,446 268,439" fill="#A74828"/>
+    <text x="306" y="445" font-size="18" text-anchor="start" font-weight="400" fill="#000000">Decrease (left)</text>
+    <polygon points="507,432 525,432 535,439 525,446 507,446" fill="#2259A4"/>
+    <text x="546" y="445" font-size="18" text-anchor="start" font-weight="400" fill="#000000">Increase (right)</text>
+    <line x1="767" y1="429" x2="767" y2="446" stroke="#71858A" stroke-width="1.8" stroke-dasharray="3,3"/>
+    <text x="780" y="445" font-size="17" text-anchor="start" font-weight="400" fill="#000000">Connects at the running amount</text>
+  </g>
+</svg>
