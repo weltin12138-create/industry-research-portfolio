@@ -274,3 +274,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output/foldable_smartphones_evidence.xlsx'
             shutil.copy2(src,ROOT/'output'/'foldable_smartphones_evidence.xlsx')
+
+        elif report.name=='smart-home-aiot-commercialization' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/smart_home_aiot_commercialization_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'smart_home_aiot_commercialization_evidence.xlsx')
+
+        elif report.name=='robot-vacuum-globalization' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/robot_vacuum_globalization_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'robot_vacuum_globalization_evidence.xlsx')

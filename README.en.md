@@ -114,6 +114,26 @@ The study connects foldable shipments, flexible displays, hinges, manufacturing 
 
 [English PDF](output/foldable-smartphones-report-en.pdf) · [中文 PDF](output/foldable-smartphones-report-zh.pdf) · [Editable English text](reports/foldable-smartphones/README.en.md) · [中文正文](reports/foldable-smartphones/README.md) · [Excel model](output/foldable_smartphones_evidence.xlsx) · [Numbered sources](reports/foldable-smartphones/source_log.csv)
 
+### 13　Smart home and AIoT ecosystems
+
+**How do connectivity and cross-ecosystem interoperability affect user value and lifecycle costs?**
+
+The study connects public Xiaomi and Tuya disclosures with interoperability standards, distinguishing connected devices, active use and commercialization. The chart compares illustrative architecture scenarios for development, lifecycle support and material costs at different retained volumes.
+
+![Illustrative scenario: lifecycle costs under different architectures](reports/smart-home-aiot-commercialization/assets/lifecycle-cost.en.svg)
+
+[English PDF](output/smart-home-aiot-commercialization-report-en.pdf) · [中文 PDF](output/smart-home-aiot-commercialization-report-zh.pdf) · [Editable English text](reports/smart-home-aiot-commercialization/README.en.md) · [中文正文](reports/smart-home-aiot-commercialization/README.md) · [Excel model](output/smart_home_aiot_commercialization_evidence.xlsx) · [Numbered sources](reports/smart-home-aiot-commercialization/source_log.csv)
+
+### 14　Robot vacuum globalization
+
+**How do overseas channels, tariffs, returns and collection affect robot vacuum operating returns?**
+
+The report connects IDC market data and company disclosures with regional demand, cleaning performance, channels and cash flow. The chart uses explicitly illustrative export-order scenarios to assess tariffs, exchange rates, returns and collection delays.
+
+![Illustrative scenarios: export order economics and funding](reports/robot-vacuum-globalization/assets/robot-export-cash.en.svg)
+
+[English PDF](output/robot-vacuum-globalization-report-en.pdf) · [中文 PDF](output/robot-vacuum-globalization-report-zh.pdf) · [Editable English text](reports/robot-vacuum-globalization/README.en.md) · [中文正文](reports/robot-vacuum-globalization/README.md) · [Excel model](output/robot_vacuum_globalization_evidence.xlsx) · [Numbered sources](reports/robot-vacuum-globalization/source_log.csv)
+
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
@@ -130,7 +150,7 @@ Each report directory contains its authoritative editable Markdown, numbered pub
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md) · [Smart home and AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [Robot vacuums](reports/robot-vacuum-globalization/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
@@ -148,3 +168,5 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [ai-pc-commercialization — image credit](reports/ai-pc-commercialization/PHOTO-CREDIT.md): DigitalIceAge; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [ai-smart-glasses — image credit](reports/ai-smart-glasses/PHOTO-CREDIT.md): CCadio; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [foldable-smartphones — image credit](reports/foldable-smartphones/PHOTO-CREDIT.md): X-SHLIED; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [smart-home-aiot-commercialization — image credit](reports/smart-home-aiot-commercialization/PHOTO-CREDIT.md): www.digitalpush.net; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [robot-vacuum-globalization — image credit](reports/robot-vacuum-globalization/PHOTO-CREDIT.md): Raysonho @ Open Grid Scheduler / Grid Engine; [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

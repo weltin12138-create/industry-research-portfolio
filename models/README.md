@@ -14,6 +14,8 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 | [AI PC：端侧推理费用及硬件溢价](../output/ai_pc_commercialization_evidence.xlsx) | 推理成本与门槛复算表比较同等合格任务的云端与混合推理总成本，输入任务频率、质量达标率、公开 API 费率、设备溢价、电力及支持费；OEM 溢价与毛利复算表考察整机成本与净收入情景。 |
 | [AI 智能眼镜：留存及经营贡献](../output/ai_smart_glasses_evidence.xlsx) | 五情景经营复算、逐月活跃及贡献复算表按初始订单、退货、激活率、留存率、每月服务成本及固定费复算；所有经营情景均为作者假设。 |
 | [折叠屏手机：良率、保修和库存](../output/foldable_smartphones_evidence.xlsx) | 三档良率成本复算、保修率敏感性和库存及现金敏感性表将各阶段通过率、返工、合格产出、成本和保修支出分别计算；库存情景与实际财务披露分开。 |
+| [智能家居与AIoT：架构及生命周期成本](../output/smart_home_aiot_commercialization_evidence.xlsx) | 两架构成本参数、八组生命周期复算、生态数量与物料成本敏感性表，区分固定开发支持、设备用料与保留销量。 |
+| [扫地机器人：海外订单贡献与资金缺口](../output/robot_vacuum_globalization_evidence.xlsx) | 订单模型可编辑输入、六情景订单复算、逐月资金复算及地区毛利变动复算表分别处理关税、汇率、退货、价格和回款期。 |
 
 ### 从输入走到结果 · Six worked checks
 
@@ -36,3 +38,6 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 
 - [智能眼镜经营情景](../reports/ai-smart-glasses/data/model_scenarios.csv)：基准作者情景中 1,000 个初始订单乘 92% 保留率再乘 80% 激活率，首月活跃当量 **736**；按 88% 月度留存复算逐月活跃量、服务成本与经营贡献。[复现说明](../reports/ai-smart-glasses/REPRODUCE.md)。
 - [折叠屏良率情景](../reports/foldable-smartphones/data/yield_scenarios.csv)：基准作者情景设定 100,000 次初始投入，经三阶段良率及一次返工得到 **82,764 件预期合格产出**，在假设全部合格件售出的口径下核算贡献。[复现说明](../reports/foldable-smartphones/REPRODUCE.md)。
+
+- [智能家居生命周期情景](../reports/smart-home-aiot-commercialization/data/lifecycle_scenarios.csv)：250,000 台保留销量的作者情景中，分别适配的生命周期成本为 **96.40 元/台**，共享架构为 **94.44 元/台**；由固定支持成本与不同物料成本复算。[复现说明](../reports/smart-home-aiot-commercialization/REPRODUCE.md)。
+- [扫地机器人出口情景](../reports/robot-vacuum-globalization/data/model_scenarios.csv)：基准作者情景中 10,000 台初始订单、8% 退货率对应 9,200 台保留销量，扣除各项假设成本及固定费用后贡献 **677,680 美元**。现金缺口以逐月收支另行复算。[复现说明](../reports/robot-vacuum-globalization/REPRODUCE.md)。

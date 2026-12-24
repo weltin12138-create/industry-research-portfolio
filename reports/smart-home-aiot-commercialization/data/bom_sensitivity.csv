@@ -1,0 +1,5 @@
+﻿shared_bom_premium_vs_separate_rmb_each,shared_var_rmb_each,shared_variable_premium_rmb_each,fixed_saving_rmb,cost_crossover_units_exact,shared_saving_at_250k_rmb
+2,76.50,-0.10,965000,,990000.00
+4,78.50,1.90,965000,507894.7368421052631578947368,490000.00
+6,80.50,3.90,965000,247435.8974358974358974358974,-10000.00
+8,82.50,5.90,965000,163559.3220338983050847457627,-510000.00

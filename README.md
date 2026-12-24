@@ -114,6 +114,26 @@
 
 [中文 PDF](output/foldable-smartphones-report-zh.pdf) · [English PDF](output/foldable-smartphones-report-en.pdf) · [可编辑正文](reports/foldable-smartphones/README.md) · [English text](reports/foldable-smartphones/README.en.md) · [Excel 研究模型](output/foldable_smartphones_evidence.xlsx) · [编号来源](reports/foldable-smartphones/source_log.csv)
 
+### 13　智能家居与 AIoT 生态
+
+**设备互联和跨生态兼容如何影响实际使用价值与生命周期成本？**
+
+报告结合小米生态、涂鸦公开经营数据和互联协议，区分连接设备数量、活跃使用与商业化。图表采用作者设定的兼容架构情景，复算研发、维持支持和物料成本随保留销量变化的经济性。
+
+![作者情景：不同架构的生命周期成本](reports/smart-home-aiot-commercialization/assets/lifecycle-cost.zh.svg)
+
+[中文 PDF](output/smart-home-aiot-commercialization-report-zh.pdf) · [English PDF](output/smart-home-aiot-commercialization-report-en.pdf) · [可编辑正文](reports/smart-home-aiot-commercialization/README.md) · [English text](reports/smart-home-aiot-commercialization/README.en.md) · [Excel 研究模型](output/smart_home_aiot_commercialization_evidence.xlsx) · [编号来源](reports/smart-home-aiot-commercialization/source_log.csv)
+
+### 14　扫地机器人全球化
+
+**海外渠道、关税、退货和回款如何影响扫地机器人的经营收益？**
+
+报告结合 IDC 市场资料及公开公司披露，分析各地区市场、产品清洁能力、渠道和现金流。图表为作者设计的出口订单情景，区分关税、汇率、退货及回款期对订单贡献和资金缺口的影响。
+
+![作者情景：出口订单经济性与资金占用](reports/robot-vacuum-globalization/assets/robot-export-cash.zh.svg)
+
+[中文 PDF](output/robot-vacuum-globalization-report-zh.pdf) · [English PDF](output/robot-vacuum-globalization-report-en.pdf) · [可编辑正文](reports/robot-vacuum-globalization/README.md) · [English text](reports/robot-vacuum-globalization/README.en.md) · [Excel 研究模型](output/robot_vacuum_globalization_evidence.xlsx) · [编号来源](reports/robot-vacuum-globalization/source_log.csv)
+
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
@@ -130,7 +150,7 @@
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md) · [智能家居与 AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [扫地机器人](reports/robot-vacuum-globalization/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
@@ -148,3 +168,5 @@
 - [ai-pc-commercialization · 图片来源](reports/ai-pc-commercialization/PHOTO-CREDIT.md)：DigitalIceAge；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [ai-smart-glasses · 图片来源](reports/ai-smart-glasses/PHOTO-CREDIT.md)：CCadio；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [foldable-smartphones · 图片来源](reports/foldable-smartphones/PHOTO-CREDIT.md)：X-SHLIED；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [smart-home-aiot-commercialization · 图片来源](reports/smart-home-aiot-commercialization/PHOTO-CREDIT.md)：www.digitalpush.net；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [robot-vacuum-globalization · 图片来源](reports/robot-vacuum-globalization/PHOTO-CREDIT.md)：Raysonho @ Open Grid Scheduler / Grid Engine；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
