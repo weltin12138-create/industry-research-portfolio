@@ -7,6 +7,7 @@ from pathlib import Path
 from html import escape
 from lxml import html, etree
 from weasyprint import HTML, CSS
+from theme import load_theme
 ROOT=Path(__file__).resolve().parents[1]
 CSS_BASE=r'''
 @page {size:A4;margin:20mm 19mm 18mm;
@@ -314,20 +315,27 @@ def render(report,lang):
     masthead='Industry Research Report / Semiconductors' if en else '行业研究报告/半导体'
     date='Data cutoff: 1 December 2026' if en else '数据截止日期：2026年12月1日'
     byline='Guanqi Shao' if en else '作者：邵观奇'
-    cover=f'<section class="cover"><span class="folio">{escape(short)}</span><div class="maker">{masthead}</div><h1 style="{title_style}">{headline}</h1><p class="byline">{byline}</p>{keywords}<div class="coverart">{artwork(is_chip,v6)}</div><p class="pubdate">{date}</p></section>'
+    art,theme_css=load_theme(report)
+    cover=f'<section class="cover"><span class="folio">{escape(short)}</span><div class="maker">{masthead}</div><h1 style="{title_style}">{headline}</h1><p class="byline">{byline}</p>{keywords}<div class="coverart">{art}</div><p class="pubdate">{date}</p></section>'
     if bdy is not None:cover+=etree.tostring(bdy,encoding='unicode',method='html')
     bodyclass=' class="v6-preview v8-preview v11-preview"' if v11 else ' class="v6-preview v8-preview"'
     htmltext=f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="UTF-8"><title>{escape(title)}</title><meta name="author" content="Guanqi Shao"><meta name="description" content="Independent industry research; data as of 1 December 2026"></head><body{bodyclass}>'+cover+''.join(etree.tostring(s,encoding='unicode',method='html') for s in sections)+'</body></html>'
     out=report/'output'/f'{report.name}-report-{lang}.pdf';out.parent.mkdir(exist_ok=True)
-    HTML(string=htmltext,base_url=report.as_uri()+'/').write_pdf(out,stylesheets=[CSS(string=CSS_BASE+CSS_V6+CSS_V8+(CSS_V11 if v11 else ''))])
+    HTML(string=htmltext,base_url=report.as_uri()+'/').write_pdf(out,stylesheets=[CSS(string=CSS_BASE+CSS_V6+CSS_V8+(CSS_V11 if v11 else '')+theme_css)])
     shutil.copy2(out, ROOT/'output'/out.name)
     print(out)
 if __name__=='__main__':
     import argparse
     ap=argparse.ArgumentParser(description='Render independent semiconductor research reports')
-    ap.add_argument('--report',choices=('advanced-packaging-materials','china-ai-chips'))
+    ap.add_argument('--report',choices=('advanced-packaging-materials','china-ai-chips','semiconductor-substitution'))
     ap.add_argument('--lang',choices=('zh','en'))
     args=ap.parse_args()
     for report in sorted((ROOT/'reports').iterdir()):
         if not report.is_dir() or not (report/'README.md').exists() or (args.report and report.name!=args.report):continue
-        for lang in ([args.lang] if args.lang else ['zh','en']):render(report,lang)
+        for lang in ([args.lang] if args.lang else ['zh','en']):
+            if report.name=='semiconductor-substitution':
+                import sys
+                subprocess.run([sys.executable,str(report/'scripts/render.py'),'--lang',lang],check=True)
+                f=report/'output'/f'semiconductor-substitution-report-{lang}.pdf'
+                shutil.copy2(f,ROOT/'output'/f.name)
+            else:render(report,lang)

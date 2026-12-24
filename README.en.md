@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-Independent industry research by Guanqi Shao, based on public disclosures. Research data cutoff: 1 December 2026.
+Independent industry research by Guanqi Shao, based on public disclosures. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution.
 
 ## Browse by industry
 
@@ -14,6 +14,7 @@ Independent industry research by Guanqi Shao, based on public disclosures. Resea
 |---|---|---|---|---|
 | Advanced packaging materials | [Commercialization Quality and the Value of Capacity Expansion in Advanced Packaging Materials](reports/advanced-packaging-materials/README.en.md) | [中文 · 19页](output/advanced-packaging-materials-report-zh.pdf) · [English · 21 pp.](output/advanced-packaging-materials-report-en.pdf) | [中文](reports/advanced-packaging-materials/README.md) · [English](reports/advanced-packaging-materials/README.en.md) | [Excel](output/company_comparison.xlsx) · [Source log](reports/advanced-packaging-materials/source_log.csv) |
 | AI accelerators | [Commercialization Quality of China's Domestic AI Accelerators](reports/china-ai-chips/README.en.md) | [中文 · 20页](output/china-ai-chips-report-zh.pdf) · [English · 26 pp.](output/china-ai-chips-report-en.pdf) | [中文](reports/china-ai-chips/README.md) · [English](reports/china-ai-chips/README.en.md) | [Excel](output/china_ai_chips_company_comparison.xlsx) · [Source log](reports/china-ai-chips/source_log.csv) |
+| Domestic semiconductor substitution | [Domestic Semiconductor Substitution in China: Export Controls, AI Computing Gaps and Industry Strategies](reports/semiconductor-substitution/README.en.md) | [中文 · 14页](output/semiconductor-substitution-report-zh.pdf) · [English · 21 pp.](output/semiconductor-substitution-report-en.pdf) | [中文](reports/semiconductor-substitution/README.md) · [English](reports/semiconductor-substitution/README.en.md) | [Excel](output/semiconductor_substitution_evidence.xlsx) · [Source log](reports/semiconductor-substitution/source_log.csv) |
 
 ## Rebuild
 

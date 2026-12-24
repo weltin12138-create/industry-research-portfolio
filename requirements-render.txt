@@ -1,3 +1,6 @@
 weasyprint
 lxml
 xlsxwriter
+openpyxl
+PyMuPDF
+Pillow

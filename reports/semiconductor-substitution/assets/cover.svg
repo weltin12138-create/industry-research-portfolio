@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#132F25"/><stop offset="0.56" stop-color="#214634"/><stop offset="1" stop-color="#142E25"/></linearGradient>
+  <linearGradient id="wafer" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A7C4A4"/><stop offset="0.6" stop-color="#577E62"/><stop offset="1" stop-color="#ABCDAA"/></linearGradient>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#91B794"/><stop offset="1" stop-color="#345A44"/></linearGradient>
+  <clipPath id="waferClip"><ellipse cx="331" cy="222" rx="72" ry="35"/></clipPath>
+</defs>
+<rect width="900" height="400" fill="url(#bg)"/>
+<rect x="15" y="15" width="870" height="370" rx="1.5" fill="none" stroke="#7C9C82" opacity=".42" stroke-width="1"/>
+<!-- Shared, continuous substrate, connecting four distinct conceptual stages -->
+<path d="M36 260 L868 260 L868 278 L36 278 Z" fill="#193B2D" opacity=".55"/>
+<path d="M38 263 H862" stroke="#A5C1A0" opacity=".30" fill="none" stroke-width="1"/>
+<path d="M38 276 H862" stroke="#132C22" opacity=".9" fill="none" stroke-width="1"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M54 120 H220 L243 143 H429 L452 120 H655 L677 143 H846" stroke="#597E66" opacity=".52" stroke-width="1.2"/>
+  <path d="M54 292 H176 L202 318 H438 L461 292 H670 L695 313 H846" stroke="#6C997A" opacity=".43" stroke-width="1.2"/>
+  <path d="M111 88 H217 L245 116 H439" stroke="#91B792" opacity=".26" stroke-width="1.1"/>
+  <path d="M461 337 H649 L675 311" stroke="#A2C2A3" opacity=".27" stroke-width="1.1"/>
+  <path d="M184 191 H238 M184 198 H238 M184 205 H238" stroke="#98BFA1" opacity=".8" stroke-width="1.9"/>
+  <path d="M408 191 H458 M408 198 H458 M408 205 H458" stroke="#98BFA1" opacity=".8" stroke-width="1.9"/>
+  <path d="M632 191 H683 M632 198 H683 M632 205 H683" stroke="#98BFA1" opacity=".8" stroke-width="1.9"/>
+</g>
+<g fill="#C2A369">
+  <circle cx="54" cy="120" r="2.5"/><circle cx="846" cy="143" r="2.5"/>
+  <circle cx="54" cy="292" r="2.5"/><circle cx="846" cy="313" r="2.5"/>
+  <path d="M221 188 L232 198 L221 208 L223 198 Z"/><path d="M445 188 L456 198 L445 208 L447 198 Z"/><path d="M668 188 L679 198 L668 208 L670 198 Z"/>
+</g>
+<!-- Abstract die layout: a planar schematic rendered as a small circuit substrate -->
+<g>
+  <ellipse cx="125" cy="250" rx="91" ry="19" fill="#0E2119" opacity=".42"/>
+  <path d="M42 193 L125 148 L208 193 L208 210 L125 255 L42 210 Z" fill="#254F39" stroke="#7BA88A" stroke-width="1.5"/>
+  <path d="M42 193 L125 238 L125 255 L42 210 Z" fill="#2C5741"/>
+  <path d="M125 238 L208 193 L208 210 L125 255 Z" fill="#17392A" stroke="#7BA88A" stroke-width="1"/>
+  <path d="M42 193 L125 148 L208 193 L125 238 Z" fill="#52775D" stroke="#B5D1B3" stroke-width="1.4"/>
+  <g transform="matrix(.84 .46 -.84 .46 125 144)" stroke-linecap="round">
+    <rect x="8" y="8" width="83" height="83" rx="3" fill="#223D30" stroke="#D1E0C3" stroke-width="1.2"/>
+    <rect x="15" y="15" width="69" height="69" fill="#3A654A" stroke="#819E76" stroke-width="1.4"/>
+    <rect x="34" y="34" width="32" height="32" rx="1.5" fill="#B7CA9C" stroke="#E0DFB4" stroke-width="1.5"/>
+    <rect x="42" y="42" width="16" height="16" fill="#668F67" stroke="#244A36" stroke-width="1.2"/>
+    <g fill="none" stroke="#E0D4A5" stroke-width="2">
+      <path d="M23 16 V24 H42 V34 M31 16 V18 H50 V34 M73 16 V27 H58 V34 M15 39 H26 V50 H34 M15 62 H21 V58 H34 M66 42 H77 V34 H84 M66 58 H74 V69 H84 M42 66 V76 H30 V84 M58 66 V72 H70 V84"/>
+    </g>
+    <g fill="#D0BB85"><circle cx="23" cy="16" r="2.3"/><circle cx="31" cy="16" r="2.3"/><circle cx="73" cy="16" r="2.3"/><circle cx="15" cy="39" r="2.3"/><circle cx="15" cy="62" r="2.3"/><circle cx="84" cy="34" r="2.3"/><circle cx="84" cy="69" r="2.3"/><circle cx="30" cy="84" r="2.3"/><circle cx="70" cy="84" r="2.3"/></g>
+  </g>
+</g>
+<!-- Abstract wafer fabrication station: chamber frame and wafer -->
+<g>
+  <ellipse cx="331" cy="265" rx="80" ry="15" fill="#0E2119" opacity=".45"/>
+  <path d="M266 201 V126 L326 95 L398 129 V205" fill="none" stroke="#648F71" stroke-width="8" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M271 202 V131 L326 103 L391 134 V205" fill="none" stroke="#AFCAA7" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M285 132 L326 111 L375 134 L332 158 Z" fill="#739B79" stroke="#BDD2B0" stroke-width="1.5"/>
+  <path d="M285 132 L332 158 L332 170 L285 144 Z" fill="#315740"/>
+  <path d="M332 158 L375 134 L375 146 L332 170 Z" fill="#537A59"/>
+  <path d="M316 162 L332 170 L348 162 V181 L332 189 L316 181 Z" fill="#557B57" stroke="#BBD29F" stroke-width="1.4"/>
+  <path d="M332 189 V198" stroke="#D8C38C" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="331" cy="230" rx="72" ry="35" fill="#2F5A41" stroke="#80A689" stroke-width="1.4"/>
+  <ellipse cx="331" cy="222" rx="72" ry="35" fill="url(#wafer)" stroke="#D0DBBA" stroke-width="1.8"/>
+  <g clip-path="url(#waferClip)" stroke="#315B42" stroke-width="1.05" opacity=".76">
+    <path d="M246 202 H416 M246 214 H416 M246 226 H416 M246 238 H416 M246 250 H416 M261 179 L296 257 M286 179 L321 257 M311 179 L346 257 M336 179 L371 257 M361 179 L396 257 M386 179 L421 257"/>
+    <path d="M301 214 H326 L331 226 H306 Z" fill="#CDB781" stroke="#CDB781"/>
+    <path d="M351 214 H376 L381 226 H356 Z" fill="#DCCB9A" stroke="#DCCB9A" opacity=".75"/>
+  </g>
+  <ellipse cx="331" cy="222" rx="72" ry="35" fill="none" stroke="#D4DFC0" stroke-width="1.8"/>
+  <circle cx="271" cy="132" r="3" fill="#D9C38D"/><circle cx="391" cy="134" r="3" fill="#D9C38D"/>
+</g>
+<!-- Advanced packaging and memory: central die and two stacked memory modules -->
+<g>
+  <ellipse cx="548" cy="264" rx="91" ry="16" fill="#0E2119" opacity=".45"/>
+  <path d="M461 197 L548 148 L638 198 L638 214 L548 263 L461 213 Z" fill="#294F3A" stroke="#8DB097" stroke-width="1.6"/>
+  <path d="M461 197 L548 247 V263 L461 213 Z" fill="#3A6648"/>
+  <path d="M548 247 L638 198 V214 L548 263 Z" fill="#1B392B"/>
+  <path d="M461 197 L548 148 L638 198 L548 247 Z" fill="#78A178" stroke="#C8DBB8" stroke-width="1.5"/>
+  <path d="M471 197 L548 155 L628 198 L548 240 Z" fill="none" stroke="#3D684B" stroke-width="2"/>
+  <path d="M516 192 L548 175 L580 192 L548 209 Z" fill="#D3BF87" stroke="#ECDBA8" stroke-width="1.3"/>
+  <path d="M516 192 L548 209 V220 L516 203 Z" fill="#947942" stroke="#D3BF87" stroke-width="1"/>
+  <path d="M548 209 L580 192 V203 L548 220 Z" fill="#AF9050" stroke="#D3BF87" stroke-width="1"/>
+  <path d="M523 191 L548 177 L573 191 L548 205 Z" fill="#EDD6A0" stroke="#A98955" stroke-width=".8"/>
+  <g stroke="#D4E0BC" stroke-width="1.15" fill="#4E815F">
+    <path d="M482 186 L510 171 L534 184 L534 205 L510 218 L482 203 Z"/>
+    <path d="M482 186 L510 171 L534 184 L510 199 Z" fill="#B3CB93"/>
+    <path d="M482 191 L510 207 L534 193 M482 196 L510 212 L534 198" fill="none"/>
+    <path d="M510 199 V218" fill="none"/>
+    <path d="M563 173 L588 158 L614 173 L614 194 L588 208 L563 194 Z"/>
+    <path d="M563 173 L588 158 L614 173 L588 188 Z" fill="#B3CB93"/>
+    <path d="M563 178 L588 194 L614 179 M563 184 L588 200 L614 185" fill="none"/>
+    <path d="M588 188 V208" fill="none"/>
+  </g>
+  <g stroke="#E0CE9A" stroke-width="2" fill="none" stroke-linecap="round"><path d="M506 228 L516 222 M514 232 L524 226 M573 230 L583 224 M582 225 L592 219 M603 212 L612 207 M609 214 L619 208"/></g>
+</g>
+<!-- Abstract computing installation: three cabinets on a common platform -->
+<g>
+  <ellipse cx="765" cy="264" rx="86" ry="16" fill="#0E2119" opacity=".45"/>
+  <path d="M677 231 L735 260 L852 239 L852 249 L735 271 L677 241 Z" fill="#1B382A" stroke="#87AC89" stroke-width="1.5"/>
+  <path d="M677 231 L794 208 L852 239 L735 260 Z" fill="#587F5B" stroke="#B5CA9F" stroke-width="1.5"/>
+  <g>
+    <path d="M693 145 L710 135 L740 148 V237 L723 247 L693 234 Z" fill="#355C43" stroke="#A8C79B" stroke-width="1.4"/>
+    <path d="M693 145 L710 135 L740 148 L723 158 Z" fill="#96B78D"/>
+    <path d="M723 158 L740 148 V237 L723 247 Z" fill="#294B37"/>
+    <path d="M693 145 L723 158 V247 L693 234 Z" fill="#264635" stroke="#B0CAA4" stroke-width="1.3"/>
+  </g>
+  <g>
+    <path d="M737 126 L754 116 L784 129 V230 L767 240 L737 227 Z" fill="#355C43" stroke="#A8C79B" stroke-width="1.4"/>
+    <path d="M737 126 L754 116 L784 129 L767 139 Z" fill="#96B78D"/>
+    <path d="M767 139 L784 129 V230 L767 240 Z" fill="#294B37"/>
+    <path d="M737 126 L767 139 V240 L737 227 Z" fill="#264635" stroke="#B0CAA4" stroke-width="1.3"/>
+  </g>
+  <g>
+    <path d="M781 107 L798 97 L828 110 V223 L811 233 L781 220 Z" fill="#355C43" stroke="#A8C79B" stroke-width="1.4"/>
+    <path d="M781 107 L798 97 L828 110 L811 120 Z" fill="#96B78D"/>
+    <path d="M811 120 L828 110 V223 L811 233 Z" fill="#294B37"/>
+    <path d="M781 107 L811 120 V233 L781 220 Z" fill="#264635" stroke="#B0CAA4" stroke-width="1.3"/>
+  </g>
+  <g stroke="#91B38A" stroke-width="1.7" fill="none" stroke-linecap="round">
+    <path d="M700 160 L716 167 M700 173 L716 180 M700 186 L716 193 M700 199 L716 206 M700 212 L716 219 M700 225 L716 232"/>
+    <path d="M744 141 L760 148 M744 154 L760 161 M744 167 L760 174 M744 180 L760 187 M744 193 L760 200 M744 206 L760 213 M744 219 L760 226"/>
+    <path d="M788 122 L804 129 M788 135 L804 142 M788 148 L804 155 M788 161 L804 168 M788 174 L804 181 M788 187 L804 194 M788 200 L804 207 M788 213 L804 220"/>
+  </g>
+  <g fill="#D3B875"><circle cx="704" cy="160" r="2"/><circle cx="704" cy="199" r="2"/><circle cx="748" cy="141" r="2"/><circle cx="748" cy="180" r="2"/><circle cx="792" cy="122" r="2"/><circle cx="792" cy="161" r="2"/><circle cx="792" cy="200" r="2"/></g>
+</g>
+</svg>

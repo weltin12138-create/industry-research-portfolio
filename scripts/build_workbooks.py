@@ -228,3 +228,8 @@ def model_packaging(w,report):
 if __name__=='__main__':
     for report in sorted((ROOT/'reports').iterdir()):
         if (report/'data/company_financials.csv').is_file():build(report)
+        elif report.name=='semiconductor-substitution' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output'/'研究底表与情景复算.xlsx'
+            shutil.copy2(src,ROOT/'output'/'semiconductor_substitution_evidence.xlsx')

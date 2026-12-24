@@ -3,39 +3,39 @@
   <desc id="bridge-desc">深色为起止值，橙为向左调减、蓝为向右调增，按累计金额的线性轴绘制。</desc>
   <rect width="1200" height="465" fill="#FFFFFF"/>
   <g id="grid">
-    <line x1="285.0" y1="43" x2="285.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="343.8" y1="43" x2="343.8" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="402.6" y1="43" x2="402.6" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="461.4" y1="43" x2="461.4" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="520.2" y1="43" x2="520.2" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="579.0" y1="43" x2="579.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="637.8" y1="43" x2="637.8" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="696.6" y1="43" x2="696.6" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="755.4" y1="43" x2="755.4" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="814.2" y1="43" x2="814.2" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="873.0" y1="43" x2="873.0" y2="356" stroke="#D9E0E1" stroke-width="1.05"/>
-    <line x1="285" y1="356" x2="873" y2="356" stroke="#71868A" stroke-width="1.3"/>
-    <line x1="892" y1="5" x2="892" y2="355" stroke="#BBC5C9" stroke-width="1"/>
-    <line x1="0" y1="37" x2="1192" y2="37" stroke="#A9B6B9" stroke-width="1"/>
+    <line x1="285.0" y1="43" x2="285.0" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="343.8" y1="43" x2="343.8" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="402.6" y1="43" x2="402.6" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="461.4" y1="43" x2="461.4" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="520.2" y1="43" x2="520.2" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="579.0" y1="43" x2="579.0" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="637.8" y1="43" x2="637.8" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="696.6" y1="43" x2="696.6" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="755.4" y1="43" x2="755.4" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="814.2" y1="43" x2="814.2" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="873.0" y1="43" x2="873.0" y2="356" stroke="#E5DBD1" stroke-width="1.05"/>
+    <line x1="285" y1="356" x2="873" y2="356" stroke="#8D7A6E" stroke-width="1.3"/>
+    <line x1="892" y1="5" x2="892" y2="355" stroke="#CEC0B2" stroke-width="1"/>
+    <line x1="0" y1="37" x2="1192" y2="37" stroke="#C1AD9B" stroke-width="1"/>
   </g>
   <g id="connectors">
-    <line x1="643.24494410376" y1="84" x2="643.24494410376" y2="111" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="612.07419362268" y1="135" x2="612.07419362268" y2="162" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="379.5139051332" y1="186" x2="379.5139051332" y2="213" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="472.91244586716" y1="237" x2="472.91244586716" y2="264" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="519.82697157696" y1="288" x2="519.82697157696" y2="315" stroke="#71858A" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="643.24494410376" y1="84" x2="643.24494410376" y2="111" stroke="#8B796B" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="612.07419362268" y1="135" x2="612.07419362268" y2="162" stroke="#8B796B" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="379.5139051332" y1="186" x2="379.5139051332" y2="213" stroke="#8B796B" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="472.91244586716" y1="237" x2="472.91244586716" y2="264" stroke="#8B796B" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="519.82697157696" y1="288" x2="519.82697157696" y2="315" stroke="#8B796B" stroke-width="1.5" stroke-dasharray="4,4"/>
   </g>
   <g id="bars">
-    <rect id="start" x="579.00000" y="60" width="64.24494" height="24" fill="#102A40" data-start-x="579.00000" data-end-x="643.24494"/>
-    <polygon id="inventory" points="643.24494,111.00000 622.07419,111.00000 612.07419,123.00000 622.07419,135.00000 643.24494,135.00000" fill="#A74828" data-start-x="643.24494" data-end-x="612.07419"/>
-    <polygon id="receivables" points="612.07419,162.00000 389.51391,162.00000 379.51391,174.00000 389.51391,186.00000 612.07419,186.00000" fill="#A74828" data-start-x="612.07419" data-end-x="379.51391"/>
-    <polygon id="payables" points="379.51391,213.00000 462.91245,213.00000 472.91245,225.00000 462.91245,237.00000 379.51391,237.00000" fill="#2259A4" data-start-x="379.51391" data-end-x="472.91245"/>
-    <polygon id="remaining" points="472.91245,264.00000 509.82697,264.00000 519.82697,276.00000 509.82697,288.00000 472.91245,288.00000" fill="#2259A4" data-start-x="472.91245" data-end-x="519.82697"/>
-    <rect id="end" x="519.82697" y="315" width="59.17303" height="24" fill="#102A40" data-start-x="579.00000" data-end-x="519.82697"/>
+    <rect id="start" x="579.00000" y="60" width="64.24494" height="24" fill="#493A34" data-start-x="579.00000" data-end-x="643.24494"/>
+    <polygon id="inventory" points="643.24494,111.00000 622.07419,111.00000 612.07419,123.00000 622.07419,135.00000 643.24494,135.00000" fill="#B65A31" data-start-x="643.24494" data-end-x="612.07419"/>
+    <polygon id="receivables" points="612.07419,162.00000 389.51391,162.00000 379.51391,174.00000 389.51391,186.00000 612.07419,186.00000" fill="#B65A31" data-start-x="612.07419" data-end-x="379.51391"/>
+    <polygon id="payables" points="379.51391,213.00000 462.91245,213.00000 472.91245,225.00000 462.91245,237.00000 379.51391,237.00000" fill="#2C5B9B" data-start-x="379.51391" data-end-x="472.91245"/>
+    <polygon id="remaining" points="472.91245,264.00000 509.82697,264.00000 519.82697,276.00000 509.82697,288.00000 472.91245,288.00000" fill="#2C5B9B" data-start-x="472.91245" data-end-x="519.82697"/>
+    <rect id="end" x="519.82697" y="315" width="59.17303" height="24" fill="#493A34" data-start-x="579.00000" data-end-x="519.82697"/>
   </g>
   <g id="foreground-zero">
     <line x1="579.0" y1="43" x2="579.0" y2="360" stroke="#FFFFFF" stroke-width="3.6"/>
-    <line x1="579.0" y1="43" x2="579.0" y2="360" stroke="#47585E" stroke-width="1.7" stroke-dasharray="5,3"/>
+    <line x1="579.0" y1="43" x2="579.0" y2="360" stroke="#51443B" stroke-width="1.7" stroke-dasharray="5,3"/>
   </g>
   <g id="labels">
     <text x="6" y="24" font-size="20" text-anchor="start" font-weight="650" fill="#000000">调节项目</text>
@@ -59,37 +59,37 @@
     <text x="6" y="334" font-size="21" text-anchor="start" font-weight="650" fill="#000000">经营现金流净额</text>
     <text x="1014" y="334" font-size="21" text-anchor="end" font-weight="500" fill="#000000">–</text>
     <text x="1193" y="334" font-size="21" text-anchor="end" font-weight="650" fill="#000000">−100.6</text>
-    <line x1="285.0" y1="356" x2="285.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="285.0" y1="356" x2="285.0" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="285.0" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−500</text>
-    <line x1="343.8" y1="356" x2="343.8" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="343.8" y1="356" x2="343.8" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="343.8" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−400</text>
-    <line x1="402.6" y1="356" x2="402.6" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="402.6" y1="356" x2="402.6" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="402.6" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−300</text>
-    <line x1="461.4" y1="356" x2="461.4" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="461.4" y1="356" x2="461.4" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="461.4" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−200</text>
-    <line x1="520.2" y1="356" x2="520.2" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="520.2" y1="356" x2="520.2" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="520.2" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">−100</text>
-    <line x1="579.0" y1="356" x2="579.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="579.0" y1="356" x2="579.0" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="579.0" y="387" font-size="18" text-anchor="middle" font-weight="650" fill="#000000">0</text>
-    <line x1="637.8" y1="356" x2="637.8" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="637.8" y1="356" x2="637.8" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="637.8" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+100</text>
-    <line x1="696.6" y1="356" x2="696.6" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="696.6" y1="356" x2="696.6" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="696.6" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+200</text>
-    <line x1="755.4" y1="356" x2="755.4" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="755.4" y1="356" x2="755.4" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="755.4" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+300</text>
-    <line x1="814.2" y1="356" x2="814.2" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="814.2" y1="356" x2="814.2" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="814.2" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+400</text>
-    <line x1="873.0" y1="356" x2="873.0" y2="364" stroke="#71868A" stroke-width="1.3"/>
+    <line x1="873.0" y1="356" x2="873.0" y2="364" stroke="#8D7A6E" stroke-width="1.3"/>
     <text x="873.0" y="387" font-size="18" text-anchor="middle" font-weight="400" fill="#000000">+500</text>
     <text x="6" y="387" font-size="19" text-anchor="start" font-weight="500" fill="#000000">横轴：累计金额</text>
     <text x="579.0" y="411" font-size="18" text-anchor="middle" font-weight="600" fill="#000000">累计金额为零</text>
-    <rect x="6" y="432" width="26" height="14" fill="#102A40"/>
+    <rect x="6" y="432" width="26" height="14" fill="#493A34"/>
     <text x="42" y="445" font-size="17" text-anchor="start" font-weight="400" fill="#000000">起点与终点</text>
-    <polygon points="278,432 296,432 296,446 278,446 268,439" fill="#A74828"/>
+    <polygon points="278,432 296,432 296,446 278,446 268,439" fill="#B65A31"/>
     <text x="306" y="445" font-size="18" text-anchor="start" font-weight="400" fill="#000000">调减（向左）</text>
-    <polygon points="507,432 525,432 535,439 525,446 507,446" fill="#2259A4"/>
+    <polygon points="507,432 525,432 535,439 525,446 507,446" fill="#2C5B9B"/>
     <text x="546" y="445" font-size="18" text-anchor="start" font-weight="400" fill="#000000">调增（向右）</text>
-    <line x1="767" y1="429" x2="767" y2="446" stroke="#71858A" stroke-width="1.8" stroke-dasharray="3,3"/>
+    <line x1="767" y1="429" x2="767" y2="446" stroke="#8B796B" stroke-width="1.8" stroke-dasharray="3,3"/>
     <text x="780" y="445" font-size="17" text-anchor="start" font-weight="400" fill="#000000">连接同一累计金额</text>
   </g>
 </svg>
