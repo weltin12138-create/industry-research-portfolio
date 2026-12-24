@@ -41,3 +41,10 @@ python models/verify_examples.py
 ```
 
 To regenerate the eight views after reviewing changes to the underlying **published** reports, run `python datasets/build.py` and inspect the Git diff. English/Chinese reports are two versions of one research sample; their numbers are included once. In the embodied AI tables, repeated commercial observations in the two source ledgers are omitted; benchmark results live in the dedicated view. Use company/period/metric and source scope together; the same amount in different series may represent different concepts. Primary documents remain at their publishers' links. For editable scenarios, use the [model guide](../models/README.md); for blank worksheets, use the [research toolkit](../templates/research-toolkit.md).
+
+### 消费电子原始底表 / Consumer electronics report data
+
+新增专题的原始公开证据与情景底表可直接复用。上述标准化 CSV 视图保持原样，未将下列报告的记录另行合并或重复计数。
+
+- 智能手机高端化：[证据底表](../reports/smartphone-premiumization/data/evidence.csv)、[渠道情景](../reports/smartphone-premiumization/data/scenarios.csv)、[编号来源](../reports/smartphone-premiumization/source_log.csv)、[可复算 Excel](../output/smartphone_premiumization_evidence.xlsx)。
+- AI PC：[证据底表](../reports/ai-pc-commercialization/data/evidence.csv)、[PC 出货统计](../reports/ai-pc-commercialization/data/pc_shipments.csv)、[推理成本情景](../reports/ai-pc-commercialization/data/inference_tco.csv)、[编号来源](../reports/ai-pc-commercialization/source_log.csv)、[可复算 Excel](../output/ai_pc_commercialization_evidence.xlsx)。

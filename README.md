@@ -8,7 +8,7 @@
 
 持续发布中英文行业研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
-**行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md)
+**行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md)
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
@@ -74,6 +74,26 @@
 
 [中文 PDF](output/embodied-ai-model-data-software-report-zh.pdf) · [English PDF](output/embodied-ai-model-data-software-report-en.pdf) · [可编辑正文](reports/embodied-ai-model-data-software/README.md) · [English text](reports/embodied-ai-model-data-software/README.en.md) · [Excel 研究模型](output/embodied_ai_model_data_software_evidence.xlsx) · [编号来源](reports/embodied-ai-model-data-software/source_log.csv)
 
+### 07　智能手机高端化
+
+**手机出货量下降时，产品组合和渠道如何支撑盈利能力？**
+
+报告结合公开市场统计及苹果、小米和三星的财务披露，分析出货量、平均销售单价、产品结构与渠道贡献。小米 2026 年第三季度手机出货量同比下降 29.1%，平均销售单价提高 39.8%，手机业务收入大体稳定。研究底表区分企业披露与作者渠道经营情景。
+
+![小米手机收入量价桥](reports/smartphone-premiumization/assets/xiaomi-phone-revenue-bridge.zh.svg)
+
+[中文 PDF](output/smartphone-premiumization-report-zh.pdf) · [English PDF](output/smartphone-premiumization-report-en.pdf) · [可编辑正文](reports/smartphone-premiumization/README.md) · [English text](reports/smartphone-premiumization/README.en.md) · [Excel 研究模型](output/smartphone_premiumization_evidence.xlsx) · [编号来源](reports/smartphone-premiumization/source_log.csv)
+
+### 08　AI PC 换机需求与端侧智能
+
+**端侧 AI 在什么条件下能够支撑更高设备售价和实际换机需求？**
+
+报告区分传统换机周期与端侧推理的商业价值，对照 PC 出货量、整机厂商盈利能力，以及本地和云端推理的同任务经济性。Gartner 初步渠道出货统计显示，2026 年第三季度全球 PC 出货约 5,535 万台，同比下降 22.4%，为普通 PC 市场估计口径。
+
+![全球主要PC厂商出货量](reports/ai-pc-commercialization/assets/pc-shipments.zh.svg)
+
+[中文 PDF](output/ai-pc-commercialization-report-zh.pdf) · [English PDF](output/ai-pc-commercialization-report-en.pdf) · [可编辑正文](reports/ai-pc-commercialization/README.md) · [English text](reports/ai-pc-commercialization/README.en.md) · [Excel 研究模型](output/ai_pc_commercialization_evidence.xlsx) · [编号来源](reports/ai-pc-commercialization/source_log.csv)
+
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
@@ -86,11 +106,11 @@
 
 ## 研究资料与复现
 
-每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代及三篇具身智能报告资料截至 2026 年 12 月 24 日。
+每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代、具身智能及本批消费电子报告资料截至 2026 年 12 月 24 日。
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
@@ -104,3 +124,5 @@
 - [industrial-humanoid-robots · 图片来源](reports/industrial-humanoid-robots/PHOTO-CREDIT.md)：© European Union, 2026 / Piero Cruciatti；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [humanoid-components-cost · 图片来源](reports/humanoid-components-cost/PHOTO-CREDIT.md)：National Institute of Standards and Technology (NIST)；[NIST public-information reuse policy (US government work)](https://www.nist.gov/copyrights-disclaimers)。
 - [embodied-ai-model-data-software · 图片来源](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md)：Nenad Stojković (Shixart1985)；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。
+- [smartphone-premiumization · 图片来源](reports/smartphone-premiumization/PHOTO-CREDIT.md)：Padgriffin；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [ai-pc-commercialization · 图片来源](reports/ai-pc-commercialization/PHOTO-CREDIT.md)：DigitalIceAge；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

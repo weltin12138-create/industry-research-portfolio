@@ -1,0 +1,16 @@
+{
+  "short_title": "AI PC商业化研究",
+  "short_title_en": "AI PC commercialization",
+  "masthead": "行业研究报告/消费电子",
+  "masthead_en": "Industry Research Report / Consumer Electronics",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "cover_font_en": 23.5,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "ai-pc-commercialization-report-zh.pdf",
+  "output_en": "ai-pc-commercialization-report-en.pdf",
+  "cover_break_after_en": "AI PC Replacement Demand"
+}

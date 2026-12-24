@@ -1,6 +1,6 @@
 # 可复算模型 · Financial and operating models
 
-六份 Excel 对应六篇公开研究，不另存一套数字。下载工作簿后，先另存副本，再改输入格，保留公式格和原始披露页。请用支持公式重算的电子表格软件打开；GitHub 的文件预览不计算公式。以下算例均为**作者设定的情景**，不是订单、报价、公司业绩或收益预测。
+Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作簿后，先另存副本，再改输入格，保留公式格和原始披露页。请用支持公式重算的电子表格软件打开；GitHub 的文件预览不计算公式。以下算例均为**作者设定的情景**，不是订单、报价、公司业绩或收益预测。
 
 | 问题 / Model | 工作表、输入与输出 |
 |---|---|
@@ -10,6 +10,8 @@
 | [工业人形机器人：工位成本、交付缺口和回款](../output/industrial_humanoid_robots_evidence.xlsx) | 在 `TCO情景复算` 的 C:R 输入班次、需求、设备及运营成本、工时、节拍和验收率；V、W、AC、AD 列分别是实际合格产量、数量缺口、每件成本和需求是否满足。`供应商现金假设` 与 `供应商现金月度复算` 将安装、验收、回款三件事分开计算。 |
 | [核心零部件：自制与外购成本](../output/humanoid_components_cost_evidence.xlsx) | 在 `自制外购复算` 的 B:T 列修改年需求、一次良率、外购价、设备工装投入、返工率与成本；V、AA、AC、AF、AH 列给出最终良率、合格产能、未满足需求、自制计划产出总成本、外购总成本。AJ 列只有自制满足全部需求时才比较两者的全量差额。 |
 | [具身智能模型、数据与软件：采集、API 与多站复用](../output/embodied_ai_model_data_software_evidence.xlsx) | `数据采集复算` 的 B:G、L:M、P、R、T:W 为采集及验证输入，X:Y 为总费用及省下的金额；`API费用复算` 的 B:E、G:H、K:L 为请求、词元和费率输入，O:P 为月账单和任务单位费用；`多站复用复算` 的 A:G 输入站数、工时和共同开发费，N:O 输出节省金额及最低站数。 |
+| [智能手机高端化：渠道贡献、保本销量与收入量价桥](../output/smartphone_premiumization_evidence.xlsx) | 渠道模型输入表修改成交价、制造与销售成本、退货、固定费用及渠道占比；每台渠道贡献、年度渠道敏感性和小米收入量价桥复算表区分作者情景与公司披露。 |
+| [AI PC：端侧推理费用及硬件溢价](../output/ai_pc_commercialization_evidence.xlsx) | 推理成本与门槛复算表比较同等合格任务的云端与混合推理总成本，输入任务频率、质量达标率、公开 API 费率、设备溢价、电力及支持费；OEM 溢价与毛利复算表考察整机成本与净收入情景。 |
 
 ### 从输入走到结果 · Six worked checks
 
@@ -24,3 +26,8 @@
 **English quick start.** Copy the original workbook; change the assumptions in the input ranges above, not the recorded filings or output formulas. Start with delivered and accepted units when comparing operating economics; use actual receipts when measuring cash. The six examples cover cost per qualified wafer, break-even card acceptance and dilution, inference cost per million qualified output tokens, cost per accepted factory unit, make-or-buy decisions subject to yield and throughput, and data/API/multi-site software cost. The latter two compare equivalent qualified output; announced tariffs or contracts are not actual deployment costs. Values are illustrative, with currencies and physical units as indicated. See the [source-linked datasets](../datasets/README.md) for observations rather than scenarios.
 
 **复核 / Verification.** 在仓库根目录运行 `python models/verify_examples.py`。脚本读取这六个 Excel 的实际输入及对应公式单元格，用独立算式核对上面的结果，并与原情景 CSV 对照。仅需 Python 3.8+，不调用网络，也不修改工作簿。这是指定算例和新增工作簿中多组情景的核验，不是对每个电子表格单元格的审计。
+
+### 消费电子算例 / Consumer electronics examples
+
+- [手机渠道情景](../reports/smartphone-premiumization/data/scenarios.csv)：在作者设定的直营渠道情景，含税成交价 6,328 元 ÷ 1.13 = 5,600 元不含税收入，扣除制造、履约、支付获客、退货和保修成本，单位贡献约 **2,118.26 元/保留售出台**。
+- [AI PC 推理成本情景](../reports/ai-pc-commercialization/data/inference_tco.csv)：在每日 100 项任务、三年、240 工作日/年、80% 本地达标率的作者情景下，纯云端费用 46.80 美元，设备溢价、设置、支持、电费与回退合计的混合方案费用 **301.76 美元**。费率和运行条件为报告规定的比较口径。原报告[手机复现说明](../reports/smartphone-premiumization/REPRODUCE.md)、[AI PC 复现说明](../reports/ai-pc-commercialization/REPRODUCE.md)给出独立构建与核验命令；上方通用模型复算脚本保留此前六组研究验证，不会隐式修改新增工作簿。

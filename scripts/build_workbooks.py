@@ -250,3 +250,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output/具身智能模型与数据软件_研究底表与情景复算.xlsx'
             shutil.copy2(src,ROOT/'output'/'embodied_ai_model_data_software_evidence.xlsx')
+
+        elif report.name=='smartphone-premiumization' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/smartphone_premiumization_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'smartphone_premiumization_evidence.xlsx')
+
+        elif report.name=='ai-pc-commercialization' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/ai_pc_commercialization_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'ai_pc_commercialization_evidence.xlsx')

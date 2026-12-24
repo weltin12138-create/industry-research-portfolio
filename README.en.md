@@ -8,7 +8,7 @@ A personal research portfolio by Guanqi Shao. The work examines industry develop
 
 The portfolio brings together a growing collection of industry research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
-**Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md)
+**Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md)
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
@@ -74,6 +74,26 @@ The study compares model experiment results, data procurement, simulation and va
 
 [English PDF](output/embodied-ai-model-data-software-report-en.pdf) · [中文 PDF](output/embodied-ai-model-data-software-report-zh.pdf) · [Editable English text](reports/embodied-ai-model-data-software/README.en.md) · [中文正文](reports/embodied-ai-model-data-software/README.md) · [Excel model](output/embodied_ai_model_data_software_evidence.xlsx) · [Numbered sources](reports/embodied-ai-model-data-software/source_log.csv)
 
+### 07　Smartphone premiumization
+
+**How can product mix and channels sustain profitability when smartphone volumes fall?**
+
+Using public market statistics and Apple, Xiaomi and Samsung financial disclosures, this report connects shipment volumes, selling prices, product mix and channel contribution. Xiaomi Q3 2026 smartphone shipments fell 29.1% year on year while average selling price rose 39.8%, leaving smartphone revenue broadly stable. The workbook separates reported figures from illustrative channel economics.
+
+![Xiaomi smartphone revenue bridge](reports/smartphone-premiumization/assets/xiaomi-phone-revenue-bridge.en.svg)
+
+[English PDF](output/smartphone-premiumization-report-en.pdf) · [中文 PDF](output/smartphone-premiumization-report-zh.pdf) · [Editable English text](reports/smartphone-premiumization/README.en.md) · [中文正文](reports/smartphone-premiumization/README.md) · [Excel model](output/smartphone_premiumization_evidence.xlsx) · [Numbered sources](reports/smartphone-premiumization/source_log.csv)
+
+### 08　AI PC commercialization
+
+**When does on-device AI justify a higher device purchase price and replacement demand?**
+
+The study distinguishes the replacement cycle from incremental on-device AI value, comparing shipment estimates, OEM profitability and task-level economics of local and cloud inference. Gartner’s preliminary channel shipments estimate for Q3 2026 was 55.35 million PCs, down 22.4% year on year; it is a market estimate, not a measure of AI PC unit sales.
+
+![Gartner preliminary channel shipments by PC vendor](reports/ai-pc-commercialization/assets/pc-shipments.en.svg)
+
+[English PDF](output/ai-pc-commercialization-report-en.pdf) · [中文 PDF](output/ai-pc-commercialization-report-zh.pdf) · [Editable English text](reports/ai-pc-commercialization/README.en.md) · [中文正文](reports/ai-pc-commercialization/README.md) · [Excel model](output/ai_pc_commercialization_evidence.xlsx) · [Numbered sources](reports/ai-pc-commercialization/source_log.csv)
+
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
@@ -86,11 +106,11 @@ The datasets are dated, source-linked research snapshots, not live market feeds.
 
 ## Evidence and reproducibility
 
-Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, and embodied AI models/data/software.
+Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, embodied AI models/data/software, smartphone premiumization, and AI PC commercialization.
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
@@ -104,3 +124,5 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [industrial-humanoid-robots — image credit](reports/industrial-humanoid-robots/PHOTO-CREDIT.md): © European Union, 2026 / Piero Cruciatti; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [humanoid-components-cost — image credit](reports/humanoid-components-cost/PHOTO-CREDIT.md): National Institute of Standards and Technology (NIST); [NIST public-information reuse policy (US government work)](https://www.nist.gov/copyrights-disclaimers).
 - [embodied-ai-model-data-software — image credit](reports/embodied-ai-model-data-software/PHOTO-CREDIT.md): Nenad Stojković (Shixart1985); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- [smartphone-premiumization — image credit](reports/smartphone-premiumization/PHOTO-CREDIT.md): Padgriffin; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [ai-pc-commercialization — image credit](reports/ai-pc-commercialization/PHOTO-CREDIT.md): DigitalIceAge; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
