@@ -1,0 +1,49 @@
+key,metric_zh,metric_en,unit,period,value,source,scope
+gmv,商品交易总额,GMV,US$ billion,2025Q3,32.2,3,Shopee quarterly business highlights
+orders,总订单笔数,Gross orders,billion orders,2025Q3,3.6,3,Shopee quarterly business highlights
+gmv,商品交易总额,GMV,US$ billion,2026Q2,38.3,2,Shopee quarterly business highlights
+orders,总订单笔数,Gross orders,billion orders,2026Q2,4.2,2,Shopee quarterly business highlights
+gmv,商品交易总额,GMV,US$ billion,2026Q3,39.7,1,Shopee quarterly business highlights
+orders,总订单笔数,Gross orders,billion orders,2026Q3,4.5,1,Shopee quarterly business highlights
+market,市场平台收入,Marketplace revenue,US$ million,2025Q3,3778.68,1,Consolidated service detail and unaudited segment information
+vas,增值服务收入,Value-added services,US$ million,2025Q3,723.6,1,Consolidated service detail and unaudited segment information
+rev,分部收入,Segment revenue,US$ million,2025Q3,4294.756,1,Consolidated service detail and unaudited segment information
+svccost,相关服务成本,Shopee cost of services,US$ million,2025Q3,2535.135,1,Consolidated service detail and unaudited segment information
+cost,营业成本,Segment cost of revenue,US$ million,2025Q3,3025.725,1,Consolidated service detail and unaudited segment information
+smm,销售营销费用,Sales and marketing expenses,US$ million,2025Q3,894.67,1,Consolidated service detail and unaudited segment information
+other,其他营业开支净额,Other operating expenses net,US$ million,2025Q3,264.244,1,Consolidated service detail and unaudited segment information
+op,分部营业利润,Segment operating income,US$ million,2025Q3,110.117,1,Consolidated service detail and unaudited segment information
+adj,调整后EBITDA,Adjusted EBITDA,US$ million,2025Q3,186.055,1,Consolidated service detail and unaudited segment information
+market,市场平台收入,Marketplace revenue,US$ million,2026Q3,5324.02,1,Consolidated service detail and unaudited segment information
+vas,增值服务收入,Value-added services,US$ million,2026Q3,724.4,1,Consolidated service detail and unaudited segment information
+rev,分部收入,Segment revenue,US$ million,2026Q3,6070.168,1,Consolidated service detail and unaudited segment information
+svccost,相关服务成本,Shopee cost of services,US$ million,2026Q3,3469.184,1,Consolidated service detail and unaudited segment information
+cost,营业成本,Segment cost of revenue,US$ million,2026Q3,4177.664,1,Consolidated service detail and unaudited segment information
+smm,销售营销费用,Sales and marketing expenses,US$ million,2026Q3,1431.592,1,Consolidated service detail and unaudited segment information
+other,其他营业开支净额,Other operating expenses net,US$ million,2026Q3,305.491,1,Consolidated service detail and unaudited segment information
+op,分部营业利润,Segment operating income,US$ million,2026Q3,155.421,1,Consolidated service detail and unaudited segment information
+adj,调整后EBITDA,Adjusted EBITDA,US$ million,2026Q3,269.171,1,Consolidated service detail and unaudited segment information
+gmv_yoy,GMV增速,GMV YoY,%,2026Q3,23.3,1,Q3 business highlights
+orders_yoy,订单增速,Gross orders YoY,%,2026Q3,25.5,1,Q3 business highlights
+new_buyer_growth,新增月均活跃买家同比增速下限,New avg monthly active buyers growth >,%,2026Q3,50,4,Management remarks; lower bound if marked > in report
+avg_buyer_growth,全体月均活跃买家同比增速,Total avg monthly active buyer growth,%,2026Q3,20,4,Management remarks; lower bound if marked > in report
+ad_sellers,付费广告商家同比增速下限,Ad-paying seller growth >,%,2026Q3,35,4,Management remarks; lower bound if marked > in report
+ad_spend,平均广告投入增长约,Average advertiser spend growth approx,%,2026Q3,13,4,Management remarks; lower bound if marked > in report
+ad_rev,广告收入同比增速下限,Ad revenue growth >,%,2026Q3,55,4,Management remarks; lower bound if marked > in report
+vip,会员数下限,ShopeeVIP members >,million people,2026Q3,21,4,Management remarks; lower bound if marked > in report
+vip_gmv,会员贡献交易额约占比,Approx. VIP share of GMV,%,2026Q3,25,4,Management remarks; lower bound if marked > in report
+vip_ret,月度留存约数,Monthly retention approx,%,2026Q3,80,4,Management remarks; lower bound if marked > in report
+sg_self,新加坡自提订单占比下限,Singapore self-collection >,%,2026Q3,30,4,Management remarks; lower bound if marked > in report
+my_self,马来西亚自提订单占比下限,Malaysia self-collection >,%,2026Q3,15,4,Management remarks; lower bound if marked > in report
+id_econ,印尼经济配送订单占比下限,Indonesia economy shipping >,%,2026Q3,50,4,Management remarks; lower bound if marked > in report
+id_save,印尼经济配送成本相对均值降幅下限,Indonesia economy cost below local average >,%,2026Q3,20,4,Management remarks; lower bound if marked > in report
+ocf,经营现金流,Operating cash flow,US$ million,2025-9M,3548.113,1,Sea group consolidated cash flow statement
+icf,投资现金流,Investing cash flow,US$ million,2025-9M,-3255.062,1,Sea group consolidated cash flow statement
+fcf,融资现金流,Financing cash flow,US$ million,2025-9M,617.56,1,Sea group consolidated cash flow statement
+ocf,经营现金流,Operating cash flow,US$ million,2026-9M,4064.73,1,Sea group consolidated cash flow statement
+icf,投资现金流,Investing cash flow,US$ million,2026-9M,-5628.573,1,Sea group consolidated cash flow statement
+fcf,融资现金流,Financing cash flow,US$ million,2026-9M,482.812,1,Sea group consolidated cash flow statement
+loans,信贷应收增加,Credit receivable increase,US$ million,2026-9M,4446,1,Sea group cash flow commentary
+ppe,物业设备购置,Purchase of property and equipment,US$ million,2026-9M,1042,1,Sea group cash flow commentary
+baba_int,阿里国际电商收入,Alibaba international e-commerce revenue,RMB million,2025Q3,27879,5,"Alibaba International E-commerce, restated comparator"
+baba_int,阿里国际电商收入,Alibaba international e-commerce revenue,RMB million,2026Q3,25723,5,"Alibaba International E-commerce, restated comparator"

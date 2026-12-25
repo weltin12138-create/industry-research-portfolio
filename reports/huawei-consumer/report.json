@@ -1,0 +1,729 @@
+{
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "cover": "assets/cover-photo.jpg",
+  "sections": [
+    {
+      "heading_zh": "从手机出货到终端收入",
+      "heading_en": "What smartphone shipments tell us about the business",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025年，华为终端业务收入为3,444.73亿元，比上一年增加54.67亿元。到2026年第三季度，在中国大陆智能手机整体出货量同比下滑12%的情况下，华为出货量同比增长18%，位居第一。前者涵盖华为在全球销售的手机、电脑、平板和穿戴等终端；后者记录一个地区、一种品类、一个季度进入渠道的数量。两组数据分别回答了业务有多大，以及手机在当季竞争中站在什么位置。[1][2]",
+          "en": "Huawei’s consumer business generated RMB344.473 billion in 2025, up RMB5.467 billion. In the third quarter of 2026, Huawei ranked first in mainland Chinese smartphones: its shipments rose 18% year on year while the market contracted 12%. The first figure covers a worldwide portfolio of devices, including phones, PCs, tablets and wearables. The second counts phones shipped into one market over one quarter. One establishes the size of the business; the other shows where Huawei stood in a specific buying cycle. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "消费业务贡献了集团收入增量的约三成",
+          "title_en": "Consumer devices contributed about three tenths of group revenue growth",
+          "unit_zh": "人民币亿元；占比为%",
+          "unit_en": "RMB billion; shares in %",
+          "headers_zh": [
+            "项目",
+            "2024年",
+            "2025年",
+            "变化"
+          ],
+          "headers_en": [
+            "Measure",
+            "2024",
+            "2025",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "终端业务收入",
+              "3,390.06",
+              "3,444.73",
+              "+54.67"
+            ],
+            [
+              "集团收入",
+              "8,620.72",
+              "8,809.41",
+              "+188.69"
+            ],
+            [
+              "终端收入占比",
+              "39.32%",
+              "39.10%",
+              "−0.22个百分点"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Consumer revenue",
+              "339.006",
+              "344.473",
+              "+5.467"
+            ],
+            [
+              "Group revenue",
+              "862.072",
+              "880.941",
+              "+18.869"
+            ],
+            [
+              "Consumer share",
+              "39.32%",
+              "39.10%",
+              "−0.22 pp"
+            ]
+          ],
+          "source_zh": "华为年报[1]；按同一份年报的比较数计算。",
+          "source_en": "Huawei annual report [1]; calculations use comparatives from the same report."
+        },
+        {
+          "type": "p",
+          "zh": "终端收入增长约1.6%，但占集团收入的比重略有下降，因为集团整体增长更快。终端新增收入约占集团总增量的29.0%。要判断下一轮增长能否持续，还要看经销商能否把货卖给消费者、消费者能否顺利迁移常用应用，以及渠道为促成一笔保留订单付出了多少成本。",
+          "en": "Consumer revenue rose about 1.6%, yet its share of group revenue edged lower because the rest of the group grew faster. Consumer devices supplied about 29.0% of the group’s incremental revenue. To judge the next cycle, a retailer needs different evidence: how many shipments reach paying customers, how easily buyers can move their everyday apps, and how much it costs to win an order that survives the return window."
+        }
+      ]
+    },
+    {
+      "heading_zh": "中国市场的竞争位置",
+      "heading_en": "Competition in mainland China",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "据Omdia估计，2026年第三季度，中国大陆约有5,930万部智能手机进入渠道。其中，华为为1,240万部，苹果为1,160万部，相差约80万部。两家公司合计约占当季市场的四成。同期，vivo和OPPO分别约为900万部。供应商排位显示，华为在一个收缩的市场中扩大了出货份额，而与苹果之间的差距仍小于市场总量的两个百分点。[2]",
+          "en": "Omdia estimates that 59.3 million smartphones entered mainland channels in Q3 2026. Huawei shipped 12.4 million and Apple 11.6 million, a gap of about 800,000 units. The two accounted for roughly two fifths of shipments. Vivo and OPPO shipped approximately 9.0 million each. Huawei gained shipment share in a shrinking market, but its lead over Apple amounted to less than two percentage points of the market by volume. [2]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "中国大陆智能手机出货量，2026年第三季度",
+          "title_en": "Mainland China smartphone shipments, Q3 2026",
+          "unit_zh": "百万部",
+          "unit_en": "million units",
+          "labels_zh": [
+            "华为",
+            "苹果",
+            "vivo",
+            "OPPO及合并品牌"
+          ],
+          "labels_en": [
+            "Huawei",
+            "Apple",
+            "vivo",
+            "OPPO and included brands"
+          ],
+          "values": [
+            12.4,
+            11.6,
+            9,
+            9
+          ],
+          "source_zh": "Omdia[2]；OPPO含一加及realme。图选取前四家公司。",
+          "source_en": "Omdia [2]. OPPO includes OnePlus and realme. Chart covers the top four vendors."
+        },
+        {
+          "type": "p",
+          "zh": "经销商的进货节奏会受新品上市和渠道库存影响。若要决定是否增加备货，可以把首发铺货、补货和终端售出分开，逐周对照同价格带门店的售罄率、库存周数和成交后的退货。若初次铺货强劲、补货仍然缓慢，资金更适合留给销售较快的型号；若补货和售罄率同时提升，增加库存才有更扎实的依据。",
+          "en": "New launches and inventory decisions influence when retailers order stock. A buyer deciding whether to reorder should track launch allocations, replenishment and retail sell-through separately. Weekly sell-through, weeks of stock and subsequent returns are most useful when compared within the same price band. A large launch allocation followed by weak replenishment argues for keeping cash available for faster-moving models. Rising replenishment alongside stronger sell-through offers a better reason to add stock."
+        },
+        {
+          "type": "p",
+          "zh": "2026年第三季度，华为与苹果在中国大陆的合计出货份额约为41%，Omdia估计较上年同期增加约10个百分点。两者的出货量分别增长18%和15%，而同期市场下降12%。因此，华为增长不只是市场普遍回暖的结果；苹果也在相同的需求环境中取得增长，领先者之间的竞争仍然紧密。[2]",
+          "en": "Huawei and Apple had a combined 41% share of mainland Chinese shipments in Q3 2026, up roughly ten percentage points year on year according to Omdia. Their shipment volumes rose 18% and 15%, respectively, while the market fell 12%. Huawei’s growth was therefore not simply a market rebound; Apple also gained volume under the same demand conditions, keeping competition between the leaders close. [2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "中国大陆整体收缩，两家领先品牌逆势增长",
+          "title_en": "Both leaders gained volume as the mainland market shrank",
+          "unit_zh": "同比变化和季度份额，%",
+          "unit_en": "year-on-year shipment growth and quarterly unit share, %",
+          "headers_zh": [
+            "口径",
+            "出货量同比",
+            "当季出货份额"
+          ],
+          "headers_en": [
+            "Coverage",
+            "Shipment growth",
+            "Quarterly unit share"
+          ],
+          "rows_zh": [
+            [
+              "中国大陆市场",
+              "−12%",
+              "100%"
+            ],
+            [
+              "华为",
+              "+18%",
+              "21%"
+            ],
+            [
+              "苹果",
+              "+15%",
+              "20%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Mainland market",
+              "−12%",
+              "100%"
+            ],
+            [
+              "Huawei",
+              "+18%",
+              "21%"
+            ],
+            [
+              "Apple",
+              "+15%",
+              "20%"
+            ]
+          ],
+          "source_zh": "Omdia中国大陆手机出货跟踪[2]，均为四舍五入估计。",
+          "source_en": "Omdia mainland China shipment tracker [2]; figures are rounded estimates."
+        }
+      ]
+    },
+    {
+      "heading_zh": "鸿蒙生态的规模与使用",
+      "heading_en": "From ecosystem scale to daily use",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至2025年底，华为披露搭载鸿蒙5和6的设备超过3,600万台。到2026年12月2日，搭载鸿蒙5、6和7的设备超过1.03亿台，同时华为应用市场中的应用和元服务合计超过46万。对开发者而言，更大的终端基础意味着更多潜在使用场景；对换机者而言，真正决定能否切换的，可能只是能否找回聊天记录、能否使用常用银行服务，以及在新手机上能否顺利完成原来的工作。[1][3]",
+          "en": "Huawei reported more than 36 million devices running HarmonyOS 5 or 6 at the end of 2025. By 2 December 2026, over 103 million devices ran versions 5, 6 or 7, and the AppGallery catalogue exceeded 460,000 apps and smaller on-demand services combined. More devices broaden the potential audience for developers. For a buyer, however, the decision may turn on just a few practical tasks: recovering a chat history, banking or continuing a familiar workflow on the new phone. [1][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "同一份公告中的四项规模指标",
+          "title_en": "Four different measures in the same ecosystem announcement",
+          "unit_zh": "按指标列示，均为公司披露下限",
+          "unit_en": "as shown; company-reported lower bounds",
+          "headers_zh": [
+            "截至2026年12月2日",
+            "规模",
+            "可回答的问题"
+          ],
+          "headers_en": [
+            "As of 2 December 2026",
+            "Scale",
+            "What it measures"
+          ],
+          "rows_zh": [
+            [
+              "鸿蒙5/6/7终端",
+              "超1.03亿台",
+              "运行指定版本的设备基础"
+            ],
+            [
+              "生态物联网设备",
+              "超14.8亿台",
+              "更广泛的物联设备覆盖"
+            ],
+            [
+              "注册开发者",
+              "超1,200万",
+              "注册参与开发的人数"
+            ],
+            [
+              "应用及元服务",
+              "超46万项",
+              "可获取的应用和服务总数"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Devices on versions 5/6/7",
+              ">103m",
+              "Installed base on named versions"
+            ],
+            [
+              "Ecosystem IoT devices",
+              ">1.48bn",
+              "Wider connected-device footprint"
+            ],
+            [
+              "Registered developers",
+              ">12m",
+              "Developer registrations"
+            ],
+            [
+              "Apps and atomic services",
+              ">460,000",
+              "Combined catalogue of available offerings"
+            ]
+          ],
+          "source_zh": "华为鸿蒙公告[3]。",
+          "source_en": "Huawei HarmonyOS announcement [3]."
+        },
+        {
+          "type": "p",
+          "zh": "这些口径不适合相加：一位使用者可能拥有多台设备，一个元服务也不等于一个完整应用。门店若把测试范围缩小到目标顾客最常用的十项任务，记录成功、需要协助和无法完成三种结果，就能知道该优先弥补哪一项体验缺口。重复为同一问题提供的售后支持，往往比产品目录又增加了多少条目更能指导下一次改进。",
+          "en": "These counts cannot be added together: one person can own several devices and an atomic service is not a full app. A store can instead test the ten tasks that matter most to its customers, recording whether each task succeeds unaided, requires support or fails. Repeated requests for help with the same task offer a more useful development priority than another increase in the catalogue."
+        }
+      ]
+    },
+    {
+      "heading_zh": "中国大陆与新加坡的产品选择",
+      "heading_en": "Regional product decisions: mainland China and Singapore",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "相近产品名称并不代表相同的软件体验。华为中国大陆页面将Pura 90 Pro Max列为鸿蒙6.1；新加坡页面列出的Pura 90s Pro Max则运行EMUI 16.0。两个型号的名称和系统均有区别。因而，在中国大陆验证成功的应用迁移演示，应在新加坡在售的实际设备上另行复测，销售培训也应明确适用于哪个版本。[4][5]",
+          "en": "Similar product names do not guarantee the same software experience. Huawei’s mainland page lists HarmonyOS 6.1 for the Pura 90 Pro Max. The Singapore page lists EMUI 16.0 for the Pura 90s Pro Max, a distinct model with an ‘s’ in its name. An app migration demonstrated on a mainland unit should be repeated on the actual Singapore device. Retail training should identify the model and software version to which its guidance applies. [4][5]"
+        },
+        {
+          "type": "table",
+          "title_zh": "两地产品的采购与门店验证",
+          "title_en": "Two local products and the retail checks they require",
+          "unit_zh": "型号、操作系统及测试环节",
+          "unit_en": "model, operating system and checks",
+          "headers_zh": [
+            "市场",
+            "官网型号",
+            "系统",
+            "建议当地验证"
+          ],
+          "headers_en": [
+            "Market",
+            "Official model",
+            "System",
+            "Check locally"
+          ],
+          "rows_zh": [
+            [
+              "中国大陆",
+              "Pura 90 Pro Max",
+              "HarmonyOS 6.1",
+              "常用应用、旧机资料迁移"
+            ],
+            [
+              "新加坡",
+              "Pura 90s Pro Max",
+              "EMUI 16.0",
+              "本地银行服务、支付及配件"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Mainland China",
+              "Pura 90 Pro Max",
+              "HarmonyOS 6.1",
+              "Frequent apps and data transfer"
+            ],
+            [
+              "Singapore",
+              "Pura 90s Pro Max",
+              "EMUI 16.0",
+              "Local banking, payments and accessories"
+            ]
+          ],
+          "source_zh": "华为两地规格页[4][5]；测试项为本报告建议。",
+          "source_en": "Huawei regional specifications [4][5]; checks are proposed by the author."
+        },
+        {
+          "type": "p",
+          "zh": "本地测试不必先覆盖所有应用。可以从三类顾客开始：已经使用华为设备的家庭、从其他系统转来的换机者，以及需要跨境使用两地服务的人。优先保障每类顾客最离不开的一组任务；之后用同一批订单的退货原因和支持工时，检验现场演示是否真正降低了换机成本。",
+          "en": "A local test need not cover every app at the outset. Start with households already using Huawei devices, buyers moving from another operating system and people who use services on both sides of a border. Identify indispensable tasks for each group. Then compare return reasons and support hours for those same orders, to learn whether in-store help actually reduced switching costs."
+        }
+      ]
+    },
+    {
+      "heading_zh": "新加坡渠道的本地定价",
+      "heading_en": "Local pricing in Singapore",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新加坡零售商Challenger以新元标价销售石墨黑Pura 90s Pro Max（12GB+512GB）。截至取数日，该商品页挂牌价为1,298新元，并同时列出划线价1,498新元。两者相差200新元，相当于划线价的13.4%。这是同一零售商同一配置的网页价格对照，能够反映顾客在选购时看到的优惠幅度。[6]",
+          "en": "Singapore retailer Challenger lists the graphite-black Pura 90s Pro Max with 12 GB of memory and 512 GB of storage in Singapore dollars. At the research cutoff the product page displayed S$1,298 beside a struck-through S$1,498. The S$200 gap equals 13.4% of the reference price and describes the offer visible to shoppers for one configuration at one retailer. [6]"
+        },
+        {
+          "type": "table",
+          "title_zh": "同一新加坡零售商、同一配置的展示价差",
+          "title_en": "Price presentation for one configuration at one Singapore retailer",
+          "unit_zh": "新元／部，折扣比例为%",
+          "unit_en": "SGD per unit; discount in %",
+          "headers_zh": [
+            "零售商及型号",
+            "挂牌价",
+            "划线参考价",
+            "价差"
+          ],
+          "headers_en": [
+            "Retailer and model",
+            "Listed",
+            "Struck-through",
+            "Difference"
+          ],
+          "rows_zh": [
+            [
+              "Challenger，Pura 90s Pro Max",
+              "1,298",
+              "1,498",
+              "200（13.4%）"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Challenger, Pura 90s Pro Max",
+              "1,298",
+              "1,498",
+              "200 (13.4%)"
+            ]
+          ],
+          "source_zh": "Challenger新加坡商品页[6]；百分比为200 ÷ 1,498。",
+          "source_en": "Challenger’s Singapore listing [6]; percentage is 200 divided by 1,498."
+        },
+        {
+          "type": "p",
+          "zh": "若一家门店考虑跟价，它需要弄清楚这200新元由谁承担。可能的安排包括门店自行让利、品牌促销补贴，或两方共同分担。商品页面展示的是顾客支付前可见的标价，并未列出经销成本和补贴分配。因而，当地门店应从自己的采购发票、促销结算单与退货记录算出净贡献，再决定是降价、保留原价并增加服务，还是减少库存。这项判断和中国大陆的出货排名及人民币试点分开进行。",
+          "en": "A store deciding whether to match the price needs to know who funds that S$200. It might be a retailer discount, a manufacturer-funded promotion or a shared concession. The listing shows a consumer-facing price, not the wholesale cost or funding split. A local retailer should use its purchase invoices, promotional settlements and return records to compare a lower price with a service bundle or less inventory. That decision is separate from mainland shipment rankings and the mainland RMB pilot."
+        }
+      ]
+    },
+    {
+      "heading_zh": "门店与服务网络的不同作用",
+      "heading_en": "What stores and after-sales support each contribute",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为年报显示，截至2025年底，公司在全球设有16家旗舰店、480家大型智能生活馆；3,100多家授权服务中心覆盖70个国家和地区，全年与消费者互动超过1亿次。旗舰店适合展示多设备之间的连接方式，服务中心则可以处理迁移、维修和使用问题。到店展示和售后保障相互补充，但在预算中应分别核算。[1]",
+          "en": "At the end of 2025 Huawei reported 16 flagship stores and 480 large Smart Life Stores worldwide. More than 3,100 authorised service centres covered 70 countries and regions, and Huawei reported over 100 million consumer interactions during the year. Flagships can demonstrate how devices work together; service centres can support transfers, repairs and day-to-day use. Demonstration and after-sales coverage complement each other, but they draw on different budgets. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "渠道各环节的投入应与同一批订单对应",
+          "title_en": "Match channel costs to the same cohort of orders",
+          "unit_zh": "按订单、工时或网络节点列示",
+          "unit_en": "orders, hours or network locations, as applicable",
+          "headers_zh": [
+            "场景",
+            "优先记录",
+            "对应经营决策"
+          ],
+          "headers_en": [
+            "Stage",
+            "Record first",
+            "Decision informed"
+          ],
+          "rows_zh": [
+            [
+              "体验及演示",
+              "合格到访、演示完成、付费订单",
+              "选择展示型号和培训内容"
+            ],
+            [
+              "换机与激活",
+              "首次迁移成功率、协助工时",
+              "设置远程或到店支持"
+            ],
+            [
+              "退换与售后",
+              "30日保留订单、退换原因和成本",
+              "调整补贴或服务配置"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Discovery and demo",
+              "Qualified visits, completed demos, paid orders",
+              "Choose display models and training"
+            ],
+            [
+              "Set-up",
+              "First-pass transfer success and support time",
+              "Allocate remote or in-store help"
+            ],
+            [
+              "After-sales",
+              "Orders kept for 30 days and cost of returns",
+              "Adjust service mix or incentives"
+            ]
+          ],
+          "source_zh": "根据华为渠道披露[1]设计，所列观察项为本报告建议。",
+          "source_en": "Author’s measurement framework based on Huawei’s channel disclosures [1]."
+        },
+        {
+          "type": "p",
+          "zh": "服务互动次数可能来自同一位顾客多次咨询，不能直接替代独立客户数。更有用的比较是：对同一类换机问题，提供现场协助后，每保留一笔订单投入的工时是否下降。第一周的咨询可能增加，因为顾客更愿意寻求帮助；若30日后仍需反复处理，重点就应从促销转到产品说明、迁移工具或售后流程。",
+          "en": "Repeated requests from one customer can account for several service interactions. For a retailer, the more useful comparison is support hours per retained order for a given type of switching problem. First-week enquiries can increase because help is easier to obtain. If the same complaints persist at day 30, product guidance, transfer tools or repair processes deserve attention before adding another promotion."
+        }
+      ]
+    },
+    {
+      "heading_zh": "渠道协助的保本条件",
+      "heading_en": "When in-store switching support pays for itself",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以中国大陆门店为例，设一家渠道商在两次可比活动中各接待2,000名有明确购买意向的到访者。不提供额外协助时，假设成交率为10%，退货率为8%，每笔保留订单贡献400元，则这批顾客形成73,600元渠道贡献。试点活动增加1.8万元培训与驻店支持费，另为每一笔已成交订单支付10元协助费，包括之后退货的订单。",
+          "en": "For a mainland China retailer, consider two comparable retail campaigns, each with 2,000 qualified visitors. Without extra support, assume 10% buy, 8% of buyers return their device, and each retained order contributes RMB400. This produces RMB73,600 of channel contribution. The pilot adds RMB18,000 for training and on-site staffing plus RMB10 for each order placed, including orders later returned."
+        },
+        {
+          "type": "table",
+          "title_zh": "假设的渠道活动：成交改善与成本回收",
+          "title_en": "Illustrative retail campaign: conversion, returns and contribution",
+          "unit_zh": "人民币元；参与人数固定为2,000人",
+          "unit_en": "RMB; fixed cohort of 2,000 visitors",
+          "headers_zh": [
+            "情景",
+            "成交率",
+            "退货率",
+            "渠道贡献",
+            "较原方案"
+          ],
+          "headers_en": [
+            "Case",
+            "Purchase rate",
+            "Return rate",
+            "Contribution",
+            "vs. baseline"
+          ],
+          "rows_zh": [
+            [
+              "原方案",
+              "10%",
+              "8%",
+              "73,600",
+              "—"
+            ],
+            [
+              "试点偏弱",
+              "11%",
+              "12%",
+              "57,240",
+              "−16,360"
+            ],
+            [
+              "试点中性",
+              "12%",
+              "5%",
+              "70,800",
+              "−2,800"
+            ],
+            [
+              "试点偏强",
+              "14%",
+              "4%",
+              "86,720",
+              "+13,120"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Baseline",
+              "10%",
+              "8%",
+              "73,600",
+              "—"
+            ],
+            [
+              "Weak pilot",
+              "11%",
+              "12%",
+              "57,240",
+              "−16,360"
+            ],
+            [
+              "Central pilot",
+              "12%",
+              "5%",
+              "70,800",
+              "−2,800"
+            ],
+            [
+              "Strong pilot",
+              "14%",
+              "4%",
+              "86,720",
+              "+13,120"
+            ]
+          ],
+          "source_zh": "作者演算；输入均为示范假设，见工作簿Retail_Pilot。",
+          "source_en": "Author’s illustrative assumptions and calculations, Retail_Pilot worksheet."
+        },
+        {
+          "type": "p",
+          "zh": "当试点的退货率降至5%时，每一笔已成交订单的预期贡献为370元，即400元乘以95%后再减去10元。要覆盖原方案的73,600元贡献和新增的18,000元固定支出，需要至少248笔成交，对应2,000次合格到访中至少12.4%成交。中性情景只有240笔，虽然成交增加、退货减少，渠道仍少赚2,800元。若实际毛利、折扣或逆向物流费用与假设不同，应先更新每笔保留订单的净贡献，再重算门槛。",
+          "en": "At a 5% return rate, expected contribution per gross order is RMB370: RMB400 times 95% less the RMB10 service payment. Matching the RMB73,600 baseline and covering the extra RMB18,000 fixed outlay requires at least 248 orders, or 12.4% of qualified visitors. The central pilot closes 240 orders. Despite more purchases and fewer returns, it leaves the retailer RMB2,800 worse off. Actual margins, discounts and reverse-logistics costs should be incorporated into the retained-order contribution before using the threshold."
+        }
+      ]
+    },
+    {
+      "heading_zh": "产品组合与扩张顺序",
+      "heading_en": "Which parts of the portfolio to expand first",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为在手机之外还销售平板、电脑和穿戴设备，能够向同一顾客演示跨设备使用场景。[1] 对渠道商而言，套装的价值取决于新增贡献，而非多售出一件商品本身。例如，平板和键盘组合若以大幅补贴成交，配件账面收入增加，却可能挤压整笔订单的剩余收益。把促销折扣、配件成本、退货和新增服务工时归到同一订单后，才知道哪一类组合值得补货。",
+          "en": "Huawei also sells tablets, PCs and wearables, allowing a retailer to demonstrate interactions across devices. [1] A bundle creates value only through incremental contribution. For example, a heavily subsidised tablet-and-keyboard offer might increase accessory revenue while reducing the earnings left on the order. Charging discounts, accessory costs, returns and extra service time to the same order shows which combinations deserve replenishment."
+        },
+        {
+          "type": "table",
+          "title_zh": "将渠道试点分为三个可验证的决定",
+          "title_en": "Three decisions for a staged channel trial",
+          "unit_zh": "按评估阶段列示",
+          "unit_en": "measurement stages",
+          "headers_zh": [
+            "决定",
+            "比较方法",
+            "保留的证据"
+          ],
+          "headers_en": [
+            "Decision",
+            "Comparison",
+            "Evidence to keep"
+          ],
+          "rows_zh": [
+            [
+              "先在哪类门店试点",
+              "相近客流、价格带与促销日历",
+              "活动前基线及未改动对照门店"
+            ],
+            [
+              "是否继续投入",
+              "同一时间窗比较成交与退货",
+              "已过退货期订单和协助成本"
+            ],
+            [
+              "是否推广到新地区",
+              "在当地型号上重复测试",
+              "任务成功率及售后原因变化"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Where to test",
+              "Match traffic, price mix and promotional calendar",
+              "Pre-trial baseline and unchanged stores"
+            ],
+            [
+              "Whether to continue",
+              "Compare sales and returns over identical windows",
+              "Matured orders and support cost"
+            ],
+            [
+              "Whether to enter a new market",
+              "Repeat tasks on local devices",
+              "Task completion and service reasons"
+            ]
+          ],
+          "source_zh": "作者提出的渠道验证方案。",
+          "source_en": "Author’s proposed retail validation plan."
+        },
+        {
+          "type": "p",
+          "zh": "上一阶段的客群若主要是已有华为设备的用户，结果更适合先用于相似门店。面向从其他品牌转入的顾客时，支付和资料迁移可能需要更多协助，应另设一组对照。这样既能保留品牌原有客群的优势，也能直接看到拓展新客所需的额外成本。",
+          "en": "If most participants already own Huawei products, the first transfer of results should be to stores serving a similar customer base. Buyers switching from a different brand may need more assistance with payments or data migration and merit a separate comparison. That approach preserves the advantage of the installed base while making the cost of reaching genuinely new customers visible."
+        }
+      ]
+    },
+    {
+      "heading_zh": "结论与展望",
+      "heading_en": "Outlook: the evidence that would change the decision",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为终端同时具备可观的收入基础、在中国大陆竞争领先的手机业务，以及快速扩大的鸿蒙终端覆盖。三个信号指向的机会各不相同：收入基础让公司能够在多个品类之间配置渠道资源，出货份额体现厂商在渠道中的相对位置，生态规模则扩大了开发者可以服务的设备范围。它们最后是否转化为持续收益，要回到消费者是否愿意买、留下并在下一次换机时再选同一品牌。[1][2][3]",
+          "en": "Huawei combines a substantial consumer revenue base, a leading mainland smartphone position and a growing HarmonyOS device footprint. Each provides a different opportunity: revenue supports resource allocation across categories, shipment share establishes a relative position within distribution, and the ecosystem gives developers a wider addressable installed base. The common commercial test is whether people buy, keep and eventually replace devices with another product from the same brand. [1][2][3]"
+        },
+        {
+          "type": "p",
+          "zh": "未来几个销售周期，最值得跟踪的是三组同口径数据：新品首发后补货与实际售出的节奏，系统迁移后顾客完成高频任务的比例，以及扣除协助和退货后每批订单留下的贡献。若三者同时改善，可以扩大备货和服务覆盖；若出货领先但渠道贡献仍停在保本线下，应优先解决退换货和应用使用中的具体障碍。对新加坡等海外市场，先验证当地在售型号，再决定哪些经验适合从中国大陆复制。",
+          "en": "Over the next product cycles, track three comparable measures: replenishment against actual sales after launch; completion of frequent tasks following migration; and cohort contribution after support and returns. If all three improve, broader stocking and support coverage become easier to justify. If shipments lead but channel contribution stays below break-even, fix the specific sources of returns or app friction first. In overseas markets such as Singapore, validate the local model before importing assumptions from mainland China."
+        }
+      ]
+    }
+  ],
+  "cover_credit_zh": "封面：Huawei store in Qibao Shanghai May 2026.jpg，4300streetcar，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；https://commons.wikimedia.org/wiki/File:Huawei_store_in_Qibao_Shanghai_May_2026.jpg。等比裁剪及缩放。上海七宝七莘路华为门店，2026年5月。",
+  "cover_credit_en": "Cover: Huawei store in Qibao Shanghai May 2026.jpg; 4300streetcar; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); https://commons.wikimedia.org/wiki/File:Huawei_store_in_Qibao_Shanghai_May_2026.jpg. Aspect-ratio crop and resizing. Huawei store on Qixin Road, Qibao, Shanghai, May 2026.",
+  "slug": "huawei-consumer",
+  "title_zh": "华为终端：中国大陆手机竞争与新加坡零售渠道",
+  "title_en": "Huawei Consumer: Mainland Smartphone Competition and Singapore Retail",
+  "industry_zh": "消费科技",
+  "industry_en": "Consumer Technology",
+  "keywords_zh": [
+    "华为终端",
+    "智能手机",
+    "鸿蒙生态",
+    "消费电子",
+    "换机需求",
+    "零售渠道"
+  ],
+  "keywords_en": [
+    "Huawei Consumer",
+    "Smartphones",
+    "HarmonyOS",
+    "Consumer electronics",
+    "Replacement demand",
+    "Retail channels"
+  ],
+  "color": "#9C3939",
+  "pale": "#F5E7E4",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Huawei Investment & Holding Co., Ltd.",
+      "title": "2025 Annual Report",
+      "published_date": "2026-03-31",
+      "url": "https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf",
+      "page_or_section": "Printed pp. 6, 21, 119, 134 (PDF pp. 8, 23, 121, 136): operating highlights; segment revenue; notes 7, 8 and 26",
+      "notes": "Audited FY2025 financial statements; FY2024 comparative as presented in the same report. Operational highlights are management disclosures.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Omdia",
+      "title": "Mainland China smartphone shipments drop to lowest Q3 level since 2013",
+      "published_date": "2026-10-14",
+      "url": "https://omdia.tech.informa.com/pr/2026/oct/mainland-china-smartphone-shipments-drop-to-lowest-q3-level-since-2013",
+      "page_or_section": "3Q 2026 Mainland China smartphone shipments",
+      "notes": "Original market tracker. Rounded sell-in estimates, not retail sales.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "华为 / Huawei",
+      "title": "鸿蒙终端设备数跨越1亿规模临界点",
+      "published_date": "2026-12-02",
+      "url": "https://www.huawei.com/cn/news/2026/12/harmonyos-collective-achievement-award",
+      "page_or_section": "Key facts; HarmonyOS ecosystem",
+      "notes": "Cumulative devices, ecosystem IoT devices, registrations and combined app/service catalogue count.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "华为消费者业务 / Huawei Consumer",
+      "title": "HUAWEI Pura 90 Pro Max 规格参数",
+      "published_date": "未标日期 / undated",
+      "url": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+      "page_or_section": "操作系统 / Operating system; 存储 / Memory",
+      "notes": "Mainland China product specification; live page checked at cutoff.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "organization": "Huawei Consumer Singapore",
+      "title": "HUAWEI Pura 90s Pro Max Specifications",
+      "published_date": "未标日期 / undated",
+      "url": "https://consumer.huawei.com/sg/phones/pura90s-pro-max/specs/",
+      "page_or_section": "Operating system; Memory",
+      "notes": "Singapore model includes an s in its name. Live product specification checked at cutoff.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 6,
+      "organization": "Challenger Singapore",
+      "title": "Huawei Pura 90s Pro Max Graphite Black 12+512GB 5G",
+      "published_date": "未标日期 / undated",
+      "url": "https://online.challenger.sg/products/huawei-pura-90s-pro-max-graphite-black-12-512gb-5g",
+      "page_or_section": "SGD listed and struck-through prices; graphite-black configuration",
+      "notes": "First-party retailer listing viewed 2026-12-25. A web price, not a realised transaction, margin or launch list price.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "scope_zh": "本报告根据华为财报、产品资料及Omdia原始出货统计撰写。门店模型仅演示渠道决策，参数可在配套工作簿替换。 集团终端收入不按地区拆分；中国大陆门店模型以人民币计，新加坡零售观察以新元计。",
+  "scope_en": "This report uses Huawei disclosures and product specifications alongside Omdia’s original shipment estimates. The retail model is illustrative; its assumptions are editable in the accompanying workbook. Global consumer revenue is not allocated to individual markets. The mainland pilot uses RMB, and Singapore retail observations use SGD.",
+  "cover_title_lines_zh": [
+    "华为终端：中国大陆手机竞争",
+    "与新加坡零售渠道"
+  ],
+  "keep_trailing_sources_en": 3
+}

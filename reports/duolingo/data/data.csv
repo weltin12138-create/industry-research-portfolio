@@ -1,0 +1,141 @@
+﻿sheet,data_row,row_label,metric,value,formula,source_or_basis
+Actuals,2,日活 / Daily active users,Q3 2025,50.5,,[1][2]
+Actuals,2,日活 / Daily active users,Q3 2026,64.9,,[1][2]
+Actuals,3,月活 / Monthly active users,Q3 2025,135.3,,[1][2]
+Actuals,3,月活 / Monthly active users,Q3 2026,153.1,,[1][2]
+Actuals,4,期末付费订阅 / Paid at quarter end,Q3 2025,11.5,,[1][2]
+Actuals,4,期末付费订阅 / Paid at quarter end,Q3 2026,13.1,,[1][2]
+Actuals,5,订阅收入 / Subscription revenue,Q3 2025,229.491,,[1] Note 5
+Actuals,5,订阅收入 / Subscription revenue,Q3 2026,269.985,,[1] Note 5
+Actuals,6,广告 / Advertising,Q3 2025,21.019,,[1] Note 5
+Actuals,6,广告 / Advertising,Q3 2026,20.82,,[1] Note 5
+Actuals,7,考试 / English Test,Q3 2025,9.649,,[1] Note 5
+Actuals,7,考试 / English Test,Q3 2026,9.854,,[1] Note 5
+Actuals,8,应用内购 / IAP,Q3 2025,11.096,,[1] Note 5
+Actuals,8,应用内购 / IAP,Q3 2026,6.88,,[1] Note 5
+Actuals,9,其他收入 / Other,Q3 2025,0.458,,[1] Note 5
+Actuals,9,其他收入 / Other,Q3 2026,1.468,,[1] Note 5
+Actuals,10,收入 / Total revenue,Q3 2025,271.713,,[1] Note 5
+Actuals,10,收入 / Total revenue,Q3 2026,309.007,,[1] Note 5
+Actuals,11,订阅订单额 / Subscription bookings,Q3 2025,240.27,,[1] p.29
+Actuals,11,订阅订单额 / Subscription bookings,Q3 2026,278.368,,[1] p.29
+Actuals,12,总订单额 / Total bookings,Q3 2025,281.919,,[1] p.29
+Actuals,12,总订单额 / Total bookings,Q3 2026,316.108,,[1] p.29
+Actuals,13,毛利 / Gross profit,Q3 2025,196.911,,[1] p.7
+Actuals,13,毛利 / Gross profit,Q3 2026,225.132,,[1] p.7
+Actuals,14,经营费用 / Operating expenses,Q3 2025,161.752,,[1] p.7
+Actuals,14,经营费用 / Operating expenses,Q3 2026,200.936,,[1] p.7
+Actuals,15,研发 / R&D,Q3 2025,82.707,,[1] p.7
+Actuals,15,研发 / R&D,Q3 2026,107.748,,[1] p.7
+Actuals,16,经营利润 / Operating income,Q3 2025,35.159,,[1] p.7
+Actuals,16,经营利润 / Operating income,Q3 2026,24.196,,[1] p.7
+Actuals,17,净利润 / Net income,Q3 2025,292.195,,[1] p.7
+Actuals,17,净利润 / Net income,Q3 2026,27.165,,[1] p.7
+Actuals,18,经营现金流 / Cash from operations,Q3 2025,84.239,,"[2] p.22, free cash flow reconciliation"
+Actuals,18,经营现金流 / Cash from operations,Q3 2026,89.444,,"[2] p.22, free cash flow reconciliation"
+Actuals,19,自由现金流 / FCF,Q3 2025,77.356,,"[2] p.22, free cash flow reconciliation"
+Actuals,19,自由现金流 / FCF,Q3 2026,75.34,,"[2] p.22, free cash flow reconciliation"
+Actuals,20,苹果支付处理占比 / Apple-processed,Q3 2025,62.2,,[1] Note 5
+Actuals,20,苹果支付处理占比 / Apple-processed,Q3 2026,59.6,,[1] Note 5
+Actuals,21,谷歌支付处理占比 / Google-processed,Q3 2025,23.3,,[1] Note 5
+Actuals,21,谷歌支付处理占比 / Google-processed,Q3 2026,23.3,,[1] Note 5
+Ratios,2,使用频率 / DAU/MAU,Q3 2025,37.32446415373244,=Actuals!C2/Actuals!C3*100,Calculated / 作者计算
+Ratios,2,使用频率 / DAU/MAU,Q3 2026,42.390594382756376,=Actuals!D2/Actuals!D3*100,Calculated / 作者计算
+Ratios,3,订阅收入占比 / Subscription mix,Q3 2025,84.4608097514657,=Actuals!C5/Actuals!C10*100,Calculated / 作者计算
+Ratios,3,订阅收入占比 / Subscription mix,Q3 2026,87.37180711116577,=Actuals!D5/Actuals!D10*100,Calculated / 作者计算
+Ratios,4,经营利润率 / Operating margin,Q3 2025,12.939756286964554,=Actuals!C16/Actuals!C10*100,Calculated / 作者计算
+Ratios,4,经营利润率 / Operating margin,Q3 2026,7.830243327821053,=Actuals!D16/Actuals!D10*100,Calculated / 作者计算
+Ratios,5,经营利润重建 / Gross profit less opex,Q3 2025,35.15899999999999,=Actuals!C13-Actuals!C14,Calculated / 作者计算
+Ratios,5,经营利润重建 / Gross profit less opex,Q3 2026,24.195999999999998,=Actuals!D13-Actuals!D14,Calculated / 作者计算
+Ratios,6,现金资本投入 / OCF less FCF,Q3 2025,6.883,=Actuals!C18-Actuals!C19,Calculated / 作者计算
+Ratios,6,现金资本投入 / OCF less FCF,Q3 2026,14.104,=Actuals!D18-Actuals!D19,Calculated / 作者计算
+Ratios,7,支付渠道合计 / Apple plus Google,Q3 2025,85.5,=Actuals!C20+Actuals!C21,Calculated / 作者计算
+Ratios,7,支付渠道合计 / Apple plus Google,Q3 2026,82.9,=Actuals!D20+Actuals!D21,Calculated / 作者计算
+Ratios,8,收入分类合计 / Revenue reconciliation,Q3 2025,0,=SUM(Actuals!C5:C9)-Actuals!C10,Calculated / 作者计算
+Ratios,8,收入分类合计 / Revenue reconciliation,Q3 2026,0,=SUM(Actuals!D5:D9)-Actuals!D10,Calculated / 作者计算
+Frequency,2,Q3 2025,DAU (m),50.5,,[1][2]
+Frequency,2,Q3 2025,MAU (m),135.3,,[1][2]
+Frequency,2,Q3 2025,Paid EOP (m),11.5,,[1][2]
+Frequency,2,Q3 2025,DAU/MAU (%),37.32446415373244,=B2/C2*100,[1][2]
+Frequency,3,Q1 2026,DAU (m),56.5,,[3]
+Frequency,3,Q1 2026,MAU (m),137.8,,[3]
+Frequency,3,Q1 2026,Paid EOP (m),12.5,,[3]
+Frequency,3,Q1 2026,DAU/MAU (%),41.00145137880987,=B3/C3*100,[3]
+Frequency,4,Q2 2026,DAU (m),58.7,,[4]
+Frequency,4,Q2 2026,MAU (m),140.6,,[4]
+Frequency,4,Q2 2026,Paid EOP (m),12.7,,[4]
+Frequency,4,Q2 2026,DAU/MAU (%),41.749644381223334,=B4/C4*100,[4]
+Frequency,5,Q3 2026,DAU (m),64.9,,[1][2]
+Frequency,5,Q3 2026,MAU (m),153.1,,[1][2]
+Frequency,5,Q3 2026,Paid EOP (m),13.1,,[1][2]
+Frequency,5,Q3 2026,DAU/MAU (%),42.390594382756376,=B5/C5*100,[1][2]
+GrowthBridge,2,订阅收入 / Subscription revenue,YoY change,40.494,=Actuals!D5-Actuals!C5,[1] Note 5
+GrowthBridge,3,广告 / Advertising,YoY change,-0.19899999999999807,=Actuals!D6-Actuals!C6,[1] Note 5
+GrowthBridge,4,考试 / English Test,YoY change,0.20500000000000007,=Actuals!D7-Actuals!C7,[1] Note 5
+GrowthBridge,5,应用内购 / IAP,YoY change,-4.216,=Actuals!D8-Actuals!C8,[1] Note 5
+GrowthBridge,6,其他收入 / Other,YoY change,1.01,=Actuals!D9-Actuals!C9,[1] Note 5
+GrowthBridge,7,收入 / Total revenue,YoY change,37.29399999999998,=Actuals!D10-Actuals!C10,[1] Note 5
+GrowthBridge,8,新增研发占费用增量 / Incremental R&D share,YoY change,63.90618619844838,=(Actuals!D15-Actuals!C15)/(Actuals!D14-Actuals!C14)*100,[1] p.7
+TrialInputs,2,符合条件 / Eligible users,值 / Value,100000,,Assumption
+TrialInputs,3,每月口语用户 / Monthly users of feature,值 / Value,6000,,Assumption
+TrialInputs,4,每月每人对话 / Calls per user per month,值 / Value,8,,Assumption
+TrialInputs,5,基础成本 / Cost per call,值 / Value,0.04,,Assumption
+TrialInputs,6,观察期 / Observation horizon,值 / Value,12,,Assumption
+TrialInputs,7,测试固定支出 / Fixed test cost,值 / Value,4800,,Assumption
+TrialInputs,8,新增合同净收款 / Net receipts per contract,值 / Value,60,,Assumption; after refunds & channel
+TrialInputs,9,其他服务成本 / Other cost per contract,值 / Value,12,,Assumption; excludes calls
+TrialInputs,10,年度口语成本 / Annual call costs,值 / Value,23040,=C3*C4*C5*C6,Calculation
+TrialInputs,11,总支出 / Total trial outlay,值 / Value,27840,=C10+C7,Calculation
+TrialInputs,12,每份年约贡献 / Net per additional contract,值 / Value,48,=C8-C9,Calculation
+TrialInputs,13,盈亏平衡 / Contracts to break even,值 / Value,580,"=ROUNDUP(C11/C12,0)",Calculation
+TrialInputs,14,占全部合格用户 / Incremental share required,值 / Value,0.58,=C13/C2*100,Calculation
+TrialInputs,15,双倍调用成本所需合同 / Contracts at double cost,值 / Value,1060,"=ROUNDUP((2*C10+C7)/C12,0)",Calculation
+TrialResults,2,低 / Low,净增合同 / Additional contracts,300,,TrialResults
+TrialResults,2,低 / Low,合同贡献 / USD,14400,=B2*TrialInputs!C12,TrialResults
+TrialResults,2,低 / Low,净贡献 / USD,-13440,=C2-TrialInputs!C11,TrialResults
+TrialResults,3,中 / Middle,净增合同 / Additional contracts,600,,TrialResults
+TrialResults,3,中 / Middle,合同贡献 / USD,28800,=B3*TrialInputs!C12,TrialResults
+TrialResults,3,中 / Middle,净贡献 / USD,960,=C3-TrialInputs!C11,TrialResults
+TrialResults,4,高 / High,净增合同 / Additional contracts,900,,TrialResults
+TrialResults,4,高 / High,合同贡献 / USD,43200,=B4*TrialInputs!C12,TrialResults
+TrialResults,4,高 / High,净贡献 / USD,15360,=C4-TrialInputs!C11,TrialResults
+QuarterSequence,2,2026Q1,Sub. bookings $m,268.065,,[7]
+QuarterSequence,2,2026Q1,Sub. revenue $m,250.908,,[7]
+QuarterSequence,2,2026Q1,Bookings less sales $m,17.15700000000001,=B2-C2,[7]
+QuarterSequence,2,2026Q1,Group revenue $m,291.967,,[7]
+QuarterSequence,2,2026Q1,Operating income $m,44.527,,[7]
+QuarterSequence,2,2026Q1,Operating margin %,15.250696140317228,=F2/E2*100,[7]
+QuarterSequence,3,2026Q2,Sub. bookings $m,250.316,,[8]
+QuarterSequence,3,2026Q2,Sub. revenue $m,258.035,,[8]
+QuarterSequence,3,2026Q2,Bookings less sales $m,-7.7190000000000225,=B3-C3,[8]
+QuarterSequence,3,2026Q2,Group revenue $m,298.454,,[8]
+QuarterSequence,3,2026Q2,Operating income $m,33.945,,[8]
+QuarterSequence,3,2026Q2,Operating margin %,11.373612013911691,=F3/E3*100,[8]
+QuarterSequence,4,2026Q3,Sub. bookings $m,278.368,,[1]
+QuarterSequence,4,2026Q3,Sub. revenue $m,269.985,,[1]
+QuarterSequence,4,2026Q3,Bookings less sales $m,8.382999999999981,=B4-C4,[1]
+QuarterSequence,4,2026Q3,Group revenue $m,309.007,,[1]
+QuarterSequence,4,2026Q3,Operating income $m,24.196,,[1]
+QuarterSequence,4,2026Q3,Operating margin %,7.830243327821053,=F4/E4*100,[1]
+Markets,2,US,FY2023,238.759,,Markets
+Markets,2,US,FY2024,311.539,,Markets
+Markets,2,US,FY2025,392.214,,Markets
+Markets,2,US,FY25 less FY24 $m,80.675,=D2-C2,Markets
+Markets,3,Rest of world,FY2023,292.35,,Markets
+Markets,3,Rest of world,FY2024,436.485,,Markets
+Markets,3,Rest of world,FY2025,645.375,,Markets
+Markets,3,Rest of world,FY25 less FY24 $m,208.89,=D3-C3,Markets
+Markets,4,Total,FY2023,531.109,,Markets
+Markets,4,Total,FY2024,748.024,,Markets
+Markets,4,Total,FY2025,1037.589,,Markets
+Markets,4,Total,FY25 less FY24 $m,289.565,=D4-C4,Markets
+Markets,5,US mix (%),FY2023,44.954802121598384,=B2/B4*100,
+Markets,5,US mix (%),FY2024,41.64826262258965,=C2/C4*100,
+Markets,5,US mix (%),FY2025,37.80051638943744,=D2/D4*100,
+Markets,6,Non-US share of growth (%),FY25 less FY24 $m,72.1392433477803,=E3/E4*100,Markets
+CourseDemand,2,US-based yearly English learners,2025,15.29,,millions; not MAU or paid subscribers
+CourseDemand,2,US-based yearly English learners,2026,16.77,,millions; not MAU or paid subscribers
+CourseDemand,2,US-based yearly English learners,Change %,9.679529103989548,=(C2/B2-1)*100,millions; not MAU or paid subscribers
+CourseDemand,3,Countries where English is top course,2025,154,,countries; not revenue weights
+CourseDemand,3,Countries where English is top course,2026,154,,countries; not revenue weights
+CourseDemand,3,Countries where English is top course,Change %,0,=(C3/B3-1)*100,countries; not revenue weights

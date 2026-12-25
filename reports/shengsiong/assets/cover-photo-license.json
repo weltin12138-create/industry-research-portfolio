@@ -1,0 +1,23 @@
+{
+  "title": "Fruits at a supermarket.jpg",
+  "creator": "ProjectManhattan",
+  "rights_holder": "ProjectManhattan",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fruits_at_a_supermarket.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Fruits_at_a_supermarket.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_conditions": "Public-domain dedication; attribution retained voluntarily; no endorsement.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2013年新加坡超市的生鲜货架，场景示意，非昇菘门店。",
+  "context_en": "Fresh produce at a supermarket in Singapore, 2013; illustrative, not a Sheng Siong store.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "2de315cde7c324bd83b894ebccdaa67451e06415ed8c1edfdad314e99168693f",
+  "original_sha256": "ee55d98d21b785ca60990065b7ee4abcfaf567546a3b02730826a60e83d156d1",
+  "changes": "Aspect-ratio crop (326, 0, 3594, 2204) from 3920x2204; scaled to (3200, 2158); no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

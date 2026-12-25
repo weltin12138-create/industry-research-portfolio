@@ -1,0 +1,23 @@
+{
+  "title": "Modern double bed in a decorated hotel room.jpg",
+  "creator": "Shixart1985",
+  "rights_holder": "Shixart1985",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Modern_double_bed_in_a_decorated_hotel_room.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Modern_double_bed_in_a_decorated_hotel_room.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "license_conditions": "Attribution, source/license link, edits; no endorsement. Photograph separate from text.",
+  "verified_date": "2026-12-25",
+  "context_zh": "酒店客房行业示意，非华住案例门店。",
+  "context_en": "Guest-room scene for industry illustration; not an H World property.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "c9e266bc99de2d6fc5d56b9bb62d5a9fed0dfc5cb3795268d75f574ae60dc89b",
+  "original_sha256": "796b4c6f3462bc35555832ae0784b78d879d43999e753170fff449df34f4c641",
+  "changes": "Aspect crop (38, 0, 7321, 4912) from 7360x4912, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

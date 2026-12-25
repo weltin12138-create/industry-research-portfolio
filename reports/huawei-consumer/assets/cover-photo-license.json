@@ -1,0 +1,23 @@
+{
+  "title": "Huawei store in Qibao Shanghai May 2026.jpg",
+  "creator": "4300streetcar",
+  "rights_holder": "4300streetcar",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Huawei_store_in_Qibao_Shanghai_May_2026.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Huawei_store_in_Qibao_Shanghai_May_2026.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_conditions": "Retain credit, license link and indication of changes; no endorsement. Separate photograph license.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2026年5月上海七宝七莘路华为门店。",
+  "context_en": "Huawei store on Qixin Road, Qibao, Shanghai, May 2026.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "7bf7bbd67233f7a81c5ea2b7126a1fb22b0ad1acca0142b714c1f30b63a34ea9",
+  "original_sha256": "34ceaa3e8fa98eeaa2c8e9b4395d9e4c5d02ecc92bb091fceab2750e16c3d424",
+  "changes": "Aspect-ratio crop (0, 152, 4032, 2871) from 4032x3024; scaled to (3200, 2158); no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

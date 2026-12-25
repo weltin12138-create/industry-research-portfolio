@@ -1,0 +1,23 @@
+{
+  "title": "Pop Mart store in San Francisco 202509.jpg",
+  "creator": "Evan0512",
+  "rights_holder": "Evan0512",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pop_Mart_store_in_San_Francisco_202509.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pop_Mart_store_in_San_Francisco_202509.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_conditions": "Attribution, source/license link, edits; no endorsement. Photograph separate from text.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2025年9月旧金山泡泡玛特门店实拍。",
+  "context_en": "Pop Mart storefront, San Francisco, September 2025.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "dd15671710ecb53ae95faa2196e428165c49bbd4e038095dc41f2ce0fedab883",
+  "original_sha256": "b373b19fd7d4cdc14c98cef7ced2af56b995f2223bdf809681dd9afb1c1df254",
+  "changes": "Aspect crop (0, 216, 5712, 4068) from 5712x4284, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

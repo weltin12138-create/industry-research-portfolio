@@ -1,0 +1,23 @@
+{
+  "title": "DFC 2514 – GrabFood rider waiting at a Thai street-food stall",
+  "creator": "PattayaPatrol",
+  "rights_holder": "PattayaPatrol",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DFC_2514_A_brightly_painted_street_food_stall_selling_crispy_fried_chicken_draws_a_GrabFood_rider_waiting_on_his_motorbike_for_his_order.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/DFC_2514_A_brightly_painted_street_food_stall_selling_crispy_fried_chicken_draws_a_GrabFood_rider_waiting_on_his_motorbike_for_his_order.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_conditions": "Attribution, license link, changes and share-alike for derivative photo; not report text. Flickr verified 2026-04-18. No endorsement.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2025年泰国街边餐饮配送场景。照片及其派生版本单独沿用CC BY-SA 4.0许可，与研究文本分开。",
+  "context_en": "Thai street-food delivery scene, 2025. The photograph and its derivative are separately licensed under CC BY-SA 4.0.",
+  "cropped_dimensions": [
+    3000,
+    2022
+  ],
+  "cropped_sha256": "d43da1ae2eda191a2ff6b5d979f1fbbfc1540de0a5bbebcefcdb077a40982353",
+  "original_sha256": "da77720fac8926b85956bb879446472dce8f33cb72a143002b64f80a8b8e8dbc",
+  "changes": "Minor horizontal crop (30,0,5538,3712); downscaled to fit width; photo retains CC BY-SA 4.0",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

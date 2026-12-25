@@ -81,6 +81,13 @@
       },700);}
     });
     let explicitOpen=false;
+    // Paging/search/filter removal is not a deliberate interaction with a summary.
+    card.addEventListener('weltin:card-hidden',()=>{
+      clearTimeout(hoverTimer);clearTimeout(briefTimer);clearTimeout(flipTimer);
+      hoverActive=focusActive=flipOpen=explicitOpen=false;
+      peekEpisode=briefEpisode=null;
+      if(details?.open)details.open=false;
+    });
     details?.querySelector('summary')?.addEventListener('click',e=>{if(e.isTrusted)explicitOpen=!details.open;});
     details?.addEventListener('toggle',()=>{clearTimeout(briefTimer);briefEpisode=null;
       if(details.open&&explicitOpen){briefEpisode=episode();const ev=briefEpisode;briefTimer=setTimeout(()=>{

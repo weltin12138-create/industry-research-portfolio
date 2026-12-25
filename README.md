@@ -6,13 +6,13 @@
 
 Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
-持续发布中英文行业研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
+持续发布中英文行业及公司研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
-**行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md)
+**研究分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md) · [公司研究](industries/company-research/README.md)
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[下载当前月度版 / Current monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/latest) · [SHA-256](output/SHA256SUMS.txt)
+[行业研究月度版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [公司研究专题版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [全部下载文件 SHA-256](output/SHA256SUMS.txt)
 
 ## 精选研究
 
@@ -220,6 +220,26 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
+## 公司研究
+
+区分中国大陆、新加坡及跨市场业务，保留各公司公开披露的地域、币种和期间口径。
+
+| 研究主题 | 在线阅读 | 免费下载 |
+|---|---|---|
+| [字节跳动B端：企业软件、模型与广告](reports/bytedance-enterprise/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
+| [字节跳动C端：内容消费与交易](reports/bytedance-consumer/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/bytedance-consumer/) | [PDF 中文](output/bytedance-consumer-report-zh.pdf) · [PDF English](output/bytedance-consumer-report-en.pdf) · [Excel](output/bytedance-consumer-model.xlsx) |
+| [华为企业市场：网络、云与迁移](reports/huawei-enterprise/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/huawei-enterprise/) | [PDF 中文](output/huawei-enterprise-report-zh.pdf) · [PDF English](output/huawei-enterprise-report-en.pdf) · [Excel](output/huawei-enterprise-model.xlsx) |
+| [华为终端：国内竞争与新加坡零售](reports/huawei-consumer/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/huawei-consumer/) | [PDF 中文](output/huawei-consumer-report-zh.pdf) · [PDF English](output/huawei-consumer-report-en.pdf) · [Excel](output/huawei-consumer-model.xlsx) |
+| [新加坡航空：双品牌客运](reports/sia/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/sia/) | [PDF 中文](output/sia-report-zh.pdf) · [PDF English](output/sia-report-en.pdf) · [Excel](output/sia-model.xlsx) |
+| [昇菘：社区超市覆盖与回收](reports/shengsiong/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/shengsiong/) | [PDF 中文](output/shengsiong-report-zh.pdf) · [PDF English](output/shengsiong-report-en.pdf) · [Excel](output/shengsiong-model.xlsx) |
+| [Shopee：平台收入与履约经济性](reports/shopee/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/shopee/) | [PDF 中文](output/shopee-report-zh.pdf) · [PDF English](output/shopee-report-en.pdf) · [Excel](output/shopee-model.xlsx) |
+| [华住中国：酒店网络与单房收益](reports/hworld/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/hworld/) | [PDF 中文](output/hworld-report-zh.pdf) · [PDF English](output/hworld-report-en.pdf) · [Excel](output/hworld-model.xlsx) |
+| [泡泡玛特：角色组合与库存回收](reports/popmart/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/popmart/) | [PDF 中文](output/popmart-report-zh.pdf) · [PDF English](output/popmart-report-en.pdf) · [Excel](output/popmart-model.xlsx) |
+| [多邻国：学习习惯与订阅价值](reports/duolingo/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/duolingo/) | [PDF 中文](output/duolingo-report-zh.pdf) · [PDF English](output/duolingo-report-en.pdf) · [Excel](output/duolingo-model.xlsx) |
+| [Grab东南亚配送与出行](reports/grab/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/grab/) | [PDF 中文](output/grab-report-zh.pdf) · [PDF English](output/grab-report-en.pdf) · [Excel](output/grab-model.xlsx) |
+| [瑞幸咖啡：新加坡本地经营](reports/luckin-singapore/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/luckin-singapore/) | [PDF 中文](output/luckin-singapore-report-zh.pdf) · [PDF English](output/luckin-singapore-report-en.pdf) · [Excel](output/luckin-singapore-model.xlsx) |
+| [瑞幸咖啡：大陆市场扩店与盈利](reports/luckin-mainland/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/luckin-mainland/) | [PDF 中文](output/luckin-mainland-report-zh.pdf) · [PDF English](output/luckin-mainland-report-en.pdf) · [Excel](output/luckin-mainland-model.xlsx) |
+
 ## 封面照片及授权
 
 报告均使用有来源及授权依据的实拍照片；照片仅用于行业场景展示，不代表报告所涉企业的实际设备或部署。各报告独立的图片来源说明包含原作者、作品、许可或公共信息使用政策及裁剪记录，不改变仓库其他材料的权利归属。
@@ -248,3 +268,19 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 - [warehouse-mobile-robots · 图片来源](reports/warehouse-mobile-robots/PHOTO-CREDIT.md)：Geni；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 - [flexible-industrial-picking · 图片来源](reports/flexible-industrial-picking/PHOTO-CREDIT.md)：Nenad Stojković (Shixart1985)；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+公司研究封面授权记录（图片许可独立于报告正文）：
+
+- [字节跳动B端：企业软件、模型与广告](reports/bytedance-enterprise/PHOTO-CREDIT.md)
+- [字节跳动C端：内容消费与交易](reports/bytedance-consumer/PHOTO-CREDIT.md)
+- [华为企业市场：网络、云与迁移](reports/huawei-enterprise/PHOTO-CREDIT.md)
+- [华为终端：国内竞争与新加坡零售](reports/huawei-consumer/PHOTO-CREDIT.md)
+- [新加坡航空：双品牌客运](reports/sia/PHOTO-CREDIT.md)
+- [昇菘：社区超市覆盖与回收](reports/shengsiong/PHOTO-CREDIT.md)
+- [Shopee：平台收入与履约经济性](reports/shopee/PHOTO-CREDIT.md)
+- [华住中国：酒店网络与单房收益](reports/hworld/PHOTO-CREDIT.md)
+- [泡泡玛特：角色组合与库存回收](reports/popmart/PHOTO-CREDIT.md)
+- [多邻国：学习习惯与订阅价值](reports/duolingo/PHOTO-CREDIT.md)
+- [Grab东南亚配送与出行](reports/grab/PHOTO-CREDIT.md)
+- [瑞幸咖啡：新加坡本地经营](reports/luckin-singapore/PHOTO-CREDIT.md)
+- [瑞幸咖啡：大陆市场扩店与盈利](reports/luckin-mainland/PHOTO-CREDIT.md)

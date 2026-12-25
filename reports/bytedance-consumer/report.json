@@ -1,0 +1,873 @@
+{
+  "slug": "bytedance-consumer",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "互联网消费应用",
+  "industry_en": "Consumer internet",
+  "title_zh": "字节跳动C端：国内与海外市场的内容消费与交易",
+  "title_en": "ByteDance Consumer Businesses in China and International Markets",
+  "keywords_zh": [
+    "短视频",
+    "兴趣推荐",
+    "直播电商",
+    "内容创作者",
+    "消费者信任",
+    "区域治理"
+  ],
+  "keywords_en": [
+    "Short-form video",
+    "Interest-based discovery",
+    "Live commerce",
+    "Creators",
+    "Consumer trust",
+    "Regional governance"
+  ],
+  "color": "#384C79",
+  "pale": "#E9EEF8",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：Middle-aged woman using a smartphone at home closeup.jpg，Shixart1985，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；https://commons.wikimedia.org/wiki/File:Middle-aged_woman_using_a_smartphone_at_home_closeup.jpg。等比裁剪及缩放。家庭手机使用场景，2023年。非特定平台或其用户个案。",
+  "cover_credit_en": "Cover: Middle-aged woman using a smartphone at home closeup.jpg; Shixart1985; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); https://commons.wikimedia.org/wiki/File:Middle-aged_woman_using_a_smartphone_at_home_closeup.jpg. Aspect-ratio crop and resizing. Smartphone use at home, 2023; illustrative, not a specified platform or customer.",
+  "sections": [
+    {
+      "heading_zh": "数字内容需求的变化",
+      "heading_en": "Changes in demand for digital content",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至2025年12月，中国有约10.74亿短视频用户，占网民95.4%；微短剧用户规模为6.64亿。2026年12月23日发布的第58次互联网发展统计报告显示，截至当年9月，微短剧用户增至7.70亿，生成式人工智能用户增至7.11亿。内容消费已覆盖大多数网民，创作工具、内容类型以及浏览后能够完成的服务，成为平台继续提高用户价值的重要方向。[2][3]",
+          "en": "By December 2025, China had about 1.074 billion short-video users, representing 95.4% of internet users; 664 million used micro-dramas. The 58th Internet Development Report, released on 23 December 2026, put micro-drama users at 770 million and generative AI users at 711 million as of September. Content already reaches a large portion of the online population. Creation tools, varied formats and the services that users can access after discovery matter for continued engagement. [2][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "中国互联网应用的用户空间",
+          "title_en": "China’s internet application user base",
+          "unit_zh": "百万人；为全国调查结果，各应用有重叠",
+          "unit_en": "Million people; national survey; user categories overlap",
+          "headers_zh": [
+            "类别",
+            "2025年12月",
+            "2026年9月"
+          ],
+          "headers_en": [
+            "Category",
+            "Dec 2025",
+            "Sep 2026"
+          ],
+          "rows_zh": [
+            [
+              "网民",
+              "约1,125",
+              "约1,134"
+            ],
+            [
+              "微短剧",
+              "664",
+              "770"
+            ],
+            [
+              "生成式AI",
+              "602",
+              "711"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Internet users",
+              "about 1,125",
+              "about 1,134"
+            ],
+            [
+              "Micro-drama users",
+              "664",
+              "770"
+            ],
+            [
+              "Generative AI users",
+              "602",
+              "711"
+            ]
+          ],
+          "source_zh": "[2][3] CNNIC及工信部公布的统计报告数据",
+          "source_en": "[2][3] CNNIC report and MIIT summary"
+        },
+        {
+          "type": "p",
+          "zh": "按披露约数计算，微短剧用户增加约1.06亿，增长约16.0%；生成式AI用户增加约1.09亿，增长约18.1%。这些是全行业用户变化，包含不同应用。字节跳动在国内拥有抖音、今日头条、红果短剧等内容入口，同时提供剪映和豆包等工具。其C端布局可以沿两条路径理解：一是丰富不同时间和场景下的内容消费，二是以更方便的创作方式增加具有实质价值的内容供给。[1][2][3]",
+          "en": "On the rounded totals, micro-drama users increased by 106 million, or approximately 16.0%, and generative AI users by 109 million, or about 18.1%. These are industry-wide changes spanning multiple applications. In China, ByteDance offers Douyin, Toutiao and Hongguo alongside creation and assistant products such as Jianying and Doubao. Its consumer portfolio addresses two related needs: content in different formats and contexts, and more accessible tools for producing useful material. [1][2][3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "消费者产品的不同入口",
+      "heading_en": "Distinct consumer product entry points",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "抖音以短视频、直播和兴趣内容发现为主要场景；今日头条连接用户与图文、视频等信息；红果短剧和番茄小说服务连续的娱乐消费。海外TikTok及生活方式社区Lemon8覆盖发现和分享，CapCut帮助创作者编辑视频。消费者在不同产品中完成的是不一样的任务：获得信息、观看内容、制作作品、寻找商品和服务、完成支付或购买。[1]",
+          "en": "Douyin centres on short video, live streams and discovery. Toutiao connects users with articles, videos and other information, while Hongguo and Fanqie Novel address serial entertainment. Internationally, TikTok and lifestyle community Lemon8 serve discovery and sharing, while CapCut supports video editing. Consumer tasks differ across them: finding information, watching content, making a video, discovering a product or service and possibly completing a purchase. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "字节消费者业务按主要使用目的划分",
+          "title_en": "ByteDance consumer services by primary user need",
+          "unit_zh": "依据公司公开产品功能，非财务分部",
+          "unit_en": "Public product functions, not financial segments",
+          "headers_zh": [
+            "使用目的",
+            "中国大陆示例",
+            "海外示例"
+          ],
+          "headers_en": [
+            "User need",
+            "Mainland China examples",
+            "International examples"
+          ],
+          "rows_zh": [
+            [
+              "信息及兴趣发现",
+              "今日头条、抖音",
+              "TikTok、Lemon8"
+            ],
+            [
+              "阅读与连续娱乐",
+              "红果短剧、番茄小说",
+              "Fizzo"
+            ],
+            [
+              "个人AI与内容制作",
+              "豆包、剪映、即梦AI",
+              "Dola、CapCut、Dreamina"
+            ],
+            [
+              "消费商品和本地服务",
+              "抖音电商、抖音生活服务",
+              "TikTok Shop、TikTok GO（按市场）"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Information and discovery",
+              "Toutiao, Douyin",
+              "TikTok, Lemon8"
+            ],
+            [
+              "Reading and serial entertainment",
+              "Hongguo, Fanqie Novel",
+              "Fizzo"
+            ],
+            [
+              "Personal AI and creation",
+              "Doubao, Jianying, Jimeng",
+              "Dola, CapCut, Dreamina"
+            ],
+            [
+              "Goods and local services",
+              "Douyin E-commerce, Douyin Local Services",
+              "TikTok Shop, TikTok GO (market-dependent)"
+            ]
+          ],
+          "source_zh": "[1] 字节跳动产品与服务目录",
+          "source_en": "[1] ByteDance product directory"
+        },
+        {
+          "type": "p",
+          "zh": "一个创作者可能在剪映制作视频、在抖音发布，再通过商品展示或线下服务引导消费者交易。这一行为链条的价值在于减少创作到发布、发现到购买之间的操作成本；同一人在几个应用分别使用的事实并不意味着形成多个独立新增用户。评价多产品布局时，适合检验用户是否更快完成其原有任务、完成后是否愿意再次主动使用相关应用。",
+          "en": "A creator may edit a video in Jianying, publish it on Douyin and lead interested viewers towards a product or local service. The linkage can reduce friction between creation, publication, discovery and purchase. The same consumer using multiple apps belongs to overlapping populations. Assess the portfolio through task completion times and voluntary return usage, rather than simply adding user counts across products."
+        }
+      ]
+    },
+    {
+      "heading_zh": "从兴趣内容到真实交易",
+      "heading_en": "From discovery to completed transactions",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "消费者可能有明确购物计划，也可能在观看日常内容时发现一种商品。在兴趣消费场景中，短视频展示产品特点，直播提供实时演示及问答，商品页呈现价格和购买条件，再通过支付、配送与售后完成交易。对于生活服务，地理位置、预约时间、实际到店核销及经营主体能否兑现承诺同样影响消费质量。",
+          "en": "Consumers can begin with a purchase in mind or discover a product while viewing unrelated content. Short videos can demonstrate features; live streams add questions and answers in real time; product pages provide price and purchase terms; payments, delivery and after-sales service complete the transaction. In local services, location, appointment time, actual redemption and the operator’s ability to perform also determine consumer value."
+        },
+        {
+          "type": "p",
+          "zh": "2026年7月30日，TikTok Shop新加坡峰会公开过去一年的经营指标：公司公示交易总额（GMV）及月度买家的同比倍数分别为1.7×、1.6×（保留原公示口径）。直播观看量同比增加150%。这些是特定市场及公司披露的指标，适合检验内容发现与购物行为是否同时扩展；实际订单数、退款及复购率需要同口径交易记录。[4]",
+          "en": "At its Singapore Summit on 30 July 2026, TikTok Shop reported year-on-year multiples (stated by the company) of 1.7 for GMV and 1.6 for monthly buyers over the preceding year, and a 150% increase in live viewership. These are company-reported metrics for one market. They describe simultaneous expansion in content and shopping; actual orders, refunds and repeat purchases require corresponding transaction records. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "新加坡市场和6.6活动：公司公示倍数及增速",
+          "title_en": "Singapore market and 6.6 promotion: company-reported multiples and growth rates",
+          "unit_zh": "各项口径及周期不同，保留原始披露",
+          "unit_en": "Different measures and periods; as disclosed",
+          "headers_zh": [
+            "场景",
+            "指标",
+            "披露值"
+          ],
+          "headers_en": [
+            "Context",
+            "Metric",
+            "Published figure"
+          ],
+          "rows_zh": [
+            [
+              "新加坡过去一年",
+              "GMV同比公示倍数",
+              "1.7×"
+            ],
+            [
+              "新加坡过去一年",
+              "月度买家同比公示倍数",
+              "1.6×"
+            ],
+            [
+              "新加坡过去一年",
+              "直播观看量同比",
+              "+150%"
+            ],
+            [
+              "新加坡6.6活动（2026年对2025年）",
+              "平台GMV同比",
+              "+80%"
+            ],
+            [
+              "新加坡6.6活动",
+              "直播次数/天",
+              "2×"
+            ],
+            [
+              "新加坡6.6活动",
+              "直播观看量同比",
+              "+167%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Singapore, prior year",
+              "GMV YoY published multiple",
+              "1.7×"
+            ],
+            [
+              "Singapore, prior year",
+              "Monthly buyer growth multiple",
+              "1.6×"
+            ],
+            [
+              "Singapore, prior year",
+              "Live viewership YoY",
+              "+150%"
+            ],
+            [
+              "Singapore 6.6 promotion, 2026 vs 2025",
+              "Platform GMV YoY",
+              "+80%"
+            ],
+            [
+              "Singapore 6.6 promotion",
+              "Daily live streams",
+              "2×"
+            ],
+            [
+              "Singapore 6.6 promotion",
+              "Live views YoY",
+              "+167%"
+            ]
+          ],
+          "source_zh": "[4][5] TikTok Shop新加坡公开活动稿件；按披露倍数与增幅摘录",
+          "source_en": "[4][5] Singapore company announcements; reported multiples and growth rates"
+        },
+        {
+          "type": "p",
+          "zh": "新加坡6.6活动公开稿件显示平台GMV增加80%，直播观看量增加167%。高观看量带来更多了解产品的机会，但观看行为与购物并非同一计量对象。对于一次活动，可以从观看记录逐层追踪进入商品详情页、支付、履约及确认订单的情况，区分内容吸引力与实际完成的消费需求，并在活动后重新验证这些买家是否仍愿意回访。",
+          "en": "The Singapore 6.6 promotion release reported an 80% increase in GMV and 167% more live views. Viewing creates opportunities to learn about products, but it is a different measure from buying. A campaign evaluation should trace exposure through product detail visits, payment, fulfilment and confirmed orders, and then assess whether those buyers choose to return after the campaign."
+        }
+      ]
+    },
+    {
+      "heading_zh": "创作者供给与消费信任",
+      "heading_en": "Creator supply and consumer trust",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新加坡峰会上，TikTok Shop公布到2026年末支持超过3,000名创作者、到2027年末培训至少1,000名当地商家的目标。这些目标体现先形成创作及讲解能力的方向。公司同时引用新加坡服装品牌Young Hungry Free的经营案例：该品牌表示直播团队从一名全职员工兼任其他工作，成长至十余名专职员工。该案例体现内容销售对持续的人力安排及团队投入的要求。[4]",
+          "en": "At the Singapore Summit, TikTok Shop announced targets to support over 3,000 creators by end-2026 and train at least 1,000 local sellers by end-2027. These targets indicate an emphasis on content and demonstration capability. The company also cited Singapore fashion brand Young Hungry Free, which said it had developed its livestream operation from one employee with other responsibilities to more than ten dedicated staff. The case illustrates the staffing required for ongoing content-commerce operations. [4]"
+        },
+        {
+          "type": "p",
+          "zh": "字节在2026年7月31日公开Dreamina Seedance 2.5及Dola Seedream 5.0 Pro的产品推出计划，定位为智能视频、音频或图像创作相关能力。生成工具可降低制作不同版本的操作成本，也使商品说明出现错误、虚构来源或消费者难以区分真实演示与合成内容的概率成为产品设计需要处理的问题。对于消费者，内容质量应体现为信息准确、适用条件透明和清晰的交易入口，而不只体现为观看时长。[15]",
+          "en": "On 31 July 2026, ByteDance announced rollout plans for Dreamina Seedance 2.5 and Dola Seedream 5.0 Pro, tools for generative audiovisual or image creation. Such tools can lower the effort needed to produce variations. They also create design challenges around inaccurate product descriptions, fabricated sources and whether viewers can distinguish real demonstrations from generated material. For consumers, content quality includes accurate information, transparent conditions and clear transaction paths as well as engaging presentation. [15]"
+        },
+        {
+          "type": "table",
+          "title_zh": "创作供给与售后验证",
+          "title_en": "Tests for creator supply and post-purchase experience",
+          "unit_zh": "作者提出的运营核验框架",
+          "unit_en": "Author’s operating evaluation framework",
+          "headers_zh": [
+            "阶段",
+            "应当观察的真实结果"
+          ],
+          "headers_en": [
+            "Stage",
+            "Observed outcome"
+          ],
+          "rows_zh": [
+            [
+              "选题与脚本",
+              "商品详情、适用场景与宣传承诺是否准确"
+            ],
+            [
+              "创作与发布",
+              "合成内容来源、标识与表达是否清晰"
+            ],
+            [
+              "消费决策",
+              "商品页是否完整披露价格、条件与售后责任"
+            ],
+            [
+              "实际购买",
+              "付款至签收、服务核销、退款及投诉的变化"
+            ],
+            [
+              "后续使用",
+              "消费者再次主动使用、购买或推荐"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Concept and script",
+              "Accuracy of product information, uses and claims"
+            ],
+            [
+              "Creation and publication",
+              "Clear provenance, labels and presentation of generated content"
+            ],
+            [
+              "Consumer decision",
+              "Complete price, terms and after-sales disclosures"
+            ],
+            [
+              "Actual purchase",
+              "Payment-to-delivery, redemption, refunds and complaints"
+            ],
+            [
+              "Subsequent usage",
+              "Voluntary return, repeat purchase or recommendation"
+            ]
+          ],
+          "source_zh": "Weltin Research 运营核验框架",
+          "source_en": "Weltin Research evaluation framework"
+        }
+      ]
+    },
+    {
+      "heading_zh": "竞争平台的用户结构",
+      "heading_en": "What a comparator’s user mix shows",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "快手是中国短视频与直播消费业务的重要可比对象。其2026年第三季度报告显示，快手App的平均月活跃用户（MAU）从上年同期7.311亿增至8.185亿，平均日活跃用户（DAU）仅从4.162亿增至4.173亿。按两组平均数计算，日活与月活之比由约56.9%降至51.0%。这一比例是使用频率的总体代理指标，无法直接描述某一批指定用户的留存情况。[8]",
+          "en": "Kuaishou is a relevant domestic short-video and livestream comparator. Its Q3 2026 report shows average monthly active users (MAUs) rising from 731.1 to 818.5 million, while average daily active users (DAUs) rose from 416.2 to 417.3 million. The ratio of the reported averages moved from approximately 56.9% to 51.0%. The ratio is an aggregate usage-intensity proxy, not longitudinal retention of a fixed user cohort. [8]"
+        },
+        {
+          "type": "table",
+          "title_zh": "快手App的活跃用户与相关经营指标",
+          "title_en": "Kuaishou App active users and associated operating metrics",
+          "unit_zh": "百万人、百分比或人民币元；第三季度",
+          "unit_en": "Million users, percent or RMB; third quarter",
+          "headers_zh": [
+            "指标",
+            "2025",
+            "2026"
+          ],
+          "headers_en": [
+            "Metric",
+            "2025",
+            "2026"
+          ],
+          "rows_zh": [
+            [
+              "平均MAU",
+              "731.1",
+              "818.5"
+            ],
+            [
+              "平均DAU",
+              "416.2",
+              "417.3"
+            ],
+            [
+              "DAU/MAU（测算）",
+              "56.9%",
+              "51.0%"
+            ],
+            [
+              "每DAU平均在线营销服务收入",
+              "48.3",
+              "42.8"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Average MAUs",
+              "731.1",
+              "818.5"
+            ],
+            [
+              "Average DAUs",
+              "416.2",
+              "417.3"
+            ],
+            [
+              "DAU/MAU (calculated)",
+              "56.9%",
+              "51.0%"
+            ],
+            [
+              "Average online marketing service revenue per DAU (RMB)",
+              "48.3",
+              "42.8"
+            ]
+          ],
+          "source_zh": "[8] 快手2026年三季度公告运营参数；作者复算",
+          "source_en": "[8] Kuaishou Q3 operating metrics; author calculations"
+        },
+        {
+          "type": "p",
+          "zh": "快手还披露第三季度直播收入78亿元，同比下降19.0%。月活增长、日活平稳和直播收入承压同时发生，提示评估内容平台业务不宜只关注扩大月度用户。跨产品学习的重点应包括有价值的重复使用、内容与用户需求的匹配、付费服务的真实接受程度，以及获客和运营支出。上述财务及用户数均属于快手披露，不能用于推算抖音的市场份额或利润。[8]",
+          "en": "Kuaishou also reported Q3 livestreaming revenue of RMB7.8 billion, down 19.0% year on year. The combination of higher MAUs, almost unchanged DAUs and lower livestream revenue argues for evaluating the quality of repeat usage as well as monthly reach. Relevant tests include demand match, acceptance of paid services and acquisition or operating costs. All quantities above belong to Kuaishou and are useful as a comparator rather than as a basis for estimating Douyin’s share or profit. [8]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "区域业务与监管边界",
+      "heading_en": "Regional operations and regulatory boundaries",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "在美国，2025年9月25日总统行政命令确认拟议框架的合格剥离安排；2026年1月23日，TikTok USDS Joint Venture LLC公告已成立，并明确其承担美国用户数据、推荐算法安全、内容审核等职责。字节跳动保留该合资公司19.9%股权，Silver Lake、Oracle及MGX各持15%。公告同时称，TikTok全球业务的美国实体负责全球产品互通以及若干商业活动，包括电商、广告和营销。[9][10]",
+          "en": "In the United States, the executive order of 25 September 2025 determined that the proposed framework constituted a qualified divestiture. On 23 January 2026, TikTok USDS Joint Venture LLC announced its establishment and responsibility for US user data, recommender security and content moderation. ByteDance retained 19.9% of the joint venture, while Silver Lake, Oracle and MGX each held 15%. The announcement also assigns global product interoperability and certain commercial activities, including e-commerce, advertising and marketing, to TikTok global’s US entities. [9][10]"
+        },
+        {
+          "type": "table",
+          "title_zh": "美国与欧洲相关业务范围",
+          "title_en": "US and EU business boundaries",
+          "unit_zh": "公司与监管机关公开文件，股权仅指USDS JV",
+          "unit_en": "Company and regulator disclosures; equity shares refer only to USDS JV",
+          "headers_zh": [
+            "地区及主体",
+            "已公开事实"
+          ],
+          "headers_en": [
+            "Region and entity",
+            "Disclosed fact"
+          ],
+          "rows_zh": [
+            [
+              "美国 / TikTok USDS JV",
+              "字节持股19.9%；三家管理投资人各15%"
+            ],
+            [
+              "美国 / TikTok全球业务的美国实体",
+              "产品互通及若干商业活动"
+            ],
+            [
+              "欧盟 / TikTok",
+              "2026年第七份DSA透明度报告摘要公布月度触达1.89亿人"
+            ],
+            [
+              "欧盟 / 2026-12-17决定",
+              "罚款19.1亿欧元；公司同日表示拟上诉"
+            ]
+          ],
+          "rows_en": [
+            [
+              "US / TikTok USDS JV",
+              "ByteDance 19.9%; three managing investors 15% each"
+            ],
+            [
+              "US / TikTok global’s US entities",
+              "Interoperability and certain commercial activities"
+            ],
+            [
+              "EU / TikTok",
+              "189m monthly reach, seventh DSA transparency report summary announced in 2026"
+            ],
+            [
+              "EU / 17 Dec 2026 decision",
+              "EUR1.91bn fine; company announced intention to appeal"
+            ]
+          ],
+          "source_zh": "[7][9][10][11][12] 区域业务披露及正式监管公告",
+          "source_en": "[7][9][10][11][12] Regional corporate and regulatory disclosures"
+        },
+        {
+          "type": "p",
+          "zh": "这种职责划分会影响消费者实际获得的服务、跨境内容互通、推荐算法治理和交易支持安排。美国主体的股权比例仅对应指定合资公司。由于公开文件未列出各主体核算现金流及利润的完整合同和报表，研究比较应沿用户所在市场、产品功能和负责主体展开，避免把相同商标下的全部区域交易额作为同一法人收入。",
+          "en": "The division of responsibilities has implications for consumer access, cross-border content, recommender governance and commerce support. US equity percentages relate to the specified joint venture. With full inter-entity contracts and financial statements unavailable in these public materials, the appropriate research units are user markets, product functions and responsible entities, rather than one aggregated revenue number for all transactions bearing the same brand."
+        },
+        {
+          "type": "p",
+          "zh": "在欧洲，TikTok于2026年4月29日和8月31日分别公布第六、七份DSA透明度报告摘要，月度触达人数从1.78亿升至1.89亿。违规内容清除涉及视频、直播、广告、商品列表及评论等不同对象；同期自动化处理比例由93.8%升至94.1%。内容清除次数受规则执行与产品覆盖影响，应同时观察错误处理、申诉和消费者实际暴露风险。[6][7]",
+          "en": "TikTok’s sixth and seventh DSA transparency summaries, published 29 April and 31 August 2026, stated monthly EU reach of 178 and 189 million respectively. Removals span videos, lives, ads, product listings and comments. The share actioned automatically without human review rose from 93.8% to 94.1%. Enforcement counts depend on policy and product coverage; erroneous removals, appeals and actual exposure to harmful material also matter. [6][7]"
+        },
+        {
+          "type": "table",
+          "title_zh": "欧盟透明度披露及内容治理活动",
+          "title_en": "EU transparency and moderation activity",
+          "unit_zh": "公司披露约数；不同报告期与公告日分别说明",
+          "unit_en": "Company rounded figures; publication dates differ from reporting periods",
+          "headers_zh": [
+            "指标",
+            "2025下半年报告",
+            "2026上半年报告"
+          ],
+          "headers_en": [
+            "Metric",
+            "H2 2025 report",
+            "H1 2026 report"
+          ],
+          "rows_zh": [
+            [
+              "公告日期",
+              "2026-04-29",
+              "2026-08-31"
+            ],
+            [
+              "公告所述月度触达",
+              "1.78亿",
+              "1.89亿"
+            ],
+            [
+              "报告期违规内容清除数",
+              "约1.12亿条",
+              "约1.04亿条"
+            ],
+            [
+              "无需人工审查的自动处理比例",
+              "93.8%",
+              "94.1%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Announcement date",
+              "29 Apr 2026",
+              "31 Aug 2026"
+            ],
+            [
+              "Monthly reach stated in announcement",
+              "178m",
+              "189m"
+            ],
+            [
+              "Violative content removed during period",
+              "about 112m",
+              "about 104m"
+            ],
+            [
+              "Automated action without human review",
+              "93.8%",
+              "94.1%"
+            ]
+          ],
+          "source_zh": "[6][7] TikTok第六及第七次欧洲透明度报告摘要",
+          "source_en": "[6][7] TikTok sixth and seventh EU transparency summaries"
+        },
+        {
+          "type": "p",
+          "zh": "2026年12月17日，欧盟委员会依据DSA作出19.1亿欧元罚款决定，认定TikTok未充分评估及缓解有关过度、强迫式使用设计的系统性风险，并要求整改、于2027年5月底前提交行动计划。TikTok同日公开反对该决定，并表示将向欧盟法院提起上诉。监管决定与公司主张应分别记录。产品改善的可观察指标可以包括用户能否主动结束使用、夜间未成年使用是否下降，以及安全功能是否有效执行。[11][12]",
+          "en": "On 17 December 2026, the European Commission announced a EUR1.91 billion DSA fine, finding failures to assess and mitigate systemic risks related to compulsive or excessive use. It required remedial measures and an action plan by the end of May 2027. TikTok publicly disagreed the same day and stated that it would appeal before the EU courts. The decision and company position are distinct. Observable product improvements could include users’ ability to disengage voluntarily, reduced nighttime use by minors and effective implementation of safety controls. [11][12]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "国内消费者保护与售后质量",
+      "heading_en": "Consumer protection and after-sales quality in China",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "中国大陆《直播电商监督管理办法》自2026年2月1日起施行，明确直播电商平台在主体核验、营销人员培训、风险处置和消费者保护等方面的义务；对于直播中使用AI生成的人物图像或视频，要求依规标识并持续提示消费者。对抖音内容与购物结合的场景，这些规则进入的是商品表达、消费者决策、售后及责任追踪等整个流程。[13]",
+          "en": "Mainland China’s Measures for the Supervision and Administration of Live-streaming E-commerce took effect on 1 February 2026. They establish platform duties including identity verification, marketer training, risk handling and consumer protection. AI-generated characters or video used in live commerce must be labelled in accordance with applicable rules, with ongoing notice to consumers. These obligations extend across Douyin’s product representation, purchasing decisions, after-sales support and traceability. [13]"
+        },
+        {
+          "type": "p",
+          "zh": "12月22日，中央网信办公布跨平台短视频虚假人设专项整治案例，其中涉及抖音、快手账号使用AI生成虚假困难人设、诱导用户观看并引流带货等情形，相关账号或小程序已被处置。此次披露说明了真实的治理需求，但没有公布相关问题的发生率或覆盖全部用户的风险分布。对内容平台而言，提高识别能力和减少商品宣传信息失真应成为交易质量的一部分。[14]",
+          "en": "On 22 December, China’s Cyberspace Administration published examples from a multi-platform campaign against fabricated online personas, including Douyin and Kuaishou accounts that used AI-generated hardship narratives to attract viewers and direct them towards commerce. Relevant accounts or mini-programmes were handled under the applicable rules. These examples identify a real governance need, not population-wide incidence rates. Improving detection and the accuracy of product claims belongs within transaction quality. [14]"
+        },
+        {
+          "type": "p",
+          "zh": "从消费者角度，建议在具体产品测试中同时记录真实信息披露、商品或服务是否符合约定、实际退款及售后处理时间。对涉及合成内容的新功能，先检验清晰标识能否让用户识别内容性质，再观察商品信息理解及退款情况。运营优化如果只追求短期订单而忽略消费者理解和履约，容易将后续退款及投诉压力转移给商家与平台。",
+          "en": "For consumers, a specific product test should track accurate disclosures, whether goods or services match the promise, refunds and after-sales resolution times. For generated-content features, first verify that clear labels help users identify the nature of the material; then assess comprehension and refunds. Optimising only immediate orders can shift costs into later complaints and returns for sellers and the platform."
+        }
+      ]
+    },
+    {
+      "heading_zh": "新加坡商家的活动交易情景",
+      "heading_en": "Illustrative Singapore seller campaign",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以一家新加坡本地消费品商家的单期短视频销售活动为例，假设获得100,000次可计量内容展示；其中3%进入商品详情页，详情页访问中8%形成已支付订单。假设取消或退款比例为15%，每笔最终保留订单的商品净额为30新加坡元，交付完成后可贡献11元用于覆盖活动固定支出；每笔取消或退款发生3元的处理成本，活动内容制作及相关投入1,800元。上述均为作者假设，目的是理解消费者购买及履约对商家活动预算的影响。",
+          "en": "Consider a single-period short-video campaign for a hypothetical Singapore consumer-goods seller. Assume 100,000 measurable content impressions, 3% visiting a product page and 8% of page visits producing a paid order. Assume 15% cancellations or refunds, SGD30 net goods value and SGD11 contribution for each retained order after fulfilment, SGD3 processing cost per cancelled or refunded order, and SGD1,800 fixed campaign outlay. All inputs are illustrative, to show how purchase and fulfilment outcomes affect the seller budget."
+        },
+        {
+          "type": "table",
+          "title_zh": "数字内容活动的成交与结余",
+          "title_en": "Campaign transaction and contribution scenarios",
+          "unit_zh": "新加坡元（SGD）、笔；单次活动作者情景",
+          "unit_en": "SGD and orders; illustrative single campaign",
+          "headers_zh": [
+            "情景",
+            "支付订单",
+            "最终保留订单",
+            "保留订单净额",
+            "固定支出后结余"
+          ],
+          "headers_en": [
+            "Case",
+            "Paid orders",
+            "Retained orders",
+            "Net goods value",
+            "Contribution after fixed cost"
+          ],
+          "rows_zh": [
+            [
+              "基准：3%点击，15%取消退款",
+              "240",
+              "204",
+              "6,120",
+              "336"
+            ],
+            [
+              "2.5%点击，15%取消退款",
+              "200",
+              "170",
+              "5,100",
+              "−20"
+            ],
+            [
+              "3%点击，25%取消退款",
+              "240",
+              "180",
+              "5,400",
+              "0"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Base: 3% click, 15% cancellation/refund",
+              "240",
+              "204",
+              "6,120",
+              "336"
+            ],
+            [
+              "2.5% click, 15% cancellation/refund",
+              "200",
+              "170",
+              "5,100",
+              "−20"
+            ],
+            [
+              "3% click, 25% cancellation/refund",
+              "240",
+              "180",
+              "5,400",
+              "0"
+            ]
+          ],
+          "source_zh": "Weltin Research 作者假设与测算",
+          "source_en": "Weltin Research assumptions and calculations"
+        },
+        {
+          "type": "p",
+          "zh": "基准产生240笔支付订单，其中204笔最终保留；保留商品净额6,120元，扣除订单相关成本后，活动固定支出后的结余为336元。若商品页点击率降至2.5%，结余变为−20元。若基准支付量不变，取消或退款比例提高至25%，结余降为0。消费体验和内容准确性对售后结果的改善，与购买点击率一样会影响活动是否具有持续性。",
+          "en": "The base case creates 240 paid orders, of which 204 are retained. Net goods value is SGD6,120 and the surplus after order-related and fixed campaign costs is SGD336. At a 2.5% product-page click rate, the surplus becomes negative SGD20. At the original paid volume but a 25% cancellation or refund rate, it reaches zero. Accurate presentation and service quality can matter as much as clicks for the sustainability of campaigns."
+        },
+        {
+          "type": "p",
+          "zh": "按照基准每笔支付订单的期望贡献8.90元，覆盖1,800元固定活动投入至少需要203笔支付订单（向上取整）；若商品页支付比例维持8%，在10万次展示下，进入商品页的比例需约2.54%。该情景应由实际商家在同一市场、相近商品与价格下记录点击、支付、签收、退款和实际费用后更新。它只计算假设商家的交易结果，不计算TikTok Shop的收入及利润。",
+          "en": "At base assumptions, expected contribution is SGD8.90 per paid order. Covering SGD1,800 requires at least 203 paid orders, rounding up. At an 8% paid conversion on 100,000 impressions, approximately 2.54% must reach the product page. Replace assumptions with actual clicks, payments, deliveries, refunds and costs for comparable products and prices within the same market. The scenario concerns the hypothetical seller, not TikTok Shop’s revenue or profitability."
+        }
+      ]
+    },
+    {
+      "heading_zh": "未来的产品与经营观察",
+      "heading_en": "Product and operating outlook",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "字节C端布局覆盖内容观看、信息发现、创作和购物等多类服务。国内市场的短视频已具有广泛使用基础，微短剧及个人AI应用继续扩大；海外TikTok Shop公开的当地经营指标则显示内容购物在特定市场扩展。尽管部分产品共享品牌或工具能力，是否能持续创造消费价值，仍应在各自市场观察真实的用户选择、商品履约和长期使用结果。",
+          "en": "ByteDance’s consumer portfolio spans content, information discovery, creation and shopping. In China short video has extensive reach, while micro-drama and personal AI continue to expand. TikTok Shop’s local disclosures indicate growth in discovery commerce in specific overseas markets. Shared brands or tools do not remove the need to evaluate actual choices, fulfilment and sustained usage within each market."
+        },
+        {
+          "type": "p",
+          "zh": "国内内容应用的重点可放在有价值的使用场景。对于今日头条，信息可靠性及来源透明度比单纯点击增长更能体现服务效果；对于短剧和视频，内容质量、创作者稳定供给及用户主动回访适合并列观察；对于个人AI及创作工具，则应比较完成同一任务的时间、可控性和结果质量。客观判断这些指标后，再评估消费者是否愿意为增值服务付费。",
+          "en": "Domestic products can focus on valuable user tasks. For Toutiao, reliability and clear provenance provide a meaningful check alongside clicks. For dramas and short video, content quality, durable creator supply and voluntary return visits matter together. For personal AI and creation tools, compare task completion time, controllability and output quality. These measures can precede evaluation of willingness to pay for enhanced services."
+        },
+        {
+          "type": "p",
+          "zh": "对于内容购物，新加坡等海外市场应优先验证当地消费者购买后的真实结果，重点包括按时交付、退货原因、消费净额及商家在减少促销后是否仍有结余。同时，美国业务的职责调整与欧盟的合规整改要求，应分别设定服务可靠性、消费者保护和产品功能运行的核验目标。中国大陆直播治理亦需围绕商品陈述真实性、合成内容标识和售后体验持续跟踪。",
+          "en": "In Singapore and other international discovery-commerce markets, evaluate actual after-purchase outcomes: delivery on time, return reasons, net spending and seller contribution after promotions. US responsibility shifts and EU regulatory remedies call for market-specific verification of service reliability, consumer safeguards and functioning product features. Mainland China’s live-commerce governance likewise requires ongoing checks of product claims, generated-content labels and post-purchase experience."
+        },
+        {
+          "type": "p",
+          "zh": "若创作工具提高可信内容的供给，推荐与搜索能够帮助用户高效完成真实需求，且交易售后成本保持可控，消费者生态会更有条件形成可持续的购买与付费行为。若流量增加但实际履约及信息可信度恶化，规模扩大可能带来更多退款、治理和服务成本。因此，后续研究比简单的集团收入估算更有意义的，是按地区逐项获得真实消费行为与公开经营质量数据。",
+          "en": "If creation tools increase credible supply, discovery helps users satisfy real needs efficiently and after-sales costs remain controlled, consumer services have a stronger foundation for sustainable usage and spending. If volume rises while fulfilment or information quality deteriorates, scale can add refund, moderation and support costs. Subsequent research should therefore gather market-specific consumer outcomes and public operating measures rather than building an unsupported group revenue estimate."
+        }
+      ]
+    }
+  ],
+  "scope_zh": "本报告依据截至2026年12月的公开资料，聚焦消费者产品及消费体验。字节跳动非上市公司，本研究未获得足以建立集团收入、利润或分业务估值的审计资料；公司产品页面未标注发布日期的，以当日访问记录为准。不同地区及活动的用户与交易口径单独列示；作者情景为虚拟商家预算，非字节预测。",
+  "scope_en": "This research uses publicly accessible evidence as of December 2026 and focuses on consumer products and experience. ByteDance is privately held; audited disclosures sufficient for a group or segment profit model were not available to this research. Undated product pages were accessed on the cutoff date. Markets and promotional periods are identified separately. The illustrative seller campaign is not a ByteDance forecast.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "ByteDance",
+      "title": "Products & Services / 产品与服务",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.bytedance.com/products-services?locale=zh",
+      "page_or_section": "Product and service catalogue",
+      "notes": "Official functional descriptions; no claim about undisclosed users or earnings. Accessed 25 Dec 2026."
+    },
+    {
+      "id": 2,
+      "organization": "CNNIC",
+      "title": "第57次中国互联网络发展状况统计报告 / 57th Statistical Report on China’s Internet Development",
+      "published_date": "2026-02-05",
+      "accessed_date": "2026-12-25",
+      "url": "https://cnnic.cn/NMediaFile/2026/0304/MAIN1772588317069TUXN3827X8.pdf",
+      "page_or_section": "印刷页31–32；核心数据；数字文娱类应用 / printed pages 31–32",
+      "notes": "December 2025 population and media data; exact report release announced Feb 5, PDF hosted March 4."
+    },
+    {
+      "id": 3,
+      "organization": "MIIT",
+      "title": "我国网民规模达11.34亿人 / Summary of CNNIC 58th Internet Development Report",
+      "published_date": "2026-12-23",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_f732637fcd714624a771841a9e6d41ce.html",
+      "page_or_section": "Summary of September 2026 survey",
+      "notes": "Official publication cites CNNIC 58th; broad real-world categories, not ByteDance."
+    },
+    {
+      "id": 4,
+      "organization": "TikTok Shop Singapore",
+      "title": "TikTok Shop Singapore Summit",
+      "published_date": "2026-07-30",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/tiktok-shop-deepens-commitment-to-singapores-discovery-commerce-ecosystem-at-inaugural-tiktok-shop-singapore-summit?lang=en-SG",
+      "page_or_section": "Singapore growth measures and creator training",
+      "notes": "Company statement: disclosed 1.7x/1.6x year-over-year growth multiples; training figures are targets."
+    },
+    {
+      "id": 5,
+      "organization": "TikTok Shop Singapore",
+      "title": "6.6 Birthday Mega Sale",
+      "published_date": "2026-06-29",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/tiktok-shop-celebrates-its-largest-66-birthday-mega-sale?lang=en-SG",
+      "page_or_section": "Campaign highlights",
+      "notes": "Promotion period; not annual or market-wide growth."
+    },
+    {
+      "id": 6,
+      "organization": "TikTok",
+      "title": "Sixth DSA Transparency Report on Content Moderation in Europe",
+      "published_date": "2026-04-29",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/digital-services-act-our-sixth-transparency-report-on-content-moderation-in-europe?lang=en-150",
+      "page_or_section": "Official summary; July–December 2025",
+      "notes": "EU monthly reach and removals; number of comments included for first time."
+    },
+    {
+      "id": 7,
+      "organization": "TikTok",
+      "title": "Seventh DSA Transparency Report on Content Moderation in Europe",
+      "published_date": "2026-08-31",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/digital-services-act-our-seventh-transparency-report-on-content-moderation-in-europe?lang=en-150",
+      "page_or_section": "Official summary; January–June 2026",
+      "notes": "EU monthly reach, removals and automated moderation."
+    },
+    {
+      "id": 8,
+      "organization": "Kuaishou Technology / HKEX",
+      "title": "Third Quarter 2026 Results",
+      "published_date": "2026-11-19",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900310.pdf",
+      "page_or_section": "Operating Metrics and Business Review (Kuaishou App / live streaming)",
+      "notes": "Only Kuaishou data; reported quarterly average users and revenue."
+    },
+    {
+      "id": 9,
+      "organization": "TikTok USDS Joint Venture LLC",
+      "title": "Announcement from the new TikTok USDS Joint Venture LLC",
+      "published_date": "2026-01-23",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+      "page_or_section": "Establishment; ownership, mandate and global interoperability",
+      "notes": "19.9% relates to USDS JV, not ByteDance stake in all TikTok operations."
+    },
+    {
+      "id": 10,
+      "organization": "The White House",
+      "title": "Saving TikTok While Protecting National Security",
+      "published_date": "2025-09-25",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/",
+      "page_or_section": "Executive Order; qualified divestiture framework",
+      "notes": "Official US framework, separately from January JV announcement."
+    },
+    {
+      "id": 11,
+      "organization": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "published_date": "2026-12-17",
+      "accessed_date": "2026-12-25",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+      "page_or_section": "PDF pp.1–2; decision and remedy deadline",
+      "notes": "Commission decision and requested changes, not a final judicial outcome."
+    },
+    {
+      "id": 12,
+      "organization": "TikTok",
+      "title": "Response to the European Commission’s Decision about DSA Obligations",
+      "published_date": "2026-12-17",
+      "accessed_date": "2026-12-25",
+      "url": "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations?lang=en-150",
+      "page_or_section": "Platform response",
+      "notes": "Company disputes decision and says it will appeal."
+    },
+    {
+      "id": 13,
+      "organization": "SAMR / CAC",
+      "title": "直播电商监督管理办法 / Measures for Supervision and Administration of Live-streaming E-commerce",
+      "published_date": "2025-12-18",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_ce66ea61fcec4583b5dbd677f470088b.html",
+      "page_or_section": "Art. 6, 9–10, 34, 37; effective 2026-02-01",
+      "notes": "Published official order jointly by SAMR and CAC; mainland China."
+    },
+    {
+      "id": 14,
+      "organization": "CAC",
+      "title": "网信部门从严整治短视频虚假人设乱象",
+      "published_date": "2026-12-22",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.cac.gov.cn/2026-12/22/c_1799610864709197.htm",
+      "page_or_section": "Enforcement notice; AI-generated personas and misleading narratives",
+      "notes": "Cross-platform enforcement; isolated incidents not population rates."
+    },
+    {
+      "id": 15,
+      "organization": "ByteDance / Dreamina",
+      "title": "Giving creators more control with Dreamina Seedance 2.5 and Dola Seedream 5.0 Pro",
+      "published_date": "2026-07-31",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.bytedance.com/newsroom/dreamina-seedance-2-5-dola-seedream-5",
+      "page_or_section": "Consumer creator tools; rollout scope and eligibility",
+      "notes": "Product rollout announcement; not usage or revenue results."
+    }
+  ]
+}

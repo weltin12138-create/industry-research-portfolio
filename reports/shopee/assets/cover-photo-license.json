@@ -1,0 +1,23 @@
+{
+  "title": "5 Science Park Drive (Shopee), Singapore (2025) - img 03.jpg",
+  "creator": "Chainwit.",
+  "rights_holder": "Chainwit.",
+  "source_url": "https://commons.wikimedia.org/wiki/File:5_Science_Park_Drive_(Shopee),_Singapore_(2025)_-_img_03.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/5_Science_Park_Drive_%28Shopee%29%2C_Singapore_%282025%29_-_img_03.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_conditions": "Attribution, source/license link, edits; no endorsement. Photograph separate from text.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2025年新加坡Shopee总部建筑实拍。",
+  "context_en": "Shopee head office, Singapore, 2025.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "09dce76be747909dd2d64ceb259b825600e0116de4ce41367e7472dea9d145f3",
+  "original_sha256": "959b705f69f8c6ae7fcf6e01a87fa256d54a3e4bd6a9712efef26ec2930457ad",
+  "changes": "Aspect crop (0, 152, 4032, 2871) from 4032x3024, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

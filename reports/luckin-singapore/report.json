@@ -1,0 +1,800 @@
+{
+  "slug": "luckin-singapore",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "新加坡连锁咖啡",
+  "industry_en": "Singapore coffee retail",
+  "title_zh": "瑞幸咖啡在新加坡的本地经营",
+  "title_en": "Luckin Coffee in Singapore: Local Store Economics",
+  "keywords_zh": [
+    "连锁咖啡",
+    "新加坡消费",
+    "本地产品",
+    "数字自提",
+    "餐饮人力",
+    "单店经济性"
+  ],
+  "keywords_en": [
+    "Coffee chains",
+    "Singapore consumers",
+    "Local products",
+    "Mobile pickup",
+    "Food-service labour",
+    "Store economics"
+  ],
+  "color": "#1B5D74",
+  "pale": "#E4F1F4",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：Luckin Coffee Ngee Ann City.jpg，Choo Yut Shing；CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；https://commons.wikimedia.org/wiki/File:Luckin_Coffee_Ngee_Ann_City.jpg。等比轻裁；2023年新加坡义安城外门店，人物为非特写背景。仅作主题示意，摄影者与企业无研究结论背书。",
+  "cover_credit_en": "Cover: Luckin Coffee Ngee Ann City.jpg; Choo Yut Shing; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); https://commons.wikimedia.org/wiki/File:Luckin_Coffee_Ngee_Ann_City.jpg. Small aspect-ratio crop; Luckin Coffee store outside Ngee Ann City, Singapore, 2023 (people incidental, not portraits). Editorial illustration only; no endorsement implied.",
+  "scope_zh": "报告只讨论新加坡市场，货币以新加坡元（S$）计。采用公司本地披露、公共统计及政府规定；历史促销保留适用时段，当前网页报价仅代表访问时公开条款。公司未单独披露当地营收、单店利润和实际复购率，算例均为作者假设，不代表瑞幸预算或实际业绩。",
+  "scope_en": "The research is limited to Singapore, with monetary figures in Singapore dollars (S$). It uses local company disclosures, official statistics and government rules. Historical offers retain their original dates; live webpage offers represent the terms publicly stated when accessed. Local revenue, outlet earnings and repeat rates were not separately disclosed to this research. Scenarios are illustrative, not Luckin budgets or actual results.",
+  "sections": [
+    {
+      "heading_zh": "新加坡市场的扩张",
+      "heading_en": "Expansion within Singapore",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "瑞幸自2023年进入新加坡，2026年9月28日在武吉士（Bugis）开出当地第100家门店。公司当时披露累计交易顾客超过190万人，本地团队员工超过860人。第三季度末，新加坡自营店数量已达103家，2025年末为81家。当地门店覆盖商务区、住宅区、交通枢纽、医院与校园，分别对应通勤、社区与不同日间消费需求。[1][2][5]",
+          "en": "Luckin entered Singapore in 2023 and opened its 100th local store in Bugis on 28 September 2026. It reported more than 1.9 million cumulative transacting customers and a local team of over 860 people at the milestone. Its self-operated Singapore estate reached 103 stores at Q3 end, compared with 81 at end-2025. Commercial districts, residential estates, transport hubs, hospitals and universities offer different commuting, neighbourhood and daytime consumption occasions. [1][2][5]"
+        },
+        {
+          "type": "table",
+          "title_zh": "新加坡自营门店的增长",
+          "title_en": "Singapore self-operated footprint",
+          "unit_zh": "家；2025年末和2026季度末",
+          "unit_en": "Stores; end-2025 and 2026 quarter ends",
+          "headers_zh": [
+            "时点",
+            "新加坡自营",
+            "变化依据"
+          ],
+          "headers_en": [
+            "Period end",
+            "Singapore self-operated",
+            "Basis"
+          ],
+          "rows_zh": [
+            [
+              "2025年末",
+              "81",
+              "年报"
+            ],
+            [
+              "2026 Q1",
+              "82",
+              "Q2增加7家、期末89家倒算"
+            ],
+            [
+              "2026 Q2",
+              "89",
+              "Q3增加14家、期末103家倒算"
+            ],
+            [
+              "2026 Q3",
+              "103",
+              "三季度业绩会"
+            ]
+          ],
+          "rows_en": [
+            [
+              "End 2025",
+              "81",
+              "Annual report"
+            ],
+            [
+              "Q1 2026",
+              "82",
+              "Derived using Q2 +7 to 89"
+            ],
+            [
+              "Q2 2026",
+              "89",
+              "Derived using Q3 +14 to 103"
+            ],
+            [
+              "Q3 2026",
+              "103",
+              "Q3 earnings call"
+            ]
+          ],
+          "source_zh": "[2][3][4][5] 新加坡门店数及季度净开业",
+          "source_en": "[2][3][4][5] Singapore store count and net openings"
+        },
+        {
+          "type": "p",
+          "zh": "九个月间门店数量增加约27.2%，而9月的累计交易顾客和团队人数使用不同计量时点，也不等于当月活跃客户或全职等价人数。公司未公开新加坡地区完整的累计收入或单店利润数据。衡量当地扩店质量，应优先取得每个商圈的新增订单、同店销售、租金和人员排班信息，而不以集团收入分摊到当地门店。",
+          "en": "The outlet count rose about 27.2% over nine months. The cumulative customer and team disclosures use a different measurement point and do not establish monthly active customers or full-time-equivalent staff. Public materials reviewed do not provide complete Singapore revenue or outlet earnings. Catchment-level incremental orders, comparable sales, rent and roster data are the relevant tests of local expansion quality."
+        },
+        {
+          "type": "bars",
+          "title_zh": "新加坡门店季度净增",
+          "title_en": "Singapore net store additions",
+          "unit_zh": "家；季度净增；按期末数差值重建",
+          "unit_en": "Net stores per quarter; quarterly end-count differences",
+          "labels_zh": [
+            "2026 Q1",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "labels_en": [
+            "Q1 2026",
+            "Q2 2026",
+            "Q3 2026"
+          ],
+          "values": [
+            1,
+            7,
+            14
+          ],
+          "source_zh": "[2][3][4][5] 季度净开业及期末数差值",
+          "source_en": "[2][3][4][5] Net openings and changes in quarter-end counts"
+        }
+      ]
+    },
+    {
+      "heading_zh": "本地顾客与餐饮需求",
+      "heading_en": "Local consumers and food-service demand",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新加坡统计局公布，2026年8月咖啡馆（Cafes）销售额同比下降5.3%。12月7日发布的10月数据显示，咖啡馆销售额同比增长3.1%，全部餐饮服务销售额同比增长0.8%，餐饮堂食场所内部不同类别的消费变化有明显差异。这些以当前价格衡量的销售额会同时受到实际消费量和价格变化影响，不能直接表示咖啡杯数的同比变化。[6][7]",
+          "en": "Singapore’s Department of Statistics reported that cafe sales fell 5.3% year on year in August 2026. Its October release, published 7 December, showed cafes up 3.1% and food and beverage services overall up 0.8%, with differing trends across establishment types. These current-price sales measures reflect both price and quantity changes; they are not measures of cups sold. [6][7]"
+        },
+        {
+          "type": "table",
+          "title_zh": "2026年10月部分餐饮类别销售变化",
+          "title_en": "October 2026 sales by selected food-service categories",
+          "unit_zh": "同比百分比；新加坡统计局现价销售指数",
+          "unit_en": "Year-on-year percent; Singapore current-price sales indices",
+          "headers_zh": [
+            "类别",
+            "同比"
+          ],
+          "headers_en": [
+            "Category",
+            "YoY"
+          ],
+          "rows_zh": [
+            [
+              "快餐",
+              "+7.0%"
+            ],
+            [
+              "餐饮承办服务",
+              "+4.9%"
+            ],
+            [
+              "咖啡馆",
+              "+3.1%"
+            ],
+            [
+              "全部餐饮服务",
+              "+0.8%"
+            ],
+            [
+              "餐厅",
+              "−0.5%"
+            ],
+            [
+              "食阁及其他餐饮场所",
+              "−2.5%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Fast food outlets",
+              "+7.0%"
+            ],
+            [
+              "Food caterers",
+              "+4.9%"
+            ],
+            [
+              "Cafes",
+              "+3.1%"
+            ],
+            [
+              "Total F&B services",
+              "+0.8%"
+            ],
+            [
+              "Restaurants",
+              "−0.5%"
+            ],
+            [
+              "Food courts and other eating places",
+              "−2.5%"
+            ]
+          ],
+          "source_zh": "[7] 新加坡统计局10月餐饮服务指数",
+          "source_en": "[7] Department of Statistics October F&B Services Index"
+        },
+        {
+          "type": "p",
+          "zh": "同期全部餐饮服务销售额约17亿新加坡元，线上销售比例估计为21.7%。该比例属于整体餐饮服务，包含多种店型；判断瑞幸的移动点单表现，需要当地订单明细。移动点单减少现场收款及等候环节，但在办公区上下班尖峰期间，取餐动线和备餐能力是否足够，才直接决定消费者是否愿意再次使用。[7][13]",
+          "en": "Total October food-service sales were estimated at S$1.7 billion, of which online sales represented an estimated 21.7%. This covers the whole sector and many formats. Luckin’s mobile ordering performance requires its own local records. Advance ordering can remove on-site payment and waiting steps, while pickup layout and preparation capacity during peaks affect whether commuters return. [7][13]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "本地化产品与消费频次",
+      "heading_en": "Local product choices and repeat purchases",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "公司在9月新加坡百店公告中列举当地累计推出超过130款创新产品，包括班兰、黑糖和Milo等当地及东南亚口味系列；椰拿铁与小黄油拿铁各累计售出超过200万杯。产品数量体现研发与供给广度，单品累计销量体现消费者购买历史，均需要结合上市时间、门店数和实际复购来理解。[1]",
+          "en": "The September 100-store announcement reported more than 130 innovative products launched locally, including pandan, brown sugar and Milo-inspired lines. Coconut Latte and Little Butter Latte had each exceeded two million cups in cumulative Singapore sales. Product counts reflect breadth of supply; cumulative volumes reflect purchasing over time. Launch dates, store coverage and repeat purchases are needed to interpret the strength of any individual product. [1]"
+        },
+        {
+          "type": "p",
+          "zh": "瑞幸当地产品页还称，小黄油拿铁在其2024年新加坡上市产品的28天复购率排名第一，但没有公开对应百分比。不同顾客可能在早餐、下午茶及其他时段选择不同饮品。观察特色产品在限定促销结束后的重复购买、替代其他品项的比例以及实际净收入，更能判断口味创新能否带来额外消费价值。[17]",
+          "en": "The local product page says Little Butter Latte ranked first for 28-day repurchase among Luckin products launched in Singapore in 2024, without disclosing the rate. Breakfast, afternoon and other occasions can favour different drinks. Track repeat buying after the introductory promotion, substitution of existing products and net receipts to assess whether flavour innovation creates additional consumer value. [17]"
+        },
+        {
+          "type": "table",
+          "title_zh": "营养标识对当地产品设计的影响",
+          "title_en": "Implications of local nutrition labelling",
+          "unit_zh": "政府规则与公司披露，分别说明",
+          "unit_en": "Government requirements and company disclosure, separately stated",
+          "headers_zh": [
+            "项目",
+            "公开事实或核验重点"
+          ],
+          "headers_en": [
+            "Item",
+            "Evidence or operating check"
+          ],
+          "rows_zh": [
+            [
+              "政府规则",
+              "瑞幸这类规模的连锁店须按规定标明C/D级现制饮料；不得宣传D级饮料"
+            ],
+            [
+              "瑞幸披露",
+              "公司披露2026年1月起当地菜单饮品的Nutri-Grade评级均为C级或更优"
+            ],
+            [
+              "经营验证",
+              "保持清楚标识、口味接受程度、净收入与复购表现"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Government requirements",
+              "Chains of Luckin’s scale must label freshly prepared C/D drinks; D-grade advertising prohibited"
+            ],
+            [
+              "Luckin disclosure",
+              "From Jan 2026 its menu drinks achieved grade C or better, as stated by the company"
+            ],
+            [
+              "Operating check",
+              "Clear labels, taste acceptance, net receipts and repeat purchase"
+            ]
+          ],
+          "source_zh": "[1][10] 公司本地公告与HealthHub公开规则",
+          "source_en": "[1][10] Local company announcement and official HealthHub guidance"
+        },
+        {
+          "type": "p",
+          "zh": "Nutri-Grade以糖和饱和脂肪含量为重要依据。就瑞幸这类规模的连锁咖啡店，现制饮料须按规定标明C/D级，不得宣传D级饮料；符合上财年营收不超过S$100万且经营点少于10处的较小经营者可豁免相关强制标识。公司披露，自2026年1月起，当地菜单饮品的Nutri-Grade评级均为C级或更优。对新品团队，首先在真实口味偏好和标签清晰的前提下检验需求，再观察调整配方后的重复购买和新增制作成本。不能将C级理解为与A/B等级相同的营养表现。[1][10]",
+          "en": "Nutri-Grade is based on sugar and saturated fat and applies labelling and advertising rules to freshly prepared beverages. Chains of Luckin’s scale must label C/D drinks and cannot advertise grade D drinks; small operators with prior-year revenue not above S$1 million and fewer than 10 premises may be exempt from mandatory labelling. The company said its Singapore menu had achieved grade C or better from January 2026. New products should be tested for taste and clear nutrition information, followed by repeat purchases and incremental preparation costs. Grade C is distinct from grades A and B. [1][10]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "本地竞争与价格选择",
+      "heading_en": "Local competition and price options",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "消费者可以在瑞幸App上提前下单、支付并取餐，也可以通过当地GrabFood配送。其公开下载页显示首杯优惠S$0.99，适用活动条款；2024年9月6日至30日，公司曾为燕麦拿铁推出S$4.50新品推广价。后者是有明确期限的历史促销，不能作2026年12月普通售价。实际门店的菜单和优惠有效期需要在下单前复核。[11][12][13]",
+          "en": "Customers can order and pay in Luckin’s app for collection or use local GrabFood delivery. Its public download page advertised a S$0.99 first drink, subject to relevant terms. From 6–30 September 2024, the chain offered its oat milk latte at a S$4.50 introductory price. That dated launch price is not a December 2026 regular menu price. Actual menu prices and offer validity should be checked at purchase. [11][12][13]"
+        },
+        {
+          "type": "table",
+          "title_zh": "公开价格的消费场景",
+          "title_en": "Public offers and consumption occasions",
+          "unit_zh": "新加坡元；不同商品、购买条件与期间",
+          "unit_en": "S$; different products, purchase terms and periods",
+          "headers_zh": [
+            "平台或品牌",
+            "公开参考",
+            "口径"
+          ],
+          "headers_en": [
+            "Brand",
+            "Published price reference",
+            "Scope"
+          ],
+          "rows_zh": [
+            [
+              "瑞幸",
+              "首杯S$0.99",
+              "访问当日公开App优惠，按条款"
+            ],
+            [
+              "瑞幸",
+              "燕麦拿铁S$4.50",
+              "2024年9月6–30日历史推出价"
+            ],
+            [
+              "星巴克",
+              "早餐套餐S$8起",
+              "含Tall现煮咖啡，非单杯报价"
+            ],
+            [
+              "亚坤",
+              "套餐礼券S$6.30",
+              "未税；另加9% GST；每种实体券至少20张"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Luckin",
+              "S$0.99 first drink",
+              "Public app offer; terms apply"
+            ],
+            [
+              "Luckin",
+              "S$4.50 oat milk latte",
+              "Historical 6–30 Sep 2024 launch offer"
+            ],
+            [
+              "Starbucks",
+              "Breakfast set from S$8",
+              "Includes tall brewed coffee, not single-cup price"
+            ],
+            [
+              "Ya Kun",
+              "S$6.30 set-meal voucher",
+              "Before 9% GST; minimum 20 physical vouchers per type"
+            ]
+          ],
+          "source_zh": "[11][12][14][15] 本地品牌官方公开报价与条件",
+          "source_en": "[11][12][14][15] Local brand offer pages and conditions"
+        },
+        {
+          "type": "p",
+          "zh": "亚坤套餐礼券包括两片咖椰吐司、两个半熟蛋和一杯热咖啡或茶，未税价格为S$6.30，按官网9% GST计算含税金额约S$6.87；该价为每种实体礼券最少订购20张的批量购买条件，不是门店日常售价。星巴克强调可停留、休息的门店空间，早餐套餐也提供移动预订。相比之下，瑞幸较突出快速点单与提取。判断消费者是否会更换购买品牌，应在同一商圈、同一时段，分别比较只想购买一杯饮品与希望同时获得早餐或休息空间的目标用户，而非将几种不同组合的公告价格作为同品价格排名。[14][15][16]",
+          "en": "Ya Kun’s voucher covers kaya toast, two soft-boiled eggs and hot coffee or tea, with 9% GST on the S$6.30 pre-tax price giving approximately S$6.87. Physical vouchers have a minimum order of 20 per type, so this is not the ordinary in-store menu price. Starbucks highlights an environment where customers can stay and relax, and offers mobile ordering for breakfast sets. Luckin emphasises quick ordering and collection. Compare single-drink customers separately from breakfast or sit-down customers in the same catchment and daypart, rather than treating these different bundles as a price ranking for the same product. [14][15][16]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "租金、人力与单店运营",
+      "heading_en": "Rent, labour and outlet operating conditions",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新加坡人力部于2026年3月公布餐饮业渐进式薪金制度（PWM）的新工资安排。自7月1日起，适用的快餐服务柜台员工或厨房助手最低月度总工资（不含加班）为S$2,295，2027年7月起提高至S$2,435，2028年7月起提高至S$2,575。工资档位必须依实际岗位职责、经营场所分类及受制度覆盖情况确定，并考虑额外的加班和雇主支出。[8]",
+          "en": "The Ministry of Manpower announced updated food-service Progressive Wage Model (PWM) levels in March 2026. From 1 July, the applicable minimum gross monthly wage, excluding overtime, for quick-service counter attendants or kitchen assistants is S$2,295, rising to S$2,435 from July 2027 and S$2,575 from July 2028. Actual duties, establishment classification and coverage determine the applicable role. Overtime and employer outlays also need to be budgeted. [8]"
+        },
+        {
+          "type": "table",
+          "title_zh": "快餐服务及饮料档口岗位工资",
+          "title_en": "Quick-service and drink-stall wage schedule",
+          "unit_zh": "新加坡元/月；适用全职岗位总工资，不含加班",
+          "unit_en": "S$ per month; gross wages for applicable full-time roles, excluding overtime",
+          "headers_zh": [
+            "岗位",
+            "2026-07起",
+            "2027-07起",
+            "2028-07起"
+          ],
+          "headers_en": [
+            "Role",
+            "From Jul 2026",
+            "From Jul 2027",
+            "From Jul 2028"
+          ],
+          "rows_zh": [
+            [
+              "食品/饮料档口助手",
+              "2,220",
+              "2,360",
+              "2,500"
+            ],
+            [
+              "快餐柜台员工/厨房助手",
+              "2,295",
+              "2,435",
+              "2,575"
+            ],
+            [
+              "快餐厨师",
+              "2,470",
+              "2,610",
+              "2,750"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Food/drink stall assistant",
+              "2,220",
+              "2,360",
+              "2,500"
+            ],
+            [
+              "Quick-service counter attendant/kitchen assistant",
+              "2,295",
+              "2,435",
+              "2,575"
+            ],
+            [
+              "Quick-service cook",
+              "2,470",
+              "2,610",
+              "2,750"
+            ]
+          ],
+          "source_zh": "[8] MOM工资安排表；非瑞幸实际工资",
+          "source_en": "[8] MOM schedule, not Luckin payroll levels"
+        },
+        {
+          "type": "p",
+          "zh": "新加坡市区重建局（URA）2026年10月报告显示，第三季度零售空间租金指数环比上涨0.7%，第二季度环比上涨0.6%。写字楼附属店、商场零售空间与地铁附近点位的实际租赁条件可能相差较大。这是全国私营零售空间指数，不等于瑞幸门店实际租金。评估点位应将面积、营业时间、装修与有效租赁期限结合，避免依靠全国平均增速估算一个具体商圈的支出。[9]",
+          "en": "URA’s October 2026 property release reported a 0.7% quarter-on-quarter rise in the retail-space rental index in Q3, following 0.6% in Q2. An office-adjacent kiosk, shopping-mall unit and transit location may have very different lease terms. This is an official private retail-space index, not Luckin outlet rent. Site assessment should combine floor area, opening hours, fit-out and effective lease tenure rather than inferring the rent of a particular unit from the national index. [9]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "单店保本与工资敏感性",
+      "heading_en": "Store break-even and wage sensitivity",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "假设一家快速自提店每月营业30天，配置6名等价全职柜台员工（作者设定），以2026年7月起的S$2,295工资档位作为情景锚点。假设其他雇主及排班相关支出为总工资20%，月租S$8,500，其他固定现金支出S$4,000。工资及附加支出按S$16,524计，月度固定现金合计S$29,024。单杯净收入假设S$4.50（税费及优惠后净额，非现行菜单价格），变动成本S$1.65，因此每杯边际贡献S$2.85。",
+          "en": "Consider an illustrative quick-service pickup store trading 30 days a month with six full-time-equivalent counter positions. The July 2026 PWM rate of S$2,295 provides the wage anchor; the positions and other inputs are author assumptions. Add employer and roster-related outlays equal to 20% of wages, rent of S$8,500 and other fixed cash outlays of S$4,000. Labour and related costs total S$16,524 and fixed cash costs total S$29,024 per month. Assume S$4.50 net receipts per cup after tax and discounts, not a quoted current menu price, and S$1.65 variable costs, giving S$2.85 per cup of contribution."
+        },
+        {
+          "type": "table",
+          "title_zh": "日均销量与固定支出后现金",
+          "title_en": "Daily cup sales and cash after fixed outlays",
+          "unit_zh": "新加坡元；单店每月，作者情景",
+          "unit_en": "S$; illustrative monthly single-store model",
+          "headers_zh": [
+            "条件",
+            "日均杯数",
+            "月固定现金",
+            "固定支出后结余"
+          ],
+          "headers_en": [
+            "Case",
+            "Cups/day",
+            "Monthly fixed cash",
+            "Surplus"
+          ],
+          "rows_zh": [
+            [
+              "基准：S$4.50净价",
+              "360",
+              "29,024",
+              "1,756"
+            ],
+            [
+              "低客流：S$4.50净价",
+              "330",
+              "29,024",
+              "−809"
+            ],
+            [
+              "价格下降：S$4.20净价",
+              "360",
+              "29,024",
+              "−1,484"
+            ],
+            [
+              "2027新工资：S$4.50净价",
+              "360",
+              "30,032",
+              "748"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Base: S$4.50 net receipts",
+              "360",
+              "29,024",
+              "1,756"
+            ],
+            [
+              "Lower demand: S$4.50 net",
+              "330",
+              "29,024",
+              "−809"
+            ],
+            [
+              "Lower net price: S$4.20",
+              "360",
+              "29,024",
+              "−1,484"
+            ],
+            [
+              "2027 wage rate: S$4.50 net",
+              "360",
+              "30,032",
+              "748"
+            ]
+          ],
+          "source_zh": "[8] 工资锚点；其他输入及测算为作者假设",
+          "source_en": "[8] Wage anchor; remaining inputs and scenarios are author assumptions"
+        },
+        {
+          "type": "p",
+          "zh": "按基准参数，每日保本销量为340杯（向上取整）；若采用2027年工资档位并保留同等排班及附加成本假设，固定现金支出增加S$1,008，每日保本量升至352杯。基准店360杯的月现金结余S$1,756在新工资条件下剩S$748；若单杯净收入降至S$4.20，即使仍卖360杯，已经出现S$1,484短缺。当地经营应同时跟踪净回款、日间销量和排班，而非用新品标价或单纯客流判断表现。",
+          "en": "The base inputs require 340 cups per day, rounding up to break even. At the 2027 wage rate with the same staffing and extra-cost assumptions, fixed cash costs increase by S$1,008 and break-even rises to 352 cups. At a daily volume of 360 cups, monthly cash surplus falls from S$1,756 to S$748. A reduction in net receipts to S$4.20 produces a S$1,484 shortfall even at 360 cups per day. Track net receipts, daypart volume and staffing together instead of relying on menu list prices or foot traffic alone."
+        },
+        {
+          "type": "p",
+          "zh": "该模型计算正常营业后的现金结余。开店装修、设备投入、押金和融资还款需要在项目现金预算中另行列出，员工工资也应根据实际工时、岗位和制度覆盖调整。管理者可优先测算相同地区店面的已签租金、工作日与周末单量，并设定不同营业时段的实际人员需求。",
+          "en": "The model covers monthly operating surplus after fixed cash outlays. Fit-out, equipment, deposits and financing repayments require separate project cash schedules; payroll must reflect actual hours, duties and PWM coverage. A site team should first collect signed lease costs, weekday and weekend demand and required staffing by opening hour."
+        }
+      ]
+    },
+    {
+      "heading_zh": "首杯促销与复购门槛",
+      "heading_en": "First-drink promotions and repeat-purchase thresholds",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "瑞幸App公开首杯S$0.99优惠，可以降低顾客首次体验成本。为了考察该活动能否持续，假设新加坡某活动获得1,000名首次购买者，首杯不含税且优惠后的净回款为S$0.90，单杯变动成本S$1.65，除此以外还需为每名新客支出S$0.80活动成本。后续正常净回款假设S$4.50，对应单杯贡献S$2.85。假设在观察期内，每名回访者额外购买一杯。",
+          "en": "The public S$0.99 first-drink offer lowers the cost of trial. Consider a Singapore campaign acquiring 1,000 first-time buyers. Assume net first-cup receipts of S$0.90 after tax and discounts, S$1.65 variable cost, and an additional S$0.80 marketing outlay per acquired buyer. Assume subsequent net receipts of S$4.50 and S$2.85 contribution per cup. Each returning customer is assumed to buy one additional cup during the observation period."
+        },
+        {
+          "type": "table",
+          "title_zh": "回访复购比例对活动结余的影响",
+          "title_en": "Campaign economics at different repeat rates",
+          "unit_zh": "新加坡元；1,000名虚拟首购者，作者假设",
+          "unit_en": "S$; hypothetical 1,000 first-time buyers",
+          "headers_zh": [
+            "观察期内购买第二杯的首购者比例",
+            "回访杯数",
+            "首购及复购合计边际结余"
+          ],
+          "headers_en": [
+            "Share buying a second cup",
+            "Repeat cups",
+            "Combined incremental contribution"
+          ],
+          "rows_zh": [
+            [
+              "30%",
+              "300",
+              "−695"
+            ],
+            [
+              "50%",
+              "500",
+              "−125"
+            ],
+            [
+              "60%",
+              "600",
+              "+160"
+            ]
+          ],
+          "rows_en": [
+            [
+              "30%",
+              "300",
+              "−695"
+            ],
+            [
+              "50%",
+              "500",
+              "−125"
+            ],
+            [
+              "60%",
+              "600",
+              "+160"
+            ]
+          ],
+          "source_zh": "Weltin Research 作者假设，以当地首饮公开活动作为场景背景",
+          "source_en": "Weltin Research illustrative assumptions anchored to the local first-drink offer"
+        },
+        {
+          "type": "p",
+          "zh": "首购者人均额外亏缺假设S$1.55，若只计算后续一次购买，当回访购杯比例达到约54.39%时可实现活动边际保本；在1,000人样本内至少需544杯额外购买。若未达到该水平，仍可检查更长时间内的后续购买量及没有促销情况下本来就会购买的顾客比例。上述结果与瑞幸的真实复购率没有直接关系，目的是把首杯补贴与后续消费明确放在同一交易记录中。",
+          "en": "The assumed first-purchase incremental shortfall is S$1.55 per buyer. Counting only one further purchase, the campaign break-even repeat proportion is approximately 54.39%, or at least 544 additional cups in a 1,000-person cohort. If the observed proportion is lower, examine later purchases and whether customers would have ordered even without the offer. These thresholds are not Luckin’s actual repeat rates; they illustrate pairing the first-drink incentive with subsequent purchases."
+        }
+      ]
+    },
+    {
+      "heading_zh": "新加坡扩张的验证方向",
+      "heading_en": "What should be tested next in Singapore",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至2026年三季度，新加坡门店增加及公司披露的本地累计销量说明品牌已经形成一定经营覆盖。新加坡的消费场景、餐饮人力工资规则、租赁环境和饮料营养标识，均应按本地真实条件分析。下一阶段扩张需要回答：新增点位是否提升商圈内整体消费，消费者在促销结束后是否主动回访，销量是否能覆盖当地的现金支出。",
+          "en": "By Q3 2026, the larger Singapore estate and company-reported cumulative drink sales indicate meaningful local coverage. Consumption occasions, food-service wage rules, lease markets and beverage labelling all require Singapore-specific assessment. Expansion now depends on whether new sites lift combined catchment purchases, first-time buyers return after offers end, and volume covers local cash outlays."
+        },
+        {
+          "type": "p",
+          "zh": "优先在商务区、交通节点和住宅商圈分别跟踪净收入、销量和高峰处理效率，检验能否在不延长取餐等待的情况下提高订单。对本地特色产品，应取得上市日期后按门店和客群拆分的复购数据，避免用累计杯数判断不同上市期产品的持续性。对新店现金预算，按实际工资档位及租赁期限检验回收周期，并保留工资与租金上涨情景。",
+          "en": "Track net receipts, volume and peak service performance separately for commercial districts, transit nodes and residential estates. Test growing demand without longer pickup times. For localised products, use repeat purchases by store and cohort after launch rather than cumulative cup counts across products of different ages. For new sites, test fit-out payback at actual wage roles and lease terms, retaining cost-increase scenarios."
+        },
+        {
+          "type": "p",
+          "zh": "若瑞幸能在不依赖持续重度优惠的情况下提高附近客群的复购及订单，并使新增门店月现金持续覆盖固定支出，其新加坡网络扩张就具备更稳健的经济基础。若销量增长主要来自已有门店之间的订单迁移，或首杯优惠长期无法转化为稳定后续购买，则需要将投入优先放在运营效率与成熟门店表现。当地单店数据仍是验证这些判断的首要证据。",
+          "en": "A more durable Singapore expansion case requires stronger repeat demand and local order density without continuing reliance on heavy promotions, as well as persistent cash coverage at new outlets. If growth instead reflects cannibalised orders between existing sites or first-drink offers rarely lead to subsequent purchase, prioritise service efficiency and mature-store results. Local outlet records remain the main evidence needed to distinguish the cases."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Luckin Coffee",
+      "title": "100-Store Milestone in Singapore",
+      "published_date": "2026-09-28",
+      "accessed_date": "2026-12-25",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-celebrates-100-stores-singapore-milestone-building",
+      "page_or_section": "Announcement; Singapore store, customer, product and employment information",
+      "notes": "Local cumulative customers and cup volumes; company promotional data. 100th site in Bugis."
+    },
+    {
+      "id": 2,
+      "organization": "Luckin Coffee",
+      "title": "Q3 2026 Earnings Conference Call",
+      "published_date": "2026-11-03",
+      "accessed_date": "2026-12-25",
+      "url": "https://investor.luckincoffee.com/static-files/029480d6-bf15-461b-b430-1e2e96563359#page=5",
+      "page_or_section": "CEO prepared remarks, PDF pp.4–5",
+      "notes": "103 self-operated Singapore stores, period-end September; management assessment of economics, no numerical local margin."
+    },
+    {
+      "id": 3,
+      "organization": "Luckin Coffee / SEC",
+      "title": "Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-03",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926121665/tm2628441d1_ex99-1.htm",
+      "page_or_section": "Net new stores by market",
+      "notes": "14 net Singapore openings during Q3; end count confirmed by earnings call."
+    },
+    {
+      "id": 4,
+      "organization": "Luckin Coffee / SEC",
+      "title": "Second Quarter 2026 Financial Results",
+      "published_date": "2026-08-03",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926089437/tm2621683d1_ex99-1.htm",
+      "page_or_section": "Operating highlights, local net new openings",
+      "notes": "7 Singapore net openings in Q2."
+    },
+    {
+      "id": 5,
+      "organization": "Luckin Coffee / SEC",
+      "title": "2025 Annual Report, Form 20-F",
+      "published_date": "2026-03-27",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+      "page_or_section": "Item 4, store network",
+      "notes": "81 Singapore self-operated outlets at 31 Dec 2025."
+    },
+    {
+      "id": 6,
+      "organization": "Singapore Department of Statistics",
+      "title": "Retail Sales and Food & Beverage Services Index, August 2026",
+      "published_date": "2026-10-05",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.singstat.gov.sg/news/monthly-retail-sales-index-and-food-beverage-services-index-aug2026",
+      "page_or_section": "F&B services, cafes current-price YoY change",
+      "notes": "Singapore category data; -5.3% August cafes."
+    },
+    {
+      "id": 7,
+      "organization": "Singapore Department of Statistics",
+      "title": "Retail Sales and Food & Beverage Services Index, October 2026",
+      "published_date": "2026-12-07",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.singstat.gov.sg/news/monthly-retail-sales-index-and-food-beverage-services-index-oct2026",
+      "page_or_section": "F&B services; latest October release",
+      "notes": "Current-price sales; not changes in cups sold."
+    },
+    {
+      "id": 8,
+      "organization": "Singapore Ministry of Manpower",
+      "title": "Food Services PWM 2026 to 2028",
+      "published_date": "2026-03-16",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0316-government-accepts-tcf-recommendations-on-food-services-pwm-2026-to-2028",
+      "page_or_section": "Table 1, Category A quick-service food establishments",
+      "notes": "Gross wage floors excluding overtime; actual duties and coverage apply."
+    },
+    {
+      "id": 9,
+      "organization": "Singapore Urban Redevelopment Authority",
+      "title": "Release of 3rd Quarter 2026 Real Estate Statistics",
+      "published_date": "2026-10-23",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.ura.gov.sg/news/media/pr26-73/",
+      "page_or_section": "Retail space rental indices",
+      "notes": "Private retail rental index change; no Luckin lease terms."
+    },
+    {
+      "id": 10,
+      "organization": "Singapore Health Promotion Board / HealthHub",
+      "title": "Make Better Drink Choices With Nutri-Grade",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.healthhub.sg/programmes/nutrition-hub/nutri-grade-mark/",
+      "page_or_section": "Labelling of fresh drinks; advertising restrictions",
+      "notes": "Official consumer-facing requirements; rules effective for fresh drinks from 30 Dec 2023."
+    },
+    {
+      "id": 11,
+      "organization": "Luckin Coffee Singapore",
+      "title": "Oat Milk Series Launch",
+      "published_date": "2024-09-06",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.luckincoffee.com/newsroom/detail?title=LUCKIN+COFFEE+LAUNCHES+NEW+OAT+MILK+SERIES%3A+YOUR+NEW+GO-TO+OAT+MILK+LATTE+AT+AN+UNBEATABLE+PRICE",
+      "page_or_section": "Launch price and promotion dates",
+      "notes": "S$4.50 until September 30 2024; historical offer."
+    },
+    {
+      "id": 12,
+      "organization": "Luckin Coffee Singapore",
+      "title": "App download and promotions",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.luckincoffee.com/app/download",
+      "page_or_section": "First drink promotion and advance order",
+      "notes": "Public first cup offer of S$0.99; terms apply; accessed 25 Dec 2026."
+    },
+    {
+      "id": 13,
+      "organization": "Luckin Coffee Singapore",
+      "title": "Frequently Asked Questions",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.luckincoffee.com/faq",
+      "page_or_section": "Ordering and delivery",
+      "notes": "Mobile sign-up/payment and GrabFood delivery; access 25 Dec 2026."
+    },
+    {
+      "id": 14,
+      "organization": "Starbucks Singapore",
+      "title": "Breakfast Club",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.starbucks.com.sg/menu/food/starbucks-breakfast-club",
+      "page_or_section": "Breakfast sets",
+      "notes": "Starting S$8 incl tall brewed coffee; not stand-alone coffee pricing."
+    },
+    {
+      "id": 15,
+      "organization": "Ya Kun Singapore",
+      "title": "Frequently Asked Questions",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://app.yakun.com/faq",
+      "page_or_section": "Physical set-meal vouchers",
+      "notes": "S$6.30 subject to 9% GST; minimum order applies for physical vouchers."
+    },
+    {
+      "id": 16,
+      "organization": "Starbucks Singapore",
+      "title": "Starbucks Singapore local profile",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.starbucks.com.sg/about-us/starbucks-singapore",
+      "page_or_section": "Customer experience and seating",
+      "notes": "Local licensed operating model and store experience; no revenue or unit margin attributed."
+    },
+    {
+      "id": 17,
+      "organization": "Luckin Coffee Singapore",
+      "title": "Signature Lattes",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.luckincoffee.com/menu/signature-lattes",
+      "page_or_section": "Little Butter Latte product note",
+      "notes": "Company page reports best 28-day repurchase rank among its Singapore 2024 launches, no absolute percentage."
+    }
+  ]
+}

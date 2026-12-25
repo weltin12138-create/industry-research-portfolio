@@ -1,0 +1,764 @@
+{
+  "slug": "hworld",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "中国连锁酒店",
+  "industry_en": "China hotel chains",
+  "title_zh": "华住中国的酒店网络与单房收益",
+  "title_en": "H World China: Hotel Network Growth and Room Economics",
+  "keywords_zh": [
+    "连锁酒店",
+    "同店经营",
+    "平均房价",
+    "出租率",
+    "特许经营",
+    "单房收益"
+  ],
+  "keywords_en": [
+    "Hotel chains",
+    "Same-hotel performance",
+    "Average room rate",
+    "Occupancy",
+    "Franchising",
+    "RevPAR"
+  ],
+  "color": "#725F87",
+  "pale": "#F1ECF6",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：Modern double bed in a decorated hotel room.jpg，Shixart1985，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；https://commons.wikimedia.org/wiki/File:Modern_double_bed_in_a_decorated_hotel_room.jpg。等比裁剪及缩放。酒店客房场景，仅为行业示意，非华住案例门店。",
+  "cover_credit_en": "Cover: Modern double bed in a decorated hotel room.jpg; Shixart1985; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); https://commons.wikimedia.org/wiki/File:Modern_double_bed_in_a_decorated_hotel_room.jpg. Aspect-ratio crop and resizing. Guest room scene for industry illustration; not an H World property.",
+  "sections": [
+    {
+      "heading_zh": "酒店需求与网络扩张",
+      "heading_en": "Hotel demand and network growth",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，华住中国全部在营酒店的每间可售客房收入（RevPAR）为256元，与上年同期255元接近；但在持续运营至少18个月的可比酒店中，该指标同比下降4.4%，至248元。华住中国季末共有13,906家酒店；作为范围对照，集团全球网络由上年同期12,702家增至14,026家（约+10.4%），其中120家属于华住国际（HWI，中国境外）；全球酒店交易流水同比增长11.3%至340亿元。规模增长和成熟酒店的房间经营出现分化。[1][2]",
+          "en": "In Q3 2026, blended revenue per available room (RevPAR) at H World China hotels was RMB256, close to RMB255 a year earlier. Yet the matched hotels operating for at least 18 months experienced a 4.4% decline to RMB248. HWC operated 13,906 properties at quarter end. As separate context, the Group’s worldwide estate grew from 12,702 to 14,026 hotels (about +10.4%), of which 120 belonged to HWI (outside China); worldwide hotel turnover rose 11.3% to RMB34 billion. The expanding network and mature hotels therefore tell different stories. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "华住中国全部酒店的经营指标",
+          "title_en": "Operating metrics across H World China",
+          "unit_zh": "人民币元/房夜；出租率为百分比",
+          "unit_en": "RMB per room night; occupancy in percent",
+          "headers_zh": [
+            "指标",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Metric",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "平均房价（ADR）",
+              "304",
+              "298",
+              "309"
+            ],
+            [
+              "出租率",
+              "84.1%",
+              "79.8%",
+              "82.6%"
+            ],
+            [
+              "每间可售客房收入",
+              "255",
+              "238",
+              "256"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Average daily room rate (ADR)",
+              "304",
+              "298",
+              "309"
+            ],
+            [
+              "Occupancy",
+              "84.1%",
+              "79.8%",
+              "82.6%"
+            ],
+            [
+              "RevPAR",
+              "255",
+              "238",
+              "256"
+            ]
+          ],
+          "source_zh": "[1] 华住中国全部酒店运营指标",
+          "source_en": "[1] H World China operating metrics"
+        },
+        {
+          "type": "p",
+          "zh": "酒店顾客可以大致按出行目的分为商务、旅游及短期探亲等需求。一次住宿要经过预订、入住和离店结算，实际售出的房夜和最终净房价决定客房收入。在华住中国样本里，平均房价提高的部分抵消了出租率回落；新增酒店、升级后的品牌组合及房间供给会进一步影响全网络平均水平。因此需要把整体运营与同店运营分别跟踪。",
+          "en": "Business travel, leisure and visits to family generate different booking patterns. Each stay involves booking, check-in and settlement; room nights actually sold and realised room rates determine room revenue. The higher blended room rate partly offset softer occupancy at H World China. New properties and changes in the brand mix also affect the network average, making separate tracking of blended and same-hotel results essential."
+        }
+      ]
+    },
+    {
+      "heading_zh": "同店压力来自房价与出租率",
+      "heading_en": "Pricing and occupancy in mature hotels",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "对相同酒店样本，平均房价指每间已出租客房的平均收入，出租率指已出租房夜占可售房夜的比例。华住的10,150家可比酒店，平均房价从304元降至300元，出租率由85.3%降至82.6%；两项同时下降推低了每间可售客房收入。经济型与中档及以上酒店的下降幅度接近，但出租率变化不同。[1]",
+          "en": "For a matched hotel sample, ADR measures revenue per occupied room and occupancy the share of available room nights sold. Across H World’s 10,150 comparable hotels, ADR fell from RMB304 to RMB300 and occupancy from 85.3% to 82.6%. Both changes reduced RevPAR. The declines were similar for economy and higher-tier hotels, but changes in occupancy differed. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "运营至少18个月的可比酒店",
+          "title_en": "Matched hotels operating at least 18 months",
+          "unit_zh": "人民币元；出租率为百分比；2025 Q3→2026 Q3",
+          "unit_en": "RMB; occupancy in percent; Q3 2025 to Q3 2026",
+          "headers_zh": [
+            "酒店档次",
+            "样本数",
+            "平均房价",
+            "出租率",
+            "RevPAR"
+          ],
+          "headers_en": [
+            "Hotel class",
+            "Hotels",
+            "ADR",
+            "Occupancy",
+            "RevPAR"
+          ],
+          "rows_zh": [
+            [
+              "经济型",
+              "4,790",
+              "231→228",
+              "86.2→83.2%",
+              "199→190"
+            ],
+            [
+              "中档、中高档及其他",
+              "5,360",
+              "354→349",
+              "84.6→82.2%",
+              "299→287"
+            ],
+            [
+              "全部",
+              "10,150",
+              "304→300",
+              "85.3→82.6%",
+              "259→248"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Economy",
+              "4,790",
+              "231→228",
+              "86.2→83.2%",
+              "199→190"
+            ],
+            [
+              "Midscale, upper-midscale and others",
+              "5,360",
+              "354→349",
+              "84.6→82.2%",
+              "299→287"
+            ],
+            [
+              "Total",
+              "10,150",
+              "304→300",
+              "85.3→82.6%",
+              "259→248"
+            ]
+          ],
+          "source_zh": "[1] 按档次划分的同店运营指标",
+          "source_en": "[1] Matched hotel data by class"
+        },
+        {
+          "type": "p",
+          "zh": "按表中取整后的总样本平均房价与出租率测算，房价下降4元在原出租率下影响约−3.4元；出租率下降2.7个百分点在本期房价下影响约−8.1元。两个因素合计减少约11.5元，与公司披露值约11元的下降方向和量级一致。由此可见，维持出租率是当前经营中的重要问题，单纯以涨价弥补收入下降可能进一步影响成交。",
+          "en": "Using rounded ADR and occupancy in the total matched sample, a RMB4 reduction in ADR at the old occupancy accounts for about RMB3.4, while the 2.7-percentage-point occupancy decline at current ADR accounts for about RMB8.1. The combined RMB11.5 decrease agrees in direction and order of magnitude with the reported approximately RMB11 decline. Occupancy recovery is therefore an important operating question; raising prices alone can put further pressure on bookings."
+        },
+        {
+          "type": "bars",
+          "title_zh": "成熟酒店每间可售客房收入的下降因素",
+          "title_en": "Drivers of the decline in matched-hotel RevPAR",
+          "unit_zh": "人民币元/可售房夜；下降金额的绝对值；根据公告取整数据推算",
+          "unit_en": "RMB per available room night; magnitude of declines; calculated from rounded disclosures",
+          "labels_zh": [
+            "房价下降影响",
+            "出租率下降影响"
+          ],
+          "labels_en": [
+            "Lower ADR",
+            "Lower occupancy"
+          ],
+          "values": [
+            3.41,
+            8.1
+          ],
+          "source_zh": "[1] 同店房价与出租率；作者测算，合计下降约11.51元",
+          "source_en": "[1] Matched ADR and occupancy; decline totals about RMB11.51"
+        }
+      ]
+    },
+    {
+      "heading_zh": "加盟管理模式与收入结构",
+      "heading_en": "Managed and franchised hotels in the revenue mix",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华住在中国境内当季新开664家酒店，关闭175家；其中管理加盟及特许经营（M&F）净增497家，租赁及自有酒店净减8家。季末，中国境内13,906家在营酒店中，13,430家属于M&F模式。品牌、会员及预订体系能够覆盖更多由合作方经营或出资建设的酒店，而收入确认取决于具体合同。[1]",
+          "en": "H World China opened 664 hotels and closed 175 in the quarter. Manachised and franchised hotels increased by a net 497, while leased and owned hotels declined by eight. Of 13,906 domestic hotels at quarter end, 13,430 operated in the M&F model. Brand, membership and booking infrastructure can therefore reach more partner-operated or funded hotels, with revenues determined by the relevant contracts. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "集团收入结构的变化",
+          "title_en": "Change in group revenue mix",
+          "unit_zh": "人民币百万元；集团收入",
+          "unit_en": "RMB million; consolidated revenue",
+          "headers_zh": [
+            "业务",
+            "2025 Q3",
+            "2026 Q3",
+            "增量"
+          ],
+          "headers_en": [
+            "Activity",
+            "2025 Q3",
+            "2026 Q3",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "租赁及自有酒店",
+              "3,487",
+              "3,229",
+              "−258"
+            ],
+            [
+              "管理加盟及特许经营",
+              "3,309",
+              "4,159",
+              "+850"
+            ],
+            [
+              "其他收入",
+              "165",
+              "362",
+              "+197"
+            ],
+            [
+              "总收入",
+              "6,961",
+              "7,750",
+              "+789"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Leased and owned hotels",
+              "3,487",
+              "3,229",
+              "−258"
+            ],
+            [
+              "Manachised and franchised hotels",
+              "3,309",
+              "4,159",
+              "+850"
+            ],
+            [
+              "Other",
+              "165",
+              "362",
+              "+197"
+            ],
+            [
+              "Total",
+              "6,961",
+              "7,750",
+              "+789"
+            ]
+          ],
+          "source_zh": "[1] 集团季度收入构成",
+          "source_en": "[1] Quarterly group revenue"
+        },
+        {
+          "type": "p",
+          "zh": "管理加盟及特许经营占集团收入的比例由47.5%提高至53.7%，该业务增量8.50亿元，超过集团总增量7.89亿元。游客在加盟酒店支付的房费可能进入业主账面；华住确认的加盟及管理收入与整家酒店交易流水属于不同层次。公司在三季度披露的340亿元酒店流水，涵盖客房及非客房交易，集团收入77.50亿元则对应自身会计确认范围。[1]",
+          "en": "M&F rose from 47.5% to 53.7% of group revenue and supplied RMB850 million of growth, exceeding the group’s RMB789 million increment. Room receipts at a franchised hotel may be recognised by its owner; H World’s managed and franchised revenue is a different layer of activity. The reported RMB34 billion of hotel turnover includes room and non-room transactions, whereas RMB7.75 billion is the group’s recognised revenue. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "华住中国与华住国际财务范围",
+          "title_en": "Revenue attributed to HWC and HWI",
+          "unit_zh": "人民币百万元；公司重述同期比较数",
+          "unit_en": "RMB million; company-restated comparative segment figures",
+          "headers_zh": [
+            "业务",
+            "2025 Q3",
+            "2026 Q3",
+            "变动"
+          ],
+          "headers_en": [
+            "Segment",
+            "Q3 2025",
+            "Q3 2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "中国 HWC",
+              "5,714",
+              "6,603",
+              "+889"
+            ],
+            [
+              "国际 HWI",
+              "1,253",
+              "1,157",
+              "−96"
+            ],
+            [
+              "合并抵销",
+              "−6",
+              "−10",
+              "−4"
+            ],
+            [
+              "集团总额",
+              "6,961",
+              "7,750",
+              "+789"
+            ]
+          ],
+          "rows_en": [
+            [
+              "H World China (HWC)",
+              "5,714",
+              "6,603",
+              "+889"
+            ],
+            [
+              "H World International (HWI)",
+              "1,253",
+              "1,157",
+              "−96"
+            ],
+            [
+              "Eliminations",
+              "−6",
+              "−10",
+              "−4"
+            ],
+            [
+              "Consolidated revenue",
+              "6,961",
+              "7,750",
+              "+789"
+            ]
+          ],
+          "source_zh": "[1] 季度分部财务汇总，原分部重述",
+          "source_en": "[1] Quarterly segment summary; comparative figures restated"
+        },
+        {
+          "type": "p",
+          "zh": "华住中国当季收入从57.14亿元增至66.03亿元，而华住国际减少0.96亿元。集团收入增量主要来自中国业务。新开与成熟门店的收入都可能增加集团分部收入，加盟项目自身的现金结余仍需按当地房价和实际租赁条款核实。[1]",
+          "en": "HWC quarterly revenue increased from RMB5.714 billion to RMB6.603 billion, while HWI declined by RMB96 million. The domestic segment supplied the main increment. New and established hotels both affect segment revenue; individual franchise cash coverage still depends on local room receipts and actual property terms. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "加盟合同与会员渠道的经营作用",
+      "heading_en": "Domestic franchise terms and member channels",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华住2025年报披露，原Legacy-Huazhu管理加盟酒店合同初始期通常为8至10年，加盟商承担酒店建设及装修相关成本。管理加盟酒店通常先支付8万至100万元初始加盟费，每月加盟费用通常约为酒店总收入的3%–6.5%，另有系统、预订及会员等相关费项。实际条款因酒店类别和签约条件不同而异。这一历史披露的原分部口径与2026年的地域HWC需区分。[4]",
+          "en": "H World’s 2025 annual report says manachised properties in the historical Legacy-Huazhu segment typically had initial contracts of eight to ten years, with franchisees responsible for construction and refurbishment. The usual upfront franchise fee was RMB80,000–1 million and monthly franchise fees approximately 3%–6.5% of hotel gross revenues, with separate system, reservation and membership-related charges. Terms depend on the property and contract. The historical segment perimeter differs from 2026 geographic HWC. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "原华住分部渠道及管理加盟合同条件",
+          "title_en": "Historical Legacy-Huazhu channels and contract terms",
+          "unit_zh": "2025年报；合同区间为公司描述，非单店报价",
+          "unit_en": "2025 annual report; typical contract ranges, not site quotes",
+          "headers_zh": [
+            "项目",
+            "披露"
+          ],
+          "headers_en": [
+            "Item",
+            "Reported measure"
+          ],
+          "rows_zh": [
+            [
+              "通过自有渠道销售的房夜",
+              "约77%（原华住分部2025年）"
+            ],
+            [
+              "向H Rewards会员销售的房夜",
+              "约73%（原华住分部2025年）"
+            ],
+            [
+              "管理加盟初始合同期",
+              "通常8–10年"
+            ],
+            [
+              "单店初始加盟费",
+              "通常8万–100万元"
+            ],
+            [
+              "月加盟费率",
+              "酒店总收入约3%–6.5%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Room nights sold through owned channels",
+              "about 77% (Legacy-Huazhu 2025)"
+            ],
+            [
+              "Room nights sold to H Rewards members",
+              "about 73% (Legacy-Huazhu 2025)"
+            ],
+            [
+              "Typical initial manachise term",
+              "8–10 years"
+            ],
+            [
+              "Typical upfront franchise fee",
+              "RMB80,000–1 million"
+            ],
+            [
+              "Typical monthly franchise fee",
+              "3%–6.5% of gross hotel revenues"
+            ]
+          ],
+          "source_zh": "[4] 2025年报渠道及经营模式章节",
+          "source_en": "[4] Annual report distribution and revenue model sections"
+        },
+        {
+          "type": "p",
+          "zh": "会员与自有渠道是解释加盟对业主价值的关键环节。两项房夜占比属于不同分类，会员也可能通过不同渠道预订，不能相加。应在同城市、相同档次的加盟和非加盟酒店比较净房价、直接预订率与中介佣金，并核验自有渠道获得的新增房夜。合同层面的实际费率、初始投入以及业主退出条件影响现金回收；后文示例仅用5%客房收入作为简化假设，不代替真实加盟费用合同。",
+          "en": "Member and owned channels are central to a franchisee’s economics. The two room-night measures represent different classifications, and members may book through different channels. Compare net room receipts, direct booking share and intermediary costs across similar hotels in the same city, and verify incremental room nights delivered by brand channels. Actual fees, initial investment and exit terms determine payback; the later model uses 5% of room revenue as a simplified assumption, not an actual contract. [4]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "竞争样本与产品定位",
+      "heading_en": "Competition and hotel positioning",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "亚朵同样依靠管理加盟模式扩张，2026年第三季度末2,288家酒店中2,271家采用该模式。亚朵全部酒店的平均房价为453元、公司披露RevPAR为373元；同期华住中国为309元和256元。不同品牌和档次的酒店分布影响平均价格，亚朵的房价及RevPAR采用含税口径。可以进一步比较各自成熟酒店的同比表现，以了解需求变化。[1][3]",
+          "en": "Atour also relies on the manachise model: 2,271 of its 2,288 hotels at Q3 2026 end operated in that format. Its blended reported ADR was RMB453 and RevPAR RMB373, versus RMB309 and RMB256 at H World China. Brand and tier mix affect average rates; Atour reports tax-inclusive ADR and RevPAR. Within-company changes in matched hotels offer a further way to examine demand. [1][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "成熟加盟管理酒店的同比表现",
+          "title_en": "Performance of mature managed hotels",
+          "unit_zh": "同店分组；人民币元/房夜；出租率为百分比",
+          "unit_en": "Matched cohorts; RMB per room night; occupancy in percent",
+          "headers_zh": [
+            "分组",
+            "2025 Q3 房价",
+            "2026 Q3 房价",
+            "RevPAR同比"
+          ],
+          "headers_en": [
+            "Matched group",
+            "Q3 2025 ADR",
+            "Q3 2026 ADR",
+            "RevPAR YoY"
+          ],
+          "rows_zh": [
+            [
+              "华住中档及以上M&F",
+              "345",
+              "340",
+              "−4.5%"
+            ],
+            [
+              "亚朵管理加盟酒店",
+              "440.8",
+              "431.2",
+              "约−4.2%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "H World midscale and above, M&F",
+              "345",
+              "340",
+              "−4.5%"
+            ],
+            [
+              "Atour manachised hotels",
+              "440.8",
+              "431.2",
+              "about −4.2%"
+            ]
+          ],
+          "source_zh": "[1][3] 两家公司当季的可比酒店明细，亚朵RevPAR由369.7至354.1复算",
+          "source_en": "[1][3] Matched hotels; Atour calculated from RMB369.7 and RMB354.1"
+        },
+        {
+          "type": "p",
+          "zh": "华住高于经济型的成熟M&F样本中，出租率从84.5%降至82.1%；亚朵管理加盟样本则从81.1%降至79.4%。两组同比均表现为房价和出租率承压。对于酒店经营者，竞争不仅是增加门店，还关系到实际获客成本和房间能否在淡旺季稳定售出。品牌定位应以同城市相近档次、同日期的可售价格、预订渠道和客群为比较基础。[1][3]",
+          "en": "Occupancy at H World’s matched M&F properties above the economy tier decreased from 84.5% to 82.1%; Atour’s manachised cohort moved from 81.1% to 79.4%. Both experienced pressure on occupancy and ADR. For an operator, competition concerns customer acquisition and the ability to sell rooms in both peak and off-peak periods. Brand positioning should be assessed against hotels of a similar tier in the same city and booking dates, with comparable channels and customer segments. [1][3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "轻资产扩张与资金质量",
+      "heading_en": "Asset-light expansion and funding quality",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "集团全球合并酒店经营成本从2025年同期40.62亿元增至42.80亿元；占集团收入的比例则由约58.4%降至55.2%。同期集团经营利润率从29.4%提高至33.2%。公司将其中的改善主要与M&F业务收入贡献增加联系起来。相比直接租下整栋酒店，以加盟管理扩大覆盖能改变资本投入和费用结构，但合作方仍需承担开业建设、日常人工和房屋等实际支出。[1]",
+          "en": "Consolidated global group hotel operating costs rose from RMB4.06 billion to RMB4.28 billion, while falling from about 58.4% to 55.2% of reported revenue. Operating margin increased from 29.4% to 33.2%; management linked the improvement mainly to a greater M&F revenue contribution. Expanding through managed and franchised hotels changes capital and expense exposure versus leasing entire properties, although the partner still faces fit-out, staffing and property costs. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "盈利与短期资金",
+          "title_en": "Profitability and liquidity",
+          "unit_zh": "集团人民币百万元或%；按公司披露约数",
+          "unit_en": "RMB million or percent; rounded company figures",
+          "headers_zh": [
+            "指标",
+            "数值"
+          ],
+          "headers_en": [
+            "Measure",
+            "Value"
+          ],
+          "rows_zh": [
+            [
+              "2025 Q3经营利润率",
+              "29.4%"
+            ],
+            [
+              "2026 Q3经营利润率",
+              "33.2%"
+            ],
+            [
+              "2026 Q3经营现金流入",
+              "约1,600"
+            ],
+            [
+              "2026 Q3投资现金净流出",
+              "约200"
+            ],
+            [
+              "2026 Q3融资现金净流入",
+              "约1,600"
+            ],
+            [
+              "期末现金及等价物",
+              "约17,300"
+            ],
+            [
+              "期末债务",
+              "约8,100"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Q3 2025 operating margin",
+              "29.4%"
+            ],
+            [
+              "Q3 2026 operating margin",
+              "33.2%"
+            ],
+            [
+              "Q3 2026 operating cash inflow",
+              "about 1,600"
+            ],
+            [
+              "Q3 2026 investing cash outflow",
+              "about 200"
+            ],
+            [
+              "Q3 2026 financing cash inflow",
+              "about 1,600"
+            ],
+            [
+              "Period-end cash and equivalents",
+              "about 17,300"
+            ],
+            [
+              "Period-end debt",
+              "about 8,100"
+            ]
+          ],
+          "source_zh": "[1] 集团财务摘要与现金流说明",
+          "source_en": "[1] Quarterly financial highlights and cash-flow commentary"
+        },
+        {
+          "type": "p",
+          "zh": "三季度集团全球合并经营现金净流入约16亿元，同时融资现金净流入约16亿元；同期投资现金净流出约2亿元。集团期末按公司定义净现金约93亿元。集团有一定资金储备，对合作酒店的经营评价仍需要酒店层面的实际资本支出、租赁条件和每月现金流。开店数量及储备加盟商数量反映扩张计划，后续表现取决于实际交付营业与成熟店的续约情况。[1]",
+          "en": "The group generated approximately RMB1.6 billion from operations and another RMB1.6 billion from financing in Q3, with investing cash outflow of roughly RMB0.2 billion. Company-defined net cash stood at about RMB9.3 billion. Group liquidity provides capacity, while assessment of partner hotels still requires property-level capital expenditure, lease terms and monthly cash flows. Pipeline and opening counts describe expansion activity; long-term performance depends on sites trading successfully and mature partners renewing. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "百间客房的经营门槛",
+      "heading_en": "The hurdle for a 100-room property",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "假设一间有100间可售客房的酒店每月营业30天，房价采用税费调整后的净客房收入300元/房夜。已售房夜的清洁、耗材和其他变动现金支出为70元，管理及品牌费按客房收入5%计，每月固定现金支出50万元。全部参数为作者设定。固定支出后现金结余等于已售房夜×（房价×95%−70）−50万元。",
+          "en": "Consider an illustrative 100-room hotel with 30 operating days a month. Net room receipts after relevant tax adjustments are assumed to be RMB300 per occupied night. Variable cash costs for cleaning, supplies and other items are RMB70; brand and management fees are 5% of room revenue; fixed monthly cash outlays are RMB500,000. All inputs are author assumptions. Monthly surplus is room nights sold multiplied by (net rate × 95% − RMB70), less fixed outlays."
+        },
+        {
+          "type": "table",
+          "title_zh": "出租率变化对月度现金的影响",
+          "title_en": "Monthly cash sensitivity to occupancy",
+          "unit_zh": "人民币元；单店作者情景，非华住收费披露",
+          "unit_en": "RMB; author scenario for one hotel, not H World’s contract terms",
+          "headers_zh": [
+            "出租率",
+            "已售房夜",
+            "客房营业收入",
+            "固定支出后现金"
+          ],
+          "headers_en": [
+            "Occupancy",
+            "Room nights sold",
+            "Room revenue",
+            "Cash after fixed cost"
+          ],
+          "rows_zh": [
+            [
+              "76%",
+              "2,280",
+              "684,000",
+              "−9,800"
+            ],
+            [
+              "80%",
+              "2,400",
+              "720,000",
+              "16,000"
+            ],
+            [
+              "84%",
+              "2,520",
+              "756,000",
+              "41,800"
+            ]
+          ],
+          "rows_en": [
+            [
+              "76%",
+              "2,280",
+              "684,000",
+              "−9,800"
+            ],
+            [
+              "80%",
+              "2,400",
+              "720,000",
+              "16,000"
+            ],
+            [
+              "84%",
+              "2,520",
+              "756,000",
+              "41,800"
+            ]
+          ],
+          "source_zh": "Weltin Research 作者测算",
+          "source_en": "Weltin Research illustrative calculations"
+        },
+        {
+          "type": "p",
+          "zh": "在300元净房价下，实际保本所需出租率约77.52%。若出租率由80%降至76%，单店月度现金由结余1.60万元变为短缺0.98万元。若房价从300元优惠至285元、仍保持80%出租率，月度现金变为短缺1.82万元。若要让285元房价产生与原基准相同的1.60万元结余，出租率需要提高至约85.68%。因此应先检验降价后售出房夜增加多少，再确定长期折扣预算。",
+          "en": "At the RMB300 rate, break-even occupancy is about 77.52%. A fall from 80% to 76% moves monthly cash from a RMB16,000 surplus to a RMB9,800 shortfall. Cutting the room rate from RMB300 to RMB285 at 80% occupancy produces a RMB18,200 shortfall. To recover the original RMB16,000 surplus at RMB285, occupancy must reach about 85.68%. Discount budgets should therefore depend on the room nights gained at the lower price."
+        },
+        {
+          "type": "p",
+          "zh": "此处现金结余尚未考虑筹建、翻新投入及融资还款等项目。实际项目应再列开业后各月平均净房价、出租率、租金及现金付款时点，累积计算达到预定装修回收期所需的经营表现。若品牌能带来更多直接预订且减少外部渠道成本，业主可在同一模型中下调获客变动成本进行重新测算。",
+          "en": "The monthly cash surplus precedes fit-out, refurbishment and debt repayments. A property budget should next schedule net room rates, occupancy, rent and cash payments month by month after opening, and calculate the operating performance required for the target payback period. If a brand generates more direct bookings and reduces third-party acquisition costs, the same model can reflect lower variable acquisition costs."
+        }
+      ]
+    },
+    {
+      "heading_zh": "下一阶段的经营重点",
+      "heading_en": "Operating priorities for the next phase",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华住盈利改善的一个主要特征，是在增加酒店覆盖的同时提高管理加盟及特许经营收入比重。当前会改变增长判断的变量来自成熟店：即便全网络RevPAR保持平稳，如果同店持续下降，加盟业主对后续翻新和续约的意愿可能减弱。集团经营利润率与加盟项目的持续回收应并列观察。",
+          "en": "A major feature of H World’s stronger profitability is a greater share of manachise and franchise revenue alongside a larger estate. Mature hotels now provide an important test: if same-hotel RevPAR keeps falling even while the network measure is stable, owners may become less willing to refurbish or renew agreements. Group margins and partner-property payback deserve separate attention."
+        },
+        {
+          "type": "p",
+          "zh": "对已经运营的物业，优先按房价档次、工作日与周末、预订渠道分组观察实际房夜。若低价促销提高订单却不足以覆盖降价，应调整优惠适用时段；若升级客房后平均净房价增加而出租率保持稳定，则再检查新增改造现金投入及回收期。新增酒店应考察与附近同品牌及其他品牌的客户重叠、签约到实际开业的周期，以及开业后的保本进度。",
+          "en": "For existing hotels, track room nights by price tier, weekday versus weekend and booking channel. If discounts add insufficient nights to offset the lower rate, narrow the promotional window. If refurbishment raises net ADR while occupancy holds, assess the additional cash investment and payback. New properties require checks on overlap with nearby hotels, the time from signing to opening and the progression towards cash break-even."
+        },
+        {
+          "type": "p",
+          "zh": "若同店出租率逐步恢复、管理加盟收入保持增长，同时集团经营现金支持必要的改造和运营，扩张的基础将更加稳固。若成熟店持续依赖降价，则在继续扩大网络前，应复核低出租率物业的现金支出和续约条件。这两种情况需要不同的管理资源配置，也构成未来季度最值得跟踪的验证指标。",
+          "en": "A recovery in mature-hotel occupancy, continued M&F growth and group cash sufficient to support necessary operating and refurbishment investment would strengthen the expansion case. If established sites increasingly rely on lower rates, review the cash budget and renewal terms of low-occupancy properties before adding capacity. The two outcomes require different allocation of operating resources and are meaningful tests for future quarters."
+        }
+      ]
+    }
+  ],
+  "scope_zh": "本报告聚焦华住中国（HWC，公司定义为中国境内酒店），货币单位为人民币；华住国际（HWI，中国境外酒店）及集团合并报表只作范围明确的比较背景。酒店流水涵盖住宿及非住宿交易；集团收入采用财务报表口径。原Legacy-Huazhu分部在2026年调整时比较数重述；合同及渠道说明采用2025年报原分部范围。亚朵数据按公司披露，房价含税。单店现金模型为作者情景。",
+  "scope_en": "The focus is H World China (HWC, hotels inside China as defined by the company), with amounts in RMB. H World International (HWI, outside China) and consolidated group statements provide separately labelled context. Hotel turnover includes room and non-room transactions; accounting revenue uses the financial statement basis. Legacy-Huazhu segment comparatives were realigned in 2026, while annual-report contract and channel descriptions retain the historical segment perimeter. Atour reports tax-inclusive room rates. The cash scenario is illustrative.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "H World Group",
+      "title": "Third Quarter 2026 Unaudited Financial Results",
+      "published_date": "2026-11-16",
+      "accessed_date": "2026-12-25",
+      "url": "https://ir.hworld.com/news-releases/news-release-details/h-world-group-limited-reports-third-quarter-2026-unaudited",
+      "page_or_section": "HWC operational highlights; quarterly financial results; Same-hotel operational data by class; cash flow and guidance",
+      "notes": "Current HWC geography and matched same-hotel series."
+    },
+    {
+      "id": 2,
+      "organization": "H World Group",
+      "title": "Third Quarter 2025 Unaudited Financial Results",
+      "published_date": "2025-11-17",
+      "accessed_date": "2026-12-25",
+      "url": "https://ir.hworld.com/news-releases/news-release-details/h-world-group-limited-reports-third-quarter-2025-unaudited",
+      "page_or_section": "Worldwide hotel network, operating highlights",
+      "notes": "Historical worldwide counts; legacy segment scope differs from geographic HWC."
+    },
+    {
+      "id": 3,
+      "organization": "Atour Lifestyle Holdings",
+      "title": "Third Quarter 2026 Unaudited Financial Results",
+      "published_date": "2026-11-10",
+      "accessed_date": "2026-12-25",
+      "url": "https://atour.gcs-web.com/node/8506/pdf",
+      "page_or_section": "PDF financial results and operational table, including same-hotel sample",
+      "notes": "Amounts and tax-inclusive ADR/RevPAR per company definition."
+    },
+    {
+      "id": 4,
+      "organization": "H World / SEC",
+      "title": "2025 Annual Report, Form 20-F",
+      "published_date": "2026-04-24",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1483994/000110465926048058/htht-20251231x20f.htm",
+      "page_or_section": "Item 4 Distribution Channels and Membership; Item 5 Manachised and franchised hotel revenues",
+      "notes": "Legacy-Huazhu channel shares and contract ranges; group H Rewards membership; scope distinct from HWC 2026 geography."
+    }
+  ]
+}

@@ -114,3 +114,16 @@ body{overflow-x:clip}
 @media(min-width:761px){
   .nav-desktop .nav-panel{max-height:calc(100dvh - 5.3rem);overflow:auto;overscroll-behavior:contain}
 }
+
+/* Accessible, theme-native paging. Report cards themselves stay flat. */
+.report-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.45rem;margin:2.2rem 0 0}
+.report-pagination[hidden],.archive .grid>.card[hidden]{display:none!important}
+.pagination-button{min-width:2.55rem;min-height:2.55rem;padding:.45rem .75rem;border:1px solid var(--outline);border-radius:.48rem;background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.pagination-button[aria-current=page]{background:var(--active);border-color:var(--active);color:var(--on-active,#fff);font-weight:650}
+.pagination-button:not(:disabled):hover,.pagination-button:not(:disabled):focus-visible{background:var(--surface-hover);color:var(--link);outline-offset:3px}
+.pagination-button:disabled{opacity:.38;cursor:default}
+.report-directory{margin:1.8rem 0;padding:.8rem 0;border-top:1px solid var(--outline)}
+.report-directory ul{columns:2;column-gap:2rem;padding-left:1.4rem}
+@media(max-width:650px){.report-directory ul{columns:1}}
+
+.company-insight .table-wrap{margin-top:1rem}.company-insight table{width:100%;font-size:.95rem}.company-insight td,.company-insight th{padding:.68rem .5rem;border-bottom:1px solid var(--line);text-align:left}.company-insight td:nth-child(2){font-variant-numeric:tabular-nums;font-weight:650}.edition-downloads{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .63rem;margin-top:1.6rem}.edition-downloads a{color:var(--link)}

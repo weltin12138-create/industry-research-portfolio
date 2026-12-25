@@ -1,5 +1,213 @@
 [
   {
+    "slug": "bytedance-enterprise",
+    "industry": "company",
+    "number": "33",
+    "date": "2026-12-25",
+    "short": [
+      "字节跳动B端：企业软件、模型与广告",
+      "ByteDance Enterprise: Software, Models and Advertising"
+    ],
+    "desc": [
+      "从企业采购场景出发，分别分析中国大陆飞书、火山引擎与巨量引擎，以及海外Lark和TikTok广告服务，利用公开客户案例、价目表和产品条款，测算席位续费、合格模型任务与增量订单的成本及经营回报。",
+      "Approaches ByteDance enterprise services from the buyer’s perspective. Mainland Feishu, Volcano Engine and Ocean Engine are distinguished from overseas Lark and TikTok advertising. Public customer cases, prices and terms support models of software renewal, qualified model-task costs and incremental order returns."
+    ],
+    "search": "字节跳动 ByteDance B端 enterprise 飞书 Feishu Lark 火山引擎 Volcano Engine 火山方舟 豆包 Doubao Seed 巨量引擎 Ocean Engine TikTok Ads SaaS API 中国大陆 Singapore 新加坡",
+    "excel": "bytedance-enterprise-model.xlsx"
+  },
+  {
+    "slug": "bytedance-consumer",
+    "industry": "company",
+    "number": "32",
+    "date": "2026-12-25",
+    "short": [
+      "字节跳动C端：内容消费与交易",
+      "ByteDance Consumer: Content and Commerce"
+    ],
+    "desc": [
+      "分别研究中国大陆内容应用与海外TikTok的消费场景，梳理抖音、短剧、个人创作工具和兴趣电商的业务联系，结合新加坡公开活动、国内竞争及区域监管资料，分析消费者体验、创作者供给和交易履约的长期价值。",
+      "Distinguishes mainland Chinese content apps from overseas TikTok consumer contexts. It examines Douyin, short dramas, creation tools and discovery commerce, using public Singapore campaigns, domestic competition and regional regulation to assess consumer experience, creator supply and fulfilment."
+    ],
+    "search": "字节跳动 ByteDance C端 consumer 抖音 Douyin TikTok TikTok Shop 今日头条 Toutiao 剪映 CapCut 短剧 直播电商 中国大陆 新加坡 Singapore EU USDS 内容治理",
+    "excel": "bytedance-consumer-model.xlsx"
+  },
+  {
+    "slug": "huawei-enterprise",
+    "industry": "company",
+    "number": "31",
+    "date": "2026-12-25",
+    "short": [
+      "华为企业市场：网络、云与迁移",
+      "Huawei Enterprise: Networks, Cloud and Migration"
+    ],
+    "desc": [
+      "从运营商与企业客户的采购需求出发，分析华为信息与通信基础设施、对外云计算收入和公开交付案例，区分集团合同履约义务与合同负债，结合银行及网络服务采购场景，测算业务量变化如何影响云迁移的完整成本。",
+      "Studies Huawei’s ICT infrastructure and external cloud computing through operator and enterprise procurement. Public network and banking delivery cases sit alongside group contract-performance obligations and contract liabilities. A buyer-side model tests how transaction volumes affect the full cost of migrating systems."
+    ],
+    "search": "华为 Huawei 企业 Enterprise B端 ICT infrastructure 通信网络 cloud 云计算 Huawei Cloud 运营商 银行 合同负债 客户迁移 香港 Hong Kong 非洲 Africa Malaysia",
+    "excel": "huawei-enterprise-model.xlsx"
+  },
+  {
+    "slug": "huawei-consumer",
+    "industry": "company",
+    "number": "30",
+    "date": "2026-12-25",
+    "short": [
+      "华为终端：国内竞争与新加坡零售",
+      "Huawei Consumer: Mainland Competition and Singapore Retail"
+    ],
+    "desc": [
+      "结合华为终端业务公开年报与中国大陆智能手机出货统计，分析手机竞争、鸿蒙生态及换机需求，分别观察大陆与新加坡在售型号、操作系统及当地零售定价，进一步测算渠道协助、成交率和退货变化的成本回收。",
+      "Combines Huawei’s public annual report with mainland smartphone shipment tracking to examine competition, HarmonyOS and replacement demand. Mainland and Singapore product specifications, operating systems and local retail pricing are treated separately. An illustrative store model tests conversion, returns and assisted sales costs."
+    ],
+    "search": "华为 Huawei HUAWEI 终端 Consumer C端 智能手机 smartphone 中国大陆 Mainland China 新加坡 Singapore 鸿蒙 HarmonyOS EMUI 换机 retail 渠道 Omdia",
+    "excel": "huawei-consumer-model.xlsx"
+  },
+  {
+    "slug": "sia",
+    "industry": "company",
+    "number": "29",
+    "date": "2026-12-25",
+    "short": [
+      "新加坡航空：双品牌客运",
+      "Singapore Airlines: Dual-Brand Passenger Economics"
+    ],
+    "desc": [
+      "以新加坡航空枢纽为中心，研究新航与酷航的全服务和低成本客运模式，比较两家航司的运力、客座率及单位客运收益，分析燃油、套保和集团现金流，再以模拟航班测算客座率与燃油支出变化下的经营门槛。",
+      "Studies full-service Singapore Airlines and low-cost Scoot from their Singapore hub. It compares capacity, load factors and unit passenger yields, traces fuel and hedging effects through group financial and cash-flow results, and models the occupancy and fuel-cost thresholds of an illustrative flight."
+    ],
+    "search": "新加坡航空 新航 Singapore Airlines SIA C6L SGX 酷航 Scoot Singapore 航空 客运 aviation airline fuel hedging 客座率 航线 燃油 新元",
+    "excel": "sia-model.xlsx"
+  },
+  {
+    "slug": "shengsiong",
+    "industry": "company",
+    "number": "28",
+    "date": "2026-12-25",
+    "short": [
+      "昇菘：社区超市覆盖与回收",
+      "Sheng Siong: Neighbourhood Coverage and Store Payback"
+    ],
+    "desc": [
+      "以新加坡社区超市为研究对象，分析昇菘新增网点、成熟门店、购物篮需求与生鲜商品结构，结合消费券、工资、供应商结算和现金流变化，进一步测算新店交易量及周边老店客流转移对集团投资回收的影响。",
+      "Focuses on Sheng Siong’s Singapore neighbourhood grocery business. It examines new and comparable stores, shopping baskets, fresh-food mix, vouchers, wages, supplier settlements and cash flow, then models how transaction volumes and sales transferred from nearby stores affect expansion payback."
+    ],
+    "search": "昇菘 Sheng Siong OV8 SGX 新加坡 Singapore 社区零售 supermarket 超市 生鲜 groceries FairPrice SG60 vouchers PWM 新元",
+    "excel": "shengsiong-model.xlsx"
+  },
+  {
+    "slug": "shopee",
+    "industry": "company",
+    "number": "27",
+    "date": "2026-12-25",
+    "short": [
+      "Shopee：平台收入与履约经济性",
+      "Shopee Across Markets: Platform Revenue and Fulfilment"
+    ],
+    "desc": [
+      "研究Shopee在东南亚、台湾和巴西等市场的合计经营表现，拆解订单、平台服务收入、广告与履约成本，分别观察新加坡、马来西亚与印尼的当地配送模式，并测算新增营销支出需要多大范围的物流节省才能抵消。",
+      "Examines Shopee’s combined operations across Southeast Asia, Taiwan, Brazil and other disclosed markets. It separates orders, platform-service revenue, advertising and fulfilment costs, identifies local logistics approaches in Singapore, Malaysia and Indonesia, and models how cost savings might offset extra marketing expenditure."
+    ],
+    "search": "Shopee Sea Limited SE NYSE 虾皮 电商 ecommerce 东南亚 Southeast Asia 台湾 Taiwan 巴西 Brazil 新加坡 Malaysia Indonesia Lazada 平台物流 自提 GMV",
+    "excel": "shopee-model.xlsx"
+  },
+  {
+    "slug": "hworld",
+    "industry": "company",
+    "number": "26",
+    "date": "2026-12-25",
+    "short": [
+      "华住中国：酒店网络与单房收益",
+      "H World China: Hotel Network and Room Revenue"
+    ],
+    "desc": [
+      "聚焦华住中国酒店网络，比较经济型与中高档酒店的价格、出租率和每间可售客房收入，分析成熟酒店与新店的经营变化以及管理加盟模式，结合集团财务背景，测算房价和出租率变化对酒店现金结余的影响。",
+      "Focuses on H World China’s hotel network, comparing pricing, occupancy and revenue per available room across hotel categories. It analyses mature hotels, new openings and managed-franchise operations against separate group financial context, then models the cash effects of room rates and occupancy."
+    ],
+    "search": "华住 华住中国 H World HWC HTHT NASDAQ 1179 HKEX 酒店 中国 China hotel hospitality RevPAR ADR 入住率 加盟 亚朵 Atour",
+    "excel": "hworld-model.xlsx"
+  },
+  {
+    "slug": "popmart",
+    "industry": "company",
+    "number": "25",
+    "date": "2026-12-25",
+    "short": [
+      "泡泡玛特：角色组合与库存回收",
+      "POP MART: Character Portfolios and Inventory Recovery"
+    ],
+    "desc": [
+      "以角色生命周期为主线，分析泡泡玛特头部系列的更替、产品组合和中国内地会员复购，分别比较中国区域与海外各市场的线上线下收入变化，结合库存周转及经营现金流，测算新品首批订货在不同售出比例下的资金回收。",
+      "Examines POP MART’s character life cycles, changing leading series, merchandise mix and mainland Chinese member repurchases. Regional online and offline revenue patterns are separated. Inventory turnover and operating cash flow frame a launch-batch model testing cash recovery at different sell-through rates."
+    ],
+    "search": "泡泡玛特 POP MART 9992 HKEX 潮玩 designer toys THE MONSTERS 星星人 Twinkle Twinkle 中国内地 mainland 海外 global 库存 复购 角色IP",
+    "excel": "popmart-model.xlsx"
+  },
+  {
+    "slug": "duolingo",
+    "industry": "company",
+    "number": "24",
+    "date": "2026-12-25",
+    "short": [
+      "多邻国：学习习惯与订阅价值",
+      "Duolingo: Learning Habits and Subscription Value"
+    ],
+    "desc": [
+      "从语言学习者的日常使用出发，比较多邻国全球活跃用户、付费账户、订阅收入与费用投入的变化，进一步梳理美国及其他市场的收入结构、家庭套餐和视频口语功能，并测算新增订阅覆盖服务成本所需的经营条件。",
+      "Studies Duolingo’s international learning platform through active users, paying accounts, subscription revenue and operating expenditure. It compares US and other-market revenue, examines family plans and video speaking practice, and models the additional subscriptions required to cover incremental service costs."
+    ],
+    "search": "多邻国 Duolingo DUOL NASDAQ 全球 global 美国 United States 语言学习 教育 technology EdTech 订阅 subscriptions 学习频率 Babbel",
+    "excel": "duolingo-model.xlsx"
+  },
+  {
+    "slug": "grab",
+    "industry": "company",
+    "number": "23",
+    "date": "2026-12-25",
+    "short": [
+      "Grab东南亚配送与出行",
+      "Grab: Southeast Asian Delivery and Mobility"
+    ],
+    "desc": [
+      "以东南亚区域业务为研究对象，对比Grab配送和出行的交易规模、分部收入、商家广告及供给成本，结合印尼竞争平台的公开信息观察区域竞争，再分析集团信贷业务与现金流，并测算业务组合变化对分部经营收益的影响。",
+      "Compares Grab’s Southeast Asian delivery and mobility transaction volumes, segment revenue, merchant advertising and supply costs. Public information on Indonesian competition provides a regional benchmark. The analysis also distinguishes group lending and cash flow and models the earnings sensitivity of the service mix."
+    ],
+    "search": "Grab GRAB NASDAQ 东南亚 Southeast Asia 新加坡 Singapore 印尼 Indonesia Gojek 配送 food delivery 出行 mobility 平台广告 GMV EBITDA fintech",
+    "excel": "grab-model.xlsx"
+  },
+  {
+    "slug": "luckin-singapore",
+    "industry": "company",
+    "number": "22",
+    "date": "2026-12-25",
+    "short": [
+      "瑞幸咖啡：新加坡本地经营",
+      "Luckin Coffee: Singapore Store Economics"
+    ],
+    "desc": [
+      "围绕瑞幸在新加坡的门店扩张和当地消费习惯，分析本地产品、促销定价与品牌竞争，并结合餐饮业工资制度、租赁市场和营养标识要求，测算单店保本销量及首杯促销的复购门槛，为本地经营与选址提供判断依据。",
+      "Researches Luckin’s Singapore store expansion, local tastes, product promotion and competitive pricing. It combines Singapore’s wage framework, rental market and nutrition-labelling requirements with store break-even and customer-repeat scenarios to assess site selection and sustainable local operations."
+    ],
+    "search": "瑞幸咖啡 Luckin Coffee LKNCY OTC 新加坡 Singapore 连锁咖啡 local stores 小黄油拿铁 营养标识 Nutri-Grade PWM SGD 工资 租金 复购",
+    "excel": "luckin-singapore-model.xlsx"
+  },
+  {
+    "slug": "luckin-mainland",
+    "industry": "company",
+    "number": "21",
+    "date": "2026-12-25",
+    "short": [
+      "瑞幸咖啡：大陆市场扩店与盈利",
+      "Luckin Coffee: Mainland China Expansion and Profitability"
+    ],
+    "desc": [
+      "从通勤、自提与配送等本地消费场景出发，梳理瑞幸在中国大陆的门店布局、联营模式和竞争变化，结合明确范围的集团财务数据分析履约费用、门店利润及现金流，并测算不同订单结构下新增门店的经营门槛。",
+      "Examines Luckin Coffee’s mainland Chinese store network, local pickup and delivery habits, partnership model and competition. Clearly scoped group results illuminate fulfilment costs, store-level economics and cash flow. An illustrative mainland store model tests the order mix and volume needed to cover fixed expenditure."
+    ],
+    "search": "瑞幸咖啡 Luckin Coffee LKNCY OTC 中国大陆 Mainland China 连锁咖啡 coffee 门店扩张 pickup delivery 自提 联营 同店销售",
+    "excel": "luckin-mainland-model.xlsx"
+  },
+  {
     "slug": "power-semiconductors",
     "industry": "semi",
     "number": "20",

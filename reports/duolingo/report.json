@@ -1,0 +1,833 @@
+{
+  "slug": "duolingo",
+  "industry_zh": "数字教育",
+  "industry_en": "Digital education",
+  "title_zh": "多邻国：全球平台的学习习惯与订阅价值",
+  "title_en": "Duolingo: Learning Habits and Subscription Value on a Global Platform",
+  "keywords_zh": [
+    "数字教育",
+    "语言学习",
+    "学习频率",
+    "订阅收入",
+    "口语练习",
+    "服务成本"
+  ],
+  "keywords_en": [
+    "Digital education",
+    "Language learning",
+    "Learning frequency",
+    "Subscription revenue",
+    "Speaking practice",
+    "Cost to serve"
+  ],
+  "color": "#315D3A",
+  "pale": "#ECF3E8",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：A green phone with a face drawn on it，appshunter.io，Unsplash License（https://unsplash.com/license）；https://unsplash.com/photos/a-green-phone-with-a-face-drawn-on-it-rwKxK0zWxDI。等比裁剪及缩放。2024年手机运行多邻国应用的实拍，界面仅用于研究对象识别。不单独销售图片或作为图集素材分发。",
+  "cover_credit_en": "Cover: A green phone with a face drawn on it; appshunter.io; Unsplash License (https://unsplash.com/license); https://unsplash.com/photos/a-green-phone-with-a-face-drawn-on-it-rwKxK0zWxDI. Aspect-ratio crop and resizing. Photograph of the Duolingo app on a phone, 2024; screen used for editorial identification.",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "sections": [
+    {
+      "heading_zh": "从免费学习到付费订阅",
+      "heading_en": "From free lessons to paid subscriptions",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，多邻国平均每天有6,490万人使用，较上年同期增加1,440万人；同期，付费订阅账户从1,150万增至1,310万。每天打开应用的人更多，付费账户也在增长，但两者并不以相同速度变化。对于一家让大多数人免费学习的公司，关键不只是吸引多少人试用，还包括哪些体验值得用户长期付费。[1][2]",
+          "en": "In the third quarter of 2026, an average of 64.9 million people used Duolingo each day, up 14.4 million year on year. Paying subscribers rose from 11.5 million to 13.1 million. Both measures grew, but at different speeds. A business that teaches most users for free must answer two separate questions: what brings people back, and what experience is valuable enough to keep paying for? [1][2]"
+        },
+        {
+          "type": "p",
+          "zh": "日常学习、购买订阅和参加考试是三种不同的消费行为。免费课程让用户可以先建立练习习惯；订阅在一段时间内提供服务，年付家庭计划还允许多人使用；英语测试则对应一次明确的考试需求。即使同一位学习者同时使用三种服务，公司确认收入的时间和方式也不同。把收入拆开看，才能判断本季增长主要来自更多人坚持学习，还是来自更多用户购买付费服务。[1]",
+          "en": "Daily practice, a subscription and an English test are different purchases. Free lessons give learners a chance to develop a habit. A subscription pays for service over a period, with an annual family plan allowing several people to use it. The test serves a specific assessment need. Even if one learner uses all three, the company recognizes the proceeds at different times. Separating these activities clarifies whether engagement is translating into paid business. [1]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "活跃用户与订阅收入以不同速度增长",
+          "title_en": "Daily activity and subscription revenue grew at different rates",
+          "unit_zh": "2026年第三季度同比，%",
+          "unit_en": "Year-on-year change, Q3 2026 (%)",
+          "labels_zh": [
+            "平均日活跃用户",
+            "平均月活跃用户",
+            "期末付费订阅",
+            "订阅收入"
+          ],
+          "labels_en": [
+            "Average daily active users",
+            "Average monthly active users",
+            "Quarter-end paid subscribers",
+            "Subscription revenue"
+          ],
+          "values": [
+            28.5,
+            13.2,
+            13.9,
+            17.6
+          ],
+          "source_zh": "[1][2] 取各项原始披露值，按本期与上年同期之比计算。",
+          "source_en": "[1][2] Calculated from reported quantities for each quarter and the year-earlier comparison.",
+          "formatted_values_zh": [
+            "28.5%",
+            "13.2%",
+            "13.9%",
+            "17.6%"
+          ],
+          "formatted_values_en": [
+            "28.5%",
+            "13.2%",
+            "13.9%",
+            "17.6%"
+          ]
+        }
+      ]
+    },
+    {
+      "heading_zh": "全球平台的收入来自哪些市场",
+      "heading_en": "Where the global platform earns its revenue",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "多邻国以美元披露全球财务。2025年美国收入为3.922亿美元，较2024年增加8,067.5万美元；同期美国以外地区合计从4.365亿升至6.454亿美元，增量2.089亿美元。非美国市场合计约占集团当年收入增量的72.1%。这个分类覆盖多个货币、支付渠道和语言环境。依照年报，没有任何一个美国以外的国家在所列期间占集团营收超过10%；因此，公司整体盈利不能直接套到中国大陆或新加坡业务。[6]",
+          "en": "Duolingo reports in US dollars. US revenue was $392.214 million in 2025, up $80.675 million. Revenue outside the US rose from $436.485 million to $645.375 million, an increase of $208.890 million, or roughly 72.1% of the group’s revenue increase. This category spans many currencies, payment channels and language markets. No non-US country accounted for more than 10% of revenue in the years shown. The group’s profitability therefore does not supply a country-specific margin for mainland China or Singapore. [6]"
+        },
+        {
+          "type": "table",
+          "title_zh": "美国与其他市场的收入结构",
+          "title_en": "Revenue in the US and the rest of the world",
+          "unit_zh": "百万美元，财年",
+          "unit_en": "US$ millions, fiscal years",
+          "headers_zh": [
+            "按用户所在地区",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "headers_en": [
+            "User geography",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows_zh": [
+            [
+              "美国",
+              "238.759",
+              "311.539",
+              "392.214"
+            ],
+            [
+              "美国以外",
+              "292.350",
+              "436.485",
+              "645.375"
+            ],
+            [
+              "集团收入",
+              "531.109",
+              "748.024",
+              "1,037.589"
+            ],
+            [
+              "美国收入占比",
+              "45.0%",
+              "41.6%",
+              "37.8%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "United States",
+              "238.759",
+              "311.539",
+              "392.214"
+            ],
+            [
+              "Outside the US",
+              "292.350",
+              "436.485",
+              "645.375"
+            ],
+            [
+              "Group revenue",
+              "531.109",
+              "748.024",
+              "1,037.589"
+            ],
+            [
+              "US revenue share",
+              "45.0%",
+              "41.6%",
+              "37.8%"
+            ]
+          ],
+          "source_zh": "[6] 2025年报收入附注。按用户所在地区归集，英语测试按参加测试的地点归集；占比以原数计算。",
+          "source_en": "[6] FY2025 Form 10-K, revenue note. Users’ locations, or the test location for English Test; shares from reported amounts."
+        },
+        {
+          "type": "p",
+          "zh": "学习某一语言的人不一定生活在使用该语言的国家。公司12月的年度回顾显示，英语在154个受观察国家居学习人数首位；美国境内学英语的人也由1,529万增至1,677万。设计课程和评估价格时，应同时标记学习者居住地、母语和目标语言。例如，在美国学习英语的人群和在其他国家学习英语的人群可以使用相似课程，但两组用户看到的价格、支付渠道及促销可能不同。更可靠的本地验证，是在相同地区和课程起点下比较付费行为。[6][9]",
+          "en": "A course language is not the customer’s country of residence. In its December review, Duolingo reported that English was the most studied language in 154 countries and that US-based learners studying English rose from 15.29 million to 16.77 million. Home market, starting language and target language should therefore be tracked separately. Two groups studying English can use similar content but face different prices, payment options and promotions. Test willingness to pay within the same market and course starting point before transferring conclusions across countries. [6][9]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "学习频率提高，付费账户逐步增长",
+      "heading_en": "More frequent practice, gradual growth in paid accounts",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年前三个季度，日活跃用户与月活跃用户的比值由41.0%逐步升至42.4%。相比上年第三季度的37.3%，增加约5.1个百分点。一个月内打开过应用的人，平均而言更常在一天内出现；但若要知道某个新用户一个月后是否仍在学习，还需按首次使用日期追踪同一批人。对产品团队而言，前者适合观察使用频率，后者更适合评估一项课程改动是否留住了新学员。[1][2][3][4]",
+          "en": "The ratio of daily to monthly active users rose from 41.0% to 42.4% over the first three quarters of 2026, up about 5.1 percentage points from 37.3% a year earlier. In aggregate, monthly learners were appearing more often on a given day. To establish whether new learners stay after a month, a product team would instead follow people who first used the product at the same time. Frequency is useful for monitoring the product; cohort retention is more useful for assessing a course change. [1][2][3][4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "活跃用户与付费账户的变化",
+          "title_en": "Active users and paying accounts",
+          "unit_zh": "百万人；比值为%",
+          "unit_en": "Millions; ratio in %",
+          "headers_zh": [
+            "期间",
+            "平均日活",
+            "平均月活",
+            "日活/月活",
+            "期末付费"
+          ],
+          "headers_en": [
+            "Period",
+            "Avg. DAU",
+            "Avg. MAU",
+            "DAU/MAU",
+            "Paid at end"
+          ],
+          "rows_zh": [
+            [
+              "2025Q3",
+              "50.5",
+              "135.3",
+              "37.3%",
+              "11.5"
+            ],
+            [
+              "2026Q1",
+              "56.5",
+              "137.8",
+              "41.0%",
+              "12.5"
+            ],
+            [
+              "2026Q2",
+              "58.7",
+              "140.6",
+              "41.7%",
+              "12.7"
+            ],
+            [
+              "2026Q3",
+              "64.9",
+              "153.1",
+              "42.4%",
+              "13.1"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Q3 2025",
+              "50.5",
+              "135.3",
+              "37.3%",
+              "11.5"
+            ],
+            [
+              "Q1 2026",
+              "56.5",
+              "137.8",
+              "41.0%",
+              "12.5"
+            ],
+            [
+              "Q2 2026",
+              "58.7",
+              "140.6",
+              "41.7%",
+              "12.7"
+            ],
+            [
+              "Q3 2026",
+              "64.9",
+              "153.1",
+              "42.4%",
+              "13.1"
+            ]
+          ],
+          "source_zh": "[1][2][3][4] 公司季度披露；比值按未调整的表中人数计算。",
+          "source_en": "[1][2][3][4] Company quarterly disclosures; ratios from the displayed user counts."
+        },
+        {
+          "type": "p",
+          "zh": "家庭计划使用户人数与付款人数更容易分开。公司把实际付费者计为一个账户，免费试用者和不付款的家庭成员不计入订阅人数。家庭成员参与练习可以增加活跃使用，却未必新增一份合同。因此，评价家庭计划更适合跟踪每份合同的实收金额、到期续费及退款，而不是把季度末付费者除以季度平均月活，作为实际购买率。[1]",
+          "en": "A family plan separates learning from payment particularly clearly. The company counts the paying subscriber once and excludes trials and nonpaying family members from the paid count. Relatives can add to usage without generating another contract. Net receipts, renewal and refunds per family contract therefore say more about its economics than dividing a quarter-end subscriber count by average monthly users. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "订阅承担了大部分收入增长",
+      "heading_en": "Subscriptions supplied the revenue growth",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "第三季度订阅收入增加4,049.4万美元，高于集团收入增加的3,729.4万美元。差额主要来自应用内购买减少421.6万美元。订阅占集团收入的比例因此由84.5%升至87.4%。对多邻国而言，丰富的免费功能可以扩大接触面，但当期收入增长仍主要取决于持续支付订阅费的用户。[1]",
+          "en": "Subscription revenue rose by $40.494 million, more than the $37.294 million increase in total revenue. A $4.216 million decline in in-app purchases accounted for much of the difference. Subscriptions rose from 84.5% to 87.4% of revenue. Free features can broaden the audience, but recurring subscriptions carried the quarter’s revenue growth. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "订阅增收抵消了应用内购买的下降",
+          "title_en": "Subscription gains offset weaker in-app purchases",
+          "unit_zh": "百万美元",
+          "unit_en": "US$ millions",
+          "headers_zh": [
+            "收入类型",
+            "2025Q3",
+            "2026Q3",
+            "变动"
+          ],
+          "headers_en": [
+            "Revenue stream",
+            "Q3 2025",
+            "Q3 2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "订阅",
+              "229.491",
+              "269.985",
+              "+40.494"
+            ],
+            [
+              "广告",
+              "21.019",
+              "20.820",
+              "−0.199"
+            ],
+            [
+              "英语测试",
+              "9.649",
+              "9.854",
+              "+0.205"
+            ],
+            [
+              "应用内购买",
+              "11.096",
+              "6.880",
+              "−4.216"
+            ],
+            [
+              "其他",
+              "0.458",
+              "1.468",
+              "+1.010"
+            ],
+            [
+              "合计",
+              "271.713",
+              "309.007",
+              "+37.294"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Subscription",
+              "229.491",
+              "269.985",
+              "+40.494"
+            ],
+            [
+              "Advertising",
+              "21.019",
+              "20.820",
+              "−0.199"
+            ],
+            [
+              "English Test",
+              "9.649",
+              "9.854",
+              "+0.205"
+            ],
+            [
+              "In-app purchases",
+              "11.096",
+              "6.880",
+              "−4.216"
+            ],
+            [
+              "Other",
+              "0.458",
+              "1.468",
+              "+1.010"
+            ],
+            [
+              "Total",
+              "271.713",
+              "309.007",
+              "+37.294"
+            ]
+          ],
+          "source_zh": "[1] 多邻国季报附注5及收入分析。",
+          "source_en": "[1] Duolingo Form 10-Q, Note 5 and revenue analysis."
+        },
+        {
+          "type": "p",
+          "zh": "订阅订单额由2.403亿美元升至2.784亿美元。它记录当期售出的新合同与续约，订阅收入则随着服务提供逐步确认。一份在季度最后一天售出的年费订阅，当季可以增加订单额，但绝大部分收入将在后续期间确认。此外，苹果和谷歌在该季分别处理了集团收入的59.6%和23.3%；两者合计82.9%，意味着即使课程通过不同方式获客，大量付款仍要经过少数平台。评估新套餐时，应分别观察成交、退款、平台费用及收入确认。[1]",
+          "en": "Subscription bookings rose from $240.3 million to $278.4 million. Bookings reflect new and renewed contracts sold in the period; subscription revenue is recognized as service is provided. An annual plan sold on the final day can add to bookings immediately while most of the revenue follows later. Apple and Google processed 59.6% and 23.3% of group revenue in the quarter. Together they accounted for 82.9%, so payment still depended heavily on a few platforms. For a new plan, contract sales, refunds, distribution fees and revenue recognition deserve separate lines. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "合同销售与收入确认的节奏",
+      "heading_en": "When contract sales turn into revenue",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年的前三个季度，订阅收入从2.509亿美元逐季升至2.700亿美元，但订阅订单额先降后升。第一季度订单额高于订阅收入1,715.7万美元，第二季度反而低于收入771.9万美元，第三季度又高出838.3万美元。季度订阅收入可以同时来自以前售出且仍在服务的年约和当季成交的合同，因此用当季订单额解释同季收入时，需要允许两者有时间差。[1][7][8]",
+          "en": "Subscription revenue rose every quarter from $250.908 million to $269.985 million in the first nine months of 2026. Subscription bookings dipped before recovering. Bookings exceeded recognized subscription revenue by $17.157 million in Q1, fell $7.719 million short in Q2, then exceeded revenue by $8.383 million in Q3. Revenue includes service under earlier contracts as well as new purchases, which makes a timing gap between bookings and recognized revenue normal. [1][7][8]"
+        },
+        {
+          "type": "table",
+          "title_zh": "三个季度的合同销售、订阅收入与经营利润率",
+          "title_en": "Bookings, recognized subscription revenue and operating margin",
+          "unit_zh": "百万美元；利润率为%",
+          "unit_en": "US$ millions; margin in %",
+          "headers_zh": [
+            "2026财年",
+            "订阅订单额",
+            "订阅收入",
+            "差额",
+            "集团经营利润率"
+          ],
+          "headers_en": [
+            "2026",
+            "Sub. bookings",
+            "Sub. revenue",
+            "Difference",
+            "Group op. margin"
+          ],
+          "rows_zh": [
+            [
+              "第一季度",
+              "268.065",
+              "250.908",
+              "+17.157",
+              "15.3%"
+            ],
+            [
+              "第二季度",
+              "250.316",
+              "258.035",
+              "−7.719",
+              "11.4%"
+            ],
+            [
+              "第三季度",
+              "278.368",
+              "269.985",
+              "+8.383",
+              "7.8%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Q1",
+              "268.065",
+              "250.908",
+              "+17.157",
+              "15.3%"
+            ],
+            [
+              "Q2",
+              "250.316",
+              "258.035",
+              "−7.719",
+              "11.4%"
+            ],
+            [
+              "Q3",
+              "278.368",
+              "269.985",
+              "+8.383",
+              "7.8%"
+            ]
+          ],
+          "source_zh": "[1][7][8] 季报：差额为订阅订单额减订阅收入，不是当季新增现金或递延收入变动。",
+          "source_en": "[1][7][8] Filings. Difference is bookings less subscription revenue, not incremental cash or the change in deferred revenue."
+        },
+        {
+          "type": "p",
+          "zh": "套餐调整包含两类决策。对原来使用免费版的人，重点是新增的口语练习是否足以促成首次付款；对已订阅Max的个人用户，转入同价家庭套餐不是新合同收入，价值取决于退款、续费与家庭成员的长期使用。2026年第三季度，苹果和谷歌合计处理集团收入的82.9%；这种集中主要影响结算和收费条件，而不是说两家公司是最大的课程买家。即使两组合同价格相同，不同渠道的费用、退款和服务成本仍会改变每份合同的净现金贡献。将合同净收款按来源、国家和首购月份分组，比把订单额整体视为现金更有用。[1][2]",
+          "en": "A plan change creates two different decisions. A free user may make a first payment if speaking practice is valuable. An individual Max subscriber moved to a same-price family plan is not a new sale; the value lies in refunds, future renewal and sustained family usage. Apple and Google processed 82.9% of Q3 revenue, creating exposure to settlement and fee terms rather than two large course buyers. Two identical gross contract prices can produce different net proceeds after channel fees, refunds and service costs. Comparing receipts by payment source, market and first-purchase month is more informative than treating aggregate bookings as cash. [1][2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "口语功能的差异化价值",
+      "heading_en": "The value of speaking practice",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "多邻国在2026年11月的股东信中表示，计划停止向新用户销售最高档Max，并将现有个人Max用户按原价转入Super家庭计划。公司希望让更多Super订阅者使用不限次数的视频对话，对已有Max家庭账户的安排则留待2027年处理。把口语练习纳入覆盖面更广的套餐，意味着公司愿意放弃一部分高档套餐的区分度，以换取更多学习者实际开口的机会。[2]",
+          "en": "In its November 2026 letter, Duolingo said it planned to stop selling new Max subscriptions and move existing individual Max customers to Super family plans at the same price. It wanted more Super subscribers to have unlimited Video Call, while deferring a decision about legacy Max family subscribers to 2027. Moving speaking practice into a broader plan trades some differentiation at the top for a chance to reach learners who might otherwise never try speaking. [2]"
+        },
+        {
+          "type": "p",
+          "zh": "同样面向自学者，Babbel从14种语言的结构化课程切入，并提供旅行、语法、文化及词汇练习。对准备旅行的用户，能否在模拟点餐、问路时表达完整，比当天做了几道题更重要。比较两家产品时，可以让起点相近的学习者处理相同任务，观察完成率、每周主动练习次数和一个月后的复测成绩；这样可以把课程设计的价值与单纯增加使用时长区分开来。[2][5]",
+          "en": "Babbel also targets self-directed learners, but starts with structured courses in 14 languages and supplements them with travel, grammar, culture and vocabulary. A traveler may care more about successfully ordering a meal or asking for directions than about finishing another set of questions. A fair comparison would give learners with similar starting levels the same task and measure completion, voluntary practice per week and performance a month later. That distinguishes learning value from time spent in the app. [2][5]"
+        },
+        {
+          "type": "table",
+          "title_zh": "把产品承诺变成可验证的比较",
+          "title_en": "Turning product claims into testable comparisons",
+          "unit_zh": "观察维度",
+          "unit_en": "Evaluation criteria",
+          "headers_zh": [
+            "学习目标",
+            "产品对照",
+            "验证方法"
+          ],
+          "headers_en": [
+            "Learner need",
+            "Product comparison",
+            "Test"
+          ],
+          "rows_zh": [
+            [
+              "形成习惯",
+              "多邻国免费课程与订阅体验",
+              "看同批新用户第30天是否回访"
+            ],
+            [
+              "提高口语",
+              "多邻国视频对话与常规练习",
+              "相同时间练习后，盲评同一对话任务"
+            ],
+            [
+              "应付旅行",
+              "Babbel旅行主题与通用课程",
+              "隔月复测相同场景的完成率"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Build a habit",
+              "Duolingo free vs. paid experience",
+              "Day-30 return for matched new learners"
+            ],
+            [
+              "Improve speaking",
+              "Video Call vs. standard practice",
+              "Blind-score the same dialogue after equal practice"
+            ],
+            [
+              "Prepare for travel",
+              "Babbel travel vs. general course",
+              "Retest completion of matched tasks a month later"
+            ]
+          ],
+          "source_zh": "[2][5] 产品描述来自公司；验证方法为作者设计。",
+          "source_en": "[2][5] Product descriptions from providers; evaluation design by the author."
+        }
+      ]
+    },
+    {
+      "heading_zh": "毛利增长与经营投入",
+      "heading_en": "Gross profit and operating investment",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "第三季度毛利增加2,822.1万美元，而经营费用增加3,918.4万美元。增加的费用中，研发占2,504.1万美元，约占费用增量的64%。经营利润因此从3,515.9万美元降至2,419.6万美元，经营利润率从12.9%降至7.8%。相比净利润，这条从毛利到经营利润的路径更能体现当期投入：上年同期净利润还包含2.227亿美元的一次性所得税收益。[1][2]",
+          "en": "Gross profit gained $28.221 million, while operating expenses rose by $39.184 million. R&D accounted for $25.041 million, or about 64% of the expense increase. Operating income consequently fell from $35.159 million to $24.196 million, with the operating margin declining from 12.9% to 7.8%. This bridge is more informative about investment than net income alone: the year-earlier quarter also included a one-time $222.7 million tax benefit. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "经营利润与现金的不同走势",
+          "title_en": "Operating earnings and cash followed different paths",
+          "unit_zh": "百万美元",
+          "unit_en": "US$ millions",
+          "headers_zh": [
+            "项目",
+            "2025Q3",
+            "2026Q3"
+          ],
+          "headers_en": [
+            "Measure",
+            "Q3 2025",
+            "Q3 2026"
+          ],
+          "rows_zh": [
+            [
+              "毛利",
+              "196.911",
+              "225.132"
+            ],
+            [
+              "研发支出",
+              "82.707",
+              "107.748"
+            ],
+            [
+              "经营费用（含研发）",
+              "161.752",
+              "200.936"
+            ],
+            [
+              "经营利润",
+              "35.159",
+              "24.196"
+            ],
+            [
+              "经营现金净流入",
+              "84.239",
+              "89.444"
+            ],
+            [
+              "自由现金流（公司口径）",
+              "77.356",
+              "75.340"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Gross profit",
+              "196.911",
+              "225.132"
+            ],
+            [
+              "R&D",
+              "82.707",
+              "107.748"
+            ],
+            [
+              "Operating expenses, incl. R&D",
+              "161.752",
+              "200.936"
+            ],
+            [
+              "Operating income",
+              "35.159",
+              "24.196"
+            ],
+            [
+              "Operating cash flow",
+              "84.239",
+              "89.444"
+            ],
+            [
+              "Company-defined free cash flow",
+              "77.356",
+              "75.340"
+            ]
+          ],
+          "source_zh": "[1][2] 季报合并利润表与股东信中的自由现金流调节表。",
+          "source_en": "[1][2] Consolidated income statement and the shareholder letter’s FCF reconciliation."
+        },
+        {
+          "type": "p",
+          "zh": "经营现金净流入增加约520万美元，自由现金流却少了约202万美元。按公司口径，两者之间的差额从约688万美元扩大至约1,410万美元，反映购买固定资产和资本化软件开发等支出上升。与此同时，2026年前九个月经营利润仍高于上年同期。季度利润率的回落说明当季费用增速较快；决定投资是否奏效，还要看随后付费学习者贡献的收入能否覆盖这部分持续投入。[1][2]",
+          "en": "Operating cash flow increased by roughly $5.2 million, while free cash flow fell by about $2.0 million. The gap between the two widened from about $6.9 million to $14.1 million under the company’s definition, reflecting higher outlays such as equipment and capitalized software. Operating income for the first nine months was still above the comparable period. The quarterly margin decline captures the pace of spending in that quarter; its payoff depends on whether additional paid learning can fund the ongoing costs. [1][2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "视频对话的经营测算",
+      "heading_en": "When speaking practice pays for itself",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设想在10万名符合条件的用户中扩大口语功能，以一年为观察期。假设平均每月有6,000人使用，每人完成8次对话，每次增量服务成本0.04美元，年度对话成本为23,040美元。再计入4,800美元的固定测试支出，全年需要覆盖27,840美元。若一份新增年约扣除退款与渠道费用后实收60美元，再扣除12美元其他服务成本，每份可贡献48美元。[1][2]",
+          "en": "Consider a hypothetical cohort of 100,000 eligible users observed for one year. Suppose 6,000 use the feature in an average month, each completing eight conversations at an incremental cost of $0.04 per conversation. Conversations would cost $23,040 over twelve months. Adding $4,800 in fixed testing costs brings the annual hurdle to $27,840. If each additional annual contract nets $60 after distribution and refunds, and costs $12 to service apart from those calls, it contributes $48. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "单批用户一年的增量贡献",
+          "title_en": "One-year contribution from a trial cohort",
+          "unit_zh": "美元；合同为份",
+          "unit_en": "US dollars; contracts in units",
+          "headers_zh": [
+            "情景",
+            "净增合同",
+            "合同贡献",
+            "扣除试验成本后"
+          ],
+          "headers_en": [
+            "Case",
+            "Extra contracts",
+            "Contract contribution",
+            "Net of trial cost"
+          ],
+          "rows_zh": [
+            [
+              "低",
+              "300",
+              "14,400",
+              "−13,440"
+            ],
+            [
+              "中",
+              "600",
+              "28,800",
+              "+960"
+            ],
+            [
+              "高",
+              "900",
+              "43,200",
+              "+15,360"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Low",
+              "300",
+              "14,400",
+              "−13,440"
+            ],
+            [
+              "Middle",
+              "600",
+              "28,800",
+              "+960"
+            ],
+            [
+              "High",
+              "900",
+              "43,200",
+              "+15,360"
+            ]
+          ],
+          "source_zh": "作者情景测算；[1][2] 用于界定订阅与服务成本类别，数值假设见工作簿。",
+          "source_en": "Illustrative model; [1][2] inform cost categories. Assumptions and formulas are in the workbook."
+        },
+        {
+          "type": "p",
+          "zh": "以该组假设计算，全年至少需要580份净增年约，约占受试用户的0.58%，才能覆盖成本。若每次对话的成本翻倍至0.08美元，所需合同增至1,060份。验证时可以随机保留一个原套餐对照组，在相同价格和促销条件下比较两组新增合同及退款。原本会购买的用户从一个套餐转到另一个套餐，不应被计为一份新增合同。达到门槛后，再观察首年订阅到期时是否续费。",
+          "en": "On those assumptions the break-even point is 580 additional annual contracts, equal to 0.58% of eligible users. If call cost doubles to $0.08, the hurdle rises to 1,060. A randomized holdout retaining the old offering would allow comparison of contracts and refunds under the same pricing and promotions. A customer who would have subscribed anyway and simply switches plans does not generate an additional contract. Once the initial threshold is met, the next test is whether those contracts renew."
+        }
+      ]
+    },
+    {
+      "heading_zh": "经营展望与验证顺序",
+      "heading_en": "Outlook and operating priorities",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "多邻国近几个季度最清晰的进展，是学习频率的提高，而不是单一新功能已经证明了盈利能力。第三季度日活同比增加约29%，订阅账户增加约14%，订阅收入增加约18%。放在一起看，免费产品扩大了日常学习者的规模，订阅则提供了绝大部分新增收入。如果更多人持续使用视频对话，并在首次年约到期后仍愿续费，较低的付费门槛就有机会扩大长期订阅基础。[1][2][3][4]",
+          "en": "The clearest improvement is more frequent learning, rather than proof that any one feature is profitable. Daily users grew about 29% year on year in Q3, paid subscribers about 14%, and subscription revenue about 18%. The free product broadened the group practicing daily, while subscriptions supplied most of the new revenue. If learners keep using speaking practice and renew after a full year, bringing the feature into a broader tier could enlarge the durable paying base. [1][2][3][4]"
+        },
+        {
+          "type": "p",
+          "zh": "下一阶段可以把观察分成三个时间点。上线首月先看有多少人愿意第二次开口，并检查新手和熟练学习者是否均有收益；一个季度后，对照相同渠道和价格下的净增订阅，结合每次有效对话成本决定是否扩大投放；一年后再对照两组续约及退款。如果学习频率升高、付费没有改善，先检查口语功能能否帮助用户完成真实任务；如果学习效果和付费均提高、现金贡献仍不足，则优先优化调用成本和套餐组合。这样，用户增长与经营质量可以在同一组数据中得到检验。",
+          "en": "In the first month, watch who returns for a second conversation and whether both beginners and advanced learners benefit. After a quarter, compare incremental subscriptions at matched prices and channels against the cost of a useful completed call. After a year, compare renewals and refunds across groups. If usage rises without payment, check whether speaking practice helps users complete real tasks. If both learning and payment improve but cash contribution is weak, address serving cost and the plan mix. This sequence tests user value and business value on the same cohorts."
+        }
+      ]
+    }
+  ],
+  "scope_zh": "本报告根据全球平台公开资料撰写，金额统一为美元。用户指标、美国与其他市场归类采用公司定义；未把平台整体指标套用于新加坡或中国内地。模型为同一批用户的一年期试验。",
+  "scope_en": "This global platform study uses US dollars and company-defined user and geographic measures. Global metrics are not assigned to Singapore or mainland China. The trial illustration covers a single one-year cohort.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Duolingo / SEC",
+      "title": "Form 10-Q, quarter ended September 30, 2026",
+      "published_date": "2026-11-04",
+      "url": "https://investors.duolingo.com/static-files/f27581cd-cf47-4058-a316-2dcca04cfb00",
+      "page_or_section": "pp. 7, 17, 26–34; Note 5",
+      "notes": "Consolidated financial statements, payment providers, definition of users and bookings.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Duolingo",
+      "title": "Q3 2026 Shareholder Letter",
+      "published_date": "2026-11-03",
+      "url": "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067",
+      "page_or_section": "pp. 3–5, 8–9, free cash flow reconciliation",
+      "notes": "Management’s plans for Video Call and Max; cash flow is as defined by the company.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "Duolingo / SEC",
+      "title": "Q1 2026 Shareholder Letter, Form 8-K Exhibit",
+      "published_date": "2026-05-04",
+      "url": "https://investors.duolingo.com/static-files/ac220d7c-e313-4049-b309-1095fd24a86f",
+      "page_or_section": "Shareholder letter p. 8; PDF p. 13",
+      "notes": "Q1 operating metrics and period-end subscribers.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "Duolingo / SEC",
+      "title": "Q2 2026 Shareholder Letter, Exhibit 99.2",
+      "published_date": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/q2fy26duolingo6-30x26share.htm",
+      "page_or_section": "Summary of Financial and Key Operating Metrics",
+      "notes": "Q2 volumes and average users.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "organization": "Babbel",
+      "title": "Babbel subscriptions",
+      "published_date": "n.d.",
+      "url": "https://support.babbel.com/hc/en-us/articles/205600308-Babbel-subscriptions",
+      "page_or_section": "What is included in a subscription?",
+      "notes": "Consumer product benchmark; page has no publication date; no financial estimates used.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 6,
+      "organization": "Duolingo / SEC",
+      "title": "2025 Form 10-K",
+      "published_date": "2026-02-27",
+      "url": "https://investors.duolingo.com/static-files/f19d76fb-dee4-4f13-96ae-138ebfd0f2d3",
+      "page_or_section": "Note 5, Revenue — Geographical Information; foreign currency risk",
+      "notes": "Users’ location or test location. No non-US country accounted for more than 10% of revenue in the periods shown.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 7,
+      "organization": "Duolingo / SEC",
+      "title": "Form 10-Q, quarter ended March 31, 2026",
+      "published_date": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026029976/duol-20260331.htm",
+      "page_or_section": "Consolidated operations, Note 5 Revenue, Key Operating Metrics",
+      "notes": "Q1 bookings, operating profit and subscription revenue.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 8,
+      "organization": "Duolingo / SEC",
+      "title": "Form 10-Q, quarter ended June 30, 2026",
+      "published_date": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026053603/duol-20260630.htm",
+      "page_or_section": "Consolidated operations, Note 5 Revenue, Key Operating Metrics",
+      "notes": "Q2 bookings, operating profit and subscription revenue.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 9,
+      "organization": "Duolingo",
+      "title": "2026 Year in Review",
+      "published_date": "2026-12",
+      "url": "https://blog.duolingo.com/2026-year-in-review/",
+      "page_or_section": "Language learning trends, rankings and US learners",
+      "notes": "Official December release, annual learners are not quarterly MAU/paid subscribers.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "cover_title_lines_zh": [
+    "多邻国：全球平台的",
+    "学习习惯与订阅价值"
+  ],
+  "keep_trailing_sources_en": 3
+}

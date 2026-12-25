@@ -1,0 +1,23 @@
+{
+  "title": "9V-SJH Airbus A350-941 Singapore Airlines, Manchester.jpg",
+  "creator": "Ian Gratton",
+  "rights_holder": "Ian Gratton",
+  "source_url": "https://commons.wikimedia.org/wiki/File:9V-SJH_Airbus_A350-941_Singapore_Airlines,_Manchester.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/9V-SJH_Airbus_A350-941_Singapore_Airlines%2C_Manchester.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "license_conditions": "Attribution, source/license link, edits; no endorsement. Photograph separate from text.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2024年新加坡航空A350飞机在曼彻斯特实拍。",
+  "context_en": "Singapore Airlines A350 in Manchester, 2024.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "f3f72d030d193628f1a5c27cf5decf058154ff9dd111b64ff8f51a31c38c45c2",
+  "original_sha256": "6491a2ad93b30dde2a002e5b429838ec7af99169e40cddf535f896878d58cbcc",
+  "changes": "Aspect crop (27, 0, 4732, 3173) from 4760x3173, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

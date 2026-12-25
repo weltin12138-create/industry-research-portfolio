@@ -1,0 +1,23 @@
+{
+  "title": "Middle-aged woman using a smartphone at home closeup.jpg",
+  "creator": "Shixart1985",
+  "rights_holder": "Shixart1985",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Middle-aged_woman_using_a_smartphone_at_home_closeup.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Middle-aged_woman_using_a_smartphone_at_home_closeup.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "license_conditions": "Retain credit, license link and indication of changes; no endorsement. Separate photograph license.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2023年家庭手机使用场景，非特定平台或其用户个案。",
+  "context_en": "Smartphone use at home, 2023; illustrative, not a specified platform or customer.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "e069b1ea2b88524dc48ab093e5e1e3ae350c03f72d526516f3a53b70b43ef960",
+  "original_sha256": "9481b6199f73f0926645d237b385ffa45426d7a3a6b150795702e40f364ed9b0",
+  "changes": "Aspect-ratio crop (30, 0, 5985, 4016) from 6016x4016; scaled to (3200, 2158); no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

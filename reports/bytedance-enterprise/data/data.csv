@@ -1,0 +1,70 @@
+﻿Sheet,Metric,Period,Value,Unit,Evidence_or_status,Scope,Formula
+Facts,Lark Basic annual-term annualised monthly rate,As of cutoff,6,USD/seat/month,[2],Singapore site; pre-tax USD,
+Facts,Lark Pro annual-term annualised monthly rate,As of cutoff,12,USD/seat/month,[2],Singapore site; pre-tax USD,
+Facts,Google Workspace Business Starter annual price,As of cutoff,84,USD/seat/year,[3],Public USD annual fixed term; not local contract,
+Facts,Google Workspace Business Standard annual price,As of cutoff,168,USD/seat/year,[3],Public USD annual fixed term; not local contract,
+Facts,Seed-1.8 uncached online input price,As of cutoff,0.8,CNY/million tokens,[5],"Input <=32k, output >0.2k; no batch or cached rate",
+Facts,Seed-1.8 online output price,As of cutoff,8,CNY/million tokens,[5],Same tier; long output,
+Facts,TikTok Ads Manager campaign daily budget threshold,Jul 2026,50,USD,[7],Budget must exceed amount when campaign budget is set; not a charge,
+Facts,TikTok Ads Manager ad-group daily budget threshold,Jul 2026,20,USD,[7],Must exceed threshold; not cost per ad or acquisition,
+Seats,Seats purchased,FY/period as labelled,120,seats,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,Regular users,FY/period as labelled,80,people,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,Weeks per year with workflow,FY/period as labelled,48,weeks,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,Realisation of saved time,FY/period as labelled,0.5,fraction,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,Cost of productive time,FY/period as labelled,25,USD/hour,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,One-off upgrade implementation,FY/period as labelled,3000,USD,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,"Observed minutes saved, base case",FY/period as labelled,8,min/person/week,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,"Observed minutes saved, upside",FY/period as labelled,16,min/person/week,Illustrative assumption,Not an issuer KPI or actual purchase.,
+Seats,Lark Basic annual fee,FY/period as labelled,8640,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B2*12*Facts!C2
+Seats,Lark Pro annual fee,FY/period as labelled,17280,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B2*12*Facts!C3
+Seats,Workspace Starter annual fee,FY/period as labelled,10080,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B2*Facts!C4
+Seats,Workspace Standard annual fee,FY/period as labelled,20160,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B2*Facts!C5
+Seats,Pro annual cost per purchased seat,FY/period as labelled,144,USD/seat,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B11/B2
+Seats,Pro annual cost per regular user,FY/period as labelled,216,USD/active user,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B11/B3
+Seats,Incremental upgrade fee,FY/period as labelled,8640,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B11-B10
+Seats,First-year total incremental cost,FY/period as labelled,11640,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B16+B7
+Seats,Gross hours saved at base minutes,FY/period as labelled,512,hours,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B3*B4*B8/60
+Seats,"Realisable annual value, base",FY/period as labelled,6400,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B18*B5*B6
+Seats,Base net vs annual premium,FY/period as labelled,-2240,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B19-B16
+Seats,"Breakeven minutes, steady state",FY/period as labelled,10.8,min/person/week,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B16*60/(B3*B4*B5*B6)
+Seats,"Breakeven minutes, first year",FY/period as labelled,14.55,min/person/week,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B17*60/(B3*B4*B5*B6)
+Seats,"Realisable annual value, upside",FY/period as labelled,12800,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B3*B4*B9/60*B5*B6
+Seats,"Upside net, first year",FY/period as labelled,1160,USD,Model / [2][3],120-seat product comparison uses official USD list prices; other inputs illustrative.,=B23-B17
+Model_Tasks,Tasks per month,FY/period as labelled,100000,tasks,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Uncached input per call,FY/period as labelled,10000,tokens,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Output per call,FY/period as labelled,500,tokens,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Additional retry calls / task,FY/period as labelled,0.05,fraction,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Tasks sent for human review,FY/period as labelled,0.08,fraction,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Review time,FY/period as labelled,4,minutes/task reviewed,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Reviewer fully loaded rate,FY/period as labelled,60,CNY/hour,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Fixed monthly support,FY/period as labelled,12000,CNY,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,Final accepted / original tasks,FY/period as labelled,0.95,fraction,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,"Retry rate, alternative",FY/period as labelled,0.15,fraction,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,"Review rate, alternative",FY/period as labelled,0.1,fraction,Illustrative assumption,Tariff applies only to stated length band. Update input price and tier if token lengths leave the band.,
+Model_Tasks,One call: input cost,FY/period as labelled,0.008,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B3*Facts!C6/1000000
+Model_Tasks,One call: output cost,FY/period as labelled,0.004,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B4*Facts!C7/1000000
+Model_Tasks,One call: total cost,FY/period as labelled,0.012,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B13+B14
+Model_Tasks,"Monthly input, no retries",FY/period as labelled,800,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B13*B2
+Model_Tasks,"Monthly output, no retries",FY/period as labelled,400,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B14*B2
+Model_Tasks,"Monthly API, no retries",FY/period as labelled,1200,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B16+B17
+Model_Tasks,Total monthly calls,FY/period as labelled,105000,calls,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B2*(1+B5)
+Model_Tasks,Monthly API including retries,FY/period as labelled,1260,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B19*B15
+Model_Tasks,Human review cost,FY/period as labelled,32000,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B2*B6*B7/60*B8
+Model_Tasks,Total monthly workflow cost,FY/period as labelled,45260,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B20+B21+B9
+Model_Tasks,Accepted outputs,FY/period as labelled,95000,tasks,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B2*B10
+Model_Tasks,Full cost per accepted output,FY/period as labelled,0.47642105263157897,CNY/accepted task,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B22/B23
+Model_Tasks,Extra retries: incremental cost,FY/period as labelled,120,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B2*(B11-B5)*B15
+Model_Tasks,Extra review: incremental cost,FY/period as labelled,8000,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B2*(B12-B6)*B7/60*B8
+Model_Tasks,Extra review over extra retry cost,FY/period as labelled,7880,CNY,Model / [5],One extra identical length request per retry; quality held fixed for the sensitivity only.,=B26-B25
+Ad_Lift,Actual campaign spend (scenario),FY/period as labelled,3000,SGD,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,Contribution per retained order before advertising,FY/period as labelled,15,SGD/order,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,Low incremental retained orders,FY/period as labelled,150,orders,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,Break-even scenario orders,FY/period as labelled,200,orders,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,High incremental retained orders,FY/period as labelled,280,orders,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,Campaign-attributed orders,FY/period as labelled,320,orders,Illustrative assumption,Singapore buyer example; not sourced platform performance.,
+Ad_Lift,Whole incremental orders required,FY/period as labelled,200,orders,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,"=ROUNDUP(B2/B3,0)"
+Ad_Lift,"Net incremental contribution, low",FY/period as labelled,-750,SGD,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,=B4*B3-B2
+Ad_Lift,"Net incremental contribution, central",FY/period as labelled,0,SGD,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,=B5*B3-B2
+Ad_Lift,"Net incremental contribution, high",FY/period as labelled,1200,SGD,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,=B6*B3-B2
+Ad_Lift,Contribution using attributed count,FY/period as labelled,1800,SGD,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,=B7*B3-B2
+Ad_Lift,Attribution overstatement vs low incrementality,FY/period as labelled,2550,SGD,Illustrative result,Keep SGD merchant economics distinct from USD platform budget rules.,=B12-B9

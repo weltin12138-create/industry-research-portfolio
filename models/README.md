@@ -63,3 +63,21 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - **仓储移动机器人部署价值 / Warehouse mobile robot deployment**：[可编辑 Excel](../output/warehouse-mobile-robots-model.xlsx) · [复现说明](../reports/warehouse-mobile-robots/REPRODUCE.md) · [编号来源](../reports/warehouse-mobile-robots/source_log.csv)。分解拣选吞吐、车队利用率、包装瓶颈和投资回收期。
 
 - **柔性工业抓取商业化 / Flexible industrial picking**：[可编辑 Excel](../output/flexible-industrial-picking-model.xlsx) · [复现说明](../reports/flexible-industrial-picking/REPRODUCE.md) · [编号来源](../reports/flexible-industrial-picking/source_log.csv)。从抓取成功率、合格吞吐及异常接管推导单件合格交付成本。
+
+### 公司研究 / Company Research
+
+各研究使用原始披露货币，跨地区的统计口径及作者情景见各报告。
+
+- **字节跳动B端：企业软件、模型与广告 / ByteDance Enterprise: Software, Models and Advertising**：[可编辑工作簿](../output/bytedance-enterprise-model.xlsx) · [编号来源](../reports/bytedance-enterprise/source_log.csv) · [研究正文](../reports/bytedance-enterprise/README.md) · [模型生成源](../reports/bytedance-enterprise/build_model.py)。
+- **字节跳动C端：内容消费与交易 / ByteDance Consumer: Content and Commerce**：[可编辑工作簿](../output/bytedance-consumer-model.xlsx) · [编号来源](../reports/bytedance-consumer/source_log.csv) · [研究正文](../reports/bytedance-consumer/README.md) · [模型生成源](../reports/bytedance-consumer/build_model.py)。
+- **华为企业市场：网络、云与迁移 / Huawei Enterprise: Networks, Cloud and Migration**：[可编辑工作簿](../output/huawei-enterprise-model.xlsx) · [编号来源](../reports/huawei-enterprise/source_log.csv) · [研究正文](../reports/huawei-enterprise/README.md) · [模型生成源](../reports/huawei-enterprise/build_model.py)。
+- **华为终端：国内竞争与新加坡零售 / Huawei Consumer: Mainland Competition and Singapore Retail**：[可编辑工作簿](../output/huawei-consumer-model.xlsx) · [编号来源](../reports/huawei-consumer/source_log.csv) · [研究正文](../reports/huawei-consumer/README.md) · [模型生成源](../reports/huawei-consumer/build_model.py)。
+- **新加坡航空：双品牌客运 / Singapore Airlines: Dual-Brand Passenger Economics**：[可编辑工作簿](../output/sia-model.xlsx) · [编号来源](../reports/sia/source_log.csv) · [研究正文](../reports/sia/README.md) · [模型生成源](../reports/sia/build_model.py)。
+- **昇菘：社区超市覆盖与回收 / Sheng Siong: Neighbourhood Coverage and Store Payback**：[可编辑工作簿](../output/shengsiong-model.xlsx) · [编号来源](../reports/shengsiong/source_log.csv) · [研究正文](../reports/shengsiong/README.md) · [模型生成源](../reports/shengsiong/build_model.py)。
+- **Shopee：平台收入与履约经济性 / Shopee Across Markets: Platform Revenue and Fulfilment**：[可编辑工作簿](../output/shopee-model.xlsx) · [编号来源](../reports/shopee/source_log.csv) · [研究正文](../reports/shopee/README.md) · [模型生成源](../reports/shopee/build_model.py)。
+- **华住中国：酒店网络与单房收益 / H World China: Hotel Network and Room Revenue**：[可编辑工作簿](../output/hworld-model.xlsx) · [编号来源](../reports/hworld/source_log.csv) · [研究正文](../reports/hworld/README.md) · [模型生成源](../reports/hworld/build_model.py)。
+- **泡泡玛特：角色组合与库存回收 / POP MART: Character Portfolios and Inventory Recovery**：[可编辑工作簿](../output/popmart-model.xlsx) · [编号来源](../reports/popmart/source_log.csv) · [研究正文](../reports/popmart/README.md) · [模型生成源](../reports/popmart/build_model.py)。
+- **多邻国：学习习惯与订阅价值 / Duolingo: Learning Habits and Subscription Value**：[可编辑工作簿](../output/duolingo-model.xlsx) · [编号来源](../reports/duolingo/source_log.csv) · [研究正文](../reports/duolingo/README.md) · [模型生成源](../reports/duolingo/build_model.py)。
+- **Grab东南亚配送与出行 / Grab: Southeast Asian Delivery and Mobility**：[可编辑工作簿](../output/grab-model.xlsx) · [编号来源](../reports/grab/source_log.csv) · [研究正文](../reports/grab/README.md) · [模型生成源](../reports/grab/build_model.py)。
+- **瑞幸咖啡：新加坡本地经营 / Luckin Coffee: Singapore Store Economics**：[可编辑工作簿](../output/luckin-singapore-model.xlsx) · [编号来源](../reports/luckin-singapore/source_log.csv) · [研究正文](../reports/luckin-singapore/README.md) · [模型生成源](../reports/luckin-singapore/build_model.py)。
+- **瑞幸咖啡：大陆市场扩店与盈利 / Luckin Coffee: Mainland China Expansion and Profitability**：[可编辑工作簿](../output/luckin-mainland-model.xlsx) · [编号来源](../reports/luckin-mainland/source_log.csv) · [研究正文](../reports/luckin-mainland/README.md) · [模型生成源](../reports/luckin-mainland/build_model.py)。

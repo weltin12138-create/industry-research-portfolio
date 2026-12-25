@@ -1,0 +1,23 @@
+{
+  "title": "People sitting down near table with assorted laptop computers",
+  "creator": "Marvin Meyer",
+  "rights_holder": "Marvin Meyer",
+  "source_url": "https://unsplash.com/photos/people-sitting-down-near-table-with-assorted-laptop-computers-SYTO3xs06fU",
+  "original_download_url": "https://unsplash.com/photos/SYTO3xs06fU/download?force=true",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "license_conditions": "Attribution and source recorded. Commercial use allowed; no independent image sale or rival image library. Photo packaged as a licensed report illustration.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2018年团队共享工作桌与设备，协作场景示意，非字节跳动或其客户现场。",
+  "context_en": "Shared workspace and devices, 2018; illustrative, not ByteDance or a customer site.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "160755a47364e3d8a6615a2bea7ea50e27091a2a7aa4124997b71fa513063b7c",
+  "original_sha256": "427679e0e3d45cdc2d95660bd6e3f0b36fe8580ff5f3572693190a322a0f9662",
+  "changes": "Aspect-ratio crop (34, 0, 5965, 4000) from 6000x4000; scaled to (3200, 2158); no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

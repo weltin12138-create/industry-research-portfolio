@@ -1,0 +1,83 @@
+﻿key,metric_zh,metric_en,unit,period,value,source,scope
+gmv,即时服务交易总额,On-demand GMV,US$ million,2025Q3,5774,1,Group/segment tables and cash flow statement; reported currency
+per,即时人均交易额,On-demand GMV per MTU,US$,2025Q3,133,1,Group/segment tables and cash flow statement; reported currency
+mtu,集团月交易用户,Group MTUs,million users,2025Q3,47.7,1,Group/segment tables and cash flow statement; reported currency
+part,合作伙伴激励,Partner incentives,US$ million,2025Q3,263,1,Group/segment tables and cash flow statement; reported currency
+consumer,消费者激励,Consumer incentives,US$ million,2025Q3,322,1,Group/segment tables and cash flow statement; reported currency
+loan,贷款总额,Gross loan portfolio,US$ million,2025Q3,903,1,Group/segment tables and cash flow statement; reported currency
+revenue,集团收入,Group revenue,US$ million,2025Q3,873,1,Group/segment tables and cash flow statement; reported currency
+op,经营利润,Operating profit,US$ million,2025Q3,27,1,Group/segment tables and cash flow statement; reported currency
+profit,本期利润,Period profit,US$ million,2025Q3,17,1,Group/segment tables and cash flow statement; reported currency
+seg,分部调整后EBITDA合计,Total segment adjusted EBITDA,US$ million,2025Q3,231,1,Group/segment tables and cash flow statement; reported currency
+adj,集团调整后EBITDA,Group adjusted EBITDA,US$ million,2025Q3,136,1,Group/segment tables and cash flow statement; reported currency
+ocf,经营现金流,Operating cash flow,US$ million,2025Q3,-127,1,Group/segment tables and cash flow statement; reported currency
+afcf,调整后自由现金流,Adjusted free cash flow,US$ million,2025Q3,203,1,Group/segment tables and cash flow statement; reported currency
+dgmv,配送交易额,Delivery GMV,US$ million,2025Q3,3733,1,Group/segment tables and cash flow statement; reported currency
+drev,配送收入,Delivery revenue,US$ million,2025Q3,465,1,Group/segment tables and cash flow statement; reported currency
+dprofit,配送调整后EBITDA,Delivery adjusted EBITDA,US$ million,2025Q3,78,1,Group/segment tables and cash flow statement; reported currency
+mgmv,出行交易额,Mobility GMV,US$ million,2025Q3,2041,1,Group/segment tables and cash flow statement; reported currency
+mrev,出行收入,Mobility revenue,US$ million,2025Q3,317,1,Group/segment tables and cash flow statement; reported currency
+mprofit,出行调整后EBITDA,Mobility adjusted EBITDA,US$ million,2025Q3,181,1,Group/segment tables and cash flow statement; reported currency
+fprofit,金融服务调整后EBITDA,Financial services adjusted EBITDA,US$ million,2025Q3,-28,1,Group/segment tables and cash flow statement; reported currency
+frev,金融服务收入,Financial services revenue,US$ million,2025Q3,90,1,Group/segment tables and cash flow statement; reported currency
+loanmov,贷款应收款占用现金,Loan receivables cash movement,US$ million,2025Q3,-151,1,Group/segment tables and cash flow statement; reported currency
+depmov,客户存款现金流变动,Bank deposit cash movement,US$ million,2025Q3,-220,1,Group/segment tables and cash flow statement; reported currency
+gmv,即时服务交易总额,On-demand GMV,US$ million,2026Q2,6463,2,Group/segment tables and cash flow statement; reported currency
+per,即时人均交易额,On-demand GMV per MTU,US$,2026Q2,131,2,Group/segment tables and cash flow statement; reported currency
+mtu,集团月交易用户,Group MTUs,million users,2026Q2,53.9,2,Group/segment tables and cash flow statement; reported currency
+part,合作伙伴激励,Partner incentives,US$ million,2026Q2,317,2,Group/segment tables and cash flow statement; reported currency
+consumer,消费者激励,Consumer incentives,US$ million,2026Q2,389,2,Group/segment tables and cash flow statement; reported currency
+loan,贷款总额,Gross loan portfolio,US$ million,2026Q2,2318,2,Group/segment tables and cash flow statement; reported currency
+revenue,集团收入,Group revenue,US$ million,2026Q2,997,2,Group/segment tables and cash flow statement; reported currency
+op,经营利润,Operating profit,US$ million,2026Q2,19,2,Group/segment tables and cash flow statement; reported currency
+profit,本期利润,Period profit,US$ million,2026Q2,235,2,Group/segment tables and cash flow statement; reported currency
+seg,分部调整后EBITDA合计,Total segment adjusted EBITDA,US$ million,2026Q2,272,2,Group/segment tables and cash flow statement; reported currency
+adj,集团调整后EBITDA,Group adjusted EBITDA,US$ million,2026Q2,168,2,Group/segment tables and cash flow statement; reported currency
+ocf,经营现金流,Operating cash flow,US$ million,2026Q2,56,2,Group/segment tables and cash flow statement; reported currency
+afcf,调整后自由现金流,Adjusted free cash flow,US$ million,2026Q2,73,2,Group/segment tables and cash flow statement; reported currency
+dgmv,配送交易额,Delivery GMV,US$ million,2026Q2,4249,2,Group/segment tables and cash flow statement; reported currency
+drev,配送收入,Delivery revenue,US$ million,2026Q2,531,2,Group/segment tables and cash flow statement; reported currency
+dprofit,配送调整后EBITDA,Delivery adjusted EBITDA,US$ million,2026Q2,96,2,Group/segment tables and cash flow statement; reported currency
+mgmv,出行交易额,Mobility GMV,US$ million,2026Q2,2214,2,Group/segment tables and cash flow statement; reported currency
+mrev,出行收入,Mobility revenue,US$ million,2026Q2,331,2,Group/segment tables and cash flow statement; reported currency
+mprofit,出行调整后EBITDA,Mobility adjusted EBITDA,US$ million,2026Q2,191,2,Group/segment tables and cash flow statement; reported currency
+fprofit,金融服务调整后EBITDA,Financial services adjusted EBITDA,US$ million,2026Q2,-15,2,Group/segment tables and cash flow statement; reported currency
+gmv,即时服务交易总额,On-demand GMV,US$ million,2026Q3,6835,1,Group/segment tables and cash flow statement; reported currency
+per,即时人均交易额,On-demand GMV per MTU,US$,2026Q3,135,1,Group/segment tables and cash flow statement; reported currency
+mtu,集团月交易用户,Group MTUs,million users,2026Q3,57.2,1,Group/segment tables and cash flow statement; reported currency
+part,合作伙伴激励,Partner incentives,US$ million,2026Q3,331,1,Group/segment tables and cash flow statement; reported currency
+consumer,消费者激励,Consumer incentives,US$ million,2026Q3,406,1,Group/segment tables and cash flow statement; reported currency
+loan,贷款总额,Gross loan portfolio,US$ million,2026Q3,2711,1,Group/segment tables and cash flow statement; reported currency
+revenue,集团收入,Group revenue,US$ million,2026Q3,1112,1,Group/segment tables and cash flow statement; reported currency
+op,经营利润,Operating profit,US$ million,2026Q3,108,1,Group/segment tables and cash flow statement; reported currency
+profit,本期利润,Period profit,US$ million,2026Q3,18,1,Group/segment tables and cash flow statement; reported currency
+seg,分部调整后EBITDA合计,Total segment adjusted EBITDA,US$ million,2026Q3,338,1,Group/segment tables and cash flow statement; reported currency
+adj,集团调整后EBITDA,Group adjusted EBITDA,US$ million,2026Q3,237,1,Group/segment tables and cash flow statement; reported currency
+ocf,经营现金流,Operating cash flow,US$ million,2026Q3,55,1,Group/segment tables and cash flow statement; reported currency
+afcf,调整后自由现金流,Adjusted free cash flow,US$ million,2026Q3,286,1,Group/segment tables and cash flow statement; reported currency
+dgmv,配送交易额,Delivery GMV,US$ million,2026Q3,4500,1,Group/segment tables and cash flow statement; reported currency
+drev,配送收入,Delivery revenue,US$ million,2026Q3,561,1,Group/segment tables and cash flow statement; reported currency
+dprofit,配送调整后EBITDA,Delivery adjusted EBITDA,US$ million,2026Q3,123,1,Group/segment tables and cash flow statement; reported currency
+mgmv,出行交易额,Mobility GMV,US$ million,2026Q3,2335,1,Group/segment tables and cash flow statement; reported currency
+mrev,出行收入,Mobility revenue,US$ million,2026Q3,349,1,Group/segment tables and cash flow statement; reported currency
+mprofit,出行调整后EBITDA,Mobility adjusted EBITDA,US$ million,2026Q3,207,1,Group/segment tables and cash flow statement; reported currency
+fprofit,金融服务调整后EBITDA,Financial services adjusted EBITDA,US$ million,2026Q3,12,1,Group/segment tables and cash flow statement; reported currency
+frev,金融服务收入,Financial services revenue,US$ million,2026Q3,201,1,Group/segment tables and cash flow statement; reported currency
+loanmov,贷款应收款占用现金,Loan receivables cash movement,US$ million,2026Q3,-445,1,Group/segment tables and cash flow statement; reported currency
+depmov,客户存款现金流变动,Bank deposit cash movement,US$ million,2026Q3,184,1,Group/segment tables and cash flow statement; reported currency
+mtugr,即时用户增速,On-demand MTU growth,%,2026Q3,16,1,Segment commentary
+intensity,即时服务激励占GMV,Incentives / on-demand GMV,%,2026Q3,10.7,1,Segment commentary
+adv,广告主增速,Active self-serve advertiser growth,%,2026Q3,39,1,Segment commentary
+spend,广告主平均支出增速,Average advertiser spend growth,%,2026Q3,13,1,Segment commentary
+trip,出行订单增速,Mobility transaction growth,%,2026Q3,21,1,Segment commentary
+mg,出行GMV增速,Mobility GMV growth,%,2026Q3,14,1,Segment commentary
+npl,逾期90日的不良率,90-day NPL rate,%,2026Q3,2.6,1,Segment commentary
+regional,区域共享成本,Regional corporate costs,US$ million,2026Q3,101,1,Segment commentary
+fvl,公允价值净损失,Net fair-value loss,US$ million,2026Q3,57,1,Segment commentary
+imp,权益投资减值,Equity-accounted investment impairment,US$ million,2026Q3,12,1,Segment commentary
+gDG,Gojek配送GTV,Gojek delivery GTV,Rp billion,2026Q3,10643,4,Gojek on-demand tables
+gMG,Gojek出行GTV,Gojek mobility GTV,Rp billion,2026Q3,6257,4,Gojek on-demand tables
+gDE,Gojek配送调整后EBITDA,Gojek delivery adjusted EBITDA,Rp billion,2026Q3,227,4,Gojek on-demand tables
+gME,Gojek出行调整后EBITDA,Gojek mobility adjusted EBITDA,Rp billion,2026Q3,159,4,Gojek on-demand tables
+annualprofit,2025全年净利润,Full-year 2025 group net profit,US$ million,2025FY,200,3,"Consolidated annual result, not quarterly"
+annualocf,2025全年经营现金流,Full-year 2025 group operating cash flow,US$ million,2025FY,79,3,Consolidated full-year operating cash flow

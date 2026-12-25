@@ -1,0 +1,23 @@
+{
+  "title": "Luckin Coffee Ngee Ann City.jpg",
+  "creator": "Choo Yut Shing",
+  "rights_holder": "Choo Yut Shing",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Luckin_Coffee_Ngee_Ann_City.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Luckin_Coffee_Ngee_Ann_City.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "license_conditions": "Attribution, link license, changes; no endorsement. Photo licensed independently of research report.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2023年新加坡义安城外瑞幸门店，人物为非特写背景。仅作主题示意。",
+  "context_en": "Luckin Coffee store outside Ngee Ann City, Singapore, 2023; people incidental, not portraits. Editorial illustration only.",
+  "cropped_dimensions": [
+    3558,
+    2400
+  ],
+  "cropped_sha256": "a2ed00ffa4d7b3aed03e1978050ce58a67b42402fba6a5c3cb830fe9bd8eae13",
+  "original_sha256": "aa5d6444fec9ce03ebf2946c0c7ea850b355d107729864048fbf9370a3580aef",
+  "changes": "Small aspect-ratio crop; Luckin Coffee store outside Ngee Ann City, Singapore, 2023 (people incidental, not portraits)",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

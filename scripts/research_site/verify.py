@@ -64,10 +64,21 @@ def verify(skip_companions=False):
     values=[f'{w:,}',f'{c:,}',f'{w-c:,}',f'{100*c/w:.1f}%']+[f'≈{int(rr[key]):,}' for rr in benchmark for key in ('ascend950dt_output_toks_sec_device','sm100_output_toks_sec_device')]+[f'{float(rr[key]):,.2f}' for rr in cost if rr['scenario'] in ('low-demand','base','high-feasible') for key in ('make_cost_per_planned_good_cny','buy_cost_per_good_cny')]
     for f in (OUT/'index.html',OUT/'en/index.html'):
         h=pages[f];raw=f.read_text(encoding='utf8')
-        assert {a['data-insight-panel'] for t,a in h.tags if 'data-insight-panel' in a}=={'market','compute','cost'},f
+        panel_keys={'market','compute','cost'}
+        company_rows=[r for r in catalog if r['industry']=='company']
+        if company_rows:panel_keys.update({'company-mainland','company-singapore','company-regional'})
+        assert {a['data-insight-panel'] for t,a in h.tags if 'data-insight-panel' in a}==panel_keys,f
+        if company_rows:
+            for slug,key in [('hworld','adr'),('luckin-singapore','stores'),('shopee','gmv')]:
+                facts=[r for r in rows(f'reports/{slug}/data/data.csv') if r['key']==key]
+                assert facts and all(v['value'] in raw for v in facts),(f,slug,'company data values')
+                assert any(x.endswith(f'/reports/{slug}/data/data.csv') for x in h.links),(f,slug,'company data source link')
+
         assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
         assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
-        assert {unquote(v) for v in re.findall(r'<span class="card-sector">([^<]+)</span>',raw)} in ({'半导体','具身智能','消费电子'},{'Semiconductors','Embodied AI','Consumer electronics'}),('Category-only labels',f)
+        labels={'semi':('半导体','Semiconductors'),'embodied':('具身智能','Embodied AI'),'consumer':('消费电子','Consumer electronics'),'company':('公司研究','Company Research')}
+        langidx=int(f.parent.name=='en')
+        assert {unquote(v) for v in re.findall(r'<span class="card-sector">([^<]+)</span>',raw)}=={labels[r['industry']][langidx] for r in catalog},('Category-only labels',f)
         assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)
         assert len([a for t,a in h.tags if a.get('class')=='card-brief'])==len(catalog)
         assert not any(a.get('class')=='hero-provenance' for t,a in h.tags),('Unwanted hero caption',f)
@@ -143,6 +154,15 @@ def verify(skip_companions=False):
         for report in catalog:
             article=OUT/language/'reports'/report['slug']/'index.html'
             assert any(t=='time' and a.get('datetime')==report['date'][:7] for t,a in pages[article].tags),('Month-only report cutoff',article)
+    index=OUT/'assets/search-index.json'
+    corpus=json.loads(index.read_text('utf-8'))
+    assert set(corpus)=={r['slug'] for r in catalog}
+    assert all(isinstance(v,str) and len(v)>500 for v in corpus.values())
+    approved.add(index)
+    for language in ('','en'):
+        doc=OUT/language/'index.html'
+        assert sum(t=='nav' and 'data-report-pagination' in a for t,a in pages[doc].tags)==1
+        assert any(t=='noscript' for t,a in pages[doc].tags)
     unexpected={f for f in OUT.rglob('*') if f.is_file()}-approved
     assert not unexpected,('Unapproved file in publishing directory',unexpected)
     assert len(list(parse(OUT/'sitemap.xml').getroot()))==len(pages)

@@ -1,0 +1,664 @@
+{
+  "slug": "grab",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "东南亚本地生活",
+  "industry_en": "Southeast Asian local services",
+  "title_zh": "Grab东南亚配送与出行经济性",
+  "title_en": "Grab in Southeast Asia: Delivery and Mobility Economics",
+  "color": "#2B6654",
+  "pale": "#E5F0EA",
+  "keywords_zh": [
+    "即时配送",
+    "网约车",
+    "交易总额",
+    "平台激励",
+    "商家广告",
+    "数字银行"
+  ],
+  "keywords_en": [
+    "On-demand delivery",
+    "Ride-hailing",
+    "Gross merchandise value",
+    "Platform incentives",
+    "Merchant advertising",
+    "Digital banking"
+  ],
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：DFC 2514 – GrabFood rider waiting at a Thai street-food stall，PattayaPatrol，CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；https://commons.wikimedia.org/wiki/File:DFC_2514_A_brightly_painted_street_food_stall_selling_crispy_fried_chicken_draws_a_GrabFood_rider_waiting_on_his_motorbike_for_his_order.jpg。2025年泰国街边餐饮配送场景，轻微等比裁剪及缩放。照片及其派生版本单独沿用CC BY-SA 4.0许可，与独立研究文本许可区分。仅作主题示意。",
+  "cover_credit_en": "Cover: DFC 2514 – GrabFood rider waiting at a Thai street-food stall, PattayaPatrol, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); https://commons.wikimedia.org/wiki/File:DFC_2514_A_brightly_painted_street_food_stall_selling_crispy_fried_chicken_draws_a_GrabFood_rider_waiting_on_his_motorbike_for_his_order.jpg. Thai street-food delivery scene, 2025; minor crop and resize. The photograph and its derivative are separately licensed under CC BY-SA 4.0, independent of the report text. Editorial illustration only.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Grab Holdings / SEC",
+      "title": "Third Quarter 2026 Results",
+      "published_date": "2026-11-03",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000148/a2026q3-earningspressrelea.htm",
+      "page_or_section": "Group highlights; segment tables; definitions; condensed statements and reconciliations",
+      "notes": "Regional group data; actual USD unless stated. Figures rounded in release."
+    },
+    {
+      "id": 2,
+      "organization": "Grab Holdings / SEC",
+      "title": "Second Quarter 2026 Results",
+      "published_date": "2026-08-04",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000123/a2026q2-earningspressrelea.htm",
+      "page_or_section": "Group highlights and segment tables, Deliveries and Mobility",
+      "notes": "Group and segment scopes distinguished."
+    },
+    {
+      "id": 3,
+      "organization": "Grab Holdings",
+      "title": "Fourth Quarter and 2025 Results",
+      "published_date": "2026-02-12",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-fourth-quarter-and-2025-results-with-first-full-year-net-profit/",
+      "page_or_section": "Q4 and full-year financial highlights",
+      "notes": "Q4 and annual periods distinguished."
+    },
+    {
+      "id": 4,
+      "organization": "PT GoTo Gojek Tokopedia",
+      "title": "Third Quarter 2026 Earnings",
+      "published_date": "2026-10-29",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.gotocompany.com/en/news/press/earnings-q3-2026",
+      "page_or_section": "On-demand Services (Gojek); operating metrics and segment tables",
+      "notes": "Rupiah amounts. Geographic/product mix differs from Grab."
+    }
+  ],
+  "scope_zh": "本报告根据公开资料撰写。Grab与Gojek分别使用各自披露的交易总额及调整后利润定义，横向比较保留其地区、服务构成与会计口径。情景中业务组合与利润率变动均为作者设定。",
+  "scope_en": "This report uses public disclosures. Grab and Gojek use their own definitions of transaction value and adjusted profit, with different markets and service mixes. The scenario changes in mix and margins are illustrative.",
+  "sections": [
+    {
+      "heading_zh": "交易额增长来自哪里",
+      "heading_en": "Where transaction growth comes from",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，Grab在东南亚的配送与出行业务合计交易额达到68.35亿美元，同比增长约18%。公司披露，即时服务月度交易用户数同比增加16%，每名交易用户的交易额增长2%。平台吸引更多人完成交易，是本期增长的主要来源；用户进入平台后选择的是配送还是出行，则影响同样金额的交易最终能贡献多少收益。[1]",
+          "en": "Grab’s delivery and mobility businesses generated US$6.835 billion in combined transaction value across its Southeast Asian markets in Q3 2026, up about 18% year on year. Grab reported 16% growth in on-demand monthly transacting users and a 2% rise in GMV per such user. The larger user base drove most of the growth; the service chosen then determined how much segment earnings the spending supported. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "平台规模与用户消费",
+          "title_en": "Platform scale and spend per user",
+          "unit_zh": "交易额为百万美元，用户为百万人，人均为美元",
+          "unit_en": "GMV in US$ million; users in millions; spend in US$",
+          "headers_zh": [
+            "项目",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Metric",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "即时服务交易额",
+              "5,774",
+              "6,463",
+              "6,835"
+            ],
+            [
+              "集团月度交易用户",
+              "47.7",
+              "53.9",
+              "57.2"
+            ],
+            [
+              "即时服务人均交易额",
+              "133",
+              "131",
+              "135"
+            ]
+          ],
+          "rows_en": [
+            [
+              "On-demand GMV",
+              "5,774",
+              "6,463",
+              "6,835"
+            ],
+            [
+              "Group monthly transacting users",
+              "47.7",
+              "53.9",
+              "57.2"
+            ],
+            [
+              "On-demand GMV per MTU",
+              "133",
+              "131",
+              "135"
+            ]
+          ],
+          "source_zh": "[1][2] 集团和即时服务运营指标",
+          "source_en": "[1][2] Group operating metrics"
+        },
+        {
+          "type": "p",
+          "zh": "集团三季度的月度交易用户为5,720万人，范围还包括金融服务等用户。人均135美元则使用即时服务用户作为分母。衡量消费深度时，应使用同一业务范围的即时服务用户和交易额。对产品团队更有用的拆分，是看新增交易用户此后在相同补贴条件下是否仍会下单，以及下单频次和客单金额分别如何变化。[1]",
+          "en": "The 57.2 million group MTUs include users of services beyond delivery and mobility. The US$135 measure uses the on-demand user base, which is also the relevant population for assessing spend intensity. For a product team, the next question is whether new customers continue to order at comparable subsidy levels, and whether growth comes from more orders or larger baskets. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "配送和出行的收入结构",
+      "heading_en": "What a dollar of delivery or mobility activity earns",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "一笔外卖交易要连接消费者、商家和配送员；网约车连接乘客和司机，可供匹配的车辆影响等候时间。两类交易都带来平台收入，但配送还包含商家广告及部分零售业务。用同一时期的分部收入与交易额相除，可以比较平台记录的收入强度；再用调整后分部利润与交易额相比，可以看到扣除相应成本后的经营差别。[1][2]",
+          "en": "A delivery order connects a customer, a merchant and a courier. A ride matches a passenger with available driver capacity. The delivery business also earns advertising revenue and includes retail operations. Revenue divided by transaction value gives one view of monetisation; segment adjusted EBITDA divided by the same denominator shows the earnings left after a broader set of operating costs. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "每100美元交易额对应的分部经营结果",
+          "title_en": "Segment economics per US$100 of transaction value",
+          "unit_zh": "交易额、收入及收益为百万美元；末两行按每100美元交易额折算；2026 Q3",
+          "unit_en": "US$ million; final two rows in US$ per US$100 of GMV; Q3 2026",
+          "headers_zh": [
+            "项目",
+            "配送",
+            "出行"
+          ],
+          "headers_en": [
+            "Metric",
+            "Deliveries",
+            "Mobility"
+          ],
+          "rows_zh": [
+            [
+              "交易总额（百万美元）",
+              "4,500",
+              "2,335"
+            ],
+            [
+              "分部收入（百万美元）",
+              "561",
+              "349"
+            ],
+            [
+              "调整后分部EBITDA（百万美元）",
+              "123",
+              "207"
+            ],
+            [
+              "每100美元交易对应收入",
+              "12.47",
+              "14.95"
+            ],
+            [
+              "每100美元交易对应调整后分部EBITDA",
+              "2.73",
+              "8.87"
+            ]
+          ],
+          "rows_en": [
+            [
+              "GMV (US$ million)",
+              "4,500",
+              "2,335"
+            ],
+            [
+              "Segment revenue (US$ million)",
+              "561",
+              "349"
+            ],
+            [
+              "Segment adjusted EBITDA (US$ million)",
+              "123",
+              "207"
+            ],
+            [
+              "Revenue per US$100 GMV",
+              "12.47",
+              "14.95"
+            ],
+            [
+              "Segment adjusted EBITDA per US$100 GMV",
+              "2.73",
+              "8.87"
+            ]
+          ],
+          "source_zh": "[1] 配送与出行业务分部数据",
+          "source_en": "[1] Deliveries and Mobility"
+        },
+        {
+          "type": "p",
+          "zh": "配送交易额约为出行的1.93倍，但出行的调整后分部EBITDA高出8,400万美元。EBITDA指息税折旧摊销前利润，Grab的分部指标还按公司定义做了调整，区域共享成本另计。这里的2.73美元和8.87美元描述分部经营结果；消费者一次行程所付车费中，司机实际拿到多少，还要知道该行程的渠道、车型、奖励与适用条款。[1]",
+          "en": "Delivery GMV was about 1.93 times mobility GMV, yet mobility generated US$84 million more segment adjusted EBITDA. EBITDA means earnings before interest, taxes, depreciation and amortisation. Grab’s segment measure makes additional adjustments and excludes regional corporate costs. The US$2.73 and US$8.87 thus describe segment performance. A driver’s payout for an individual trip depends on that trip’s market, service tier, incentives and terms. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "配送广告与出行供给",
+      "heading_en": "Merchant advertising and driver supply",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "配送业务的三季度交易额从37.33亿美元升至45.00亿美元，调整后分部EBITDA从7,800万美元升至1.23亿美元。同期自助广告平台的季度活跃广告主同比增加39%，广告主平均支出增加13%。管理层将利润率上升归因于广告收入贡献和规模带来的成本摊薄。两项指标共同显示，愿意付费的商家增加，每位活跃广告主的平均投入也在提高。[1]",
+          "en": "Delivery GMV rose from US$3.733 billion to US$4.500 billion year on year and segment adjusted EBITDA from US$78 million to US$123 million. Quarterly active advertisers on the self-serve platform grew 39%, and average spend per advertiser rose 13%. Management attributed the margin improvement to advertising monetisation and scale. Together, these figures point to wider adoption and higher average spending among active advertisers. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "各业务的经营强度",
+          "title_en": "Earnings per unit of transaction value",
+          "unit_zh": "每100美元交易额对应的调整后分部EBITDA，美元",
+          "unit_en": "Segment adjusted EBITDA per US$100 of GMV",
+          "headers_zh": [
+            "业务",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Business",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "配送",
+              "2.09",
+              "2.26",
+              "2.73"
+            ],
+            [
+              "出行",
+              "8.87",
+              "8.63",
+              "8.87"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Deliveries",
+              "2.09",
+              "2.26",
+              "2.73"
+            ],
+            [
+              "Mobility",
+              "8.87",
+              "8.63",
+              "8.87"
+            ]
+          ],
+          "source_zh": "[1][2] 各分部调整后EBITDA÷各分部交易额×100",
+          "source_en": "[1][2] Segment adjusted EBITDA / GMV × 100"
+        },
+        {
+          "type": "p",
+          "zh": "出行业务三季度交易笔数同比增长21%，快于交易金额约14%的增速。按这两个披露增速估算，每笔交易金额下降约6%。公司将其与平价出行服务联系起来。更低的客单价能吸引看重价格的乘客，但司机能否在同样时间接到更多订单、减少空驶，将决定低价订单能否持续增加。出行的分部利润强度同期保持在每百美元交易额约8.9美元，这为后续判断低价业务的表现提供了基线。[1]",
+          "en": "Mobility transactions grew 21%, faster than the roughly 14% increase in GMV. On those rounded rates, GMV per transaction fell about 6%. Management linked the mix to more affordable services. Lower prices may reach new riders; sustaining the offer depends partly on whether drivers can fit more trips into each working hour with less idle time. Mobility earnings held near US$8.9 per US$100 of GMV year on year, a baseline for judging the next stage. [1]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "两类服务对应的分部收益",
+          "title_en": "Segment earnings by service line",
+          "unit_zh": "百万美元；2026年第三季度",
+          "unit_en": "US$ million; Q3 2026",
+          "labels_zh": [
+            "配送",
+            "出行"
+          ],
+          "labels_en": [
+            "Deliveries",
+            "Mobility"
+          ],
+          "values": [
+            123,
+            207
+          ],
+          "source_zh": "[1] 公司披露的分部调整后EBITDA",
+          "source_en": "[1] Segment adjusted EBITDA"
+        }
+      ]
+    },
+    {
+      "heading_zh": "平台补贴与区域竞争",
+      "heading_en": "Incentives and regional competition",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Grab三季度用于即时服务的激励占交易额10.7%，较上年同期增加0.64个百分点。补贴有两端：消费者激励可以降低首次或重复下单的实付价，合作伙伴激励则能补足高峰时段或特定地区的供给。公司披露当季集团合作伙伴与消费者激励分别为3.31亿美元和4.06亿美元，但没有把这些集团金额逐项分配给外卖和网约车。补贴效果更适合按当地场景与订单复购情况评估。[1]",
+          "en": "Grab’s on-demand incentives reached 10.7% of GMV, up 0.64 percentage points year on year. Consumer incentives can lower the out-of-pocket price of a first or repeat order; partner incentives can support capacity at peak periods or in particular markets. Group partner and consumer incentives were US$331 million and US$406 million, respectively, without a complete split between delivery and rides. Evaluating incentives requires market-specific evidence on supply and repeat use. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "两个区域平台的同类服务",
+          "title_en": "Comparable service lines at two regional platforms",
+          "unit_zh": "调整后分部EBITDA占各自披露交易额的百分比；2026 Q3",
+          "unit_en": "Segment adjusted EBITDA / reported transaction value, Q3 2026",
+          "headers_zh": [
+            "业务",
+            "Grab",
+            "Gojek"
+          ],
+          "headers_en": [
+            "Service",
+            "Grab",
+            "Gojek"
+          ],
+          "rows_zh": [
+            [
+              "配送",
+              "2.73%",
+              "2.13%"
+            ],
+            [
+              "出行",
+              "8.87%",
+              "2.54%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Delivery",
+              "2.73%",
+              "2.13%"
+            ],
+            [
+              "Mobility",
+              "8.87%",
+              "2.54%"
+            ]
+          ],
+          "source_zh": "[1][4] Grab与Gojek各分部的调整后EBITDA及交易额",
+          "source_en": "[1][4] Grab segment GMV; Gojek business-line GTV"
+        },
+        {
+          "type": "p",
+          "zh": "Gojek配送业务的调整后EBITDA为2,270亿印尼盾，对应10.643万亿印尼盾交易额；出行为1,590亿印尼盾，对应6.257万亿印尼盾交易额。该公司把出行利润承压部分归因于印尼两轮车佣金上限。Grab和Gojek覆盖的国家、车型与订单结构不同；这一对照最有用的地方在于显示，同样是网约车，在不同供给与定价条件下，实际留给平台的收入和成本空间可以相差很大。[4]",
+          "en": "Gojek reported delivery adjusted EBITDA of Rp227 billion on GTV of Rp10.643 trillion, and mobility adjusted EBITDA of Rp159 billion on Rp6.257 trillion. It attributed pressure on mobility profitability partly to Indonesia’s commission cap on two-wheel rides. The two groups operate across different market and service mixes. The comparison illustrates how local supply and pricing conditions can produce materially different outcomes within the same service category. [4]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "从分部收益到集团利润",
+      "heading_en": "From segment earnings to group profit",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "配送和出行合计产生3.30亿美元调整后分部EBITDA。同一季度，金融服务贡献1,200万美元，其他业务及汇总后的分部总额为3.38亿美元。扣除1.01亿美元区域共享成本，集团调整后EBITDA为2.37亿美元。技术平台、地图服务、支付与其他共享职能支持多个业务，因此判断一家平台的整体盈利，需要把这些成本带回到集团层面。[1]",
+          "en": "Deliveries and mobility together produced US$330 million of segment adjusted EBITDA. Financial services contributed US$12 million; after the remaining businesses, the reported segment total was US$338 million. Subtracting US$101 million of regional corporate costs gives group adjusted EBITDA of US$237 million. Shared technology, mapping, payments and other functions support more than one service, so group profitability has to bear those costs. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "不同层次的盈利指标",
+          "title_en": "Earnings at different levels of the business",
+          "unit_zh": "百万美元；2026年第三季度",
+          "unit_en": "US$ million; Q3 2026",
+          "headers_zh": [
+            "指标",
+            "金额"
+          ],
+          "headers_en": [
+            "Measure",
+            "Amount"
+          ],
+          "rows_zh": [
+            [
+              "全部分部调整后EBITDA",
+              "338"
+            ],
+            [
+              "扣除区域共享成本",
+              "−101"
+            ],
+            [
+              "集团调整后EBITDA",
+              "237"
+            ],
+            [
+              "集团经营利润",
+              "108"
+            ],
+            [
+              "集团本期利润",
+              "18"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Total segment adjusted EBITDA",
+              "338"
+            ],
+            [
+              "Less regional corporate costs",
+              "−101"
+            ],
+            [
+              "Group adjusted EBITDA",
+              "237"
+            ],
+            [
+              "Group operating profit",
+              "108"
+            ],
+            [
+              "Group profit for the period",
+              "18"
+            ]
+          ],
+          "source_zh": "[1] 集团财务摘要与调整后指标调节表",
+          "source_en": "[1] Group highlights and reconciliation"
+        },
+        {
+          "type": "p",
+          "zh": "集团本期利润为1,800万美元，上年同期为1,700万美元。三季度有5,700万美元金融资产和负债公允价值净损失，另有1,200万美元按权益法核算投资的减值损失。集团经营利润同比增加8,100万美元，但金融和税务项目使本期利润的变动较小。看即时服务本身，可先观察各分部单位交易额收益，再分别检视总部成本和金融业务的收益波动。[1]",
+          "en": "Group profit for the period was US$18 million, versus US$17 million a year earlier. The quarter included a US$57 million net fair-value loss on financial assets and liabilities and a US$12 million impairment of an equity-accounted investment. Operating profit rose US$81 million, but financial and tax items narrowed the change at the bottom line. The quality of on-demand earnings is easier to assess by examining segment yields, shared costs and financial exposure separately. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "数字银行改变了现金流的读法",
+      "heading_en": "How banking changes the interpretation of cash flow",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Grab三季度经营现金净流入5,500万美元，上年同期净流出1.27亿美元。现金流量表里，银行客户存款本期带来1.84亿美元流入，上年同期为2.20亿美元流出；同期金融服务贷款应收款占用现金4.45亿美元，高于上年同期的1.51亿美元。存款增长构成银行负债，贷款增长占用资金，二者共同进入集团经营现金流。[1]",
+          "en": "Grab reported operating cash inflow of US$55 million in Q3 2026, versus a US$127 million outflow a year earlier. Bank customer deposits provided US$184 million, compared with a US$220 million outflow in the prior period, while loan receivables absorbed US$445 million versus US$151 million. Deposits are bank liabilities; new lending ties up cash. Both movements appear in consolidated operating cash flow. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "银行业务与经营现金流",
+          "title_en": "Bank movements within operating cash flow",
+          "unit_zh": "百万美元；负数表示占用现金；第三季度",
+          "unit_en": "US$ million; negative values indicate cash use; third quarter",
+          "headers_zh": [
+            "项目",
+            "2025",
+            "2026",
+            "同比变化"
+          ],
+          "headers_en": [
+            "Item",
+            "2025",
+            "2026",
+            "YoY change"
+          ],
+          "rows_zh": [
+            [
+              "银行客户存款变动",
+              "−220",
+              "184",
+              "+404"
+            ],
+            [
+              "金融服务贷款应收款变动",
+              "−151",
+              "−445",
+              "−294"
+            ],
+            [
+              "上述两项合计",
+              "−371",
+              "−261",
+              "+110"
+            ],
+            [
+              "集团经营现金流",
+              "−127",
+              "55",
+              "+182"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Bank customer deposits",
+              "−220",
+              "184",
+              "+404"
+            ],
+            [
+              "Financial services loan receivables",
+              "−151",
+              "−445",
+              "−294"
+            ],
+            [
+              "Subtotal of the two movements",
+              "−371",
+              "−261",
+              "+110"
+            ],
+            [
+              "Group operating cash flow",
+              "−127",
+              "55",
+              "+182"
+            ]
+          ],
+          "source_zh": "[1] 简明合并现金流量表",
+          "source_en": "[1] Condensed consolidated statement of cash flows"
+        },
+        {
+          "type": "p",
+          "zh": "仅存款与放款这两项变动，就解释了经营现金流同比改善额中的1.10亿美元，余下约7,200万美元涉及经营成果及其他现金流项目。同期金融服务分部调整后EBITDA由亏损2,800万美元转为盈利1,200万美元，其中也包含新并表业务。观察这项业务，应同时跟踪贷款余额、逾期和拨备，而不是把集团现金流改善全部归给外卖或出行。三季度末，按逾期90天计算的不良贷款占贷款总额2.6%。[1]",
+          "en": "The two banking movements together account for US$110 million of the US$182 million improvement in operating cash flow. The remaining US$72 million reflects operating results and other cash movements. Financial services segment adjusted EBITDA moved from a loss of US$28 million to a gain of US$12 million and includes newly consolidated businesses. Loan balances, delinquency and reserves therefore belong alongside platform indicators. At quarter end, 90-day non-performing loans were 2.6% of the gross loan portfolio. [1]"
+        },
+        {
+          "type": "p",
+          "zh": "从更长的集团期间看，Grab于2025全年实现净利润2亿美元，全年经营现金净流入7,900万美元。公司指出，经营现金流同比回落主要受贷款应收增加所带来的资金流出以及客户存款增幅较小的影响。银行的放款和吸储节奏，是理解集团利润为何与现金流不同步的关键。[3]",
+          "en": "For a longer consolidated period, Grab reported full-year 2025 net profit of US$200 million and operating cash inflow of US$79 million. Management attributed the annual deterioration in operating cash flow primarily to higher outflows for loans receivable and a smaller increase in customer deposits. The pace of lending and deposit-taking is central to understanding why consolidated profit and cash flow do not necessarily move together. [3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "业务组合与收益敏感性",
+      "heading_en": "Sensitivity to service mix and segment earnings",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以三季度68.35亿美元的即时服务交易额为基准，可以测算同一总交易额在不同业务之间分配的结果。基准按实绩保留配送45.00亿美元、出行23.35亿美元，以及按原始金额计算的分部利润强度。以下情景只改变一个经营条件：交易结构、配送利润强度，或出行利润强度。结果是两项业务调整后分部EBITDA合计，不含金融服务、区域共享成本或税费。[1]",
+          "en": "Start with Q3 on-demand GMV of US$6.835 billion. The baseline retains US$4.500 billion of delivery and US$2.335 billion of mobility GMV, with the earnings ratios calculated from the reported amounts. Each case changes one condition: the service mix, the delivery earnings rate or the mobility earnings rate. The result is combined segment adjusted EBITDA for the two services before financial services, regional costs and tax. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "相同总交易额下的经营情景",
+          "title_en": "Operating scenarios at unchanged aggregate GMV",
+          "unit_zh": "百万美元；基准为2026 Q3，其他为作者假设",
+          "unit_en": "US$ million; Q3 2026 baseline; alternatives are author scenarios",
+          "headers_zh": [
+            "单独改变的条件",
+            "两分部收益",
+            "较基准"
+          ],
+          "headers_en": [
+            "Separate change",
+            "Combined segment earnings",
+            "vs baseline"
+          ],
+          "rows_zh": [
+            [
+              "实际业务组合",
+              "330.0",
+              "0.0"
+            ],
+            [
+              "配送占总交易额增加5个百分点",
+              "309.0",
+              "−21.0"
+            ],
+            [
+              "配送利润强度增加0.50个百分点",
+              "352.5",
+              "+22.5"
+            ],
+            [
+              "出行利润强度下降1.00个百分点",
+              "306.7",
+              "−23.4"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Actual service mix",
+              "330.0",
+              "0.0"
+            ],
+            [
+              "Delivery share rises by 5 percentage points",
+              "309.0",
+              "−21.0"
+            ],
+            [
+              "Delivery earnings rate rises 0.50 percentage points",
+              "352.5",
+              "+22.5"
+            ],
+            [
+              "Mobility earnings rate falls 1.00 percentage point",
+              "306.7",
+              "−23.4"
+            ]
+          ],
+          "source_zh": "[1] 以公司披露的分部数据为基准，其他为作者情景",
+          "source_en": "[1] Baseline; Weltin Research scenarios"
+        },
+        {
+          "type": "p",
+          "zh": "若总交易额不变，配送占比提高5个百分点，就有3.4175亿美元交易额从出行移至配送。在基准收益差下，两项业务合计收益将减少约2,100万美元。作为单独情景，若扣除额外履约和获客成本后，配送收益率提高0.50个百分点，按原配送规模可多贡献2,250万美元。这说明广告产品和履约效率的改善，可以与订单结构变化同等重要。",
+          "en": "At unchanged aggregate GMV, a five-percentage-point increase in delivery share moves US$341.75 million from mobility to delivery. At baseline earnings rates that would reduce combined earnings by about US$21 million. In a separate case, raising the net delivery earnings rate by 0.50 percentage points adds US$22.5 million at actual delivery volume. Better advertising economics or lower fulfilment costs can matter as much as a change in order mix."
+        },
+        {
+          "type": "p",
+          "zh": "若出行利润强度降低1个百分点，按原交易规模，收益减少2,335万美元。要只靠配送弥补这笔金额，在配送交易额不变时，配送利润强度需提高约0.52个百分点。对区域经营团队来说，更具操作性的目标不是单纯提高广告售价，而是验证商家新增广告投入是否能带来足够的新增订单，使商家愿意继续付费。",
+          "en": "A one-percentage-point reduction in mobility earnings yield costs US$23.35 million at actual GMV. Covering this through delivery alone would require about 0.52 percentage points of additional delivery yield at unchanged volume. For local operators the actionable question is whether paid ads produce enough incremental merchant orders to sustain demand for advertising, rather than how much the platform can raise its price."
+        }
+      ]
+    },
+    {
+      "heading_zh": "下一阶段的增长质量",
+      "heading_en": "What would make growth more durable",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，配送创造了更大的交易规模，出行创造了更高的调整后分部收益。配送改善最快的环节是每百美元交易额对应的收益；出行则在订单增速快于交易金额增速的同时，基本守住了收益强度。两个分部的数字合起来，才能说明平价服务带来的新用户是否能改善平台整体经营。[1]",
+          "en": "Delivery produced more transaction value in Q3 2026, while mobility delivered higher segment earnings. The most visible change within delivery was higher earnings per dollar of GMV. Mobility held its yield broadly steady even as transactions grew faster than the value of those transactions. The two results together frame the economic test for the next wave of customers attracted by affordable services. [1]"
+        },
+        {
+          "type": "p",
+          "zh": "配送的下一项验证是商家是否持续购买广告。适合追踪的指标包括同一批商家在减少优惠后能否维持订单、每笔新增订单对应的广告支出，以及配送准时率是否随订单密度改善。出行的优先指标则是司机每小时完成的付费行程、接单后空驶时间和乘客等候时间。若需求增加而司机单位时间收益走弱，就要调整激励方式，而不是简单增加覆盖区域。",
+          "en": "For delivery, the next test is whether merchants keep advertising after an introductory campaign. Useful measures include repeat merchant spend, advertising outlay per incremental order and on-time delivery as local order density increases. For mobility, track paid trips per driver hour, empty travel and passenger waits. If demand rises while hourly driver earnings weaken, revise incentives before widening geographic coverage."
+        },
+        {
+          "type": "p",
+          "zh": "若配送广告持续改善、司机供给稳定且分部收益增量超过共享成本，平台有条件在控制补贴的同时扩大覆盖。若消费者更多使用较低客单价产品，而商家广告回报降低，整体交易额仍可能增长，但每百美元交易的收益会承压。此时应把资源放在可验证的商圈和用户群，并单独披露数字银行的放款、回收及信用损失，便于区分平台扩张与金融风险。",
+          "en": "If advertising remains productive, driver capacity is reliable and incremental segment earnings exceed shared costs, Grab can extend reach with tighter incentive discipline. If lower-value orders become more prevalent while merchant advertising returns weaken, GMV may still grow but earnings per transaction dollar can fall. In that case, focus resources on markets and cohorts with measurable returns, and assess banking originations, collections and credit losses separately."
+        }
+      ]
+    }
+  ],
+  "keep_trailing_sources_zh": 3
+}

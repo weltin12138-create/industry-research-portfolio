@@ -1,0 +1,23 @@
+{
+  "title": "NOIRLab HQ Server Racks (OK upr IMG 0225-CC).jpg",
+  "creator": "NOIRLab/NSF/AURA/P. Horálek",
+  "rights_holder": "NOIRLab/NSF/AURA/P. Horálek",
+  "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(OK_upr_IMG_0225-CC).jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/NOIRLab_HQ_Server_Racks_%28OK_upr_IMG_0225-CC%29.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_conditions": "Attribution, source/license link, edits; no endorsement. Photograph separate from text. Clear visible credit; no NOIRLab logo/individuals or endorsement. Source organization page linked on Wikimedia.",
+  "verified_date": "2026-12-25",
+  "context_zh": "NOIRLab数据中心机柜示意，非华为设备或客户现场。",
+  "context_en": "Server racks at NOIRLab HQ, Tucson; infrastructure illustration, not Huawei equipment or a Huawei customer site.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "c0bcd92ef8ca95a452e49fb35ac1d8778d8af3fbe6ac036f9ca9278c2b46a651",
+  "original_sha256": "d072498ce8074259e60b1899fe0ad12e844bd46ca6a4f97ed23ad13adc01cd5e",
+  "changes": "Aspect crop (21, 0, 3596, 2411) from 3617x2411, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

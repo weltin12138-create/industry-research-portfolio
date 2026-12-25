@@ -11,6 +11,7 @@ class Quiet(SimpleHTTPRequestHandler):
   try:super().copyfile(source,outputfile)
   except (ConnectionAbortedError,ConnectionResetError,BrokenPipeError):pass
 def run():
+ count=len(json.loads((ROOT/'scripts/research_site/catalog.json').read_text('utf-8')))
  output=Path(os.environ.get('MOTION_PREVIEWS',Path(tempfile.gettempdir())/'weltin-motion-preview'));output.mkdir(exist_ok=True,parents=True)
  srv=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(DOCS)));threading.Thread(target=srv.serve_forever,daemon=True).start()
  base='http://127.0.0.1:'+str(srv.server_port)+'/'; results=[]
@@ -22,7 +23,7 @@ def run():
    page=ctx.new_page();errors=[];external=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:external.append(r.url) if not r.url.startswith((base,'data:','blob:')) else None)
    print('begin',width,lang,theme,flush=True);page.set_default_timeout(25000); assert page.goto(base+lang).ok
    page.wait_for_selector('[data-accordion-mounted="true"]',state='attached');page.wait_for_timeout(1800)
-   assert page.locator('h1').count()==1 and page.locator('article.card').count()==20
+   assert page.locator('h1').count()==1 and page.locator('article.card').count()==count and page.locator('article.card:visible').count()==min(15,count)
    assert page.locator('html').get_attribute('data-theme')==theme
    print('width',width,lang,theme,page.evaluate('[document.documentElement.scrollWidth,innerWidth]'),flush=True)
    page.wait_for_timeout(200)
@@ -32,7 +33,7 @@ def run():
    page.locator('.wr-accordion [data-album-next]').focus()
    before=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)")
    page.locator('.wr-accordion [data-album-next]').click()
-   after=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)");assert after==(before+1)%20,(before,after)
+   after=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)");assert after==(before+1)%count,(before,after)
    if width in (1440,390):
     page.evaluate('scrollTo(0,0)');page.mouse.move(0,0);page.wait_for_timeout(1800);page.screenshot(path=str(output/f'Weltin-Research-{width}-{theme}.png'),timeout=30000,animations='allow')
    card=page.locator('article.card').first;card.scroll_into_view_if_needed();flip=card.locator('.flip-card');flip.wait_for()
@@ -49,7 +50,7 @@ def run():
     selector.select_option('system');assert page.locator('html').get_attribute('data-theme')==theme
    assert not errors,errors;assert not external,external
    results.append([width,lang or 'zh',theme,'ok']);ctx.close()
-  ctx=browser.new_context(java_script_enabled=False);p=ctx.new_page();assert p.goto(base).ok;assert p.locator('h1').is_visible() and p.locator('.card-title a').count()==20;assert p.locator('[data-album-slide] a').count()>=20 or p.locator('a[data-album-slide]').count()>=20;ctx.close();browser.close()
+  ctx=browser.new_context(java_script_enabled=False);p=ctx.new_page();assert p.goto(base).ok;assert p.locator('h1').is_visible() and p.locator('.card-title a').count()==count;assert p.locator('[data-album-slide] a').count()>=count or p.locator('a[data-album-slide]').count()>=count;ctx.close();browser.close()
  srv.shutdown(); print(json.dumps(results), 'no-JS OK',output)
 if __name__=='__main__':run()
 

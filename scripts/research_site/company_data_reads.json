@@ -1,0 +1,671 @@
+[
+  {
+    "slug": "luckin-mainland",
+    "metric": [
+      "中国大陆自营门店",
+      "Mainland China self-operated stores"
+    ],
+    "value": 20106,
+    "display": [
+      "20,106家",
+      "20,106 stores"
+    ],
+    "unit": [
+      "家",
+      "stores"
+    ],
+    "currency": null,
+    "period": [
+      "2025年末",
+      "Year-end 2025"
+    ],
+    "region_group": "china",
+    "region": [
+      "中国大陆（不含香港）",
+      "Mainland China (excluding Hong Kong)"
+    ],
+    "type": "derived",
+    "source_ids": [
+      6
+    ],
+    "sources": [
+      {
+        "id": 6,
+        "organization": "Luckin Coffee / SEC",
+        "title": "2025 Annual Report (Form 20-F)",
+        "published_date": "2026-03-27",
+        "accessed_date": "2026-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+        "page_or_section": "Item 4, Business Overview, Store Network; Note 2(q), Revenue Recognition"
+      }
+    ],
+    "context": [
+      "截至2025年底，公司披露中国含香港自营门店20,144家；扣除香港38家后，得到中国大陆自营门店数20,106家。",
+      "Luckin disclosed 20,144 self-operated stores in China including Hong Kong at year-end 2025. Deducting 38 Hong Kong stores gives 20,106 in mainland China."
+    ],
+    "boundary": [
+      "作者据原始披露计算；不含联营店、香港或海外门店。不是2026年三季度中国大陆单列店数。",
+      "Calculated from company disclosures; excludes partnership stores, Hong Kong and overseas stores. It is not a separately disclosed Q3 2026 mainland total."
+    ],
+    "formula": [
+      "20,144 − 38 = 20,106",
+      "20,144 − 38 = 20,106"
+    ]
+  },
+  {
+    "slug": "luckin-singapore",
+    "metric": [
+      "新加坡自营门店数",
+      "Singapore self-operated stores"
+    ],
+    "value": 103,
+    "display": [
+      "103家",
+      "103 stores"
+    ],
+    "unit": [
+      "家",
+      "stores"
+    ],
+    "currency": null,
+    "period": [
+      "2026年三季度末",
+      "End-Q3 2026"
+    ],
+    "region_group": "singapore",
+    "region": [
+      "新加坡",
+      "Singapore"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1,
+      2,
+      5
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Luckin Coffee",
+        "title": "100-Store Milestone in Singapore",
+        "published_date": "2026-09-28",
+        "accessed_date": "2026-12-25",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-celebrates-100-stores-singapore-milestone-building",
+        "page_or_section": "Announcement; Singapore store, customer, product and employment information"
+      },
+      {
+        "id": 2,
+        "organization": "Luckin Coffee",
+        "title": "Q3 2026 Earnings Conference Call",
+        "published_date": "2026-11-03",
+        "accessed_date": "2026-12-25",
+        "url": "https://investor.luckincoffee.com/static-files/029480d6-bf15-461b-b430-1e2e96563359#page=5",
+        "page_or_section": "CEO prepared remarks, PDF pp.4–5"
+      },
+      {
+        "id": 5,
+        "organization": "Luckin Coffee / SEC",
+        "title": "2025 Annual Report, Form 20-F",
+        "published_date": "2026-03-27",
+        "accessed_date": "2026-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+        "page_or_section": "Item 4, store network"
+      }
+    ],
+    "context": [
+      "2026年9月武吉士百店里程碑后，新加坡门店季末达到103家；当地规模较2025年末81家进一步扩大。",
+      "After the milestone 100th Bugis store in September 2026, Singapore’s store network reached 103 by quarter-end, up from 81 at year-end 2025."
+    ],
+    "boundary": [
+      "当地自营门店时点数，不代表新加坡营收、单店利润或顾客复购率。",
+      "A local period-end self-operated store count, not Singapore revenue, store profit or repeat purchase."
+    ]
+  },
+  {
+    "slug": "grab",
+    "metric": [
+      "配送业务每100美元交易额对应的调整后分部EBITDA",
+      "Delivery adjusted segment EBITDA per US$100 of GMV"
+    ],
+    "value": 2.73,
+    "display": [
+      "US$2.73",
+      "US$2.73"
+    ],
+    "unit": [
+      "美元／每100美元GMV",
+      "USD per USD 100 GMV"
+    ],
+    "currency": "USD",
+    "period": [
+      "2026年第三季度",
+      "Q3 2026"
+    ],
+    "region_group": "cross-region",
+    "region": [
+      "东南亚配送业务（区域合计）",
+      "Southeast Asian delivery segment (regional aggregate)"
+    ],
+    "type": "derived",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Grab Holdings / SEC",
+        "title": "Third Quarter 2026 Results",
+        "published_date": "2026-11-03",
+        "accessed_date": "2026-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561226000148/a2026q3-earningspressrelea.htm",
+        "page_or_section": "Group highlights; segment tables; definitions; condensed statements and reconciliations"
+      }
+    ],
+    "context": [
+      "配送分部调整后EBITDA为1.23亿美元、交易总额45亿美元；用相同定义计算，出行为每100美元交易额对应8.87美元。",
+      "Delivery segment adjusted EBITDA was US$123 million on GMV of US$4.5 billion. The corresponding mobility figure is US$8.87 per US$100 of GMV."
+    ],
+    "boundary": [
+      "分部非GAAP调整后指标，使用总交易额作分母；不是净利润或商户、司机、单一国家的实际收益。",
+      "A non-GAAP adjusted segment metric using gross merchandise value as its denominator, not net income or an individual merchant, driver or country’s earnings."
+    ],
+    "formula": [
+      "123 ÷ 4,500 × 100 ≈ 2.73",
+      "123 ÷ 4,500 × 100 ≈ 2.73"
+    ]
+  },
+  {
+    "slug": "duolingo",
+    "metric": [
+      "全球订阅收入",
+      "Global subscription revenue"
+    ],
+    "value": 269.985,
+    "display": [
+      "2.69985亿美元",
+      "US$269.985m"
+    ],
+    "unit": [
+      "百万美元",
+      "USD million"
+    ],
+    "currency": "USD",
+    "period": [
+      "2026年第三季度",
+      "Q3 2026"
+    ],
+    "region_group": "cross-region",
+    "region": [
+      "全球平台",
+      "Global platform"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Duolingo / SEC",
+        "title": "Form 10-Q, quarter ended September 30, 2026",
+        "published_date": "2026-11-04",
+        "accessed_date": "2026-12-25",
+        "url": "https://investors.duolingo.com/static-files/f27581cd-cf47-4058-a316-2dcca04cfb00",
+        "page_or_section": "pp. 7, 17, 26–34; Note 5"
+      }
+    ],
+    "context": [
+      "订阅收入从上年同期2.29491亿美元增长至2.69985亿美元，增加4,049.4万美元；订阅是当季收入增长的主要来源。",
+      "Subscription revenue rose from US$229.491 million to US$269.985 million, an increase of US$40.494 million; subscriptions were the principal source of revenue growth."
+    ],
+    "boundary": [
+      "按服务提供确认的集团订阅收入，不等于当期售出合同的订单额或收到的现金，不分摊到单一市场。",
+      "Group subscription revenue recognised as services are provided, not same-period bookings or cash receipts; not allocated to individual markets."
+    ]
+  },
+  {
+    "slug": "popmart",
+    "metric": [
+      "当期购买会员的二次及以上购买比例",
+      "Share of purchasing members buying at least twice"
+    ],
+    "value": 51.6,
+    "display": [
+      "51.6%",
+      "51.6%"
+    ],
+    "unit": [
+      "%",
+      "%"
+    ],
+    "currency": null,
+    "period": [
+      "2026年上半年",
+      "H1 2026"
+    ],
+    "region_group": "china",
+    "region": [
+      "中国内地会员",
+      "Mainland China members"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "POP MART / HKEX",
+        "title": "Interim Report 2026 / 2026年中报",
+        "published_date": "2026-09-24",
+        "accessed_date": "2026-12-25",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400545_c.pdf",
+        "page_or_section": "pp. 5, 11–13, 16–27, 32, 69, 83, 127"
+      }
+    ],
+    "context": [
+      "上半年中国内地的实际购买会员中，51.6%至少购买过两次，公司会员数据有助于观察角色和商品的再次消费。",
+      "Among purchasing members in mainland China during H1 2026, 51.6% purchased at least twice, providing a basis for analysing repeat demand across characters and products."
+    ],
+    "boundary": [
+      "分母为当期有购买的会员，不是全部累计注册会员、全球客户或新客同期留存率。",
+      "Denominator: members who purchased during the period, not all registered members, global customers or new-user cohort retention."
+    ]
+  },
+  {
+    "slug": "hworld",
+    "metric": [
+      "可比酒店每间可售客房收入（RevPAR）",
+      "Comparable-hotel revenue per available room (RevPAR)"
+    ],
+    "value": 248,
+    "display": [
+      "¥248",
+      "CN¥248"
+    ],
+    "unit": [
+      "人民币元／可售房夜",
+      "CNY per available room-night"
+    ],
+    "currency": "CNY",
+    "period": [
+      "2026年第三季度",
+      "Q3 2026"
+    ],
+    "region_group": "china",
+    "region": [
+      "华住中国（HWC）可比酒店",
+      "Comparable hotels in H World China (HWC)"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "H World Group",
+        "title": "Third Quarter 2026 Unaudited Financial Results",
+        "published_date": "2026-11-16",
+        "accessed_date": "2026-12-25",
+        "url": "https://ir.hworld.com/news-releases/news-release-details/h-world-group-limited-reports-third-quarter-2026-unaudited",
+        "page_or_section": "HWC operational highlights; quarterly financial results; Same-hotel operational data by class; cash flow and guidance"
+      }
+    ],
+    "context": [
+      "运营至少18个月的10,150家可比酒店RevPAR从上年同期259元降至248元，公司披露降幅4.4%；全网络当季为256元。",
+      "Among 10,150 comparable hotels operating for at least 18 months, RevPAR decreased from CN¥259 to CN¥248, a disclosed 4.4% decline; full-network RevPAR was CN¥256."
+    ],
+    "boundary": [
+      "公司同店运营统计，采用可售房间而非已售房间作为分母；不代表集团全部酒店或加盟业主的利润。",
+      "Company comparable-hotel operating statistics using available rather than occupied rooms as denominator; not groupwide hotel results or franchisees’ profit."
+    ]
+  },
+  {
+    "slug": "shopee",
+    "metric": [
+      "平均每笔订单对应的商品交易额",
+      "Gross merchandise value per order"
+    ],
+    "value": 8.82,
+    "display": [
+      "约US$8.82",
+      "Approx. US$8.82"
+    ],
+    "unit": [
+      "美元／总订单",
+      "USD per gross order"
+    ],
+    "currency": "USD",
+    "period": [
+      "2026年第三季度",
+      "Q3 2026"
+    ],
+    "region_group": "cross-region",
+    "region": [
+      "Shopee跨市场合计（含东南亚、台湾、巴西等）",
+      "Shopee combined markets, including Southeast Asia, Taiwan and Brazil"
+    ],
+    "type": "derived",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Sea Limited / SEC",
+        "title": "Third Quarter 2026 Results",
+        "published_date": "2026-11-10",
+        "accessed_date": "2026-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1703399/000119312526455420/d17880dex991.htm",
+        "page_or_section": "Business highlights, financial review, p.16 group cash flow and pp.17–18 segment information"
+      }
+    ],
+    "context": [
+      "当季约397亿美元GMV和45亿笔总订单，对应每笔约8.82美元；订单增速快于交易总额增速。",
+      "The reported US$39.7 billion in GMV and approximately 4.5 billion gross orders imply about US$8.82 per order; orders grew faster than GMV."
+    ],
+    "boundary": [
+      "由公司披露约数计算，属于平台跨市场交易金额强度，不是收款净额、佣金、每单利润或单一东南亚市场的订单价格。",
+      "Calculated from rounded disclosures; a cross-market measure of transaction value, not net receipts, commission, profit per order or an individual Southeast Asian market’s order value."
+    ],
+    "formula": [
+      "39.7 ÷ 4.5 ≈ 8.82",
+      "39.7 ÷ 4.5 ≈ 8.82"
+    ]
+  },
+  {
+    "slug": "shengsiong",
+    "metric": [
+      "新加坡门店数",
+      "Singapore stores"
+    ],
+    "value": 92,
+    "display": [
+      "92家",
+      "92 stores"
+    ],
+    "unit": [
+      "家",
+      "stores"
+    ],
+    "currency": null,
+    "period": [
+      "2026年三季度末",
+      "End-Q3 2026"
+    ],
+    "region_group": "singapore",
+    "region": [
+      "新加坡",
+      "Singapore"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Sheng Siong Group",
+        "title": "Business Update for the Third Quarter ended 30 September 2026",
+        "published_date": "2026-10-29",
+        "accessed_date": "2026-12-25",
+        "url": "https://shengsiongcontent.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/10/29174535/6.1-3Q-FY-2026-Business-Update.pdf",
+        "page_or_section": "pp. 1–5, 7–10"
+      }
+    ],
+    "context": [
+      "公司在新加坡的门店由上年同期84家增至92家；同期中国门店维持6家。",
+      "The domestic network grew from 84 Singapore stores a year earlier to 92, while its China stores remained at six."
+    ],
+    "boundary": [
+      "新加坡本地门店时点数；不包含中国门店，也不能直接视为单店销售增长。",
+      "A Singapore period-end site count, excluding China stores; it is not a measure of same-store sales growth."
+    ]
+  },
+  {
+    "slug": "sia",
+    "metric": [
+      "集团客座率",
+      "Group passenger load factor"
+    ],
+    "value": 86.8,
+    "display": [
+      "86.8%",
+      "86.8%"
+    ],
+    "unit": [
+      "%",
+      "%"
+    ],
+    "currency": null,
+    "period": [
+      "2026年4–9月（FY2026/27上半年）",
+      "Apr–Sep 2026 (H1 FY2026/27)"
+    ],
+    "region_group": "singapore",
+    "region": [
+      "新加坡航空集团国际客运网络",
+      "Singapore Airlines Group international passenger network"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Singapore Airlines",
+        "title": "Financial Results for the First Half of FY2026/27, News Release 05/26",
+        "published_date": "2026-11-11",
+        "accessed_date": "2026-12-25",
+        "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/Press_Release/NR0526.pdf",
+        "page_or_section": "pp. 1–4; Annex A operating statistics and definitions"
+      }
+    ],
+    "context": [
+      "集团可用座公里同比增长4.9%，收入客公里同比增长3.8%，客座率由87.7%降至86.8%。",
+      "Available seat-kilometres rose 4.9% while revenue passenger-kilometres rose 3.8%, bringing group passenger load factor from 87.7% to 86.8%."
+    ],
+    "boundary": [
+      "按航程加权的两家航司合并客运指标；不是单一机场、单条航线或航班利润率。",
+      "A distance-weighted combined passenger metric for both airlines, not an individual airport, route, flight or profit margin."
+    ]
+  },
+  {
+    "slug": "huawei-consumer",
+    "metric": [
+      "中国大陆华为智能手机出货量",
+      "Huawei mainland China smartphone shipments"
+    ],
+    "value": 12.4,
+    "display": [
+      "约1,240万部",
+      "Approx. 12.4m units"
+    ],
+    "unit": [
+      "百万部",
+      "million units"
+    ],
+    "currency": null,
+    "period": [
+      "2026年第三季度",
+      "Q3 2026"
+    ],
+    "region_group": "china",
+    "region": [
+      "中国大陆智能手机渠道",
+      "Mainland China smartphone channels"
+    ],
+    "type": "reported_estimate",
+    "source_ids": [
+      2
+    ],
+    "sources": [
+      {
+        "id": 2,
+        "organization": "Omdia",
+        "title": "Mainland China smartphone shipments drop to lowest Q3 level since 2013",
+        "published_date": "2026-10-14",
+        "accessed_date": "2026-12-25",
+        "url": "https://omdia.tech.informa.com/pr/2026/oct/mainland-china-smartphone-shipments-drop-to-lowest-q3-level-since-2013",
+        "page_or_section": "3Q 2026 Mainland China smartphone shipments"
+      }
+    ],
+    "context": [
+      "Omdia估计当季华为出货量1,240万部，占中国大陆市场约21%，在整体市场出货同比下降12%的背景下排名第一。",
+      "Omdia estimated that Huawei shipped 12.4 million smartphones, about 21% of mainland China’s market and the leading position in a quarter when overall market shipments fell 12% year on year."
+    ],
+    "boundary": [
+      "第三方原始市场出货估计，统计进入渠道的数量，不是消费者最终购买量，也不是华为集团全球终端销售。",
+      "Original third-party shipment estimate tracking entry into channels, not end-consumer sell-through or global Huawei consumer-business sales."
+    ]
+  },
+  {
+    "slug": "huawei-enterprise",
+    "metric": [
+      "云计算业务对外收入",
+      "External cloud computing revenue"
+    ],
+    "value": 32.161,
+    "display": [
+      "321.61亿元人民币",
+      "CN¥32.161bn"
+    ],
+    "unit": [
+      "十亿元人民币",
+      "CNY billion"
+    ],
+    "currency": "CNY",
+    "period": [
+      "2025年全年",
+      "FY2025"
+    ],
+    "region_group": "cross-region",
+    "region": [
+      "华为全球财报业务口径",
+      "Huawei global reporting scope"
+    ],
+    "type": "reported",
+    "source_ids": [
+      1
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "organization": "Huawei Investment & Holding Co., Ltd.",
+        "title": "2025 Annual Report",
+        "published_date": "2026-03-31",
+        "accessed_date": "2026-12-25",
+        "url": "https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf",
+        "page_or_section": "Printed pp. 6, 21, 119, 134 (PDF pp. 8, 23, 121, 136): operating highlights; segment revenue; notes 7, 8 and 26"
+      }
+    ],
+    "context": [
+      "华为年报列示云计算对外收入321.61亿元人民币，上年为333.25亿元；同期ICT基础设施收入增长。",
+      "Huawei’s annual report recorded CN¥32.161 billion of external cloud computing revenue, versus CN¥33.325 billion a year earlier; ICT infrastructure revenue grew over the same period."
+    ],
+    "boundary": [
+      "经审计年报的对外业务收入项目；不等于华为云全部内部交易、集团全部B端收入或任何单一国家的云收入。",
+      "An external revenue item in the audited annual report; not all internal cloud transactions, total group enterprise revenue or cloud revenue in any individual country."
+    ]
+  },
+  {
+    "slug": "bytedance-consumer",
+    "metric": [
+      "TikTok Shop新加坡6.6活动GMV同比增幅",
+      "TikTok Shop Singapore 6.6 campaign GMV growth"
+    ],
+    "value": 80,
+    "display": [
+      "+80%",
+      "+80%"
+    ],
+    "unit": [
+      "同比%",
+      "% YoY"
+    ],
+    "currency": null,
+    "period": [
+      "2026年6.6活动较2025年同期活动",
+      "2026 6.6 versus 2025 6.6 campaign"
+    ],
+    "region_group": "singapore",
+    "region": [
+      "TikTok Shop新加坡6.6活动",
+      "TikTok Shop Singapore 6.6 campaign"
+    ],
+    "type": "reported",
+    "source_ids": [
+      5
+    ],
+    "sources": [
+      {
+        "id": 5,
+        "organization": "TikTok Shop Singapore",
+        "title": "6.6 Birthday Mega Sale",
+        "published_date": "2026-06-29",
+        "accessed_date": "2026-12-25",
+        "url": "https://newsroom.tiktok.com/tiktok-shop-celebrates-its-largest-66-birthday-mega-sale?lang=en-SG",
+        "page_or_section": "Campaign highlights"
+      }
+    ],
+    "context": [
+      "新加坡活动新闻稿公布该次活动的平台GMV同比增长80%，体现当地消费交易活动的扩大。",
+      "The Singapore campaign announcement reported 80% year-on-year platform GMV growth for that event, indicating an expansion in local commerce activity."
+    ],
+    "boundary": [
+      "公司活动公示口径，不代表新加坡全年或全球GMV、字节集团收入、净利润或持续复购。",
+      "Company campaign disclosure, not full-year Singapore or global GMV, ByteDance group revenue, net income or sustained repeat buying."
+    ]
+  },
+  {
+    "slug": "bytedance-enterprise",
+    "metric": [
+      "豆包Seed-1.8指定在线推理档普通输出标价",
+      "Doubao Seed-1.8 specified online inference output list price"
+    ],
+    "value": 8,
+    "display": [
+      "¥8／百万token",
+      "CN¥8 per million tokens"
+    ],
+    "unit": [
+      "人民币元／百万输出token",
+      "CNY per million output tokens"
+    ],
+    "currency": "CNY",
+    "period": [
+      "截至2026年12月25日访问价目",
+      "Pricing accessed 25 Dec 2026"
+    ],
+    "region_group": "china",
+    "region": [
+      "中国大陆火山方舟在线推理服务",
+      "Volcano Ark online inference, mainland China"
+    ],
+    "type": "public_list_price",
+    "source_ids": [
+      5
+    ],
+    "sources": [
+      {
+        "id": 5,
+        "organization": "火山引擎 / Volcano Engine",
+        "title": "豆包大模型1.8：模型能力与计费说明",
+        "published_date": "未标日期 / undated",
+        "accessed_date": "2026-12-25",
+        "url": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh",
+        "page_or_section": "计费表：在线推理、输入≤32k、输出>0.2k"
+      }
+    ],
+    "context": [
+      "在输入不超过32千token、输出超过0.2千token的指定档，普通输出按每百万token 8元报价；未命中缓存输入按每百万token 0.8元报价。",
+      "For the specified tier with at most 32,000 input tokens and more than 200 output tokens, ordinary output is listed at CN¥8 per million tokens and uncached input at CN¥0.80 per million."
+    ],
+    "boundary": [
+      "公开价目表的指定档报价，不是所有模型或任务的统一价格，也不是客户实时报价、实际总账单或字节收入。",
+      "A specified public pricing tier, not a universal rate for all models or tasks, a negotiated current quote, a total customer bill or ByteDance revenue."
+    ]
+  }
+]

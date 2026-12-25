@@ -1,0 +1,669 @@
+{
+  "slug": "sia",
+  "industry_zh": "航空客运",
+  "industry_en": "Passenger aviation",
+  "title_zh": "新加坡航空：以新加坡为枢纽的双品牌客运",
+  "title_en": "Singapore Airlines: Dual-Brand Passenger Economics at the Singapore Hub",
+  "keywords_zh": [
+    "航空客运",
+    "全服务航空",
+    "低成本航空",
+    "客座率",
+    "客公里收益",
+    "燃油成本"
+  ],
+  "keywords_en": [
+    "Passenger aviation",
+    "Full-service carrier",
+    "Low-cost carrier",
+    "Load factor",
+    "Passenger yield",
+    "Fuel costs"
+  ],
+  "color": "#263F6C",
+  "pale": "#E9EFF8",
+  "scope_zh": "本报告从新加坡枢纽分析两家航司。合并与航司口径覆盖国际网络，不分摊到单一航线。财务上半年为2026年4–9月，金额均为新元，11月为单月运营数据。",
+  "scope_en": "The analysis starts at the Singapore hub. Group and brand data cover the international network and are not allocated to individual routes. The half is April–September 2026, with amounts in Singapore dollars; November is a separate month.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Singapore Airlines",
+      "title": "Financial Results for the First Half of FY2026/27, News Release 05/26",
+      "published_date": "2026-11-11",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/Press_Release/NR0526.pdf",
+      "page_or_section": "pp. 1–4; Annex A operating statistics and definitions",
+      "notes": "Group and airline metrics separately; figures in millions except where stated.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Singapore Airlines",
+      "title": "Unaudited Financial Statements, half year ended 30 September 2026",
+      "published_date": "2026-11-11",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/interimfs-1hfy2627.pdf",
+      "page_or_section": "Consolidated statements of financial position and cash flows; operating review pp. 28–32",
+      "notes": "Revenue and expense bridge and group cash flow.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "Singapore Airlines / SGX",
+      "title": "November 2026 Operating Results",
+      "published_date": "2026-12-15",
+      "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/operating-statistics/opstats-nov26.pdf",
+      "page_or_section": "November passenger statistics; definitions",
+      "notes": "Monthly operating volumes; no new monthly fare or operating-profit disclosure.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "Scoot",
+      "title": "Economy Fare and Fare Bundles",
+      "published_date": "n.d.",
+      "url": "https://www.flyscoot.com/en/book/flying-with-us/economy",
+      "page_or_section": "Basic, Value and Flex inclusions",
+      "notes": "Product terms by package, not a sampled ticket price.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "organization": "Singapore Airlines",
+      "title": "Fare types",
+      "published_date": "n.d.",
+      "url": "https://www.singaporeair.com/en_UK/sg/flying-withus/fare-types/",
+      "page_or_section": "Economy choices, baggage, change and cancellation rules",
+      "notes": "Dynamic product reference verified as of cutoff; actual fare depends on itinerary.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：9V-SJH Airbus A350-941 Singapore Airlines, Manchester.jpg，Ian Gratton，CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）；https://commons.wikimedia.org/wiki/File:9V-SJH_Airbus_A350-941_Singapore_Airlines,_Manchester.jpg。等比裁剪及缩放。2024年新加坡航空A350飞机实拍。",
+  "cover_credit_en": "Cover: 9V-SJH Airbus A350-941 Singapore Airlines, Manchester.jpg; Ian Gratton; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); https://commons.wikimedia.org/wiki/File:9V-SJH_Airbus_A350-941_Singapore_Airlines,_Manchester.jpg. Aspect-ratio crop and resizing. Singapore Airlines A350 in Manchester, 2024.",
+  "sections": [
+    {
+      "heading_zh": "收入增长与燃油压力",
+      "heading_en": "Revenue growth met rising fuel costs",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年4月至9月，新加坡航空集团运送2,182万名旅客，旅客运输收入达到90.95亿新元，同比增长16.8%。同期集团总收入增加16.22亿新元，经营利润却从8.03亿降至5.69亿新元。更多人乘飞机、更高的客票收益和更高的利润，是航空公司经营中的三个不同结果。这个半年里，运力和客票收益共同支撑收入，燃油及其他费用的增量却超过了收入增量。[1][2]",
+          "en": "In April–September 2026, SIA Group carried 21.82 million passengers and earned S$9.095 billion in passenger flown revenue, up 16.8% year on year. Total revenue increased by S$1.622 billion, yet operating profit fell from S$803 million to S$569 million. More passengers, higher yields and greater operating profit are three distinct outcomes. Capacity and yield supported revenue; the combined increase in fuel and other costs was larger. [1][2]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "增加的收入未能完全抵消新增支出",
+          "title_en": "Higher receipts did not cover all additional expenditure",
+          "unit_zh": "半年度同比差额，百万新元",
+          "unit_en": "Half-year change, S$ millions",
+          "labels_zh": [
+            "集团收入",
+            "净燃油成本增加对利润的影响",
+            "非燃油成本增加对利润的影响",
+            "经营利润变动"
+          ],
+          "labels_en": [
+            "Revenue increase",
+            "Net fuel cost effect",
+            "Non-fuel cost effect",
+            "Operating profit change"
+          ],
+          "values": [
+            1622,
+            -1427,
+            -429,
+            -234
+          ],
+          "source_zh": "[1][2] 截至2026年9月的半年报。支出上升以对利润的负影响列示。",
+          "source_en": "[1][2] Half-year results to September 2026. Expense increases are negative contributions to profit."
+        },
+        {
+          "type": "p",
+          "zh": "集团同时经营全服务的新加坡航空和低成本的酷航。一次周末短途旅行和带行李的长途转机，对时间、行李、服务及退改保障有不同需求。比较两个品牌时，只看票价或客座率都容易忽略重要差异：前者省略可能额外购买的服务，后者省略每位旅客为每公里航程支付了多少。",
+          "en": "The group operates both full-service Singapore Airlines and low-cost Scoot. A weekend trip with hand luggage and a long-haul connection with checked bags place different values on departure time, inclusions and flexibility. Neither a headline fare nor a load factor describes both businesses adequately. The former can omit the price of necessary extras; the latter omits what passengers paid per kilometre."
+        }
+      ]
+    },
+    {
+      "heading_zh": "双品牌覆盖的旅客需求",
+      "heading_en": "Two brands for different journeys",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至9月底，两家航司合计覆盖136个目的地，主品牌服务78个，酷航服务84个，统计包含新加坡。两张网络有26个目的地重叠，酷航独家覆盖58个。主品牌在半年内开通杭州航线，酷航随后在10月开通贵阳航线。它们既提供不同票价和服务组合，也让部分目的地不必由同一品牌重复部署运力。[1]",
+          "en": "At September-end the two airlines served 136 destinations including Singapore. The mainline served 78 and Scoot 84, implying 26 shared destinations. Scoot alone served 58. The mainline began serving Hangzhou during the half, and Scoot launched Guiyang in October. The brands therefore offer different products and extend network reach without necessarily duplicating capacity at every destination. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "不同出行任务应比较的总成本",
+          "title_en": "How to compare what a trip actually costs",
+          "unit_zh": "产品条件与决策指标",
+          "unit_en": "Fare conditions and decision criteria",
+          "headers_zh": [
+            "旅客任务",
+            "应计入的项目",
+            "对照方式"
+          ],
+          "headers_en": [
+            "Travel need",
+            "What to include",
+            "Comparison"
+          ],
+          "rows_zh": [
+            [
+              "轻装短途旅行",
+              "所需随身行李、航班时间",
+              "比较同日同机场可用航班"
+            ],
+            [
+              "家庭携带托运行李",
+              "行李件数与重量、座位安排",
+              "按整个同行团体计算"
+            ],
+            [
+              "行程可能调整",
+              "改签条件、票价差额、替代班次",
+              "同时比较变更与不变更两种成本"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Light short-haul trip",
+              "Cabin baggage needs and timings",
+              "Match travel date and airport"
+            ],
+            [
+              "Family with checked bags",
+              "Bags and seating needs",
+              "Price for the entire party"
+            ],
+            [
+              "Uncertain itinerary",
+              "Change terms, fare difference, backup flights",
+              "Cost both unchanged and changed plans"
+            ]
+          ],
+          "source_zh": "[4][5] 航司票种条款；比较方法为作者归纳。",
+          "source_en": "[4][5] Carrier fare conditions; comparison framework by the author."
+        },
+        {
+          "type": "p",
+          "zh": "例如，酷航经济舱Basic含随身行李额度，但不含托运行李；Value和Flex则含20公斤托运行李。主品牌的经济舱票种也分别规定托运行李、座位选择和退改条件。对无需托运、出行日期固定的人，较低的基础票价更有意义；对携带行李或转机时间有限的家庭，出发时段与行李总价可能改变选择。两种客群都能支撑需求，但航司要用不同的价格和服务满足他们。[4][5]",
+          "en": "Scoot Economy Basic includes cabin baggage but not checked baggage; Value and Flex include 20 kg checked baggage. Mainline economy fare types have their own baggage, seat and change conditions. A lower base fare is meaningful for a traveler whose date is fixed and who needs no checked bag. A household with luggage or a tight connection may choose differently after considering timing and the total party price. The two groups can both be valuable, but not with identical price and service bundles. [4][5]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "运力、客座率与单位收益",
+      "heading_en": "Capacity, occupancy and unit revenue",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "可用座公里等于可售座位数乘以航程，收入客公里则按实际付费旅客及航程计算。两者相除即为按航程加权的客座率。集团半年度可用座公里增加4.9%，收入客公里增加3.8%，因此客座率从87.7%降至86.8%。与此同时，每收入客公里的收益由9.9新分升至11.1新分，提高12.1%。收入增长快于客运量，原因在于按实际乘坐距离计算的票款也增加了。[1]",
+          "en": "Available seat-kilometres multiply seats offered by distance flown. Revenue passenger-kilometres do the same for passengers actually carried. Their ratio is distance-weighted occupancy. Group capacity rose 4.9% and passenger traffic rose 3.8%, reducing load factor from 87.7% to 86.8%. Meanwhile revenue per passenger-kilometre rose 12.1%, from 9.9 to 11.1 Singapore cents. Passenger revenue therefore grew faster than traffic because the group also earned more per paid kilometre. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "两家航司在相同半年度的客运表现",
+          "title_en": "Passenger performance on the same half-year basis",
+          "unit_zh": "客运量与运力为百万公里；收益为新分",
+          "unit_en": "Traffic and capacity in million km; yield in S¢",
+          "headers_zh": [
+            "指标",
+            "新航：上期→本期",
+            "酷航：上期→本期"
+          ],
+          "headers_en": [
+            "Metric",
+            "Mainline: prior → current",
+            "Scoot: prior → current"
+          ],
+          "rows_zh": [
+            [
+              "收入客公里",
+              "61,247.4 → 62,838.7",
+              "17,508.2 → 18,887.4"
+            ],
+            [
+              "可用座公里",
+              "70,608.8 → 73,391.9",
+              "19,143.4 → 20,800.0"
+            ],
+            [
+              "客座率",
+              "86.7% → 85.6%",
+              "91.5% → 90.8%"
+            ],
+            [
+              "每收入客公里收益",
+              "11.0 → 12.3",
+              "6.0 → 7.3"
+            ],
+            [
+              "每可用座公里收入",
+              "9.5 → 10.5",
+              "5.5 → 6.6"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Revenue passenger-km",
+              "61,247.4 → 62,838.7",
+              "17,508.2 → 18,887.4"
+            ],
+            [
+              "Available seat-km",
+              "70,608.8 → 73,391.9",
+              "19,143.4 → 20,800.0"
+            ],
+            [
+              "Passenger load factor",
+              "86.7% → 85.6%",
+              "91.5% → 90.8%"
+            ],
+            [
+              "Yield per passenger-km",
+              "11.0 → 12.3",
+              "6.0 → 7.3"
+            ],
+            [
+              "Revenue per available seat-km",
+              "9.5 → 10.5",
+              "5.5 → 6.6"
+            ]
+          ],
+          "source_zh": "[1] 附录A。上期为2025年4–9月，本期为2026年4–9月。",
+          "source_en": "[1] Annex A. April–September 2025 compared with April–September 2026."
+        },
+        {
+          "type": "p",
+          "zh": "酷航客座率高出主品牌5.2个百分点，但每可用座公里收入为6.6新分，低于主品牌的10.5新分。其低成本模式要依靠更低的单位成本和足够高的客座率，留出可持续的经营空间。对主品牌而言，则需要判断较高的单位收入是否足以覆盖更完整的服务和航线结构。把一种品牌的单位收益直接套到另一种品牌，会高估或低估不同旅客愿意承担的价格。[1]",
+          "en": "Scoot filled 5.2 percentage points more capacity than the mainline, yet earned 6.6 cents per available seat-kilometre against 10.5 cents. A low-cost model needs lower unit costs as well as high occupancy. The full-service airline needs its higher unit revenue to support a different network and service proposition. Applying either brand’s yield to the other would misstate what its particular passengers are willing to pay. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "燃油成本与集团利润",
+      "heading_en": "Fuel costs and the operating-profit bridge",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "集团半年燃油套保前成本从24.72亿新元增至47.05亿新元，增加22.33亿新元。上年同期套保产生7,500万新元损失，本期则录得7.31亿新元收益，前后相差8.06亿新元。扣除套保影响后，净燃油成本增加14.27亿新元。7.31亿是本期收益，8.06亿是相对上期的改善；区分两者，才能避免在利润桥中重复扣减燃油支出。[1][2]",
+          "en": "Before hedging, fuel cost rose from S$2.472 billion to S$4.705 billion, an increase of S$2.233 billion. A S$75 million hedge loss a year earlier became a S$731 million gain, improving the comparison by S$806 million. Net fuel cost therefore rose by S$1.427 billion. S$731 million is the gain in the current half; S$806 million is the year-on-year improvement. Keeping them separate prevents counting the hedge effect twice. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "收入、套保前燃油与其他成本的完整调节",
+          "title_en": "Reconciling revenue, fuel before hedging and other costs",
+          "unit_zh": "百万新元",
+          "unit_en": "S$ millions",
+          "headers_zh": [
+            "项目",
+            "上年同期",
+            "本期",
+            "对经营利润变动的影响"
+          ],
+          "headers_en": [
+            "Item",
+            "Prior half",
+            "Current half",
+            "Effect on profit change"
+          ],
+          "rows_zh": [
+            [
+              "收入",
+              "9,675",
+              "11,297",
+              "+1,622"
+            ],
+            [
+              "套保前燃油成本",
+              "2,472",
+              "4,705",
+              "−2,233"
+            ],
+            [
+              "套保成本（收益为负）",
+              "75",
+              "−731",
+              "+806"
+            ],
+            [
+              "非燃油费用",
+              "6,325",
+              "6,754",
+              "−429"
+            ],
+            [
+              "经营利润",
+              "803",
+              "569",
+              "−234"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Revenue",
+              "9,675",
+              "11,297",
+              "+1,622"
+            ],
+            [
+              "Fuel cost before hedging",
+              "2,472",
+              "4,705",
+              "−2,233"
+            ],
+            [
+              "Hedge cost (gain negative)",
+              "75",
+              "−731",
+              "+806"
+            ],
+            [
+              "Non-fuel expenditure",
+              "6,325",
+              "6,754",
+              "−429"
+            ],
+            [
+              "Operating profit",
+              "803",
+              "569",
+              "−234"
+            ]
+          ],
+          "source_zh": "[1][2] 集团财务结果。套保收益降低净燃油成本。",
+          "source_en": "[1][2] Consolidated results. A hedge gain reduces net fuel cost."
+        },
+        {
+          "type": "p",
+          "zh": "新增收入中，旅客运输贡献13.08亿新元，货运贡献3.23亿新元，其余收入合计减少约900万新元。即使把所有新增客运收入用于抵消燃油，仍少于净燃油成本的增量。集团还有4.29亿新元新增非燃油费用，部分与运力扩张有关。对航线经理来说，能否把票价和付费服务转化为新增收入固然重要；新增一班航班所消耗的燃油和资源，决定了收入是否最终成为利润。[1][2]",
+          "en": "Passenger flown revenue contributed S$1.308 billion and cargo S$323 million of the revenue increase, leaving approximately S$9 million less from other sources. Even the entire passenger revenue gain would have been smaller than the rise in net fuel cost. Non-fuel expenditure rose another S$429 million, partly with capacity. An airline can raise revenue through fares and services; the resources consumed by the extra flight determine how much of that revenue becomes profit. [1][2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "客座率与航班盈亏门槛",
+      "heading_en": "When high occupancy is not enough",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新航同时披露客运单位成本和理论盈亏平衡客座率，后者等于每可用座公里客运成本除以每收入客公里收益。主品牌实际客座率为85.6%，比理论门槛84.6%高1.0个百分点；酷航实际为90.8%，却比其97.3%的门槛低6.5个百分点。若有较高燃油支出，即使一架飞机看起来几乎坐满，每公里赚到的票款仍可能不足以覆盖公司分配的客运支出。[1]",
+          "en": "SIA publishes passenger unit cost and a theoretical break-even load factor: passenger cost per available seat-kilometre divided by yield per revenue passenger-kilometre. Mainline occupancy at 85.6% exceeded its 84.6% threshold by 1.0 point. Scoot filled 90.8% yet fell 6.5 points short of its 97.3% threshold. With expensive fuel, even a nearly full aircraft can earn less passenger revenue per kilometre than the operating expenditure assigned to its passenger business. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "用同一分母比较运价、燃油与门槛",
+          "title_en": "Comparing costs and break-even occupancy on like terms",
+          "unit_zh": "新分/可用座公里；客座率为%",
+          "unit_en": "S¢ per available seat-km; load factors in %",
+          "headers_zh": [
+            "本期指标",
+            "主品牌",
+            "酷航"
+          ],
+          "headers_en": [
+            "Current half",
+            "Mainline",
+            "Scoot"
+          ],
+          "rows_zh": [
+            [
+              "每可用座公里客运收入",
+              "10.5",
+              "6.6"
+            ],
+            [
+              "客运单位成本（含燃油）",
+              "10.4",
+              "7.1"
+            ],
+            [
+              "客运单位成本（不含燃油）",
+              "6.0",
+              "4.3"
+            ],
+            [
+              "实际客座率",
+              "85.6%",
+              "90.8%"
+            ],
+            [
+              "公司披露理论盈亏平衡客座率",
+              "84.6%",
+              "97.3%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Passenger revenue per ASK",
+              "10.5",
+              "6.6"
+            ],
+            [
+              "Passenger unit cost, incl. fuel",
+              "10.4",
+              "7.1"
+            ],
+            [
+              "Passenger unit cost, ex fuel",
+              "6.0",
+              "4.3"
+            ],
+            [
+              "Actual load factor",
+              "85.6%",
+              "90.8%"
+            ],
+            [
+              "Reported passenger break-even load factor",
+              "84.6%",
+              "97.3%"
+            ]
+          ],
+          "source_zh": "[1] 附录A，理论门槛按公司原数列示；汇总值已四舍五入。",
+          "source_en": "[1] Annex A, reported thresholds; displayed components are rounded."
+        },
+        {
+          "type": "p",
+          "zh": "主品牌每可用座公里的非燃油成本由6.1降至6.0新分，酷航则由4.1升至4.3新分。两者都应关注燃油，但降低非燃油成本的路径不完全相同：高频短程航线要关注每次起降和周转占用的资源，长程航线则应同时观察舱位结构、转机连接和远程航段的收益。公司口径覆盖整个品牌，在单条航线上决定是否增班，仍需用该航班的实际时刻、载客能力和成本重算。[1]",
+          "en": "Mainline ex-fuel unit cost edged down from 6.1 to 6.0 cents per available seat-kilometre; Scoot’s rose from 4.1 to 4.3. Fuel matters to both. A frequent short-haul service also needs careful control of per-departure and turnaround costs, while cabin mix and connecting traffic matter especially on longer stages. The published figures cover each whole brand; a decision to add a specific frequency requires the actual timetable, aircraft and incremental cost for that service. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "现金来源与季度变化",
+      "heading_en": "Cash generation and quarter-to-quarter variation",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "在累计数据中，集团半年度经营利润减少2.34亿新元；分季度看，第一季同比减少2.99亿，第二季却增加6,500万至4.63亿。第二季客运和货运收益仍提供支持，较前一季度的表现有所恢复。相较之下，半年度净利润从2.39亿降至1.34亿新元，经营利润下降造成压力，联营公司亏损份额减少与税费下降抵消了部分影响。分析消费者业务时，分开观察经营利润、联营损益及所得税，可以保留票价和运行成本的真实作用。[1][2]",
+          "en": "Half-year operating profit was S$234 million lower, but the quarters differed. Q1 operating profit declined S$299 million year on year; Q2 rose S$65 million to S$463 million. Passenger and cargo yields supported the second-quarter improvement. Half-year net profit fell from S$239 million to S$134 million, with lower associate losses and taxes partly offsetting the operational decline. Separating associates and tax keeps the effects of passenger prices and operating costs visible. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "半年经营现金与主要资金用途",
+          "title_en": "Operating cash and selected uses of funds",
+          "unit_zh": "2026年4–9月，百万新元",
+          "unit_en": "April–September 2026, S$ millions",
+          "headers_zh": [
+            "资金来源或用途",
+            "金额",
+            "性质"
+          ],
+          "headers_en": [
+            "Cash source or use",
+            "Amount",
+            "Nature"
+          ],
+          "rows_zh": [
+            [
+              "经营活动现金流入净额",
+              "+2,490",
+              "集团经营"
+            ],
+            [
+              "资本支出",
+              "−1,099",
+              "飞机等长期资产投入"
+            ],
+            [
+              "股息支付",
+              "−915",
+              "股东分配"
+            ],
+            [
+              "租赁付款",
+              "−296",
+              "合约现金支出"
+            ],
+            [
+              "利息支付",
+              "−108",
+              "融资支出"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Net cash from operations",
+              "+2,490",
+              "Group operating cash"
+            ],
+            [
+              "Capital expenditure",
+              "−1,099",
+              "Investment in long-lived assets"
+            ],
+            [
+              "Dividend payments",
+              "−915",
+              "Shareholder distributions"
+            ],
+            [
+              "Lease payments",
+              "−296",
+              "Contractual outlay"
+            ],
+            [
+              "Interest payments",
+              "−108",
+              "Financing outlay"
+            ]
+          ],
+          "source_zh": "[1][2] 半年报资产负债与现金流回顾；节选项目，不构成现金余额总调节。",
+          "source_en": "[1][2] Half-year cash and balance-sheet review; selected flows, not the entire cash-balance reconciliation."
+        },
+        {
+          "type": "p",
+          "zh": "经营活动在半年内产生24.90亿新元现金，扣除10.99亿资本支出，余下13.91亿新元。航司还需支付租赁、利息、偿还债务并履行未来运力承诺。如果要比较增加一班现有机队服务与购置新飞机，前者需要衡量新增航班的边际现金贡献，后者则必须把多年资本支出和航线需求同时考虑。两类决策不能只用一个半年度客座率作依据。[1][2]",
+          "en": "Operations generated S$2.490 billion of cash in the half, leaving S$1.391 billion after S$1.099 billion of capital expenditure. Leases, interest, debt repayments and future capacity commitments still require funding. An extra frequency on the existing fleet is a marginal cash decision; acquiring an aircraft commits capital over many years. A single half-year load factor cannot settle both questions. [1][2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "新增班次的经营测算",
+      "heading_en": "Economics of an additional flight",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设想增加一班180座、航程2,000公里的直飞航班，可用座公里为36万。假设实际乘客每公里平均支付0.08新元，每位飞完全程的乘客贡献票款160新元；非燃油可归属支出16,200新元，净燃油支出8,000新元，总计24,200新元。演算只比较这班飞机的客运收入与所列支出，不包含货运、联程网络带来的收益或购机成本。",
+          "en": "Consider an additional 180-seat departure over 2,000 km, offering 360,000 seat-kilometres. Suppose yield is S$0.08 per passenger-kilometre, or S$160 of passenger revenue for one full-distance passenger. Attributable non-fuel outlays are S$16,200 and net fuel S$8,000, for S$24,200 in total. The calculation compares passenger receipts with these stated costs; it excludes cargo, connecting-network value and aircraft acquisition."
+        },
+        {
+          "type": "table",
+          "title_zh": "模拟航班在不同客座率下的贡献",
+          "title_en": "Illustrative passenger contribution at different loads",
+          "unit_zh": "新元、名乘客",
+          "unit_en": "S$; passengers",
+          "headers_zh": [
+            "客座率",
+            "旅客数",
+            "客运收入",
+            "扣除所列支出后"
+          ],
+          "headers_en": [
+            "Load factor",
+            "Passengers",
+            "Passenger revenue",
+            "Contribution"
+          ],
+          "rows_zh": [
+            [
+              "75%",
+              "135",
+              "21,600",
+              "−2,600"
+            ],
+            [
+              "85%",
+              "153",
+              "24,480",
+              "+280"
+            ],
+            [
+              "95%",
+              "171",
+              "27,360",
+              "+3,160"
+            ]
+          ],
+          "rows_en": [
+            [
+              "75%",
+              "135",
+              "21,600",
+              "−2,600"
+            ],
+            [
+              "85%",
+              "153",
+              "24,480",
+              "+280"
+            ],
+            [
+              "95%",
+              "171",
+              "27,360",
+              "+3,160"
+            ]
+          ],
+          "source_zh": "作者航班情景；按相同座位数、航程与单位收益计算，详见工作簿。",
+          "source_en": "Illustrative flight; seats, distance and yield are held constant. See workbook."
+        },
+        {
+          "type": "p",
+          "zh": "在上述条件下，理论盈亏平衡客座率约为84.0%；按整名乘客计算，至少需要152人。若燃油支出增加25%至10,000新元，总成本变为26,200新元，至少需要164人，即91.1%的座位。基础情景中85%的客座率刚好有正贡献，一次燃油冲击便会使该班次面对不同的开航门槛。改善经济性既可以来自更高收益，也可以来自降低开班成本；为坐满飞机而过度降价反而可能扩大缺口。",
+          "en": "The continuous break-even load is about 84.0%, or at least 152 whole passengers. If fuel costs jump 25% to S$10,000, total outlays rise to S$26,200, requiring at least 164 passengers or 91.1% occupancy. An 85%-full base case offers a small positive contribution; a fuel shock changes the departure threshold. Higher yield and lower operating cost can both help. Discounting aggressively simply to fill the aircraft may instead widen the shortfall."
+        }
+      ]
+    },
+    {
+      "heading_zh": "航线组合与经营展望",
+      "heading_en": "Network priorities and outlook",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "11月单月运营数据提供了较新的需求信号：集团收入客公里同比仅增长0.5%，可用座公里增长2.9%，客座率从87.3%降至85.3%。当月主品牌为83.6%，酷航为91.8%。这一现象与上半年运力增长快于客运量的方向一致；但月报只发布运量和运力，无法由此直接判断11月票价、现金贡献或季度利润。[3]",
+          "en": "November offered a newer demand signal. Group passenger traffic grew only 0.5% year on year while capacity rose 2.9%. Load factor fell two points to 85.3%, with mainline at 83.6% and Scoot at 91.8%. This resembles the first half’s gap between capacity and traffic growth. The monthly release provides volumes, not fares or profit; the next financial disclosure is needed to assess how prices and costs evolved. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "从消费端看，两个品牌的互补性在于可选航点、出行时段及服务组合，而不是单纯区分高价与低价。对独家覆盖的航点，重点是能否用合适机型和班次维持有竞争力的总价；对两家都飞的目的地，应观察新增的一班带来了全新的客流，还是分走了同集团另一班原本可以售出的座位。对于需求偏弱的时段，可先调整频次和所用机型，在同样旅客条件下比较收益、客座率与航班贡献。",
+          "en": "The two brands complement each other through destinations, departure times and product bundles, not just high and low fares. On a single-brand route, the test is whether the aircraft and frequency support a competitive all-in price. Where both fly, the question is whether the extra departure creates new traffic or diverts customers from seats the group would otherwise have sold. In weaker periods, adjust frequency or aircraft size first, then compare yield, occupancy and flight contribution for comparable passengers."
+        },
+        {
+          "type": "p",
+          "zh": "从集团经营看，半年收入创新高与经营利润下降并不矛盾：净燃油成本的增加吸收了几乎九成新增总收入，非燃油成本又占用其余空间。若客票收益保持、燃油压力缓和，运力利用率企稳后会有更大改善余地；若燃油维持高位而新增座位持续快于客流增长，就更需要逐条航线验证价格和班次。将每月供需与半年单位成本、现金支出一起评估，才能识别哪些扩张真正值得持续投入。[1][2][3]",
+          "en": "Record revenue and lower operating profit can coexist: the increase in net fuel cost absorbed nearly nine-tenths of the additional revenue, and non-fuel spending consumed more than the remainder. Stable yields and fuel relief would leave more room for improvement as capacity utilisation settles. If fuel stays high and capacity keeps outpacing demand, fares and frequencies need route-level checks. Monthly demand, half-year unit costs and cash outlays together provide a better basis for capacity commitments. [1][2][3]"
+        }
+      ]
+    }
+  ],
+  "cover_title_lines_zh": [
+    "新加坡航空：以新加坡为枢纽的",
+    "双品牌客运"
+  ],
+  "keep_trailing_sources_zh": 3
+}

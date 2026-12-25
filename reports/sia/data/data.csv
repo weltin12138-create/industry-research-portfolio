@@ -1,0 +1,134 @@
+﻿sheet,data_row,row_label,metric,value,formula,source_or_basis
+Group,2,集团收入 / Revenue,H1 FY25/26,9675,,"[1][2], S$ million"
+Group,2,集团收入 / Revenue,H1 FY26/27,11297,,"[1][2], S$ million"
+Group,2,集团收入 / Revenue,YoY Δ,1622,=C2-B2,"[1][2], S$ million"
+Group,3,客运收入 / Passenger flown,H1 FY25/26,7787,,"[1][2], S$ million"
+Group,3,客运收入 / Passenger flown,H1 FY26/27,9095,,"[1][2], S$ million"
+Group,3,客运收入 / Passenger flown,YoY Δ,1308,=C3-B3,"[1][2], S$ million"
+Group,4,货运收入 / Cargo,H1 FY25/26,1071,,"[1][2], S$ million"
+Group,4,货运收入 / Cargo,H1 FY26/27,1394,,"[1][2], S$ million"
+Group,4,货运收入 / Cargo,YoY Δ,323,=C4-B4,"[1][2], S$ million"
+Group,5,套保前燃油 / Fuel before hedging,H1 FY25/26,2472,,"[1][2], S$ million"
+Group,5,套保前燃油 / Fuel before hedging,H1 FY26/27,4705,,"[1][2], S$ million"
+Group,5,套保前燃油 / Fuel before hedging,YoY Δ,2233,=C5-B5,"[1][2], S$ million"
+Group,6,套保成本（收益为负）/ Hedge cost,H1 FY25/26,75,,"[1][2], S$ million"
+Group,6,套保成本（收益为负）/ Hedge cost,H1 FY26/27,-731,,"[1][2], S$ million"
+Group,6,套保成本（收益为负）/ Hedge cost,YoY Δ,-806,=C6-B6,"[1][2], S$ million"
+Group,7,净燃油 / Net fuel,H1 FY25/26,2547,,"[1][2], S$ million"
+Group,7,净燃油 / Net fuel,H1 FY26/27,3974,,"[1][2], S$ million"
+Group,7,净燃油 / Net fuel,YoY Δ,1427,=C7-B7,"[1][2], S$ million"
+Group,8,非燃油费用 / Non-fuel,H1 FY25/26,6325,,"[1][2], S$ million"
+Group,8,非燃油费用 / Non-fuel,H1 FY26/27,6754,,"[1][2], S$ million"
+Group,8,非燃油费用 / Non-fuel,YoY Δ,429,=C8-B8,"[1][2], S$ million"
+Group,9,经营利润 / Operating profit,H1 FY25/26,803,,"[1][2], S$ million"
+Group,9,经营利润 / Operating profit,H1 FY26/27,569,,"[1][2], S$ million"
+Group,9,经营利润 / Operating profit,YoY Δ,-234,=C9-B9,"[1][2], S$ million"
+Group,10,净利润 / Net profit,H1 FY25/26,239,,"[1][2], S$ million"
+Group,10,净利润 / Net profit,H1 FY26/27,134,,"[1][2], S$ million"
+Group,10,净利润 / Net profit,YoY Δ,-105,=C10-B10,"[1][2], S$ million"
+Group,11,第二财季经营利润 / Fiscal Q2 operating profit,H1 FY25/26,398,,"[1][2], S$ million"
+Group,11,第二财季经营利润 / Fiscal Q2 operating profit,H1 FY26/27,463,,"[1][2], S$ million"
+Group,11,第二财季经营利润 / Fiscal Q2 operating profit,YoY Δ,65,=C11-B11,"[1][2], S$ million"
+Group,12,其他收入 / Other revenues,H1 FY25/26,817,=B2-SUM(B3:B4),Calculated
+Group,12,其他收入 / Other revenues,H1 FY26/27,808,=C2-SUM(C3:C4),Calculated
+Group,12,其他收入 / Other revenues,YoY Δ,-9,=C12-B12,Calculated
+Group,13,重建半年经营利润 / Rebuilt operating profit,H1 FY25/26,803,=B2-B5-B6-B8,Excludes any double count of hedge.
+Group,13,重建半年经营利润 / Rebuilt operating profit,H1 FY26/27,569,=C2-C5-C6-C8,Excludes any double count of hedge.
+Group,13,重建半年经营利润 / Rebuilt operating profit,YoY Δ,-234,=C13-B13,Excludes any double count of hedge.
+Group,14,第一财季经营利润 / Fiscal Q1 operating profit,H1 FY25/26,405,=B9-B11,First half less second quarter
+Group,14,第一财季经营利润 / Fiscal Q1 operating profit,H1 FY26/27,106,=C9-C11,First half less second quarter
+Group,14,第一财季经营利润 / Fiscal Q1 operating profit,YoY Δ,-299,=C14-B14,First half less second quarter
+Group,15,净燃油成本增量占收入增量 / Net fuel increase / revenue increase (%),YoY Δ,87.97780517879161,=D7/D2*100,Calculation
+Passenger,2,旅客人数 / Passengers (000),Mainline H1 FY25/26,13670,,Passenger
+Passenger,2,旅客人数 / Passengers (000),Mainline H1 FY26/27,14086,,Passenger
+Passenger,2,旅客人数 / Passengers (000),Scoot H1 FY25/26,7103,,Passenger
+Passenger,2,旅客人数 / Passengers (000),Scoot H1 FY26/27,7733,,Passenger
+Passenger,3,收入客公里 / RPK (m),Mainline H1 FY25/26,61247.4,,Passenger
+Passenger,3,收入客公里 / RPK (m),Mainline H1 FY26/27,62838.7,,Passenger
+Passenger,3,收入客公里 / RPK (m),Scoot H1 FY25/26,17508.2,,Passenger
+Passenger,3,收入客公里 / RPK (m),Scoot H1 FY26/27,18887.4,,Passenger
+Passenger,4,可用座公里 / ASK (m),Mainline H1 FY25/26,70608.8,,Passenger
+Passenger,4,可用座公里 / ASK (m),Mainline H1 FY26/27,73391.9,,Passenger
+Passenger,4,可用座公里 / ASK (m),Scoot H1 FY25/26,19143.4,,Passenger
+Passenger,4,可用座公里 / ASK (m),Scoot H1 FY26/27,20800,,Passenger
+Passenger,5,客座率 / PLF (%),Mainline H1 FY25/26,86.7,,Passenger
+Passenger,5,客座率 / PLF (%),Mainline H1 FY26/27,85.6,,Passenger
+Passenger,5,客座率 / PLF (%),Scoot H1 FY25/26,91.5,,Passenger
+Passenger,5,客座率 / PLF (%),Scoot H1 FY26/27,90.8,,Passenger
+Passenger,6,客公里收益 / Yield (S¢/RPK),Mainline H1 FY25/26,11,,Passenger
+Passenger,6,客公里收益 / Yield (S¢/RPK),Mainline H1 FY26/27,12.3,,Passenger
+Passenger,6,客公里收益 / Yield (S¢/RPK),Scoot H1 FY25/26,6,,Passenger
+Passenger,6,客公里收益 / Yield (S¢/RPK),Scoot H1 FY26/27,7.3,,Passenger
+Passenger,7,每座公里收入 / RASK (S¢),Mainline H1 FY25/26,9.5,,Passenger
+Passenger,7,每座公里收入 / RASK (S¢),Mainline H1 FY26/27,10.5,,Passenger
+Passenger,7,每座公里收入 / RASK (S¢),Scoot H1 FY25/26,5.5,,Passenger
+Passenger,7,每座公里收入 / RASK (S¢),Scoot H1 FY26/27,6.6,,Passenger
+Passenger,8,客运单位成本 / CASK (S¢),Mainline H1 FY25/26,9,,Passenger
+Passenger,8,客运单位成本 / CASK (S¢),Mainline H1 FY26/27,10.4,,Passenger
+Passenger,8,客运单位成本 / CASK (S¢),Scoot H1 FY25/26,6,,Passenger
+Passenger,8,客运单位成本 / CASK (S¢),Scoot H1 FY26/27,7.1,,Passenger
+Passenger,9,非燃油客运单位成本 / CASK ex fuel (S¢),Mainline H1 FY25/26,6.1,,Passenger
+Passenger,9,非燃油客运单位成本 / CASK ex fuel (S¢),Mainline H1 FY26/27,6,,Passenger
+Passenger,9,非燃油客运单位成本 / CASK ex fuel (S¢),Scoot H1 FY25/26,4.1,,Passenger
+Passenger,9,非燃油客运单位成本 / CASK ex fuel (S¢),Scoot H1 FY26/27,4.3,,Passenger
+Passenger,10,理论保本客座率 / Break-even PLF (%),Mainline H1 FY25/26,81.8,,Passenger
+Passenger,10,理论保本客座率 / Break-even PLF (%),Mainline H1 FY26/27,84.6,,Passenger
+Passenger,10,理论保本客座率 / Break-even PLF (%),Scoot H1 FY25/26,100,,Passenger
+Passenger,10,理论保本客座率 / Break-even PLF (%),Scoot H1 FY26/27,97.3,,Passenger
+Passenger,11,客座率余量 / Load less break-even (pp),Mainline H1 FY25/26,4.9,=B5-B10,Passenger
+Passenger,11,客座率余量 / Load less break-even (pp),Mainline H1 FY26/27,1,=C5-C10,Passenger
+Passenger,11,客座率余量 / Load less break-even (pp),Scoot H1 FY25/26,-8.5,=D5-D10,Passenger
+Passenger,11,客座率余量 / Load less break-even (pp),Scoot H1 FY26/27,-6.5,=E5-E10,Passenger
+Passenger,12,按未取整里程计算客座率 / Rebuilt PLF (%),Mainline H1 FY25/26,86.74187919919329,=B3/B4*100,Passenger
+Passenger,12,按未取整里程计算客座率 / Rebuilt PLF (%),Mainline H1 FY26/27,85.62075651400222,=C3/C4*100,Passenger
+Passenger,12,按未取整里程计算客座率 / Rebuilt PLF (%),Scoot H1 FY25/26,91.45815267925238,=D3/D4*100,Passenger
+Passenger,12,按未取整里程计算客座率 / Rebuilt PLF (%),Scoot H1 FY26/27,90.8048076923077,=E3/E4*100,Passenger
+Cash,2,经营现金 / Operating cash inflow,Value,2490,,S$ m
+Cash,3,资本开支 / Capex,Value,1099,,S$ m
+Cash,4,分红 / Dividends paid,Value,915,,S$ m
+Cash,5,租赁付款 / Lease payments,Value,296,,S$ m
+Cash,6,利息 / Interest paid,Value,108,,S$ m
+Cash,7,经营现金流扣资本支出 / After capex,Value,1391,=B2-B3,S$ m occupied prior to other obligations
+Capacity,2,集团收入客公里 / Group RPK,Prior,78755.6,,[1] half year
+Capacity,2,集团收入客公里 / Group RPK,Current,81726.1,,[1] half year
+Capacity,3,集团可用座公里 / Group ASK,Prior,89752.2,,[1] half year
+Capacity,3,集团可用座公里 / Group ASK,Current,94191.9,,[1] half year
+Capacity,4,集团客座率 / Group PLF,Prior,87.7,,[1] half year
+Capacity,4,集团客座率 / Group PLF,Current,86.8,,[1] half year
+Capacity,5,集团收益 / Group yield,Prior,9.9,,[1] half year
+Capacity,5,集团收益 / Group yield,Current,11.1,,[1] half year
+Capacity,6,主品牌航点 / Mainline network,Current,78,,"[1] at Sep end, including SIN"
+Capacity,7,酷航航点 / Scoot network,Current,84,,[1] at Sep end
+Capacity,8,集团航点 / Unique total,Current,136,,[1] at Sep end
+Capacity,9,重合 / Overlap,Current,26,=C6+C7-C8,Calculated
+Capacity,10,酷航独家 / Scoot only,Current,58,=C7-C9,Calculated
+Capacity,11,集团客座率 / Group November,Prior,87.3,,[3] Nov only
+Capacity,11,集团客座率 / Group November,Current,85.3,,[3] Nov only
+Capacity,12,新航11月 / Mainline November,Current,83.6,,[3] Nov only
+Capacity,13,酷航11月 / Scoot November,Current,91.8,,[3] Nov only
+FlightInputs,2,座位 / Seats,Value,180,,FlightInputs
+FlightInputs,3,里程 / Distance,Value,2000,,FlightInputs
+FlightInputs,4,单位客票收入 / Yield,Value,0.08,,FlightInputs
+FlightInputs,5,非燃油归属成本 / Attributable nonfuel outlay,Value,16200,,FlightInputs
+FlightInputs,6,净燃油 / Net fuel,Value,8000,,FlightInputs
+FlightInputs,7,燃油压力 / Fuel shock,Value,0.25,,FlightInputs
+FlightInputs,8,可用座公里 / ASK,Value,360000,=C2*C3,FlightInputs
+FlightInputs,9,每位收入 / Per passenger,Value,160,=C3*C4,FlightInputs
+FlightInputs,10,基础成本 / Base cost,Value,24200,=C5+C6,FlightInputs
+FlightInputs,11,受压成本 / Stressed cost,Value,26200,=C5+C6*(1+C7),FlightInputs
+FlightInputs,12,基础理论保本客座率 / Theoretical base PLF,Value,84.02777777777777,=C10/(C9*C2)*100,FlightInputs
+FlightInputs,13,最低乘客 / Base whole passengers,Value,152,"=ROUNDUP(C10/C9,0)",FlightInputs
+FlightInputs,14,压力最低乘客 / Stressed whole passengers,Value,164,"=ROUNDUP(C11/C9,0)",FlightInputs
+FlightInputs,15,压力最低可实现客座率 / Stressed whole PLF,Value,91.11111111111111,=C14/C2*100,FlightInputs
+FlightCases,2,75,Passengers,135,=A2/100*FlightInputs!C2,FlightCases
+FlightCases,2,75,Flown revenue S$,21600,=B2*FlightInputs!C9,FlightCases
+FlightCases,2,75,Base contribution S$,-2600,=C2-FlightInputs!C10,FlightCases
+FlightCases,2,75,Stress contribution S$,-4600,=C2-FlightInputs!C11,FlightCases
+FlightCases,3,85,Passengers,153,=A3/100*FlightInputs!C2,FlightCases
+FlightCases,3,85,Flown revenue S$,24480,=B3*FlightInputs!C9,FlightCases
+FlightCases,3,85,Base contribution S$,280,=C3-FlightInputs!C10,FlightCases
+FlightCases,3,85,Stress contribution S$,-1720,=C3-FlightInputs!C11,FlightCases
+FlightCases,4,95,Passengers,171,=A4/100*FlightInputs!C2,FlightCases
+FlightCases,4,95,Flown revenue S$,27360,=B4*FlightInputs!C9,FlightCases
+FlightCases,4,95,Base contribution S$,3160,=C4-FlightInputs!C10,FlightCases
+FlightCases,4,95,Stress contribution S$,1160,=C4-FlightInputs!C11,FlightCases

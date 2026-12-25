@@ -1,0 +1,1022 @@
+[
+  {
+    "name": "IP",
+    "headers": [
+      "角色或类别 / IP",
+      "H1 2025",
+      "H1 2026",
+      "Change",
+      "H1 2025 share (%)",
+      "H1 2026 share (%)",
+      "Source"
+    ],
+    "rows": [
+      [
+        "THE MONSTERS",
+        4814017,
+        4454361,
+        {
+          "formula": "=C2-B2",
+          "value": -359656
+        },
+        {
+          "formula": "=B2/B$13*100",
+          "value": 34.69242756485962
+        },
+        {
+          "formula": "=C2/C$13*100",
+          "value": 25.938283883097114
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "Twinkle Twinkle / 星星人",
+        389363,
+        2649969,
+        {
+          "formula": "=C3-B3",
+          "value": 2260606
+        },
+        {
+          "formula": "=B3/B$13*100",
+          "value": 2.805961772452494
+        },
+        {
+          "formula": "=C3/C$13*100",
+          "value": 15.431090610618892
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "CRYBABY",
+        1218170,
+        1632570,
+        {
+          "formula": "=C4-B4",
+          "value": 414400
+        },
+        {
+          "formula": "=B4/B$13*100",
+          "value": 8.778796270699718
+        },
+        {
+          "formula": "=C4/C$13*100",
+          "value": 9.506652945063918
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "DIMOO",
+        1105135,
+        1619217,
+        {
+          "formula": "=C5-B5",
+          "value": 514082
+        },
+        {
+          "formula": "=B5/B$13*100",
+          "value": 7.964204517119723
+        },
+        {
+          "formula": "=C5/C$13*100",
+          "value": 9.428896807945486
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "SKULLPANDA",
+        1220504,
+        1551211,
+        {
+          "formula": "=C6-B6",
+          "value": 330707
+        },
+        {
+          "formula": "=B6/B$13*100",
+          "value": 8.795616345480589
+        },
+        {
+          "formula": "=C6/C$13*100",
+          "value": 9.03288962896877
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "HIRONO",
+        728420,
+        1008855,
+        {
+          "formula": "=C7-B7",
+          "value": 280435
+        },
+        {
+          "formula": "=B7/B$13*100",
+          "value": 5.249391119058168
+        },
+        {
+          "formula": "=C7/C$13*100",
+          "value": 5.874684918191844
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "MOLLY",
+        1357248,
+        900631,
+        {
+          "formula": "=C8-B8",
+          "value": -456617
+        },
+        {
+          "formula": "=B8/B$13*100",
+          "value": 9.781068061776805
+        },
+        {
+          "formula": "=C8/C$13*100",
+          "value": 5.24448345159219
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "Zsiga",
+        211256,
+        298341,
+        {
+          "formula": "=C9-B9",
+          "value": 87085
+        },
+        {
+          "formula": "=B9/B$13*100",
+          "value": 1.5224257574582691
+        },
+        {
+          "formula": "=C9/C$13*100",
+          "value": 1.7372757960046517
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "其他艺术家IP / Other artist IP",
+        1184452,
+        1174314,
+        {
+          "formula": "=C10-B10",
+          "value": -10138
+        },
+        {
+          "formula": "=B10/B$13*100",
+          "value": 8.535806004435196
+        },
+        {
+          "formula": "=C10/C$13*100",
+          "value": 6.838172725536908
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "授权 / Licensed IP",
+        1524840,
+        1771199,
+        {
+          "formula": "=C11-B11",
+          "value": 246359
+        },
+        {
+          "formula": "=B11/B$13*100",
+          "value": 10.988827261723534
+        },
+        {
+          "formula": "=C11/C$13*100",
+          "value": 10.31390641114578
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "外采及其他 / External and other",
+        122871,
+        112253,
+        {
+          "formula": "=C12-B12",
+          "value": -10618
+        },
+        {
+          "formula": "=B12/B$13*100",
+          "value": 0.8854753249358833
+        },
+        {
+          "formula": "=C12/C$13*100",
+          "value": 0.653662821834445
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "集团 / Group",
+        13876276,
+        17172921,
+        {
+          "formula": "=C13-B13",
+          "value": 3296645
+        },
+        {
+          "formula": "=B13/B$13*100",
+          "value": 100
+        },
+        {
+          "formula": "=C13/C$13*100",
+          "value": 100
+        },
+        "[1] p.25; RMB 000"
+      ],
+      [
+        "星星人增量占集团增量 / Twinkle contribution to growth",
+        "%",
+        "",
+        {
+          "formula": "=D3/D13*100",
+          "value": 68.57292793127559
+        },
+        "",
+        "",
+        "Calculated"
+      ],
+      [
+        "前三大 / Top three of each period",
+        "%",
+        "",
+        "",
+        {
+          "formula": "=(LARGE(B2:B9,1)+LARGE(B2:B9,2)+LARGE(B2:B9,3))/B13*100",
+          "value": 53.26911197211702
+        },
+        {
+          "formula": "=(LARGE(C2:C9,1)+LARGE(C2:C9,2)+LARGE(C2:C9,3))/C13*100",
+          "value": 50.87602743877993
+        },
+        "Only named character lines"
+      ],
+      [
+        "分项闭合 / Reconciliation",
+        "RMB 000",
+        "",
+        "",
+        {
+          "formula": "=SUM(B2:B12)-B13",
+          "value": 0
+        },
+        {
+          "formula": "=SUM(C2:C12)-C13",
+          "value": 0
+        },
+        "Zero expected"
+      ]
+    ]
+  },
+  {
+    "name": "Cash",
+    "headers": [
+      "项目 / Item",
+      "H1 2025",
+      "H1 2026",
+      "Change",
+      "Unit / source"
+    ],
+    "rows": [
+      [
+        "经营所得现金 / Cash from operations before interest/tax",
+        6975420,
+        6764282,
+        {
+          "formula": "=C2-B2",
+          "value": -211138
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "实收利息 / Interest received",
+        191679,
+        92716,
+        {
+          "formula": "=C3-B3",
+          "value": -98963
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "所得税款 / Taxes paid (positive outflow)",
+        1189626,
+        3219674,
+        {
+          "formula": "=C4-B4",
+          "value": 2030048
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "经营现金流净额 / Net operating cash flow",
+        5977473,
+        3637324,
+        {
+          "formula": "=C5-B5",
+          "value": -2340149
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "购置固定资产 / PP&E purchases",
+        353623,
+        673560,
+        {
+          "formula": "=C6-B6",
+          "value": 319937
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "无形资产购置 / Intangible purchases",
+        20900,
+        50579,
+        {
+          "formula": "=C7-B7",
+          "value": 29679
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "归属普通股东利润 / Profit attributable to owners",
+        4574368,
+        5038384,
+        {
+          "formula": "=C8-B8",
+          "value": 464016
+        },
+        "[1] pp.5, 69; RMB 000"
+      ],
+      [
+        "经营现金流重建 / Reconstructed OCF",
+        {
+          "formula": "=B2+B3-B4",
+          "value": 5977473
+        },
+        {
+          "formula": "=C2+C3-C4",
+          "value": 3637324
+        },
+        {
+          "formula": "=C9-B9",
+          "value": -2340149
+        },
+        "RMB 000"
+      ],
+      [
+        "经营现金流减两类购置 / OCF less PP&E/intangibles",
+        {
+          "formula": "=B5-SUM(B6:B7)",
+          "value": 5602950
+        },
+        {
+          "formula": "=C5-SUM(C6:C7)",
+          "value": 2913185
+        },
+        {
+          "formula": "=C10-B10",
+          "value": -2689765
+        },
+        "RMB 000"
+      ],
+      [
+        "税款增量占OCF降额 / Extra tax as share of OCF decline (%)",
+        "",
+        "",
+        {
+          "formula": "=-D4/D5*100",
+          "value": 86.74866429445305
+        },
+        "Ratio"
+      ]
+    ]
+  },
+  {
+    "name": "Channels",
+    "headers": [
+      "区域或渠道 / Market",
+      "H1 2025 (RMB 000)",
+      "H1 2026 (RMB 000)",
+      "H1 YoY %",
+      "Q3 decline minimum (%)",
+      "Q3 decline maximum (%)",
+      "Source"
+    ],
+    "rows": [
+      [
+        "中国 / China",
+        8282812,
+        12200509,
+        {
+          "formula": "=(C2/B2-1)*100",
+          "value": 47.299117739241204
+        },
+        25,
+        30,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "亚太（不含中国）/ Asia-Pacific ex-China",
+        2850902,
+        2575045,
+        {
+          "formula": "=(C3/B3-1)*100",
+          "value": -9.676130572008434
+        },
+        65,
+        70,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "美洲 / Americas",
+        2264882,
+        1891637,
+        {
+          "formula": "=(C4/B4-1)*100",
+          "value": -16.479666490351374
+        },
+        70,
+        75,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "欧洲及其他 / Europe and others",
+        477680,
+        505730,
+        {
+          "formula": "=(C5/B5-1)*100",
+          "value": 5.8721319711940945
+        },
+        50,
+        55,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "集团 / Group",
+        13876276,
+        17172921,
+        {
+          "formula": "=(C6/B6-1)*100",
+          "value": 23.7574187771993
+        },
+        45,
+        50,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "中国线下 / China offline",
+        5084246,
+        6868639,
+        {
+          "formula": "=(C7/B7-1)*100",
+          "value": 35.09651185249494
+        },
+        5,
+        10,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ],
+      [
+        "中国线上 / China online",
+        2937255,
+        4778746,
+        {
+          "formula": "=(C8/B8-1)*100",
+          "value": 62.694284289242844
+        },
+        45,
+        50,
+        "[1] pp.16–17; [2] p.1. Declines as positive magnitudes"
+      ]
+    ]
+  },
+  {
+    "name": "Index",
+    "headers": [
+      "指标 / Measure",
+      "Unit",
+      "Low",
+      "High",
+      "Source / method"
+    ],
+    "rows": [
+      [
+        "2024Q3基期 / Base index",
+        "points",
+        100,
+        100,
+        "Normalized index, not currency"
+      ],
+      [
+        "2025Q3集团收入同比增幅 / Q3 2025 growth",
+        "%",
+        245,
+        250,
+        "[3] p.1"
+      ],
+      [
+        "2026Q3集团同比降幅 / Q3 2026 decline magnitude",
+        "%",
+        45,
+        50,
+        "[2] p.1"
+      ],
+      [
+        "2025Q3区间 / Index",
+        "points",
+        {
+          "formula": "=C2*(1+C3/100)",
+          "value": 345
+        },
+        {
+          "formula": "=D2*(1+D3/100)",
+          "value": 350
+        },
+        "Group only"
+      ],
+      [
+        "2026Q3区间 / Index",
+        "points",
+        {
+          "formula": "=C5*(1-D4/100)",
+          "value": 172.5
+        },
+        {
+          "formula": "=D5*(1-C4/100)",
+          "value": 192.5
+        },
+        "Lower endpoint: largest decline; upper: smallest."
+      ]
+    ]
+  },
+  {
+    "name": "Peer",
+    "headers": [
+      "期间 / Period",
+      "Unit",
+      "2025",
+      "2026",
+      "YoY (%)",
+      "Source"
+    ],
+    "rows": [
+      [
+        "Q3",
+        "RMB 000",
+        574523,
+        502517,
+        {
+          "formula": "=(D2/C2-1)*100",
+          "value": -12.533179698636953
+        },
+        "[4] Revenue from external customers"
+      ],
+      [
+        "前九个月 / 9M",
+        "RMB 000",
+        1316581,
+        1487135,
+        {
+          "formula": "=(D3/C3-1)*100",
+          "value": 12.954311204551793
+        },
+        "[4] Revenue from external customers"
+      ],
+      [
+        "上半年 / H1=9M−Q3",
+        "RMB 000",
+        {
+          "formula": "=C3-C2",
+          "value": 742058
+        },
+        {
+          "formula": "=D3-D2",
+          "value": 984618
+        },
+        {
+          "formula": "=(D4/C4-1)*100",
+          "value": 32.687471868775766
+        },
+        "[4] Revenue from external customers"
+      ]
+    ]
+  },
+  {
+    "name": "MembershipInventory",
+    "headers": [
+      "指标 / Measure",
+      "Unit",
+      "Period",
+      "Value",
+      "Source"
+    ],
+    "rows": [
+      [
+        "内地会员 / Mainland members",
+        "m",
+        "2025/12",
+        72.58,
+        "[1] p.13"
+      ],
+      [
+        "内地会员 / Mainland members",
+        "m",
+        "2026/06",
+        82.44,
+        "[1] p.13"
+      ],
+      [
+        "会员贡献收入占比 / Member revenue share",
+        "%",
+        "2026H1",
+        92.9,
+        "[1] p.13; Mainland"
+      ],
+      [
+        "购买会员中的复购占比 / Repeat among purchasing members",
+        "%",
+        "2026H1",
+        51.6,
+        "[1] p.13; Mainland"
+      ],
+      [
+        "全球门店 / Retail stores",
+        "units",
+        "2026/06",
+        676,
+        "[1] p.11"
+      ],
+      [
+        "全球机器人商店 / Roboshops",
+        "units",
+        "2026/06",
+        2827,
+        "[1] p.11"
+      ],
+      [
+        "集团存货 / Group inventories",
+        "RMB m",
+        "2025/12",
+        5472.8,
+        "[1] p.32"
+      ],
+      [
+        "集团存货 / Group inventories",
+        "RMB m",
+        "2026/06",
+        6101.5,
+        "[1] p.32"
+      ],
+      [
+        "存货周转天数 / Inventory days",
+        "days",
+        "FY2025",
+        123,
+        "[1] p.32"
+      ],
+      [
+        "存货周转天数 / Inventory days",
+        "days",
+        "2026H1",
+        201,
+        "[1] p.32"
+      ],
+      [
+        "毛利率 / Gross margin",
+        "%",
+        "2025H1",
+        70.3,
+        "[1] p.5"
+      ],
+      [
+        "毛利率 / Gross margin",
+        "%",
+        "2026H1",
+        69.7,
+        "[1] p.5"
+      ],
+      [
+        "净利率 / Net margin",
+        "%",
+        "2025H1",
+        33.7,
+        "[1] p.5"
+      ],
+      [
+        "净利率 / Net margin",
+        "%",
+        "2026H1",
+        29.7,
+        "[1] p.5"
+      ]
+    ]
+  },
+  {
+    "name": "BatchInputs",
+    "headers": [
+      "假设或指标 / Input or metric",
+      "Unit",
+      "Value",
+      "Basis"
+    ],
+    "rows": [
+      [
+        "生产批量 / Batch",
+        "units",
+        1000,
+        "Assumption"
+      ],
+      [
+        "到货成本 / Landed unit cost",
+        "RMB",
+        32,
+        "Assumption"
+      ],
+      [
+        "固定投入 / Fixed launch outlay",
+        "RMB",
+        12000,
+        "Assumption"
+      ],
+      [
+        "单件净销售额 / Net retail sales (ex tax)",
+        "RMB",
+        88,
+        "Assumption"
+      ],
+      [
+        "履约与渠道 / Selling cost per full-price sale",
+        "RMB",
+        10,
+        "Assumption"
+      ],
+      [
+        "尾货每件净回收 / Net clearance proceeds",
+        "RMB",
+        12,
+        "Assumption"
+      ],
+      [
+        "初始投入 / Initial cash paid",
+        "RMB",
+        {
+          "formula": "=C2*C3+C4",
+          "value": 44000
+        },
+        "Calculation"
+      ],
+      [
+        "满价替代清仓增量 / Full-price uplift",
+        "RMB",
+        {
+          "formula": "=C5-C6-C7",
+          "value": 66
+        },
+        "Calculation"
+      ],
+      [
+        "含清仓保本销量 / Units to break even with salvage",
+        "units",
+        {
+          "formula": "=ROUNDUP((C8-C2*C7)/C9,0)",
+          "value": 485
+        },
+        "Calculation"
+      ],
+      [
+        "无清仓现金回收门槛 / Cash hurdle without clearance",
+        "units",
+        {
+          "formula": "=ROUNDUP(C8/(C5-C6),0)",
+          "value": 565
+        },
+        "Calculation"
+      ]
+    ]
+  },
+  {
+    "name": "BatchResults",
+    "headers": [
+      "Full-price sell-through (%)",
+      "Full-price units",
+      "Clearance units",
+      "Clearance receipts (RMB)",
+      "Net cash contribution (RMB)"
+    ],
+    "rows": [
+      [
+        40,
+        {
+          "formula": "=A2/100*BatchInputs!C2",
+          "value": 400
+        },
+        {
+          "formula": "=BatchInputs!C2-B2",
+          "value": 600
+        },
+        {
+          "formula": "=C2*BatchInputs!C7",
+          "value": 7200
+        },
+        {
+          "formula": "=B2*(BatchInputs!C5-BatchInputs!C6)+D2-BatchInputs!C8",
+          "value": -5600
+        }
+      ],
+      [
+        60,
+        {
+          "formula": "=A3/100*BatchInputs!C2",
+          "value": 600
+        },
+        {
+          "formula": "=BatchInputs!C2-B3",
+          "value": 400
+        },
+        {
+          "formula": "=C3*BatchInputs!C7",
+          "value": 4800
+        },
+        {
+          "formula": "=B3*(BatchInputs!C5-BatchInputs!C6)+D3-BatchInputs!C8",
+          "value": 7600
+        }
+      ],
+      [
+        80,
+        {
+          "formula": "=A4/100*BatchInputs!C2",
+          "value": 800
+        },
+        {
+          "formula": "=BatchInputs!C2-B4",
+          "value": 200
+        },
+        {
+          "formula": "=C4*BatchInputs!C7",
+          "value": 2400
+        },
+        {
+          "formula": "=B4*(BatchInputs!C5-BatchInputs!C6)+D4-BatchInputs!C8",
+          "value": 20800
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Formats",
+    "headers": [
+      "Product format [1] p.26",
+      "H1 2025 RMB 000",
+      "H1 2026 RMB 000",
+      "Change RMB 000",
+      "YoY %",
+      "Share of group increase %"
+    ],
+    "rows": [
+      [
+        "毛绒 / Plush",
+        6139236,
+        9824944,
+        {
+          "formula": "=C2-B2",
+          "value": 3685708
+        },
+        {
+          "formula": "=(C2/B2-1)*100",
+          "value": 60.03528777847929
+        },
+        {
+          "formula": "=D2/D$5*100",
+          "value": 111.80178636158882
+        }
+      ],
+      [
+        "手办 / Figurines",
+        5175875,
+        5192493,
+        {
+          "formula": "=C3-B3",
+          "value": 16618
+        },
+        {
+          "formula": "=(C3/B3-1)*100",
+          "value": 0.32106648634289137
+        },
+        {
+          "formula": "=D3/D$5*100",
+          "value": 0.5040882472938396
+        }
+      ],
+      [
+        "衍生品等 / Other",
+        2561165,
+        2155484,
+        {
+          "formula": "=C4-B4",
+          "value": -405681
+        },
+        {
+          "formula": "=(C4/B4-1)*100",
+          "value": -15.839705758902689
+        },
+        {
+          "formula": "=D4/D$5*100",
+          "value": -12.305874608882666
+        }
+      ],
+      [
+        "集团 / Total",
+        13876276,
+        17172921,
+        {
+          "formula": "=C5-B5",
+          "value": 3296645
+        },
+        {
+          "formula": "=(C5/B5-1)*100",
+          "value": 23.7574187771993
+        },
+        {
+          "formula": "=D5/D$5*100",
+          "value": 100
+        }
+      ]
+    ]
+  },
+  {
+    "name": "LocalChannels",
+    "headers": [
+      "Market / channel [1]",
+      "H1 2025 RMB 000",
+      "H1 2026 RMB 000",
+      "YoY %",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "Mainland retail stores",
+        3648359,
+        5427444,
+        {
+          "formula": "=(C2/B2-1)*100",
+          "value": 48.763978544874554
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ],
+      [
+        "Hong Kong/Macao/Taiwan retail stores",
+        757589,
+        662242,
+        {
+          "formula": "=(C3/B3-1)*100",
+          "value": -12.585584003991613
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ],
+      [
+        "Americas offline",
+        842390,
+        1007007,
+        {
+          "formula": "=(C4/B4-1)*100",
+          "value": 19.541661225798034
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ],
+      [
+        "Americas online",
+        1326565,
+        722144,
+        {
+          "formula": "=(C5/B5-1)*100",
+          "value": -45.56286348576963
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ],
+      [
+        "Europe & others offline",
+        276527,
+        414172,
+        {
+          "formula": "=(C6/B6-1)*100",
+          "value": 49.77633287165448
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ],
+      [
+        "Europe & others online",
+        164963,
+        67631,
+        {
+          "formula": "=(C7/B7-1)*100",
+          "value": -59.00232173275219
+        },
+        "Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+      ]
+    ]
+  }
+]

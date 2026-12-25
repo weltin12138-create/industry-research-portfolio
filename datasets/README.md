@@ -1,6 +1,6 @@
 # 研究数据入口 · Research datasets
 
-选公司、比较口径，或沿着一行数据回到原始披露。以下 CSV 来自本仓库已发布的六份研究；不是实时数据库。数据截至 **2026 年 12 月**。资料入库时间不替代指标所属期间。[查看首次整理时的公开底表版本](https://github.com/weltin12138-create/industry-research-portfolio/tree/c14498d75ceaab3599e0518323480cf518fe3674/reports)。
+选公司、比较口径，或沿着一行数据回到原始披露。以下 CSV 来自本仓库已发布的研究；不是实时数据库。数据截至 **2026 年 12 月**。资料入库时间不替代指标所属期间。[查看首次整理时的公开底表版本](https://github.com/weltin12138-create/industry-research-portfolio/tree/c14498d75ceaab3599e0518323480cf518fe3674/reports)。
 
 | 数据集 / CSV | 用途 | 包含什么 |
 |---|---|---|
@@ -72,3 +72,21 @@ To regenerate the eight views after reviewing changes to the underlying **publis
 - 仓储移动机器人部署价值：[Capacity.csv](../reports/warehouse-mobile-robots/data/Capacity.csv)、[Payback.csv](../reports/warehouse-mobile-robots/data/Payback.csv)、[Sensitivity.csv](../reports/warehouse-mobile-robots/data/Sensitivity.csv)、[exhibits-en.csv](../reports/warehouse-mobile-robots/data/exhibits-en.csv)、[exhibits-zh.csv](../reports/warehouse-mobile-robots/data/exhibits-zh.csv)、[编号来源](../reports/warehouse-mobile-robots/source_log.csv)、[可复算 Excel](../output/warehouse-mobile-robots-model.xlsx)。
 
 - 柔性工业抓取商业化：[Cost.csv](../reports/flexible-industrial-picking/data/Cost.csv)、[Flow.csv](../reports/flexible-industrial-picking/data/Flow.csv)、[Sensitivity.csv](../reports/flexible-industrial-picking/data/Sensitivity.csv)、[exhibits-en.csv](../reports/flexible-industrial-picking/data/exhibits-en.csv)、[exhibits-zh.csv](../reports/flexible-industrial-picking/data/exhibits-zh.csv)、[编号来源](../reports/flexible-industrial-picking/source_log.csv)、[可复算 Excel](../output/flexible-industrial-picking-model.xlsx)。
+
+### 公司研究 / Company Research
+
+各研究使用原始披露货币，跨地区的统计口径及作者情景见各报告。
+
+- **字节跳动B端：企业软件、模型与广告 / ByteDance Enterprise: Software, Models and Advertising**：[数据 CSV](../reports/bytedance-enterprise/data/data.csv) · [编号来源](../reports/bytedance-enterprise/source_log.csv) · [研究正文](../reports/bytedance-enterprise/README.md)。
+- **字节跳动C端：内容消费与交易 / ByteDance Consumer: Content and Commerce**：[数据 CSV](../reports/bytedance-consumer/data/data.csv) · [编号来源](../reports/bytedance-consumer/source_log.csv) · [研究正文](../reports/bytedance-consumer/README.md)。
+- **华为企业市场：网络、云与迁移 / Huawei Enterprise: Networks, Cloud and Migration**：[数据 CSV](../reports/huawei-enterprise/data/data.csv) · [编号来源](../reports/huawei-enterprise/source_log.csv) · [研究正文](../reports/huawei-enterprise/README.md)。
+- **华为终端：国内竞争与新加坡零售 / Huawei Consumer: Mainland Competition and Singapore Retail**：[数据 CSV](../reports/huawei-consumer/data/data.csv) · [编号来源](../reports/huawei-consumer/source_log.csv) · [研究正文](../reports/huawei-consumer/README.md)。
+- **新加坡航空：双品牌客运 / Singapore Airlines: Dual-Brand Passenger Economics**：[数据 CSV](../reports/sia/data/data.csv) · [编号来源](../reports/sia/source_log.csv) · [研究正文](../reports/sia/README.md)。
+- **昇菘：社区超市覆盖与回收 / Sheng Siong: Neighbourhood Coverage and Store Payback**：[数据 CSV](../reports/shengsiong/data/data.csv) · [编号来源](../reports/shengsiong/source_log.csv) · [研究正文](../reports/shengsiong/README.md)。
+- **Shopee：平台收入与履约经济性 / Shopee Across Markets: Platform Revenue and Fulfilment**：[数据 CSV](../reports/shopee/data/data.csv) · [编号来源](../reports/shopee/source_log.csv) · [研究正文](../reports/shopee/README.md)。
+- **华住中国：酒店网络与单房收益 / H World China: Hotel Network and Room Revenue**：[数据 CSV](../reports/hworld/data/data.csv) · [编号来源](../reports/hworld/source_log.csv) · [研究正文](../reports/hworld/README.md)。
+- **泡泡玛特：角色组合与库存回收 / POP MART: Character Portfolios and Inventory Recovery**：[数据 CSV](../reports/popmart/data/data.csv) · [编号来源](../reports/popmart/source_log.csv) · [研究正文](../reports/popmart/README.md)。
+- **多邻国：学习习惯与订阅价值 / Duolingo: Learning Habits and Subscription Value**：[数据 CSV](../reports/duolingo/data/data.csv) · [编号来源](../reports/duolingo/source_log.csv) · [研究正文](../reports/duolingo/README.md)。
+- **Grab东南亚配送与出行 / Grab: Southeast Asian Delivery and Mobility**：[数据 CSV](../reports/grab/data/data.csv) · [编号来源](../reports/grab/source_log.csv) · [研究正文](../reports/grab/README.md)。
+- **瑞幸咖啡：新加坡本地经营 / Luckin Coffee: Singapore Store Economics**：[数据 CSV](../reports/luckin-singapore/data/data.csv) · [编号来源](../reports/luckin-singapore/source_log.csv) · [研究正文](../reports/luckin-singapore/README.md)。
+- **瑞幸咖啡：大陆市场扩店与盈利 / Luckin Coffee: Mainland China Expansion and Profitability**：[数据 CSV](../reports/luckin-mainland/data/data.csv) · [编号来源](../reports/luckin-mainland/source_log.csv) · [研究正文](../reports/luckin-mainland/README.md)。

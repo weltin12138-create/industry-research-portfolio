@@ -22,7 +22,7 @@ CANON = os.environ.get('WELTIN_SITE_URL','https://weltin12138-create.github.io/i
 sys.path.insert(0,str(SRC))
 from metrics_ui import row as metric_row
 CAT = json.loads((SRC/'catalog.json').read_text(encoding='utf-8'))
-INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics')}
+INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research')}
 LANGS = ('zh', 'en')
 SKIP = {'zh':'跳至正文','en':'Skip to content'}
 def e(x): return escape(str(x), quote=True)
@@ -110,6 +110,7 @@ def credit(r,lang,root,compact=False,thumbnail=False):
     if c.get('creator_url'):creator=f'<a href="{e(c["creator_url"])}">{creator}</a>'
     lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
     note=t(lang,'仅等比缩放；原图未裁切。','Proportionally resized; uncropped.') if uncropped(c) else t(lang,'经等比裁切、缩放；原图色彩保留。','Proportionally cropped and resized; original colors retained.')
+    if r['industry']=='company' and c.get('changes_'+lang):note=e(c['changes_'+lang])
     label=t(lang,'封面照片 · ','Cover photo · ')
     if thumbnail:
         return f'<p class="photo-credit">{label}{creator} · {lic} · {(t(lang,"仅等比缩放","Resized; uncropped") if uncropped(c) else t(lang,"裁切与缩放","Cropped/resized"))} · <a href="{root}{doc(lang,r["slug"])}#photo-credit">{t(lang,"原作与署名","Work & attribution")}</a></p>'
@@ -149,7 +150,8 @@ def photo_credits(lang):
         prov=public_file(Path('reports')/slug/'assets/cover-photo-license.json')
         source=f'<a href="{e(c["source_url"])}">{e(c["title"])}</a>'
         lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
-        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd><dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
+        exact_changes = '<dt>'+t(lang,'许可与修改说明','License and changes')+'</dt><dd>'+e(c.get('changes_'+lang,c.get('changes','')) )+'</dd>' if r['industry']=='company' else ''
+        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
     desc=t(lang,'列示各研究封面照片的原作品、作者、许可与编辑范围。','Original work, creators, licenses and changes for each research photograph.')
     body=f"""<main class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
     return page(lang,credits_path(lang),title,desc,body,credits=True)
@@ -157,7 +159,7 @@ def home(lang):
     path=doc(lang); root=relroot(path); i=idx(lang); featured=CAT[0]; fslug=featured['slug']; ind=INDUSTRIES[featured['industry']][i]; z=lang=='zh'; dest=root+doc(lang,fslug)
     title=t(lang,'行业研究作品集','Industry research library')
     desc=t(lang,'在线阅读中英文行业研究报告，查阅公开数据与原始来源，下载可复算的研究模型。','Read bilingual industry reports, explore public-source data and disclosures, and download reproducible research models.')
-    hero=f"""<main id="main" class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><p class="hero-lede">{t(lang,'覆盖半导体、具身智能、消费电子等行业的中英文研究报告。在线阅读完整分析，查阅图表及公开数据来源，下载 PDF 和可复算的 Excel 工作簿。','Explore in-depth bilingual research across semiconductors, embodied AI, consumer electronics and other industries. Read full reports, trace charts to public sources, and download PDFs and reproducible Excel models.')}</p><div class="actions">{button('#library',t(lang,'浏览研究报告 →','Explore the research →'),True)}<a class="hero-secondary" href="#data">{t(lang,'探索研究数据','Explore the data')} <span aria-hidden="true">→</span></a></div></div>{album(lang,root)}</section>"""
+    hero=f"""<main id="main" class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><p class="hero-lede">{t(lang,'覆盖半导体、具身智能、消费电子等行业以及重点公司的中英文研究报告。在线阅读完整分析，查阅图表及公开数据来源，下载 PDF 和可复算的 Excel 工作簿。','Explore bilingual research across semiconductors, embodied AI, consumer electronics and leading companies. Read full reports, trace charts to public sources, and download PDFs and reproducible Excel models.')}</p><div class="actions">{button('#library',t(lang,'浏览研究报告 →','Explore the research →'),True)}<a class="hero-secondary" href="#data">{t(lang,'探索研究数据','Explore the data')} <span aria-hidden="true">→</span></a></div></div>{album(lang,root)}</section>"""
     filters=''.join(f'<button type="button" class="chip" data-filter="{key}" aria-pressed="{"true" if key=="all" else "false"}">{e(label)}</button>' for key,label in [('all',t(lang,'全部','All'))]+[(key,val[i]) for key,val in INDUSTRIES.items()] if key=='all' or any(x['industry']==key for x in CAT))
     ctrl=f'''<div class="controls" hidden><div class="tools"><div class="filters" role="group" aria-label="{t(lang,'按行业筛选','Filter by industry')}">{filters}</div><label class="search">{icon('search')}<span class="sr-only">{t(lang,'按行业、公司或方向搜索','Search sector, company or topic')}</span><input id="q" type="search" maxlength="150" placeholder="{t(lang,'搜索行业、公司或研究方向','Search sector, company or topic')}"></label></div><p class="results" id="matches" aria-live="polite"></p></div>'''
     cards=[]
@@ -171,8 +173,15 @@ def home(lang):
           <div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')} →</a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
           <details class="card-brief"><summary>{t(lang,'报告简介','Summary')} <span aria-hidden="true">+</span></summary><p>{excerpt}</p></details></article>""")
     empty=f'''<div class="empty" hidden><p>{t(lang,'没有找到匹配的报告。试试其他公司名或清除筛选。','No reports match. Try a different company or clear the filters.')}</p><button type="button" id="reset" class="button">{t(lang,'清除筛选','Clear filters')}</button></div>'''
-    library=f'''<section class="archive" id="library"><div class="section-head"><div><h2>{t(lang,"研究报告","Browse the studies")}</h2></div></div>{ctrl}<div class="grid">{''.join(cards)}</div>{empty}</section>'''
-    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div><p><a href="{REPO}/releases/latest">{t(lang,"下载本期研究报告与工作簿","Download the current reports and workbooks")} ↗</a></p></section></main>'''
+    pagination=f'<nav class="report-pagination" data-report-pagination hidden aria-label="{t(lang,"研究报告分页","Report pages")}"></nav>'
+    directory=''.join(f'<li><a href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}</a></li>' for r in CAT)
+    fallback=f'<noscript><style>.archive .grid>.card:nth-child(n+16){{display:none!important}}</style><details class="report-directory"><summary>{t(lang,"完整报告目录","Complete report directory")}</summary><ul>{directory}</ul></details></noscript>'
+    library=f'''<section class="archive" id="library"><div class="section-head"><div><h2>{t(lang,"研究报告","Browse the studies")}</h2></div></div>{ctrl}<div class="grid">{''.join(cards)}</div>{empty}{pagination}{fallback}</section>'''
+    updates=f'<p class="edition-downloads"><a href="{REPO}/releases/tag/weltin-research-2026-12-monthly">{t(lang,"行业研究月度版下载","Industry research monthly edition")} ↗</a>'
+    if any(r['industry']=='company' for r in CAT):
+        updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases/tag/company-research-2026-12-25">{t(lang,"公司研究专题版下载","Company Research edition")} ↗</a>'
+    updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases">{t(lang,"历史版本","Version history")} ↗</a></p>'
+    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div>{updates}</section></main>'''
     return page(lang,path,title,desc,hero+library+resources)
 def read_rows(slug,name):
     path=Path('reports')/slug/'data'/name
@@ -211,9 +220,46 @@ def spotlight(lang):
     base3=groups3[1]
     meta3={'key':'cost','tab':t(lang,'成本情景','Cost scenario'),'tag':t(lang,'作者情景 · 可复算模型','Author scenario · Reproducible model'),'heading':t(lang,'订单规模影响自制与外购的成本','Order volume shapes make-or-buy economics'),'number':f'¥{base3[1]:,.2f}','metric':t(lang,'年需求6,000个合格件时的自制单位成本','Make cost per accepted unit at 6,000 units of annual demand'),'copy':t(lang,'固定设备与工装投入由更多合格件分摊。该情景考察的是假设成本和合格产能，不是企业实际报价或预测。','Higher qualified output spreads fixed equipment and tooling expenses across more units. This model compares assumed cost and capacity, not actual quotes or company forecasts.'),'chart':comp3,'links':links('humanoid-components-cost',data3)}
     meta=[meta1,meta2,meta3]
+    # Company studies report observations on distinct bases; never rank unrelated currencies or units.
+    company_panels=[
+        ('hworld','adr','company-mainland',('中国大陆公司','Mainland China'),('华住中国平均房价','H World China average daily rate'),
+         ('华住中国全部在营酒店每售出房夜的平均房价','Average daily room rate for all operating H World China hotels'),
+         ('全店房价接近高位，成熟门店每间可售房的收益仍承压，需按同店观察入住率。','Blended room rates held up, while matched-hotel RevPAR remained under pressure; assess occupancy within the same cohort.'),
+         ('人民币元 / 已售房夜','RMB per room night sold'), 'RMB'),
+        ('luckin-singapore','stores','company-singapore',('新加坡公司','Singapore'),
+         ('瑞幸咖啡在新加坡的自营门店','Luckin Coffee self-operated stores in Singapore'),
+         ('新加坡当地自营门店数','Self-operated stores in Singapore only'),
+         ('当地网点扩张加快，新增门店的经济性仍需以当地订单与成本检验。','The local network expanded faster; store economics need to be evaluated using local sales and costs.'),
+         ('家','stores'),'stores'),
+        ('shopee','gmv','company-regional',('区域与跨市场公司','Regional & cross-market'),
+         ('Shopee 跨市场商品交易总额','Shopee cross-market gross merchandise value'),
+         ('Shopee 多市场平台商品交易总额（包括东南亚、台湾及巴西）','Aggregate GMV across Shopee markets, including Southeast Asia, Taiwan and Brazil'),
+         ('订单增速高于商品交易额增速，履约成本是单笔经营收益的重要变量。','Order growth outpaced GMV growth, making fulfilment cost central to per-order economics.'),
+         ('十亿美元','US$ billion'),'US$ billion'),
+    ]
+    companies={r['slug'] for r in CAT if r['industry']=='company'}
+    i=idx(lang)
+    for slug,key,panel,tab,heading,metric,copy,unit,expected_unit in company_panels:
+        if slug not in companies:continue
+        facts,data=read_rows(slug,'data.csv')
+        rows=[v for v in facts if v['key']==key]
+        assert rows and all(v['unit']==expected_unit for v in rows),(slug,key)
+        rows.sort(key=lambda x:x['period'])
+        ids={v['source'] for v in rows}
+        with (ROOT/source_log(slug)).open(encoding='utf-8-sig') as handle:
+            sources={r['id']:r for r in csv.DictReader(handle)}
+        assert ids<=set(sources)
+        current=rows[-1]
+        table_rows=''.join(f'<tr><th scope="row">{e(r["period"])}</th><td>{e(r["value"])}</td><td><a href="{e(sources[r["source"]]["url"])}">[{e(r["source"])}]</a></td></tr>' for r in rows)
+        note=t(lang,'各期为同一指标定义；来源编号与对应研究一致。','All periods use the same metric definition; source numbers match the underlying report.')
+        figure=f'<figure class="insight-figure company-insight"><figcaption>{e(heading[i])} <small>{t(lang,"单位：","Unit: ")}{e(unit[i])}</small></figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="{e(heading[i])}"><table><thead><tr><th scope="col">{t(lang,"期间","Period")}</th><th scope="col">{t(lang,"披露值","Reported value")}</th><th scope="col">{t(lang,"来源","Source")}</th></tr></thead><tbody>{table_rows}</tbody></table></div><p class="insight-note">{note}</p></figure>'
+        label= t(lang,'事实披露 · ','Reported observation · ')+current['period']
+        number=({'RMB':t(lang,'¥','RMB '),'stores':'','US$ billion':'US$'}[expected_unit]+current['value']+('bn' if expected_unit=='US$ billion' else ''))
+        meta.append(dict(key=panel,tab=tab[i],tag=label,heading=heading[i],number=number,metric=metric[i],copy=copy[i],chart=figure,links=links(slug,data,sources[current['source']]['url'])))
+
     tabs=''.join(f'<button data-insight-tab="{r["key"]}" id="tab-{r["key"]}" type="button">{e(r["tab"])}</button>' for r in meta)
     panels=''.join(f"""<article class="insight-panel" data-insight-panel="{r['key']}" id="panel-{r['key']}"><div class="insight-copy"><div class="insight-kicker">{e(r['tag'])}</div><h3>{e(r['heading'])}</h3><div class="insight-number">{e(r['number'])}</div><p class="insight-metric">{e(r['metric'])}</p><p class="insight-copytext">{e(r['copy'])}</p>{r['links']}</div>{r['chart']}</article>""" for r in meta)
-    return f"""<section class="insight" id="data" aria-labelledby="insight-title"><div class="insight-intro"><div><h2 id="insight-title">{t(lang,'数据选读','Data explorer')}</h2></div><p>{t(lang,'从实际行业统计到同任务基准与成本情景，选择一个指标查看完整口径和研究出处。','Choose an indicator to explore published industry statistics, task-level benchmarks or a reproducible cost scenario, with context and research sources.')}</p></div><div class="insight-tabs" hidden>{tabs}</div><div class="insight-panels">{panels}</div></section>"""
+    return f"""<section class="insight" id="data" aria-labelledby="insight-title"><div class="insight-intro"><div><h2 id="insight-title">{t(lang,'数据选读','Data explorer')}</h2></div><p>{t(lang,'从实际行业统计到同任务基准与成本情景，选择一个指标查看完整口径和研究出处。','Choose an indicator to explore published industry statistics, company disclosures, task-level benchmarks or a reproducible cost scenario, with context and research sources.')}</p></div><div class="insight-tabs" hidden>{tabs}</div><div class="insight-panels">{panels}</div></section>"""
 def scoped_link(slug,lang,url):
     url=unescape(url)
     if url.startswith('#'): return url
@@ -316,19 +362,37 @@ def social(r=None):
     dest=OUT/'assets/social'/(slug+'.png')
     with tempfile.TemporaryDirectory() as stage:
         f=Path(stage)/'card.svg';f.write_text(code,encoding='utf-8')
-        subprocess.run(['inkscape',str(f),'--export-type=png','--export-filename='+str(dest)],capture_output=True,check=True)
+        inkscape=shutil.which('inkscape')
+        if inkscape:
+            subprocess.run([inkscape,str(f),'--export-type=png','--export-filename='+str(dest)],capture_output=True,check=True)
+        else:
+            # The existing SVG is report-independent artwork; render it with the local browser
+            # when Inkscape is unavailable (e.g. a Windows checkout).
+            from playwright.sync_api import sync_playwright
+            browser_path=os.environ.get('CHROMIUM_BIN') or shutil.which('google-chrome')
+            if not browser_path and os.name=='nt':
+                default=Path(os.environ.get('ProgramFiles','C:/Program Files'))/'Google/Chrome/Application/chrome.exe'
+                if default.is_file(): browser_path=str(default)
+            with sync_playwright() as pw:
+                browser=pw.chromium.launch(headless=True,**({'executable_path':browser_path} if browser_path else {}))
+                tab=browser.new_page(viewport={'width':1200,'height':630},device_scale_factor=1)
+                tab.goto(f.resolve().as_uri())
+                tab.screenshot(path=str(dest),clip={'x':0,'y':0,'width':1200,'height':630})
+                browser.close()
 def build():
     OUT.mkdir(exist_ok=True);(OUT/'assets/social').mkdir(parents=True,exist_ok=True)
     for f in ('site.css','theme.css','theme.js','engagement.css','engagement-config.js','engagement.js','filter.js','album.js','nav.js','data.js','mark.svg','hero-background.webp','hero-background-dark.webp'): shutil.copyfile(SRC/f,OUT/'assets'/f)
     for r in CAT:
         srcdir=ROOT/'reports'/r['slug']; dest=OUT/'assets'/r['slug'];dest.mkdir(exist_ok=True)
         r['_theme']=json.loads((srcdir/'theme.json').read_text(encoding='utf-8'))
-        r['_titles']=[];r['_keywords']=[]
+        r['_titles']=[];r['_keywords']=[];r['_searchtexts']=[]
         with (ROOT/source_log(r['slug'])).open(encoding='utf-8-sig') as evidence:
             r['_organizations']=' '.join(sorted({str(rec.get('organization_or_company') or rec.get('organization') or rec.get('发行者') or '') for rec in csv.DictReader(evidence)}))
         for lang in LANGS:
             md=(srcdir/t(lang,'README.md','README.en.md')).read_text(encoding='utf-8-sig')
             r['_titles'].append(re.search(r'^# (.+)$',md,re.M).group(1))
+            corpus=re.sub(r'https?://[^\s)>]+',' ',md)
+            r['_searchtexts'].append(' '.join(corpus.split()))
             r['_keywords'].append(re.search(r'^(?:关键词[:：]|Keywords:).+$',md,re.M).group(0))
         cred=json.loads((srcdir/'assets/cover-photo-license.json').read_text(encoding='utf-8-sig'))
         source=srcdir/'assets/cover-photo.jpg'
@@ -344,9 +408,13 @@ def build():
         html=html.replace('<section id="resources"',spotlight(lang)+'<section id="resources"',1)
         write(doc(lang)+'index.html',html)
         write(credits_path(lang)+'index.html',photo_credits(lang))
+    write('assets/search-index.json',json.dumps({r['slug']:' '.join(r['_searchtexts']) for r in CAT},ensure_ascii=False,separators=(',',':')))
     urls=[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls)+'</urlset>\n')
     write('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+CANON+'sitemap.xml\n');write('.nojekyll','')
-    for r in [None]+CAT: social(r)
+    for r in [None]+CAT:
+        target=OUT/'assets/social'/((r['slug'] if r else 'library')+'.png')
+        if not (os.environ.get('WELTIN_KEEP_EXISTING_SOCIAL')=='1' and target.is_file()):
+            social(r)
     print(f'{len(urls)} public reading pages built into docs/.')
 if __name__=='__main__': build()

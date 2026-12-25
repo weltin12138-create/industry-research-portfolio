@@ -1,0 +1,603 @@
+[
+  {
+    "name": "Group",
+    "headers": [
+      "集团指标 / Measure",
+      "H1 FY25/26",
+      "H1 FY26/27",
+      "YoY Δ",
+      "Source/unit"
+    ],
+    "rows": [
+      [
+        "集团收入 / Revenue",
+        9675,
+        11297,
+        {
+          "formula": "=C2-B2",
+          "value": 1622
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "客运收入 / Passenger flown",
+        7787,
+        9095,
+        {
+          "formula": "=C3-B3",
+          "value": 1308
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "货运收入 / Cargo",
+        1071,
+        1394,
+        {
+          "formula": "=C4-B4",
+          "value": 323
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "套保前燃油 / Fuel before hedging",
+        2472,
+        4705,
+        {
+          "formula": "=C5-B5",
+          "value": 2233
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "套保成本（收益为负）/ Hedge cost",
+        75,
+        -731,
+        {
+          "formula": "=C6-B6",
+          "value": -806
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "净燃油 / Net fuel",
+        2547,
+        3974,
+        {
+          "formula": "=C7-B7",
+          "value": 1427
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "非燃油费用 / Non-fuel",
+        6325,
+        6754,
+        {
+          "formula": "=C8-B8",
+          "value": 429
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "经营利润 / Operating profit",
+        803,
+        569,
+        {
+          "formula": "=C9-B9",
+          "value": -234
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "净利润 / Net profit",
+        239,
+        134,
+        {
+          "formula": "=C10-B10",
+          "value": -105
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "第二财季经营利润 / Fiscal Q2 operating profit",
+        398,
+        463,
+        {
+          "formula": "=C11-B11",
+          "value": 65
+        },
+        "[1][2], S$ million"
+      ],
+      [
+        "其他收入 / Other revenues",
+        {
+          "formula": "=B2-SUM(B3:B4)",
+          "value": 817
+        },
+        {
+          "formula": "=C2-SUM(C3:C4)",
+          "value": 808
+        },
+        {
+          "formula": "=C12-B12",
+          "value": -9
+        },
+        "Calculated"
+      ],
+      [
+        "重建半年经营利润 / Rebuilt operating profit",
+        {
+          "formula": "=B2-B5-B6-B8",
+          "value": 803
+        },
+        {
+          "formula": "=C2-C5-C6-C8",
+          "value": 569
+        },
+        {
+          "formula": "=C13-B13",
+          "value": -234
+        },
+        "Excludes any double count of hedge."
+      ],
+      [
+        "第一财季经营利润 / Fiscal Q1 operating profit",
+        {
+          "formula": "=B9-B11",
+          "value": 405
+        },
+        {
+          "formula": "=C9-C11",
+          "value": 106
+        },
+        {
+          "formula": "=C14-B14",
+          "value": -299
+        },
+        "First half less second quarter"
+      ],
+      [
+        "净燃油成本增量占收入增量 / Net fuel increase / revenue increase (%)",
+        "",
+        "",
+        {
+          "formula": "=D7/D2*100",
+          "value": 87.97780517879161
+        },
+        "Calculation"
+      ]
+    ]
+  },
+  {
+    "name": "Passenger",
+    "headers": [
+      "指标 / [1] Annex A",
+      "Mainline H1 FY25/26",
+      "Mainline H1 FY26/27",
+      "Scoot H1 FY25/26",
+      "Scoot H1 FY26/27"
+    ],
+    "rows": [
+      [
+        "旅客人数 / Passengers (000)",
+        13670,
+        14086,
+        7103,
+        7733
+      ],
+      [
+        "收入客公里 / RPK (m)",
+        61247.4,
+        62838.7,
+        17508.2,
+        18887.4
+      ],
+      [
+        "可用座公里 / ASK (m)",
+        70608.8,
+        73391.9,
+        19143.4,
+        20800
+      ],
+      [
+        "客座率 / PLF (%)",
+        86.7,
+        85.6,
+        91.5,
+        90.8
+      ],
+      [
+        "客公里收益 / Yield (S¢/RPK)",
+        11,
+        12.3,
+        6,
+        7.3
+      ],
+      [
+        "每座公里收入 / RASK (S¢)",
+        9.5,
+        10.5,
+        5.5,
+        6.6
+      ],
+      [
+        "客运单位成本 / CASK (S¢)",
+        9,
+        10.4,
+        6,
+        7.1
+      ],
+      [
+        "非燃油客运单位成本 / CASK ex fuel (S¢)",
+        6.1,
+        6,
+        4.1,
+        4.3
+      ],
+      [
+        "理论保本客座率 / Break-even PLF (%)",
+        81.8,
+        84.6,
+        100,
+        97.3
+      ],
+      [
+        "客座率余量 / Load less break-even (pp)",
+        {
+          "formula": "=B5-B10",
+          "value": 4.9
+        },
+        {
+          "formula": "=C5-C10",
+          "value": 1
+        },
+        {
+          "formula": "=D5-D10",
+          "value": -8.5
+        },
+        {
+          "formula": "=E5-E10",
+          "value": -6.5
+        }
+      ],
+      [
+        "按未取整里程计算客座率 / Rebuilt PLF (%)",
+        {
+          "formula": "=B3/B4*100",
+          "value": 86.74187919919329
+        },
+        {
+          "formula": "=C3/C4*100",
+          "value": 85.62075651400222
+        },
+        {
+          "formula": "=D3/D4*100",
+          "value": 91.45815267925238
+        },
+        {
+          "formula": "=E3/E4*100",
+          "value": 90.8048076923077
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Cash",
+    "headers": [
+      "现金项目 / Cash flows, [1][2]",
+      "Value",
+      "Unit"
+    ],
+    "rows": [
+      [
+        "经营现金 / Operating cash inflow",
+        2490,
+        "S$ m"
+      ],
+      [
+        "资本开支 / Capex",
+        1099,
+        "S$ m"
+      ],
+      [
+        "分红 / Dividends paid",
+        915,
+        "S$ m"
+      ],
+      [
+        "租赁付款 / Lease payments",
+        296,
+        "S$ m"
+      ],
+      [
+        "利息 / Interest paid",
+        108,
+        "S$ m"
+      ],
+      [
+        "经营现金流扣资本支出 / After capex",
+        {
+          "formula": "=B2-B3",
+          "value": 1391
+        },
+        "S$ m occupied prior to other obligations"
+      ]
+    ]
+  },
+  {
+    "name": "Capacity",
+    "headers": [
+      "指标 / Measure",
+      "Prior",
+      "Current",
+      "Unit",
+      "Source"
+    ],
+    "rows": [
+      [
+        "集团收入客公里 / Group RPK",
+        78755.6,
+        81726.1,
+        "million km",
+        "[1] half year"
+      ],
+      [
+        "集团可用座公里 / Group ASK",
+        89752.2,
+        94191.9,
+        "million km",
+        "[1] half year"
+      ],
+      [
+        "集团客座率 / Group PLF",
+        87.7,
+        86.8,
+        "%",
+        "[1] half year"
+      ],
+      [
+        "集团收益 / Group yield",
+        9.9,
+        11.1,
+        "S¢ / RPK",
+        "[1] half year"
+      ],
+      [
+        "主品牌航点 / Mainline network",
+        "",
+        78,
+        "destinations",
+        "[1] at Sep end, including SIN"
+      ],
+      [
+        "酷航航点 / Scoot network",
+        "",
+        84,
+        "destinations",
+        "[1] at Sep end"
+      ],
+      [
+        "集团航点 / Unique total",
+        "",
+        136,
+        "destinations",
+        "[1] at Sep end"
+      ],
+      [
+        "重合 / Overlap",
+        "",
+        {
+          "formula": "=C6+C7-C8",
+          "value": 26
+        },
+        "destinations",
+        "Calculated"
+      ],
+      [
+        "酷航独家 / Scoot only",
+        "",
+        {
+          "formula": "=C7-C9",
+          "value": 58
+        },
+        "destinations",
+        "Calculated"
+      ],
+      [
+        "集团客座率 / Group November",
+        87.3,
+        85.3,
+        "%",
+        "[3] Nov only"
+      ],
+      [
+        "新航11月 / Mainline November",
+        "",
+        83.6,
+        "%",
+        "[3] Nov only"
+      ],
+      [
+        "酷航11月 / Scoot November",
+        "",
+        91.8,
+        "%",
+        "[3] Nov only"
+      ]
+    ]
+  },
+  {
+    "name": "FlightInputs",
+    "headers": [
+      "情景 / Assumption",
+      "Unit",
+      "Value"
+    ],
+    "rows": [
+      [
+        "座位 / Seats",
+        "seats",
+        180
+      ],
+      [
+        "里程 / Distance",
+        "km",
+        2000
+      ],
+      [
+        "单位客票收入 / Yield",
+        "S$/RPK",
+        0.08
+      ],
+      [
+        "非燃油归属成本 / Attributable nonfuel outlay",
+        "S$",
+        16200
+      ],
+      [
+        "净燃油 / Net fuel",
+        "S$",
+        8000
+      ],
+      [
+        "燃油压力 / Fuel shock",
+        "fraction",
+        0.25
+      ],
+      [
+        "可用座公里 / ASK",
+        "seat-km",
+        {
+          "formula": "=C2*C3",
+          "value": 360000
+        }
+      ],
+      [
+        "每位收入 / Per passenger",
+        "S$",
+        {
+          "formula": "=C3*C4",
+          "value": 160
+        }
+      ],
+      [
+        "基础成本 / Base cost",
+        "S$",
+        {
+          "formula": "=C5+C6",
+          "value": 24200
+        }
+      ],
+      [
+        "受压成本 / Stressed cost",
+        "S$",
+        {
+          "formula": "=C5+C6*(1+C7)",
+          "value": 26200
+        }
+      ],
+      [
+        "基础理论保本客座率 / Theoretical base PLF",
+        "%",
+        {
+          "formula": "=C10/(C9*C2)*100",
+          "value": 84.02777777777777
+        }
+      ],
+      [
+        "最低乘客 / Base whole passengers",
+        "pax",
+        {
+          "formula": "=ROUNDUP(C10/C9,0)",
+          "value": 152
+        }
+      ],
+      [
+        "压力最低乘客 / Stressed whole passengers",
+        "pax",
+        {
+          "formula": "=ROUNDUP(C11/C9,0)",
+          "value": 164
+        }
+      ],
+      [
+        "压力最低可实现客座率 / Stressed whole PLF",
+        "%",
+        {
+          "formula": "=C14/C2*100",
+          "value": 91.11111111111111
+        }
+      ]
+    ]
+  },
+  {
+    "name": "FlightCases",
+    "headers": [
+      "Load factor %",
+      "Passengers",
+      "Flown revenue S$",
+      "Base contribution S$",
+      "Stress contribution S$"
+    ],
+    "rows": [
+      [
+        75,
+        {
+          "formula": "=A2/100*FlightInputs!C2",
+          "value": 135
+        },
+        {
+          "formula": "=B2*FlightInputs!C9",
+          "value": 21600
+        },
+        {
+          "formula": "=C2-FlightInputs!C10",
+          "value": -2600
+        },
+        {
+          "formula": "=C2-FlightInputs!C11",
+          "value": -4600
+        }
+      ],
+      [
+        85,
+        {
+          "formula": "=A3/100*FlightInputs!C2",
+          "value": 153
+        },
+        {
+          "formula": "=B3*FlightInputs!C9",
+          "value": 24480
+        },
+        {
+          "formula": "=C3-FlightInputs!C10",
+          "value": 280
+        },
+        {
+          "formula": "=C3-FlightInputs!C11",
+          "value": -1720
+        }
+      ],
+      [
+        95,
+        {
+          "formula": "=A4/100*FlightInputs!C2",
+          "value": 171
+        },
+        {
+          "formula": "=B4*FlightInputs!C9",
+          "value": 27360
+        },
+        {
+          "formula": "=C4-FlightInputs!C10",
+          "value": 3160
+        },
+        {
+          "formula": "=C4-FlightInputs!C11",
+          "value": 1160
+        }
+      ]
+    ]
+  }
+]

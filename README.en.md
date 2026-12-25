@@ -6,13 +6,13 @@
 
 A personal research portfolio by Weltin Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
 
-The portfolio brings together a growing collection of industry research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
+The portfolio brings together a growing collection of industry and company research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
-**Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md)
+**Research categories:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md) · [Company Research](industries/company-research/README.en.md)
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[下载当前月度版 / Current monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/latest) · [SHA-256](output/SHA256SUMS.txt)
+[Industry research monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [Company Research edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [Whole-portfolio SHA-256](output/SHA256SUMS.txt)
 
 ## Featured research
 
@@ -220,6 +220,26 @@ Each report directory contains its authoritative editable Markdown, numbered pub
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
+## Company Research
+
+The studies distinguish disclosures specific to mainland China or Singapore from company-wide and regional results; financial figures retain their actual reporting currency.
+
+| Report | Read online | Free downloads |
+|---|---|---|
+| [ByteDance Enterprise: Software, Models and Advertising](reports/bytedance-enterprise/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
+| [ByteDance Consumer: Content and Commerce](reports/bytedance-consumer/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/bytedance-consumer/) | [PDF 中文](output/bytedance-consumer-report-zh.pdf) · [PDF English](output/bytedance-consumer-report-en.pdf) · [Excel](output/bytedance-consumer-model.xlsx) |
+| [Huawei Enterprise: Networks, Cloud and Migration](reports/huawei-enterprise/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/huawei-enterprise/) | [PDF 中文](output/huawei-enterprise-report-zh.pdf) · [PDF English](output/huawei-enterprise-report-en.pdf) · [Excel](output/huawei-enterprise-model.xlsx) |
+| [Huawei Consumer: Mainland Competition and Singapore Retail](reports/huawei-consumer/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/huawei-consumer/) | [PDF 中文](output/huawei-consumer-report-zh.pdf) · [PDF English](output/huawei-consumer-report-en.pdf) · [Excel](output/huawei-consumer-model.xlsx) |
+| [Singapore Airlines: Dual-Brand Passenger Economics](reports/sia/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/sia/) | [PDF 中文](output/sia-report-zh.pdf) · [PDF English](output/sia-report-en.pdf) · [Excel](output/sia-model.xlsx) |
+| [Sheng Siong: Neighbourhood Coverage and Store Payback](reports/shengsiong/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/shengsiong/) | [PDF 中文](output/shengsiong-report-zh.pdf) · [PDF English](output/shengsiong-report-en.pdf) · [Excel](output/shengsiong-model.xlsx) |
+| [Shopee Across Markets: Platform Revenue and Fulfilment](reports/shopee/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/shopee/) | [PDF 中文](output/shopee-report-zh.pdf) · [PDF English](output/shopee-report-en.pdf) · [Excel](output/shopee-model.xlsx) |
+| [H World China: Hotel Network and Room Revenue](reports/hworld/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/hworld/) | [PDF 中文](output/hworld-report-zh.pdf) · [PDF English](output/hworld-report-en.pdf) · [Excel](output/hworld-model.xlsx) |
+| [POP MART: Character Portfolios and Inventory Recovery](reports/popmart/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/popmart/) | [PDF 中文](output/popmart-report-zh.pdf) · [PDF English](output/popmart-report-en.pdf) · [Excel](output/popmart-model.xlsx) |
+| [Duolingo: Learning Habits and Subscription Value](reports/duolingo/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/duolingo/) | [PDF 中文](output/duolingo-report-zh.pdf) · [PDF English](output/duolingo-report-en.pdf) · [Excel](output/duolingo-model.xlsx) |
+| [Grab: Southeast Asian Delivery and Mobility](reports/grab/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/grab/) | [PDF 中文](output/grab-report-zh.pdf) · [PDF English](output/grab-report-en.pdf) · [Excel](output/grab-model.xlsx) |
+| [Luckin Coffee: Singapore Store Economics](reports/luckin-singapore/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/luckin-singapore/) | [PDF 中文](output/luckin-singapore-report-zh.pdf) · [PDF English](output/luckin-singapore-report-en.pdf) · [Excel](output/luckin-singapore-model.xlsx) |
+| [Luckin Coffee: Mainland China Expansion and Profitability](reports/luckin-mainland/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/luckin-mainland/) | [PDF 中文](output/luckin-mainland-report-zh.pdf) · [PDF English](output/luckin-mainland-report-en.pdf) · [Excel](output/luckin-mainland-model.xlsx) |
+
 ## Cover photographs and permissions
 
 The reports use a sourced real photograph as a cover illustration, not as evidence of a particular case company or deployment. Each report’s photo credit identifies the original author, work, license or public-information reuse policy, and modifications. These rights are separate from other repository materials.
@@ -248,3 +268,19 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [warehouse-mobile-robots · image credit](reports/warehouse-mobile-robots/PHOTO-CREDIT.md): Geni; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 - [flexible-industrial-picking · image credit](reports/flexible-industrial-picking/PHOTO-CREDIT.md): Nenad Stojković (Shixart1985); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+Company-study cover credits and independent licenses:
+
+- [ByteDance Enterprise: Software, Models and Advertising](reports/bytedance-enterprise/PHOTO-CREDIT.md)
+- [ByteDance Consumer: Content and Commerce](reports/bytedance-consumer/PHOTO-CREDIT.md)
+- [Huawei Enterprise: Networks, Cloud and Migration](reports/huawei-enterprise/PHOTO-CREDIT.md)
+- [Huawei Consumer: Mainland Competition and Singapore Retail](reports/huawei-consumer/PHOTO-CREDIT.md)
+- [Singapore Airlines: Dual-Brand Passenger Economics](reports/sia/PHOTO-CREDIT.md)
+- [Sheng Siong: Neighbourhood Coverage and Store Payback](reports/shengsiong/PHOTO-CREDIT.md)
+- [Shopee Across Markets: Platform Revenue and Fulfilment](reports/shopee/PHOTO-CREDIT.md)
+- [H World China: Hotel Network and Room Revenue](reports/hworld/PHOTO-CREDIT.md)
+- [POP MART: Character Portfolios and Inventory Recovery](reports/popmart/PHOTO-CREDIT.md)
+- [Duolingo: Learning Habits and Subscription Value](reports/duolingo/PHOTO-CREDIT.md)
+- [Grab: Southeast Asian Delivery and Mobility](reports/grab/PHOTO-CREDIT.md)
+- [Luckin Coffee: Singapore Store Economics](reports/luckin-singapore/PHOTO-CREDIT.md)
+- [Luckin Coffee: Mainland China Expansion and Profitability](reports/luckin-mainland/PHOTO-CREDIT.md)

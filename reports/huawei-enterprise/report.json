@@ -1,0 +1,701 @@
+{
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "cover": "assets/cover-photo.jpg",
+  "sections": [
+    {
+      "heading_zh": "企业客户购买的是什么",
+      "heading_en": "What enterprise customers buy",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025年，华为信息与通信技术（ICT）基础设施收入为3,750.14亿元，云计算对外收入为321.61亿元。一家运营商采购接入网设备，重视高峰时段的容量与长期运维；一家银行采购云和数据平台，更关注业务能否持续运行、数据能否按时到达，以及旧系统何时退役。这两类客户可能都采购华为的产品，但项目的验收方式、付款安排和下一笔订单的来源不同。[1]",
+          "en": "In 2025 Huawei reported RMB375.014 billion in information and communications technology (ICT) infrastructure revenue and RMB32.161 billion in external cloud computing revenue. A carrier buying network equipment cares about peak capacity and long-term operations. A bank buying cloud and data services cares about service continuity, timely delivery of data and the date it can retire old systems. Both may buy from Huawei, but acceptance tests, payment milestones and the triggers for subsequent orders differ. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "两个披露业务呈现不同的收入变化",
+          "title_en": "Two disclosed businesses, two revenue trajectories",
+          "unit_zh": "人民币亿元；变化率为%",
+          "unit_en": "RMB billion; growth in %",
+          "headers_zh": [
+            "业务",
+            "2024年",
+            "2025年",
+            "同比"
+          ],
+          "headers_en": [
+            "Business",
+            "2024",
+            "2025",
+            "YoY"
+          ],
+          "rows_zh": [
+            [
+              "ICT基础设施",
+              "3,654.24",
+              "3,750.14",
+              "+2.6%"
+            ],
+            [
+              "云计算对外收入",
+              "333.25",
+              "321.61",
+              "−3.5%"
+            ],
+            [
+              "上述两项合计",
+              "3,987.49",
+              "4,071.75",
+              "+2.1%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "ICT infrastructure",
+              "365.424",
+              "375.014",
+              "+2.6%"
+            ],
+            [
+              "External cloud computing",
+              "33.325",
+              "32.161",
+              "−3.5%"
+            ],
+            [
+              "Sum of these two lines",
+              "398.749",
+              "407.175",
+              "+2.1%"
+            ]
+          ],
+          "source_zh": "华为年报[1]，附注7；合计为本文计算。",
+          "source_en": "Huawei annual report [1], note 7. Sum calculated by the author."
+        },
+        {
+          "type": "p",
+          "zh": "两项合计收入增加84.26亿元，主要来自ICT基础设施增长。这里采用财报中的两个收入项目，而不是把集团收入减去终端收入：数字能源和智能汽车解决方案也有企业客户，但对应的产品与合同不同。本文集中讨论运营商网络、企业基础设施和云服务，便于将每一种收入与明确的采购行为相联系。",
+          "en": "Together these two lines added RMB8.426 billion, principally from ICT infrastructure. Using the disclosed lines is more informative than subtracting consumer revenue from group revenue: digital power and automotive solutions also sell to businesses under different commercial arrangements. This report focuses on carrier networks, enterprise infrastructure and cloud services so that each revenue measure can be linked to a recognisable purchasing decision."
+        }
+      ]
+    },
+    {
+      "heading_zh": "云收入与交付网络",
+      "heading_en": "External cloud revenue and delivery capacity",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为披露，若计入向集团其他业务提供服务所产生的收入，2025年云计算收入为720.75亿元；其中，对外收入为321.61亿元。两种口径相差399.14亿元。对外部分约占含内部交易金额的44.6%，说明华为云既面向外部客户，也服务集团内部。评估外部需求时，应从321.61亿元出发；讨论云平台承接的业务范围时，才需要看包含内部交易的口径。[1]",
+          "en": "Huawei reported RMB72.075 billion of 2025 cloud revenue including services to other Huawei segments. External cloud revenue was RMB32.161 billion, leaving a difference of RMB39.914 billion. External revenue accounted for about 44.6% of the broader figure. The cloud platform therefore serves both outside customers and the group itself. The external figure is the appropriate starting point for demand analysis; the broader number describes a different operating footprint. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "云服务覆盖与商业使用的测量层次",
+          "title_en": "Capacity, reach and use are separate measures",
+          "unit_zh": "按指标列示，2025年或年末",
+          "unit_en": "as shown; FY2025 or year-end",
+          "headers_zh": [
+            "指标",
+            "披露值",
+            "经营含义"
+          ],
+          "headers_en": [
+            "Metric",
+            "Disclosure",
+            "What it tells the buyer"
+          ],
+          "rows_zh": [
+            [
+              "全球区域 / 可用区",
+              "34个 / 101个",
+              "可选择的部署位置"
+            ],
+            [
+              "服务覆盖国家和地区",
+              "超过170个",
+              "服务所及市场"
+            ],
+            [
+              "使用云上AI集群服务的客户",
+              "超过1,800家",
+              "某一产品的客户基础"
+            ],
+            [
+              "云计算对外收入",
+              "321.61亿元",
+              "向外部客户确认的收入"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Regions / availability zones",
+              "34 / 101",
+              "Deployment footprint"
+            ],
+            [
+              "Countries and regions served",
+              ">170",
+              "Geographic reach"
+            ],
+            [
+              "Customers using cloud AI cluster service",
+              ">1,800",
+              "Customers of this specific service"
+            ],
+            [
+              "External cloud revenue",
+              "RMB32.161bn",
+              "Revenue from external customers"
+            ]
+          ],
+          "source_zh": "华为年报[1]，业务回顾及附注7。",
+          "source_en": "Huawei annual report [1], business highlights and note 7."
+        },
+        {
+          "type": "p",
+          "zh": "可用区是一个区域内可分别部署资源的位置。客户采购时，真正可用的选择还取决于所需服务能否在当地开通、是否有第二站点、故障演练能否达到业务要求，以及跨区域传输的计费方式。地区数量可以帮助编制候选清单；项目能否进入预算，则取决于当地服务能力和完整报价是否能与现有方案比较。",
+          "en": "An availability zone is a distinct deployment location within a region. A buyer still needs to establish whether the required service is offered locally, whether a second site is available, whether recovery tests meet business requirements and how inter-region traffic is billed. Region counts help build a shortlist. Local service evidence and a fully costed comparison with the incumbent determine whether a proposal merits budget."
+        }
+      ]
+    },
+    {
+      "heading_zh": "运营商网络的交付与扩容",
+      "heading_en": "Carrier operations: delivery and expansion",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "中国移动香港的网络质量团队介绍，在维多利亚港大型活动前，会评估主要区域覆盖、优化重点位置的基站，并为流量高峰安排值守。华为是活动前和活动期间提供技术支持的长期合作伙伴之一。这个案例的价值在于说明采购后的工作：设备进入网络只是起点，活动期间对业务连续性的要求，会持续占用运营商和供应商的工程能力。[6]",
+          "en": "China Mobile Hong Kong’s network-quality team describes evaluating coverage around Victoria Harbour and Central, tuning key base stations and preparing for event traffic. Huawei is among the long-term partners providing engineering support before and during the event. The case illustrates the work after procurement: equipment installed in a network is a starting point, while service continuity during a busy event continues to require engineering time from both parties. [6]"
+        },
+        {
+          "type": "table",
+          "title_zh": "高峰网络扩容的三步评估",
+          "title_en": "Three decisions before expanding peak capacity",
+          "unit_zh": "按采购阶段列示",
+          "unit_en": "procurement stages",
+          "headers_zh": [
+            "阶段",
+            "需要核对的证据",
+            "决定"
+          ],
+          "headers_en": [
+            "Stage",
+            "Evidence to examine",
+            "Decision"
+          ],
+          "rows_zh": [
+            [
+              "扩容前",
+              "相同地点和时段的拥塞、投诉和流量",
+              "先调参数还是增加容量"
+            ],
+            [
+              "交付验收",
+              "实际高峰负载下的服务表现和覆盖",
+              "是否达到合同验收条件"
+            ],
+            [
+              "下一轮投入",
+              "每单位新增容量成本及持续利用率",
+              "继续扩建、调度或沿用现有设备"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Before expansion",
+              "Congestion, complaints and traffic at matched locations and hours",
+              "Tune existing equipment or add capacity"
+            ],
+            [
+              "Acceptance",
+              "Service quality and coverage under actual busy-hour load",
+              "Accept against the contract"
+            ],
+            [
+              "Next investment",
+              "Cost per added unit and sustained utilisation",
+              "Expand, reallocate or retain existing plant"
+            ]
+          ],
+          "source_zh": "根据中国移动香港现场案例[6]提出的评估框架。",
+          "source_en": "Author’s evaluation framework based on the CMHK account [6]."
+        },
+        {
+          "type": "p",
+          "zh": "对运营商而言，现场容量只在高峰时使用也可能有价值，因为稳定服务本身是合同目标。但扩建和临时调度是两种不同的投入：一次大型活动顺利结束后，仍需观察工作日忙时与活动日的差异，再决定是否扩大常态容量。对供应商，后续的维护服务、软件升级或新站点订单也分别需要相应的签约与交付证据。",
+          "en": "Peak-only capacity may still be valuable if service continuity is a contractual objective. But permanent expansion and temporary resource allocation have different economics. After a successful event, an operator can compare weekday busy-hour demand with event-day load before deciding to install more capacity. For a supplier, subsequent maintenance, software upgrades or additional sites each require their own contracting and delivery evidence."
+        }
+      ]
+    },
+    {
+      "heading_zh": "银行采购的三个阶段",
+      "heading_en": "Three stages of a bank technology purchase",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "标准银行集团在2026年3月投资者材料中，将AWS与Azure列入云平台规划，并将华为列为部分非洲区域国家的选择。同年9月，标准银行与华为公布扩大合作，覆盖应用现代化、云和数据能力，并安排分阶段实施。客户材料回答了华为在多供应商策略中的位置；双方协议则说明合作范围扩大，但没有公开合同金额。竞争的单位是特定国家、业务系统和迁移批次，而不是整个银行集团。[2][3]",
+          "en": "In its March 2026 investor presentation, Standard Bank Group named AWS and Azure in its cloud strategy, with Huawei in selected Africa Regions countries. In September the bank and Huawei announced expanded cooperation on application modernisation, cloud and data capabilities with phased implementation. The customer’s own materials establish Huawei’s place in a multi-provider strategy. The agreement broadens the remit without disclosing a contract value. Competition takes place by country, workload and migration wave, rather than for the whole group at once. [2][3]"
+        },
+        {
+          "type": "p",
+          "zh": "马来西亚丰隆银行的案例进一步说明了什么属于已部署工作。华为刊载的银行信息技术负责人访谈提到，来自核心银行、信用卡和贷款发起系统的数据汇入一个集中资料库，再由平台清理和统一格式。银行改进的是跨系统数据的可用性，原有交易系统仍可作为数据来源。衡量这类交付，可以看账目与源系统能否核对、报表延迟是否下降，以及新增数据源上线需要多长时间。[4]",
+          "en": "Malaysia’s Hong Leong Bank illustrates a later stage of deployment. In a Huawei-published account featuring the bank’s technology chief, data from core banking, credit cards and loan origination flow into a central repository for cleansing and standardisation. The change concerns access to data across systems; the transaction systems can remain sources. Acceptance can test reconciliation against those source systems, reporting delay and time required to onboard a new data source. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "从合作意向到客户承担成本",
+          "title_en": "From strategic intent to the costs borne by the customer",
+          "unit_zh": "按证据层次列示",
+          "unit_en": "evidence stages",
+          "headers_zh": [
+            "公开信息",
+            "能支持的判断",
+            "下一步证据"
+          ],
+          "headers_en": [
+            "Public evidence",
+            "Supported inference",
+            "Next evidence"
+          ],
+          "rows_zh": [
+            [
+              "标准银行投资者材料",
+              "供应商与地域范围已进入规划",
+              "项目预算、受影响系统"
+            ],
+            [
+              "标准银行合作协议",
+              "合作扩展，约定分阶段推进",
+              "订单、验收里程碑"
+            ],
+            [
+              "丰隆银行数据平台",
+              "已描述跨系统汇集与清理",
+              "实际使用量、续约或新增接入"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Standard Bank investor deck",
+              "Named providers and regional scope",
+              "Budget and affected systems"
+            ],
+            [
+              "Standard Bank agreement",
+              "Broader remit and phased implementation",
+              "Order and acceptance milestones"
+            ],
+            [
+              "Hong Leong Bank platform",
+              "Reported cross-system data consolidation",
+              "Usage, renewals or additional sources"
+            ]
+          ],
+          "source_zh": "标准银行[2]及华为发布的两项客户资料[3][4]。",
+          "source_en": "Standard Bank [2] and Huawei-published customer materials [3][4]."
+        }
+      ]
+    },
+    {
+      "heading_zh": "合同履约与收入能见度",
+      "heading_en": "What contracted obligations reveal",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为2025年末已签客户合同中，分配给剩余履约义务的交易价格为1,167.57亿元，高于2024年末的917.64亿元。所谓剩余履约义务，是已经签约但仍有产品或服务需要交付的部分；华为说明该金额主要来自ICT基础设施合同。相应产品或服务的控制权移交客户后，才能确认收入。公司披露的金额未包括原预计期限一年或以内的合同义务。[1]",
+          "en": "At the end of 2025 Huawei reported RMB116.757 billion of transaction price allocated to remaining performance obligations under existing customer contracts, up from RMB91.764 billion a year earlier. These are promised goods or services still to be delivered; Huawei says the amount relates mainly to ICT infrastructure contracts. Revenue is recognised when control of the relevant product or service passes to the customer. Obligations with an original expected duration of one year or less are omitted under the reporting exemption. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "已签合同与预收款是不同的财务指标",
+          "title_en": "Contracted obligations and advance billing measure different things",
+          "unit_zh": "人民币亿元；比例为%",
+          "unit_en": "RMB billion; percentages as shown",
+          "headers_zh": [
+            "集团口径",
+            "2024年末",
+            "2025年末"
+          ],
+          "headers_en": [
+            "Group measure",
+            "End-2024",
+            "End-2025"
+          ],
+          "rows_zh": [
+            [
+              "剩余履约义务对应金额",
+              "917.64",
+              "1,167.57"
+            ],
+            [
+              "预计随后一年确认比例",
+              "79%",
+              "77%"
+            ],
+            [
+              "按上述比例估算金额",
+              "724.94",
+              "899.03"
+            ],
+            [
+              "合同负债",
+              "974.61",
+              "1,168.16"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Remaining performance obligations",
+              "91.764",
+              "116.757"
+            ],
+            [
+              "Expected within the following year",
+              "79%",
+              "77%"
+            ],
+            [
+              "Implied near-term amount",
+              "72.494",
+              "89.903"
+            ],
+            [
+              "Contract liabilities",
+              "97.461",
+              "116.816"
+            ]
+          ],
+          "source_zh": "华为年报[1]，附注8、26；预计确认金额按公布的整数百分比计算。",
+          "source_en": "Huawei annual report [1], notes 8 and 26. Implied amounts use the rounded percentages reported."
+        },
+        {
+          "type": "p",
+          "zh": "虽然预计一年内确认的比例从79%降到77%，但由于期末合同余额增加，按公布比例测算的金额仍从约725亿元升至899亿元。另一项合同负债反映履约前已收款或已开账单的金额，范围跨越ICT、终端和云等业务。两项余额数值相近，却既不能相加，也不宜拿来估算企业云的现金回款。对单个项目，更有用的做法是将合同日期、设备交付、客户验收、收入及回款沿一条时间线对应。",
+          "en": "The share expected within a year fell from 79% to 77%, but the larger balance increased the implied amount from about RMB72.5 billion to RMB89.9 billion. Contract liabilities measure advance receipts or billing before performance across ICT, consumer and cloud businesses. Their similar balance is coincidental: adding the two measures or using either as enterprise-cloud cash receipts would misstate the economics. For an individual project, map the contract date, delivery, customer acceptance, revenue and cash collection on one timeline."
+        }
+      ]
+    },
+    {
+      "heading_zh": "集团合同负债如何转为收入",
+      "heading_en": "How group contract liabilities flow into revenue",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "集团合同负债从2024年末的974.61亿元增至2025年末的1,168.16亿元。附注列出了变动过程：期初已经预收或开账单的余额中，2025年有670.78亿元随着交付确认为收入；当年又因未完成履约义务而新增864.82亿元收款或账单，另有0.49亿元汇兑调减。将这些变动逐项列出，可以解释年末余额上升的193.55亿元从何而来。[1]",
+          "en": "Group contract liabilities increased from RMB97.461 billion at end-2024 to RMB116.816 billion at end-2025. During the year, RMB67.078 billion from the opening balance was recognised as revenue as goods or services were delivered. Receipts or billing ahead of performance added RMB86.482 billion, while foreign exchange reduced the balance by RMB0.049 billion. The reconciliation accounts for the RMB19.355 billion increase. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "2025年集团合同负债变动",
+          "title_en": "Group contract liability reconciliation, FY2025",
+          "unit_zh": "人民币亿元；括号为减少",
+          "unit_en": "RMB billion; parentheses indicate decreases",
+          "headers_zh": [
+            "变动项目",
+            "金额"
+          ],
+          "headers_en": [
+            "Movement",
+            "Amount"
+          ],
+          "rows_zh": [
+            [
+              "期初余额",
+              "974.61"
+            ],
+            [
+              "期初余额中转为收入",
+              "(670.78)"
+            ],
+            [
+              "未履约部分收到对价或开账单",
+              "864.82"
+            ],
+            [
+              "汇兑调整",
+              "(0.49)"
+            ],
+            [
+              "期末余额",
+              "1,168.16"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Opening balance",
+              "97.461"
+            ],
+            [
+              "Revenue recognised from the opening balance",
+              "(67.078)"
+            ],
+            [
+              "Cash received or billing for unperformed obligations",
+              "86.482"
+            ],
+            [
+              "Exchange adjustments",
+              "(0.049)"
+            ],
+            [
+              "Closing balance",
+              "116.816"
+            ]
+          ],
+          "source_zh": "华为年报[1]，附注26，印刷第134页（PDF第136页）。",
+          "source_en": "Huawei annual report [1], note 26, printed p. 134 (PDF p. 136)."
+        },
+        {
+          "type": "p",
+          "zh": "670.78亿元除以期初的974.61亿元，表明2025年约68.8%的期初合同负债已转为收入。这一比例的分母是全部期初合同负债，其中包含保修服务、代金券以及不同业务的预收或预开账款。银行客户若要判断单一云项目的回款质量，需要把合同中的预付、实施验收和按量账单分别与账户到账记录对应；集团层面的会计结转速度不能代替这份项目台账。",
+          "en": "At group level, about 68.8% of opening contract liabilities became revenue during the year, calculated as 67.078 divided by 97.461. The denominator includes deferred warranties, vouchers and advance receipts or billing across several businesses. A customer assessing cash and acceptance on a particular cloud project needs the project’s own ledger of prepayments, implementation milestones, usage invoices and settled cash. A group-level accounting conversion rate cannot substitute for that reconciliation."
+        }
+      ]
+    },
+    {
+      "heading_zh": "计算云迁移的完整成本",
+      "heading_en": "Calculating the full cost of cloud migration",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "华为云弹性云服务器支持包年包月、按需和竞价等计费方式，计算、磁盘和公网资源可能分别计费。[5] 因此，比较两家供应商时报出同样数量的虚拟机仍不够。采购清单还要写明可用容量、用量峰值、备份、恢复目标、网络和支持服务，并在相同可用性条件下比较每年完成同一批交易所需的总支出。 下文以中国大陆采购方的人民币预算示范迁移测算，不套用非洲或马来西亚银行的合同与价格。",
+          "en": "Huawei Cloud offers term, pay-per-use and spot billing for Elastic Cloud Server. Compute, storage and public network resources can attract separate charges. [5] Matching virtual-machine counts across suppliers is therefore insufficient. A useful quote specifies usable capacity, peak demand, backup, recovery targets, networking and support. Costs should be compared for the same volume of completed transactions at the same required availability. The model below uses an illustrative mainland Chinese buyer’s RMB budget, not the terms or prices of the cited African or Malaysian banking projects."
+        },
+        {
+          "type": "table",
+          "title_zh": "客户视角下的迁移假设",
+          "title_en": "Illustrative migration assumptions from the buyer’s perspective",
+          "unit_zh": "固定支出、单次交易成本；人民币",
+          "unit_en": "RMB per year or transaction, as shown",
+          "headers_zh": [
+            "项目",
+            "原方案",
+            "拟迁移方案"
+          ],
+          "headers_en": [
+            "Cost item",
+            "Incumbent",
+            "Target"
+          ],
+          "rows_zh": [
+            [
+              "年度固定支出",
+              "360万元",
+              "180万元"
+            ],
+            [
+              "每笔成功交易变动成本",
+              "0.08元",
+              "0.23元"
+            ],
+            [
+              "一次性迁移支出",
+              "—",
+              "240万元"
+            ],
+            [
+              "旧系统并行固定支出",
+              "—",
+              "3个月，90万元"
+            ],
+            [
+              "评估期",
+              "3年",
+              "3年"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Annual fixed cost",
+              "3.60m",
+              "1.80m"
+            ],
+            [
+              "Variable cost per completed transaction",
+              "0.08",
+              "0.23"
+            ],
+            [
+              "One-off migration",
+              "—",
+              "2.40m"
+            ],
+            [
+              "Old platform overlap",
+              "—",
+              "3 months, 0.90m"
+            ],
+            [
+              "Evaluation horizon",
+              "3 years",
+              "3 years"
+            ]
+          ],
+          "source_zh": "作者示范假设；计费项目分类参考华为云文档[5]，并非华为或客户报价。",
+          "source_en": "Author’s illustrative inputs; billing categories informed by Huawei Cloud [5]. These are not provider quotes."
+        },
+        {
+          "type": "p",
+          "zh": "模型假设两种方案的服务质量相当，固定支出包含合同约定的基础容量和运维，单位成本涵盖随成功交易增加的资源费用。为避免把一次停机或口径差异当成节约，以同一范围的成功交易数作为分母。并行期间仅额外计算旧系统的固定成本，假定不重复支付交易变动成本；若实际需要双跑每笔交易，应另加复制处理的费用。",
+          "en": "The model assumes equivalent service quality. Fixed costs include baseline capacity and operations; variable costs capture resources that scale with completed transactions. Both alternatives use the same definition of a successful transaction so that outages or accounting differences do not masquerade as savings. The overlap charge covers only the old platform’s fixed costs. If every transaction must also run on both platforms, the extra variable cost belongs in the estimate."
+        }
+      ]
+    },
+    {
+      "heading_zh": "业务量决定迁移回报",
+      "heading_en": "Why a busier workload can make migration less attractive",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "在这个例子中，新方案每年节约180万元固定支出，但每笔交易多花0.15元。以每年300万笔为例，稳定运行后每年节约135万元；三年累计405万元，扣除240万元迁移费用和90万元并行费用，余下75万元。如果每年有500万笔，年度节约降至105万元，三年累计还差15万元才能收回前期投入。",
+          "en": "Under these assumptions the target saves RMB1.8 million in fixed costs each year but costs RMB0.15 more per transaction. At three million annual transactions, the steady-state saving is RMB1.35 million a year. Three years saves RMB4.05 million; deducting RMB2.4 million for migration and RMB0.9 million of overlap leaves RMB0.75 million. At five million annual transactions the annual saving falls to RMB1.05 million, leaving a RMB0.15 million shortfall over three years."
+        },
+        {
+          "type": "bars",
+          "title_zh": "业务量增加时，三年迁移净节约下降",
+          "title_en": "Three-year net migration saving falls as workload rises",
+          "unit_zh": "人民币百万元；负值表示迁移更贵",
+          "unit_en": "RMB million; a negative value means migration costs more",
+          "labels_zh": [
+            "每年300万笔",
+            "每年500万笔",
+            "每年800万笔"
+          ],
+          "labels_en": [
+            "3m transactions per year",
+            "5m transactions per year",
+            "8m transactions per year"
+          ],
+          "values": [
+            0.75,
+            -0.15,
+            -1.5
+          ],
+          "source_zh": "作者演算，见工作簿Migration_Model。",
+          "source_en": "Author’s calculations, Migration_Model worksheet.",
+          "formatted_values_zh": [
+            "0.75",
+            "−0.15",
+            "−1.50"
+          ],
+          "formatted_values_en": [
+            "0.75",
+            "−0.15",
+            "−1.50"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "按三年不折现的成本计算，两种方案总支出相等所对应的年交易量约为467万笔。在其他参数不变时，低于这一水平更有利于迁移，高于这一水平则更有利于原方案。若旧系统晚三个月退役，还要增加90万元支出，原本在300万笔情景下的75万元节约会转为15万元额外成本。因此，采购谈判不仅要争取资源折扣，也要在合同和项目计划中落实旧系统退役的责任与日期。",
+          "en": "The three-year undiscounted crossover occurs at about 4.67 million transactions per year. Below that workload the target is cheaper; above it the incumbent is cheaper, all else equal. Keeping the old system for another three months adds RMB0.9 million, turning the three-million-transaction case from a RMB0.75 million saving to a RMB0.15 million extra cost. Negotiations should therefore cover not just resource discounts but also who retires the incumbent platform, and by what date."
+        }
+      ]
+    },
+    {
+      "heading_zh": "结论与展望",
+      "heading_en": "Outlook: where adoption can become repeat business",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025年，华为ICT基础设施收入增长、外部云计算收入略降，而主要与ICT业务有关的剩余履约义务上升。三者合起来看，公司拥有待交付的合同基础，但外部云收入的增长仍需由实际新增负载、客户支出和续约来验证。观察未来表现时，优先核对已签项目在什么时间验收，再把云上按量付费项目与一次性交付的设备合同分开，较容易辨别增长来自新建、替换还是持续使用。[1]",
+          "en": "In 2025 Huawei’s ICT infrastructure revenue grew, external cloud revenue slipped and remaining performance obligations, mainly associated with ICT, rose. Together these indicators show a contracted delivery base. Sustained external cloud growth requires separate evidence of new workloads, customer spending and renewals. For future reporting periods, track the timing of project acceptance and distinguish usage-based cloud services from one-off equipment deliveries. That makes it easier to identify growth from new build, replacement or ongoing use. [1]"
+        },
+        {
+          "type": "p",
+          "zh": "对运营商，最有意义的是高峰负载下的持续表现与扩容成本。对银行等企业客户，更重要的是按批次验证业务迁移、账务核对和回退能力，再按真实账单决定下一批负载放在哪里。标准银行和丰隆银行的案例说明，即使都在推进数字化，一家可能仍在规划多供应商部署，另一家已把多个系统的数据接入共同的平台。[2][3][4][6] 这也是判断华为企业业务的关键：进入候选名单体现市场机会，按要求交付体现执行能力，而客户在可替换方案之间继续采购，才说明该方案提供了可持续的经营价值。",
+          "en": "For carriers, performance under genuine peak load and the cost of expansion matter most. For banks, the sequence is to validate each migration wave, reconcile it and test rollback, then use actual bills to place the next workload. Standard Bank and Hong Leong Bank show why the stage matters: one can be planning a multi-provider rollout while another already consolidates data from several systems. [2][3][4][6] A shortlist signals an opportunity; acceptance demonstrates delivery; repeat buying against credible alternatives is stronger evidence of durable customer value."
+        }
+      ]
+    }
+  ],
+  "cover_credit_zh": "封面：NOIRLab HQ Server Racks (OK upr IMG 0225-CC).jpg，NOIRLab/NSF/AURA/P. Horálek，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(OK_upr_IMG_0225-CC).jpg。等比裁剪及缩放。NOIRLab数据中心机柜示意，非华为设备或客户现场，机构及摄影者不为报告背书。",
+  "cover_credit_en": "Cover: NOIRLab HQ Server Racks (OK upr IMG 0225-CC).jpg; NOIRLab/NSF/AURA/P. Horálek; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(OK_upr_IMG_0225-CC).jpg. Aspect-ratio crop and resizing. Server racks at NOIRLab HQ, Tucson, for general infrastructure illustration; not Huawei equipment or a Huawei customer site; no endorsement.",
+  "slug": "huawei-enterprise",
+  "title_zh": "华为企业市场：网络交付、云服务与客户迁移成本",
+  "title_en": "Huawei in Enterprise Markets: Network Delivery, Cloud Services and Migration Costs",
+  "industry_zh": "企业科技",
+  "industry_en": "Enterprise Technology",
+  "keywords_zh": [
+    "华为",
+    "通信网络",
+    "企业云",
+    "银行数字化",
+    "合同履约",
+    "迁移成本"
+  ],
+  "keywords_en": [
+    "Huawei",
+    "Telecom networks",
+    "Enterprise cloud",
+    "Banking technology",
+    "Contract delivery",
+    "Migration cost"
+  ],
+  "color": "#264D6E",
+  "pale": "#DDEAF0",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Huawei Investment & Holding Co., Ltd.",
+      "title": "2025 Annual Report",
+      "published_date": "2026-03-31",
+      "url": "https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf",
+      "page_or_section": "Printed pp. 6, 21, 119, 134 (PDF pp. 8, 23, 121, 136): operating highlights; segment revenue; notes 7, 8 and 26",
+      "notes": "Audited FY2025 financial statements; FY2024 comparative as presented in the same report. Operational highlights are management disclosures.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Standard Bank Group",
+      "title": "Capital Markets Day: Technology platform priorities",
+      "published_date": "2026-03",
+      "url": "https://www.standardbank.com/static_file/Investor%20Relations/CMD_2026/downloadable%20files/Standard-Bank-Group-CMD_Full-Presentation.pdf",
+      "page_or_section": "Printed and PDF p. 84: technology platform priorities to 2028",
+      "notes": "Customer perspective; names AWS/Azure and Huawei in select Africa Regions countries.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "Huawei Enterprise",
+      "title": "Standard Bank Group and Huawei Forge Strategic Cloud Partnership",
+      "published_date": "2026-09-23",
+      "url": "https://e.huawei.com/sg/news/2026/industries/finance/standard-bank-signs-cooperation-agreement",
+      "page_or_section": "Partnership scope and phased implementation",
+      "notes": "No deal value or paid usage reported.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "Huawei Enterprise / Hong Leong Bank CITO",
+      "title": "How Hong Leong Bank and Huawei Built the Unified Data Core for Real-Time Intelligence",
+      "published_date": "未标日期 / undated",
+      "url": "https://e.huawei.com/en/case-studies/industries/finance/202609-hong-leong-bank",
+      "page_or_section": "Central repository and CITO account",
+      "notes": "Vendor-published customer case, not independently audited; data consolidation, not all core systems migrated.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "organization": "Huawei Cloud",
+      "title": "Elastic Cloud Server: Overview of Billing Modes",
+      "published_date": "2025-11-24",
+      "url": "https://support.huaweicloud.com/intl/en-us/price-ecs/ecs_billing_2001.html",
+      "page_or_section": "Billing modes and billing items",
+      "notes": "Product documentation; no contract-specific prices inferred.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 6,
+      "organization": "Huawei / China Mobile Hong Kong",
+      "title": "Keeping Hong Kong connected on its busiest night",
+      "published_date": "未标日期 / undated",
+      "url": "https://www.huawei.com/en/media-center/tech-cares/2026/hong-kong",
+      "page_or_section": "Network quality at major public events",
+      "notes": "Vendor interview with operator; technical support and network operations only, no financial outcome.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "scope_zh": "本报告根据公开财报、客户投资者材料与产品文档撰写。迁移案例采用客户成本视角，输入为示范假设；集团财务与项目结果分别列示。",
+  "scope_en": "The analysis uses public financial statements, customer investor materials and product documentation. The migration model uses illustrative inputs and a buyer’s cost perspective; group financial measures are kept separate from project outcomes."
+}

@@ -1,0 +1,14 @@
+slug	region_group	region_zh	region_en	currency_basis_zh	currency_basis_en
+luckin-mainland	china	中国大陆；中国门店披露含香港时明确标注	Mainland China; China store disclosures include Hong Kong where stated	人民币；集团财务仅作明确范围的背景	CNY; clearly scoped group financials for context
+luckin-singapore	singapore	新加坡本地市场	Singapore local market	新加坡元	SGD
+grab	cross-region	东南亚区域业务；印尼竞争案例单列	Southeast Asia; Indonesian competitive case separately identified	美元；区域分部与集团合并口径分别列示	USD; regional segments and consolidated group separately identified
+duolingo	cross-region	全球平台；美国与其他地区分列	Global platform; US and other markets separately identified	美元（集团披露）	USD (group reporting currency)
+popmart	cross-region	中国内地与其他区域渠道；中国财报区域含港澳台	Mainland Chinese and other-market channels; reported China region includes Hong Kong, Macao and Taiwan	人民币（公司呈报）；不将地区汇总分摊到单国	CNY (company reporting currency); no allocation from aggregated regions to individual countries
+hworld	china	华住中国（公司定义）；华住国际与集团合并另列	H World China (company-defined); H World International and group data separately identified	人民币；集团财务明确区别于华住中国	CNY; consolidated results distinguished from H World China
+shopee	cross-region	Shopee跨市场合计；东南亚、台湾、巴西等；三地配送案例分别列示	Shopee combined markets, including Southeast Asia, Taiwan and Brazil; local delivery cases separately identified	美元（Shopee分部及集团披露）	USD (Shopee segment and group reporting currency)
+shengsiong	singapore	新加坡社区零售；集团合并数据同时含中国业务	Singapore neighbourhood retail; consolidated financials also include China operations	新加坡元	SGD
+sia	singapore	新加坡枢纽及两家航司国际网络；不分摊为当地航线	Singapore hub and both airlines’ international networks; not allocated to individual local routes	新加坡元（集团及航空公司披露）	SGD (group and airline reporting currency)
+huawei-consumer	cross-region	中国大陆手机竞争与新加坡零售渠道分列；全球终端财务背景	Mainland smartphone competition and Singapore retail separately identified; global consumer financial context	集团及大陆人民币；新加坡新元	CNY for group and mainland case; SGD for Singapore retail
+huawei-enterprise	cross-region	全球集团财务；香港及境外企业案例按地区区分	Global financials; Hong Kong and other overseas enterprise cases distinguished by location	人民币（公司披露及迁移示范模型）	CNY (company reporting and illustrative migration model)
+bytedance-consumer	cross-region	中国大陆、新加坡、美国及欧洲按产品和披露范围单列	Mainland China, Singapore, US and Europe identified separately by product and disclosure scope	当地货币；新加坡商家示范为新元；欧元原始监管金额	Local currencies; SGD merchant scenario; original EUR regulatory amount
+bytedance-enterprise	cross-region	中国大陆企业软件与模型服务；新加坡及国际协作软件、广告场景分别列示	Mainland enterprise software and model services; Singapore and international collaboration and advertising scenarios separately identified	大陆模型人民币；新加坡广告新元；国际软件公开美元标价	CNY for mainland models; SGD for Singapore advertising; public USD international software prices

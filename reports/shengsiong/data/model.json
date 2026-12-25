@@ -1,0 +1,614 @@
+[
+  {
+    "name": "GroupQ3",
+    "headers": [
+      "指标 / S$m, [1] pp.1–5",
+      "Q3 2025",
+      "Q3 2026",
+      "Change S$m",
+      "YoY %"
+    ],
+    "rows": [
+      [
+        "收入 Revenue",
+        415.508,
+        441.457,
+        {
+          "formula": "=C2-B2",
+          "value": 25.949000000000012
+        },
+        {
+          "formula": "=IFERROR((C2/B2-1)*100,0)",
+          "value": 6.24512644762556
+        }
+      ],
+      [
+        "销售成本 Cost of sales",
+        284.448,
+        299.123,
+        {
+          "formula": "=C3-B3",
+          "value": 14.675000000000011
+        },
+        {
+          "formula": "=IFERROR((C3/B3-1)*100,0)",
+          "value": 5.159115198560027
+        }
+      ],
+      [
+        "毛利 Gross profit",
+        131.06,
+        142.334,
+        {
+          "formula": "=C4-B4",
+          "value": 11.274000000000001
+        },
+        {
+          "formula": "=IFERROR((C4/B4-1)*100,0)",
+          "value": 8.60216694643674
+        }
+      ],
+      [
+        "其他收入 Other income",
+        5.869,
+        6.199,
+        {
+          "formula": "=C5-B5",
+          "value": 0.33000000000000007
+        },
+        {
+          "formula": "=IFERROR((C5/B5-1)*100,0)",
+          "value": 5.622763673538933
+        }
+      ],
+      [
+        "销售配送 Selling/distribution",
+        69.316,
+        77.202,
+        {
+          "formula": "=C6-B6",
+          "value": 7.885999999999996
+        },
+        {
+          "formula": "=IFERROR((C6/B6-1)*100,0)",
+          "value": 11.376882682209
+        }
+      ],
+      [
+        "管理 Administration",
+        16.01,
+        17.951,
+        {
+          "formula": "=C7-B7",
+          "value": 1.940999999999999
+        },
+        {
+          "formula": "=IFERROR((C7/B7-1)*100,0)",
+          "value": 12.123672704559652
+        }
+      ],
+      [
+        "经营利润 Operating profit",
+        51.603,
+        53.38,
+        {
+          "formula": "=C8-B8",
+          "value": 1.777000000000001
+        },
+        {
+          "formula": "=IFERROR((C8/B8-1)*100,0)",
+          "value": 3.443598240412382
+        }
+      ],
+      [
+        "集团净利润 Group net profit",
+        43.771,
+        44.575,
+        {
+          "formula": "=C9-B9",
+          "value": 0.804000000000002
+        },
+        {
+          "formula": "=IFERROR((C9/B9-1)*100,0)",
+          "value": 1.8368326060633766
+        }
+      ],
+      [
+        "人事费 Staff expense",
+        65.496,
+        71.608,
+        {
+          "formula": "=C10-B10",
+          "value": 6.112000000000009
+        },
+        {
+          "formula": "=IFERROR((C10/B10-1)*100,0)",
+          "value": 9.331867594967648
+        }
+      ],
+      [
+        "使用权资产折旧 ROU depreciation",
+        11.429,
+        13.627,
+        {
+          "formula": "=C11-B11",
+          "value": 2.1980000000000004
+        },
+        {
+          "formula": "=IFERROR((C11/B11-1)*100,0)",
+          "value": 19.2317788082947
+        }
+      ],
+      [
+        "重建经营利润 / Reconstructed profit",
+        {
+          "formula": "=B4+B5-B6-B7",
+          "value": 51.603
+        },
+        {
+          "formula": "=C4+C5-C6-C7",
+          "value": 53.38
+        },
+        {
+          "formula": "=C12-B12",
+          "value": 1.777
+        },
+        "[1]"
+      ],
+      [
+        "毛利率 / Gross margin (%)",
+        {
+          "formula": "=B4/B2*100",
+          "value": 31.54211230590025
+        },
+        {
+          "formula": "=C4/C2*100",
+          "value": 32.24187180178364
+        },
+        "",
+        "[1]"
+      ]
+    ]
+  },
+  {
+    "name": "Coverage",
+    "headers": [
+      "指标 / Measure",
+      "30 Sep 2025",
+      "30 Sep 2026",
+      "Change / growth",
+      "Unit"
+    ],
+    "rows": [
+      [
+        "新加坡门店 / SG stores",
+        84,
+        92,
+        {
+          "formula": "=C2-B2",
+          "value": 8
+        },
+        "stores"
+      ],
+      [
+        "中国门店 / China stores",
+        6,
+        6,
+        {
+          "formula": "=C3-B3",
+          "value": 0
+        },
+        "stores"
+      ],
+      [
+        "新加坡零售面积 / SG selling area",
+        723648,
+        799775,
+        {
+          "formula": "=(C4/B4-1)*100",
+          "value": 10.519893649951362
+        },
+        "sq ft; change %"
+      ],
+      [
+        "集团门店 / Group stores",
+        {
+          "formula": "=B2+B3",
+          "value": 90
+        },
+        {
+          "formula": "=C2+C3",
+          "value": 98
+        },
+        {
+          "formula": "=C5-B5",
+          "value": 8
+        },
+        "stores. Group sales not a denominator for SG floor area."
+      ]
+    ]
+  },
+  {
+    "name": "Cohorts",
+    "headers": [
+      "组别 / Growth contribution",
+      "Q3 YoY (pp)",
+      "9M YoY (pp)",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "新店与较新门店 / New/recent",
+        9.1,
+        9.5,
+        "Company contributions [1] p.7"
+      ],
+      [
+        "可比老店 / Established",
+        -0.5,
+        1.9,
+        "Not cohort's own growth"
+      ],
+      [
+        "关闭门店 / Closed",
+        -2.1,
+        -1.2,
+        "[1]"
+      ],
+      [
+        "中国 / China",
+        -0.2,
+        -0.3,
+        "[1]"
+      ],
+      [
+        "分项求和 / Rounded sum",
+        {
+          "formula": "=SUM(B2:B5)",
+          "value": 6.3
+        },
+        {
+          "formula": "=SUM(C2:C5)",
+          "value": 9.9
+        },
+        "Rounded inputs; Q3 0.1pp difference"
+      ],
+      [
+        "集团披露 / Group as reported",
+        6.2,
+        9.9,
+        "Growth, %"
+      ]
+    ]
+  },
+  {
+    "name": "Cash9M",
+    "headers": [
+      "项目 / S$m [1] p.4",
+      "9M 2025",
+      "9M 2026",
+      "YoY delta S$m"
+    ],
+    "rows": [
+      [
+        "利润 / Profit",
+        116.118,
+        125.539,
+        {
+          "formula": "=C2-B2",
+          "value": 9.421000000000006
+        }
+      ],
+      [
+        "经营项目调节后小计 / Before WC",
+        180.002,
+        203.595,
+        {
+          "formula": "=C3-B3",
+          "value": 23.59299999999999
+        }
+      ],
+      [
+        "存货 / Inventory cash effect",
+        12.127,
+        -1.489,
+        {
+          "formula": "=C4-B4",
+          "value": -13.616000000000001
+        }
+      ],
+      [
+        "应收 / Receivables",
+        1.243,
+        2.493,
+        {
+          "formula": "=C5-B5",
+          "value": 1.2499999999999998
+        }
+      ],
+      [
+        "应付 / Payables",
+        9.958,
+        -56.365,
+        {
+          "formula": "=C6-B6",
+          "value": -66.32300000000001
+        }
+      ],
+      [
+        "复原费用拨备 / Reinstatement",
+        0,
+        -0.103,
+        {
+          "formula": "=C7-B7",
+          "value": -0.103
+        }
+      ],
+      [
+        "实缴所得税 / Tax paid (cash effect)",
+        -27.941,
+        -27.324,
+        {
+          "formula": "=C8-B8",
+          "value": 0.6169999999999973
+        }
+      ],
+      [
+        "经营净现金 / Operating cash",
+        175.389,
+        120.807,
+        {
+          "formula": "=C9-B9",
+          "value": -54.58200000000001
+        }
+      ],
+      [
+        "资本采购 / PP&E purchases",
+        13.023,
+        19.508,
+        {
+          "formula": "=C10-B10",
+          "value": 6.484999999999999
+        }
+      ],
+      [
+        "租赁本金 / Lease principal",
+        29.521,
+        35.03,
+        {
+          "formula": "=C11-B11",
+          "value": 5.509
+        }
+      ],
+      [
+        "租赁利息 / Lease interest",
+        3.804,
+        4.273,
+        {
+          "formula": "=C12-B12",
+          "value": 0.46899999999999986
+        }
+      ],
+      [
+        "经营净现金重建 / Rebuilt operating cash",
+        {
+          "formula": "=SUM(B3:B8)",
+          "value": 175.389
+        },
+        {
+          "formula": "=SUM(C3:C8)",
+          "value": 120.807
+        },
+        {
+          "formula": "=C13-B13",
+          "value": -54.582
+        }
+      ],
+      [
+        "经营现金扣购置款租赁 / After PP&E and leases",
+        {
+          "formula": "=B9-SUM(B10:B12)",
+          "value": 129.041
+        },
+        {
+          "formula": "=C9-SUM(C10:C12)",
+          "value": 61.996
+        },
+        {
+          "formula": "=C14-B14",
+          "value": -67.045
+        }
+      ]
+    ]
+  },
+  {
+    "name": "StoreInputs",
+    "headers": [
+      "情景 / Input",
+      "Unit",
+      "Value"
+    ],
+    "rows": [
+      [
+        "营业天数 / Trading days",
+        "days",
+        360
+      ],
+      [
+        "客单 / Basket",
+        "S$",
+        18
+      ],
+      [
+        "扣损耗后贡献率 / Contribution rate",
+        "fraction",
+        0.28
+      ],
+      [
+        "人员固定支出 / Fixed payroll",
+        "S$",
+        2000000
+      ],
+      [
+        "年租金 / Rent",
+        "S$",
+        500000
+      ],
+      [
+        "其他固定费用 / Other fixed",
+        "S$",
+        200000
+      ],
+      [
+        "设备装修 / Fit-out",
+        "S$",
+        1250000
+      ],
+      [
+        "初始营运资金 / Working capital",
+        "S$",
+        350000
+      ],
+      [
+        "中档转店比例 / Cannibalised base sales",
+        "fraction",
+        0.1
+      ],
+      [
+        "全部固定费用 / Annual fixed outlay",
+        "S$",
+        {
+          "formula": "=SUM(C5:C7)",
+          "value": 2700000
+        }
+      ],
+      [
+        "初始投入 / Initial investment",
+        "S$",
+        {
+          "formula": "=SUM(C8:C9)",
+          "value": 1600000
+        }
+      ],
+      [
+        "保本笔数 / Whole daily transactions",
+        "transactions",
+        {
+          "formula": "=ROUNDUP(C11/(C2*C3*C4),0)",
+          "value": 1489
+        }
+      ]
+    ]
+  },
+  {
+    "name": "StoreCases",
+    "headers": [
+      "Daily transactions",
+      "Sales S$",
+      "Gross contribution S$",
+      "Cash after fixed S$",
+      "Payback years (0=no payback)"
+    ],
+    "rows": [
+      [
+        1400,
+        {
+          "formula": "=A2*StoreInputs!C2*StoreInputs!C3",
+          "value": 9072000
+        },
+        {
+          "formula": "=B2*StoreInputs!C4",
+          "value": 2540160.0000000005
+        },
+        {
+          "formula": "=C2-StoreInputs!C11",
+          "value": -159839.99999999953
+        },
+        {
+          "formula": "=IF(D2>0,StoreInputs!C12/D2,0)",
+          "value": 0
+        }
+      ],
+      [
+        1700,
+        {
+          "formula": "=A3*StoreInputs!C2*StoreInputs!C3",
+          "value": 11016000
+        },
+        {
+          "formula": "=B3*StoreInputs!C4",
+          "value": 3084480.0000000005
+        },
+        {
+          "formula": "=C3-StoreInputs!C11",
+          "value": 384480.00000000047
+        },
+        {
+          "formula": "=IF(D3>0,StoreInputs!C12/D3,0)",
+          "value": 4.161464835622134
+        }
+      ],
+      [
+        2000,
+        {
+          "formula": "=A4*StoreInputs!C2*StoreInputs!C3",
+          "value": 12960000
+        },
+        {
+          "formula": "=B4*StoreInputs!C4",
+          "value": 3628800.0000000005
+        },
+        {
+          "formula": "=C4-StoreInputs!C11",
+          "value": 928800.0000000005
+        },
+        {
+          "formula": "=IF(D4>0,StoreInputs!C12/D4,0)",
+          "value": 1.7226528854435823
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Catchment",
+    "headers": [
+      "中档情景 / Group economics",
+      "Value",
+      "Unit"
+    ],
+    "rows": [
+      [
+        "经济性：新店贡献 / Store-level contribution",
+        {
+          "formula": "=StoreCases!D3",
+          "value": 384480
+        },
+        "S$"
+      ],
+      [
+        "老店原贡献损失 / Lost sister-store contribution",
+        {
+          "formula": "=StoreCases!B3*StoreInputs!C10*StoreInputs!C4",
+          "value": 308448
+        },
+        "S$"
+      ],
+      [
+        "真正增量 / Network contribution",
+        {
+          "formula": "=B2-B3",
+          "value": 76032
+        },
+        "S$"
+      ],
+      [
+        "静态回收 / Network payback",
+        {
+          "formula": "=IF(B4>0,StoreInputs!C12/B4,0)",
+          "value": 21.043771043771045
+        },
+        "years; 0 = no positive payback"
+      ]
+    ]
+  }
+]

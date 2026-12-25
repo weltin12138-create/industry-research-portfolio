@@ -29,8 +29,10 @@ function ReportFlip({ article, media, img, title, summary, href, copy, summaryId
   };
   useLayoutEffect(() => {
     media.dataset.flipReady = 'true';
-    return () => { delete media.dataset.flipReady; };
-  }, [media]);
+    const hide = () => change(false);
+    article.addEventListener('weltin:card-hidden',hide);
+    return () => { delete media.dataset.flipReady; article.removeEventListener('weltin:card-hidden',hide); };
+  }, [media,article]);
   useLayoutEffect(() => {
     const flip = group.current?.querySelector('.flip-card');
     if (!flip) return;

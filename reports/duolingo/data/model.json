@@ -1,0 +1,711 @@
+[
+  {
+    "name": "Actuals",
+    "headers": [
+      "指标 / Metric",
+      "单位 / Unit",
+      "Q3 2025",
+      "Q3 2026",
+      "口径 / Source"
+    ],
+    "rows": [
+      [
+        "日活 / Daily active users",
+        "million",
+        50.5,
+        64.9,
+        "[1][2]"
+      ],
+      [
+        "月活 / Monthly active users",
+        "million",
+        135.3,
+        153.1,
+        "[1][2]"
+      ],
+      [
+        "期末付费订阅 / Paid at quarter end",
+        "million",
+        11.5,
+        13.1,
+        "[1][2]"
+      ],
+      [
+        "订阅收入 / Subscription revenue",
+        "USD m",
+        229.491,
+        269.985,
+        "[1] Note 5"
+      ],
+      [
+        "广告 / Advertising",
+        "USD m",
+        21.019,
+        20.82,
+        "[1] Note 5"
+      ],
+      [
+        "考试 / English Test",
+        "USD m",
+        9.649,
+        9.854,
+        "[1] Note 5"
+      ],
+      [
+        "应用内购 / IAP",
+        "USD m",
+        11.096,
+        6.88,
+        "[1] Note 5"
+      ],
+      [
+        "其他收入 / Other",
+        "USD m",
+        0.458,
+        1.468,
+        "[1] Note 5"
+      ],
+      [
+        "收入 / Total revenue",
+        "USD m",
+        271.713,
+        309.007,
+        "[1] Note 5"
+      ],
+      [
+        "订阅订单额 / Subscription bookings",
+        "USD m",
+        240.27,
+        278.368,
+        "[1] p.29"
+      ],
+      [
+        "总订单额 / Total bookings",
+        "USD m",
+        281.919,
+        316.108,
+        "[1] p.29"
+      ],
+      [
+        "毛利 / Gross profit",
+        "USD m",
+        196.911,
+        225.132,
+        "[1] p.7"
+      ],
+      [
+        "经营费用 / Operating expenses",
+        "USD m",
+        161.752,
+        200.936,
+        "[1] p.7"
+      ],
+      [
+        "研发 / R&D",
+        "USD m",
+        82.707,
+        107.748,
+        "[1] p.7"
+      ],
+      [
+        "经营利润 / Operating income",
+        "USD m",
+        35.159,
+        24.196,
+        "[1] p.7"
+      ],
+      [
+        "净利润 / Net income",
+        "USD m",
+        292.195,
+        27.165,
+        "[1] p.7"
+      ],
+      [
+        "经营现金流 / Cash from operations",
+        "USD m",
+        84.239,
+        89.444,
+        "[2] p.22, free cash flow reconciliation"
+      ],
+      [
+        "自由现金流 / FCF",
+        "USD m",
+        77.356,
+        75.34,
+        "[2] p.22, free cash flow reconciliation"
+      ],
+      [
+        "苹果支付处理占比 / Apple-processed",
+        "%",
+        62.2,
+        59.6,
+        "[1] Note 5"
+      ],
+      [
+        "谷歌支付处理占比 / Google-processed",
+        "%",
+        23.3,
+        23.3,
+        "[1] Note 5"
+      ]
+    ]
+  },
+  {
+    "name": "Ratios",
+    "headers": [
+      "指标 / Metric",
+      "单位 / Unit",
+      "Q3 2025",
+      "Q3 2026",
+      "口径 / Source"
+    ],
+    "rows": [
+      [
+        "使用频率 / DAU/MAU",
+        "%",
+        {
+          "formula": "=Actuals!C2/Actuals!C3*100",
+          "value": 37.32446415373244
+        },
+        {
+          "formula": "=Actuals!D2/Actuals!D3*100",
+          "value": 42.390594382756376
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "订阅收入占比 / Subscription mix",
+        "%",
+        {
+          "formula": "=Actuals!C5/Actuals!C10*100",
+          "value": 84.4608097514657
+        },
+        {
+          "formula": "=Actuals!D5/Actuals!D10*100",
+          "value": 87.37180711116577
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "经营利润率 / Operating margin",
+        "%",
+        {
+          "formula": "=Actuals!C16/Actuals!C10*100",
+          "value": 12.939756286964554
+        },
+        {
+          "formula": "=Actuals!D16/Actuals!D10*100",
+          "value": 7.830243327821053
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "经营利润重建 / Gross profit less opex",
+        "USD m",
+        {
+          "formula": "=Actuals!C13-Actuals!C14",
+          "value": 35.15899999999999
+        },
+        {
+          "formula": "=Actuals!D13-Actuals!D14",
+          "value": 24.195999999999998
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "现金资本投入 / OCF less FCF",
+        "USD m",
+        {
+          "formula": "=Actuals!C18-Actuals!C19",
+          "value": 6.883
+        },
+        {
+          "formula": "=Actuals!D18-Actuals!D19",
+          "value": 14.104
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "支付渠道合计 / Apple plus Google",
+        "%",
+        {
+          "formula": "=Actuals!C20+Actuals!C21",
+          "value": 85.5
+        },
+        {
+          "formula": "=Actuals!D20+Actuals!D21",
+          "value": 82.9
+        },
+        "Calculated / 作者计算"
+      ],
+      [
+        "收入分类合计 / Revenue reconciliation",
+        "USD m",
+        {
+          "formula": "=SUM(Actuals!C5:C9)-Actuals!C10",
+          "value": 0
+        },
+        {
+          "formula": "=SUM(Actuals!D5:D9)-Actuals!D10",
+          "value": 0
+        },
+        "Calculated / 作者计算"
+      ]
+    ]
+  },
+  {
+    "name": "Frequency",
+    "headers": [
+      "期间 / Period",
+      "DAU (m)",
+      "MAU (m)",
+      "Paid EOP (m)",
+      "DAU/MAU (%)",
+      "Source"
+    ],
+    "rows": [
+      [
+        "Q3 2025",
+        50.5,
+        135.3,
+        11.5,
+        {
+          "formula": "=B2/C2*100",
+          "value": 37.32446415373244
+        },
+        "[1][2]"
+      ],
+      [
+        "Q1 2026",
+        56.5,
+        137.8,
+        12.5,
+        {
+          "formula": "=B3/C3*100",
+          "value": 41.00145137880987
+        },
+        "[3]"
+      ],
+      [
+        "Q2 2026",
+        58.7,
+        140.6,
+        12.7,
+        {
+          "formula": "=B4/C4*100",
+          "value": 41.749644381223334
+        },
+        "[4]"
+      ],
+      [
+        "Q3 2026",
+        64.9,
+        153.1,
+        13.1,
+        {
+          "formula": "=B5/C5*100",
+          "value": 42.390594382756376
+        },
+        "[1][2]"
+      ]
+    ]
+  },
+  {
+    "name": "GrowthBridge",
+    "headers": [
+      "项目 / Item",
+      "Unit",
+      "YoY change",
+      "Source"
+    ],
+    "rows": [
+      [
+        "订阅收入 / Subscription revenue",
+        "USD m",
+        {
+          "formula": "=Actuals!D5-Actuals!C5",
+          "value": 40.494
+        },
+        "[1] Note 5"
+      ],
+      [
+        "广告 / Advertising",
+        "USD m",
+        {
+          "formula": "=Actuals!D6-Actuals!C6",
+          "value": -0.19899999999999807
+        },
+        "[1] Note 5"
+      ],
+      [
+        "考试 / English Test",
+        "USD m",
+        {
+          "formula": "=Actuals!D7-Actuals!C7",
+          "value": 0.20500000000000007
+        },
+        "[1] Note 5"
+      ],
+      [
+        "应用内购 / IAP",
+        "USD m",
+        {
+          "formula": "=Actuals!D8-Actuals!C8",
+          "value": -4.216
+        },
+        "[1] Note 5"
+      ],
+      [
+        "其他收入 / Other",
+        "USD m",
+        {
+          "formula": "=Actuals!D9-Actuals!C9",
+          "value": 1.01
+        },
+        "[1] Note 5"
+      ],
+      [
+        "收入 / Total revenue",
+        "USD m",
+        {
+          "formula": "=Actuals!D10-Actuals!C10",
+          "value": 37.29399999999998
+        },
+        "[1] Note 5"
+      ],
+      [
+        "新增研发占费用增量 / Incremental R&D share",
+        "%",
+        {
+          "formula": "=(Actuals!D15-Actuals!C15)/(Actuals!D14-Actuals!C14)*100",
+          "value": 63.90618619844838
+        },
+        "[1] p.7"
+      ]
+    ]
+  },
+  {
+    "name": "TrialInputs",
+    "headers": [
+      "假设或指标 / Input or measure",
+      "单位 / Unit",
+      "值 / Value",
+      "Classification"
+    ],
+    "rows": [
+      [
+        "符合条件 / Eligible users",
+        "users",
+        100000,
+        "Assumption"
+      ],
+      [
+        "每月口语用户 / Monthly users of feature",
+        "users",
+        6000,
+        "Assumption"
+      ],
+      [
+        "每月每人对话 / Calls per user per month",
+        "calls",
+        8,
+        "Assumption"
+      ],
+      [
+        "基础成本 / Cost per call",
+        "USD",
+        0.04,
+        "Assumption"
+      ],
+      [
+        "观察期 / Observation horizon",
+        "months",
+        12,
+        "Assumption"
+      ],
+      [
+        "测试固定支出 / Fixed test cost",
+        "USD",
+        4800,
+        "Assumption"
+      ],
+      [
+        "新增合同净收款 / Net receipts per contract",
+        "USD",
+        60,
+        "Assumption; after refunds & channel"
+      ],
+      [
+        "其他服务成本 / Other cost per contract",
+        "USD",
+        12,
+        "Assumption; excludes calls"
+      ],
+      [
+        "年度口语成本 / Annual call costs",
+        "USD",
+        {
+          "formula": "=C3*C4*C5*C6",
+          "value": 23040
+        },
+        "Calculation"
+      ],
+      [
+        "总支出 / Total trial outlay",
+        "USD",
+        {
+          "formula": "=C10+C7",
+          "value": 27840
+        },
+        "Calculation"
+      ],
+      [
+        "每份年约贡献 / Net per additional contract",
+        "USD",
+        {
+          "formula": "=C8-C9",
+          "value": 48
+        },
+        "Calculation"
+      ],
+      [
+        "盈亏平衡 / Contracts to break even",
+        "contracts",
+        {
+          "formula": "=ROUNDUP(C11/C12,0)",
+          "value": 580
+        },
+        "Calculation"
+      ],
+      [
+        "占全部合格用户 / Incremental share required",
+        "%",
+        {
+          "formula": "=C13/C2*100",
+          "value": 0.58
+        },
+        "Calculation"
+      ],
+      [
+        "双倍调用成本所需合同 / Contracts at double cost",
+        "contracts",
+        {
+          "formula": "=ROUNDUP((2*C10+C7)/C12,0)",
+          "value": 1060
+        },
+        "Calculation"
+      ]
+    ]
+  },
+  {
+    "name": "TrialResults",
+    "headers": [
+      "情景 / Case",
+      "净增合同 / Additional contracts",
+      "合同贡献 / USD",
+      "净贡献 / USD"
+    ],
+    "rows": [
+      [
+        "低 / Low",
+        300,
+        {
+          "formula": "=B2*TrialInputs!C12",
+          "value": 14400
+        },
+        {
+          "formula": "=C2-TrialInputs!C11",
+          "value": -13440
+        }
+      ],
+      [
+        "中 / Middle",
+        600,
+        {
+          "formula": "=B3*TrialInputs!C12",
+          "value": 28800
+        },
+        {
+          "formula": "=C3-TrialInputs!C11",
+          "value": 960
+        }
+      ],
+      [
+        "高 / High",
+        900,
+        {
+          "formula": "=B4*TrialInputs!C12",
+          "value": 43200
+        },
+        {
+          "formula": "=C4-TrialInputs!C11",
+          "value": 15360
+        }
+      ]
+    ]
+  },
+  {
+    "name": "QuarterSequence",
+    "headers": [
+      "Period",
+      "Sub. bookings $m",
+      "Sub. revenue $m",
+      "Bookings less sales $m",
+      "Group revenue $m",
+      "Operating income $m",
+      "Operating margin %",
+      "Source"
+    ],
+    "rows": [
+      [
+        "2026Q1",
+        268.065,
+        250.908,
+        {
+          "formula": "=B2-C2",
+          "value": 17.15700000000001
+        },
+        291.967,
+        44.527,
+        {
+          "formula": "=F2/E2*100",
+          "value": 15.250696140317228
+        },
+        "[7]"
+      ],
+      [
+        "2026Q2",
+        250.316,
+        258.035,
+        {
+          "formula": "=B3-C3",
+          "value": -7.7190000000000225
+        },
+        298.454,
+        33.945,
+        {
+          "formula": "=F3/E3*100",
+          "value": 11.373612013911691
+        },
+        "[8]"
+      ],
+      [
+        "2026Q3",
+        278.368,
+        269.985,
+        {
+          "formula": "=B4-C4",
+          "value": 8.382999999999981
+        },
+        309.007,
+        24.196,
+        {
+          "formula": "=F4/E4*100",
+          "value": 7.830243327821053
+        },
+        "[1]"
+      ]
+    ]
+  },
+  {
+    "name": "Markets",
+    "headers": [
+      "Geography, $m [6]",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY25 less FY24 $m"
+    ],
+    "rows": [
+      [
+        "US",
+        238.759,
+        311.539,
+        392.214,
+        {
+          "formula": "=D2-C2",
+          "value": 80.675
+        }
+      ],
+      [
+        "Rest of world",
+        292.35,
+        436.485,
+        645.375,
+        {
+          "formula": "=D3-C3",
+          "value": 208.89
+        }
+      ],
+      [
+        "Total",
+        531.109,
+        748.024,
+        1037.589,
+        {
+          "formula": "=D4-C4",
+          "value": 289.565
+        }
+      ],
+      [
+        "US mix (%)",
+        {
+          "formula": "=B2/B4*100",
+          "value": 44.954802121598384
+        },
+        {
+          "formula": "=C2/C4*100",
+          "value": 41.64826262258965
+        },
+        {
+          "formula": "=D2/D4*100",
+          "value": 37.80051638943744
+        },
+        ""
+      ],
+      [
+        "Non-US share of growth (%)",
+        "",
+        "",
+        "",
+        {
+          "formula": "=E3/E4*100",
+          "value": 72.1392433477803
+        }
+      ]
+    ]
+  },
+  {
+    "name": "CourseDemand",
+    "headers": [
+      "US course example [9]",
+      "2025",
+      "2026",
+      "Change %",
+      "Unit"
+    ],
+    "rows": [
+      [
+        "US-based yearly English learners",
+        15.29,
+        16.77,
+        {
+          "formula": "=(C2/B2-1)*100",
+          "value": 9.679529103989548
+        },
+        "millions; not MAU or paid subscribers"
+      ],
+      [
+        "Countries where English is top course",
+        154,
+        154,
+        {
+          "formula": "=(C3/B3-1)*100",
+          "value": 0
+        },
+        "countries; not revenue weights"
+      ]
+    ]
+  }
+]

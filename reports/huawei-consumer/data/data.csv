@@ -1,0 +1,63 @@
+﻿Sheet,Metric,Period,Value,Unit,Evidence_or_status,Scope,Formula
+Facts,Consumer segment revenue,FY2024,339006,RMB million,[1],Comparative in FY25 annual report,
+Facts,Consumer segment revenue,FY2025,344473,RMB million,[1],"Global, all consumer segment products",
+Facts,Group revenue,FY2024,862072,RMB million,[1],Consolidated,
+Facts,Group revenue,FY2025,880941,RMB million,[1],Consolidated,
+Facts,China smartphone shipments: market,Q3 2026,59.3,million units,[2],Mainland China sell-in; tracker estimate,
+Facts,Huawei,Q3 2026,12.4,million units,[2],Smartphone sell-in,
+Facts,Apple,Q3 2026,11.6,million units,[2],Smartphone sell-in,
+Facts,vivo,Q3 2026,9.0,million units,[2],Approximate,
+Facts,OPPO,Q3 2026,9.0,million units,[2],"Approximate, includes OnePlus and realme",
+Facts,Market volume growth,Q3 2026,-0.12,YoY fraction,[2],YoY rounded,
+Facts,Huawei volume growth,Q3 2026,0.18,YoY fraction,[2],YoY rounded,
+Facts,HarmonyOS 5/6 devices,End-2025,36,million devices,[1],> lower bound; versions 5 and 6,
+Facts,HarmonyOS 5/6/7 devices,2026-12-02,103,million devices,[3],> lower bound; includes version 7,
+Facts,Ecosystem IoT devices,2026-12-02,1480,million devices,[3],> lower bound; not unique people,
+Facts,Registered developers,2026-12-02,12,million registrations,[3],> lower bound; not active developers,
+Facts,Apps plus atomic services,2026-12-02,460000,catalogue entries,[3],> lower bound; includes smaller on-demand services,
+Facts,Flagship stores,End-2025,16,locations,[1],Global,
+Facts,Large Smart Life Stores,End-2025,480,locations,[1],Global,
+Facts,Authorised service centres,End-2025,3100,locations,[1],> lower bound,
+Facts,Countries and regions with service centres,End-2025,70,countries/regions,[1],Global,
+Facts,Consumer service interactions,FY2025,100,million interactions,[1],> lower bound; repeat interactions possible,
+Business_Bridge,Consumer revenue growth,FY/period as labelled,0.016126558232007593,fraction,[1],Computed from Facts,=Facts!C3/Facts!C2-1
+Business_Bridge,Consumer share 2024,FY/period as labelled,0.3932455757755733,fraction,[1],Computed from Facts,=Facts!C2/Facts!C4
+Business_Bridge,Consumer share 2025,FY/period as labelled,0.3910284570703373,fraction,[1],Computed from Facts,=Facts!C3/Facts!C5
+Business_Bridge,Change in share,FY/period as labelled,-0.22171187052359986,percentage points,[1],Computed from Facts,=(B4-B3)*100
+Business_Bridge,Annual increase in consumer revenue,FY/period as labelled,5467,RMB million,[1],Computed from Facts,=Facts!C3-Facts!C2
+Business_Bridge,Annual increase in group revenue,FY/period as labelled,18869,RMB million,[1],Computed from Facts,=Facts!C5-Facts!C4
+Business_Bridge,Consumer share of group revenue increment,FY/period as labelled,0.28973448513434735,fraction,[1],Computed from Facts,=B6/B7
+Business_Bridge,Q3 Huawei lead over Apple,FY/period as labelled,0.8,million units,[2],Computed from Facts,=Facts!C7-Facts!C8
+Business_Bridge,Q3 volume gap / total shipments,FY/period as labelled,0.013490725126475549,fraction,[2],Computed from Facts,=B9/Facts!C6
+Retail_Pilot,Qualified visitors per event,FY/period as labelled,2000,people,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Baseline purchase rate,FY/period as labelled,0.1,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Baseline return rate,FY/period as labelled,0.08,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Contribution per retained order,FY/period as labelled,400,RMB,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Pilot fixed cost,FY/period as labelled,18000,RMB,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Pilot help per gross order,FY/period as labelled,10,RMB,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Weak conversion,FY/period as labelled,0.11,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Weak return rate,FY/period as labelled,0.12,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Central conversion,FY/period as labelled,0.12,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Central return rate,FY/period as labelled,0.05,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Strong conversion,FY/period as labelled,0.14,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Strong return rate,FY/period as labelled,0.04,fraction,Illustrative assumption,Editable; not actual Huawei data or a customer quote.,
+Retail_Pilot,Baseline contribution,FY/period as labelled,73600,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B2*B3*(1-B4)*B5
+Retail_Pilot,Weak pilot contribution,FY/period as labelled,57240,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B2*B8*((1-B9)*B5-B7)-B6
+Retail_Pilot,Central pilot contribution,FY/period as labelled,70800,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B2*B10*((1-B11)*B5-B7)-B6
+Retail_Pilot,Strong pilot contribution,FY/period as labelled,86720,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B2*B12*((1-B13)*B5-B7)-B6
+Retail_Pilot,Weak less baseline,FY/period as labelled,-16360,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B15-B14
+Retail_Pilot,Central less baseline,FY/period as labelled,-2800,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B16-B14
+Retail_Pilot,Strong less baseline,FY/period as labelled,13120,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B17-B14
+Retail_Pilot,"Pilot contribution per gross order, central",FY/period as labelled,370,RMB,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=(1-B11)*B5-B7
+Retail_Pilot,Minimum paid orders to match baseline,FY/period as labelled,248,orders,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,"=ROUNDUP((B14+B6)/B21,0)"
+Retail_Pilot,Minimum achievable purchase rate at break-even,FY/period as labelled,0.124,fraction,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B22/B2
+Retail_Pilot,Central scenario gross orders,FY/period as labelled,240,orders,Illustrative result,Pilot assistance is payable on returns too. Fixed cost is incremental.,=B2*B10
+Regional_Retail,Mainland market smartphone volume growth,FY/period as labelled,-0.12,fraction,[2],Q3 2026 vs previous year,
+Regional_Retail,Mainland Huawei volume growth,FY/period as labelled,0.18,fraction,[2],Q3 2026 vs previous year,
+Regional_Retail,Mainland Apple volume growth,FY/period as labelled,0.15,fraction,[2],Q3 2026 vs previous year,
+Regional_Retail,Mainland Huawei market share,FY/period as labelled,0.21,fraction,[2],"Q3 2026, rounded market estimate",
+Regional_Retail,Mainland Apple market share,FY/period as labelled,0.2,fraction,[2],"Q3 2026, rounded market estimate",
+Regional_Retail,Challenger Singapore product listed price,FY/period as labelled,1298,SGD/device,[6],"As observed 2026-12-25. Graphite black, 12 GB/512 GB.",
+Regional_Retail,Challenger struck-through reference price,FY/period as labelled,1498,SGD/device,[6],Same listing; not verified as realised sales price or launch price.,
+Regional_Retail,Gap between displayed Singapore prices,FY/period as labelled,200,SGD/device,[6],Difference for same configuration.,=B8-B7
+Regional_Retail,Displayed discount on reference price,FY/period as labelled,0.13351134846461948,fraction,[6],No currency translation.,=B9/B8

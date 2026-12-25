@@ -1,0 +1,23 @@
+{
+  "title": "A green phone with a face drawn on it",
+  "creator": "appshunter.io",
+  "rights_holder": "appshunter.io",
+  "source_url": "https://unsplash.com/photos/a-green-phone-with-a-face-drawn-on-it-rwKxK0zWxDI",
+  "original_download_url": "https://unsplash.com/photos/rwKxK0zWxDI/download?force=true",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "license_conditions": "Free license permits copy, modification, distribution including commercial; no independent sale of the image without significant modification or compilation to compete with Unsplash. Image packaged solely as the report source asset.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2024年手机运行多邻国应用的实拍，界面用于识别研究对象。",
+  "context_en": "Photograph of the Duolingo app on a phone, 2024; screen used for editorial identification.",
+  "cropped_dimensions": [
+    3200,
+    2158
+  ],
+  "cropped_sha256": "957a20b2412c033c4684f8d4c40e18cff6f9d9322bf2c32cc8962652b22d9942",
+  "original_sha256": "8ab0ee4c64365d1599009bea6d8138e55114c8817ba89951c87e74b87c618380",
+  "changes": "Aspect crop (36, 0, 6204, 4160) from 6240x4160, downscale; no distortion",
+  "changes_zh": "按封面构图等比裁剪及缩放",
+  "changes_en": "Aspect-ratio crop and resizing",
+  "asset": "assets/cover-photo.jpg"
+}

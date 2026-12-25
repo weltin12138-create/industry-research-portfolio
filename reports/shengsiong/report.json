@@ -1,0 +1,661 @@
+{
+  "slug": "shengsiong",
+  "industry_zh": "社区零售",
+  "industry_en": "Neighbourhood retail",
+  "title_zh": "昇菘：新加坡社区超市的覆盖与回收",
+  "title_en": "Sheng Siong: Neighbourhood Coverage and Store Payback in Singapore",
+  "keywords_zh": [
+    "社区超市",
+    "生鲜零售",
+    "同店销售",
+    "商品组合",
+    "供应商结算",
+    "开店回收"
+  ],
+  "keywords_en": [
+    "Neighbourhood grocery",
+    "Fresh food",
+    "Comparable stores",
+    "Sales mix",
+    "Supplier settlements",
+    "Store payback"
+  ],
+  "color": "#765737",
+  "pale": "#F5EFE2",
+  "scope_zh": "本报告聚焦新加坡社区零售；合并财务除本地店外还含中国业务，门店面积及单店情景仅针对新加坡。全部金额为新元。",
+  "scope_en": "The focus is neighbourhood grocery in Singapore. Consolidated accounts include China; local floor area and the illustrative store model concern Singapore only. All amounts are Singapore dollars.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Sheng Siong Group",
+      "title": "Business Update for the Third Quarter ended 30 September 2026",
+      "published_date": "2026-10-29",
+      "url": "https://shengsiongcontent.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/10/29174535/6.1-3Q-FY-2026-Business-Update.pdf",
+      "page_or_section": "pp. 1–5, 7–10",
+      "notes": "Gross profit, expense and operating-cash flow reconciliations. Store groups are contributions to consolidated growth, not own same-store sales percentages.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Sheng Siong Group",
+      "title": "Sheng Siong Group’s net profit increases 1.8% to S$44.6 million for 3Q FY2026",
+      "published_date": "2026-10-29",
+      "url": "https://corporate.shengsiong.com.sg/sheng-siong-groups-net-profit-increases-1-8-to-s44-6-million-for-3q-fy2026/",
+      "page_or_section": "Financial highlights, outlook, store openings",
+      "notes": "Singapore counts exclude the six stores in China.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "People’s Association / SG60",
+      "title": "Singaporeans to Receive SG60 Vouchers from 1 July 2025",
+      "published_date": "2025-07-01",
+      "url": "https://vouchers.sg60.gov.sg/about/media-matters/singaporeans-to-receive-sg60-vouchers-in-celebration-of-nation-s-60-years-of-nation-building-from-1-july-2025/",
+      "page_or_section": "Eligibility, supermarket allocation and rollout dates",
+      "notes": "Government scheme, not an amount earned by any one supermarket.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "FairPrice Group",
+      "title": "12 weeks of deals on FairPrice housebrand essentials",
+      "published_date": "2026-03-19",
+      "url": "https://www.fairpricegroup.com.sg/fairprice-group-launches-12-weeks-of-deals-on-singaporeans-favourite-housebrand-essentials-through-best-sellers-for-less-campaign/",
+      "page_or_section": "Best Sellers for Less, offer terms",
+      "notes": "Published offer design, not actual customer savings or margin.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "organization": "Singapore Ministry of Manpower",
+      "title": "Progressive Wage Model for the retail sector",
+      "published_date": "n.d.",
+      "url": "https://www.mom.gov.sg/employment-practices/progressive-wage-model/retail-sector",
+      "page_or_section": "Wage requirements and occupational scope",
+      "notes": "Live government schedule; read as of evidence cutoff. Figures depend on occupation and qualifying employees.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：Fruits at a supermarket.jpg，ProjectManhattan，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）；https://commons.wikimedia.org/wiki/File:Fruits_at_a_supermarket.jpg。等比裁剪及缩放。新加坡超市的生鲜货架，2013年。场景示意，非昇菘门店。",
+  "cover_credit_en": "Cover: Fruits at a supermarket.jpg; ProjectManhattan; CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); https://commons.wikimedia.org/wiki/File:Fruits_at_a_supermarket.jpg. Aspect-ratio crop and resizing. Fresh produce at a supermarket in Singapore, 2013; illustrative, not a Sheng Siong store.",
+  "sections": [
+    {
+      "heading_zh": "社区超市的增长来源",
+      "heading_en": "Where neighbourhood grocery growth comes from",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，昇菘集团收入为4.41亿新元，同比增长6.2%；同期集团净利润为4,457.5万新元，仅增长1.8%。九月底，其新加坡门店从上年同期的84家增至92家，中国门店仍为6家。在消费者一侧，这些数字代表更多可以买菜的地点；在零售商一侧，新店只有获得足够多的新增交易，才会形成足以支付人员、场地和配送费用的利润。[1][2]",
+          "en": "Sheng Siong’s revenue rose 6.2% to S$441.5 million in Q3 2026, but group net profit rose just 1.8% to S$44.6 million. Singapore stores increased from 84 to 92 year on year, while the China network remained at six. Shoppers gained more places to buy groceries. For the retailer, however, the financial return depends on how many additional transactions those locations generate after staffing, occupancy and distribution costs. [1][2]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "展店期间收入、毛利与利润的变化",
+          "title_en": "Revenue, gross profit and earnings during expansion",
+          "unit_zh": "2026年第三季度同比，%",
+          "unit_en": "Year-on-year change, Q3 2026 (%)",
+          "labels_zh": [
+            "集团收入",
+            "集团毛利",
+            "经营利润",
+            "集团净利润"
+          ],
+          "labels_en": [
+            "Group revenue",
+            "Gross profit",
+            "Operating profit",
+            "Group net profit"
+          ],
+          "values": [
+            6.2,
+            8.6,
+            3.4,
+            1.8
+          ],
+          "source_zh": "[1] 业务更新第1页，经营与净利均采用合并口径。",
+          "source_en": "[1] Business update, p. 1; consolidated figures."
+        },
+        {
+          "type": "p",
+          "zh": "一个社区的便利需求可以拆成两类：临时补购蔬果、肉类或日用品，强调距离和货架可得性；计划性采购米、油、纸品，则更容易比较价格、规格与促销。新店扩大覆盖后，首先要辨别购物者原先在哪里消费。若顾客只是从街区另一端的昇菘转到新店，新店收入上升仍可能伴随集团层面的客流转移。",
+          "en": "A neighbourhood store serves at least two shopping occasions. A shopper topping up produce or household items values proximity and availability; a planned shop for rice, oil or tissue can more easily move to whichever outlet has the best comparable offer. When a store opens, the important question is where its customers previously shopped. Shifting a purchase from another Sheng Siong raises the new store’s sales without creating the same increase for the group."
+        }
+      ]
+    },
+    {
+      "heading_zh": "店网扩张与原有门店",
+      "heading_en": "New locations and established stores",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "公司把收入增幅拆为新店及较新门店、可比老店、关闭门店与中国业务。第三季度，第一组对集团同比增长贡献9.1个百分点，老店和关闭门店分别拖累0.5和2.1个百分点；中国业务拖累0.2个百分点。各项经四舍五入后合计6.3个百分点，集团按原数披露6.2%。这一拆分比简单对比期末门店数更有解释力：增长来自增加网点，而非每家成熟门店都卖得更多。[1]",
+          "en": "The company breaks group growth into new and recently opened stores, established comparable stores, closures and China. In Q3 the first group contributed 9.1 percentage points. The established cohort, closures and China contributed –0.5, –2.1 and –0.2 points respectively. The rounded components sum to 6.3 points versus 6.2% reported from unrounded data. Expansion, rather than an increase at every mature store, supplied the growth. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "各组门店对集团收入增长的贡献",
+          "title_en": "Store cohorts’ contributions to group revenue growth",
+          "unit_zh": "百分点",
+          "unit_en": "Percentage points",
+          "headers_zh": [
+            "门店组别",
+            "2026Q3同比",
+            "2026年前九月同比"
+          ],
+          "headers_en": [
+            "Cohort",
+            "Q3 2026 YoY",
+            "9M 2026 YoY"
+          ],
+          "rows_zh": [
+            [
+              "新店及较新门店",
+              "+9.1",
+              "+9.5"
+            ],
+            [
+              "可比老店",
+              "−0.5",
+              "+1.9"
+            ],
+            [
+              "关闭门店",
+              "−2.1",
+              "−1.2"
+            ],
+            [
+              "中国业务",
+              "−0.2",
+              "−0.3"
+            ],
+            [
+              "集团披露增幅",
+              "+6.2%",
+              "+9.9%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "New / recently opened",
+              "+9.1",
+              "+9.5"
+            ],
+            [
+              "Established comparables",
+              "−0.5",
+              "+1.9"
+            ],
+            [
+              "Closed stores",
+              "−2.1",
+              "−1.2"
+            ],
+            [
+              "China",
+              "−0.2",
+              "−0.3"
+            ],
+            [
+              "Reported group growth",
+              "+6.2%",
+              "+9.9%"
+            ]
+          ],
+          "source_zh": "[1] 业务更新第7页。分组为对集团增幅的贡献；合计行为增长率。",
+          "source_en": "[1] Business update, p. 7. Cohorts show contributions; final row is reported group growth."
+        },
+        {
+          "type": "p",
+          "zh": "其中19家新店及较新门店包含2026年前九个月新开的7家，以及2025年开业的12家。可比老店有73家，并非拿全部期末门店计算。同期新加坡营业面积由723,648平方英尺增至799,775平方英尺，增加10.5%。集团销售还包含中国，且新店未必经营满季。衡量某一处店效，适合用该店实际开业期间收入、营业天数与实际可用销售面积，而非用集团收入除以92。[1]",
+          "en": "The 19-store new/recent group included seven stores opened in the first nine months of 2026 and twelve opened in 2025. The established cohort had 73 stores. Singapore selling space rose 10.5%, from 723,648 to 799,775 square feet. Group sales include China and new stores need not trade for a full quarter. To assess a particular site, match its own revenue with its actual trading days and usable selling space rather than dividing group sales by 92. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "购物篮、消费券与价格竞争",
+      "heading_en": "Shopping baskets, vouchers and price competition",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025年7月开始发放的SG60消费券分为两类用途，一半用于参加计划的超市，另一半用于社区商户和小贩。符合条件的21至59岁新加坡人获得600新元，60岁及以上为800新元。消费券提高了顾客在参加计划的超市结账的便利性，也使2025年第三季度形成较高比较基数；顾客可以选择多家零售商，发券总额并不是昇菘的收入。[1][3]",
+          "en": "SG60 vouchers rolled out in July 2025, half for participating supermarkets and half for participating heartland merchants and hawkers. Eligible Singaporeans aged 21–59 received S$600 and those aged at least 60 received S$800. The programme supported supermarket spending and made Q3 2025 a demanding comparison, according to Sheng Siong. Customers could choose among participating retailers, so the value issued is not revenue earned by any one chain. [1][3]"
+        },
+        {
+          "type": "p",
+          "zh": "竞争对手FairPrice于2026年3月推出持续12周的自有品牌促销，每周安排6项优惠，指定商品最大折扣可达36%。对消费者而言，一件米或纸巾的最高折扣不等于整篮商品省下的比例。以相同容量、品质和购买频率编制家庭购物篮，再记录原价、促销价、缺货替代品及到店时间，比只比较广告上的一个价格更能解释顾客选择。[4]",
+          "en": "In March 2026, FairPrice announced a twelve-week house-brand campaign with six deals a week and discounts of up to 36% on selected items. The largest discount on one product is not the saving on a whole basket. A more useful comparison matches pack sizes, quality and purchase frequency, then records regular and promotional prices, substitutions when items are out of stock, and time spent reaching the shop. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "同一社区的两种采购任务",
+          "title_en": "Two shopping jobs in the same neighbourhood",
+          "unit_zh": "观察方法",
+          "unit_en": "Measurement design",
+          "headers_zh": [
+            "任务",
+            "适合比较的口径",
+            "影响复购的细节"
+          ],
+          "headers_en": [
+            "Shopping job",
+            "Comparison",
+            "Repeat-purchase signal"
+          ],
+          "rows_zh": [
+            [
+              "当日晚餐补购",
+              "相同生鲜规格、同一时段",
+              "缺货、到店耗时、实际损耗"
+            ],
+            [
+              "家庭集中采购",
+              "固定规格、篮子总金额",
+              "促销后的净价、替代品质量"
+            ],
+            [
+              "消费券使用",
+              "有券与无券的同类订单",
+              "券用完后的回访和客单"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Dinner top-up",
+              "Same fresh item and time of day",
+              "Availability, travel time, spoilage"
+            ],
+            [
+              "Household stock-up",
+              "Fixed pack sizes and total basket",
+              "Post-promotion price and substitutions"
+            ],
+            [
+              "Voucher purchases",
+              "Comparable baskets with/without vouchers",
+              "Visits and spend after redemption"
+            ]
+          ],
+          "source_zh": "[3][4] 消费券政策与促销条款；比较方法为作者设计。",
+          "source_en": "[3][4] Programme and promotion terms; measurement design by the author."
+        }
+      ]
+    },
+    {
+      "heading_zh": "毛利改善与人员投入",
+      "heading_en": "Gross margin and the cost of staffing",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "第三季度营收增加2,594.9万新元，毛利增加1,127.4万新元，毛利率由31.5%升至32.2%。公司把毛利率改善归因于销售组合变化。门店若增加销量稳定、折价较少的商品，毛利率可能改善；但公开财务只给出集团结果，无法精确划分某类蔬菜、海鲜或自有品牌各自贡献了多少百分点。[1][2]",
+          "en": "Quarterly sales rose by S$25.949 million and gross profit by S$11.274 million, lifting gross margin from 31.5% to 32.2%. Management attributed the margin improvement to sales mix. Selling more products with consistent demand and fewer markdowns can help, but group financials do not quantify how many margin points came from vegetables, seafood or own brands individually. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "新增毛利如何转化为经营利润",
+          "title_en": "From additional gross profit to operating income",
+          "unit_zh": "百万新元",
+          "unit_en": "S$ millions",
+          "headers_zh": [
+            "项目",
+            "2025Q3",
+            "2026Q3",
+            "同比差额"
+          ],
+          "headers_en": [
+            "Measure",
+            "Q3 2025",
+            "Q3 2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "毛利",
+              "131.060",
+              "142.334",
+              "+11.274"
+            ],
+            [
+              "其他收入",
+              "5.869",
+              "6.199",
+              "+0.330"
+            ],
+            [
+              "销售及配送费用",
+              "69.316",
+              "77.202",
+              "+7.886"
+            ],
+            [
+              "管理费用",
+              "16.010",
+              "17.951",
+              "+1.941"
+            ],
+            [
+              "经营利润",
+              "51.603",
+              "53.380",
+              "+1.777"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Gross profit",
+              "131.060",
+              "142.334",
+              "+11.274"
+            ],
+            [
+              "Other income",
+              "5.869",
+              "6.199",
+              "+0.330"
+            ],
+            [
+              "Selling and distribution",
+              "69.316",
+              "77.202",
+              "+7.886"
+            ],
+            [
+              "Administration",
+              "16.010",
+              "17.951",
+              "+1.941"
+            ],
+            [
+              "Operating profit",
+              "51.603",
+              "53.380",
+              "+1.777"
+            ]
+          ],
+          "source_zh": "[1] 业务更新第1页。费用为正的支出金额，在经营利润桥中扣除。",
+          "source_en": "[1] Business update, p. 1. Expenses shown as positive amounts and subtracted in the bridge."
+        },
+        {
+          "type": "p",
+          "zh": "扣除销售、配送及管理费用后，新增经营利润为177.7万新元。集团人事费用由6,549.6万升至7,160.8万新元；其中既含招人经营新店的成本，也含随业绩调整的奖金。公司还指出2025年9月曾调整零售员工工资，以符合本地渐进式薪金规定。人手不足可能损害理货和收银体验，单纯削减排班也未必有利。门店更值得观察的是高峰期每小时结账笔数、排队时长，以及鲜货补架后能否减少报损。[1][5]",
+          "en": "After distribution, selling and administrative costs, operating profit increased by S$1.777 million. Group staff costs rose from S$65.496 million to S$71.608 million, reflecting staffing for new stores and performance-linked bonuses. The company also noted a September 2025 pay adjustment under Singapore’s retail Progressive Wage Model. Indiscriminate cuts to staffing can worsen queues and shelf availability. Transactions per peak hour, waiting times and waste after fresh items are replenished are more useful operating tests. [1][5]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "结算节奏与扩张资金",
+      "heading_en": "Supplier settlements and expansion funding",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "超市较快从消费者手中收款，却不一定在同一天向供应商付款。2026年前九个月，昇菘净利润比上年同期增加942.1万新元，经营现金净流入却少了5,458.2万新元。最大的变化来自应付账款及其他应付款：上一年相应项目带来995.8万新元现金，当期则流出5,636.5万新元，两者相差6,632.3万新元。公司解释主要是较早向供应商结算。[1]",
+          "en": "Supermarkets collect quickly from shoppers but may pay suppliers on a different timetable. For the first nine months of 2026, group profit increased by S$9.421 million while operating cash flow fell by S$54.582 million. The largest swing was in trade and other payables, from a S$9.958 million cash contribution to a S$56.365 million outflow, a S$66.323 million change. Management attributed the movement mainly to earlier supplier settlement. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "资金占用与门店相关支出",
+          "title_en": "Working capital and store-related cash outlays",
+          "unit_zh": "百万新元，前九个月",
+          "unit_en": "S$ millions, first nine months",
+          "headers_zh": [
+            "项目",
+            "2025",
+            "2026"
+          ],
+          "headers_en": [
+            "Item",
+            "2025",
+            "2026"
+          ],
+          "rows_zh": [
+            [
+              "营运资金变动前经营小计",
+              "180.002",
+              "203.595"
+            ],
+            [
+              "存货变动的现金影响",
+              "+12.127",
+              "−1.489"
+            ],
+            [
+              "应收变动的现金影响",
+              "+1.243",
+              "+2.493"
+            ],
+            [
+              "应付变动的现金影响",
+              "+9.958",
+              "−56.365"
+            ],
+            [
+              "经营现金净额（税后）",
+              "175.389",
+              "120.807"
+            ],
+            [
+              "购置固定资产",
+              "13.023",
+              "19.508"
+            ],
+            [
+              "租赁本金及租赁利息",
+              "33.325",
+              "39.303"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Before working-capital changes",
+              "180.002",
+              "203.595"
+            ],
+            [
+              "Inventory cash effect",
+              "+12.127",
+              "−1.489"
+            ],
+            [
+              "Receivables cash effect",
+              "+1.243",
+              "+2.493"
+            ],
+            [
+              "Payables cash effect",
+              "+9.958",
+              "−56.365"
+            ],
+            [
+              "Operating cash flow after tax",
+              "175.389",
+              "120.807"
+            ],
+            [
+              "PP&E purchases",
+              "13.023",
+              "19.508"
+            ],
+            [
+              "Lease principal and interest",
+              "33.325",
+              "39.303"
+            ]
+          ],
+          "source_zh": "[1] 业务更新第4页。完整调节含复原费用拨备与所得税，见工作簿。",
+          "source_en": "[1] Business update, p. 4. Full reconciliation includes reinstatement provision and income tax."
+        },
+        {
+          "type": "p",
+          "zh": "截至9月底，集团现金及现金等价物为3.889亿新元。若从九个月经营现金净额扣除购置固定资产及支付租赁本金、利息，余下约6,200万新元；上年同期约1.29亿新元。这一简化比较把租店所需现金和设备支出放回扩张决策，未扣股息。中央配送设施也会与门店争用资金，因此评估开店计划时，应把供应商付款日、设备交付与租约承诺安排到同一张现金计划表。[1]",
+          "en": "Cash and cash equivalents stood at S$388.9 million at September-end. Subtracting PP&E purchases and lease principal and interest from nine-month operating cash flow leaves about S$62.0 million, versus S$129.0 million a year earlier, before dividends. This simple comparison restores occupancy and equipment cash outlays to an expansion decision. Distribution infrastructure also competes for capital, so supplier payment dates, equipment deliveries and lease commitments belong in the same funding schedule. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "新店的交易量门槛",
+      "heading_en": "The transaction hurdle for a new store",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设想一家一年经营360天的社区店，平均每笔消费18新元，扣除货品成本、损耗及随销量变动的费用后，每销售1新元留下0.28新元。假设初始投入共160万新元，其中设备与装修125万、初始营运资金35万。若年度固定现金费用为270万新元，其中人力200万、租金50万、其他20万，那么每日至少需要1,489笔交易才能覆盖固定支出。模型的贡献率已经扣除损耗及变动费用，与集团披露的32.2%毛利率是不同指标。",
+          "en": "Consider a neighbourhood site trading 360 days a year at S$18 per transaction. Assume it retains S$0.28 of each sales dollar after merchandise cost, shrinkage and other variable expenses. The assumed initial S$1.60 million comprises S$1.25 million for fit-out and equipment plus S$0.35 million of initial working capital. Fixed annual cash costs are S$2.70 million: S$2.00 million for staffing, S$0.50 million for rent and S$0.20 million for other expenses. It needs at least 1,489 daily transactions to cover fixed costs. This model contribution rate is after shrinkage and variable outlays; it is different from the group’s reported gross margin."
+        },
+        {
+          "type": "table",
+          "title_zh": "不同日均交易量下的回收期",
+          "title_en": "Payback at different daily transaction volumes",
+          "unit_zh": "新元；年",
+          "unit_en": "S$; years",
+          "headers_zh": [
+            "每日交易",
+            "年销售额",
+            "年经营贡献",
+            "简单回收期"
+          ],
+          "headers_en": [
+            "Daily transactions",
+            "Annual sales",
+            "Annual contribution",
+            "Simple payback"
+          ],
+          "rows_zh": [
+            [
+              "1,400",
+              "9,072,000",
+              "−159,840",
+              "无法回收"
+            ],
+            [
+              "1,700",
+              "11,016,000",
+              "+384,480",
+              "4.16"
+            ],
+            [
+              "2,000",
+              "12,960,000",
+              "+928,800",
+              "1.72"
+            ]
+          ],
+          "rows_en": [
+            [
+              "1,400",
+              "9,072,000",
+              "−159,840",
+              "No payback"
+            ],
+            [
+              "1,700",
+              "11,016,000",
+              "+384,480",
+              "4.16"
+            ],
+            [
+              "2,000",
+              "12,960,000",
+              "+928,800",
+              "1.72"
+            ]
+          ],
+          "source_zh": "作者新店稳态测算。初始投入160万新元，含125万设备装修及35万初始营运资金。",
+          "source_en": "Author’s steady-state model. S$1.60m initial outlay: S$1.25m fit-out/equipment and S$0.35m working capital."
+        },
+        {
+          "type": "p",
+          "zh": "每日1,700笔时，单店静态现金测算可在4.16年收回初始投入。但若新店10%的销售是从邻近老店转移，老店少赚的贡献约为30.84万新元。假设老店固定费用并未减少，集团一年真正新增的贡献仅约7.60万新元，静态回收期超过21年。它说明同一店址从门店和集团角度可能得出完全不同的结论。租约年限和开业爬坡还会进一步影响实际回收期。",
+          "en": "At 1,700 daily transactions the site alone would repay its initial investment in 4.16 years. If 10% of the sales instead moved from a nearby sister store, that older outlet would forgo about S$308,448 of contribution. With its fixed costs unchanged, the group-wide gain would be only about S$76,032 per year, taking over 21 years to recover the initial outlay. Lease life and the time needed to reach steady trade matter as well. A profitable store can still be an unattractive addition to the network."
+        }
+      ]
+    },
+    {
+      "heading_zh": "生鲜与社区覆盖的验证",
+      "heading_en": "Testing fresh food and local coverage",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "对于生鲜超市，缺货和报损往往是同一项决策的两面。晚餐前叶菜被买空，会让部分顾客改去别家；为防止缺货而过量备货，又可能在打烊前折价处理。同样增加一筐货，在高周转门店可能带来更多正常售价销售，在低客流门店则可能变成损耗。把每个品项的到货、上架、促销与报损时间串起来，比只考核采购毛利率更贴近顾客实际买到的商品。",
+          "en": "A fresh-food buyer faces a two-sided availability problem. Running out of greens before the evening rush can send shoppers elsewhere; ordering too much can force a late markdown. An extra crate may sell at full price in a busy location and turn into waste at a quieter one. Recording arrival, shelf placement, markdown and disposal by item gives a better picture of what customers actually found than a purchasing-margin target alone."
+        },
+        {
+          "type": "table",
+          "title_zh": "为新店设置三项开业后验证",
+          "title_en": "Three tests after a store opens",
+          "unit_zh": "建议记录的指标",
+          "unit_en": "Proposed measures",
+          "headers_zh": [
+            "时间",
+            "观察指标",
+            "用途"
+          ],
+          "headers_en": [
+            "When",
+            "Observe",
+            "Decision"
+          ],
+          "rows_zh": [
+            [
+              "开业后4周",
+              "日均交易与客单分开记录",
+              "识别促销客流和稳定需求"
+            ],
+            [
+              "第2–3个月",
+              "同品缺货、报损及毛利净额",
+              "调整订货量与配送班次"
+            ],
+            [
+              "第4–6个月",
+              "周边同店净销售、全店租金人工",
+              "评估新增贡献与租约回收"
+            ]
+          ],
+          "rows_en": [
+            [
+              "First 4 weeks",
+              "Transactions and basket separately",
+              "Separate launch traffic from regular demand"
+            ],
+            [
+              "Months 2–3",
+              "Stockouts, waste and net margin by item",
+              "Adjust orders and delivery frequency"
+            ],
+            [
+              "Months 4–6",
+              "Nearby store sales; site rent and payroll",
+              "Test network contribution and lease payback"
+            ]
+          ],
+          "source_zh": "作者按社区门店经营环节设计；公开参照见[1][2]。",
+          "source_en": "Operating tests proposed by the author; public context in [1][2]."
+        },
+        {
+          "type": "p",
+          "zh": "选址时，可以把顾客步行时间、周围组屋入住情况和已有门店的重叠范围放在一张地图上。试营业后，再用相同工作日和时段检查附近老店客流，区分新客、原有顾客转店和消费券带来的集中采购。做到这一点，新增门店就不只是一个数量指标，而是可以检验的社区覆盖改善。",
+          "en": "Before signing a site, map walking time, occupied housing and overlap with existing stores. Once it opens, compare the same weekdays and trading hours at nearby stores to separate new households, transferred shoppers and voucher-driven stock-ups. Net additions to the store count then become a testable improvement in neighbourhood coverage."
+        }
+      ]
+    },
+    {
+      "heading_zh": "经营展望与扩张次序",
+      "heading_en": "Outlook and the order of expansion",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "昇菘在扩大新加坡实体覆盖时，商品组合改善使毛利增长快于收入。与此同时，人工、配送与管理费用也在上升，第三季度净利润增速低于收入。九个月经营现金流还受到提前付款影响，因此门店数、利润与现金不应只看其中一项。消费者更愿意重复光顾，是因为随时能买到需要的商品、付款排队时间可接受，并且一篮子日用品的价格有竞争力。这些条件也能用来评估每个新增网点。[1][2][3][4][5]",
+          "en": "Sheng Siong expanded physical coverage while a better product mix lifted gross profit faster than revenue. Labour, distribution and administrative expenses also rose; in Q3, net profit grew more slowly than sales. Earlier supplier settlement weighed on nine-month cash flow. Store count, earnings and cash therefore need to be read together. For households, the reasons to return are concrete: products in stock, a tolerable checkout queue and competitive prices across a realistic basket. These are also useful tests for every new site. [1][2][3][4][5]"
+        },
+        {
+          "type": "p",
+          "zh": "未来若成熟店能够在补贴高基数过去后恢复增长，而新店在不显著分流附近门店的情况下提高交易量，扩大配送能力会更有依据。若毛利率仍高但固定费用增长更快，优先改善排班、缩短补货周期、减少易腐损耗，比在已有高密度商圈继续开店更有效。对同一项目，应同时比较租约可使用年限、真实新客贡献和经营现金流；三者同时支持扩店时，网点增长才有机会稳定转化为可持续的利润。",
+          "en": "If mature stores resume growth as the voucher comparison normalises and new sites add transactions without draining neighbours, investment in distribution capacity becomes easier to justify. If gross margin holds but fixed costs grow faster, better rostering, shorter replenishment cycles and less fresh-food waste may deliver more than another outlet in an already dense catchment. Lease life, incremental customer contribution and operating cash should support the same decision before network growth is treated as durable profit."
+        }
+      ]
+    }
+  ],
+  "cover_title_pt_zh": 29.5,
+  "keep_trailing_sources_zh": 2
+}
