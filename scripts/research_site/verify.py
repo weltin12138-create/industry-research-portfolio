@@ -130,6 +130,19 @@ def verify(skip_companions=False):
                 chart=OUT/'assets'/slug/Path(m).name
                 assert chart.read_bytes().replace(b'\r\n',b'\n')==(report/m).read_bytes().replace(b'\r\n',b'\n'),('Chart edition mismatch',slug,m)
                 approved.add(chart)
+    # Only the homepages load the locally bundled progressive motion layer.
+    for asset in ('research-motion.js','research-motion.css','research-motion.NOTICES.txt'):
+        path=OUT/'assets'/asset
+        assert path.is_file() and path.stat().st_size>512,('Missing motion bundle or third-party notices',asset)
+        approved.add(path)
+    for language in ('','en'):
+        doc=OUT/language/'index.html'
+        assert sum(t=='script' and a.get('type')=='module' and a.get('src','').endswith('assets/research-motion.js') for t,a in pages[doc].tags)==1
+        assert sum(t=='link' and a.get('href','').endswith('assets/research-motion.css') for t,a in pages[doc].tags)==1
+        assert not any(t=='script' and a.get('src','').endswith('/album.js') for t,a in pages[doc].tags)
+        for report in catalog:
+            article=OUT/language/'reports'/report['slug']/'index.html'
+            assert any(t=='time' and a.get('datetime')==report['date'][:7] for t,a in pages[article].tags),('Month-only report cutoff',article)
     unexpected={f for f in OUT.rglob('*') if f.is_file()}-approved
     assert not unexpected,('Unapproved file in publishing directory',unexpected)
     assert len(list(parse(OUT/'sitemap.xml').getroot()))==len(pages)
