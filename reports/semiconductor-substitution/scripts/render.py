@@ -225,7 +225,7 @@ def render(lang="zh"):
     masthead='Industry Research Report / Semiconductors' if en else '行业研究报告/半导体'
     headline=escape(title).replace(': ',':<br>',1) if en else escape(title).replace('：','：<br>',1)
     author='Weltin Shao' if en else '作者：Weltin Shao'
-    cutoff='Data cutoff: 24 December 2026' if en else '数据截止日期：'+cfg['cutoff_cn']
+    cutoff='Data as of December 2026' if en else '数据截至 '+cfg['cutoff_cn']
     kw_prefix='Keywords: ' if en else '关键词：';sep=', ' if en else '、'
     kw_html=sep.join('<span class="term">'+escape(v)+'</span>' for v in kw)
     cover=f'<section class="cover"><span class="folio">{escape(short)}</span><div class="maker">{masthead}</div><h1 style="font-size:{cfg.get("cover_font_en",25) if en else cfg.get("cover_font",27)}pt">{headline}</h1><p class="byline">{author}</p><p class="cover-keywords">{kw_prefix}{kw_html}</p><div class="coverart">{art}</div><p class="pubdate">{cutoff}</p></section>'

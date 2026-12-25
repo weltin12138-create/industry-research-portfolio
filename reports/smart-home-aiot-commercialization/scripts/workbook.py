@@ -38,5 +38,5 @@ def main():
   f={'shared_var_rmb_each':Bf['var'],'shared_variable_premium_rmb_each':f'{c["shared_var_rmb_each"]}-{Af["var"]}','fixed_saving_rmb':f'{Af["fixed"]}-{Bf["fixed"]}','cost_crossover_units_exact':f'IF(AND({c["fixed_saving_rmb"]}>0,{c["shared_variable_premium_rmb_each"]}>0),{c["fixed_saving_rmb"]}/{c["shared_variable_premium_rmb_each"]},"")','shared_saving_at_250k_rmb':f'{c["fixed_saving_rmb"]}-{Nf}*{c["shared_variable_premium_rmb_each"]}'}
   return d,{k:'='+v for k,v in f.items()}
  b.scenarios('物料成本敏感性','bom_sensitivity.csv',{'shared_bom_premium_vs_separate_rmb_each'},bom)
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

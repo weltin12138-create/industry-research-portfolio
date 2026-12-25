@@ -1,6 +1,6 @@
 # 先进封装材料的商业化质量与扩产价值研究｜投资摘要
 
-Weltin Shao · 独立行业研究 · 数据截至 2026 年 12 月 1 日
+Weltin Shao · 独立行业研究 · 数据截至 2026 年 12 月
 
 材料供应商的商业化进程涉及客户认证、持续采购和跨产线复制。对处于相近发展阶段的项目，可结合材料替代成本、单位供货贡献、资金需求和入场估值进行投资分析。
 
@@ -14,7 +14,7 @@ Weltin Shao · 独立行业研究 · 数据截至 2026 年 12 月 1 日
 
 # Commercialization Quality and the Value of Capacity Expansion in Advanced Packaging Materials | Investment brief
 
-Weltin Shao · Independent industry research · Data cutoff: 1 December 2026
+Weltin Shao · Independent industry research · Data as of December 2026
 
 Commercialization among materials suppliers depends on qualification, repeat procurement and successful deployment across production lines. Projects at comparable stages can be evaluated using material switching economics, supply contribution, working-capital requirements and entry valuations.
 

@@ -44,7 +44,7 @@ def thresholds(b):
    expected=D(v['minimum_sites_nonnegative_savings'] if key.startswith('min') else v['independent_site_cost_rmb'] if key.startswith('independent') else v[key]);val=vals[key];assert expected==val;b.formula(s,i,j,"='多站复用复算'!"+xl_col_to_name(cols.index(key))+str(pos),val)
 def build():
  evidence_map(ROOT);p=ROOT/'output'/'具身智能模型与数据软件_研究底表与情景复算.xlsx';b=Book(ROOT,p,'具身智能模型与数据软件研究')
- info=[('数据截止','2026-12-24'),('事实和情景','论文公开实验及企业披露不是工厂连续产出。API费率来自公开当期/公告费率，调用量及重试为作者假设。'),('数据及验证','真机采集的排班小时、原始视频小时与合格视频小时分开；仿真记录不同，不预设学习效果等价；留出的真实测试集必须验收。'),('复用成本','各站都需要真实验证；共享开发投入和每站残余适配分开。独立与共享成本均按第一年相同任务条件。'),('来源','source_log是报告编号文献；证据编号映射将各主题收集原ID按原URL对应至报告文献。未引用的保留为备查。黄色为可编辑假设，绿色为公式。')]
+ info=[('数据截至','2026 年 12 月'),('事实和情景','论文公开实验及企业披露不是工厂连续产出。API费率来自公开当期/公告费率，调用量及重试为作者假设。'),('数据及验证','真机采集的排班小时、原始视频小时与合格视频小时分开；仿真记录不同，不预设学习效果等价；留出的真实测试集必须验收。'),('复用成本','各站都需要真实验证；共享开发投入和每站残余适配分开。独立与共享成本均按第一年相同任务条件。'),('来源','source_log是报告编号文献；证据编号映射将各主题收集原ID按原URL对应至报告文献。未引用的保留为备查。黄色为可编辑假设，绿色为公式。')]
  for i,(x,y) in enumerate(info,1):b.guide.write(i,0,x,b.head);b.guide.write(i,1,y,b.wrap);b.guide.set_row(i,50)
  import_all(b)
  for name,file,fn in [('API费用复算','api_usage_scenarios.csv',make_api),('数据采集复算','data_collection_scenarios.csv',make_data),('多站复用复算','software_reuse_scenarios.csv',make_reuse)]:

@@ -1,6 +1,6 @@
 # Commercialization of Smart Home and AIoT Ecosystems
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: smart home, AIoT, Matter, device interoperability, cloud services, lifecycle cost
 
@@ -289,7 +289,7 @@ Cross-ecosystem collaboration can reduce duplicated adaptation work, while requi
 
 ## Research Scope and Notes
 
-This report is based on public information through December 24, 2026; device and user counting scopes, revenue categories, certification versions, service offers and regulatory application dates retain separate definitions. The lifecycle model uses independent RMB assumptions of common acceptance, one device sales cohort and five years of support, measured at undiscounted expected values. Financing, additional taxes and timing of cash receipts and payments are excluded. Actual certification fees, service-event probabilities and product support terms require verification against contracts and applicable law.
+This report is based on public information through December 2026; device and user counting scopes, revenue categories, certification versions, service offers and regulatory application dates retain separate definitions. The lifecycle model uses independent RMB assumptions of common acceptance, one device sales cohort and five years of support, measured at undiscounted expected values. Financing, additional taxes and timing of cash receipts and payments are excluded. Actual certification fees, service-event probabilities and product support terms require verification against contracts and applicable law.
 
 ## Sources
 

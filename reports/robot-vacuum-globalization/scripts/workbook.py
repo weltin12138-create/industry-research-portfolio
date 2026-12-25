@@ -39,5 +39,5 @@ def main():
   v=(D(r['revenue_2026_H1_RMB'])-D(r['cost_2026_H1_RMB'])-D(r['revenue_2025_H1_RMB'])+D(r['cost_2025_H1_RMB']))/1000000;f=f'=({c["revenue_2026_H1_RMB"]}-{c["cost_2026_H1_RMB"]}-{c["revenue_2025_H1_RMB"]}+{c["cost_2025_H1_RMB"]})/1000000'
   return {'gross_profit_change_RMB_million':v},{'gross_profit_change_RMB_million':f}
  b.scenarios('地区毛利变动复算','robot_regional_gp_change.csv',{},reg)
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

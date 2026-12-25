@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-Weltin Shao | Data cutoff: 1 December 2026
+Weltin Shao | Data as of December 2026
 
 Keywords: Semiconductors; Chinese AI chips; AI accelerators; Model inference; Chip commercialization; Equity investment
 
@@ -477,7 +477,7 @@ Biren's offer price was HKD19.60 per share, with 327,573,400 shares issued follo
 
 ### Research scope and methodology
 
-Based on public information available by 1 December 2026, this study examines growth-stage commercialization rather than ranking individual investments. Consolidated disclosures inform business-model comparisons, not market-share estimates. Customer identity, repeat purchases, collections and software reuse require transaction evidence.
+Based on public information available by December 2026, this study examines growth-stage commercialization rather than ranking individual investments. Consolidated disclosures inform business-model comparisons, not market-share estimates. Customer identity, repeat purchases, collections and software reuse require transaction evidence.
 
 Quarter-end balances are assessed separately from period cash flows. Biren customer disclosures and proposed use of proceeds follow the original reporting basis; Horizon's annual automotive segment and interim continuing operations are considered separately.
 

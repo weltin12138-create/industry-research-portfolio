@@ -1,6 +1,6 @@
 # The Commercialization of Smart Wearables: Health Features, Device Economics and Recurring Services
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Smartwatches, Wrist bands, Smart rings, Health monitoring, Sports technology, Subscription services
 
@@ -304,7 +304,7 @@ Longer term (more than three years): smartwatches, bands and rings may become a 
 
 ## Research scope and methodology
 
-The report uses market estimates, issuer financial disclosures, device and service information, and regulatory documents available as of December 24, 2026. Overall wearable shipments, wrist-worn shipments, segment revenue, paid membership and specific validation studies retain their original scopes. Battery life figures are manufacturer disclosures under specific conditions, while the scope of health notifications is subject to applicable documents and regional authorization. This report concerns the industry and its operations.
+The report uses market estimates, issuer financial disclosures, device and service information, and regulatory documents available as of December 2026. Overall wearable shipments, wrist-worn shipments, segment revenue, paid membership and specific validation studies retain their original scopes. Battery life figures are manufacturer disclosures under specific conditions, while the scope of health notifications is subject to applicable documents and regional authorization. This report concerns the industry and its operations.
 
 The 24-month initial sales cohort in the author's model is an independent scenario using expected membership counts, settlement revenue and direct costs. It excludes actual receivable or payable timing, financing, income taxes and unlisted incremental costs and does not represent any company's actual pricing or operating forecast.
 

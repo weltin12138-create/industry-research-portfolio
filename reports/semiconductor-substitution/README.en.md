@@ -1,6 +1,6 @@
 # Domestic Semiconductor Substitution in China: Export Controls, AI Computing Gaps and Industry Strategies
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Export controls, Domestic semiconductor substitution, AI accelerators, Wafer manufacturing, High-bandwidth memory, Advanced packaging
 
@@ -256,7 +256,7 @@ China's semiconductor industry can build sustained supply from products with com
 
 ### Research scope and methodology
 
-This report draws on laws, regulations, legislative records, company disclosures and original technical material publicly available as of December 24, 2026. It covers chip design, manufacturing, supporting technologies and computing procurement for civilian industry. Company examples illustrate specific mechanisms; import and export statistics, production within China and domestic supplier sales follow their respective reporting definitions.
+This report draws on laws, regulations, legislative records, company disclosures and original technical material publicly available as of December 2026. It covers chip design, manufacturing, supporting technologies and computing procurement for civilian industry. Company examples illustrate specific mechanisms; import and export statistics, production within China and domestic supplier sales follow their respective reporting definitions.
 
 Open-source benchmark values are approximate readings; training device-hours, rated system performance and live inference metrics are interpreted separately. Costs and relative growth rates are hypothetical scenarios. Equipment costs are spread over three years; financing, taxes and residual value are excluded. Calculations are neither product quotations nor determinations of transaction licensing requirements.
 

@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-Weltin Shao | Data cutoff: 1 December 2026
+Weltin Shao | Data as of December 2026
 
 Keywords: Semiconductors; Advanced packaging; Packaging materials; Material qualification; Capacity investment; Equity investment
 
@@ -428,7 +428,7 @@ Original case figures and model parameters are available in the [case data](data
 
 ### Research scope and methodology
 
-This report uses public information available by 1 December 2026 and focuses on commercialization and capacity expansion in advanced packaging materials. Cases use the issuers' disclosed product and consolidation scopes across applications; third-party forecasts provide context, not company rankings or market-share estimates.
+This report uses public information available by December 2026 and focuses on commercialization and capacity expansion in advanced packaging materials. Cases use the issuers' disclosed product and consolidation scopes across applications; third-party forecasts provide context, not company rankings or market-share estimates.
 
 Testing, qualification, production and repeat procurement require separate verification. Consolidated cash flow and product margins follow their respective reporting bases; period-end balances are distinct from period cash movements. Acquisition revenue follows control, accounting acquisition dates and consolidation scope, with simplified comparisons subject to like-for-like verification. Security consideration is assessed on realizable proceeds.
 

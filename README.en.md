@@ -212,7 +212,7 @@ The datasets are dated, source-linked research snapshots, not live market feeds.
 
 ## Evidence and reproducibility
 
-Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data cutoff: 1 December 2026 for advanced packaging materials and AI accelerators; 24 December 2026 for domestic semiconductor substitution, industrial humanoid robots, core components, embodied AI models/data/software, and the consumer electronics studies.
+Each report directory contains its authoritative editable Markdown, numbered public sources, editable charts and CSV evidence. Excel workbooks distinguish disclosed data and documented scenario assumptions, with editable inputs and formulas. Data as of December 2026.
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).

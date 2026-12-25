@@ -2,7 +2,7 @@
 
 Author: Weltin Shao
 Keywords: Warehouse mobile robots; Goods-to-person picking; Order-line throughput; Fleet utilisation; Warehouse management systems; Investment payback
-Data cutoff: December 24, 2026
+Data as of December 2026
 
 ## 01 What the robot moves determines what to measure
 

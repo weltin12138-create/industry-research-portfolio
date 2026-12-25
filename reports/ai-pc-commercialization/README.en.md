@@ -1,6 +1,6 @@
 # AI PC Replacement Demand and On-Device AI Commercialization
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: AI PCs, PC replacement, on-device inference, neural processing units, hybrid AI, PC profitability
 
@@ -264,7 +264,7 @@ Over the longer term, the personal computer may evolve from an endpoint that run
 
 ## Research scope and methodology
 
-This report draws on public information available through December 24, 2026. Channel shipment estimates, segment revenues, hardware specifications, customer cases, forecasts and author scenarios retain their respective definitions. Section 06 compares incremental direct costs at a planned refresh; actual contract fees, labor, connectivity, licenses, additional data governance, tax and losses from early replacement require separate assessment. The scenario assumes that all accepted tasks are completed on time. Section 07 compares incremental gross profit and fixed investment recovery at equal sales volumes, rather than forecasting accounting profit, working capital or individual securities returns.
+This report draws on public information available through December 2026. Channel shipment estimates, segment revenues, hardware specifications, customer cases, forecasts and author scenarios retain their respective definitions. Section 06 compares incremental direct costs at a planned refresh; actual contract fees, labor, connectivity, licenses, additional data governance, tax and losses from early replacement require separate assessment. The scenario assumes that all accepted tasks are completed on time. Section 07 compares incremental gross profit and fixed investment recovery at equal sales volumes, rather than forecasting accounting profit, working capital or individual securities returns.
 
 ## Sources
 

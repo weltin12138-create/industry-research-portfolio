@@ -1,6 +1,6 @@
 # Embodied AI: Core Component Supply Chains and Manufacturing Costs
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Precision reducers, Joint actuators, Screw drives, Force sensing, Manufacturing costs
 
@@ -332,7 +332,7 @@ Commercial opportunities in embodied AI hardware will emerge where individual co
 
 ### Research scope and methodology
 
-This report draws on industry statistics, company financial reports, prospectuses and product technical documentation available as of December 24, 2026. Procurement, cost of principal business operations, sales volumes, nominal capacity, cumulative orders and customer validation figures retain the companies' original reporting definitions. Figures covering multiple product categories, robot models or consolidated businesses illustrate commercial mechanisms.
+This report draws on industry statistics, company financial reports, prospectuses and product technical documentation available as of December 2026. Procurement, cost of principal business operations, sales volumes, nominal capacity, cumulative orders and customer validation figures retain the companies' original reporting definitions. Figures covering multiple product categories, robot models or consolidated businesses illustrate commercial mechanisms.
 
 The author's joint-module scenario compares one internal production line and external sourcing with defined return and replacement obligations, using the same quality standard. Capacity, rework and quality losses use expected ratios; required production attempts are rounded up and capacity down. Equipment and tooling costs are allocated on a straight-line basis without residual value. Cost of capital, taxes, additional working capital requirements and new tooling are excluded. The calculations do not represent company quotations or operational forecasts.
 

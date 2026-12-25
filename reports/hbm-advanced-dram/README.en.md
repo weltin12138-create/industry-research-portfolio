@@ -2,7 +2,7 @@
 
 Author: Weltin Shao
 Keywords: High-bandwidth memory; Server DRAM; Stack yield; Wafer output; Supply agreements; Capital expenditure
-Data cutoff: December 24, 2026
+Data as of December 2026
 
 ## 01 HBM requirements for eight-GPU servers
 
@@ -157,7 +157,7 @@ For producers, the near-term tests are whether HBM4 overtakes its predecessor on
 
 ## Scope and assumptions
 
-The report covers accelerator HBM in commercial AI servers and advanced DRAM sharing wafer capacity, with evidence through December 24, 2026. Capacity and bandwidth follow vendor specifications; decimal GB and TB are distinguished from host memory quoted in TiB. The scenarios cover one part in a single period and use replaceable assumptions on inputs, throughput and yield.
+The report covers accelerator HBM in commercial AI servers and advanced DRAM sharing wafer capacity, with evidence through December 2026. Capacity and bandwidth follow vendor specifications; decimal GB and TB are distinguished from host memory quoted in TiB. The scenarios cover one part in a single period and use replaceable assumptions on inputs, throughput and yield.
 
 ## Sources
 

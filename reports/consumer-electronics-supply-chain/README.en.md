@@ -1,6 +1,6 @@
 # Precision Manufacturing and Bargaining Power in Consumer Electronics
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Consumer electronics, precision manufacturing, supply chain bargaining power, customer concentration, working capital, production-line investment
 
@@ -283,7 +283,7 @@ Over the long term (more than three years), consumer electronics manufacturers c
 
 ## Research scope and notes
 
-This report uses public information available by December 24, 2026. Listed-company figures follow disclosed group, product, period and original currency definitions, with rounded display values. Anonymous counterparties are not assigned brand identities. Quarterly reporting reflects the companies' disclosed financial data; balance-sheet amounts and period cash flows are shown separately. The transaction inquiry illustrates its specific contractual arrangements. Section 06 presents independent assumptions and undiscounted cash calculations, excluding taxes, financing and intramonth payment sequencing; cash minima refer to month-end. See the accompanying data tables for exact inputs, formulas and sources.
+This report uses public information available by December 2026. Listed-company figures follow disclosed group, product, period and original currency definitions, with rounded display values. Anonymous counterparties are not assigned brand identities. Quarterly reporting reflects the companies' disclosed financial data; balance-sheet amounts and period cash flows are shown separately. The transaction inquiry illustrates its specific contractual arrangements. Section 06 presents independent assumptions and undiscounted cash calculations, excluding taxes, financing and intramonth payment sequencing; cash minima refer to month-end. See the accompanying data tables for exact inputs, formulas and sources.
 
 ## Sources
 

@@ -4,7 +4,7 @@
 
 - [ ] Research question is clear.
 - [ ] Included and excluded areas are defined.
-- [ ] Data cutoff date is stated.
+- [ ] Display the report’s data cutoff as a month (e.g., **Data as of December 2026** or **数据截至 2026 年 12 月**). Retain exact source dates and the actual research cutoff in the evidence ledger; a month label does not mean a month-end refresh.
 
 ## Evidence
 

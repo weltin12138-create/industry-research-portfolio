@@ -85,7 +85,7 @@ html[lang=en] table{font-size:9pt;line-height:1.35}figcaption{font-size:8.25pt;l
 .append{padding-top:2.1mm;border-top:.7pt solid ACCENT}.source{font-size:8.75pt;line-height:1.40;padding:.55mm 0 .75mm;margin:0;border-bottom:.35pt solid #cbd1cf;break-inside:avoid} .credit{font-size:9pt;line-height:1.5}.locator{font-weight:400}svg{max-height:115mm}.cover.portrait .coverpic{height:145mm;left:0;right:0;background:white}.cover.portrait .coverpic img{object-position:center} .source-tail{break-inside:avoid} .credit-head{font: bold 10.5pt/1.3 'Noto Sans CJK SC',sans-serif;margin:3.0mm 0 1mm} .credit{margin-bottom:0}
 '''.replace('HEADER',header.replace('"',"'")).replace('ACCENT',ac).replace('FILL',tint(ac))
 def mk_md(D,l):
-    title=tr(D['title'],l);out=[f'# {title}','',('作者：Weltin Shao' if l=='zh' else 'Author: Weltin Shao'),('关键词：' if l=='zh' else 'Keywords: ')+('、' if l=='zh' else '; ').join(tr(D['keywords'],l)),('数据截止日期：2026年12月24日' if l=='zh' else 'Data cutoff: December 24, 2026'),'']
+    title=tr(D['title'],l);out=[f'# {title}','',('作者：Weltin Shao' if l=='zh' else 'Author: Weltin Shao'),('关键词：' if l=='zh' else 'Keywords: ')+('、' if l=='zh' else '; ').join(tr(D['keywords'],l)),('数据截至 2026 年 12 月' if l=='zh' else 'Data as of December 2026'),'']
     for i,s in enumerate(D['sections'],1):
         out.extend([f"## {i:02d} {tr(s['title'],l)}",''])
         for k,v in seq(s,l):
@@ -108,7 +108,7 @@ def render(D,l,stem,base,output):
     klass='cover portrait' if portrait else 'cover'
     kw=' · '.join('<span class="kw">'+esc(x)+'</span>' for x in t('keywords'))
     parts=['<!doctype html><html lang="'+l+'"><meta charset="UTF-8"><title>'+esc(t('title'))+'</title><meta name="author" content="Weltin Shao"><style>'+style(ac,header,l)+(' .append{break-before:page;}' if zh and stem=='power-semiconductors' else '')+'</style><body>',
-           '<div class="'+klass+'"><div class="masthead">'+esc(header)+'</div><h1>'+esc(t('title'))+'</h1><div class="author">'+('作者：Weltin Shao' if zh else 'Author: Weltin Shao')+'</div><div class="keywords">'+('关键词：' if zh else 'Keywords: ')+kw+'</div><div class="coverpic"><img src="assets/cover-print.jpg"></div><div class="cutoff">'+('数据截止日期：2026年12月24日' if zh else 'Data cutoff: December 24, 2026')+'</div></div>']
+           '<div class="'+klass+'"><div class="masthead">'+esc(header)+'</div><h1>'+esc(t('title'))+'</h1><div class="author">'+('作者：Weltin Shao' if zh else 'Author: Weltin Shao')+'</div><div class="keywords">'+('关键词：' if zh else 'Keywords: ')+kw+'</div><div class="coverpic"><img src="assets/cover-print.jpg"></div><div class="cutoff">'+('数据截至 2026 年 12 月' if zh else 'Data as of December 2026')+'</div></div>']
     for i,s in enumerate(D['sections'],1):
         parts+=['<section><h2>'+f'{i:02d}  '+esc(tr(s['title'],l))+'</h2>']
         for k,v in seq(s,l):parts+=[('<p>'+refs(v)+'</p>') if k=='p' else exp_html(v,l,ac)]
@@ -125,7 +125,7 @@ def render(D,l,stem,base,output):
     return len(doc.pages)
 def make_xlsx(D,base,stem):
     wb=Workbook();ws=wb.active;ws.title='Guide';ac=palette(D).lstrip('#');light=tint('#'+ac).lstrip('#')
-    ws.append(['Weltin Research | 研究工作簿',tr(D['title'],'zh')]);ws.append(['研究日期','2026-12-24']);ws.append(['阅读顺序','先查 Sources 中的文书和页码，再看 Exhibits 对照报告；各模型表的数值可编辑。']);ws.append(['范围',tr(D['scope'],'zh')]);ws.append(['Guide','Public sources and author scenarios are separately labelled. Recalculate after editing inputs.'])
+    ws.append(['Weltin Research | 研究工作簿',tr(D['title'],'zh')]);ws.append(['研究日期','2026 年 12 月']);ws.append(['阅读顺序','先查 Sources 中的文书和页码，再看 Exhibits 对照报告；各模型表的数值可编辑。']);ws.append(['范围',tr(D['scope'],'zh')]);ws.append(['Guide','Public sources and author scenarios are separately labelled. Recalculate after editing inputs.'])
     for sh in D['workbook']:
         nm=sh['name'];assert len(nm)<=31 and nm not in wb.sheetnames
         tab=wb.create_sheet(nm)
