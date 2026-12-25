@@ -114,6 +114,26 @@ The study connects foldable shipments, flexible displays, hinges, manufacturing 
 
 [English PDF](output/foldable-smartphones-report-en.pdf) · [中文 PDF](output/foldable-smartphones-report-zh.pdf) · [Editable English text](reports/foldable-smartphones/README.en.md) · [中文正文](reports/foldable-smartphones/README.md) · [Excel model](output/foldable_smartphones_evidence.xlsx) · [Numbered sources](reports/foldable-smartphones/source_log.csv)
 
+### 11　Smart wearables and health services
+
+**How can health features translate into device economics and recurring services?**
+
+The study connects wearable demand, health features, device economics and retained use with recurring service commercialization. Illustrative scenarios distinguish retained devices, membership conversion and monthly retention.
+
+![Illustrative scenario: monthly membership retention](reports/smart-wearables-health-services/assets/wearable-cohort-retention.en.svg)
+
+[English PDF](output/smart-wearables-health-services-report-en.pdf) · [中文 PDF](output/smart-wearables-health-services-report-zh.pdf) · [Editable English text](reports/smart-wearables-health-services/README.en.md) · [中文正文](reports/smart-wearables-health-services/README.md) · [Excel model](output/smart_wearables_health_services_evidence.xlsx) · [Numbered sources](reports/smart-wearables-health-services/source_log.csv)
+
+### 12　Wireless earbuds and brand premiums
+
+**How do functional upgrades affect pricing, brand premiums and actual operating contribution?**
+
+The report compares public market, product and company disclosures to study functional differentiation, sales channels and profitability. The illustrative model separates incremental orders, displaced existing products, returns and costs.
+
+![Illustrative scenarios: incremental contribution from premium products](reports/wireless-earbuds-brand-premium/assets/premium-scenarios.en.svg)
+
+[English PDF](output/wireless-earbuds-brand-premium-report-en.pdf) · [中文 PDF](output/wireless-earbuds-brand-premium-report-zh.pdf) · [Editable English text](reports/wireless-earbuds-brand-premium/README.en.md) · [中文正文](reports/wireless-earbuds-brand-premium/README.md) · [Excel model](output/wireless_earbuds_brand_premium_evidence.xlsx) · [Numbered sources](reports/wireless-earbuds-brand-premium/source_log.csv)
+
 ### 13　Smart home and AIoT ecosystems
 
 **How do connectivity and cross-ecosystem interoperability affect user value and lifecycle costs?**
@@ -150,7 +170,7 @@ Each report directory contains its authoritative editable Markdown, numbered pub
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md) · [Smart home and AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [Robot vacuums](reports/robot-vacuum-globalization/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md) · [Smart home and AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [Robot vacuums](reports/robot-vacuum-globalization/REPRODUCE.md) · [Smart wearables and health services](reports/smart-wearables-health-services/REPRODUCE.md) · [Wireless earbuds and brand premiums](reports/wireless-earbuds-brand-premium/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
@@ -170,3 +190,5 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [foldable-smartphones — image credit](reports/foldable-smartphones/PHOTO-CREDIT.md): X-SHLIED; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [smart-home-aiot-commercialization — image credit](reports/smart-home-aiot-commercialization/PHOTO-CREDIT.md): www.digitalpush.net; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [robot-vacuum-globalization — image credit](reports/robot-vacuum-globalization/PHOTO-CREDIT.md): Raysonho @ Open Grid Scheduler / Grid Engine; [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [smart-wearables-health-services — image credit](reports/smart-wearables-health-services/PHOTO-CREDIT.md): Fletcher (Matthew Hill); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [wireless-earbuds-brand-premium — image credit](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md): Gameplay010unused; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

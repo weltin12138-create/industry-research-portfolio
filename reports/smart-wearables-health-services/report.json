@@ -1,0 +1,19 @@
+{
+  "short_title": "智能穿戴与健康服务研究",
+  "short_title_en": "Smart wearables and health services",
+  "masthead": "行业研究报告/消费电子",
+  "masthead_en": "Industry Research Report / Consumer Electronics",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "cover_font_en": 21.5,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "smart-wearables-health-services-report-zh.pdf",
+  "output_en": "smart-wearables-health-services-report-en.pdf",
+  "cover_break_after_en": [
+    "The Commercialization of",
+    "Health Features, Device Economics"
+  ]
+}

@@ -16,6 +16,8 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 | [折叠屏手机：良率、保修和库存](../output/foldable_smartphones_evidence.xlsx) | 三档良率成本复算、保修率敏感性和库存及现金敏感性表将各阶段通过率、返工、合格产出、成本和保修支出分别计算；库存情景与实际财务披露分开。 |
 | [智能家居与AIoT：架构及生命周期成本](../output/smart_home_aiot_commercialization_evidence.xlsx) | 两架构成本参数、八组生命周期复算、生态数量与物料成本敏感性表，区分固定开发支持、设备用料与保留销量。 |
 | [扫地机器人：海外订单贡献与资金缺口](../output/robot_vacuum_globalization_evidence.xlsx) | 订单模型可编辑输入、六情景订单复算、逐月资金复算及地区毛利变动复算表分别处理关税、汇率、退货、价格和回款期。 |
+| [智能穿戴与健康服务](../output/smart_wearables_health_services_evidence.xlsx) | 模型可编辑参数、五情景经营复算、逐月会员贡献复算及Zepp利润累计桥复算表。 |
+| [无线耳机功能与品牌溢价](../output/wireless_earbuds_brand_premium_evidence.xlsx) | 原款订单经济性、六情景增量经营复算、企业分部毛利与现金流、芯片量价及耳机成本构成复算。 |
 
 ### 从输入走到结果 · Six worked checks
 
@@ -41,3 +43,7 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 
 - [智能家居生命周期情景](../reports/smart-home-aiot-commercialization/data/lifecycle_scenarios.csv)：250,000 台保留销量的作者情景中，分别适配的生命周期成本为 **96.40 元/台**，共享架构为 **94.44 元/台**；由固定支持成本与不同物料成本复算。[复现说明](../reports/smart-home-aiot-commercialization/REPRODUCE.md)。
 - [扫地机器人出口情景](../reports/robot-vacuum-globalization/data/model_scenarios.csv)：基准作者情景中 10,000 台初始订单、8% 退货率对应 9,200 台保留销量，扣除各项假设成本及固定费用后贡献 **677,680 美元**。现金缺口以逐月收支另行复算。[复现说明](../reports/robot-vacuum-globalization/REPRODUCE.md)。
+
+- [智能穿戴与健康服务：模型与复现](../reports/smart-wearables-health-services/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
+
+- [无线耳机功能与品牌溢价：模型与复现](../reports/wireless-earbuds-brand-premium/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。

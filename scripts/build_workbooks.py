@@ -286,3 +286,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output/robot_vacuum_globalization_evidence.xlsx'
             shutil.copy2(src,ROOT/'output'/'robot_vacuum_globalization_evidence.xlsx')
+
+        elif report.name=='smart-wearables-health-services' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/smart_wearables_health_services_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'smart_wearables_health_services_evidence.xlsx')
+
+        elif report.name=='wireless-earbuds-brand-premium' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/wireless_earbuds_brand_premium_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'wireless_earbuds_brand_premium_evidence.xlsx')

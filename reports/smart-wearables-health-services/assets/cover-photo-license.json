@@ -1,0 +1,46 @@
+{
+  "title": "Apple Watch Series 3 Sensors",
+  "creator": "Fletcher (Matthew Hill)",
+  "creator_url": "https://commons.wikimedia.org/wiki/User:Fletcher",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_3_Sensors.jpg",
+  "source_version_url": "https://commons.wikimedia.org/w/index.php?title=File:Apple_Watch_Series_3_Sensors.jpg&oldid=1083777297",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Apple_Watch_Series_3_Sensors.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "verified_on": "2026-12-24",
+  "work_date_or_upload_date": "2018-05-28",
+  "source_evidence": "Wikimedia Commons individual file page identifies the photographer, own work, CC BY 4.0, and matching original image dimensions. Original bytes downloaded from the file link; actual contents visually checked.",
+  "source_sha1": "e66413a769e2a0cf43287b42500898d8b9237ef0",
+  "published_sha1_match": true,
+  "original_filename": "cover-photo-original.jpg",
+  "cover_ratio": [
+    4,
+    3
+  ],
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "Apple Watch Series 3机身背面传感器实拍，示意旧型号可穿戴设备的传感器结构。",
+  "context_en": "Photograph of the underside of an Apple Watch Series 3, illustrating the sensor structure of an earlier wearable model.",
+  "rights_scope": "The original and cropped photograph retain CC BY 4.0 independently of report/repository licensing; no endorsement implied.",
+  "original_dimensions": [
+    2434,
+    2434
+  ],
+  "oriented_dimensions": [
+    2434,
+    2434
+  ],
+  "crop_box": [
+    2,
+    300,
+    2430,
+    2121
+  ],
+  "cropped_dimensions": [
+    2250,
+    1688
+  ],
+  "original_sha256": "7fca61f00fc4e6bc6da61e5e39e4a6d8ce417d915eb57bab37e0a0d7b4505c10",
+  "cropped_sha256": "bad7a5bf603c29b9c4d1d5adf2ee1997a2b360f668f0b85f89f64f3df70b9ad6",
+  "changes": "Proportional cropping and resizing; original colors retained. Original EXIF image orientation respected."
+}

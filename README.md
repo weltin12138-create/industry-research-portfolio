@@ -114,6 +114,26 @@
 
 [中文 PDF](output/foldable-smartphones-report-zh.pdf) · [English PDF](output/foldable-smartphones-report-en.pdf) · [可编辑正文](reports/foldable-smartphones/README.md) · [English text](reports/foldable-smartphones/README.en.md) · [Excel 研究模型](output/foldable_smartphones_evidence.xlsx) · [编号来源](reports/foldable-smartphones/source_log.csv)
 
+### 11　智能穿戴与健康服务
+
+**健康功能如何转化为设备收益与持续服务收入？**
+
+报告从智能穿戴市场、健康功能、设备经营与用户留存出发，分析持续服务的商业化；情景区分设备保留、会员转化和逐月留存。
+
+![作者情景：逐月会员留存](reports/smart-wearables-health-services/assets/wearable-cohort-retention.zh.svg)
+
+[中文 PDF](output/smart-wearables-health-services-report-zh.pdf) · [English PDF](output/smart-wearables-health-services-report-en.pdf) · [可编辑正文](reports/smart-wearables-health-services/README.md) · [English text](reports/smart-wearables-health-services/README.en.md) · [Excel 研究模型](output/smart_wearables_health_services_evidence.xlsx) · [编号来源](reports/smart-wearables-health-services/source_log.csv)
+
+### 12　无线耳机功能与品牌溢价
+
+**功能升级如何影响销售价格、品牌溢价和实际经营贡献？**
+
+报告结合公开市场、产品及公司披露，分析功能分化、销售渠道和财务表现。情景将新增订单、原有产品替代、退货和成本分开复算。
+
+![作者情景：高端产品溢价经营贡献](reports/wireless-earbuds-brand-premium/assets/premium-scenarios.zh.svg)
+
+[中文 PDF](output/wireless-earbuds-brand-premium-report-zh.pdf) · [English PDF](output/wireless-earbuds-brand-premium-report-en.pdf) · [可编辑正文](reports/wireless-earbuds-brand-premium/README.md) · [English text](reports/wireless-earbuds-brand-premium/README.en.md) · [Excel 研究模型](output/wireless_earbuds_brand_premium_evidence.xlsx) · [编号来源](reports/wireless-earbuds-brand-premium/source_log.csv)
+
 ### 13　智能家居与 AIoT 生态
 
 **设备互联和跨生态兼容如何影响实际使用价值与生命周期成本？**
@@ -150,7 +170,7 @@
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md) · [智能家居与 AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [扫地机器人](reports/robot-vacuum-globalization/REPRODUCE.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md) · [智能家居与 AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [扫地机器人](reports/robot-vacuum-globalization/REPRODUCE.md) · [智能穿戴与健康服务](reports/smart-wearables-health-services/REPRODUCE.md) · [无线耳机功能与品牌溢价](reports/wireless-earbuds-brand-premium/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
@@ -170,3 +190,5 @@
 - [foldable-smartphones · 图片来源](reports/foldable-smartphones/PHOTO-CREDIT.md)：X-SHLIED；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [smart-home-aiot-commercialization · 图片来源](reports/smart-home-aiot-commercialization/PHOTO-CREDIT.md)：www.digitalpush.net；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [robot-vacuum-globalization · 图片来源](reports/robot-vacuum-globalization/PHOTO-CREDIT.md)：Raysonho @ Open Grid Scheduler / Grid Engine；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
+- [smart-wearables-health-services · 图片来源](reports/smart-wearables-health-services/PHOTO-CREDIT.md)：Fletcher (Matthew Hill)；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [wireless-earbuds-brand-premium · 图片来源](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md)：Gameplay010unused；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
