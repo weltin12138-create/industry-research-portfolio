@@ -43,7 +43,7 @@ GitHub Settings → Pages → **Deploy from a branch → main /docs**。发布�
 
 ## Editorial layout and background layer
 
-The home hero uses an owner-supplied background artwork subsequently edited with Doubao and AI-assisted image tools; it is explicitly described on the home and credits pages as a decorative illustration, not a research chart or measured evidence. The separate `data-hero-backdrop` layer selects distinct optimized light/dark artwork with a contrast-preserving responsive full-bleed treatment. No tracking or external font is used. The report photographs retain separate licensing records in the existing credit pages. The cover album uses overlapped adjacent photographs with arrows placed beside the deck, direct report links, a five-second rotation interval and a 950 ms easing transition. Flat report images use CSS-only image zoom and an approximately 680 ms dwell delay before revealing a concise description. Keyboard focus provides the same description; touch/mobile exposes a native expandable description. Reduced-motion visitors receive immediate, non-animated state changes.
+The home hero uses an owner-supplied background artwork subsequently edited with Doubao and AI-assisted image tools; AI-assisted decorative imagery is disclosed generally on the footer-linked image credits pages as a decorative illustration, not a research chart or measured evidence. The separate `data-hero-backdrop` layer selects distinct optimized light/dark artwork with a contrast-preserving responsive full-bleed treatment. No tracking or external font is used. The report photographs retain separate licensing records in the existing credit pages. The cover album uses overlapped adjacent photographs with arrows placed beside the deck, direct report links, a five-second rotation interval and a 950 ms easing transition. Flat report images use CSS-only image zoom and an approximately 680 ms dwell delay before revealing a concise description. Keyboard focus provides the same description; touch/mobile exposes a native expandable description. Reduced-motion visitors receive immediate, non-animated state changes.
  
 `python scripts/research_site/check_editorial.py` checks the category-only unboxed report layout, visible summaries and links, keyboard focus, no-JS touch disclosure and narrow screens. All pre-existing website build, link and reading tests remain supported.
 
@@ -53,6 +53,6 @@ The home hero uses an owner-supplied background artwork subsequently edited with
 - `mark.svg` 是原创新品牌图标：W 与右侧铅笔，深蓝至青绿双色渐变，同时用于页眉、favicon。源文件应保留为可缩放的 SVG。
 - 全站支持跟随系统（默认）、浅色、深色。原生选择器可用键盘及触屏操作，选择的主题在同一站点的各语言和页面间保持；硬刷新在首帧前恢复设置。跟随系统会随系统主题改变；关闭 JavaScript 时仍按系统偏好显示。
 - 网站只在本地存储明确的主题偏好，不传输、统计或识别访客。报告获批的彩色图表 SVG、照片、PDF 与 Excel 源文件保持不变；深色模式的图表保持白底、避免改动数据颜色或文字。
-- `hero-background.webp`（浅色）和 `hero-background-dark.webp`（深色）分别来自网站作者提供的对应图片，经豆包和 AI 图像工具辅助编辑；网页首页与图片来源页明确标示其 AI 辅助编辑属性及视觉示意用途。背景图中的曲线、图表仅装饰，不是研究数据。
+- `hero-background.webp`（浅色）和 `hero-background-dark.webp`（深色）分别来自网站作者提供的对应图片，经豆包和 AI 图像工具辅助编辑；页脚链接的图片来源页统一说明 AI 辅助编辑装饰素材的视觉示意用途。背景图中的曲线、图表仅装饰，不是研究数据。
 - `theme.css` 独立处理浅深主题的背景、字体、表格、菜单、数据选读、相册控件和打印样式；不改报告文章内容或原版式。
 - 主题回归：安装 Playwright + Chromium 后运行 `python scripts/research_site/check_theme.py`，可用 `CHROMIUM_BIN` 指定浏览器。校验四种屏宽、所有双语文章、主题持久化、跨标签同步、系统偏好变化、无 JS 及正文对比度。另运行 `check_theme_edges.py`，测试 14 屏宽（包含布局断点及中间桌面宽度）的实际图像背景像素对比度、展开菜单边界，以及扩展到 16 个报告时的相册圆点控件。

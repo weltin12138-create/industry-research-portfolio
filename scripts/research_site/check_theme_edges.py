@@ -38,7 +38,7 @@ def run():
                     assert all(x['l']>=-1 and x['r']<=w+1 and x['w']>=23.9 and x['h']>=23.9 for x in bounds),(w,mode,lang,bounds)
                     p.reload()
                     # Take a screenshot of the actual background under text without text occlusion.
-                    selectors=['.hero h1','.hero-lede','.hero-provenance','.hero-secondary']
+                    selectors=['.hero h1','.hero-lede','.hero-secondary']
                     vals={}
                     for sel in selectors:
                         color=p.locator(sel).evaluate('e=>getComputedStyle(e).color')

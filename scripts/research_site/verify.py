@@ -61,7 +61,11 @@ def verify(skip_companions=False):
         assert {unquote(v) for v in re.findall(r'<div class="card-meta">([^<]+)</div>',raw)} in ({'半导体','具身智能','消费电子'},{'Semiconductors','Embodied AI','Consumer electronics'}),('Category-only labels',f)
         assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)
         assert len([a for t,a in h.tags if a.get('class')=='card-brief'])==len(catalog)
-        assert any(a.get('class')=='hero-provenance' for t,a in h.tags) and 'AI' in raw,('Background provenance',f)
+        assert not any(a.get('class')=='hero-provenance' for t,a in h.tags),('Unwanted hero caption',f)
+        credits=f.parent/'photo-credits/index.html'; rights=pages[credits]
+        assert any(x.endswith('/photo-credits/') for x in h.links) and any(a.get('class')=='rights-head' for t,a in rights.tags) and not any(a.get('class')=='background-credit' for t,a in rights.tags),('Image credits intro and link',f)
+        credit_text=credits.read_text(encoding='utf8')
+        assert 'AI' in credit_text and ('豆包' in credit_text or 'Doubao' in credit_text),('AI-assisted decorative imagery provenance in credits',credits)
         assert any('data-hero-backdrop' in a for t,a in h.tags),('Missing hero backdrop layer',f)
         assert all(any(x.endswith(rel) for x in h.links) for rel in ['chart_ifr_installations.csv','technical_decode.csv','make-buy-scenario.csv']),('Data source links',f)
     url_count=collections.Counter()

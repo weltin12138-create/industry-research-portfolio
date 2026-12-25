@@ -40,7 +40,8 @@ def run():
             p.on('response',lambda r:errors.append(str(r.status)+' '+r.url) if r.url.startswith(base) and r.status>=400 else None)
             for lang in ['', 'en/']:
                 p.goto(base+lang);p.locator('[data-theme-select]').select_option('system');assert_mode(p,'dark','system');width(p)
-                assert p.locator('.hero-provenance').is_visible() and 'AI' in p.locator('.hero-provenance').inner_text()
+                assert p.locator('.hero-provenance').count()==0
+                assert p.locator('.site-footer a').first.is_visible() and p.locator('.site-footer a').first.get_attribute('href').endswith('photo-credits/')
                 check_art(p,'dark')
                 for mode in ['light','dark']:
                     p.locator('[data-theme-select]').select_option(mode);assert_mode(p,mode,mode);check_art(p,mode);width(p)
@@ -58,7 +59,7 @@ def run():
                     if w in [390,1440] and not lang:
                         p.evaluate('scrollTo(0,0)');p.screenshot(path=str(shots/f'reader-{w}-{mode}.png'))
                     p.locator('.site-footer a').first.click();assert_mode(p,mode,mode);width(p)
-                    assert p.locator('.background-credit').is_visible()
+                    assert p.locator('.background-credit').count()==0 and p.locator('.rights-head p').is_visible() and 'AI' in p.locator('.rights-head p').inner_text()
                     p.locator('.brand').click();assert_mode(p,mode,mode)
                 # System changes take effect in-page, whereas an explicit mode does not.
                 p.locator('[data-theme-select]').select_option('system');p.emulate_media(color_scheme='light',reduced_motion='reduce');p.wait_for_function("document.documentElement.dataset.theme==='light'");assert_mode(p,'light','system')
@@ -88,6 +89,6 @@ def run():
         p.emulate_media(color_scheme='light');assert p.evaluate('()=>getComputedStyle(document.body).backgroundColor')=='rgb(248, 249, 245)';check_art(p,'light')
         ctx.close();browser.close()
     server.shutdown()
-    print(f'Appearance validated: system, manual light/dark, reload, language, all {2*len(catalog)} article pages, credits, cross-tab, no JS, 320–1440px, 4.5 text contrast, intact report charts, visible AI-assisted background attribution.')
+    print(f'Appearance validated: system, manual light/dark, reload, language, all {2*len(catalog)} article pages, credits, cross-tab, no JS, 320–1440px, 4.5 text contrast, intact report charts, AI-assisted decorative imagery attribution in the image credits introduction.')
 if __name__=='__main__':run()
 
