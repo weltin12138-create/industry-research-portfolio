@@ -55,7 +55,7 @@ def run():
                 p.locator('#panel-cost .insight-report').click();assert p.url.endswith(locale+'reports/humanoid-components-cost/')
                 assert p.locator('.prose').is_visible()
             assert not errors,errors;ctx.close()
-        # Ensure all catalog photos, in both languages, really link to the same slug as the actual slide photo.
+        # Ensure all six photos, in both languages, really link to the same slug as the actual slide photo.
         ctx=b.new_context(viewport={'width':1440,'height':920},reduced_motion='reduce')
         p=ctx.new_page()
         for locale in ['', 'en/']:

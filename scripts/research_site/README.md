@@ -36,7 +36,23 @@ GitHub Settings → Pages → **Deploy from a branch → main /docs**。发布�
 ## Weltin Research 网页交互
 
 - 浏览器原生的分组导航通过 `nav.js` 增强悬停、键盘 Escape、点击及退出行为；关闭 JavaScript 时仍可用原生 details/summary 展开。
-- 相册以真实卡片三组副本实现连续双向循环，5秒自动切换；鼠标进入、键盘焦点、隐藏选项卡自动暂停，明确点击播放/暂停可覆盖当前悬停/焦点暂停。箭头、圆点、键盘及触摸控制翻动，中央与两侧可见照片均直接链接到其对应报告。减弱动画偏好默认暂停，关闭 JavaScript 时保留第一张可点击照片及下方全部报告索引。各封面分别适用独立许可和裁切记录，首页和页尾提供集中图片权利入口。
+- 相册以真实卡片三组副本实现连续双向循环，5秒自动切换；鼠标进入、键盘焦点、隐藏选项卡自动暂停，明确点击播放/暂停可覆盖当前悬停/焦点暂停。箭头、圆点、键盘及触摸控制翻动，中央与两侧可见照片均直接链接到其对应报告。减弱动画偏好默认暂停，关闭 JavaScript 时保留第一张可点击照片及下方全部报告索引。各研究封面分别适用独立许可和裁切记录，首页和页尾提供集中图片权利入口。
 - 数据选读读取已公开报告的 CSV，不为网页另外生成结果数据，以市场需求、模型离线基准、作者成本情景分组。每项公开真实口径与情景有明确标记，并有对应研究、CSV及原始公开来源（适用时）。无 JS 时三组全部显示。仅界面表现、布局和交互借鉴用户指定的参考方式，不引用其他网站品牌、文案、图片、代码、跟踪服务。
-- 全量验收：`python scripts/research_site/verify.py` 验证报告正文 SHA、图表字节、封面许可及全部生成网页；本地浏览器的 `check_browser.py`、`check_album.py`、`check_frontend.py` 分别验证全文阅读/筛选、相册真实交互、导航与数据选择。三类脚本接受 `CHROMIUM_BIN`，两种截图测试接受 `SITE_SCREENSHOTS`。运行记录仅为本地测试，不代表外部网站已部署状态。
+- 全量验收：`python scripts/research_site/verify.py` 验证报告正文 SHA、图表字节、封面许可及所有16网页；本地浏览器的 `check_browser.py`、`check_album.py`、`check_frontend.py` 分别验证全文阅读/筛选、相册真实交互、导航与数据选择。三类脚本接受 `CHROMIUM_BIN`，两种截图测试接受 `SITE_SCREENSHOTS`。运行记录仅为本地测试，不代表外部网站已部署状态。
 
+
+## Editorial layout and background layer
+
+The home hero uses an owner-supplied background artwork subsequently edited with Doubao and AI-assisted image tools; it is explicitly described on the home and credits pages as a decorative illustration, not a research chart or measured evidence. The separate `data-hero-backdrop` layer selects distinct optimized light/dark artwork with a contrast-preserving responsive full-bleed treatment. No tracking or external font is used. The report photographs retain separate licensing records in the existing credit pages. The cover album uses overlapped adjacent photographs with arrows placed beside the deck, direct report links, a five-second rotation interval and a 950 ms easing transition. Flat report images use CSS-only image zoom and an approximately 680 ms dwell delay before revealing a concise description. Keyboard focus provides the same description; touch/mobile exposes a native expandable description. Reduced-motion visitors receive immediate, non-animated state changes.
+ 
+`python scripts/research_site/check_editorial.py` checks the category-only unboxed report layout, visible summaries and links, keyboard focus, no-JS touch disclosure and narrow screens. All pre-existing website build, link and reading tests remain supported.
+
+
+## Appearance and background / 外观与背景
+
+- `mark.svg` 是原创新品牌图标：W 与右侧铅笔，深蓝至青绿双色渐变，同时用于页眉、favicon。源文件应保留为可缩放的 SVG。
+- 全站支持跟随系统（默认）、浅色、深色。原生选择器可用键盘及触屏操作，选择的主题在同一站点的各语言和页面间保持；硬刷新在首帧前恢复设置。跟随系统会随系统主题改变；关闭 JavaScript 时仍按系统偏好显示。
+- 网站只在本地存储明确的主题偏好，不传输、统计或识别访客。报告获批的彩色图表 SVG、照片、PDF 与 Excel 源文件保持不变；深色模式的图表保持白底、避免改动数据颜色或文字。
+- `hero-background.webp`（浅色）和 `hero-background-dark.webp`（深色）分别来自网站作者提供的对应图片，经豆包和 AI 图像工具辅助编辑；网页首页与图片来源页明确标示其 AI 辅助编辑属性及视觉示意用途。背景图中的曲线、图表仅装饰，不是研究数据。
+- `theme.css` 独立处理浅深主题的背景、字体、表格、菜单、数据选读、相册控件和打印样式；不改报告文章内容或原版式。
+- 主题回归：安装 Playwright + Chromium 后运行 `python scripts/research_site/check_theme.py`，可用 `CHROMIUM_BIN` 指定浏览器。校验四种屏宽、所有双语文章、主题持久化、跨标签同步、系统偏好变化、无 JS 及正文对比度。另运行 `check_theme_edges.py`，测试 14 屏宽（包含布局断点及中间桌面宽度）的实际图像背景像素对比度、展开菜单边界，以及扩展到 16 个报告时的相册圆点控件。

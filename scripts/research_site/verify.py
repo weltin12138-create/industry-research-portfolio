@@ -22,8 +22,11 @@ def verify(skip_companions=False):
     for f in OUT.rglob('*.html'):
         raw_html=f.read_text(encoding='utf8'); h=Read();h.feed(raw_html);pages[f]=h
         assert 'Weltin Research' in raw_html and 'Guanqi Research' not in raw_html,('Brand',f)
+        assert not any(a.get('class')=='eyebrow' for t,a in h.tags),('Decorative heading marker',f)
         assert any(t=='meta' and a.get('property')=='og:site_name' and a.get('content')=='Weltin Research' for t,a in h.tags),('OG brand',f)
         assert any(x.endswith('photo-credits/') for x in h.links),('Photo rights link',f)
+        assert sum(1 for t,a in h.tags if 'data-theme-select' in a)==1, ('Theme control',f)
+        assert any(t=='script' and a.get('src','').endswith('/theme.js') for t,a in h.tags),('Theme bootstrap',f)
         assert h.count['h1']==1 and h.count['main']==1,(f,h.count)
         assert len(set(h.ids))==len(h.ids),(f,[k for k,n in collections.Counter(h.ids).items() if n>1])
         assert any(t=='meta' and a.get('property')=='og:image' and a['content'].endswith('.png') for t,a in h.tags),f
@@ -55,6 +58,11 @@ def verify(skip_companions=False):
         assert {a['data-insight-panel'] for t,a in h.tags if 'data-insight-panel' in a}=={'market','compute','cost'},f
         assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
         assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
+        assert {unquote(v) for v in re.findall(r'<div class="card-meta">([^<]+)</div>',raw)} in ({'半导体','具身智能','消费电子'},{'Semiconductors','Embodied AI','Consumer electronics'}),('Category-only labels',f)
+        assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)
+        assert len([a for t,a in h.tags if a.get('class')=='card-brief'])==len(catalog)
+        assert any(a.get('class')=='hero-provenance' for t,a in h.tags) and 'AI' in raw,('Background provenance',f)
+        assert any('data-hero-backdrop' in a for t,a in h.tags),('Missing hero backdrop layer',f)
         assert all(any(x.endswith(rel) for x in h.links) for rel in ['chart_ifr_installations.csv','technical_decode.csv','make-buy-scenario.csv']),('Data source links',f)
     url_count=collections.Counter()
     for f,h in pages.items():
@@ -75,7 +83,7 @@ def verify(skip_companions=False):
                 url_count['repository']+=1
     for name in ['library']+[r['slug'] for r in catalog]:
         f=OUT/'assets/social'/(name+'.png');b=f.read_bytes();assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
-    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
+    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/theme.css','assets/theme.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
     for r in catalog:
         slug=r['slug'];report=ROOT/'reports'/slug
         image=OUT/'assets'/slug/'cover-photo.jpg'

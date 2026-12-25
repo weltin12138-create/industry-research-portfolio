@@ -1,5 +1,101 @@
 [
   {
+    "slug": "consumer-electronics-supply-chain",
+    "industry": "consumer",
+    "number": "16",
+    "date": "2026-12-24",
+    "short": [
+      "消费电子精密制造与供应链",
+      "Consumer electronics supply chain"
+    ],
+    "desc": [
+      "从品牌订单、精密制造、产品成本与收款条件分析供应商议价能力、资本开支和周期资金需求。",
+      "Assess suppliers’ bargaining power, capital expenditure and working-capital needs through brand procurement, precision manufacturing, cost structures and collection terms."
+    ],
+    "search": "消费电子 精密制造 立讯精密 歌尔股份 蓝思科技 工业富联 供应链 议价能力 采购 账期 现金流 precision manufacturing consumer electronics supply chain bargaining power working capital Luxshare Goertek Lens Technology Foxconn",
+    "excel": "consumer_electronics_supply_chain_evidence.xlsx"
+  },
+  {
+    "slug": "gaming-consoles-platform-economics",
+    "industry": "consumer",
+    "number": "15",
+    "date": "2026-12-24",
+    "short": [
+      "游戏主机与掌机",
+      "Game consoles and handhelds"
+    ],
+    "desc": [
+      "对照游戏主机及掌机的硬件销售、内容生态、平台用户与持续经营，分析硬件与内容收益结构。",
+      "Compare console and handheld hardware sales, content ecosystems, platform users and recurring economics to study hardware and content returns."
+    ],
+    "search": "消费电子 游戏主机 掌机 游戏硬件 内容生态 平台经营 Nintendo Sony PlayStation Switch Steam Deck Microsoft Xbox game consoles handheld gaming platform content ecosystem Nintendo Sony",
+    "excel": "gaming_consoles_platform_economics_evidence.xlsx"
+  },
+  {
+    "slug": "robot-vacuum-globalization",
+    "industry": "consumer",
+    "number": "14",
+    "date": "2026-12-24",
+    "short": [
+      "扫地机器人全球化",
+      "Robot vacuum globalization"
+    ],
+    "desc": [
+      "从全球市场、海外渠道、产品清洁能力及售后出发，考察出口订单贡献、汇率关税、库存和回款。",
+      "Connect global market demand, overseas channels, cleaning performance and support with export order contribution, exchange rates, tariffs, inventory and cash collection."
+    ],
+    "search": "消费电子 扫地机器人 清洁机器人 海外渠道 清洁能力 关税 汇率 库存 回款 石头 科沃斯 追觅 IDC robot vacuum smart cleaning overseas channels tariff exchange rate working capital Roborock Ecovacs Dreame",
+    "excel": "robot_vacuum_globalization_evidence.xlsx"
+  },
+  {
+    "slug": "smart-home-aiot-commercialization",
+    "industry": "consumer",
+    "number": "13",
+    "date": "2026-12-24",
+    "short": [
+      "智能家居与 AIoT 生态",
+      "Smart home and AIoT ecosystems"
+    ],
+    "desc": [
+      "结合小米与涂鸦公开资料，从设备连接、持续使用、互联兼容及服务支持出发考察生态商业化和生命周期成本。",
+      "Use public Xiaomi and Tuya data to examine device connections, active use, interoperability, support, ecosystem commercialization and lifecycle cost."
+    ],
+    "search": "消费电子 智能家居 AIoT Matter 设备互联 涂鸦 小米 生命周期成本 云服务 smart home interoperability device ecosystem Xiaomi Tuya lifecycle cost",
+    "excel": "smart_home_aiot_commercialization_evidence.xlsx"
+  },
+  {
+    "slug": "wireless-earbuds-brand-premium",
+    "industry": "consumer",
+    "number": "12",
+    "date": "2026-12-24",
+    "short": [
+      "无线耳机功能与品牌溢价",
+      "Wireless earbuds and brand premiums"
+    ],
+    "desc": [
+      "以市场统计、产品功能及公开财务披露为基础，考察无线耳机产品分化、实际成交、品牌溢价和渠道经营。",
+      "Study market trends, functional differentiation, realized pricing, brand premiums and channel economics using public disclosures."
+    ],
+    "search": "消费电子 无线耳机 TWS 耳塞 主动降噪 品牌溢价 漫步者 苹果 小米 wireless earbuds TWS ANC brand premium audio Edifier Apple Xiaomi",
+    "excel": "wireless_earbuds_brand_premium_evidence.xlsx"
+  },
+  {
+    "slug": "smart-wearables-health-services",
+    "industry": "consumer",
+    "number": "11",
+    "date": "2026-12-24",
+    "short": [
+      "智能穿戴与健康服务",
+      "Smart wearables and health services"
+    ],
+    "desc": [
+      "从智能穿戴市场、健康功能和公开财务数据出发，分析设备经营、用户留存及持续服务的商业化。",
+      "Examine wearable demand, health features, device economics, retained use and recurring services through public market and financial evidence."
+    ],
+    "search": "消费电子 智能穿戴 智能手表 健康功能 用户留存 心率 会员服务 华米 Zepp Apple Garmin Huawei Xiaomi wearable smartwatch health features retention recurring services",
+    "excel": "smart_wearables_health_services_evidence.xlsx"
+  },
+  {
     "slug": "foldable-smartphones",
     "industry": "consumer",
     "number": "10",

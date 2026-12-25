@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Weltin Research monogram">
-  <rect width="64" height="64" rx="15" fill="#264d50"/>
-  <path d="M9 18 16 44 23 29 30 44 38 18M38 44V18h10a6 6 0 0 1 0 12h-6" fill="none" stroke="#f7faf6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.1"/>
-  <path d="m43 30 12 14" stroke="#a3d1c4" stroke-linecap="round" stroke-width="4.1"/>
-  <path d="M12 52h40" stroke="#a3d1c4" stroke-opacity=".63" stroke-width="1.7" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Weltin Research W and pencil">
+  <defs>
+    <linearGradient id="brandGradient" x1="5" y1="3" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#194F69"/>
+      <stop offset="1" stop-color="#408E7C"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#brandGradient)"/>
+  <path d="M10.5 20 17.4 42.7 24.1 27.9 30.6 42.7 37.7 20" fill="none" stroke="#F8FCFA" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M49.8 18.3a3.4 3.4 0 0 1 4.7-.9l2 1.4a3.4 3.4 0 0 1 .8 4.7L43.5 43.3l-8 3 .3-8.4z" fill="#F5FAF8"/>
+  <path d="m47.4 21.8 7.5 5.2" fill="none" stroke="#367B75" stroke-width="1.9"/>
+  <path d="m36 39 7.1 4.7m-6.5-.4 2.4 1.7" fill="none" stroke="#367B75" stroke-width="1.35" stroke-linejoin="round"/>
 </svg>

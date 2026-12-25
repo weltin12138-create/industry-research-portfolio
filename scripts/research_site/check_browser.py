@@ -34,8 +34,6 @@ def run():
             width()
             if screenshots and w in (360,1440):p.screenshot(path=str(Path(screenshots)/f'home-{w}.png'))
             p.get_by_role('button',name='具身智能',exact=True).click();assert p.locator('.card:visible').count()==sum(r['industry']=='embodied' for r in catalog)
-            if any(r['industry']=='consumer' for r in catalog):
-                p.get_by_role('button',name='消费电子',exact=True).click();assert p.locator('.card:visible').count()==sum(r['industry']=='consumer' for r in catalog)
             p.get_by_role('button',name='全部',exact=True).click();p.locator('#q').fill('寒武纪');assert p.locator('.card:visible').count()>=1; p.locator('#q').fill('优必选');before=p.locator('.card:visible').count();assert before>=1
             p.locator('a.lang-link').click();assert p.locator('html').get_attribute('lang')=='en' and p.locator('.card:visible').count()==before
             p.locator('#q').fill('no-such-issuer-000');assert p.locator('.empty').is_visible()

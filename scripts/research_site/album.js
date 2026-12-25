@@ -28,7 +28,7 @@
   slides.forEach(x => {
     const img=x.querySelector('img'); img.draggable=false; img.removeAttribute('loading');
   });
-  album.classList.add('is-enhanced');controls.hidden=false;
+  album.classList.add('is-enhanced');controls.hidden=false;album.querySelector('.album-edges').hidden=false;
   function show(manual=false){
     const moveFocus=track.contains(document.activeElement);
     slides.forEach((s,k)=>{
@@ -88,7 +88,7 @@
     if(index<0 || index>=slides.length) index=n+mod(index-n);
     show(manual);position(!reduced.matches);
     if(reduced.matches){finish();return;}
-    finishTimer=setTimeout(finish,780); // matches 620ms CSS; fallback for interrupted transitions.
+    finishTimer=setTimeout(finish,1280); // 950ms visual easing; fallback for interrupted transitions.
   }
   track.addEventListener('transitionend',e=>{if(e.target===track && e.propertyName==='transform')finish();});
   album.querySelector('[data-album-prev]').addEventListener('click',()=>advance(-1));
