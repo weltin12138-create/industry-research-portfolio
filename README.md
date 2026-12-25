@@ -4,13 +4,15 @@
 
 **独立行业研究 · 产业数据 · 可复算财务模型**
 
-邵观奇（Guanqi Shao）的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
+Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公开资料为依据，从技术能力、客户采购、成本结构及现金流出发，分析产业发展与商业化质量。
 
 持续发布中英文行业研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
 **行业分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md)
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
+
+[下载当前署名版 / Current edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-shao-portfolio-2026-12-25) · [SHA-256](output/SHA256SUMS.txt)
 
 ## 精选研究
 

@@ -67,7 +67,7 @@ def verify(skip_companions=False):
         assert {a['data-insight-panel'] for t,a in h.tags if 'data-insight-panel' in a}=={'market','compute','cost'},f
         assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
         assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
-        assert {unquote(v) for v in re.findall(r'<div class="card-meta">([^<]+)</div>',raw)} in ({'半导体','具身智能','消费电子'},{'Semiconductors','Embodied AI','Consumer electronics'}),('Category-only labels',f)
+        assert {unquote(v) for v in re.findall(r'<span class="card-sector">([^<]+)</span>',raw)} in ({'半导体','具身智能','消费电子'},{'Semiconductors','Embodied AI','Consumer electronics'}),('Category-only labels',f)
         assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)
         assert len([a for t,a in h.tags if a.get('class')=='card-brief'])==len(catalog)
         assert not any(a.get('class')=='hero-provenance' for t,a in h.tags),('Unwanted hero caption',f)
@@ -96,7 +96,7 @@ def verify(skip_companions=False):
                 url_count['repository']+=1
     for name in ['library']+[r['slug'] for r in catalog]:
         f=OUT/'assets/social'/(name+'.png');b=f.read_bytes();assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
-    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/theme.css','assets/theme.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
+    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/engagement.css','assets/engagement-config.js','assets/engagement.js','assets/theme.css','assets/theme.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
     for r in catalog:
         slug=r['slug'];report=ROOT/'reports'/slug
         image=OUT/'assets'/slug/'cover-photo.jpg'

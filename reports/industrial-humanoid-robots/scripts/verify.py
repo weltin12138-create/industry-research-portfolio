@@ -46,7 +46,7 @@ for idx,rec in enumerate(refrows,1):
 if 'evidence_id' in refrows[0] and len({r['evidence_id'] for r in refrows})!=len(refrows):bad.append('duplicate evidence identifiers')
 kw=('Keywords: ' if en else '关键词：')+(', ' if en else '、').join(m['keywords'])
 if normalize(kw) not in pl[0]:bad.append((1,'six keywords'))
-if not all(normalize(v) in pl[0] for v in (m['title'],'Guanqi Shao' if en else '作者：邵观奇','Data cutoff: 24 December 2026' if en else '数据截止日期：2026年12月24日')):bad.append((1,'cover metadata'))
+if not all(normalize(v) in pl[0] for v in (m['title'],'Weltin Shao' if en else '作者：Weltin Shao','Data cutoff: 24 December 2026' if en else '数据截止日期：2026年12月24日')):bad.append((1,'cover metadata'))
 exp=[]
 for i,(ti,un) in enumerate(zip(m['titles'],m['units']),1):
  pg=[j+1 for j,page in enumerate(f) if normalize(ti) in normalize(' '.join(s['text'] for b in page.get_text('dict')['blocks'] if 'lines' in b for li in b['lines'] for s in li['spans'] if 12.1<s['size']<12.7))]

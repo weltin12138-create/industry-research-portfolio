@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English**
 
-Guanqi Shao | Data cutoff: 1 December 2026
+Weltin Shao | Data cutoff: 1 December 2026
 
 Keywords: Semiconductors; Advanced packaging; Packaging materials; Material qualification; Capacity investment; Equity investment
 

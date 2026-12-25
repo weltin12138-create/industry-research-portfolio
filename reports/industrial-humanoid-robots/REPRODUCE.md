@@ -1,6 +1,6 @@
 # Industrial humanoid robots: evidence and reproduction
 
-Author: Guanqi Shao  
+Author: Weltin Shao  
 Data cutoff: 24 December 2026
 
 - [English editable report](README.en.md) and [Chinese original](README.md)

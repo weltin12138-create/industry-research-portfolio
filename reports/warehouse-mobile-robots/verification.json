@@ -7,7 +7,7 @@
     "zh": {
       "pages": 7,
       "bytes": 793049,
-      "sha256": "98ce13deb231ff1cc8eee33b32ee885ceb29679f451b0acdb88974442285e01d",
+      "sha256": "63dc70073ce000ee1639168033eecdeeb4a01d43d9d9a11e46c1f560516e476f",
       "external_urls": 13,
       "page_checks": [
         {
@@ -64,7 +64,7 @@
     "en": {
       "pages": 8,
       "bytes": 316542,
-      "sha256": "0ecc56b266201e2082af5fcc8d2cd7418e86f02158891a0f44bfb75aa981eec9",
+      "sha256": "07d3b9512581d6611c5ec49c975ac4f2efb3b4decd167c6d7356313983736d1a",
       "external_urls": 13,
       "page_checks": [
         {
@@ -130,7 +130,7 @@
     "sheets": 3,
     "formulae": 45,
     "recalculated": true,
-    "sha256": "f0dedb03f8e89b00eca77228c24f84993364a641e093611007dc7e051cfd0583",
+    "sha256": "be03722a95f97cf72e44abf3e2172ead059a05abdc98775923b450cc823e6648",
     "headline_value_assertions": 3
   }
 }

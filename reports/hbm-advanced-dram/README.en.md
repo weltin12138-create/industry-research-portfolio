@@ -1,6 +1,6 @@
 # HBM and Advanced DRAM: Turning AI Server Demand into Deliverable Supply
 
-Author: Guanqi Shao
+Author: Weltin Shao
 Keywords: High-bandwidth memory; Server DRAM; Stack yield; Wafer output; Supply agreements; Capital expenditure
 Data cutoff: December 24, 2026
 

@@ -1,6 +1,6 @@
 # The Economics of Warehouse Mobile Robots: Picking Throughput, Fleet Utilisation and Payback
 
-Author: Guanqi Shao
+Author: Weltin Shao
 Keywords: Warehouse mobile robots; Goods-to-person picking; Order-line throughput; Fleet utilisation; Warehouse management systems; Investment payback
 Data cutoff: December 24, 2026
 

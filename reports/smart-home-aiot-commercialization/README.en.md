@@ -1,6 +1,6 @@
 # Commercialization of Smart Home and AIoT Ecosystems
 
-GUANQI SHAO　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: smart home, AIoT, Matter, device interoperability, cloud services, lifecycle cost
 

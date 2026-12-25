@@ -1,6 +1,6 @@
 # Functional Differentiation and Brand Premiums in Wireless Earbuds
 
-By Guanqi Shao　｜　Data as of December 24, 2026
+By Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Personal audio, True wireless stereo, Open wearable stereo, Active noise cancellation, Audio chips, Brand premium
 

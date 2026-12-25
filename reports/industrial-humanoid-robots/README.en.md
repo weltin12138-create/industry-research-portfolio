@@ -1,6 +1,6 @@
 # Commercializing Industrial Humanoid Robots: From Factory Trials to Delivery at Scale
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Embodied AI, Humanoid robots, Industrial automation, Bipedal mobile manipulation, Robotics as a service, Delivery at scale
 

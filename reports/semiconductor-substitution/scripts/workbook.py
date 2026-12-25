@@ -24,7 +24,7 @@ def numeric(s):
  return s
 def main():
  out=ROOT/'output'/'研究底表与情景复算.xlsx'
- w=xlsxwriter.Workbook(out,{'strings_to_formulas':False,'strings_to_urls':False});w.set_properties({'title':'半导体国产替代研究：底表与复算','author':'邵观奇','comments':'仅成本工作表中的浅黄色输入为作者设定的示例。'})
+ w=xlsxwriter.Workbook(out,{'strings_to_formulas':False,'strings_to_urls':False});w.set_properties({'title':'半导体国产替代研究：底表与复算','author':'Weltin Shao','comments':'仅成本工作表中的浅黄色输入为作者设定的示例。'})
  hdr=w.add_format({'bold':True,'font_color':'#000000','bg_color':'#DCE9E7','text_wrap':True,'valign':'vcenter','bottom':1,'bottom_color':'#7A9999'})
  head=w.add_format({'bold':True,'font_size':17,'font_color':'#000000'})
  body=w.add_format({'valign':'top','font_color':'#000000'});wrap=w.add_format({'valign':'top','text_wrap':True,'font_color':'#000000'})

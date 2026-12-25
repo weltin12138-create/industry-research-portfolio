@@ -1,6 +1,6 @@
 # Consumer AI Smart Glasses: Commercialization and Everyday Utility
 
-By Guanqi Shao　｜　Data as of December 24, 2026
+By Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: AI smart glasses, optical fitting, audio glasses, near-eye displays, user retention, unit economics
 

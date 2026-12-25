@@ -1,0 +1,8 @@
+.card .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.35rem;flex-wrap:wrap}
+.report-metrics{display:inline-flex;align-items:center;justify-content:flex-end;gap:.5rem;margin-inline-start:auto;isolation:isolate;position:relative;z-index:3;font-variant-numeric:tabular-nums;font-size:.75rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink,currentColor)}
+.report-metrics svg{width:1rem;height:1rem;flex:none}.report-views,.report-like{display:inline-flex;align-items:center;gap:.23rem;white-space:nowrap}.report-like{font:inherit;line-height:1;background:transparent;border:0;color:inherit;padding:.28rem .05rem;min-height:1.7rem;min-width:2.05rem;cursor:pointer}.report-like svg{color:#b52b45}.report-like[aria-pressed=true] svg{fill:currentColor}.report-like:disabled{opacity:1;cursor:default}.report-like:focus-visible{outline:2px solid currentColor;outline-offset:2px}.report-like:not(:disabled):hover svg{transform:scale(1.08)}.report-like svg{transition:transform .38s ease,fill .38s ease}
+html[data-theme=dark] .report-like svg{color:#ff8095}@media(prefers-color-scheme:dark){html:not([data-theme=light]) .report-like svg{color:#ff8095}}@media(prefers-reduced-motion:reduce){.report-like svg{transition:none}}
+
+
+.card .card-meta{flex-wrap:nowrap}.card-sector{min-width:0;line-height:1.3}.report-metrics{flex:0 0 auto;gap:clamp(.28rem,.5vw,.55rem)}.report-downloads{display:inline-flex;align-items:center;gap:.23rem;white-space:nowrap}
+@media(max-width:700px){.report-metrics{font-size:.7rem}.report-metrics svg{width:.87rem;height:.87rem}.report-like{min-width:1.8rem}}

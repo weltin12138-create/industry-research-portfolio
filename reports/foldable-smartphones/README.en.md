@@ -1,6 +1,6 @@
 # Technology Upgrades and Scalable Profitability in Foldable Smartphones
 
-GUANQI SHAO　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: foldable smartphones, flexible OLED, ultra-thin glass, precision hinges, manufacturing yield, repair reliability
 

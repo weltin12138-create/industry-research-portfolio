@@ -1,6 +1,6 @@
 # Commercialising Flexible Industrial Picking: From Grasp Success to Cost per Accepted Item
 
-Author: Guanqi Shao
+Author: Weltin Shao
 Keywords: Flexible grasping; Bin picking; Line feeding; Exception handling; Accepted throughput; Cost per accepted item
 Data cutoff: December 24, 2026
 

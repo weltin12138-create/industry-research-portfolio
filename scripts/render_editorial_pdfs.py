@@ -316,12 +316,12 @@ def render(report,lang):
     title_style='font-size:25pt' if (en and (is_chip or len(title)>75)) or (not en and v11 and len(title)>16) else ''
     masthead='Industry Research Report / Semiconductors' if en else '行业研究报告/半导体'
     date='Data cutoff: 1 December 2026' if en else '数据截止日期：2026年12月1日'
-    byline='Guanqi Shao' if en else '作者：邵观奇'
+    byline='Weltin Shao' if en else '作者：Weltin Shao'
     art,theme_css=load_theme(report)
     cover=f'<section class="cover"><span class="folio">{escape(short)}</span><div class="maker">{masthead}</div><h1 style="{title_style}">{headline}</h1><p class="byline">{byline}</p>{keywords}<div class="coverart">{art}</div><p class="pubdate">{date}</p></section>'
     if bdy is not None:cover+=etree.tostring(bdy,encoding='unicode',method='html')
     bodyclass=' class="v6-preview v8-preview v11-preview"' if v11 else ' class="v6-preview v8-preview"'
-    htmltext=f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="UTF-8"><title>{escape(title)}</title><meta name="author" content="Guanqi Shao"><meta name="description" content="Independent industry research; data as of 1 December 2026"></head><body{bodyclass}>'+cover+''.join(etree.tostring(s,encoding='unicode',method='html') for s in sections)+'</body></html>'
+    htmltext=f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="UTF-8"><title>{escape(title)}</title><meta name="author" content="Weltin Shao"><meta name="description" content="Independent industry research; data as of 1 December 2026"></head><body{bodyclass}>'+cover+''.join(etree.tostring(s,encoding='unicode',method='html') for s in sections)+'</body></html>'
     out=report/'output'/f'{canonical}-report-{lang}.pdf';out.parent.mkdir(exist_ok=True)
     HTML(string=htmltext,base_url=report.as_uri()+'/').write_pdf(out,stylesheets=[CSS(string=CSS_BASE+CSS_V6+CSS_V8+(CSS_V11 if v11 else '')+theme_css)])
     finish_render(out,report,lang)

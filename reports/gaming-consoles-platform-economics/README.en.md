@@ -1,6 +1,6 @@
 # A Study of Game Consoles and Handhelds: Hardware Sales, Content Ecosystems and Platform Economics
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Game consoles, gaming handhelds, hardware distribution, content distribution, platform revenue, user lifecycle
 

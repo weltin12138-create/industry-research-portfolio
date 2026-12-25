@@ -58,3 +58,14 @@ The home hero uses an owner-supplied background artwork subsequently edited with
 - 主题回归：安装 Playwright + Chromium 后运行 `python scripts/research_site/check_theme.py`，可用 `CHROMIUM_BIN` 指定浏览器。校验四种屏宽、所有双语文章、主题持久化、跨标签同步、系统偏好变化、无 JS 及正文对比度。另运行 `check_theme_edges.py`，测试 14 屏宽（包含布局断点及中间桌面宽度）的实际图像背景像素对比度、展开菜单边界，以及完整报告目录中的相册圆点控件。
 
 对于采用正文 [n] 与独立编号资料来源列表的报告，网站生成器仅在 HTML 中增加对应引用链接；已签版 Markdown 与原始报告 PDF 不作改写。未裁切的封面在集中的图片权利信息中明确区分。
+
+
+## 完整公开作品集：迁移与访问指标
+
+线上作品集保持双语全文、PDF、工作簿和来源开放。当前署名为 **Weltin Shao**，旧 Release 是原发行版本。
+
+- GitHub Pages 保持 `main /docs`；只迁移网站时，不需要重排源仓库。
+- 独立域名：执行 `python scripts/prepare_static.py --site-url https://实际域名/ --out build/site`。该目录直接包含首页，且 PDF、Excel 和证据 CSV 自动复制至同一站点，不依赖跨境 raw GitHub 下载。开启 HTTPS 并为子目录启用 index.html。域名生效后核对 canonical、sitemap.xml、/en/、报告下载与移动端。
+- 共享阅读量与喜欢次数：发布真实服务后在 `assets/engagement-config.js` 配置同源前缀（例如 `/api/v1`），并只在服务器保管密钥与持久数据库。未配置时数字显示“—”，不计零、不伪造互动。当前服务契约：GET /reports 读取匿名访问者的累计数据；POST /reports/:slug/view 以 event_id（UUIDv4）上报实际阅读；PUT /reports/:slug/like 设置想要的点赞状态。浏览器仅以服务器响应更新数字，支持撤销。
+
+阅读含主动展开并看到简介、停留至悬浮简介完整显示，或进入可见正文；只展示卡片不计；同一浏览器主动关闭后重看、再次访问或刷新正文均可新增阅读。连续看同一份简介/同一页的技术重复上报不会计多次。下载量指在站点点击本篇中文或英文 PDF，不是传输完成；重复真实点击允许重新计数，网络重发按同一 event_id 幂等，直接从GitHub或复制直链下载不计。POST /reports/:slug/download 的 JSON 参数为 language（zh 或 en）及 event_id（UUIDv4），返回值与列表另含 downloads。

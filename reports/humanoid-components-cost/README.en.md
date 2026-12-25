@@ -1,6 +1,6 @@
 # Embodied AI: Core Component Supply Chains and Manufacturing Costs
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Embodied AI, Precision reducers, Joint actuators, Screw drives, Force sensing, Manufacturing costs
 

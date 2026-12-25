@@ -1,6 +1,6 @@
 # 国产 AI 加速器的商业化质量研究｜投资摘要
 
-邵观奇 · 独立行业研究 · 数据截至 2026 年 12 月 1 日
+Weltin Shao · 独立行业研究 · 数据截至 2026 年 12 月 1 日
 
 2025 年寒武纪、壁仞收入分别同比增长 453.21% 和 207.2%。但商业化成长阶段的经营判断需要把客户覆盖、付费复购、跨客户交付成本及资金安排放在一起分析。
 
@@ -14,7 +14,7 @@
 
 # Commercialization Quality of China's Domestic AI Accelerators | Investment brief
 
-Guanqi Shao · Independent industry research · Data cutoff: 1 December 2026
+Weltin Shao · Independent industry research · Data cutoff: 1 December 2026
 
 Cambricon and Biren reported year-on-year revenue growth of 453.21% and 207.2% in 2025. Assessing growth-stage commercialization brings together independent customer breadth, paid follow-on purchases, deployment costs across customers and funding arrangements.
 

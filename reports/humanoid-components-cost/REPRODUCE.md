@@ -1,6 +1,6 @@
 # Reproduce this bilingual report
 
-**Embodied AI: Core Component Supply Chains and Manufacturing Costs** — Guanqi Shao. Research data cutoff: 24 December 2026.
+**Embodied AI: Core Component Supply Chains and Manufacturing Costs** — Weltin Shao. Research data cutoff: 24 December 2026.
 
 The two editable Markdown reports share the same source ledger, CSV evidence, model assumptions, and formula-based workbook. Public disclosures, author experiments, and author-designed scenarios are distinguished in the reports. The original research data and Chinese PDF were kept unchanged when the English edition was added. The cover photograph is retained under its own license; see [PHOTO-CREDIT.md](PHOTO-CREDIT.md) for the original author, publication URL, exact crop and license.
 

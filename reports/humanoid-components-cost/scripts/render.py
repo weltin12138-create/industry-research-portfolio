@@ -184,7 +184,7 @@ def render(lang="zh"):
             kw=[x.strip() for x in re.split('[、，,;；]', re.sub(r'^(关键词|Keywords)[：:]','',val)) if x.strip()]
             assert len(kw)==6 and not list(e.iter('a')), kw
             continue
-        if sec is None and e.tag=='p' and any(x in val for x in ('作者：','数据截止','数据截至','Data cutoff','Data as of','Guanqi Shao')):continue
+        if sec is None and e.tag=='p' and any(x in val for x in ('作者：','数据截止','数据截至','Data cutoff','Data as of','Weltin Shao')):continue
         if e.tag=='h2':
             classes=['chapter']
             if '研究范围' in val or re.match(r'^Research scope|^Scope and|^Scope,',val,re.I): classes+=['methods']
@@ -234,7 +234,7 @@ def render(lang="zh"):
     headline=escape(title).replace(': ',':<br>',1) if en else escape(title).replace('：','：<br>',1)
     if en and cfg.get('cover_break_after_en'):
         headline=headline.replace(escape(cfg['cover_break_after_en']),escape(cfg['cover_break_after_en'])+'<br>',1)
-    author='Guanqi Shao' if en else '作者：邵观奇'
+    author='Weltin Shao' if en else '作者：Weltin Shao'
     cutoff=cfg.get('cutoff_en','Data cutoff: 24 December 2026') if en else '数据截止日期：'+cfg['cutoff_cn']
     kw_prefix='Keywords: ' if en else '关键词：';sep=', ' if en else '、'
     kw_html=sep.join('<span class="term">'+escape(v)+'</span>' for v in kw)

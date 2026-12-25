@@ -1,6 +1,6 @@
 # The Commercialization of Smart Wearables: Health Features, Device Economics and Recurring Services
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Smartwatches, Wrist bands, Smart rings, Health monitoring, Sports technology, Subscription services
 

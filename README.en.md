@@ -4,13 +4,15 @@
 
 **Independent industry research · Public-source data · Reproducible financial models**
 
-A personal research portfolio by Guanqi Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
+A personal research portfolio by Weltin Shao. The work examines industry development and commercialization through company disclosures, regulatory filings and other public sources, connecting technical capabilities with customer procurement, cost structures and cash flow.
 
 The portfolio brings together a growing collection of industry research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
 **Browse by industry:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md)
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
+
+[下载当前署名版 / Current edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-shao-portfolio-2026-12-25) · [SHA-256](output/SHA256SUMS.txt)
 
 ## Featured research
 

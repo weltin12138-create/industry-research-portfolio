@@ -17,7 +17,7 @@ def fmt(v):
 class Writer:
     def __init__(self,p):
         self.w=xlsxwriter.Workbook(str(p),{'strings_to_urls':False,'strings_to_formulas':False})
-        self.w.set_properties({'title':'Independent industry research — evidence and scenario models','author':'Guanqi Shao','comments':'Research cutoff 2026-12-01. Scenario models are illustrative.'})
+        self.w.set_properties({'title':'Independent industry research — evidence and scenario models','author':'Weltin Shao','comments':'Research cutoff 2026-12-01. Scenario models are illustrative.'})
         self.head=self.w.add_format({'bold':True,'font_color':'#172B35','bg_color':'#E5EFED','text_wrap':True,'valign':'top','bottom':1,'bottom_color':'#9DB5B1'})
         self.txt=self.w.add_format({'text_wrap':True,'valign':'top'})
         self.inp=self.w.add_format({'font_color':'#134E74','bg_color':'#F1F7FA','num_format':'#,##0.00;[Red](#,##0.00)','valign':'top'})

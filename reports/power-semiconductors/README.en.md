@@ -1,6 +1,6 @@
 # The Economics of Power Semiconductors: How SiC and GaN Win Customer Designs
 
-Author: Guanqi Shao
+Author: Weltin Shao
 Keywords: Power semiconductors; Silicon carbide; Gallium nitride; Traction inverters; Power efficiency; Capacity utilisation
 Data cutoff: December 24, 2026
 

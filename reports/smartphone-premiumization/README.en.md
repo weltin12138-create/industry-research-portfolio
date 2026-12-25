@@ -1,6 +1,6 @@
 # Premiumization in the Smartphone Market: Product Mix, Channels and Profitability
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Smartphones, Premium market, Average selling price, Product mix, Retail channels, After-sales service
 

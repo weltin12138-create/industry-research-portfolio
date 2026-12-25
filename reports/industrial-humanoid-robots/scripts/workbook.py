@@ -30,7 +30,7 @@ def calc_tco(r):
 
 class Book:
  def __init__(self,p):
-  self.w=X.Workbook(p,{'strings_to_urls':False,'strings_to_formulas':False});self.w.set_properties({'title':'工业人形机器人研究 · 证据与复算','author':'邵观奇','comments':'公开证据与作者假设单独列示。'})
+  self.w=X.Workbook(p,{'strings_to_urls':False,'strings_to_formulas':False});self.w.set_properties({'title':'工业人形机器人研究 · 证据与复算','author':'Weltin Shao','comments':'公开证据与作者假设单独列示。'})
   self.h=self.w.add_format({'bold':True,'bg_color':'#F3F0E5','font_color':'#000000','text_wrap':True,'valign':'vcenter','bottom':1,'bottom_color':'#728087'})
   self.f=self.w.add_format({'bg_color':'#E8F0EC','font_color':'#000000','num_format':'#,##0.0000;-#,##0.0000;0.0000'})
   self.i=self.w.add_format({'bg_color':'#FFF1CD','font_color':'#000000','num_format':'#,##0.####;-#,##0.####;0'})

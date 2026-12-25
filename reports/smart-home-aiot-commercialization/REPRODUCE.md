@@ -1,6 +1,6 @@
 # Reproduction / 复现说明
 
-Commercialization of Smart Home and AIoT Ecosystems — Guanqi Shao. Data cutoff: 24 December 2026.
+Commercialization of Smart Home and AIoT Ecosystems — Weltin Shao. Data cutoff: 24 December 2026.
 
 Both language editions use the same public sources, CSV evidence, editable SVG charts and scenario inputs. The workbook contains formulas and an explicit comparison against the CSV results. The photo files retain their individual licenses: see [PHOTO-CREDIT.md](PHOTO-CREDIT.md).
 

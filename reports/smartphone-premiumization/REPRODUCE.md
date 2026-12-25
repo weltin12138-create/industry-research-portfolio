@@ -1,6 +1,6 @@
 # Reproduction / 复现说明
 
-Premiumization in the Smartphone Market: Product Mix, Channels and Profitability — Guanqi Shao. Data cutoff: 24 December 2026.
+Premiumization in the Smartphone Market: Product Mix, Channels and Profitability — Weltin Shao. Data cutoff: 24 December 2026.
 
 Both language editions use the same public sources, CSV evidence, editable SVG charts and scenario inputs. The workbook contains formulas and an explicit comparison against the CSV results. The photo files retain their individual licenses: see [PHOTO-CREDIT.md](PHOTO-CREDIT.md).
 

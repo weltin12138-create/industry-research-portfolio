@@ -1,6 +1,6 @@
 # A Study of Robot Vacuum Globalization: Overseas Channels, Cleaning Performance and Operating Returns
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Robot vacuums, smart cleaning, overseas channels, cleaning reliability, tariffs and exchange rates, working capital
 

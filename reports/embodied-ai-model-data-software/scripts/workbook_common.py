@@ -22,7 +22,7 @@ def checkvalue(a,b):
 class Book:
  def __init__(self,root,p,title):
   self.root=root;self.w=X.Workbook(p,{'strings_to_urls':False,'strings_to_formulas':False})
-  self.w.set_properties({'title':title,'author':'邵观奇','comments':'公开披露与作者假设明确区分。'})
+  self.w.set_properties({'title':title,'author':'Weltin Shao','comments':'公开披露与作者假设明确区分。'})
   self.head=self.w.add_format({'bold':True,'bg_color':'#F0EBE4','text_wrap':True,'valign':'vcenter','font_color':'#000000','bottom':1,'bottom_color':'#A49AA3'})
   self.raw=self.w.add_format({'num_format':'#,##0.####;-#,##0.####;0','font_color':'#000000'})
   self.input=self.w.add_format({'bg_color':'#FFF1CA','num_format':'#,##0.####;-#,##0.####;0','font_color':'#000000'})

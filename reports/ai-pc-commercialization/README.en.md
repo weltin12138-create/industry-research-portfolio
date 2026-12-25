@@ -1,6 +1,6 @@
 # AI PC Replacement Demand and On-Device AI Commercialization
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: AI PCs, PC replacement, on-device inference, neural processing units, hybrid AI, PC profitability
 

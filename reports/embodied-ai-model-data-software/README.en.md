@@ -1,6 +1,6 @@
 # Commercializing Embodied AI Models, Training Data, and Software Platforms
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Embodied AI, Robot foundation models, Vision-language-action models, Training data, Simulation-based validation, Industrial software
 

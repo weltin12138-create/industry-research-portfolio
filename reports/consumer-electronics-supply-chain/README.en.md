@@ -1,6 +1,6 @@
 # Precision Manufacturing and Bargaining Power in Consumer Electronics
 
-Guanqi Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 24, 2026
 
 Keywords: Consumer electronics, precision manufacturing, supply chain bargaining power, customer concentration, working capital, production-line investment
 
