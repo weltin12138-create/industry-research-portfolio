@@ -25,7 +25,8 @@ function Icon({ name }) {
 }
 function Album({ items, parent, en, onReady }) {
   const n = items.length, root = useRef(null);
-  const [selected, setSelected] = useState(Math.min(2,n-1));
+  const [cursor, setCursor] = useState(Math.min(2,n-1));
+  const selected = modulo(cursor,n);
   const reduced = useReduced(), [playing,setPlaying] = useState(!reduced);
   const [span, setSpan] = useState(() => window.innerWidth < 600 ? 3 : 5);
   const [pointing,hover] = useState(false), [focusWithin,focus] = useState(false);
@@ -33,9 +34,6 @@ function Album({ items, parent, en, onReady }) {
   const [documentVisible,setDocumentVisible] = useState(!document.hidden);
   const [announce,setAnnounce] = useState(false);
   const refocus = useRef(false), touchStart=useRef(null), blockClick=useRef(0);
-  const start = Math.floor(selected / span) * span;
-  const indexes = Array.from({length: Math.min(span,n)}, (_,i) => modulo(start+i,n));
-  const local = indexes.indexOf(selected);
   const words = en ? {
     group:'Featured research covers',prev:'Previous report',next:'Next report',
     play:'Play the gallery',pause:'Pause the gallery'
@@ -61,8 +59,8 @@ function Album({ items, parent, en, onReady }) {
   const step = useCallback((delta, moveFocus=false, manual=true) => {
     refocus.current=moveFocus;
     setAnnounce(manual);
-    setSelected(prev=>modulo(prev+delta,n));
-  },[n]);
+    setCursor(prev=>prev+delta);
+  },[]);
   useEffect(()=>{
     if(!playing||!documentVisible||!visible||((pointing||focusWithin)&&!override))return;
     const t=setTimeout(()=>step(1,false,false),5000);
@@ -76,10 +74,23 @@ function Album({ items, parent, en, onReady }) {
       root.current.querySelector('[data-report-index="'+selected+'"]')?.focus({preventScroll:true});
     }
   },[selected,playing,parent]);
-  function manualSelect(slot){
-    const idx=indexes[slot];if (idx == null || idx === selected) return;
-    setAnnounce(true);setSelected(idx);
-  }
+  useEffect(()=>{
+    const stage=root.current.querySelector('.wr-accordion__stage');if(!stage)return;
+    let total=0,last=0,taken=false,sign=0;
+    const wheel=e=>{
+      if(e.ctrlKey||e.metaKey)return;
+      const dx=e.shiftKey && !e.deltaX ? e.deltaY : e.deltaX;
+      if(!dx||(!e.shiftKey&&Math.abs(dx)<=Math.abs(e.deltaY)*1.35))return;
+      const now=performance.now(),dir=Math.sign(dx);
+      if(now-last>180||dir!==sign){total=0;taken=false;}
+      last=now;sign=dir;e.preventDefault();
+      if(taken)return;
+      total+=Math.abs(dx)*(e.deltaMode===1?16:e.deltaMode===2?stage.clientWidth:1);
+      if(total>=28){taken=true;step(dir);}
+    };
+    stage.addEventListener('wheel',wheel,{passive:false});
+    return ()=>stage.removeEventListener('wheel',wheel);
+  },[step]);
   return <div className="wr-accordion" ref={root} data-motion-album="" 
     onPointerEnter={e=>{if(e.pointerType==='mouse'){hover(true);setOverride(false);}}}
     onPointerLeave={e=>{if(e.pointerType==='mouse'){hover(false);setOverride(false);}}}
@@ -90,10 +101,10 @@ function Album({ items, parent, en, onReady }) {
       onPointerCancel={()=>{touchStart.current=null;}}
       onPointerUpCapture={e=>{const p=touchStart.current;touchStart.current=null;if(!p||p.id!==e.pointerId)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.45){blockClick.current=performance.now()+440;step(dx<0?1:-1);}}}
       onClickCapture={e=>{if(performance.now()<blockClick.current){e.preventDefault();e.stopPropagation();}}}>
-      <AccordionGallery items={indexes.map(i=>items[i])} defaultIndex={2} activeIndex={local}
-        onActiveChange={manualSelect} onStep={step} reducedMotion={reduced} groupLabel={words.group}
-        expandRatio={0.52} trigger="hover" overlayColor="#0b0b0c" accentColor="#e9f5ef"
-        duration={0.65} radius={19} gap={span===3?7:10} height="var(--wr-album-height)"/>
+      <AccordionGallery items={items} cursor={cursor} span={span} onStep={step}
+        reducedMotion={reduced} groupLabel={words.group} expandRatio={.52}
+        overlayColor="#0b0b0c" accentColor="#e9f5ef" duration={.72}
+        radius={19} gap={span===3?7:10} height="var(--wr-album-height)"/>
       <div className="wr-accordion__edge-controls">
         <button type="button" className="wr-album-edge wr-album-prev" data-album-prev="" onClick={()=>step(-1)} aria-label={words.prev}><Icon name="prev"/></button>
         <button type="button" className="wr-album-edge wr-album-next" data-album-next="" onClick={()=>step(1)} aria-label={words.next}><Icon name="next"/></button>

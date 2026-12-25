@@ -1,239 +1,83 @@
 'use client';
 
-import { useRef, useEffect, useState, useCallback, useLayoutEffect } from 'react';
-import { gsap } from 'gsap';
-
+import {useLayoutEffect, useRef} from 'react';
+import {gsap} from 'gsap';
 import './AccordionGallery.css';
 
-// Adapted from the supplied React Bits JS-CSS source. Production items come from
-// the statically generated report links; never fetch demo imagery.
+const wrap=(i,n)=>((i%n)+n)%n;
 
-const AccordionGallery = ({
-  items = [],
-  activeIndex,
-  onActiveChange,
-  onStep,
-  groupLabel = 'Research album',
-  reducedMotion = false,
-  defaultIndex = 2,
-  accentColor = '#ffffff',
-  overlayColor = '#060010',
-  textColor = '#ffffff',
-  height = 460,
-  gap = 10,
-  radius = 16,
-  expandRatio = 0.52,
-  orientation = 'horizontal',
-  duration = 0.6,
-  ease = 'power3.out',
-  parallax = 0.5,
-  tilt = 8,
-  stagger = 0.06,
-  trigger = 'hover',
-  showLabels = true,
-  grayscale = true,
-  className = ''
-}) => {
-  const rootRef = useRef(null);
-  const panelRefs = useRef([]);
-  const mediaRefs = useRef([]);
-  const barRefs = useRef([]);
-  const textRefs = useRef([]);
-  const tlRef = useRef(null);
-  const firstRunRef = useRef(true);
-  const mediaSizeRef = useRef(320);
-
-  const vertical = orientation === 'vertical';
-  const count = items.length;
-  const [localActive, setLocalActive] = useState(Math.min(Math.max(defaultIndex, 0), count - 1));
-  const active = activeIndex ?? localActive;
-  const setActive = i => { if (activeIndex == null) setLocalActive(i); onActiveChange?.(i); };
-  const prefersReduced = reducedMotion;
-  const touchFirst = useRef(-1);
-
-  const applyLayout = useCallback(
-    animate => {
-      const panels = panelRefs.current;
-      if (!panels.length) return;
-
-      const r = Math.min(Math.max(expandRatio, 0.2), 0.9);
-      const grow = count > 1 ? (r * (count - 1)) / (1 - r) : 1;
-      const mediaSize = mediaSizeRef.current;
-
-      tlRef.current?.kill();
-      const dur = animate && !prefersReduced ? duration : 0;
-      const tl = gsap.timeline();
-
-      panels.forEach((panel, i) => {
-        if (!panel) return;
-        const isActive = i === active;
-        const media = mediaRefs.current[i];
-        const bar = barRefs.current[i];
-        const text = textRefs.current[i];
-
-        const rot = isActive ? 0 : i < active ? tilt : -tilt;
-        const rotProp = vertical ? { rotateX: -rot } : { rotateY: rot };
-
-        tl.to(panel, { flexGrow: isActive ? grow : 1, ...rotProp, duration: dur, ease }, 0);
-
-        if (media) {
-          const drift = Math.max(-1.5, Math.min(1.5, active - i));
-          const shift = drift * parallax * mediaSize * 0.06;
-          const gray = grayscale ? (isActive ? 0 : 1) : 0;
-          tl.to(
-            media,
-            {
-              xPercent: -50,
-              yPercent: -50,
-              x: vertical ? 0 : isActive ? 0 : shift,
-              y: vertical ? (isActive ? 0 : shift) : 0,
-              '--ag-gray': gray,
-              '--ag-dim': isActive ? 0 : 0.35,
-              duration: dur,
-              ease
-            },
-            0
-          );
+// Adaptation of the supplied React Bits AccordionGallery. Virtual positions, not
+// report IDs or viewport slots, key each cover as it moves around the ring.
+// One off-stage cover at either end lets both edges travel without a hard cut.
+export default function AccordionGallery({items,cursor,onStep,groupLabel,reducedMotion,
+  span=5,height=460,gap=10,radius=16,expandRatio=.52,duration=.72,
+  ease='power2.inOut',parallax=.5,tilt=8,accentColor='#ffffff',
+  overlayColor='#060010',textColor='#ffffff'}) {
+  const root=useRef(null), previous=useRef(null), tl=useRef(null);
+  const half=(span-1)/2, positions=Array.from({length:span+2},(_,i)=>cursor+i-half-1);
+  useLayoutEffect(()=>{
+    const el=root.current;
+    const render=(animate)=>{
+      const width=el.clientWidth;if(!width)return;
+      const available=width-gap*(span-1);
+      const wide=available*expandRatio, slim=(available-wide)/(span-1);
+      const offset=d=>d===0?0:Math.sign(d)*((wide+slim)/2+gap+(Math.abs(d)-1)*(slim+gap));
+      const before=previous.current;
+      const motion=animate&&!reducedMotion&&before!=null&&before!==cursor;
+      const dt=motion?duration:0;
+      tl.current?.kill();
+      const line=gsap.timeline();tl.current=line;
+      el.style.setProperty('--ag-media-size',Math.ceil(wide*1.22)+'px');
+      for(const panel of el.children) {
+        const pos=Number(panel.dataset.position), d=pos-cursor;
+        const media=panel.querySelector('.ag-panel__media');
+        const label=panel.querySelector('.ag-panel__label');
+        const shape=v=>({x:offset(v),xPercent:-50,width:v===0?wide:slim,rotationY:v===0?0:-Math.sign(v)*tilt});
+        const photo=v=>({xPercent:-50,yPercent:-50,
+          x:-Math.max(-1.5,Math.min(1.5,v))*parallax*wide*.075,
+          '--ag-gray':v===0?0:1});
+        if(!panel.dataset.placed) {
+          const from=motion?pos-before:d;
+          gsap.set(panel,shape(from));gsap.set(media,photo(from));
+          gsap.set(label,{autoAlpha:from===0?1:0,x:from===0?0:-10});
+          panel.dataset.placed='1';
         }
-
-        if (showLabels && bar && text) {
-          if (isActive) {
-            tl.to([bar, text], { opacity: 1, x: 0, duration: dur, ease, stagger: prefersReduced ? 0 : stagger }, 0);
-          } else {
-            tl.to([bar, text], { opacity: 0, x: -14, duration: dur * 0.6, ease }, 0);
-          }
-        }
-      });
-
-      tlRef.current = tl;
-    },
-    [
-      active,
-      count,
-      expandRatio,
-      duration,
-      ease,
-      vertical,
-      tilt,
-      parallax,
-      grayscale,
-      showLabels,
-      stagger,
-      prefersReduced
-    ]
-  );
-
-  useLayoutEffect(() => {
-    const el = rootRef.current;
-    if (!el) return;
-
-    const measure = () => {
-      const rect = el.getBoundingClientRect();
-      const total = vertical ? rect.height : rect.width;
-      const usable = Math.max(total - gap * (count - 1), 120);
-      const size = Math.max(140, usable * Math.min(Math.max(expandRatio, 0.2), 0.9) * 1.22);
-      mediaSizeRef.current = size;
-      el.style.setProperty('--ag-media-size', `${size}px`);
-      applyLayout(!firstRunRef.current);
+        line.to(panel,{...shape(d),duration:dt,ease},0);
+        line.to(media,{...photo(d),duration:dt,ease},0);
+        line.to(label,{autoAlpha:d===0?1:0,x:d===0?0:-10,duration:dt*.85,ease},0);
+      }
+      previous.current=cursor;
     };
-
-    measure();
-    if (!window.ResizeObserver) { window.addEventListener('resize', measure); return () => window.removeEventListener('resize', measure); }
-    const ro = new ResizeObserver(measure);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, [applyLayout, gap, count, expandRatio, vertical]);
-
-  useEffect(() => {
-    applyLayout(!firstRunRef.current);
-    firstRunRef.current = false;
-  }, [applyLayout]);
-
-  useEffect(
-    () => () => {
-      tlRef.current?.kill();
-    },
-    []
-  );
-
-  const handleEnter = (i, e) => {
-    if (trigger === 'hover' && e.pointerType === 'mouse') setActive(i);
-  };
-
-  const handleClick = (i, e) => {
-    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    // Touching a collapsed panel selects it; touching again opens its report.
-    if (i !== active || touchFirst.current === i) {
-      touchFirst.current = -1;
-      e.preventDefault();
-      setActive(i);
-    }
-  };
-
-  const handleKeyDown = (i, e) => {
-    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
-      e.preventDefault();
-      if (onStep) onStep(1, true); else setActive((i + 1) % count);
-    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
-      e.preventDefault();
-      if (onStep) onStep(-1, true); else setActive((i - 1 + count) % count);
-    }
-  };
-
-  return (
-    <div
-      ref={rootRef}
-      className={`accordion-gallery${vertical ? ' accordion-gallery--vertical' : ''}${className ? ` ${className}` : ''}`}
-      style={{
-        '--ag-accent': accentColor,
-        '--ag-overlay': overlayColor,
-        '--ag-text': textColor,
-        '--ag-gap': `${gap}px`,
-        '--ag-radius': `${radius}px`,
-        height: typeof height === "string" ? height : (vertical ? `${Math.round(height * 1.6)}px` : `${height}px`)
-      }}
-      role="group"
-      aria-label={groupLabel}
-    >
-      {items.map((item, i) => {
-        const isActive = i === active;
-        const Tag = item.link ? 'a' : 'div';
-        return (
-          <Tag
-            key={i}
-            ref={el => { panelRefs.current[i] = el; }}
-            className={`ag-panel${isActive ? ' ag-panel--active' : ''}`}
-            style={{ borderRadius: `${radius}px` }}
-            href={item.link || undefined}
-            onClick={e => handleClick(i, e)}
-            onPointerEnter={e => handleEnter(i, e)}
-            onPointerDown={e => { touchFirst.current = (e.pointerType === 'touch' || e.pointerType === 'pen') && i !== active ? i : -1; }}
-            onFocus={e => { if (e.currentTarget.matches(':focus-visible')) setActive(i); }}
-            onKeyDown={e => handleKeyDown(i, e)}
-            data-report-index={item.index}
-            tabIndex={0}
-            aria-current={isActive ? 'true' : undefined}
-            aria-label={item.linkLabel || item.label}
-          >
-            <span className="ag-panel__frame">
-              <span className="ag-panel__media" ref={el => { mediaRefs.current[i] = el; }}>
-                <img src={item.image} alt={item.alt || item.label || ''} draggable="false" />
-              </span>
-              <span className="ag-panel__overlay" aria-hidden="true" />
-            </span>
-            {showLabels && (
-              <span className="ag-panel__label" aria-hidden="true">
-                <span className="ag-panel__bar" ref={el => { barRefs.current[i] = el; }} />
-                <span className="ag-panel__text" ref={el => { textRefs.current[i] = el; }}>
-                  {item.label}
-                </span>
-              </span>
-            )}
-          </Tag>
-        );
-      })}
-    </div>
-  );
-};
-
-export default AccordionGallery;
+    render(true);
+    // Ignore ResizeObserver's initial callback: it must not finish a running
+    // turn early. Apply size changes before the next paint without animating.
+    let w=el.clientWidth;
+    const resize=()=>{const next=el.clientWidth;if(w!==next){w=next;render(false);}};
+    const ro=window.ResizeObserver?new ResizeObserver(resize):null;
+    if(ro)ro.observe(el);else window.addEventListener('resize',resize);
+    return ()=>{ro?.disconnect();window.removeEventListener('resize',resize);tl.current?.kill();};
+  },[cursor,span,gap,reducedMotion,expandRatio,duration,ease,parallax,tilt]);
+  return <div ref={root} className="accordion-gallery accordion-gallery--wheel"
+    role="group" aria-label={groupLabel}
+    style={{'--ag-accent':accentColor,'--ag-overlay':overlayColor,'--ag-text':textColor,
+      '--ag-gap':gap+'px','--ag-radius':radius+'px',height}}>
+    {positions.map(pos=>{
+      const d=pos-cursor,i=wrap(pos,items.length),item=items[i];
+      const active=d===0,buffer=Math.abs(d)>half;
+      return <a key={pos} href={item.link} data-position={pos}
+        data-report-index={buffer?undefined:i} data-wheel-buffer={buffer?'true':undefined}
+        className={'ag-panel'+(active?' ag-panel--active':'')}
+        tabIndex={active?0:-1} aria-current={active?'true':undefined}
+        aria-hidden={buffer?'true':undefined} aria-label={item.linkLabel||item.label}
+        onClick={e=>{if(!active&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();onStep(d);}}}
+        onKeyDown={e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();onStep(e.key==='ArrowRight'?1:-1,true);}}}>
+        <span className="ag-panel__frame"><span className="ag-panel__media">
+          <img src={item.image} alt={item.alt||item.label} draggable="false"/>
+        </span><span className="ag-panel__overlay" aria-hidden="true"/></span>
+        <span className="ag-panel__label" aria-hidden="true">
+          <span className="ag-panel__bar"/><span className="ag-panel__text">{item.label}</span>
+        </span>
+      </a>;
+    })}
+  </div>;
+}

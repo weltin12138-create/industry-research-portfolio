@@ -23,3 +23,14 @@
 .wr-album-sr{position:absolute;width:1px;height:1px;margin:-1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
 @media(max-width:650px){.wr-accordion{--wr-album-height:clamp(197px,52vw,282px);padding-top:.6rem}.wr-accordion .ag-panel__bar{height:19px;width:2px}.wr-accordion__toolbar{margin-top:1px}}
 @media(prefers-reduced-motion:reduce){.wr-accordion *{transition:none!important;animation:none!important}}
+/* The widened cover always settles at 50%; neighbours travel through the
+   viewport instead of expanding in their old slots. Offstage buffers are inert. */
+.wr-accordion .accordion-gallery--wheel{display:block;overflow:hidden;overflow:clip;padding:0}
+.wr-accordion .accordion-gallery--wheel .ag-panel{position:absolute;left:50%;top:0;bottom:0;margin:0;will-change:transform,width}
+.wr-accordion .accordion-gallery--wheel .ag-panel[data-wheel-buffer]{pointer-events:none}
+.wr-accordion .accordion-gallery--wheel .ag-panel:focus-visible{outline-offset:-3px}
+.wr-accordion .accordion-gallery--wheel .ag-panel__bar,.wr-accordion .accordion-gallery--wheel .ag-panel__text{opacity:1}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .wr-accordion .ag-panel__media img{transition:transform .55s cubic-bezier(.2,.65,.25,1)}
+  .wr-accordion .ag-panel:hover .ag-panel__media img{transform:scale(1.03)}
+}
