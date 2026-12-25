@@ -1,0 +1,11 @@
+/* Only the decorative layers are enhanced; the artwork and original heading are always in the document. */
+.hero .hero-copy{position:relative}
+.wm-rays-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.44;mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 78%,transparent 100%)}
+html[data-theme=dark] .wm-rays-layer{opacity:.64}
+.wm-hero-title{position:absolute;z-index:1;visibility:hidden;pointer-events:none}
+.wm-hero-title.is-painted{visibility:visible}
+.wm-tech-line{position:absolute;left:-5.5556%;width:111.1112%;pointer-events:auto}
+.wm-tech-line .tech-text{position:absolute;inset:0}
+.hero h1.wm-title-rendered{opacity:0}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}
+@media print{.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}

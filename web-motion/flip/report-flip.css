@@ -1,0 +1,65 @@
+/* Layout: the theme owns the report shelf. Only its photograph turns; the
+   article, metadata, native disclosure and ordinary direct links stay still. */
+.card-media {
+  --wr-flip-bg: #f1f0e9;
+  --wr-flip-fg: #16292b;
+  --wr-flip-accent: #365e59;
+}
+html[data-theme="dark"] .card-media {
+  --wr-flip-bg: #1c1c1e;
+  --wr-flip-fg: #f5f5f5;
+  --wr-flip-accent: #9ad6cc;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .card-media {
+    --wr-flip-bg: #1c1c1e;
+    --wr-flip-fg: #f5f5f5;
+    --wr-flip-accent: #9ad6cc;
+  }
+}
+.card-media .wr-flip-host { position:absolute; inset:0; visibility:hidden; }
+.card-media[data-flip-ready="true"] { overflow:visible; background:transparent; min-height:192px; }
+.card-media[data-flip-ready="true"] .wr-flip-host { visibility:visible; }
+.card-media[data-flip-ready="true"] > .card-image,
+.card-media[data-flip-ready="true"] > .card-peek { display:none !important; }
+.wr-flip-group, .wr-flip-host .flip-card { display:block; width:100%; height:100%; }
+.wr-flip-group { position:relative; container-type:inline-size; }
+.wr-flip-host .flip-card:focus-visible,
+.wr-flip-host .wr-flip-read:focus-visible { outline:2px solid var(--focus, #308781); outline-offset:3px; }
+.wr-flip-host .flip-card__shadow { max-height:85%; opacity:.25; }
+.wr-flip-host .wr-flip-photo,
+.card-media[data-flip-ready="true"]:hover .wr-flip-photo {
+  margin:0; display:block; width:100%; height:100%; object-fit:cover; transform:none;
+}
+.wr-flip-hint {
+  position:absolute; right:.8rem; bottom:.75rem; display:inline-flex; align-items:center;
+  gap:.36rem; padding:.3rem .53rem; border:1px solid rgba(255,255,255,.32); border-radius:1rem;
+  background:rgba(9,22,23,.78); color:white; font:600 .70rem/1.25 system-ui,sans-serif; letter-spacing:.01em;
+}
+.wr-flip-hint svg { width:.94rem; height:.94rem; }
+.wr-flip-back {
+  box-sizing:border-box; display:flex; height:100%; flex-direction:column; justify-content:center;
+  padding:1rem clamp(1rem,5cqi,1.75rem) 3rem; gap:.45rem;
+  background:linear-gradient(135deg, color-mix(in srgb,var(--accent,#347b70) 8%,var(--wr-flip-bg)),var(--wr-flip-bg) 72%);
+}
+.wr-flip-overline { color:var(--wr-flip-accent); font:650 .67rem/1.25 system-ui,sans-serif; letter-spacing:.1em; }
+.wr-flip-back .wr-flip-summary {
+  margin:0; color:var(--wr-flip-fg); font-size:clamp(.84rem,3.8cqi,1.15rem); line-height:1.52;
+  text-wrap:pretty; overflow-wrap:anywhere;
+}
+.wr-flip-read {
+  position:absolute; z-index:2; bottom:.55rem; left:clamp(1rem,5cqi,1.75rem);
+  display:inline-flex; gap:.5rem; align-items:center; min-height:36px;
+  width:max-content; max-width:90%; color:var(--wr-flip-accent); font-size:.82rem; font-weight:700;
+}
+.wr-flip-read:visited {color:var(--wr-flip-accent);}
+.wr-flip-group[data-showing="back"] .wr-flip-read {animation:wr-flip-reveal .72s ease-out both;}
+@keyframes wr-flip-reveal {0%,35% {opacity:0;} 100% {opacity:1;} }
+@media (prefers-reduced-motion: reduce) {
+  .wr-flip-group[data-showing="back"] .wr-flip-read {animation:none;}
+  .wr-flip-host .flip-card__glare {display:none;}
+}
+@media print {
+  .card-media[data-flip-ready="true"] .wr-flip-host {display:none;}
+  .card-media[data-flip-ready="true"] > .card-image {display:block !important;}
+}

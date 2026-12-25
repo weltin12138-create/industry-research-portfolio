@@ -70,6 +70,16 @@
     media?.addEventListener('pointerleave',()=>{hoverActive=false;closePeek();});
     card.addEventListener('focusin',e=>{if(e.target.closest('.card-image,.card-title')){focusActive=true;schedulePeek();}});
     card.addEventListener('focusout',e=>{if(!e.relatedTarget || !card.contains(e.relatedTarget) || !e.relatedTarget.closest?.('.card-image,.card-title a')){focusActive=false;closePeek();}});
+    // The reverse of a report cover is another explicit summary-reading surface.
+    let flipOpen=false, flipTimer;
+    card.addEventListener('weltin:flip', e=>{
+      const next=e.detail?.flipped;
+      if(typeof next!=='boolean'||next===flipOpen)return;
+      flipOpen=next;clearTimeout(flipTimer);
+      if(flipOpen){const ev=episode();flipTimer=setTimeout(()=>{
+        if(flipOpen&&!card.hidden&&visible(card.querySelector('[data-flip-summary]')))markRead(slug,ev,'summary');
+      },700);}
+    });
     let explicitOpen=false;
     details?.querySelector('summary')?.addEventListener('click',e=>{if(e.isTrusted)explicitOpen=!details.open;});
     details?.addEventListener('toggle',()=>{clearTimeout(briefTimer);briefEpisode=null;
