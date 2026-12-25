@@ -55,7 +55,7 @@ def run():
                     p.locator('.card-title a').first.click();assert_mode(p,mode,mode);width(p)
                     for s in ['.prose p','.prose h2','.prose th','.prose td','.article-meta strong','.keyword' if p.locator('.keyword').count() else '.keywords','.resource-links a']:
                         if p.locator(s).count():contrast(p,s)
-                    assert p.locator('.chart-link').first.evaluate('e=>getComputedStyle(e).backgroundColor')=='rgb(255, 255, 255)'
+                    if p.locator('.chart-link').count():assert p.locator('.chart-link').first.evaluate('e=>getComputedStyle(e).backgroundColor')=='rgb(255, 255, 255)'
                     if w in [390,1440] and not lang:
                         p.evaluate('scrollTo(0,0)');p.screenshot(path=str(shots/f'reader-{w}-{mode}.png'))
                     p.locator('.site-footer a').first.click();assert_mode(p,mode,mode);width(p)

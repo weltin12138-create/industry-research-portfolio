@@ -92,15 +92,17 @@ def resource_box(lang):
 def photo(r,lang,root,lazy=False):
     cred=r['_credit'];w,h=cred['cropped_dimensions']; loading=' loading="lazy"' if lazy else ''
     return f'<img src="{root}assets/{r["slug"]}/cover-photo.jpg" width="{w}" height="{h}" alt="{e(cred["context_"+lang])}"{loading}>'
+def uncropped(c):
+    return 'no crop' in str(c.get('changes','')).lower()
 def credit(r,lang,root,compact=False,thumbnail=False):
     c=r['_credit']; work=f'<a href="{e(c["source_url"])}">{e(c["title"])}</a>'
     creator=e(c['creator'])
     if c.get('creator_url'):creator=f'<a href="{e(c["creator_url"])}">{creator}</a>'
     lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
-    note=t(lang,'经等比裁切、缩放；原图色彩保留。','Proportionally cropped and resized; original colors retained.')
+    note=t(lang,'仅等比缩放；原图未裁切。','Proportionally resized; uncropped.') if uncropped(c) else t(lang,'经等比裁切、缩放；原图色彩保留。','Proportionally cropped and resized; original colors retained.')
     label=t(lang,'封面照片 · ','Cover photo · ')
     if thumbnail:
-        return f'<p class="photo-credit">{label}{creator} · {lic} · {t(lang,"裁切与缩放","Cropped/resized")} · <a href="{root}{doc(lang,r["slug"])}#photo-credit">{t(lang,"原作与署名","Work & attribution")}</a></p>'
+        return f'<p class="photo-credit">{label}{creator} · {lic} · {(t(lang,"仅等比缩放","Resized; uncropped") if uncropped(c) else t(lang,"裁切与缩放","Cropped/resized"))} · <a href="{root}{doc(lang,r["slug"])}#photo-credit">{t(lang,"原作与署名","Work & attribution")}</a></p>'
     return f'<p class="photo-credit">{label}{work} · {creator} · {lic} · {note} {e(c["context_"+lang])} <a href="{root}{doc(lang,r["slug"])}#photo-credit">{t(lang,"完整图片信息","Full image credit")}</a></p>' if compact else f'<figcaption class="photo-credit" id="cover-caption">{work} · {creator} · {lic} · {note} {e(c["context_"+lang])} <a href="#photo-credit">{t(lang,"完整图片信息","Full image credit")}</a></figcaption>'
 def source_log(slug):
     for rel in ('source_log.csv','data/source_log.csv'):
@@ -137,7 +139,7 @@ def photo_credits(lang):
         prov=public_file(Path('reports')/slug/'assets/cover-photo-license.json')
         source=f'<a href="{e(c["source_url"])}">{e(c["title"])}</a>'
         lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
-        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.')}</dd><dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
+        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd><dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
     desc=t(lang,'列示各研究封面照片的原作品、作者、许可与编辑范围。','Original work, creators, licenses and changes for each research photograph.')
     body=f"""<main class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
     return page(lang,credits_path(lang),title,desc,body,credits=True)
@@ -214,6 +216,32 @@ def scoped_link(slug,lang,url):
         target='en' if '.en.' in p.path else 'zh'; return relroot(doc(lang,slug))+doc(target,slug)+('#'+p.fragment if p.fragment else '')
     rp=Path('reports')/slug/unquote(p.path)
     return public_file(rp) + ('?'+p.query if p.query else '') + ('#'+p.fragment if p.fragment else '')
+def html_citations(body,md,lang):
+    if re.search(r'<a name="(?:user-content-)?ref-\d+"></a>',md):
+        return body
+    expected=re.findall(r'^\[(\d+)\]\s',md,re.M)
+    if not expected or len(set(expected))!=len(expected):
+        raise ValueError('Numbered bibliography missing or ambiguous')
+    heading=re.search(r'<h2\b[^>]*>(?:资料来源|Sources|References)</h2>',body)
+    if not heading:
+        raise ValueError('Numbered bibliography heading missing')
+    before,after=body[:heading.start()],body[heading.start():]
+    # Add anchors to the existing bibliography entries; never change their content.
+    after,n=re.subn(r'<p>\[(\d+)\](?=\s)',lambda m: '<p id="user-content-ref-'+m[1]+'">['+m[1]+']',after)
+    if n!=len(expected): raise ValueError('Numbered bibliography entry count changed')
+    # Link only text outside existing hyperlinks, preserving original plain [n] labels.
+    parts=re.split(r'(<[^>]+>)',before); in_link=False
+    known=set(expected)
+    def cite(m):
+        if m[1] not in known: raise ValueError('Unresolved citation '+m[0])
+        return '<a href="#user-content-ref-'+m[1]+'">'+m[0]+'</a>'
+    for i,part in enumerate(parts):
+        if part.startswith('<'):
+            if re.match(r'<a(?:\s|>)',part):in_link=True
+            elif part.lower()=='</a>':in_link=False
+        elif not in_link:
+            parts[i]=re.sub(r'\[(\d+)\]',cite,part)
+    return ''.join(parts)+after
 def report(r,lang):
     i=idx(lang); root=relroot(doc(lang,r['slug'])); slug=r['slug']
     mdpath=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
@@ -225,6 +253,7 @@ def report(r,lang):
     if not start: raise ValueError(f'No report sections: {mdpath}')
     pre=converted[:start.start()]; body=converted[start.start():]
     extras=[(unescape(label),scoped_link(slug,lang,url)) for url,label in re.findall(r'<a href="([^"]+)">([^<]+)</a>',pre) if not url.startswith(('README.md','README.en.md'))]
+    body=html_citations(body,md,lang)
     body=re.sub(r'<a name="([^"]+)"></a>',r'<a id="\1"></a>',body)
     body=re.sub(r'<p>((?:<a id="[^"]+"></a>\s*)+)</p>',r'<p class="anchors">\1</p>',body)
     body=re.sub(r'href="([^"]+)"',lambda m:'href="'+e(scoped_link(slug,lang,m.group(1)))+'"',body)

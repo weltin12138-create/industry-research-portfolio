@@ -1,5 +1,69 @@
 [
   {
+    "slug": "power-semiconductors",
+    "industry": "semi",
+    "number": "20",
+    "date": "2026-12-24",
+    "short": [
+      "功率半导体（SiC/GaN）",
+      "Power semiconductors (SiC/GaN)"
+    ],
+    "desc": [
+      "比较碳化硅和氮化镓在汽车及电源应用中的效率收益、客户设计验证与量产经济性。",
+      "Compare SiC and GaN efficiency benefits, design qualification and volume-production economics in automotive and power-supply applications."
+    ],
+    "search": "功率半导体（SiC/GaN） Power semiconductors (SiC/GaN) 功率半导体 碳化硅 氮化镓 牵引逆变器 电源效率 产能利用率 Power semiconductors Silicon carbide Gallium nitride Traction inverters Power efficiency Capacity utilisation",
+    "excel": "power-semiconductors-model.xlsx"
+  },
+  {
+    "slug": "hbm-advanced-dram",
+    "industry": "semi",
+    "number": "19",
+    "date": "2026-12-24",
+    "short": [
+      "HBM与先进DRAM",
+      "HBM and advanced DRAM"
+    ],
+    "desc": [
+      "从AI服务器的单卡容量、堆叠良率和晶圆分配分析HBM交付供给、供应商产能与扩产资金。",
+      "Trace AI server memory requirements, stack yields and wafer allocation to HBM deliveries, supplier capacity and expansion financing."
+    ],
+    "search": "HBM与先进DRAM HBM and advanced DRAM 高带宽存储器 服务器内存 堆叠良率 晶圆产出 长期供货协议 资本开支 High-bandwidth memory Server DRAM Stack yield Wafer output Supply agreements Capital expenditure",
+    "excel": "hbm-advanced-dram-model.xlsx"
+  },
+  {
+    "slug": "warehouse-mobile-robots",
+    "industry": "embodied",
+    "number": "18",
+    "date": "2026-12-24",
+    "short": [
+      "仓储移动机器人",
+      "Warehouse mobile robots"
+    ],
+    "desc": [
+      "以拣选吞吐、车队及工位利用率、排班和回收期评估移动机器人部署价值及复制条件。",
+      "Evaluate warehouse robot deployments through picking throughput, fleet and station utilisation, staffing, payback and rollout conditions."
+    ],
+    "search": "仓储移动机器人 Warehouse mobile robots 仓储移动机器人 货到人拣选 订单行吞吐量 车队利用率 仓储管理系统 投资回收期 Warehouse mobile robots Goods-to-person picking Order-line throughput Fleet utilisation Warehouse management systems Investment payback",
+    "excel": "warehouse-mobile-robots-model.xlsx"
+  },
+  {
+    "slug": "flexible-industrial-picking",
+    "industry": "embodied",
+    "number": "17",
+    "date": "2026-12-24",
+    "short": [
+      "柔性工业抓取",
+      "Flexible industrial picking"
+    ],
+    "desc": [
+      "从抓取成功率、异常接管、合格吞吐量和单件成本，判断真实交付经济性与多工位复制条件。",
+      "Connect grasp success, exception handling, accepted throughput and cost per item to deployment economics and multi-station rollout."
+    ],
+    "search": "柔性工业抓取 Flexible industrial picking 柔性抓取 料箱拆拣 产线上料 异常接管 合格吞吐量 单件交付成本 Flexible grasping Bin picking Line feeding Exception handling Accepted throughput Cost per accepted item",
+    "excel": "flexible-industrial-picking-model.xlsx"
+  },
+  {
     "slug": "consumer-electronics-supply-chain",
     "industry": "consumer",
     "number": "16",

@@ -41,6 +41,15 @@ def verify(skip_companions=False):
             table_count=len(re.findall(r'^\s*\|\s*:?-{3,}',md,re.M))
             assert table_count==h.count['table'],(slug,lang,'table count',table_count,h.count['table'])
             refs=set(re.findall(r'<a name="(user-content-ref-\d+)"></a>',md))
+            if not refs:
+                plain=re.findall(r'^\[(\d+)\]\s',md,re.M)
+                assert plain and len(plain)==len(set(plain)),(slug,lang,'plain bibliography')
+                refs={'user-content-ref-'+v for v in plain}
+                split=re.split(r'^## (?:资料来源|Sources|References)\s*$',md,maxsplit=1,flags=re.M)
+                assert len(split)==2,(slug,lang,'bibliography split')
+                cited=re.findall(r'\[(\d+)\]',split[0])
+                actual=[x.removeprefix('#user-content-ref-') for x in h.links if x.startswith('#user-content-ref-')]
+                assert collections.Counter(actual)==collections.Counter(cited),(slug,lang,'plain citation coverage')
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.svg\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
     assert len(pages)==2*(2+len(catalog)),len(pages)
