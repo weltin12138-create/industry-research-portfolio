@@ -1,0 +1,29 @@
+{
+  "title": "Microsoft Data Center Middenmeer, the Netherlands - 2.jpg",
+  "author": "Hay Kranen",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "date": "2023-09-23",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_2.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_2.jpg",
+  "original_sha256": "182b89213c80857a049e2d629355ffd47db896ec11705f8094f8f45553daef54",
+  "cover_sha256": "584862e6370bd06bf1657fa05fa590940216965e6fd71542fc0df2e95b35bfe6",
+  "modifications": "Resized and compressed; cover layout crops to fit. Photo derivative retains its stated license.",
+  "accessed_date": "2026-12-25",
+  "creator": "Hay Kranen",
+  "rights_holder": "Hay Kranen",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_2.jpg",
+  "verified_date": "2026-12-25",
+  "cropped_sha256": "584862e6370bd06bf1657fa05fa590940216965e6fd71542fc0df2e95b35bfe6",
+  "cropped_dimensions": [
+    1800,
+    1350
+  ],
+  "changes": "Resized and compressed; the display crops to fit.",
+  "changes_zh": "等比缩放与压缩，展示时按封面比例裁切",
+  "changes_en": "Resized and compressed; cropped to fit the cover display.",
+  "asset": "assets/cover-photo.jpg",
+  "context_zh": "2023年荷兰Middenmeer微软数据中心外景。",
+  "context_en": "Microsoft data center in Middenmeer, Netherlands, 2023.",
+  "license_conditions": "Attribution, original file link, license and changes; derivative photo retains the indicated license."
+}

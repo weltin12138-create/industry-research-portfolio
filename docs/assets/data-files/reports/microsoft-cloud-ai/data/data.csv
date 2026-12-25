@@ -1,0 +1,34 @@
+﻿key,metric_zh,metric_en,unit,period,value,source,scope
+aza,Azure产品收入,Azure product revenue,USD bn,"FY26Q1, Sep 2025",22.384,[1][4],Product and Service Revenue / Note 16
+azb,Azure产品收入,Azure product revenue,USD bn,"FY27Q1, Sep 2026",33.165,[1][4],Product and Service Revenue / Note 16
+gra,集团收入,Consolidated revenue,USD bn,"FY26Q1, Sep 2025",77.673,[1][4],Segment Results / Note 16
+grb,集团收入,Consolidated revenue,USD bn,"FY27Q1, Sep 2026",92.279,[1][4],Segment Results / Note 16
+aga,分部收入,Agents and Infra segment revenue,USD bn,"FY26Q1, Sep 2025",61.672,[1][4],Segment Results / Note 16
+agb,分部收入,Agents and Infra segment revenue,USD bn,"FY27Q1, Sep 2026",76.795,[1][4],Segment Results / Note 16
+cla,微软云收入,Microsoft Cloud revenue,USD bn,"FY26Q1, Sep 2025",49.1,[2],Microsoft Cloud revenue; rounded to 0.1bn
+clb,微软云收入,Microsoft Cloud revenue,USD bn,"FY27Q1, Sep 2026",63.9,[2],Microsoft Cloud revenue; rounded to 0.1bn
+oca,经营现金净额,Group net cash from operations,USD bn,"FY26Q1, Sep 2025",45.057,[1],Cash flows: operations
+ocb,经营现金净额,Group net cash from operations,USD bn,"FY27Q1, Sep 2026",58,[1],Cash flows: operations
+eqa,现金购建物业设备,Cash additions to PP&E,USD bn,"FY26Q1, Sep 2025",19.394,[1],Cash flows: investing; outlay as positive
+eqb,现金购建物业设备,Cash additions to PP&E,USD bn,"FY27Q1, Sep 2026",39.367,[1],Cash flows: investing; outlay as positive
+rpa,期末商业剩余履约义务,"Commercial RPO, end of period",USD bn,"FY26Q1, Sep 2025",392,[2],Commercial remaining performance obligation
+rpb,期末商业剩余履约义务,"Commercial RPO, end of period",USD bn,"FY27Q1, Sep 2026",677,[2],Commercial remaining performance obligation
+gm0,云毛利率,Microsoft Cloud gross margin,ratio,FY26Q1,0.68,[2],Agents and Infra operating metrics
+gm1,云毛利率,Microsoft Cloud gross margin,ratio,FY27Q1,0.66,[2],Agents and Infra operating metrics
+m0,商业云收入增长,M365 commercial cloud revenue growth,ratio,FY26Q1,0.18,[2],Agents and Infra operating metrics
+m1,商业云收入增长,M365 commercial cloud revenue growth,ratio,FY27Q1,0.17,[2],Agents and Infra operating metrics
+g1,Azure报告增速,Azure growth as reported,ratio,FY27Q1,0.48,[2],Agents and Infra operating metrics
+gc,固定汇率,Azure growth in constant currency,ratio,FY27Q1,0.48,[2],Agents and Infra operating metrics
+cg1,云业务同比,Cloud reported growth,ratio,FY27Q1,0.3,[2],Agents and Infra operating metrics
+cgc,云固定汇率增速,Cloud growth in constant currency,ratio,FY27Q1,0.31,[2],Agents and Infra operating metrics
+seat,商业席位增速,Commercial seat growth,ratio,FY27Q1,0.05,[2],Agents and Infra operating metrics
+book0,商业预订增速,Commercial bookings growth,ratio,FY26Q1,1.12,[2],Agents and Infra operating metrics
+book1,商业预订增速,Commercial bookings growth,ratio,FY27Q1,-0.12,[2],Agents and Infra operating metrics
+cl2,云业务季度收入,Microsoft Cloud revenue,USD bn,FY26Q2,51.5,[2],Microsoft Cloud revenue
+cl3,云业务季度收入,Microsoft Cloud revenue,USD bn,FY26Q3,54.5,[2],Microsoft Cloud revenue
+cl4,云业务季度收入,Microsoft Cloud revenue,USD bn,FY26Q4,59.3,[2],Microsoft Cloud revenue
+r12,未来一年确认比例,Approximate RPO portion due in 12 months,ratio,FY27Q1 estimate,0.3,[3],Commercial RPO commentary; management approximation
+cap,管理层资本开支,Capex incl. finance leases,USD bn,FY27Q1,45.2,[3],CFO: capital expenditures
+ls,融资租赁,Finance leases,USD bn,FY27Q1,7.4,[3],CFO: finance leases
+swing,对称变动假设,Two-sided change,ratio,Scenario,0.1,Author assumption,Apply independently to cash from operations and PP&E outlay
+cpuse,活跃用量付费客户季内增速下限,Copilot credit-consuming customer count growth: strict lower bound,ratio,During FY27Q1,0.75,[3],CEO: more than 75 percent growth during the quarter. Strictly a lower bound; not year-on-year or revenue.

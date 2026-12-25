@@ -1,5 +1,69 @@
 [
   {
+    "slug": "meituan-local-commerce",
+    "industry": "company",
+    "number": "37",
+    "date": "2026-12-25",
+    "short": [
+      "美团本地生活：配送、到店与单位经济性",
+      "Meituan Local Commerce: Delivery, In-Store Services and Unit Economics"
+    ],
+    "desc": [
+      "拆解核心本地商业扭亏的收入和费用来源，分别测算平台配送单笔贡献、门店促销的增量核销门槛。",
+      "Explains the segment’s profit recovery and separately models platform delivery contribution and a merchant’s break-even incremental redemptions."
+    ],
+    "search": "美团 Meituan 本地生活 到店 配送 到家 商户 外卖 单均贡献 核销 核心本地商业 运营效率",
+    "excel": "meituan-local-commerce-model.xlsx"
+  },
+  {
+    "slug": "microsoft-cloud-ai",
+    "industry": "company",
+    "number": "36",
+    "date": "2026-12-25",
+    "short": [
+      "微软云与 AI：收入增长、算力投入与现金回收",
+      "Microsoft Cloud and AI: Revenue Growth, Capacity Investment and Cash Flow"
+    ],
+    "desc": [
+      "从Azure增长、云业务毛利与资本开支区分需求、利润和现金，并通过用量计费与两种现金情景检验AI扩张的经营含义。",
+      "Separates Azure demand, cloud gross profit and infrastructure payments, combining Copilot usage evidence with two cash sensitivities."
+    ],
+    "search": "Microsoft 微软 Azure 云 AI Copilot Agents and Infra 财报 资本开支 RPO 租赁 现金流",
+    "excel": "microsoft-cloud-ai-model.xlsx"
+  },
+  {
+    "slug": "tsmc-foundry-economics",
+    "industry": "semi",
+    "number": "35",
+    "date": "2026-12-25",
+    "short": [
+      "台积电晶圆代工：先进制程、资本开支与经营表现",
+      "TSMC’s Foundry Business: Advanced Nodes, Capital Spending and Operating Performance"
+    ],
+    "desc": [
+      "根据台积电公开披露，比较先进制程收入结构、经营现金与资本开支，并把季度指引与月度营收对账。",
+      "Reconciles TSMC’s advanced-node revenue mix, operating cash and capital spending, then compares quarterly guidance with reported monthly sales."
+    ],
+    "search": "半导体 公司 晶圆代工 台积电 台積電 TSMC 2nm foundry advanced nodes capital spending gross margin free cash flow Taiwan N2 HPC",
+    "excel": "tsmc-foundry-economics-model.xlsx"
+  },
+  {
+    "slug": "byd-new-energy-vehicles",
+    "industry": "company",
+    "number": "34",
+    "date": "2026-12-25",
+    "short": [
+      "比亚迪新能源汽车：产销、盈利与海外拓展",
+      "BYD’s New Energy Vehicles: Sales, Profitability and Overseas Expansion"
+    ],
+    "desc": [
+      "拆解比亚迪纯电动与插电式混合动力车型的销量变化，按地区核算汽车相关合同收入和毛利率，并以巴西本地生产与集团现金流检验海外扩张进度。",
+      "Tracks BYD’s shift from plug-in hybrids to battery electric cars, reconciles automotive revenue and margins by customer geography, and examines Brazilian production and group cash flow."
+    ],
+    "search": "比亚迪 BYD 新能源汽车 纯电动 插电混动 电动车 电动汽车 毛利率 新能源车 巴西 海外出口 分部盈利 Camaçari Brazil battery electric plug-in hybrids gross margin exports automotive 002594 1211",
+    "excel": "byd-new-energy-vehicles-model.xlsx"
+  },
+  {
     "slug": "bytedance-enterprise",
     "industry": "company",
     "number": "33",

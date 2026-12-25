@@ -1,0 +1,452 @@
+{
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "公司研究",
+  "industry_en": "Company Research",
+  "cover": "assets/cover-photo.jpg",
+  "preserve_table_words_en": true,
+  "slug": "microsoft-cloud-ai",
+  "title_zh": "微软云与 AI：收入增长、算力投入与现金回收",
+  "title_en": "Microsoft Cloud and AI: Revenue Growth, Capacity Investment and Cash Flow",
+  "color": "#355879",
+  "pale": "#EAF1F6",
+  "keywords_zh": [
+    "公有云",
+    "Azure",
+    "企业软件",
+    "人工智能",
+    "资本开支",
+    "经营现金流"
+  ],
+  "keywords_en": [
+    "Public cloud",
+    "Azure",
+    "Enterprise software",
+    "Artificial intelligence",
+    "Capital expenditure",
+    "Operating cash flow"
+  ],
+  "scope_zh": "本报告根据微软全球合并披露撰写，金额以美元计。财年于6月结束；历史同期采用公司重列口径。云毛利额为近似推算，现金压力测试使用可修改假设。",
+  "scope_en": "This study uses consolidated global disclosures in US dollars. Microsoft’s fiscal year ends in June. Comparisons use the company’s recast figures. Cloud gross profit is an approximation; cash sensitivities use adjustable assumptions.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Microsoft",
+      "title": "FY27 Q1 results",
+      "published_date": "2026-10-28",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+      "page_or_section": "Consolidated cash flows; Segment Results; Product and Service Revenue",
+      "notes": "Unaudited quarter ended 2026-09-30 and comparable prior quarter.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Microsoft",
+      "title": "FY27 Q1 metrics",
+      "published_date": "2026-10-28",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "page_or_section": "Agents and Infra: Cloud, Azure, seats and commercial RPO",
+      "notes": "Reported and constant-currency growth; quarterly gross margins and recast levels.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "Microsoft",
+      "title": "FY27 Q1 earnings call",
+      "published_date": "2026-10-28",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "page_or_section": "CFO prepared remarks: capex, leases, RPO, Azure and M365",
+      "notes": "Management commentary and estimates; not a separate audited product P&L.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "Microsoft / SEC",
+      "title": "Form 10-Q, quarter ended September 30, 2026",
+      "published_date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "page_or_section": "Part I, Item 1: cash flows and Note 16; Item 2: segment results",
+      "notes": "Scope of new segments and products; financial statements and comparatives.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "sections": [
+    {
+      "heading_zh": "增长发生在哪里",
+      "heading_en": "Where the growth came from",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至2026年9月的季度，微软全球收入从上年同期的776.73亿美元增至922.79亿美元。其中，Azure收入从223.84亿美元增至331.65亿美元，增加107.81亿美元，约占集团同期新增收入的73.8%。这个比例反映增长来自哪项产品；判断新增收入能留下多少利润，还需结合云毛利率以及为交付服务投入的设备和现金。[1][4]",
+          "en": "In the quarter ended September 2026, Microsoft’s global revenue rose from US$77.673 billion to US$92.279 billion. Azure accounted for US$10.781 billion of the US$14.606 billion increase, or 73.8%. That identifies the product behind much of the growth. Its financial significance also depends on the cost of serving customers and the equipment needed to bring new capacity online. [1][4]"
+        },
+        {
+          "type": "p",
+          "zh": "微软在2027财年调整了业务分部，并重列了上年同期数字。Azure是产品收入；Microsoft Cloud是横跨云产品的经营指标；Agents and Infra则是包含云服务及其他业务的报告分部。三个数字回答的问题不同：Azure衡量云平台销售，Microsoft Cloud反映更广泛的云业务组合，分部利润才展示这一组合与其他业务共同承担成本后的经营结果。[1][2][4]",
+          "en": "Microsoft changed its reporting segments in fiscal 2027 and recast prior-year figures. Azure is a product revenue line; Microsoft Cloud is a metric spanning cloud products; Agents and Infra is a reportable segment with additional activities. Azure measures platform sales, Microsoft Cloud captures the wider cloud portfolio, and segment operating income reflects a still broader set of activities and costs. [1][2][4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "同一季度的四个披露层次",
+          "title_en": "Four reporting scopes in the same quarter",
+          "unit_zh": "十亿美元；截至9月的三个月",
+          "unit_en": "US$ billion; three months ended September",
+          "headers_zh": [
+            "披露口径",
+            "2025年",
+            "2026年"
+          ],
+          "headers_en": [
+            "Reporting scope",
+            "2025",
+            "2026"
+          ],
+          "rows_zh": [
+            [
+              "微软集团收入",
+              "77.673",
+              "92.279"
+            ],
+            [
+              "Agents and Infra 分部收入",
+              "61.672",
+              "76.795"
+            ],
+            [
+              "Microsoft Cloud 收入",
+              "49.1",
+              "63.9"
+            ],
+            [
+              "Azure 产品收入",
+              "22.384",
+              "33.165"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Microsoft consolidated revenue",
+              "77.673",
+              "92.279"
+            ],
+            [
+              "Agents and Infra segment revenue",
+              "61.672",
+              "76.795"
+            ],
+            [
+              "Microsoft Cloud revenue",
+              "49.1",
+              "63.9"
+            ],
+            [
+              "Azure product revenue",
+              "22.384",
+              "33.165"
+            ]
+          ],
+          "source_zh": "微软财报、经营指标及重列说明 [1][2][4]。各行口径有重叠。",
+          "source_en": "Microsoft results, operating metrics and recast disclosure [1][2][4]. The rows overlap."
+        },
+        {
+          "type": "p",
+          "zh": "云业务覆盖Azure、Microsoft 365商业云及行业解决方案云。按产品表列示的Microsoft 365 cloud还包含不同的业务范围，因此不能把整行产品收入代入商业云指标。沿公司公布的同口径序列观察，Microsoft Cloud同比增长30%，按固定汇率增长31%；Azure两种口径下均增长48%。[1][2]",
+          "en": "Microsoft Cloud includes Azure, Microsoft 365 commercial cloud and Industry solutions cloud. The separate Microsoft 365 cloud line in the product table has a different scope; substituting that whole line would distort the total. On the comparable operating measures, Microsoft Cloud grew 30% as reported and 31% in constant currency, while Azure grew 48% on both bases. [1][2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "从合同需求看实际使用",
+      "heading_en": "From contracted demand to usage",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "云平台收入主要随客户对计算和其他服务的使用确认；企业软件还可通过订阅席位和用量收费。2026年9月季，Azure的增速明显高于Microsoft 365商业云。后者收入同比增长17%，商业付费席位增长5%。微软将收入增长归因于席位扩张和每用户收入提高，包括较高价的订阅与部分按量业务。电话会还披露，本季按用量计费且实际消耗点数的Copilot客户数量增加超过75%。这个数字追踪的是已有实际消费的客户数量；每户用量和续约仍会影响最终收入。[2][3]",
+          "en": "Cloud platform sales largely follow customers’ use of computing and other services. Enterprise software can also earn revenue from paid seats and metered features. In the September quarter, Azure grew faster than Microsoft 365 commercial cloud. The latter’s revenue increased 17%, alongside 5% growth in commercial seats. Management attributed growth to both seat expansion and higher revenue per user, including premium subscriptions and consumption-based offerings. The company also said the number of Copilot customers actually consuming credits under usage-based billing rose more than 75% during the quarter. This count tracks customers with paid usage; usage per customer and subsequent renewals also affect revenue. [2][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "商业需求的三个观察尺度",
+          "title_en": "Three ways to read commercial demand",
+          "unit_zh": "十亿美元；增速为报告同比",
+          "unit_en": "US$ billion; reported year-on-year growth",
+          "headers_zh": [
+            "指标",
+            "2025年9月季",
+            "2026年9月季"
+          ],
+          "headers_en": [
+            "Metric",
+            "Sep 2025",
+            "Sep 2026"
+          ],
+          "rows_zh": [
+            [
+              "商业剩余履约义务（期末）",
+              "392",
+              "677"
+            ],
+            [
+              "商业预订额增速",
+              "112%",
+              "−12%"
+            ],
+            [
+              "商业云收入增速（Microsoft 365）",
+              "18%",
+              "17%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Commercial RPO, period end",
+              "392",
+              "677"
+            ],
+            [
+              "Commercial bookings growth",
+              "112%",
+              "−12%"
+            ],
+            [
+              "M365 commercial cloud revenue growth",
+              "18%",
+              "17%"
+            ]
+          ],
+          "source_zh": "微软季度指标 [2]；商业预订额和履约义务覆盖商业业务，而非仅Azure。",
+          "source_en": "Microsoft quarterly metrics [2]. Commercial bookings and RPO extend beyond Azure."
+        },
+        {
+          "type": "p",
+          "zh": "期末6770亿美元商业剩余履约义务指已经签约、仍待确认的收入。管理层预计其中约30%会在未来12个月确认，对应约2031亿美元；其余合同履行时间更长。同期商业预订额同比下降12%，部分原因是上年有大额Azure承诺。合同存量持续增加与新签增速波动可以同时出现：前者提供需求能见度，后者容易受签约时间影响。[2][3]",
+          "en": "Commercial remaining performance obligations (RPO) reached US$677 billion at quarter end. Management expected about 30%, roughly US$203 billion, to be recognized over the next 12 months. The remainder has a longer delivery schedule. Commercial bookings fell 12% year on year, partly because large Azure commitments lifted the previous year’s base. A larger contract balance can therefore coexist with volatile new bookings: the balance gives visibility, while the growth rate is sensitive to when large contracts are signed. [2][3]"
+        },
+        {
+          "type": "p",
+          "zh": "对采购方，适合把合同、实际使用和续约放在同一张表里：记录已承诺的容量、月度实际用量和到期后愿意续签的份额。对研究者，Azure收入和商业云收入能验证服务是否转为收入，而注册的智能体、活跃用户、付费席位各自代表不同阶段，不宜互相替换。",
+          "en": "A buyer can track committed capacity, actual monthly usage and the share it would renew in the same schedule. For an analyst, Azure and commercial cloud revenue show whether services are translating into sales. Registered agents, active users and paid seats describe different stages of adoption and should be tracked separately."
+        }
+      ]
+    },
+    {
+      "heading_zh": "云毛利与设备投入",
+      "heading_en": "Cloud margins and equipment investment",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Microsoft Cloud收入从2025年9月季的491亿美元升至2026年9月季的639亿美元，毛利率则从68%降至66%。用公开的取整数据相乘，云毛利额约从334亿美元升至422亿美元。即使每100美元云收入留下的毛利少了约2美元，收入基数扩大仍使云业务创造的毛利额增加。这一估算覆盖整个云业务，不能分解出单项AI服务的利润。[2]",
+          "en": "Microsoft Cloud revenue increased from US$49.1 billion to US$63.9 billion between the September quarters of 2025 and 2026, while gross margin fell from 68% to 66%. Multiplying the rounded disclosures puts gross profit at roughly US$33.4 billion and US$42.2 billion. Each US$100 of revenue retained about US$2 less gross profit, yet the larger revenue base produced more gross profit overall. These estimates pertain to the full cloud portfolio. [2]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "Microsoft Cloud 季度收入",
+          "title_en": "Microsoft Cloud revenue by quarter",
+          "unit_zh": "十亿美元",
+          "unit_en": "US$ billion",
+          "labels_zh": [
+            "2025年9月",
+            "2025年12月",
+            "2026年3月",
+            "2026年6月",
+            "2026年9月"
+          ],
+          "labels_en": [
+            "Sep 2025",
+            "Dec 2025",
+            "Mar 2026",
+            "Jun 2026",
+            "Sep 2026"
+          ],
+          "values": [
+            49.1,
+            51.5,
+            54.5,
+            59.3,
+            63.9
+          ],
+          "source_zh": "微软季度指标：Agents and Infra，Microsoft Cloud [2]。",
+          "source_en": "Microsoft quarterly metrics: Agents and Infra, Microsoft Cloud [2]."
+        },
+        {
+          "type": "p",
+          "zh": "管理层披露，本季资本开支为452亿美元，约四分之三用于寿命较短的资产，主要是CPU和GPU；其余用于寿命较长的资产。计算设备投入后需要足够多的付费用量来分摊折旧和运维成本。园区、电力等配套设施的使用周期较长，其投产节奏也要与设备到位、客户上线相匹配。[3]",
+          "en": "Management reported US$45.2 billion of capital expenditure. Roughly three quarters went to shorter-lived assets, primarily CPUs and GPUs; the rest went to longer-lived assets. Once computing equipment is installed, paid usage must spread depreciation and operating costs across sufficient workloads. Longer-lived infrastructure must also come online in step with equipment deliveries and customers’ deployment schedules. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "本季融资租赁金额为74亿美元。公司在租赁开始时把融资租赁本金全额计入管理层口径的资本开支，现金流量表则记录当期实际支付的物业和设备款393.67亿美元。两项金额各自对应不同确认时点，考察产能承诺和现金支出时应分别取数。[1][3]",
+          "en": "Finance leases were US$7.4 billion in the quarter. Management counts their full principal when a lease commences, whereas the cash-flow statement records US$39.367 billion actually paid for property and equipment. Capacity commitments and cash payments answer different questions and follow different timing. [1][3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "现金流能够覆盖多少投入",
+      "heading_en": "How much investment operating cash can fund",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "集团经营现金流同比增加129.43亿美元，但同期购建物业和设备的现金支出增加199.73亿美元。经营现金流扣除此项支出后，从256.63亿美元降至186.33亿美元，减少约27.4%。这一变化不是因为经营活动现金净额下降，而是新增设备支出的速度快于经营现金的增长。[1][3]",
+          "en": "Group operating cash flow rose US$12.943 billion year on year, while cash additions to property and equipment increased US$19.973 billion. Operating cash flow less those additions fell from US$25.663 billion to US$18.633 billion, down about 27.4%. The decline occurred because equipment payments rose faster than cash generated from operations, not because operating cash flow fell. [1][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "经营现金流与设备支出",
+          "title_en": "Operating cash flow and cash investment",
+          "unit_zh": "十亿美元；集团口径",
+          "unit_en": "US$ billion; consolidated",
+          "headers_zh": [
+            "项目",
+            "2025年9月季",
+            "2026年9月季"
+          ],
+          "headers_en": [
+            "Item",
+            "Sep 2025 quarter",
+            "Sep 2026 quarter"
+          ],
+          "rows_zh": [
+            [
+              "经营现金流入净额",
+              "45.057",
+              "58.000"
+            ],
+            [
+              "购建物业和设备现金支出",
+              "19.394",
+              "39.367"
+            ],
+            [
+              "扣除上述投资后的现金",
+              "25.663",
+              "18.633"
+            ],
+            [
+              "设备支出占经营现金比例",
+              "43.0%",
+              "67.9%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Operating cash flow",
+              "45.057",
+              "58.000"
+            ],
+            [
+              "Cash additions to property and equipment",
+              "19.394",
+              "39.367"
+            ],
+            [
+              "Cash remaining after these additions",
+              "25.663",
+              "18.633"
+            ],
+            [
+              "Cash additions / operating cash flow",
+              "43.0%",
+              "67.9%"
+            ]
+          ],
+          "source_zh": "微软合并现金流量表 [1]；余额和占比为作者计算。",
+          "source_en": "Microsoft consolidated cash flows [1]; balances and ratios are calculated."
+        },
+        {
+          "type": "p",
+          "zh": "如果同时改变经营现金和设备付款，哪一项最影响现金余量？以下按2026年9月季集团现金流作静态测试。若经营现金减少10%、设备付款增加10%，两项同时变化会把余量压至约89亿美元；反向变化时余量约为284亿美元。算例显示，相对于某一季度公布的增长率，付款节奏与经营现金净流入是否同步更能解释短期的资金弹性。",
+          "en": "Using the September 2026 quarter as a base, a 10% decline in operating cash flow and a 10% increase in equipment payments would leave about US$8.9 billion. Reversing both changes would leave about US$28.4 billion. This sensitivity illustrates why the timing of payments relative to collections can matter more for near-term cash headroom than a single reported growth rate."
+        },
+        {
+          "type": "table",
+          "title_zh": "集团现金余量压力测试",
+          "title_en": "Consolidated cash sensitivity",
+          "unit_zh": "十亿美元；作者静态情景",
+          "unit_en": "US$ billion; illustrative sensitivities",
+          "headers_zh": [
+            "情景",
+            "经营现金流",
+            "设备付款",
+            "余量"
+          ],
+          "headers_en": [
+            "Case",
+            "Operating cash",
+            "PP&E cash",
+            "Balance"
+          ],
+          "rows_zh": [
+            [
+              "经营现金偏弱、付款上升",
+              "52.20",
+              "43.30",
+              "8.90"
+            ],
+            [
+              "实际基准",
+              "58.00",
+              "39.37",
+              "18.63"
+            ],
+            [
+              "经营现金偏强、付款下降",
+              "63.80",
+              "35.43",
+              "28.37"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Weaker cash, higher payments",
+              "52.20",
+              "43.30",
+              "8.90"
+            ],
+            [
+              "Reported base",
+              "58.00",
+              "39.37",
+              "18.63"
+            ],
+            [
+              "Stronger cash, lower payments",
+              "63.80",
+              "35.43",
+              "28.37"
+            ]
+          ],
+          "source_zh": "作者计算；基期集团数据来自 [1]，变动幅度为假设。",
+          "source_en": "Author calculations using [1] as the base; changes are assumptions."
+        }
+      ]
+    },
+    {
+      "heading_zh": "下一阶段的观察重点",
+      "heading_en": "What to watch next",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "微软云已经形成两条可分别追踪的增长线：Azure把客户算力使用转化为平台收入，商业软件则通过席位、产品组合和按量收费扩大销售。最新季度内，Azure贡献了集团新增收入的近四分之三；云业务毛利额仍增加，而集团现金余量却收窄。增长、毛利和现金分处三个环节，扩张是否创造价值，取决于它们能否在后续几个季度重新衔接。[1][2]",
+          "en": "There are two distinct growth paths: Azure converts workload consumption into platform revenue, while commercial software expands sales through seat volume, product mix and usage charges. Azure contributed nearly three quarters of the latest increase in group revenue. Estimated cloud gross profit still rose, but consolidated cash remaining after equipment payments narrowed. Whether expansion creates value depends on how revenue, margins and cash move together over subsequent quarters. [1][2]"
+        },
+        {
+          "type": "p",
+          "zh": "接下来，先看新增容量交付后Azure能否保持较快的收入增长，再看云毛利率和毛利额是否同时改善；若收入增速放缓而设备现金支出保持高位，重点就转向折旧、合同用量兑现和客户回款。若收入与毛利均能增长，且现金支出占经营现金的比例回落，则新增业务在支持现金回收方面给出了更强的证据。",
+          "en": "When new capacity arrives, first track whether Azure sustains revenue growth, then assess both the level and rate of cloud gross profit. If sales slow while equipment payments remain high, depreciation, contracted usage and collections deserve closer scrutiny. If revenue and gross profit rise together while equipment payments take a smaller share of operating cash, the evidence for cash recovery strengthens."
+        },
+        {
+          "type": "p",
+          "zh": "对企业客户，试点可聚焦单一工作流程，按每次合格任务的实际成本、用户连续使用率以及合同续费条件评估是否扩大部署。对财务跟踪，分开记录商业履约义务、已实现收入、经营现金和设备付款，才能看清从签约到使用、再到现金回收的全过程。",
+          "en": "For enterprise customers, a pilot can focus on one workflow. Measure the cost per acceptable task, repeat usage and renewal terms before expanding deployment. An analyst can follow the same chain at company level by recording commercial RPO, recognized revenue, operating cash and equipment payments separately."
+        }
+      ]
+    }
+  ],
+  "cover_title_lines_zh": [
+    "微软云与 AI：",
+    "收入增长、算力投入与现金回收"
+  ],
+  "cover_title_pt_zh": 29,
+  "cover_credit_zh": "2023年荷兰Middenmeer微软数据中心外景。 Hay Kranen (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). 等比缩放与压缩，展示时按封面比例裁切；照片及衍生版本保留原许可。 https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_2.jpg",
+  "cover_credit_en": "Microsoft data center in Middenmeer, Netherlands, 2023. Hay Kranen (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Resized and compressed; cropped to fit the cover display. Photo derivative remains under the same license. https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer%2C_the_Netherlands_-_2.jpg"
+}

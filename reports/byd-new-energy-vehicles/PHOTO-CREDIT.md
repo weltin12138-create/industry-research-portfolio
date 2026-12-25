@@ -1,0 +1,3 @@
+封面：Rutger van der Maar，2023 BYD Seal front（荷兰赞德沃特 EV Experience，2023）；CC BY 2.0，https://creativecommons.org/licenses/by/2.0/。图像等比缩放并适配画框。原图：https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg。
+
+Cover: Rutger van der Maar, 2023 BYD Seal front (EV Experience, Zandvoort, 2023). CC BY 2.0: https://creativecommons.org/licenses/by/2.0/. Resized and fitted to the cover frame. Source: https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg.

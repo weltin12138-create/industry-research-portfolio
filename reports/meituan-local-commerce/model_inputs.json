@@ -1,0 +1,489 @@
+{
+  "inputs": [
+    {
+      "key": "rev0",
+      "metric": "Revenue / 核心本地商业收入",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 67.020708,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "rev1",
+      "metric": "Revenue / 核心本地商业收入",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 78.282468,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "cost0",
+      "metric": "Cost of revenue / 收入成本",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 47.497379,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "cost1",
+      "metric": "Cost of revenue / 收入成本",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 47.77376,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "gp0",
+      "metric": "Gross profit / 毛利",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 19.523329,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "gp1",
+      "metric": "Gross profit / 毛利",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 30.508708,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "ex0",
+      "metric": "Operating expense / 经营费用",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 33.594339,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "ex1",
+      "metric": "Operating expense / 经营费用",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 24.804378,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "op0",
+      "metric": "Operating profit / 经营利润",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": -14.07101,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "op1",
+      "metric": "Operating profit / 经营利润",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 5.70433,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "del0",
+      "metric": "Delivery services / 配送服务",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 23.038435,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "del1",
+      "metric": "Delivery services / 配送服务",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 28.874193,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "mer0",
+      "metric": "Merchant services / 商户服务",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 40.1258,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "mer1",
+      "metric": "Merchant services / 商户服务",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 43.407462,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "prd0",
+      "metric": "Product sales / 商品销售",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 2.424463,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "prd1",
+      "metric": "Product sales / 商品销售",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 4.261206,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "oth0",
+      "metric": "Other income / 其他收入",
+      "period": "2025 Q3",
+      "unit": "RMB bn",
+      "value": 1.43201,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "oth1",
+      "metric": "Other income / 其他收入",
+      "period": "2026 Q3",
+      "unit": "RMB bn",
+      "value": 1.739607,
+      "source": "[1]",
+      "locator": "p. 2: Core Local Commerce; expenses as positive outlays"
+    },
+    {
+      "key": "q2rev",
+      "metric": "Core Local Commerce revenue / 分部收入",
+      "period": "2026 Q2",
+      "unit": "RMB bn",
+      "value": 71.530555,
+      "source": "[1]",
+      "locator": "p. 13"
+    },
+    {
+      "key": "q2op",
+      "metric": "Core Local Commerce operating profit / 分部经营利润",
+      "period": "2026 Q2",
+      "unit": "RMB bn",
+      "value": 5.668275,
+      "source": "[1]",
+      "locator": "p. 15"
+    },
+    {
+      "key": "yr1",
+      "metric": "CLC operating profit 2025 / 分部全年经营利润",
+      "period": "2025 FY",
+      "unit": "RMB bn",
+      "value": -6.9,
+      "source": "[2]",
+      "locator": "2025 annual report, p. 30; rounded"
+    },
+    {
+      "key": "yr0",
+      "metric": "CLC operating profit 2024 / 分部全年经营利润",
+      "period": "2024 FY",
+      "unit": "RMB bn",
+      "value": 52.4,
+      "source": "[2]",
+      "locator": "2025 annual report, p. 30; rounded"
+    },
+    {
+      "key": "basket",
+      "metric": "Basket for fee calculation / 计费商品额",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 35,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "rate",
+      "metric": "Merchant transaction fee rate / 商户交易费率",
+      "period": "Scenario",
+      "unit": "ratio",
+      "value": 0.05,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "ds",
+      "metric": "Delivery service receipts / 配送收费",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 4.5,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "rider",
+      "metric": "Courier compensation / 骑手报酬",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 4.1,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "costs",
+      "metric": "Other direct costs / 其他变动成本",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 0.55,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "disc",
+      "metric": "Platform-funded user promotion / 平台优惠",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 1.2,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "peak",
+      "metric": "Peak courier cost increase / 高峰骑手成本增幅",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 0.5,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "budget",
+      "metric": "Merchant campaign spend / 商户活动投入",
+      "period": "Scenario",
+      "unit": "RMB",
+      "value": 20000,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "redeem",
+      "metric": "Number of redeemed orders / 有效核销数",
+      "period": "Scenario",
+      "unit": "orders",
+      "value": 2000,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "contrib",
+      "metric": "Contribution per incremental redemption / 新增核销单贡献",
+      "period": "Scenario",
+      "unit": "RMB/order",
+      "value": 36,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "low",
+      "metric": "Lower incremental share / 新增占比低",
+      "period": "Scenario",
+      "unit": "ratio",
+      "value": 0.2,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "base",
+      "metric": "Base incremental share / 新增占比中",
+      "period": "Scenario",
+      "unit": "ratio",
+      "value": 0.3,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    },
+    {
+      "key": "high",
+      "metric": "Upper incremental share / 新增占比高",
+      "period": "Scenario",
+      "unit": "ratio",
+      "value": 0.4,
+      "source": "Author assumption",
+      "locator": "Illustrative parameters, not Meituan disclosed operating results."
+    }
+  ],
+  "calculations": [
+    {
+      "metric": "Revenue change / 同比增量",
+      "expression": "rev1-rev0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Cost of revenue change / 同比增量",
+      "expression": "cost1-cost0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Gross profit change / 同比增量",
+      "expression": "gp1-gp0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Operating expense change / 同比增量",
+      "expression": "ex1-ex0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Operating profit change / 同比增量",
+      "expression": "op1-op0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Delivery service revenue change / 同比增量",
+      "expression": "del1-del0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Merchant service revenue change / 同比增量",
+      "expression": "mer1-mer0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Product sales change / 同比增量",
+      "expression": "prd1-prd0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Other income change / 同比增量",
+      "expression": "oth1-oth0",
+      "unit": "RMB bn",
+      "interpretation": "Calculation from recast comparables at full precision."
+    },
+    {
+      "metric": "Profit change explained by gross profit / 毛利改善贡献",
+      "expression": "(gp1-gp0)/(op1-op0)",
+      "unit": "ratio",
+      "interpretation": "Residual is lower operating expenses."
+    },
+    {
+      "metric": "Profit change explained by lower expense / 费用下降贡献",
+      "expression": "(ex0-ex1)/(op1-op0)",
+      "unit": "ratio",
+      "interpretation": "Report operating expense as positive spend."
+    },
+    {
+      "metric": "Delivery’s share of incremental segment sales / 配送对新增收入贡献",
+      "expression": "(del1-del0)/(rev1-rev0)",
+      "unit": "ratio",
+      "interpretation": "Segment denominator."
+    },
+    {
+      "metric": "Operating margin 2025Q3 / 经营利润率",
+      "expression": "op0/rev0",
+      "unit": "ratio",
+      "interpretation": "Same-quarter segment scope."
+    },
+    {
+      "metric": "Operating margin 2026Q2 / 经营利润率",
+      "expression": "q2op/q2rev",
+      "unit": "ratio",
+      "interpretation": "Same-quarter segment scope."
+    },
+    {
+      "metric": "Operating margin 2026Q3 / 经营利润率",
+      "expression": "op1/rev1",
+      "unit": "ratio",
+      "interpretation": "Same-quarter segment scope."
+    },
+    {
+      "metric": "Sequential revenue growth / 收入环比",
+      "expression": "rev1/q2rev-1",
+      "unit": "ratio",
+      "interpretation": "Core Local Commerce."
+    },
+    {
+      "metric": "Illustrative fee / 交易费",
+      "expression": "basket*rate",
+      "unit": "RMB/order",
+      "interpretation": "Platform receipts; excludes delivery charge."
+    },
+    {
+      "metric": "Maximum promotion / 最高保本优惠",
+      "expression": "basket*rate+ds-rider-costs",
+      "unit": "RMB/order",
+      "interpretation": "Before fixed costs."
+    },
+    {
+      "metric": "Delivery contribution / 基准每单贡献",
+      "expression": "basket*rate+ds-rider-costs-disc",
+      "unit": "RMB/order",
+      "interpretation": "After platform promotion, before fixed cost."
+    },
+    {
+      "metric": "Peak delivery contribution / 高峰情景贡献",
+      "expression": "basket*rate+ds-rider-peak-costs-disc",
+      "unit": "RMB/order",
+      "interpretation": "Adds modeled extra courier pay."
+    },
+    {
+      "metric": "Break-even redemptions, whole orders / 保本新增核销量",
+      "expression": "CEILING(budget/contrib)",
+      "unit": "orders",
+      "interpretation": "Round up to the next whole redeemed order."
+    },
+    {
+      "metric": "Break-even incremental share / 保本新增比例",
+      "expression": "budget/contrib/redeem",
+      "unit": "ratio",
+      "interpretation": "Continuous threshold, before integer rounding."
+    },
+    {
+      "metric": "Incremental redemptions / 新增核销量: low",
+      "expression": "redeem*low",
+      "unit": "orders",
+      "interpretation": "Merchant-level counterfactual."
+    },
+    {
+      "metric": "Net campaign contribution / 活动净贡献: low",
+      "expression": "redeem*low*contrib-budget",
+      "unit": "RMB",
+      "interpretation": "Merchant-level counterfactual."
+    },
+    {
+      "metric": "Incremental redemptions / 新增核销量: base",
+      "expression": "redeem*base",
+      "unit": "orders",
+      "interpretation": "Merchant-level counterfactual."
+    },
+    {
+      "metric": "Net campaign contribution / 活动净贡献: base",
+      "expression": "redeem*base*contrib-budget",
+      "unit": "RMB",
+      "interpretation": "Merchant-level counterfactual."
+    },
+    {
+      "metric": "Incremental redemptions / 新增核销量: high",
+      "expression": "redeem*high",
+      "unit": "orders",
+      "interpretation": "Merchant-level counterfactual."
+    },
+    {
+      "metric": "Net campaign contribution / 活动净贡献: high",
+      "expression": "redeem*high*contrib-budget",
+      "unit": "RMB",
+      "interpretation": "Merchant-level counterfactual."
+    }
+  ]
+}

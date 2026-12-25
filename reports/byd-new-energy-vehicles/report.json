@@ -1,0 +1,654 @@
+{
+  "slug": "byd-new-energy-vehicles",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "新能源汽车",
+  "industry_en": "New Energy Vehicles",
+  "title_zh": "比亚迪新能源汽车：产销、盈利与海外拓展",
+  "title_en": "BYD’s New Energy Vehicles: Sales, Profitability and Overseas Expansion",
+  "keywords_zh": [
+    "新能源汽车",
+    "纯电动乘用车",
+    "插电式混合动力",
+    "汽车毛利率",
+    "整车出口",
+    "海外制造"
+  ],
+  "keywords_en": [
+    "New energy vehicles",
+    "Battery electric cars",
+    "Plug-in hybrids",
+    "Automotive gross margin",
+    "Vehicle exports",
+    "Overseas production"
+  ],
+  "color": "#913e42",
+  "pale": "#f6e7e2",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：Rutger van der Maar，2023 BYD Seal front（荷兰赞德沃特 EV Experience，2023）；CC BY 2.0，https://creativecommons.org/licenses/by/2.0/。图像等比缩放并适配画框。原图：https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg。",
+  "cover_credit_en": "Cover: Rutger van der Maar, 2023 BYD Seal front (EV Experience, Zandvoort, 2023). CC BY 2.0: https://creativecommons.org/licenses/by/2.0/. Resized and fitted to the cover frame. Source: https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg.",
+  "scope_zh": "本文依据公开资料撰写。车型按比亚迪月报分类；汽车相关业务指公司披露的“汽车、汽车相关产品及其他产品”。地区按客户所在地和原披露边界，财务金额沿用同一报表人民币，无跨币折算。敏感性分析为作者测算。",
+  "scope_en": "This report draws on public disclosures. Vehicle categories follow BYD’s monthly filings; the automotive business refers to automobiles and related products, and other products. Geographic figures use the reporting boundaries and customer locations disclosed by BYD. Financial measures retain the issuer’s reporting currency, RMB; no currency translation is used. Sensitivities are the author’s calculations.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "BYD Company Limited",
+      "title": "Production and Sales Volume for November 2026",
+      "published_date": "2026-12-01",
+      "accessed_date": "2026-12-25",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103291.pdf",
+      "page_or_section": "PDF pp. 1–2",
+      "notes": "Unaudited company volume by powertrain; export note p. 2."
+    },
+    {
+      "id": 2,
+      "organization": "BYD Company Limited",
+      "title": "2025 Annual Report (A-share edition)",
+      "published_date": "2026-03-28",
+      "accessed_date": "2026-12-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+      "page_or_section": "PDF pp. 29–30",
+      "notes": "FY2025 product revenue, cost and comparative margin."
+    },
+    {
+      "id": 3,
+      "organization": "BYD Company Limited",
+      "title": "2026 Interim Report (A-share edition)",
+      "published_date": "2026-08-29",
+      "accessed_date": "2026-12-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+      "page_or_section": "PDF pp. 26, 150–151, 193–194",
+      "notes": "Product revenue/cost incl. leases; customer-contract matrix separately excludes leases; segment profit before tax; geographic attribution to customer."
+    },
+    {
+      "id": 4,
+      "organization": "BYD Company Limited",
+      "title": "2025 Interim Report (A-share edition)",
+      "published_date": "2025-08-30",
+      "accessed_date": "2026-12-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF",
+      "page_or_section": "PDF pp. 20–21",
+      "notes": "H1 2025 automotive-related revenue and cost; comparable gross profit."
+    },
+    {
+      "id": 5,
+      "organization": "BYD Company Limited",
+      "title": "2026 Third Quarterly Report",
+      "published_date": "2026-10-29",
+      "accessed_date": "2026-12-25",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102900816.pdf",
+      "page_or_section": "PDF pp. 2, 4–5, 14–15, 18–19",
+      "notes": "Group Q3/9M results, balance-sheet movements and gross cash flows."
+    },
+    {
+      "id": 6,
+      "organization": "BYD Company Limited",
+      "title": "Production and Sales Volume for November 2025",
+      "published_date": "2025-12-01",
+      "accessed_date": "2026-12-25",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1201/2025120103427.pdf",
+      "page_or_section": "PDF pp. 1–2",
+      "notes": "November 2025 EV exports and comparable monthly sales."
+    },
+    {
+      "id": 7,
+      "organization": "BYD do Brasil",
+      "title": "O Brasil acelera pela Bahia: BYD chega a 160 mil carros produzidos",
+      "published_date": "2026-12-03",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.byd.com/br/o-brasil-acelera-pela-bahia-byd-chega-a-160-mil-carros-produzidos-e-10-mil-empregos-diretos-na-fabrica-de-camacari",
+      "page_or_section": "Event: 2026-12-02; milestones and phased capacity",
+      "notes": "Brazilian plant cumulative output, shift pattern and planned capacity as described at event."
+    }
+  ],
+  "sections": [
+    {
+      "heading_zh": "销量总量与车型结构",
+      "heading_en": "The change beneath the sales total",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年11月，比亚迪销售新能源汽车500,170辆，同比增长4.2%。把观察期延长至前十一个月，销量为4,121,914辆，较上年同期减少60,124辆。单月增长与累计下降同时出现，要理解两者的差别，可以先看哪类车增加、哪类车减少。[1]",
+          "en": "BYD sold 500,170 new energy vehicles in November 2026, up 4.2% year on year. Over the first eleven months, however, sales totalled 4,121,914, down 60,124 units. The split between battery electric cars and plug-in hybrids explains more about this divergence than the monthly headline alone.[1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "纯电动乘用车的增长抵消了部分插混降幅",
+          "title_en": "Battery electric gains offset part of the hybrid decline",
+          "unit_zh": "辆；1–11月，公司销量",
+          "unit_en": "vehicles; January–November, company-reported sales",
+          "headers_zh": [
+            "类别",
+            "2025年",
+            "2026年",
+            "变动"
+          ],
+          "headers_en": [
+            "Category",
+            "2025",
+            "2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "纯电动乘用车",
+              "2,066,002",
+              "2,258,220",
+              "+192,218"
+            ],
+            [
+              "插混乘用车",
+              "2,064,637",
+              "1,796,536",
+              "−268,101"
+            ],
+            [
+              "新能源商用车",
+              "51,399",
+              "67,158",
+              "+15,759"
+            ],
+            [
+              "合计",
+              "4,182,038",
+              "4,121,914",
+              "−60,124"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Battery electric cars",
+              "2,066,002",
+              "2,258,220",
+              "+192,218"
+            ],
+            [
+              "Plug-in hybrid cars",
+              "2,064,637",
+              "1,796,536",
+              "−268,101"
+            ],
+            [
+              "Commercial NEVs",
+              "51,399",
+              "67,158",
+              "+15,759"
+            ],
+            [
+              "Total",
+              "4,182,038",
+              "4,121,914",
+              "−60,124"
+            ]
+          ],
+          "source_zh": "[1] 11月产销快报，差额为作者计算。",
+          "source_en": "[1] November filing; changes calculated from reported units."
+        },
+        {
+          "type": "p",
+          "zh": "纯电动乘用车增加19.22万辆，插混乘用车减少26.81万辆，商用车增加1.58万辆。相加后，插混销量的缺口仍有约6万辆未被填补。在乘用车内部，纯电动占比从50.0%升至55.7%。这意味着即使总销量接近上年，电池、动力总成和不同车型的排产计划仍需随需求结构调整。[1]",
+          "en": "Battery electric passenger cars added 192,218 units, while plug-in hybrids lost 268,101. Growth in commercial vehicles added another 15,759, leaving the overall shortfall just above 60,000. Battery electric vehicles rose from 50.0% to 55.7% of passenger-car sales. Even near-flat total volumes can therefore call for changes to model schedules, battery sourcing and powertrain orders.[1]"
+        },
+        {
+          "type": "p",
+          "zh": "同期新能源车产量为4,127,279辆，较上年同期增长0.24%，比当期销量多5,365辆。这个差额反映当期生产与销售的数量关系；经销商库存还需结合期初存量、在途车辆和终端交付另行观察。下一期的关键是纯电动需求能否持续，以及插混车型的订货能否恢复。[1]",
+          "en": "Production reached 4,127,279 units, up 0.24% and 5,365 units above sales in the same period. The difference measures the production–sales gap for the period. Dealer inventory calls for separate evidence on opening stocks, vehicles in transit and retail handovers. The next comparison to watch is whether battery electric orders hold up as hybrid orders either recover or continue to decline.[1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "毛利率改善后的盈利表现",
+      "heading_en": "What a higher gross margin delivered",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以2025年为基准，汽车、汽车相关产品及其他产品实现收入6,486.46亿元，约占集团收入的80.7%，毛利率为20.49%。这一类别涵盖车辆及其他相关产品，适合研究业务盈利；整车平均售价则需要单独的整车收入和销量。[2]",
+          "en": "In 2025, automobiles and related products, and other products generated RMB648.65 billion, or about 80.7% of group revenue, at a 20.49% gross margin. This reported category is a useful measure of automotive profitability. A true vehicle selling price would require a narrower vehicle-only revenue figure and a matching volume denominator.[2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "毛利率上升，而汽车相关业务毛利额基本持平",
+          "title_en": "A higher margin held automotive gross profit nearly flat",
+          "unit_zh": "人民币亿元；1–6月；毛利率列为百分比",
+          "unit_en": "RMB billion; six months ended June; gross margin in percent",
+          "headers_zh": [
+            "汽车相关业务",
+            "2025年上半年",
+            "2026年上半年"
+          ],
+          "headers_en": [
+            "Automotive category",
+            "H1 2025",
+            "H1 2026"
+          ],
+          "rows_zh": [
+            [
+              "收入",
+              "3,025.06",
+              "2,753.41"
+            ],
+            [
+              "营业成本",
+              "2,409.41",
+              "2,138.63"
+            ],
+            [
+              "毛利额",
+              "615.65",
+              "614.78"
+            ],
+            [
+              "毛利率",
+              "20.35%",
+              "22.33%"
+            ],
+            [
+              "分部利润总额",
+              "128.05",
+              "111.61"
+            ]
+          ],
+          "rows_en": [
+            [
+              "External revenue",
+              "302.51",
+              "275.34"
+            ],
+            [
+              "Operating cost",
+              "240.94",
+              "213.86"
+            ],
+            [
+              "Gross profit",
+              "61.56",
+              "61.48"
+            ],
+            [
+              "Gross margin",
+              "20.35%",
+              "22.33%"
+            ],
+            [
+              "Segment profit before tax",
+              "12.80",
+              "11.16"
+            ]
+          ],
+          "source_zh": "[3][4] 半年报，毛利额为收入减成本；分部利润总额见[3]第193页。",
+          "source_en": "[3][4] Interim reports. Gross profit is revenue less operating cost; segment profit before tax: [3], p. 193."
+        },
+        {
+          "type": "p",
+          "zh": "2026年上半年，汽车相关业务收入同比下降8.98%，成本下降11.24%。若毛利率停留在上年同期水平，收入缩减会使毛利减少55.28亿元；实际毛利率上升后，按当期收入计算又增加54.42亿元，几乎填平这一差额。同期分部利润总额却从128.05亿元降至111.61亿元，说明保住毛利规模只是盈利链条的第一步。[3][4]",
+          "en": "Automotive revenue fell 8.98% year on year in the first half of 2026, while operating cost fell 11.24%. At the previous year’s gross margin, the lower revenue would have reduced gross profit by RMB5.53 billion. The higher margin on current revenue added back RMB5.44 billion, almost offsetting that effect. Segment profit before tax nevertheless fell from RMB12.80 billion to RMB11.16 billion. Preserving gross profit did not preserve the profit left after downstream costs.[3][4]"
+        },
+        {
+          "type": "p",
+          "zh": "把时间延长到前三季度，集团收入为5,663.04亿元，同比基本持平；归母净利润为223.45亿元，同比下降4.24%。但第三季度单季归母净利润达到100.20亿元，同比增长28.08%。判断改善是否持续，应同时跟踪下一期汽车相关业务毛利额和分部税前利润，而非以一个季度的集团增长替代汽车业务的趋势。[5]",
+          "en": "For the first nine months, group revenue was essentially flat at RMB566.30 billion. Profit attributable to owners fell 4.24% to RMB22.34 billion, even though third-quarter profit alone rose 28.08% to RMB10.02 billion. The next segment disclosure will show whether the improvement extended from group quarterly earnings to automotive gross profit and segment pretax earnings.[5]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "境外增量与区域收入",
+      "heading_en": "Where overseas revenue offset domestic weakness",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "来自境外客户的收入已经成为比亚迪的重要支柱。2026年上半年，集团境外营业收入为1,812.68亿元，占集团总收入52.57%；其中既有汽车相关业务，也有电子产品。进一步查看客户合同收入的交叉表，可以单独比较汽车相关业务在两个地区的变化。[3]",
+          "en": "Overseas customers generated RMB181.27 billion in first-half 2026 group revenue, 52.57% of the total. That figure includes electronics as well as the automotive business. BYD’s customer-contract revenue table provides a narrower product-by-geography comparison for the automotive category.[3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "境外客户贡献了更多汽车相关合同收入",
+          "title_en": "Overseas customers accounted for more automotive contract revenue",
+          "unit_zh": "人民币亿元；汽车相关产品客户合同收入，不含租赁收入",
+          "unit_en": "RMB billion; automotive customer-contract revenue, excluding lease revenue",
+          "headers_zh": [
+            "客户地区",
+            "2025年上半年",
+            "2026年上半年",
+            "变动"
+          ],
+          "headers_en": [
+            "Customer geography",
+            "H1 2025",
+            "H1 2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "中国（含港澳台）",
+              "2,193.04",
+              "1,455.81",
+              "−737.23"
+            ],
+            [
+              "境外",
+              "830.94",
+              "1,294.87",
+              "+463.93"
+            ],
+            [
+              "合计",
+              "3,023.98",
+              "2,750.68",
+              "−273.30"
+            ]
+          ],
+          "rows_en": [
+            [
+              "China incl. HK, Macao and Taiwan",
+              "219.30",
+              "145.58",
+              "−73.72"
+            ],
+            [
+              "Overseas",
+              "83.09",
+              "129.49",
+              "+46.39"
+            ],
+            [
+              "Total",
+              "302.40",
+              "275.07",
+              "−27.33"
+            ]
+          ],
+          "source_zh": "[3] 半年报第150–151、194页，按客户所在地区归属，差额用原数计算。",
+          "source_en": "[3] Interim report, pp. 150–151 and 194. Customer geography; differences calculated before rounding."
+        },
+        {
+          "type": "p",
+          "zh": "汽车相关合同收入中，境外占比从27.5%升至47.1%。按同一合并报表的人民币原值，境外增加463.93亿元，抵消了中国（含港澳台）减少额的62.9%。跨市场增量已经相当可观，但两地变化相加后，该业务合同收入仍减少273.30亿元。这也解释了为什么集团境外收入占比超过一半，而汽车相关合同收入中的境外占比仍低于一半。[3]",
+          "en": "Overseas customers’ share of automotive contract revenue rose from 27.5% to 47.1%. Measured in the same reporting currency, the RMB46.39 billion increase overseas offset 62.9% of the RMB73.72 billion decrease in China, including Hong Kong, Macao and Taiwan. Automotive contract revenue still fell by RMB27.33 billion overall. The overseas share can thus exceed half at group level while remaining below half for automotive contracts.[3]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "境外汽车相关合同收入的毛利率较高",
+          "title_en": "Overseas automotive contracts carried a higher gross margin",
+          "unit_zh": "%；2026年上半年；按地区汽车相关合同收入和成本计算",
+          "unit_en": "percent; H1 2026; automotive contract revenue less related cost",
+          "labels_zh": [
+            "中国（含港澳台）",
+            "境外"
+          ],
+          "labels_en": [
+            "China incl. HK, Macao, Taiwan",
+            "Overseas"
+          ],
+          "values": [
+            17,
+            28.4
+          ],
+          "source_zh": "[3] 半年报第150–151页，毛利率按分地区产品交叉表复算。",
+          "source_en": "[3] Interim report, pp. 150–151; margins derived from the product-by-geography tables."
+        },
+        {
+          "type": "p",
+          "zh": "在同一合同口径下，境外汽车相关业务毛利率为28.40%，中国（含港澳台）为17.00%。境外客户不仅贡献了新增收入，其当期毛利率也更高。要进一步估计一个国家的经营利润，还需当地车型组合、销售及售后费用和渠道成本。",
+          "en": "On the same contract basis, the overseas automotive gross margin was 28.40%, against 17.00% in China including Hong Kong, Macao and Taiwan. Overseas customers contributed both incremental revenue and a higher gross margin in this period. Estimating profit for any one country would also require its model mix, selling and service expenses, and channel costs."
+        },
+        {
+          "type": "p",
+          "zh": "11月新能源汽车出口为172,834辆，上年同期为131,935辆，同比增长31.0%。出口是车辆跨境流动的数量，合同收入则按客户所在地归属，还覆盖相关产品。对海外业务的判断，需要结合车辆抵达当地后是否售出、售后能力能否跟上以及货款何时收回。[1][3][6]",
+          "en": "BYD exported 172,834 new energy vehicles in November, up 31.0% from 131,935 a year earlier. Exports count cross-border vehicle movements. Contract revenue is assigned to the customer’s location and also includes related products. The next links in the overseas business are local sell-through, service coverage and collection from customers.[1][3][6]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "巴西本地制造",
+      "heading_en": "From exports to local production in Brazil",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "巴西为观察本地制造提供了一个具体案例。比亚迪巴西公司在12月2日的活动中披露，卡马萨里工厂累计生产汽车16万辆；同年7月，累计产量刚刚达到10万辆。两次里程碑相差6万辆，为判断工厂是否从初期组装走向连续生产提供了实际尺度。[7]",
+          "en": "Brazil offers a concrete test of local manufacturing. At an event on 2 December, BYD’s Brazilian subsidiary reported cumulative production of 160,000 cars at Camaçari. The plant had reached 100,000 in July, so it built another 60,000 vehicles between those milestones. The sequence provides firmer evidence of a ramp-up than a capacity announcement alone.[7]"
+        },
+        {
+          "type": "table",
+          "title_zh": "卡马萨里工厂：已实现的产量与扩建计划",
+          "title_en": "Camaçari: recorded output and planned capacity",
+          "unit_zh": "辆、辆/年；巴西单厂，截至2026年12月2日",
+          "unit_en": "vehicles or vehicles per year; Brazilian plant, as of 2 December 2026",
+          "headers_zh": [
+            "指标",
+            "数量",
+            "期间与含义"
+          ],
+          "headers_en": [
+            "Measure",
+            "Quantity",
+            "Period and meaning"
+          ],
+          "rows_zh": [
+            [
+              "累计产量",
+              "100,000辆",
+              "截至2026年7月"
+            ],
+            [
+              "累计产量",
+              "160,000辆",
+              "截至12月2日"
+            ],
+            [
+              "初期设计产能",
+              "150,000辆/年",
+              "年度设计能力"
+            ],
+            [
+              "第三阶段目标",
+              "600,000辆/年",
+              "公司扩建规划"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Cumulative output",
+              "100,000",
+              "By July 2026"
+            ],
+            [
+              "Cumulative output",
+              "160,000",
+              "By 2 December 2026"
+            ],
+            [
+              "Initial design capacity",
+              "150,000/year",
+              "Annual design rate"
+            ],
+            [
+              "Phase-three target",
+              "600,000/year",
+              "Company expansion plan"
+            ]
+          ],
+          "source_zh": "[7] 比亚迪巴西披露，2026年12月2日活动、12月3日发布。",
+          "source_en": "[7] BYD Brazil, 2 December event, published 3 December 2026."
+        },
+        {
+          "type": "p",
+          "zh": "公司表示工厂已采用三班制，并计划分阶段扩产。累计16万辆跨越不止一个自然年度，而15万辆是初期年度设计能力，把两个数直接相除会高估或低估真实利用率。更有用的观察是：在相同季度内，把工厂完工量与当地可交付订单、可用生产班次和经销商提车量并列，查明增加的产量最终去了哪里。[7]",
+          "en": "BYD said the plant was operating three shifts and outlined a phased expansion. The 160,000 cumulative units cover more than one calendar year; the 150,000 figure is an annual design rate. A useful utilisation test would match completed units to available shifts over the same quarter, then compare output with orders and dealer collections to see where the incremental production went.[7]"
+        },
+        {
+          "type": "p",
+          "zh": "随着生产转移到当地，经营重点也从跨境发运延伸到供应商交期、厂内良率、配件库存与保修。运输时间缩短可能减少在途资金，但如果经销商售出速度慢于工厂出货，资金仍会留在当地渠道。巴西工厂的进度要用巴西产销与现金数据检验，不能据此推算整个境外市场的利润。",
+          "en": "Local manufacturing shifts attention from shipping schedules to supplier lead times, factory yields, parts availability and warranty service. Shorter journeys can release cash tied up in transit, but not if dealers receive vehicles faster than they sell them. The commercial test for Camaçari is the relationship between Brazilian output, local demand and cash collection."
+        }
+      ]
+    },
+    {
+      "heading_zh": "扩张中的营运资金",
+      "heading_en": "Cash conversion during expansion",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至2026年9月底，集团应收账款为564.73亿元，比上年末增长52.61%；存货为2,215.78亿元，比上年末增长60.08%。公司将两项变动主要与海外汽车业务增长相联系，并在存货项下说明备货增加。对在途整车、当地渠道和生产材料分别跟踪，才能找到占用资金时间最长的环节。[5]",
+          "en": "At the end of September 2026, group trade receivables were RMB56.47 billion, up 52.61% from December, and inventories were RMB221.58 billion, up 60.08%. BYD linked both increases mainly to growth in its overseas vehicle business and also cited inventory build-up. Separating vehicles in transit, local finished stock and production materials would show where cash stays tied up longest.[5]"
+        },
+        {
+          "type": "table",
+          "title_zh": "经营现金改善，长期资产购建现金支出仍较高",
+          "title_en": "Operating cash improved, but spending on long-lived assets remained higher",
+          "unit_zh": "人民币亿元；集团，1–9月",
+          "unit_en": "RMB billion; group, January–September",
+          "headers_zh": [
+            "现金流项目",
+            "2025年",
+            "2026年"
+          ],
+          "headers_en": [
+            "Cash-flow item",
+            "2025",
+            "2026"
+          ],
+          "rows_zh": [
+            [
+              "经营现金流入",
+              "6,417.47",
+              "6,158.01"
+            ],
+            [
+              "经营现金流出",
+              "6,009.02",
+              "5,613.32"
+            ],
+            [
+              "经营活动现金流量净额",
+              "408.45",
+              "544.70"
+            ],
+            [
+              "购建长期资产支付的现金",
+              "1,149.33",
+              "873.79"
+            ],
+            [
+              "经营净流入减购建支出",
+              "−740.88",
+              "−329.09"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Operating cash inflows",
+              "641.75",
+              "615.80"
+            ],
+            [
+              "Operating cash outflows",
+              "600.90",
+              "561.33"
+            ],
+            [
+              "Net operating cash flow",
+              "40.85",
+              "54.47"
+            ],
+            [
+              "Cash spent on long-lived assets",
+              "114.93",
+              "87.38"
+            ],
+            [
+              "Operating cash less this spending",
+              "−74.09",
+              "−32.91"
+            ]
+          ],
+          "source_zh": "[5] 三季报第18–19页，最后一行为作者计算。",
+          "source_en": "[5] Third quarterly report, pp. 18–19; final row calculated."
+        },
+        {
+          "type": "p",
+          "zh": "经营净现金流增加136.24亿元，主要算术原因是流出减少395.70亿元，超过流入减少的259.46亿元。购建固定资产、无形资产和其他长期资产支付的现金同期降至873.79亿元。将两项相减，差额从负740.88亿元收窄至负329.09亿元。与仅看期末存货相比，这一比较同时看到了支出的收缩和资金回流，解释了为什么存货上升期间经营净现金流仍可增长。[5]",
+          "en": "Net operating cash improved by RMB13.62 billion. Operating outflows fell by RMB39.57 billion, more than the RMB25.95 billion drop in inflows. Cash paid to acquire or build fixed, intangible and other long-lived assets fell to RMB87.38 billion. Operating cash less that spending improved from negative RMB74.09 billion to negative RMB32.91 billion. This comparison helps reconcile rising balance-sheet stocks with stronger cash flow: cash payments fell faster than receipts.[5]"
+        },
+        {
+          "type": "p",
+          "zh": "下一步应对照经营现金流、账龄和终端销售。应收款与存货余额描述的是期末规模；只有将到期回款、库存周转和实际支付与当地销量放在同一期间内，才能判断扩张新增的资金占用是否开始释放。",
+          "en": "The next test is to read operating cash flow alongside receivables ageing and retail sell-through. Period-end balances show scale. Collections as invoices fall due, inventory turnover and cash payments over a matching period show whether expansion is starting to release working capital."
+        }
+      ]
+    },
+    {
+      "heading_zh": "毛利敏感性与后续观察",
+      "heading_en": "Margin sensitivity and the next disclosures",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以上半年汽车相关业务收入2,753.41亿元为共同基数，毛利率每变动1个百分点，半年毛利额约变动27.53亿元。以2025年上半年的毛利额为目标，所需毛利率约为22.36%，略高于2026年上半年实际的22.33%。这解释了毛利率为何上升了近两个百分点，却只够把毛利额维持在上年附近。[3][4]",
+          "en": "Holding first-half automotive revenue at RMB275.34 billion, each percentage point of gross margin is worth about RMB2.75 billion in gross profit. Matching the first half of 2025 would require a margin of about 22.36%, just above the 22.33% recorded in 2026. This is why an improvement of almost two percentage points was only enough to keep gross profit near its prior level.[3][4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "在相同收入下，毛利率变化如何影响毛利额",
+          "title_en": "Gross profit under alternative margins at the same revenue",
+          "unit_zh": "人民币亿元、%；以2026年上半年收入为基数；作者敏感性测算",
+          "unit_en": "RMB billion and percent; H1 2026 revenue held constant; illustrative sensitivity",
+          "headers_zh": [
+            "情景",
+            "毛利率",
+            "毛利额"
+          ],
+          "headers_en": [
+            "Case",
+            "Gross margin",
+            "Gross profit"
+          ],
+          "rows_zh": [
+            [
+              "较实际低1个百分点",
+              "21.33%",
+              "587.25"
+            ],
+            [
+              "实际",
+              "22.33%",
+              "614.78"
+            ],
+            [
+              "较实际高1个百分点",
+              "23.33%",
+              "642.32"
+            ]
+          ],
+          "rows_en": [
+            [
+              "1 percentage point lower",
+              "21.33%",
+              "58.72"
+            ],
+            [
+              "Reported base",
+              "22.33%",
+              "61.48"
+            ],
+            [
+              "1 percentage point higher",
+              "23.33%",
+              "64.23"
+            ]
+          ],
+          "source_zh": "[3] 实际毛利率以未取整收入与成本复算，情景为作者设定。",
+          "source_en": "[3] Base margin uses unrounded revenue and cost; margin shifts are illustrative."
+        },
+        {
+          "type": "p",
+          "zh": "接下来有三项披露最能检验经营走向。第一，按车型看纯电动新增销量能否弥补插混缺口，并结合产销差调整排产。第二，把下一期同口径的境内外汽车相关合同收入与分部税前利润并列，观察境外增量是否仍能支撑整体盈利。第三，把巴西等市场的本地产量与当地售出、应收回款和集团长期资产支出对照，判断扩厂后资金回收需要多久。",
+          "en": "Three disclosures can change the outlook. First, compare gains in battery electric cars with losses in plug-in hybrids before committing production by model. Second, place the next geographic split for automotive contracts beside segment pretax profit to see how profitability holds up as overseas revenue grows. Third, compare local output in markets such as Brazil with retail sales, collections and group spending on long-lived assets to gauge how quickly expansion returns cash."
+        },
+        {
+          "type": "p",
+          "zh": "如果境外销售与回款能够同步增长，在已有工厂逐步扩大产量会比提前建设下一阶段产能更容易验证。如果出货增加但当地售出或回款变慢，新车型投放、经销商库存和扩产节奏就应分开评估。对比亚迪而言，海外业务能否形成稳定回报，最终要看增长来自已付费的客户需求，还是来自供应链和渠道承担了更多库存。",
+          "en": "If overseas sales and collections rise together, increasing output at existing plants is easier to evaluate than building the next stage ahead of demand. If shipments rise while retail sales or collections slow, model launches, dealer stocking and new capacity need separate decisions. The key question is whether growth reflects paying customers or more inventory moving into the supply chain."
+        }
+      ]
+    }
+  ]
+}

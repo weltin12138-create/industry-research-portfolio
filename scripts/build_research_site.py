@@ -79,7 +79,7 @@ def header(lang,root,alt):
 {theme_control(lang)}<a class="lang-link" href="{alt}" lang="{t(lang,'en','zh-CN')}" hreflang="{t(lang,'en','zh-CN')}">{t(lang,'English','中文')}</a></nav></div></header>"""
 def footer(lang,root):
     home=root+doc(lang)
-    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部 ↑','Back to top ↑')}</a></nav></div></footer>"""
+    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部 ↑','Back to top ↑')}</a></nav></div></footer>"""
 def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
     root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(catalog_path(alt_lang) if datasets else credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
@@ -308,7 +308,12 @@ def report(r,lang):
     i=idx(lang); root=relroot(doc(lang,r['slug'])); slug=r['slug']
     mdpath=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
     md=mdpath.read_text(encoding='utf-8-sig')
-    converted=subprocess.run(['pandoc','--from=gfm','--to=html5','--wrap=none'],input=md,encoding='utf-8',capture_output=True,check=True).stdout
+    # Pandoc combines adjacent Markdown source-register lines into one paragraph. Keep reusable
+    # source files immutable; separate only genuine numbered bibliography records for rendering.
+    rendered_md=re.sub(r'(?m)(?<=\S)\n(?=\[\d+\]\s)', '\n\n', md)
+    for photo_url in (r['_credit']['license_url'],r['_credit']['source_url']):
+        rendered_md=re.sub(r'(?<![<(])'+re.escape(photo_url)+r'(?=[。，；]|$)',lambda m: '<'+m[0]+'>',rendered_md,flags=re.M)
+    converted=subprocess.run(['pandoc','--from=gfm','--to=html5','--wrap=none'],input=rendered_md,encoding='utf-8',capture_output=True,check=True).stdout
     if re.search(r'<(?:script|iframe|object|embed|style)\b|\son\w+=',converted,re.I): raise ValueError(f'Active content in {mdpath}')
     # Use original h2/h3 and individual source anchors. Header/byline/resource links are presented in the reading header.
     start=re.search(r'(?:<p>(?:<a name="(?:user-content-)?section-\d+"></a>)+</p>\s*)*<h2\b',converted)

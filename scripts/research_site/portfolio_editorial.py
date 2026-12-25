@@ -7,6 +7,35 @@ from html import escape,unescape
 from urllib.parse import quote
 from shutil import copyfile
 from hashlib import sha256
+import io,subprocess
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def indexed_csv(root):
+    """Checkout CRLF conversion must not alter downloads relative to repository blobs.
+    A source-only ZIP has no git index and already contains the source bytes."""
+    try:
+        ls=subprocess.run(['git','ls-files','--stage','-z'],cwd=root,capture_output=True,check=True).stdout
+        refs={}
+        for rec in ls.split(b'\0'):
+            if not rec:continue
+            info,name=rec.split(b'\t',1); path=name.decode('utf-8')
+            if path.endswith('.csv') and path.startswith(('datasets/','reports/')):refs[path]=info.split()[1].decode()
+        ids=list(dict.fromkeys(refs.values()))
+        out=io.BytesIO(subprocess.run(['git','cat-file','--batch'],cwd=root,input=('\n'.join(ids)+'\n').encode(),capture_output=True,check=True).stdout)
+        blobs={}
+        for oid in ids:
+            header=out.readline().split();assert header[:2]==[oid.encode(),b'blob']
+            blobs[oid]=out.read(int(header[2]));assert out.read(1)==b'\n'
+        return {k:blobs[v] for k,v in refs.items()}
+    except (OSError,subprocess.CalledProcessError):
+        return {}
+
+def download_bytes(root,path):
+    raw=path.read_bytes(); stored=indexed_csv(root).get(path.relative_to(root).as_posix())
+    if stored is not None and stored.replace(b'\r\n',b'\n')==raw.replace(b'\r\n',b'\n'):return stored
+    return raw
+
 
 def guides(base):
     allrows={}
@@ -73,8 +102,8 @@ def data_catalog(lang,root,base,out,catalog,inds,doc,source_log,public_file):
         # Same-origin CSVs allow direct browser downloads without JS or a trip through GitHub.
         # Keep a source manifest and compare byte hashes on every build.
         if path.suffix=='.csv':
-            target=out/'assets'/'data-files'/rel; target.parent.mkdir(exist_ok=True,parents=True);copyfile(path,target)
-            assert sha256(target.read_bytes()).digest()==sha256(path.read_bytes()).digest()
+            target=out/'assets'/'data-files'/rel; target.parent.mkdir(exist_ok=True,parents=True);target.write_bytes(download_bytes(base,path))
+            assert sha256(target.read_bytes()).digest()==sha256(download_bytes(base,path)).digest()
             href=root+'assets/data-files/'+quote(rel.as_posix())
         else: href=public_file(rel)
         association=' · '.join(by[s]['short'][i] for s in slugs.split())

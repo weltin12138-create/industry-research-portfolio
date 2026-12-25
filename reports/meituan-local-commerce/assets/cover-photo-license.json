@@ -1,0 +1,29 @@
+{
+  "title": "Meituan food delivery worker waiting for green light 20240426204533.jpg",
+  "author": "TurnOnTheNight",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2024-04-26",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Meituan_food_delivery_worker_waiting_for_green_light_20240426204533.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Meituan_food_delivery_worker_waiting_for_green_light_20240426204533.jpg",
+  "original_sha256": "860caf8759472c1e0e406908122fb75eebf141124520763bab5ea7ac547ab48f",
+  "cover_sha256": "03d8775497db393495cd3380c9743fd680d07d622ea36eac461ba92861578b26",
+  "modifications": "Resized and compressed; cover layout crops to fit. Photo derivative retains its stated license.",
+  "accessed_date": "2026-12-25",
+  "creator": "TurnOnTheNight",
+  "rights_holder": "TurnOnTheNight",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Meituan_food_delivery_worker_waiting_for_green_light_20240426204533.jpg",
+  "verified_date": "2026-12-25",
+  "cropped_sha256": "03d8775497db393495cd3380c9743fd680d07d622ea36eac461ba92861578b26",
+  "cropped_dimensions": [
+    1800,
+    1200
+  ],
+  "changes": "Resized and compressed; the display crops to fit.",
+  "changes_zh": "等比缩放与压缩，展示时按封面比例裁切",
+  "changes_en": "Resized and compressed; cropped to fit the cover display.",
+  "asset": "assets/cover-photo.jpg",
+  "context_zh": "2024年中国大庆美团外卖骑手等候绿灯。",
+  "context_en": "Meituan delivery rider at a traffic light in Daqing, China, 2024.",
+  "license_conditions": "Attribution, original file link, license and changes; derivative photo retains the indicated license."
+}

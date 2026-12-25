@@ -1,0 +1,57 @@
+﻿id,scope,metric,unit,period,value,source
+proda,BYD company unit sales/production,新能源产量 / NEV production,vehicles,2025 Jan–Nov,4117552,[1] pp. 1–2
+prodb,BYD company unit sales/production,新能源产量 / NEV production,vehicles,2026 Jan–Nov,4127279,[1] pp. 1–2
+vola,BYD company unit sales/production,新能源销量 / NEV sales,vehicles,2025 Jan–Nov,4182038,[1] pp. 1–2
+volb,BYD company unit sales/production,新能源销量 / NEV sales,vehicles,2026 Jan–Nov,4121914,[1] pp. 1–2
+beva,BYD company unit sales/production,纯电乘用车 / Passenger BEV sales,vehicles,2025 Jan–Nov,2066002,[1] pp. 1–2
+bevb,BYD company unit sales/production,纯电乘用车 / Passenger BEV sales,vehicles,2026 Jan–Nov,2258220,[1] pp. 1–2
+pheva,BYD company unit sales/production,插混乘用车 / Passenger PHEV sales,vehicles,2025 Jan–Nov,2064637,[1] pp. 1–2
+phevb,BYD company unit sales/production,插混乘用车 / Passenger PHEV sales,vehicles,2026 Jan–Nov,1796536,[1] pp. 1–2
+cva,BYD company unit sales/production,商用车 / Commercial NEV sales,vehicles,2025 Jan–Nov,51399,[1] pp. 1–2
+cvb,BYD company unit sales/production,商用车 / Commercial NEV sales,vehicles,2026 Jan–Nov,67158,[1] pp. 1–2
+nova,BYD monthly,新能源销量 / NEV sales,vehicles,2025 Nov,480186,[1] p. 1
+novb,BYD monthly,新能源销量 / NEV sales,vehicles,2026 Nov,500170,[1] p. 1
+expa,BYD monthly,出口 / NEV exports,vehicles,2025 Nov,131935,[6] p. 2 / [1] p. 2
+expb,BYD monthly,出口 / NEV exports,vehicles,2026 Nov,172834,[6] p. 2 / [1] p. 2
+reva,BYD automotive category,汽车相关收入 / Automotive external revenue,RMB billion,H1 2025,302.506271,[3] p. 26; [4] pp. 20–21
+revb,BYD automotive category,汽车相关收入 / Automotive external revenue,RMB billion,H1 2026,275.341358,[3] p. 26; [4] pp. 20–21
+costa,BYD automotive category,汽车相关成本 / Automotive cost,RMB billion,H1 2025,240.94143,[4] p. 21 / [3] p. 26
+costb,BYD automotive category,汽车相关成本 / Automotive cost,RMB billion,H1 2026,213.863297,[4] p. 21 / [3] p. 26
+pbta,BYD automotive category,汽车相关分部利润总额 / Segment PBT,RMB billion,H1 2025,12.804937,[3] p. 193
+pbtb,BYD automotive category,汽车相关分部利润总额 / Segment PBT,RMB billion,H1 2026,11.160544,[3] p. 193
+homea,BYD automotive category,汽车相关合同收入 / China incl. HK/Macao/Taiwan,RMB billion,H1 2025,219.304004,[3] pp. 150–151
+homeb,BYD automotive category,汽车相关合同收入 / China incl. HK/Macao/Taiwan,RMB billion,H1 2026,145.581263,[3] pp. 150–151
+awaya,BYD automotive category,汽车相关合同收入 / Overseas customer contracts,RMB billion,H1 2025,83.093888,[3] pp. 150–151
+awayb,BYD automotive category,汽车相关合同收入 / Overseas customer contracts,RMB billion,H1 2026,129.487108,[3] pp. 150–151
+groupa,BYD group,集团收入 / Group revenue,RMB billion,H1 2025,371.280948,[3] p. 26
+groupb,BYD group,集团收入 / Group revenue,RMB billion,H1 2026,344.815421,[3] p. 26
+groupOSa,BYD group,集团境外收入 / Group overseas revenue,RMB billion,H1 2025,135.357667,[3] p. 26
+groupOSb,BYD group,集团境外收入 / Group overseas revenue,RMB billion,H1 2026,181.268174,[3] p. 26
+homec,BYD automotive category,China incl. HK/Macao/Taiwan contract cost,RMB billion,H1 2026,120.83563,[3] p. 151
+awayc,BYD automotive category,Overseas automotive contract cost,RMB billion,H1 2026,92.71158,[3] p. 151
+nreva,BYD group,集团收入 / Group revenue,RMB billion,9M 2025,566.265546,[5] p. 14
+nrevb,BYD group,集团收入 / Group revenue,RMB billion,9M 2026,566.303672,[5] p. 14
+neta,BYD group,归母净利 / Attributable profit,RMB billion,9M 2025,23.333173,[5] p. 15
+netb,BYD group,归母净利 / Attributable profit,RMB billion,9M 2026,22.344978,[5] p. 15
+inflowa,BYD group,经营流入 / Operating cash inflow,RMB billion,9M 2025,641.747315,[5] p. 18
+inflowb,BYD group,经营流入 / Operating cash inflow,RMB billion,9M 2026,615.801424,[5] p. 18
+outflowa,BYD group,经营流出 / Operating cash outflow,RMB billion,9M 2025,600.901817,[5] p. 18
+outflowb,BYD group,经营流出 / Operating cash outflow,RMB billion,9M 2026,561.331852,[5] p. 18
+ocfa,BYD group,经营净流入 / Net operating cash flow,RMB billion,9M 2025,40.845498,[5] p. 18
+ocfb,BYD group,经营净流入 / Net operating cash flow,RMB billion,9M 2026,54.469572,[5] p. 18
+capa,BYD group,购建长期资产支出 / Cash for long-lived assets,RMB billion,9M 2025,114.933284,[5] p. 19
+capb,BYD group,购建长期资产支出 / Cash for long-lived assets,RMB billion,9M 2026,87.379038,[5] p. 19
+ara,BYD group,应收账款 / Trade receivables,RMB billion,2025-12-31,37.004685,[5] p. 4
+arb,BYD group,应收账款 / Trade receivables,RMB billion,2026-09-30,56.472621,[5] p. 4
+inva,BYD group,存货 / Inventories,RMB billion,2025-12-31,138.42058,[5] p. 4
+invb,BYD group,存货 / Inventories,RMB billion,2026-09-30,221.577509,[5] p. 4
+fyrev,BYD group,总收入 / Total revenue,RMB bn,FY2025,803.964958,[2] p. 29
+fyauto,BYD automotive,汽车相关收入 / Automotive revenue,RMB bn,FY2025,648.645636,[2] p. 30
+fycost,BYD automotive,汽车相关成本 / Automotive cost,RMB bn,FY2025,515.76294,[2] p. 30
+qnet,Group,归母净利 / Attributable profit,RMB bn,Q3 2026,10.01957,[5] p. 2
+qnety,Group,归母净利同比 / Attributable profit YoY,ratio,Q3 2026,0.2808,[5] p. 2
+br1,Brazil Camaçari,累计产量 / Cumulative output,vehicles,By July 2026,100000,[7]
+br2,Brazil Camaçari,累计产量 / Cumulative output,vehicles,By Dec 2 2026,160000,[7]
+cap1,Brazil Camaçari,初期设计产能 / Initial design capacity,vehicles/year,Initial phase,150000,[7]
+cap3,Brazil Camaçari,第三阶段产能目标 / Phase 3 target,vehicles/year,Plan,600000,[7]
+shift,Illustration,毛利率情景幅度 / Margin step,ratio,Sensitivity,0.01,Author assumption

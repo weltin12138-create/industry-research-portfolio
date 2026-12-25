@@ -166,7 +166,7 @@ def verify(skip_companions=False):
     approved.update(OUT/'assets'/name for name in ['portfolio.css','dataset-directory.js'])
     import sys
     sys.path.insert(0,str(ROOT/'scripts/research_site'))
-    from portfolio_editorial import STD
+    from portfolio_editorial import STD,download_bytes
     expected={ROOT/'datasets'/(name+'.csv') for name in STD}
     for r in catalog:
         rp=ROOT/'reports'/r['slug']
@@ -174,7 +174,7 @@ def verify(skip_companions=False):
         if (rp/'source_log.csv').is_file(): expected.add(rp/'source_log.csv')
     for original in expected:
         published=OUT/'assets/data-files'/original.relative_to(ROOT)
-        assert published.read_bytes()==original.read_bytes(),('CSV copy differs from approved source',published)
+        assert published.read_bytes()==download_bytes(ROOT,original),('CSV copy differs from approved source',published)
         approved.add(published)
     for la in ['','en/']:
         d=OUT/la/'data/index.html'; h=pages[d]

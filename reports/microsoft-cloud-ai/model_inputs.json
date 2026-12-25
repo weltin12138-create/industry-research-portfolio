@@ -1,0 +1,423 @@
+{
+  "inputs": [
+    {
+      "key": "aza",
+      "metric": "Azure product revenue / Azure产品收入",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 22.384,
+      "source": "[1][4]",
+      "locator": "Product and Service Revenue / Note 16"
+    },
+    {
+      "key": "azb",
+      "metric": "Azure product revenue / Azure产品收入",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 33.165,
+      "source": "[1][4]",
+      "locator": "Product and Service Revenue / Note 16"
+    },
+    {
+      "key": "gra",
+      "metric": "Consolidated revenue / 集团收入",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 77.673,
+      "source": "[1][4]",
+      "locator": "Segment Results / Note 16"
+    },
+    {
+      "key": "grb",
+      "metric": "Consolidated revenue / 集团收入",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 92.279,
+      "source": "[1][4]",
+      "locator": "Segment Results / Note 16"
+    },
+    {
+      "key": "aga",
+      "metric": "Agents and Infra segment revenue / 分部收入",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 61.672,
+      "source": "[1][4]",
+      "locator": "Segment Results / Note 16"
+    },
+    {
+      "key": "agb",
+      "metric": "Agents and Infra segment revenue / 分部收入",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 76.795,
+      "source": "[1][4]",
+      "locator": "Segment Results / Note 16"
+    },
+    {
+      "key": "cla",
+      "metric": "Microsoft Cloud revenue / 微软云收入",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 49.1,
+      "source": "[2]",
+      "locator": "Microsoft Cloud revenue; rounded to 0.1bn"
+    },
+    {
+      "key": "clb",
+      "metric": "Microsoft Cloud revenue / 微软云收入",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 63.9,
+      "source": "[2]",
+      "locator": "Microsoft Cloud revenue; rounded to 0.1bn"
+    },
+    {
+      "key": "oca",
+      "metric": "Group net cash from operations / 经营现金净额",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 45.057,
+      "source": "[1]",
+      "locator": "Cash flows: operations"
+    },
+    {
+      "key": "ocb",
+      "metric": "Group net cash from operations / 经营现金净额",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 58,
+      "source": "[1]",
+      "locator": "Cash flows: operations"
+    },
+    {
+      "key": "eqa",
+      "metric": "Cash additions to PP&E / 现金购建物业设备",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 19.394,
+      "source": "[1]",
+      "locator": "Cash flows: investing; outlay as positive"
+    },
+    {
+      "key": "eqb",
+      "metric": "Cash additions to PP&E / 现金购建物业设备",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 39.367,
+      "source": "[1]",
+      "locator": "Cash flows: investing; outlay as positive"
+    },
+    {
+      "key": "rpa",
+      "metric": "Commercial RPO, end of period / 期末商业剩余履约义务",
+      "period": "FY26Q1, Sep 2025",
+      "unit": "USD bn",
+      "value": 392,
+      "source": "[2]",
+      "locator": "Commercial remaining performance obligation"
+    },
+    {
+      "key": "rpb",
+      "metric": "Commercial RPO, end of period / 期末商业剩余履约义务",
+      "period": "FY27Q1, Sep 2026",
+      "unit": "USD bn",
+      "value": 677,
+      "source": "[2]",
+      "locator": "Commercial remaining performance obligation"
+    },
+    {
+      "key": "gm0",
+      "metric": "Microsoft Cloud gross margin / 云毛利率",
+      "period": "FY26Q1",
+      "unit": "ratio",
+      "value": 0.68,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "gm1",
+      "metric": "Microsoft Cloud gross margin / 云毛利率",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.66,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "m0",
+      "metric": "M365 commercial cloud revenue growth / 商业云收入增长",
+      "period": "FY26Q1",
+      "unit": "ratio",
+      "value": 0.18,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "m1",
+      "metric": "M365 commercial cloud revenue growth / 商业云收入增长",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.17,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "g1",
+      "metric": "Azure growth as reported / Azure报告增速",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.48,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "gc",
+      "metric": "Azure growth in constant currency / 固定汇率",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.48,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "cg1",
+      "metric": "Cloud reported growth / 云业务同比",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.3,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "cgc",
+      "metric": "Cloud growth in constant currency / 云固定汇率增速",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.31,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "seat",
+      "metric": "Commercial seat growth / 商业席位增速",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": 0.05,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "book0",
+      "metric": "Commercial bookings growth / 商业预订增速",
+      "period": "FY26Q1",
+      "unit": "ratio",
+      "value": 1.12,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "book1",
+      "metric": "Commercial bookings growth / 商业预订增速",
+      "period": "FY27Q1",
+      "unit": "ratio",
+      "value": -0.12,
+      "source": "[2]",
+      "locator": "Agents and Infra operating metrics"
+    },
+    {
+      "key": "cl2",
+      "metric": "Microsoft Cloud revenue / 云业务季度收入",
+      "period": "FY26Q2",
+      "unit": "USD bn",
+      "value": 51.5,
+      "source": "[2]",
+      "locator": "Microsoft Cloud revenue"
+    },
+    {
+      "key": "cl3",
+      "metric": "Microsoft Cloud revenue / 云业务季度收入",
+      "period": "FY26Q3",
+      "unit": "USD bn",
+      "value": 54.5,
+      "source": "[2]",
+      "locator": "Microsoft Cloud revenue"
+    },
+    {
+      "key": "cl4",
+      "metric": "Microsoft Cloud revenue / 云业务季度收入",
+      "period": "FY26Q4",
+      "unit": "USD bn",
+      "value": 59.3,
+      "source": "[2]",
+      "locator": "Microsoft Cloud revenue"
+    },
+    {
+      "key": "r12",
+      "metric": "Approximate RPO portion due in 12 months / 未来一年确认比例",
+      "period": "FY27Q1 estimate",
+      "unit": "ratio",
+      "value": 0.3,
+      "source": "[3]",
+      "locator": "Commercial RPO commentary; management approximation"
+    },
+    {
+      "key": "cap",
+      "metric": "Capex incl. finance leases / 管理层资本开支",
+      "period": "FY27Q1",
+      "unit": "USD bn",
+      "value": 45.2,
+      "source": "[3]",
+      "locator": "CFO: capital expenditures"
+    },
+    {
+      "key": "ls",
+      "metric": "Finance leases / 融资租赁",
+      "period": "FY27Q1",
+      "unit": "USD bn",
+      "value": 7.4,
+      "source": "[3]",
+      "locator": "CFO: finance leases"
+    },
+    {
+      "key": "swing",
+      "metric": "Two-sided change / 对称变动假设",
+      "period": "Scenario",
+      "unit": "ratio",
+      "value": 0.1,
+      "source": "Author assumption",
+      "locator": "Apply independently to cash from operations and PP&E outlay"
+    },
+    {
+      "key": "cpuse",
+      "metric": "Copilot credit-consuming customer count growth: strict lower bound / 活跃用量付费客户季内增速下限",
+      "period": "During FY27Q1",
+      "unit": "ratio",
+      "value": 0.75,
+      "source": "[3]",
+      "locator": "CEO: more than 75 percent growth during the quarter. Strictly a lower bound; not year-on-year or revenue."
+    }
+  ],
+  "calculations": [
+    {
+      "metric": "Azure revenue growth / Azure收入同比",
+      "expression": "azb/aza-1",
+      "unit": "ratio",
+      "interpretation": "Exact product-table calculation before rounding."
+    },
+    {
+      "metric": "Azure revenue increase / Azure收入增量",
+      "expression": "azb-aza",
+      "unit": "USD bn",
+      "interpretation": "Recast product scope."
+    },
+    {
+      "metric": "Group revenue increase / 集团收入增量",
+      "expression": "grb-gra",
+      "unit": "USD bn",
+      "interpretation": "Consolidated revenues."
+    },
+    {
+      "metric": "Azure share of group revenue growth / 在集团营收增量中占比",
+      "expression": "(azb-aza)/(grb-gra)",
+      "unit": "ratio",
+      "interpretation": "Do not interpret as share of group profit."
+    },
+    {
+      "metric": "Approximate prior cloud gross profit / 同期估算云毛利",
+      "expression": "cla*gm0",
+      "unit": "USD bn",
+      "interpretation": "Rounded company inputs."
+    },
+    {
+      "metric": "Approximate current cloud gross profit / 当期估算云毛利",
+      "expression": "clb*gm1",
+      "unit": "USD bn",
+      "interpretation": "Rounded company inputs."
+    },
+    {
+      "metric": "Approximate 12-month RPO / 未来一年约确认额",
+      "expression": "rpb*r12",
+      "unit": "USD bn",
+      "interpretation": "Management timing estimate, not additional revenue."
+    },
+    {
+      "metric": "Prior cash after equipment payments / 同期现金余量",
+      "expression": "oca-eqa",
+      "unit": "USD bn",
+      "interpretation": "Consolidated CFO minus cash PP&E."
+    },
+    {
+      "metric": "Current cash after equipment payments / 当期现金余量",
+      "expression": "ocb-eqb",
+      "unit": "USD bn",
+      "interpretation": "Consolidated CFO minus cash PP&E."
+    },
+    {
+      "metric": "Change in operating cash / 经营现金变动",
+      "expression": "ocb-oca",
+      "unit": "USD bn",
+      "interpretation": "Year over year."
+    },
+    {
+      "metric": "Change in cash PP&E / 设备付款变动",
+      "expression": "eqb-eqa",
+      "unit": "USD bn",
+      "interpretation": "Year over year."
+    },
+    {
+      "metric": "Cash balance change rate / 余量同比",
+      "expression": "(ocb-eqb)/(oca-eqa)-1",
+      "unit": "ratio",
+      "interpretation": "Two September quarters."
+    },
+    {
+      "metric": "Prior PP&E to CFO / 同期设备支付占比",
+      "expression": "eqa/oca",
+      "unit": "ratio",
+      "interpretation": "Group, cash basis."
+    },
+    {
+      "metric": "Current PP&E to CFO / 当期设备支付占比",
+      "expression": "eqb/ocb",
+      "unit": "ratio",
+      "interpretation": "Group, cash basis."
+    },
+    {
+      "metric": "Downside operating cash / 压力情景经营现金",
+      "expression": "ocb*(1-swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative."
+    },
+    {
+      "metric": "Downside PP&E payments / 压力情景设备付款",
+      "expression": "eqb*(1+swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative."
+    },
+    {
+      "metric": "Downside remaining cash / 压力情景余量",
+      "expression": "ocb*(1-swing)-eqb*(1+swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative, not guidance."
+    },
+    {
+      "metric": "Upside operating cash / 改善情景经营现金",
+      "expression": "ocb*(1+swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative."
+    },
+    {
+      "metric": "Upside PP&E payments / 改善情景设备付款",
+      "expression": "eqb*(1-swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative."
+    },
+    {
+      "metric": "Upside remaining cash / 改善情景余量",
+      "expression": "ocb*(1+swing)-eqb*(1-swing)",
+      "unit": "USD bn",
+      "interpretation": "Illustrative, not guidance."
+    }
+  ]
+}

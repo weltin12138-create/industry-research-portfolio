@@ -12,7 +12,16 @@ The portfolio brings together a growing collection of industry and company resea
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[Industry research monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [Company Research edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [Whole-portfolio SHA-256](output/SHA256SUMS.txt)
+[Industry research monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [Company Research edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [Whole-portfolio SHA-256](output/SHA256SUMS.txt) · [Filterable data catalogue](https://weltin12138-create.github.io/industry-research-portfolio/en/data/)
+
+## Latest studies
+
+| Study | Read online | Free downloads |
+|---|---|---|
+| [BYD’s New Energy Vehicles: Sales, Profitability and Overseas Expansion](reports/byd-new-energy-vehicles/README.en.md) | [Read online](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/byd-new-energy-vehicles/) | [PDF 中文](output/byd-new-energy-vehicles-report-zh.pdf) · [PDF English](output/byd-new-energy-vehicles-report-en.pdf) · [Excel](output/byd-new-energy-vehicles-model.xlsx) |
+| [TSMC’s Foundry Business: Advanced Nodes, Capital Spending and Operating Performance](reports/tsmc-foundry-economics/README.en.md) | [Read online](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/tsmc-foundry-economics/) | [PDF 中文](output/tsmc-foundry-economics-report-zh.pdf) · [PDF English](output/tsmc-foundry-economics-report-en.pdf) · [Excel](output/tsmc-foundry-economics-model.xlsx) |
+| [Microsoft Cloud and AI: Revenue Growth, Capacity Investment and Cash Flow](reports/microsoft-cloud-ai/README.en.md) | [Read online](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/microsoft-cloud-ai/) | [PDF 中文](output/microsoft-cloud-ai-report-zh.pdf) · [PDF English](output/microsoft-cloud-ai-report-en.pdf) · [Excel](output/microsoft-cloud-ai-model.xlsx) |
+| [Meituan Local Commerce: Delivery, In-Store Services and Unit Economics](reports/meituan-local-commerce/README.en.md) | [Read online](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/meituan-local-commerce/) | [PDF 中文](output/meituan-local-commerce-report-zh.pdf) · [PDF English](output/meituan-local-commerce-report-en.pdf) · [Excel](output/meituan-local-commerce-model.xlsx) |
 
 ## Featured research
 
@@ -226,7 +235,7 @@ The studies distinguish disclosures specific to mainland China or Singapore from
 
 | Report | Read online | Free downloads |
 |---|---|---|
-| [ByteDance Enterprise: Software, Models and Advertising](reports/bytedance-enterprise/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
+| [ByteDance Enterprise Services: How Buyers in Mainland China and Overseas Choose](reports/bytedance-enterprise/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
 | [ByteDance Consumer: Content and Commerce](reports/bytedance-consumer/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/bytedance-consumer/) | [PDF 中文](output/bytedance-consumer-report-zh.pdf) · [PDF English](output/bytedance-consumer-report-en.pdf) · [Excel](output/bytedance-consumer-model.xlsx) |
 | [Huawei Enterprise: Networks, Cloud and Migration](reports/huawei-enterprise/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/huawei-enterprise/) | [PDF 中文](output/huawei-enterprise-report-zh.pdf) · [PDF English](output/huawei-enterprise-report-en.pdf) · [Excel](output/huawei-enterprise-model.xlsx) |
 | [Huawei Consumer: Mainland Competition and Singapore Retail](reports/huawei-consumer/README.en.md) | [Read](https://weltin12138-create.github.io/industry-research-portfolio/en/reports/huawei-consumer/) | [PDF 中文](output/huawei-consumer-report-zh.pdf) · [PDF English](output/huawei-consumer-report-en.pdf) · [Excel](output/huawei-consumer-model.xlsx) |
@@ -271,7 +280,7 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 
 Company-study cover credits and independent licenses:
 
-- [ByteDance Enterprise: Software, Models and Advertising](reports/bytedance-enterprise/PHOTO-CREDIT.md)
+- [ByteDance Enterprise Services: How Buyers in Mainland China and Overseas Choose](reports/bytedance-enterprise/PHOTO-CREDIT.md)
 - [ByteDance Consumer: Content and Commerce](reports/bytedance-consumer/PHOTO-CREDIT.md)
 - [Huawei Enterprise: Networks, Cloud and Migration](reports/huawei-enterprise/PHOTO-CREDIT.md)
 - [Huawei Consumer: Mainland Competition and Singapore Retail](reports/huawei-consumer/PHOTO-CREDIT.md)

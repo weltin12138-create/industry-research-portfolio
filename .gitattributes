@@ -1,2 +1,4 @@
 *.pdf binary
 *.xlsx binary
+# Preserve the exact published source CSV bytes (including original line endings).
+docs/assets/data-files/** -text whitespace=cr-at-eol

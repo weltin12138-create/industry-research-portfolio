@@ -1,0 +1,504 @@
+{
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "公司研究",
+  "industry_en": "Company Research",
+  "cover": "assets/cover-photo.jpg",
+  "preserve_table_words_en": true,
+  "slug": "meituan-local-commerce",
+  "title_zh": "美团本地生活：配送、到店与单位经济性",
+  "title_en": "Meituan Local Commerce: Delivery, In-Store Services and Unit Economics",
+  "color": "#94601D",
+  "pale": "#F6EFDD",
+  "keywords_zh": [
+    "本地生活",
+    "即时配送",
+    "到店服务",
+    "商户营销",
+    "履约成本",
+    "单笔贡献"
+  ],
+  "keywords_en": [
+    "Local commerce",
+    "On-demand delivery",
+    "In-store services",
+    "Merchant marketing",
+    "Fulfilment cost",
+    "Unit contribution"
+  ],
+  "scope_zh": "本报告根据公开资料研究中国内地的配送、到店经营机制，财务数据采用集团披露的核心本地商业分部，金额使用人民币。两个单元模型分别模拟平台配送与商户到店推广，输入均为作者假设。",
+  "scope_en": "The study examines delivery and in-store operations in mainland China. Financials use the disclosed Core Local Commerce segment in RMB. The delivery and merchant promotion models use illustrative inputs, not Meituan unit results.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Meituan / HKEX",
+      "title": "Results for the three months ended September 30, 2026",
+      "published_date": "2026-11-27",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700341.pdf",
+      "page_or_section": "pp. 1–5, 8–11 and 13–16; Glossary",
+      "notes": "English announcement. Unaudited segment revenues, costs, profits and operating context.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 2,
+      "organization": "Meituan / HKEX",
+      "title": "Annual Report 2025",
+      "published_date": "2026-04-24",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400179.pdf",
+      "page_or_section": "Printed pp. 10–12 and 27–30",
+      "notes": "Full-year Core Local Commerce performance and competitive context.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 3,
+      "organization": "Meituan / HKEX",
+      "title": "Offering memorandum: business and risks",
+      "published_date": "2026-11-04",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110400265.pdf",
+      "page_or_section": "Core Local Commerce: merchant delivery options, printed p. 71 (PDF p. 87); risk factors, printed pp. 20–22",
+      "notes": "Issuer description of platform and merchant roles. Publication date on HKEX.",
+      "accessed_date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "organization": "Meituan",
+      "title": "2026年第三季度业绩发布",
+      "published_date": "2026-11-27",
+      "url": "https://www.meituan.com/news/NN261127296001055",
+      "page_or_section": "外卖、闪购、到店业务及商户支持",
+      "notes": "Company operating description; not a separate segment P&L.",
+      "accessed_date": "2026-12-25"
+    }
+  ],
+  "sections": [
+    {
+      "heading_zh": "利润恢复的来源",
+      "heading_en": "What drove the recovery in profit",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，美团核心本地商业收入为782.82亿元，经营利润为57.04亿元；上年同期收入670.21亿元，经营亏损140.71亿元。两季收入相差112.62亿元，经营结果却改善了197.75亿元。解释这个差额，除了看配送和商户服务带来的收入，还要看毛利增加和经营费用下降分别贡献多少。[1]",
+          "en": "In the third quarter of 2026, Meituan’s Core Local Commerce segment reported RMB78.28 billion of revenue and RMB5.70 billion of operating profit, compared with revenue of RMB67.02 billion and an operating loss of RMB14.07 billion a year earlier. Operating profit improved by RMB19.78 billion against RMB11.26 billion of additional sales. The bridge requires both gross profit and operating expenses, as well as an account of which services contributed the new revenue. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "核心本地商业的利润变化",
+          "title_en": "Core Local Commerce operating bridge",
+          "unit_zh": "人民币十亿元；费用按支出正数列示",
+          "unit_en": "RMB billion; expenses shown as positive outlays",
+          "headers_zh": [
+            "项目",
+            "2025年三季度",
+            "2026年三季度",
+            "差额"
+          ],
+          "headers_en": [
+            "Item",
+            "Q3 2025",
+            "Q3 2026",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "收入",
+              "67.02",
+              "78.28",
+              "+11.26"
+            ],
+            [
+              "收入成本",
+              "47.50",
+              "47.77",
+              "+0.28"
+            ],
+            [
+              "毛利",
+              "19.52",
+              "30.51",
+              "+10.99"
+            ],
+            [
+              "经营费用",
+              "33.59",
+              "24.80",
+              "−8.79"
+            ],
+            [
+              "经营利润",
+              "−14.07",
+              "5.70",
+              "+19.78"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Revenue",
+              "67.02",
+              "78.28",
+              "+11.26"
+            ],
+            [
+              "Cost of revenue",
+              "47.50",
+              "47.77",
+              "+0.28"
+            ],
+            [
+              "Gross profit",
+              "19.52",
+              "30.51",
+              "+10.99"
+            ],
+            [
+              "Operating expenses",
+              "33.59",
+              "24.80",
+              "−8.79"
+            ],
+            [
+              "Operating profit",
+              "−14.07",
+              "5.70",
+              "+19.78"
+            ]
+          ],
+          "source_zh": "港交所三季报第2页 [1]；差额按未取整数据计算。",
+          "source_en": "HKEX results, p. 2 [1]; changes calculated before rounding."
+        },
+        {
+          "type": "p",
+          "zh": "按分部损益表计算，毛利增加109.85亿元，经营费用减少87.90亿元，分别解释经营利润改善的约56%和44%。公司将同比扭亏归因于更克制的营销支出以及收入增长对成本的摊薄作用。与2026年二季度相比，情况有所不同：分部收入上升9.4%，经营利润仅从56.68亿元增至57.04亿元，利润率由7.9%降至7.3%。暑期促销和用户、骑手激励增加，抵消了部分规模收益。[1]",
+          "en": "Gross profit contributed about 56% of the improvement, while lower operating expenses supplied about 44%. Management attributed the year-on-year turnaround to tighter marketing and operating leverage. The sequential picture was different: revenue rose 9.4% from Q2 2026, while operating profit edged from RMB5.67 billion to RMB5.70 billion and margin slipped from 7.9% to 7.3%. Seasonal promotions and higher incentives for users and couriers absorbed part of the benefit of scale. [1]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "核心本地商业经营利润率",
+          "title_en": "Operating margin of Core Local Commerce",
+          "unit_zh": "%",
+          "unit_en": "%",
+          "labels_zh": [
+            "2025年第三季度",
+            "2026年第二季度",
+            "2026年第三季度"
+          ],
+          "labels_en": [
+            "Q3 2025",
+            "Q2 2026",
+            "Q3 2026"
+          ],
+          "values": [
+            -21,
+            7.9,
+            7.3
+          ],
+          "source_zh": "港交所三季报第11、15页 [1]。",
+          "source_en": "HKEX results, pp. 11 and 15 [1]."
+        },
+        {
+          "type": "p",
+          "zh": "上年比较基数也值得注意。2025年全年，核心本地商业经营结果从2024年的524亿元利润转为约69亿元亏损。当前季度的利润修复应与后续淡旺季数据连续观察，而不是把一次同比扭亏直接视为稳定水平。[2]",
+          "en": "The previous year sets a demanding context. Core Local Commerce moved from RMB52.4 billion of operating profit in 2024 to an operating loss of about RMB6.9 billion in 2025. Following performance through both strong and weak seasons will show how much of the latest recovery persists. [2]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "配送收入如何增长",
+      "heading_en": "How delivery revenue grew",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "核心本地商业把配送服务、商户服务、商品销售和其他收入分别列示。2026年三季度，分部配送服务收入288.74亿元，同比增加58.36亿元，约占分部新增收入的51.8%。同期商户服务收入为434.07亿元，是更大的收入类别。商户服务覆盖多个场景，不能直接当作到店营业收入；同理，配送服务收入反映服务收费，并不是用户购买商品的总金额。[1][3]",
+          "en": "Core Local Commerce reports delivery services, merchant services, product sales and other revenue separately. Its delivery-service revenue rose by RMB5.84 billion to RMB28.87 billion, accounting for about 51.8% of the increase in segment revenue. Merchant services remained the larger revenue category at RMB43.41 billion and spans several use cases. Delivery-service revenue measures service charges rather than the value of the goods ordered. [1][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "各项收入如何形成分部增量",
+          "title_en": "Revenue growth by category",
+          "unit_zh": "人民币十亿元；核心本地商业分部",
+          "unit_en": "RMB billion; Core Local Commerce segment",
+          "headers_zh": [
+            "类别",
+            "2025年三季度",
+            "2026年三季度",
+            "增量"
+          ],
+          "headers_en": [
+            "Category",
+            "Q3 2025",
+            "Q3 2026",
+            "Increase"
+          ],
+          "rows_zh": [
+            [
+              "配送服务",
+              "23.04",
+              "28.87",
+              "5.84"
+            ],
+            [
+              "商户服务",
+              "40.13",
+              "43.41",
+              "3.28"
+            ],
+            [
+              "商品销售",
+              "2.42",
+              "4.26",
+              "1.84"
+            ],
+            [
+              "其他（含利息）",
+              "1.43",
+              "1.74",
+              "0.31"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Delivery services",
+              "23.04",
+              "28.87",
+              "5.84"
+            ],
+            [
+              "Merchant services",
+              "40.13",
+              "43.41",
+              "3.28"
+            ],
+            [
+              "Product sales",
+              "2.42",
+              "4.26",
+              "1.84"
+            ],
+            [
+              "Other (including interest)",
+              "1.43",
+              "1.74",
+              "0.31"
+            ]
+          ],
+          "source_zh": "港交所三季报第2–3页 [1]；按原始千元数据计算。",
+          "source_en": "HKEX results, pp. 2–3 [1]; differences calculated in RMB thousands before rounding."
+        },
+        {
+          "type": "p",
+          "zh": "公司描述，季度内低价订单占比下降，外卖行业平均客单价同比回升，一对一急送服务覆盖了更多消费场景；闪购的供给则延伸至即时购药和节庆商品。对平台而言，顾客是否愿意为更快的服务付费，取决于场景和时段。高峰期运力紧张时，更高的配送收入也会伴随更高的骑手激励，因此应把对应时段的收入和履约成本配对观察。[1][4]",
+          "en": "Management described a falling mix of low-priced food orders, a year-on-year recovery in industry order value and a broader rollout of dedicated express delivery. Quick commerce expanded the range of use cases, including urgent pharmacy purchases and seasonal gifts. A buyer’s willingness to pay for speed depends on the occasion. At busy times, extra delivery charges may coincide with higher courier incentives; matching revenue and fulfilment costs for the same time slot gives a more useful view. [1][4]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "到店服务以核销衡量效果",
+      "heading_en": "Why redemption matters for in-store services",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "配送订单以送达为主要履约节点，到店服务则常常经历搜索、购买或预约、到店消费和核销。美团披露，到店、酒店及旅游业务在三季度保持增长；平台通过预约、排队点单与会员体系连接商户。公司称其高等级会员超过4000万，与2000多个品牌开展联合会员合作。会员规模描述了平台可触达的人群，商户是否真正获得增量客流，还要观察核销与复购。[1][4]",
+          "en": "Delivery orders culminate in fulfilment. An in-store service often runs from search to purchase or booking, then to a visit and voucher redemption. Meituan reported continued growth in in-store, hotel and travel services and highlighted booking, queue management and membership integration. It reported more than 40 million higher-tier members and joint membership programs with over 2,000 brands. Those counts describe reach. A merchant still needs redemptions and repeat visits to assess whether the platform brought incremental customers. [1][4]"
+        },
+        {
+          "type": "p",
+          "zh": "设一家门店为活动投入2万元，获得2000次有效核销，每个真正新增的核销订单在扣除商品、服务及其他变动成本后贡献36元。若没有活动也会来店的顾客不计入新增贡献，则需要至少556笔新增订单才能覆盖推广费，约占核销量的27.8%。商户可以按历史到店习惯分组，留出可比较的未投放组，再估计活动带来的净增量。",
+          "en": "Consider a merchant that spends RMB20,000 on a campaign and records 2,000 valid redemptions. Each genuinely incremental redeemed order contributes RMB36 after product, service and other variable costs. To cover promotion spending, at least 556 redemptions must be incremental, or about 27.8% of the redeemed total. A comparable holdout group, matched on previous visits, can help estimate how many visits would have happened anyway."
+        },
+        {
+          "type": "table",
+          "title_zh": "门店推广：核销量相同，增量比例不同",
+          "title_en": "Merchant campaign: the same redemptions, different incremental shares",
+          "unit_zh": "笔、人民币元；作者假设",
+          "unit_en": "Orders and RMB; illustrative assumptions",
+          "headers_zh": [
+            "真正新增占比",
+            "新增订单",
+            "活动净贡献"
+          ],
+          "headers_en": [
+            "Incremental share",
+            "Incremental orders",
+            "Net campaign contribution"
+          ],
+          "rows_zh": [
+            [
+              "20%",
+              "400",
+              "−5,600"
+            ],
+            [
+              "30%",
+              "600",
+              "1,600"
+            ],
+            [
+              "40%",
+              "800",
+              "8,800"
+            ]
+          ],
+          "rows_en": [
+            [
+              "20%",
+              "400",
+              "−5,600"
+            ],
+            [
+              "30%",
+              "600",
+              "1,600"
+            ],
+            [
+              "40%",
+              "800",
+              "8,800"
+            ]
+          ],
+          "source_zh": "作者情景模型；净贡献＝新增订单×每单变动成本后贡献−推广费。",
+          "source_en": "Author scenario. Net contribution = incremental orders × contribution per order less campaign spend."
+        },
+        {
+          "type": "p",
+          "zh": "平台若能让门店同时看到已支付、已核销和首次到店的消费者数量，商户就能区分新增消费与原有消费转移渠道。对关注长期回报的门店，第一次核销之后的无补贴复购比成交金额本身更有解释力。",
+          "en": "A merchant that can distinguish paid orders, redemptions and first-time visits can separate new business from purchases that merely shifted channels. For a store seeking longer-term returns, repeat visits without subsidies are more informative than the face value of vouchers sold."
+        }
+      ]
+    },
+    {
+      "heading_zh": "配送订单能留下多少贡献",
+      "heading_en": "What one delivery order can contribute",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "即时配送交易包括餐饮外卖和美团闪购；商户既可以选择平台履约，也可以自行配送。[1][3] 因此，要回答一笔平台履约的餐饮订单能留下多少贡献，应先固定订单类型，再列出交易服务收入、配送收费、骑手报酬、用户激励和其他直接成本。分部毛利覆盖不同业务，不能代替这套逐单核算。",
+          "en": "On-demand transactions include both food delivery and Instashopping, and merchants may use platform or self-delivery. [1][3] To assess a platform-fulfilled restaurant order, first fix the fulfilment model, then record transaction fees, delivery receipts, courier compensation, user incentives and other direct costs. The economics of this order are narrower than segment gross profit."
+        },
+        {
+          "type": "table",
+          "title_zh": "一笔平台配送订单的贡献测算",
+          "title_en": "Contribution from one platform-fulfilled order",
+          "unit_zh": "人民币元/单，费率除外；作者演示假设",
+          "unit_en": "RMB per order, except rate; illustrative assumptions",
+          "headers_zh": [
+            "项目",
+            "基准值",
+            "计算口径"
+          ],
+          "headers_en": [
+            "Item",
+            "Base",
+            "Definition"
+          ],
+          "rows_zh": [
+            [
+              "商品支付金额",
+              "35.00",
+              "用于计算交易服务费"
+            ],
+            [
+              "商户交易服务收入",
+              "1.75",
+              "35.00 × 5%"
+            ],
+            [
+              "配送服务收费",
+              "4.50",
+              "平台收到的配送收费合计"
+            ],
+            [
+              "骑手履约报酬",
+              "4.10",
+              "含该单骑手激励"
+            ],
+            [
+              "其他变动成本",
+              "0.55",
+              "支付处理、客服等"
+            ],
+            [
+              "平台承担的用户优惠",
+              "1.20",
+              "不重复扣除商户让利"
+            ],
+            [
+              "单笔贡献",
+              "0.40",
+              "1.75＋4.50−4.10−0.55−1.20"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Order value for fee calculation",
+              "35.00",
+              "Basis for transaction fee"
+            ],
+            [
+              "Merchant transaction fee",
+              "1.75",
+              "35.00 × 5%"
+            ],
+            [
+              "Delivery service receipts",
+              "4.50",
+              "Total collected by platform"
+            ],
+            [
+              "Courier compensation",
+              "4.10",
+              "Includes courier incentives"
+            ],
+            [
+              "Other variable costs",
+              "0.55",
+              "Processing, support, etc."
+            ],
+            [
+              "Platform-funded user promotion",
+              "1.20",
+              "Merchant discount excluded"
+            ],
+            [
+              "Contribution per order",
+              "0.40",
+              "1.75 + 4.50 − 4.10 − 0.55 − 1.20"
+            ]
+          ],
+          "source_zh": "作者情景模型；非美团订单实绩。各项在优惠前计收入，只扣一次平台承担的优惠。",
+          "source_en": "Author scenario, not company unit data. Receipts are before the modeled promotion; the platform-funded discount is deducted once."
+        },
+        {
+          "type": "p",
+          "zh": "在这个算例中，扣除骑手报酬和其他直接成本后，平台可承担的最高用户优惠为每单1.60元；按基准优惠1.20元计算，尚有0.40元可用于覆盖固定支出。若高峰期每单骑手报酬再增加0.50元且收费不变，单笔贡献降至−0.10元。反过来，即使订单量增加，只要边际订单持续亏损，扩大交易规模也不会自动改善这部分业务的现金贡献。",
+          "en": "Before the user promotion, the modeled order leaves RMB1.60 after direct costs. With a RMB1.20 promotion, RMB0.40 remains to cover fixed expenditure. If peak-period courier pay rises by RMB0.50 with receipts unchanged, contribution falls to negative RMB0.10. More orders do not improve the direct contribution of this activity if each additional order remains loss-making."
+        }
+      ]
+    },
+    {
+      "heading_zh": "从单季回升到持续经营",
+      "heading_en": "From a quarterly rebound to durable earnings",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "三季度恢复盈利既有收入增长的作用，也有费用回落的作用。核心本地商业新增收入中，配送服务贡献约一半；到店侧则通过搜索、预约、点单和核销把线上流量转为线下交易。两项业务共享用户和商户基础，但配送更依赖运力密度，到店更依赖真实新增客流。把两者放进同一个分部利润率，适合观察整体经营质量；要判断下一次投入投向哪里，则需要以不同单位考核。[1][3]",
+          "en": "Both revenue growth and lower expenses supported the Q3 return to profitability. Delivery services supplied about half of incremental segment revenue. In-store services connect online discovery to offline visits through booking, ordering and redemption. The activities share users and merchants but depend on different things: delivery requires local fulfilment density, while in-store promotion must produce genuinely incremental visits. Segment margin captures the combined outcome, but capital allocation needs separate operating measures. [1][3]"
+        },
+        {
+          "type": "p",
+          "zh": "对配送团队，下一轮扩量可以先按街区和时段比较每单净收费、骑手成本、准时送达和后续复购，观察补贴退出后哪些订单仍能留下正贡献。对门店，扩大促销前应先估计新增核销比例，比较实际门槛与模型中的盈亏平衡点。平台若能把促销预算更多投向已有履约密度、同时能带来持续新增消费的场景，交易增长才更容易转化为经营利润。",
+          "en": "A delivery operator can compare net receipts, courier cost, on-time delivery and repeat use by neighborhood and time slot. The key test is which orders retain positive contribution after incentives step down. A store can estimate its incremental redemption share before expanding a campaign, then compare it with its own break-even threshold. Growth is more likely to translate into operating profit where existing delivery density coincides with sustained incremental demand."
+        },
+        {
+          "type": "p",
+          "zh": "未来几个季度，如果用户与骑手激励再次上升，应把成本变化与订单结构一起观察；如果到店会员和合作品牌继续增加，则应进一步验证核销后的复购。对缺少公开单均成本的信息，以分部数据跟踪总体走势，以当地订单对照实验判断投入效果，比用集团利润平均分配到每单更可靠。",
+          "en": "In the next quarters, track any increase in user and courier incentives alongside order mix. If membership and brand partnerships expand, test whether a redeemed visit leads to repeat business. Segment disclosures can establish the direction of travel; local order cohorts and controlled campaigns can establish whether the next unit of marketing or delivery investment pays off."
+        }
+      ]
+    }
+  ],
+  "cover_title_lines_zh": [
+    "美团本地生活：",
+    "配送、到店与单位经济性"
+  ],
+  "cover_credit_zh": "2024年中国大庆美团外卖骑手等候绿灯。 TurnOnTheNight (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). 等比缩放与压缩，展示时按封面比例裁切；照片及衍生版本保留原许可。 https://commons.wikimedia.org/wiki/File:Meituan_food_delivery_worker_waiting_for_green_light_20240426204533.jpg",
+  "cover_credit_en": "Meituan delivery rider at a traffic light in Daqing, China, 2024. TurnOnTheNight (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). Resized and compressed; cropped to fit the cover display. Photo derivative remains under the same license. https://commons.wikimedia.org/wiki/File:Meituan_food_delivery_worker_waiting_for_green_light_20240426204533.jpg"
+}

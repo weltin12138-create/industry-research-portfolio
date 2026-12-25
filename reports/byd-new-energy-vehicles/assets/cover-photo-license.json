@@ -1,0 +1,23 @@
+{
+  "title": "2023 BYD Seal front.jpg",
+  "creator": "Rutger van der Maar",
+  "rights_holder": "Rutger van der Maar",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/2023_BYD_Seal_front.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "license_conditions": "Credit creator, link license, describe changes; no endorsement. Photo separately licensed.",
+  "verified_date": "2026-12-25",
+  "context_zh": "2023年荷兰赞德沃特 EV Experience 展出的比亚迪海豹；主题照片，不代表巴西生产现场。",
+  "context_en": "BYD Seal exhibited at EV Experience, Zandvoort, in 2023. Not an image of the Brazilian plant.",
+  "cropped_dimensions": [
+    2048,
+    1449
+  ],
+  "cropped_sha256": "6c9ff086cd90ce71e122d5ed91d26cbbc15ffbe7b32b4066d61b2e2e9fb8f327",
+  "original_sha256": "6c9ff086cd90ce71e122d5ed91d26cbbc15ffbe7b32b4066d61b2e2e9fb8f327",
+  "changes": "Original JPEG unchanged. Scaled and cropped to fit frame in display.",
+  "changes_zh": "原文件未改；展示时等比缩放适配画框。",
+  "changes_en": "Original file unchanged; scaled to fit the display frame.",
+  "asset": "assets/cover-photo.jpg"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "TSMC Fab 18 May 2025.jpg",
+  "creator": "4300streetcar",
+  "rights_holder": "4300streetcar",
+  "source_url": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_18_May_2025.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/TSMC_Fab_18_May_2025.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_conditions": "Credit original author, link source and CC BY 4.0; identify modifications. Separate image license.",
+  "verified_date": "2026-12-25",
+  "context_zh": "台南科学园区台积电晶圆十八厂，摄于2025年5月27日。",
+  "context_en": "TSMC Fab 18 at Southern Taiwan Science Park, photographed on 27 May 2025.",
+  "cropped_dimensions": [
+    2100,
+    1400
+  ],
+  "cropped_sha256": "1db12e659a96e6dad5b5a21645e01c025ef3499700109c8a2e15ad8b7eaf5541",
+  "original_sha256": "e954019be45fe59468d387ab65e7405f5a2161f365237986683b32f55059bed9",
+  "changes": "Proportional resizing and JPEG encoding; no crop.",
+  "changes_zh": "等比缩放与JPEG编码，未经裁剪。",
+  "changes_en": "Proportional resizing and JPEG encoding; no crop.",
+  "asset": "assets/cover-photo.jpg"
+}

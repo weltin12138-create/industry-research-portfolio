@@ -1,0 +1,20 @@
+byd-new-energy-vehicles
+01|前十一个月，纯电动乘用车增加19.22万辆，但插混乘用车减少26.81万辆；新能源车总销量仍下降1.44%。|In January–November, battery electric car sales rose by 192,218 units, but plug-in hybrids lost 268,101 and total NEV sales fell 1.44%.
+02|上半年汽车相关毛利率从20.35%升至22.33%，基本抵消了收入下滑对毛利额的影响；但分部税前利润从128.05亿元降至111.61亿元。|Automotive gross margin rose from 20.35% to 22.33% in H1, almost offsetting lower revenue at gross-profit level; segment pretax profit fell from RMB12.80bn to RMB11.16bn.
+03|上半年境外汽车相关合同收入增量抵消了中国（含港澳台）同期减少额的62.9%；按同一合同口径，境外毛利率为28.40%。|Overseas automotive contract revenue offset 62.9% of the H1 decline in China including Hong Kong, Macao and Taiwan; the overseas contract gross margin was 28.40%.
+M|用月度产销公告追踪车型变化；以财报的产品×地区表重建收入和毛利率，结合分部利润、集团现金流和巴西工厂的累计产量作交叉核对。|Uses monthly vehicle filings, reconstructs automotive contract revenue and margins from product-by-geography tables, and compares segment earnings, group cash flow and Brazilian plant milestones.
+tsmc-foundry-economics
+02|第三季度2纳米与3纳米合计占晶圆收入41%，较第二季度上升8个百分点。|2nm and 3nm reached 41% of wafer revenue in Q3, eight percentage points above Q2.
+03|第三季度自由现金流为4,765.6亿新台币，经营现金增加贡献了约72%的环比增量。|Q3 free cash flow reached NT$476.56 billion; higher operating cash generated about 72% of its sequential increase.
+05|按管理层指引汇率计算，要达到第四季度收入指引中点，12月营收需为5,461.43亿新台币。|At the guidance FX rate, December revenue of NT$546.143 billion would put Q4 at the centre of the revenue range.
+M|分别核对晶圆收入与集团净营收的分母，以经营现金流减资本开支重建自由现金流，并将季度美元指引按当时假设汇率换算后与月报对账。|Separate wafer-revenue and consolidated-revenue denominators; reconcile free cash flow to operating cash less capex; translate quarterly guidance at its stated rate and reconcile it to monthly sales.
+microsoft-cloud-ai
+01|Azure对集团同比营收增量的贡献约为73.8%，主要增长来自平台销售。|Azure accounted for about 73.8% of the increase in consolidated revenue.
+03|Microsoft Cloud毛利率从68%降至66%，但按取整数据估算的毛利额仍从约334亿美元增至422亿美元。|Cloud gross margin fell from 68% to 66%, but estimated gross profit rose from around US$33.4bn to US$42.2bn.
+04|集团经营现金净额增长，购建物业与设备付款增幅更大，扣除后的余额降至186.33亿美元。|Operating cash flow rose, but PP&E payments rose faster; the consolidated balance after those payments fell to US$18.633bn.
+M|使用微软重列的同季度产品、分部、经营指标及现金流量表，以美元计算增量贡献和现金情景。|Uses Microsoft’s recast product, segment, metric and cash-flow disclosures to calculate growth contributions and illustrative cash sensitivities in US dollars.
+meituan-local-commerce
+01|核心本地商业经营利润同比改善197.75亿元，毛利增加与费用下降分别贡献约56%和44%。|Gross profit and lower expenses contributed about 56% and 44% of the segment’s RMB19.78bn operating improvement.
+02|核心本地商业配送服务收入增加58.36亿元，约占分部收入增量的51.8%。|Delivery services contributed RMB5.84bn, about 51.8% of the increase in segment sales.
+03|若门店花费2万元、每笔新增核销贡献36元，则至少需556笔真正新增核销才能收回推广费（演示）。|Illustrative merchant case: RMB20,000 in promotion spending at RMB36 per incremental redemption requires at least 556 incremental orders.
+M|按同口径对比美团公开季度分部报表，以人民币建立相互独立的配送和门店核销模型；单笔假设并非实际披露。|Compares published segment results on a consistent basis and models delivery and merchant redemptions separately in RMB; unit inputs are illustrative.

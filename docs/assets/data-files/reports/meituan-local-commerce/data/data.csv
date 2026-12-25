@@ -1,0 +1,36 @@
+﻿key,metric_zh,metric_en,unit,period,value,source,scope
+rev0,核心本地商业收入,Revenue,RMB bn,2025 Q3,67.020708,[1],p. 2: Core Local Commerce; expenses as positive outlays
+rev1,核心本地商业收入,Revenue,RMB bn,2026 Q3,78.282468,[1],p. 2: Core Local Commerce; expenses as positive outlays
+cost0,收入成本,Cost of revenue,RMB bn,2025 Q3,47.497379,[1],p. 2: Core Local Commerce; expenses as positive outlays
+cost1,收入成本,Cost of revenue,RMB bn,2026 Q3,47.77376,[1],p. 2: Core Local Commerce; expenses as positive outlays
+gp0,毛利,Gross profit,RMB bn,2025 Q3,19.523329,[1],p. 2: Core Local Commerce; expenses as positive outlays
+gp1,毛利,Gross profit,RMB bn,2026 Q3,30.508708,[1],p. 2: Core Local Commerce; expenses as positive outlays
+ex0,经营费用,Operating expense,RMB bn,2025 Q3,33.594339,[1],p. 2: Core Local Commerce; expenses as positive outlays
+ex1,经营费用,Operating expense,RMB bn,2026 Q3,24.804378,[1],p. 2: Core Local Commerce; expenses as positive outlays
+op0,经营利润,Operating profit,RMB bn,2025 Q3,-14.07101,[1],p. 2: Core Local Commerce; expenses as positive outlays
+op1,经营利润,Operating profit,RMB bn,2026 Q3,5.70433,[1],p. 2: Core Local Commerce; expenses as positive outlays
+del0,配送服务,Delivery services,RMB bn,2025 Q3,23.038435,[1],p. 2: Core Local Commerce; expenses as positive outlays
+del1,配送服务,Delivery services,RMB bn,2026 Q3,28.874193,[1],p. 2: Core Local Commerce; expenses as positive outlays
+mer0,商户服务,Merchant services,RMB bn,2025 Q3,40.1258,[1],p. 2: Core Local Commerce; expenses as positive outlays
+mer1,商户服务,Merchant services,RMB bn,2026 Q3,43.407462,[1],p. 2: Core Local Commerce; expenses as positive outlays
+prd0,商品销售,Product sales,RMB bn,2025 Q3,2.424463,[1],p. 2: Core Local Commerce; expenses as positive outlays
+prd1,商品销售,Product sales,RMB bn,2026 Q3,4.261206,[1],p. 2: Core Local Commerce; expenses as positive outlays
+oth0,其他收入,Other income,RMB bn,2025 Q3,1.43201,[1],p. 2: Core Local Commerce; expenses as positive outlays
+oth1,其他收入,Other income,RMB bn,2026 Q3,1.739607,[1],p. 2: Core Local Commerce; expenses as positive outlays
+q2rev,分部收入,Core Local Commerce revenue,RMB bn,2026 Q2,71.530555,[1],p. 13
+q2op,分部经营利润,Core Local Commerce operating profit,RMB bn,2026 Q2,5.668275,[1],p. 15
+yr1,分部全年经营利润,CLC operating profit 2025,RMB bn,2025 FY,-6.9,[2],"2025 annual report, p. 30; rounded"
+yr0,分部全年经营利润,CLC operating profit 2024,RMB bn,2024 FY,52.4,[2],"2025 annual report, p. 30; rounded"
+basket,计费商品额,Basket for fee calculation,RMB/order,Scenario,35,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+rate,商户交易费率,Merchant transaction fee rate,ratio,Scenario,0.05,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+ds,配送收费,Delivery service receipts,RMB/order,Scenario,4.5,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+rider,骑手报酬,Courier compensation,RMB/order,Scenario,4.1,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+costs,其他变动成本,Other direct costs,RMB/order,Scenario,0.55,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+disc,平台优惠,Platform-funded user promotion,RMB/order,Scenario,1.2,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+peak,高峰骑手成本增幅,Peak courier cost increase,RMB/order,Scenario,0.5,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+budget,商户活动投入,Merchant campaign spend,RMB,Scenario,20000,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+redeem,有效核销数,Number of redeemed orders,orders,Scenario,2000,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+contrib,新增核销单贡献,Contribution per incremental redemption,RMB/order,Scenario,36,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+low,新增占比低,Lower incremental share,ratio,Scenario,0.2,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+base,新增占比中,Base incremental share,ratio,Scenario,0.3,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
+high,新增占比高,Upper incremental share,ratio,Scenario,0.4,Author assumption,"Illustrative parameters, not Meituan disclosed operating results."
