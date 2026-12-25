@@ -326,11 +326,26 @@ export default function ParticleRays({
   useEffect(() => {
     const canvas = canvasRef.current;
     const gl = canvas?.getContext('webgl2', { alpha: true, antialias: false, depth: false, stencil: false });
-    if (!gl || !canvas) return;
+    if (!canvas) return;
+    // Never compile or draw the expensive effects on a known software rasterizer.
+    // This is a transient on-device capability check; no adapter name is saved or sent.
+    const fallback = reason => { canvas.dataset.rayMode = 'static-' + reason; };
+    if (!gl) { fallback('no-webgl'); return; }
+    let renderer = '';
+    try {
+      const info = gl.getExtension('WEBGL_debug_renderer_info');
+      renderer = String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || '');
+    } catch { /* A privacy-restricted renderer can still use the frame-time guard below. */ }
+    if (/swiftshader|llvmpipe|softpipe|lavapipe|microsoft basic render|software (?:rasteriz|render)|\bwarp\b|gdi generic/i.test(renderer)) {
+      fallback('software');
+      return;
+    }
+    canvas.dataset.rayMode = 'webgl';
 
     const beam = createProgram(gl, screenVertex, beamFragment);
     const dust = createProgram(gl, dustVertex, dustFragment);
     if (!beam || !dust) {
+      fallback('shader');
       if (beam) gl.deleteProgram(beam.program);
       if (dust) gl.deleteProgram(dust.program);
       return;
@@ -343,7 +358,7 @@ export default function ParticleRays({
     let visible = true;
     let contextLost = false;
     let resizePending = true;
-    let raf = 0;
+    let raf = 0, slowFrames = 0, qualityStopped = false;
     let last = 0;
     let time = 0;
     let clock = 0;
@@ -360,7 +375,10 @@ export default function ParticleRays({
 
     const frame = now => {
       raf = 0;
-      if (!visible || document.hidden || contextLost) return;
+      if (!visible || document.hidden || contextLost || qualityStopped) return;
+      // Stop only the decorative layer if consecutive, visible frames repeatedly miss the budget.
+      slowFrames = last > 0 && now - last > 140 ? slowFrames + 1 : 0;
+      if (slowFrames >= 4) { qualityStopped = true; fallback('slow'); return; }
       if (resizePending) {
         const w = canvas.clientWidth;
         const h = canvas.clientHeight;
@@ -448,7 +466,7 @@ export default function ParticleRays({
     };
 
     const wake = () => {
-      if (raf || !visible || document.hidden || contextLost) return;
+      if (raf || !visible || document.hidden || contextLost || qualityStopped) return;
       last = performance.now();
       raf = requestAnimationFrame(frame);
     };

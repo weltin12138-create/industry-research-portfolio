@@ -9,3 +9,4 @@ html[data-theme=dark] .wm-rays-layer{opacity:.64}
 .hero h1.wm-title-rendered{opacity:0}
 @media(prefers-reduced-motion:reduce),(forced-colors:active){.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}
 @media print{.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}
+.wm-rays-layer canvas[data-ray-mode^="static-"]{display:none}
