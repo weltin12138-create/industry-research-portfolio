@@ -1,6 +1,6 @@
 # Reproduction / 复现说明
 
-A Study of Robot Vacuum Globalization: Overseas Channels, Cleaning Performance and Operating Returns — Weltin Shao. Data cutoff: 24 December 2026.
+A Study of Robot Vacuum Globalization: Overseas Channels, Cleaning Performance and Operating Returns — Weltin Shao. Data as of December 2026.
 
 Both language editions use the same public sources, CSV evidence, editable SVG charts and scenario inputs. The workbook contains formulas and an explicit comparison against the CSV results. The photo files retain their individual licenses: see [PHOTO-CREDIT.md](PHOTO-CREDIT.md).
 

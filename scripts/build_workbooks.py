@@ -17,7 +17,7 @@ def fmt(v):
 class Writer:
     def __init__(self,p):
         self.w=xlsxwriter.Workbook(str(p),{'strings_to_urls':False,'strings_to_formulas':False})
-        self.w.set_properties({'title':'Independent industry research — evidence and scenario models','author':'Weltin Shao','comments':'Research cutoff 2026-12-01. Scenario models are illustrative.'})
+        self.w.set_properties({'title':'Independent industry research — evidence and scenario models','author':'Weltin Shao','comments':'Data as of December 2026. Scenario models are illustrative.'})
         self.head=self.w.add_format({'bold':True,'font_color':'#172B35','bg_color':'#E5EFED','text_wrap':True,'valign':'top','bottom':1,'bottom_color':'#9DB5B1'})
         self.txt=self.w.add_format({'text_wrap':True,'valign':'top'})
         self.inp=self.w.add_format({'font_color':'#134E74','bg_color':'#F1F7FA','num_format':'#,##0.00;[Red](#,##0.00)','valign':'top'})
@@ -151,7 +151,7 @@ def build(report):
     out=report/'output'/('china_ai_chips_company_comparison.xlsx' if isai else 'company_comparison.xlsx')
     w=Writer(out)
     sh=w.sheet('Read Me',['Workbook section','Meaning and provenance'],[36,91])
-    for i,row in enumerate([('Data cutoff','1 December 2026; disclosed company data comes from public filings.'),('Core Financials and Company Comparison','Snapshots from the report CSV files. Values retain original reporting periods and currency.'),('Case Evidence','Original disclosure records and explicitly calculated quantities; source ID links conceptually to Source Log.'),('Scenario model sheets','Illustrative author assumptions only, not company forecasts or actual private-company results. Blue-filled cells are editable numeric inputs; calculated outputs contain Excel formulas with cached results.'),('Rebuild','Run python scripts/build_workbooks.py in the repository; no external spreadsheet links are needed.')],1):w.row(sh,i,row);sh.set_row(i,33)
+    for i,row in enumerate([('Data as of','December 2026; disclosed company data comes from public filings.'),('Core Financials and Company Comparison','Snapshots from the report CSV files. Values retain original reporting periods and currency.'),('Case Evidence','Original disclosure records and explicitly calculated quantities; source ID links conceptually to Source Log.'),('Scenario model sheets','Illustrative author assumptions only, not company forecasts or actual private-company results. Blue-filled cells are editable numeric inputs; calculated outputs contain Excel formulas with cached results.'),('Rebuild','Run python scripts/build_workbooks.py in the repository; no external spreadsheet links are needed.')],1):w.row(sh,i,row);sh.set_row(i,33)
     w.csvsheet(report/'data/company_financials.csv','Core Financials')
     w.csvsheet(report/'company_comparison.csv','Company Comparison')
     w.csvsheet(report/'source_log.csv','Source Log')

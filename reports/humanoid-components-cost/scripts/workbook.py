@@ -71,6 +71,6 @@ def actual(b):
  add('基准启动备付（首月+设备工装）',ref('equipment_investment_cny')+'+'+ref('tooling_investment_cny')+'+'+triesref+'*'+ref('expected_variable_cost_per_initial_cny')+'+'+ref('annual_fixed_cash_cny')+'/12',initial+tries*var+mon,'人民币元','初始资本开支+首月初次投入及固定现金，非全年融资需求。')
 def build():
  evidence_map(ROOT);p=ROOT/'output'/'核心零部件与成本_研究底表与情景复算.xlsx';b=Book(ROOT,p,'人形机器人核心零部件与成本研究')
- for i,(a,z) in enumerate([('研究截止','2026-12-24'),('证据编号','正文编号见资料来源；各原证据CSV的原ID按文件保留，证据编号映射对应公开URL。'),('原值与情景','集团采购、会计销售成本、某品类制造成本不能当作单一人形机器BOM。黄色为作者假设；绿色为公式。'),('自制与外购','同规格、同质量验收与全部需求可交付时才比较全量成本；缺口情景的全量差与持平报价留空。固定分摊和实际现金运营分开。'),('持平与回收','连续近似成本持平量与整数阈值不同；持平量若超过合格产能，不支持自制全量可行。静态回收不含资金成本、税和再投资。')],1):b.guide.write(i,0,a,b.head);b.guide.write(i,1,z,b.wrap);b.guide.set_row(i,48)
+ for i,(a,z) in enumerate([('数据截至','2026 年 12 月'),('证据编号','正文编号见资料来源；各原证据CSV的原ID按文件保留，证据编号映射对应公开URL。'),('原值与情景','集团采购、会计销售成本、某品类制造成本不能当作单一人形机器BOM。黄色为作者假设；绿色为公式。'),('自制与外购','同规格、同质量验收与全部需求可交付时才比较全量成本；缺口情景的全量差与持平报价留空。固定分摊和实际现金运营分开。'),('持平与回收','连续近似成本持平量与整数阈值不同；持平量若超过合格产能，不支持自制全量可行。静态回收不含资金成本、税和再投资。')],1):b.guide.write(i,0,a,b.head);b.guide.write(i,1,z,b.wrap);b.guide.set_row(i,48)
  import_all(b);rows=records(ROOT/'data/make-buy-scenario.csv');keys=list(rows[0])[1:20];b.scenarios('自制外购复算','make-buy-scenario.csv',keys,make);actual(b);b.close();print('workbook',p,'CSV checks',b.q-1)
 if __name__=='__main__':build()

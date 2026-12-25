@@ -64,7 +64,7 @@ def source_audit(b):
 def do():
  evidence_map(ROOT)
  out=ROOT/'output'/'ai_pc_commercialization_evidence.xlsx';b=Book(ROOT,out,'AI PC商业化研究 / AI PC commercialization')
- guide=[('数据截止','2026-12-24'),('公开证据与情景','Gartner初步渠道出货、联想等集团披露与作者推理成本情景分别记录。'),('Gartner来源原值','2025Q3表内Other和总量原文不闭合，保留原披露，不据此补算其它厂商。六厂图仅展示各自原出货。'),('推理模型','黄色为作者可编辑假设，绿色为实际公式，API费用采用公开费率；本地接受率、工作频率、硬件溢价、能耗并非厂商实测。'),('复算条件','相同质量达标任务，失败回落全云推理；全云及混合方案比较3年累计增量成本，所示费率不代表未来价格。'),('联想结构','AI PC及premium PC定义不同、可能重叠，各自独立比较而不相加或计算合计份额。')]
+ guide=[('数据截至','2026 年 12 月'),('公开证据与情景','Gartner初步渠道出货、联想等集团披露与作者推理成本情景分别记录。'),('Gartner来源原值','2025Q3表内Other和总量原文不闭合，保留原披露，不据此补算其它厂商。六厂图仅展示各自原出货。'),('推理模型','黄色为作者可编辑假设，绿色为实际公式，API费用采用公开费率；本地接受率、工作频率、硬件溢价、能耗并非厂商实测。'),('复算条件','相同质量达标任务，失败回落全云推理；全云及混合方案比较3年累计增量成本，所示费率不代表未来价格。'),('联想结构','AI PC及premium PC定义不同、可能重叠，各自独立比较而不相加或计算合计份额。')]
  for i,(a,v) in enumerate(guide,1):b.guide.write(i,0,a,b.head);b.guide.write(i,1,v,b.wrap);b.guide.set_row(i,52)
  import_all(b)
  rs=records(ROOT/'data'/'inference_tco.csv')

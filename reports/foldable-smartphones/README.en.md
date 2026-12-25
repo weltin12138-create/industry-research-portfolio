@@ -1,6 +1,6 @@
 # Technology Upgrades and Scalable Profitability in Foldable Smartphones
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: foldable smartphones, flexible OLED, ultra-thin glass, precision hinges, manufacturing yield, repair reliability
 
@@ -343,7 +343,7 @@ Long-term reliability is also significant. Fold7's panel completed 500,000 folds
 
 ## Research Scope and Notes
 
-This report is based on publicly available information through December 24, 2026. Device and panel shipments, forecasts, reported specifications, specified sample tests, recommended repair prices and company operating disclosures retain their original measures; project capacity is design capacity. Author scenarios assume consistent quality requirements, sequential inputs, one limited rework attempt, no scrap recovery and specified cash payments or collections in full. Future warranty expenditure is estimated for a 24-month sold cohort. Taxes, financing, unsold inventory impairment and other additional expenses are excluded.
+This report is based on publicly available information through December 2026. Device and panel shipments, forecasts, reported specifications, specified sample tests, recommended repair prices and company operating disclosures retain their original measures; project capacity is design capacity. Author scenarios assume consistent quality requirements, sequential inputs, one limited rework attempt, no scrap recovery and specified cash payments or collections in full. Future warranty expenditure is estimated for a 24-month sold cohort. Taxes, financing, unsold inventory impairment and other additional expenses are excluded.
 
 ## Sources
 

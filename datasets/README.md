@@ -1,6 +1,6 @@
 # 研究数据入口 · Research datasets
 
-选公司、比较口径，或沿着一行数据回到原始披露。以下 CSV 来自本仓库已发布的六份研究；不是实时数据库。先进封装、国产 AI 芯片两篇截至 **2026-12-01**；国产替代、工业人形机器人、核心零部件与成本、具身智能模型与数据软件四篇截至 **2026-12-24**。资料入库时间不替代指标所属期间。[查看首次整理时的公开底表版本](https://github.com/weltin12138-create/industry-research-portfolio/tree/c14498d75ceaab3599e0518323480cf518fe3674/reports)。
+选公司、比较口径，或沿着一行数据回到原始披露。以下 CSV 来自本仓库已发布的六份研究；不是实时数据库。数据截至 **2026 年 12 月**。资料入库时间不替代指标所属期间。[查看首次整理时的公开底表版本](https://github.com/weltin12138-create/industry-research-portfolio/tree/c14498d75ceaab3599e0518323480cf518fe3674/reports)。
 
 | 数据集 / CSV | 用途 | 包含什么 |
 |---|---|---|

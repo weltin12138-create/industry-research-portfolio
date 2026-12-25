@@ -2,7 +2,7 @@
 
 Author: Weltin Shao
 Keywords: Power semiconductors; Silicon carbide; Gallium nitride; Traction inverters; Power efficiency; Capacity utilisation
-Data cutoff: December 24, 2026
+Data as of December 2026
 
 ## 01 Procurement criteria across four applications
 

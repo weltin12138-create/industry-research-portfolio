@@ -62,5 +62,5 @@ def main():
  b=Book(ROOT,ROOT/'output'/'ai_smart_glasses_evidence.xlsx','AI智能眼镜研究')
  b.guide.write_row(1,0,['表格说明','资料来源及证据CSV保留逐项公开URL；黄色输入为作者假设、绿色为复算公式。五情景模型共享各自输入，逐月表直接引用情景参数。所有公式与原底表逐项对照；预期人数/会员月可为小数。'],b.wrap);b.guide.set_row(1,58)
  b.guide.write_row(2,0,['假设口径','每个初始订单对应一个独立12个月批次；税前零售价、退货、配镜、保修及订阅均是作者假设。实际公开财务数据与情景独立。'],b.wrap);b.guide.set_row(2,55)
- import_all(b);model(b);b.close();print('checks',b.q-1)
+ import_all(b);model(b);b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

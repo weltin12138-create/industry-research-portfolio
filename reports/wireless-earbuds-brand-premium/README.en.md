@@ -1,6 +1,6 @@
 # Functional Differentiation and Brand Premiums in Wireless Earbuds
 
-By Weltin Shao　｜　Data as of December 24, 2026
+By Weltin Shao　｜　Data as of December 2026
 
 Keywords: Personal audio, True wireless stereo, Open wearable stereo, Active noise cancellation, Audio chips, Brand premium
 
@@ -313,7 +313,7 @@ In the long term (more than 3 years), frequently worn earbuds may increasingly s
 
 ## Research Scope and Notes
 
-The report uses public market research, manufacturer, listed-company, standards and regulatory materials available by December 24, 2026. Shipments follow source definitions; forecasts and historical estimates are separated. Financial categories and consolidation scopes follow disclosures. Battery and ANC conditions differ by manufacturer; product prices are specific-market launch or regular reference prices. The generic brand scenario measures expected contribution per initial order after returns, recovery, warranty and legacy substitution on eventual settlement, rather than statutory profit, cash flow or a forecast of a specific company. Source tables and formulas accompany the report.
+The report uses public market research, manufacturer, listed-company, standards and regulatory materials available by December 2026. Shipments follow source definitions; forecasts and historical estimates are separated. Financial categories and consolidation scopes follow disclosures. Battery and ANC conditions differ by manufacturer; product prices are specific-market launch or regular reference prices. The generic brand scenario measures expected contribution per initial order after returns, recovery, warranty and legacy substitution on eventual settlement, rather than statutory profit, cash flow or a forecast of a specific company. Source tables and formulas accompany the report.
 
 ## Sources
 

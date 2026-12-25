@@ -35,5 +35,5 @@ def main():
   elif i==len(br):form=f'=E{i}'
   else:cum+=v;form=f'=E{i}+D{i+1}'
   b.formula(s,i,4,form,cum);b.addcheck(bn,r['label_zh'],'累计',numeric(r['cumulative_USD_thousand']),cum,f"'{bn}'!E{i+1}")
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

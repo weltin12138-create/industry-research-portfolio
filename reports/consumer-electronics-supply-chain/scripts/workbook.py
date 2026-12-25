@@ -73,5 +73,5 @@ def main():
  for j,(label,f,val) in enumerate(terms,1):W.write(j,0,label);b.formula(W,j,1,'='+f,val);W.write(j,2,f)
  v=numeric(t['value']);W.write(4,0,t['metric']);b.formula(W,4,1,'=1-(-B3+SQRT(B3^2-4*B2*B4))/(2*B2)',v);W.write(4,2,t['scope']);b.addcheck('基准年降价门槛',t['metric'],'value',v,v,"'基准年降价门槛'!B5")
  W.set_column(1,1,28,b.w.add_format({'num_format':'0.000000%','font_color':'#000000'}))
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

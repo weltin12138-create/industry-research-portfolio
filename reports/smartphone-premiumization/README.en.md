@@ -1,6 +1,6 @@
 # Premiumization in the Smartphone Market: Product Mix, Channels and Profitability
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Smartphones, Premium market, Average selling price, Product mix, Retail channels, After-sales service
 
@@ -335,7 +335,7 @@ The core of smartphone premiumization is to improve real user value and generate
 
 ## Research scope and methodology
 
-This report uses industry statistics, company financial statements, product documentation and published retail promotions available as of December 24, 2026. Shipments, retail transactions, average selling prices, product gross profit and divisional operating profit retain their original disclosure scopes; Apple's fiscal years and Xiaomi's and Samsung's quarters are presented separately, without conversion between currencies. Published prices are as quoted on the official pages; actual purchase prices and eligibility may differ.
+This report uses industry statistics, company financial statements, product documentation and published retail promotions available as of December 2026. Shipments, retail transactions, average selling prices, product gross profit and divisional operating profit retain their original disclosure scopes; Apple's fiscal years and Xiaomi's and Samsung's quarters are presented separately, without conversion between currencies. Published prices are as quoted on the official pages; actual purchase prices and eligibility may differ.
 
 The illustrative channel model assumes one device model, the same quality requirements and two sets of fixed channel expenses, with contribution calculated by retained sales. Tax rates, manufacturing and channel costs, and return losses are independent assumptions. The model excludes income tax, financing and unlisted operating costs and does not represent a company price, actual profit or forecast.
 

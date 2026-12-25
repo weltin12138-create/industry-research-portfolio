@@ -258,8 +258,8 @@
     }
   ],
   "scope": {
-    "zh": "研究范围为商用AI服务器的加速器侧HBM及与其共用晶圆资源的先进DRAM，数据截止日期为2026年12月24日。容量和带宽采用厂商标示值，十进制GB、TB与标为TiB的系统内存分别列示。情景以同一期、单一型号为例，所列投入、产能及良率为可替换的示例参数。",
-    "en": "The report covers accelerator HBM in commercial AI servers and advanced DRAM sharing wafer capacity, with evidence through December 24, 2026. Capacity and bandwidth follow vendor specifications; decimal GB and TB are distinguished from host memory quoted in TiB. The scenarios cover one part in a single period and use replaceable assumptions on inputs, throughput and yield."
+    "zh": "研究范围为商用AI服务器的加速器侧HBM及与其共用晶圆资源的先进DRAM，数据截至 2026 年 12 月。容量和带宽采用厂商标示值，十进制GB、TB与标为TiB的系统内存分别列示。情景以同一期、单一型号为例，所列投入、产能及良率为可替换的示例参数。",
+    "en": "The report covers accelerator HBM in commercial AI servers and advanced DRAM sharing wafer capacity, with evidence through December 2026. Capacity and bandwidth follow vendor specifications; decimal GB and TB are distinguished from host memory quoted in TiB. The scenarios cover one part in a single period and use replaceable assumptions on inputs, throughput and yield."
   },
   "sections": [
     {

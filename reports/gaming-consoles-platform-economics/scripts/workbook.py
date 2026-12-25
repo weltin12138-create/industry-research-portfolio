@@ -40,5 +40,5 @@ def main():
  fx=[f'{P["retained_devices"]}*{ss["initial_activation"]}*(-{ss["initial_contribution_usd"]})/{ss["content_and_services_contribution_usd"]}','ROUNDUP(B2,0)',f'({P["retained_devices"]}*({ss["manufacturing_usd"]}+{P["hardware_logistics"]}+{P["hardware_expected_warranty"]}+{P["device_and_account_initial_support"]})+{P["hardware_platform_fixed"]}+{P["content_platform_fixed"]}-{ss["content_and_services_contribution_usd"]})/({P["retained_devices"]}*{P["net_hardware_settlement"]})','ROUNDUP(B4,2)']
  for i,(r,f) in enumerate(zip(th,fx),1):
   s.write(i,0,r['metric']);v=numeric(r['value']);b.formula(s,i,1,'='+f,v);b.addcheck('经济门槛',r['metric'],'value',v,v,f"'经济门槛'!B{i+1}");s.write(i,2,r['unit']);s.write(i,3,r['formula'],b.wrap)
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()

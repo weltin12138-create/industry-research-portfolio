@@ -1,6 +1,6 @@
 # Commercializing Industrial Humanoid Robots: From Factory Trials to Delivery at Scale
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Humanoid robots, Industrial automation, Bipedal mobile manipulation, Robotics as a service, Delivery at scale
 
@@ -348,7 +348,7 @@ Industrial humanoid commercialization should start with processes that have real
 
 ### Research scope and methodology
 
-This report draws on civilian industrial automation statistics, customer disclosures, company periodic reports and regulatory filings available as of December 24, 2026. Industrial robot installations and operational stock, humanoid and professional service robot sales, and company shipment and sales figures follow their original reporting definitions. Some company disclosures cover research, service or other non-industrial applications. Public examples use customer-disclosed projects and reporting periods; company consolidated financials and product category revenue differ from standalone industrial humanoid operating results.
+This report draws on civilian industrial automation statistics, customer disclosures, company periodic reports and regulatory filings available as of December 2026. Industrial robot installations and operational stock, humanoid and professional service robot sales, and company shipment and sales figures follow their original reporting definitions. Some company disclosures cover research, service or other non-industrial applications. Public examples use customer-disclosed projects and reporting periods; company consolidated financials and product category revenue differ from standalone industrial humanoid operating results.
 
 Customer cost and supplier delivery scenarios use the author's assumptions and do not constitute company quotations, forecasts or guarantees of investment returns. Equipment and integration costs are allocated over five years. The models exclude financing, taxes, residual value and separate incremental loss and rework expenses. The baseline summarizes cash flows monthly, with separate stress testing of outlays preceding receipts; actual transaction-by-transaction timing is not modeled. Actual procurement needs measurement at the same station and against consistent safety and acceptance standards. Funding capability must be assessed against contracts and intramonth payment arrangements.
 

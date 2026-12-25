@@ -1,6 +1,6 @@
 # Consumer AI Smart Glasses: Commercialization and Everyday Utility
 
-By Weltin Shao　｜　Data as of December 24, 2026
+By Weltin Shao　｜　Data as of December 2026
 
 Keywords: AI smart glasses, optical fitting, audio glasses, near-eye displays, user retention, unit economics
 
@@ -313,7 +313,7 @@ Long-term commercialization begins with genuine daily consumer tasks, relies on 
 
 ## Research Scope and Notes
 
-This report uses public tracker data, company disclosures, product and service documentation and policies available by December 24, 2026. Distinct tracker and business-category definitions remain separate. The cited IDC release contains inconsistent China figures, so only the reconcilable global totals and components from that release are used. Prices and battery life follow public launch or product specifications; fitting, actual outcomes and regional support require checking against the applicable conditions.
+This report uses public tracker data, company disclosures, product and service documentation and policies available by December 2026. Distinct tracker and business-category definitions remain separate. The cited IDC release contains inconsistent China figures, so only the reconcilable global totals and components from that release are used. Prices and battery life follow public launch or product specifications; fitting, actual outcomes and regional support require checking against the applicable conditions.
 
 The illustrative twelve-month cohort uses expected activity and assumed operating costs. Before-fixed contribution is not reported company profit. Taxes, financing, additional capital expenditure and changes in fixed costs as volumes scale are excluded; payment shares refer to active user-months.
 

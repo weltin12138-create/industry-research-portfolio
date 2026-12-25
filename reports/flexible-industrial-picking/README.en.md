@@ -2,7 +2,7 @@
 
 Author: Weltin Shao
 Keywords: Flexible grasping; Bin picking; Line feeding; Exception handling; Accepted throughput; Cost per accepted item
-Data cutoff: December 24, 2026
+Data as of December 2026
 
 ## 01 What happens after a successful grasp
 

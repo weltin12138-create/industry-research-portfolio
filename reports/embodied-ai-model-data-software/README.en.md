@@ -1,6 +1,6 @@
 # Commercializing Embodied AI Models, Training Data, and Software Platforms
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Robot foundation models, Vision-language-action models, Training data, Simulation-based validation, Industrial software
 
@@ -334,7 +334,7 @@ The commercial value of embodied AI software ultimately depends on concrete task
 
 ### Research scope and methodology
 
-This report is based on model research, customer cases, company disclosures, procurement notices and public regulations available as of December 24, 2026. Training stages, data types, experimental tasks and evaluation metrics follow the definitions in the original research. Proofs of concept are distinguished from sustained production. Company income and expenses follow the relevant consolidated or product-category disclosures.
+This report is based on model research, customer cases, company disclosures, procurement notices and public regulations available as of December 2026. Training stages, data types, experimental tasks and evaluation metrics follow the definitions in the original research. Proofs of concept are distinguished from sustained production. Company income and expenses follow the relevant consolidated or product-category disclosures.
 
 The data-collection, inference-usage and software-reuse models are separate illustrative scenarios. Real workstations should be retested against the same quality, safety and task requirements. The examples exclude unspecified equipment, additional software and financing expenses and do not constitute product quotations, profit forecasts or specific investment advice.
 

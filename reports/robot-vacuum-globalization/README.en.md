@@ -1,6 +1,6 @@
 # A Study of Robot Vacuum Globalization: Overseas Channels, Cleaning Performance and Operating Returns
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Robot vacuums, smart cleaning, overseas channels, cleaning reliability, tariffs and exchange rates, working capital
 
@@ -354,7 +354,7 @@ Long term (beyond approximately three years), smart home cleaning products may c
 
 ## Scope and Methodology
 
-This report uses market statistics, company financial disclosures, official product information and regulatory materials available through December 24, 2026. Home cleaning robots and robot vacuums, geographical revenue and product categories, distribution channels and end-user sales are evaluated within their respective scopes. Product performance requires like-for-like testing. Import requirements, authorization and consumer rights depend on the specific market, product model and applicable regulations.
+This report uses market statistics, company financial disclosures, official product information and regulatory materials available through December 2026. Home cleaning robots and robot vacuums, geographical revenue and product categories, distribution channels and end-user sales are evaluated within their respective scopes. Product performance requires like-for-like testing. Import requirements, authorization and consumer rights depend on the specific market, product model and applicable regulations.
 
 The independent batch model assumes lawful market access and uses USD throughout. Tariffs, assumed customs valuation, exchange rates, settlement, returns and costs are independent scenario inputs. Unlisted expenses, income taxes, financing, individual intramonth cash movements and actual accounting recognition are excluded. The model represents neither actual company performance nor statutory tariff rates in any market.
 

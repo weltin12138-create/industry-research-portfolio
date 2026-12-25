@@ -1,7 +1,7 @@
 # Industrial humanoid robots: evidence and reproduction
 
 Author: Weltin Shao  
-Data cutoff: 24 December 2026
+Data as of December 2026
 
 - [English editable report](README.en.md) and [Chinese original](README.md)
 - [English PDF](output/industrial-humanoid-report-en.pdf) and [Chinese PDF](output/工业人形机器人研究_中文版.pdf)

@@ -1,6 +1,6 @@
 # A Study of Game Consoles and Handhelds: Hardware Sales, Content Ecosystems and Platform Economics
 
-Weltin Shao　｜　Data as of December 24, 2026
+Weltin Shao　｜　Data as of December 2026
 
 Keywords: Game consoles, gaming handhelds, hardware distribution, content distribution, platform revenue, user lifecycle
 
@@ -329,7 +329,7 @@ Long term (beyond approximately three years), console industry competition may i
 
 ## Scope and Methodology
 
-This report draws on company financial statements, official product and operating materials available through December 24, 2026. Sell-in, sell-through, installed base, annual game-playing accounts and monthly active accounts have different scopes; software revenue and volumes use the respective companies' definitions. The independent author model uses one retained hardware cohort, 24 months of undiscounted contribution and assumed pricing, economic shares, activity and costs. Financing, income taxes, other shared expenditure and actual individual payment dates are excluded. It does not represent actual company profit or contractual revenue shares.
+This report draws on company financial statements, official product and operating materials available through December 2026. Sell-in, sell-through, installed base, annual game-playing accounts and monthly active accounts have different scopes; software revenue and volumes use the respective companies' definitions. The independent author model uses one retained hardware cohort, 24 months of undiscounted contribution and assumed pricing, economic shares, activity and costs. Financing, income taxes, other shared expenditure and actual individual payment dates are excluded. It does not represent actual company profit or contractual revenue shares.
 
 ## Sources
 

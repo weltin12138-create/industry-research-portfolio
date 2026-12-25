@@ -212,7 +212,7 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 ## 研究资料与复现
 
-每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。先进封装和 AI 加速器报告资料截至 2026 年 12 月 1 日；国产替代、具身智能及消费电子报告资料截至 2026 年 12 月 24 日。
+每篇报告目录保留 Markdown 可编辑正稿、原始公开来源索引、可编辑图表及 CSV 底表。Excel 模型保留明确的作者假设与可复算公式；公开披露数据按照原单位、时期与口径解释。数据截至 2026 年 12 月。
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。

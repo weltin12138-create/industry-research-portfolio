@@ -35,5 +35,5 @@ def main():
   s.write(i,0,r['category'],b.wrap)
   for j,k in enumerate(['fy2024_rmb','fy2025_rmb']):
    b.put(s,i,j+1,D(r[k]),b.input);col=xl_col_to_name(j+1);v=D(r[k])/tot[j]*100;f=f'={col}{i+1}/SUM({col}2:{col}{len(rs)+1})*100';b.formula(s,i,j+3,f,v);b.addcheck(name,r['category'],k+' share',numeric(r[f'fy{2024+j}_share_percent']),v,f"'{name}'!{xl_col_to_name(j+3)}{i+1}")
- b.close();print('checks',b.q-1)
+ b.guide.write_row(b.guide.dim_rowmax + 1,0,['数据截至','2026 年 12 月'],b.wrap);b.close();print('checks',b.q-1)
 if __name__=='__main__':main()
