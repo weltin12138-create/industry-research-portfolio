@@ -12,7 +12,7 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[下载当前署名版 / Current edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-shao-portfolio-2026-12-25) · [SHA-256](output/SHA256SUMS.txt)
+[下载当前月度版 / Current monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/latest) · [SHA-256](output/SHA256SUMS.txt)
 
 ## 精选研究
 

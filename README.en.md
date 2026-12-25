@@ -12,7 +12,7 @@ The portfolio brings together a growing collection of industry research in Chine
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[下载当前署名版 / Current edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-shao-portfolio-2026-12-25) · [SHA-256](output/SHA256SUMS.txt)
+[下载当前月度版 / Current monthly edition](https://github.com/weltin12138-create/industry-research-portfolio/releases/latest) · [SHA-256](output/SHA256SUMS.txt)
 
 ## Featured research
 
