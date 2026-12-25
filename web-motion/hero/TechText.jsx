@@ -312,19 +312,22 @@ const TechText = ({
     };
 
     const glyphAt = (x, y) => {
-      if (!word || y < word.top - 24 || y > word.bottom + 24) return -1;
+      if (!word || y < word.top - 2 || y > word.bottom + 2) return -1;
       let best = -1;
       let bestDistance = Infinity;
       glyphs.forEach((glyph, i) => {
         const x1 = glyph.box.x1 + glyph.offset.x;
         const x2 = glyph.box.x2 + glyph.offset.x;
-        const d = x < x1 ? x1 - x : x > x2 ? x - x2 : 0;
+        const y1 = glyph.box.y1 + glyph.offset.y;
+        const y2 = glyph.box.y2 + glyph.offset.y;
+        if (y < y1 - 2 || y > y2 + 2 || x < x1 - 2 || x > x2 + 2) return;
+        const d = Math.abs(x - (x1+x2)/2);
         if (d < bestDistance) {
           bestDistance = d;
           best = i;
         }
       });
-      return bestDistance < 28 ? best : -1;
+      return best;
     };
 
     const falloff = (target, cx, cy, radius, strength, softness) => {
@@ -802,7 +805,10 @@ const TechText = ({
         frame.y2 = approach(frame.y2, by2, dt, glide);
         frame.index = focus;
       }
-      frame.alpha = approach(frame.alpha, focus >= 0 && s.selection ? 1 : 0, dt, 0.1);
+      frame.alpha = approach(frame.alpha, focus >= 0 && s.selection ? 1 : 0, dt, 0.105);
+      // Finish fading exactly, so an untouched title and a settled title are identical.
+      if (frame.alpha < 0.01) frame.alpha = 0;
+      else if (frame.alpha > 0.99) frame.alpha = 1;
 
       glyphs.forEach((glyph, i) => {
         const target = introducing
@@ -813,7 +819,7 @@ const TechText = ({
             ? 1
             : 0;
         if (introducing && glyph.shown === 0) glyph.outline = target;
-        glyph.outline = approach(glyph.outline, target, dt, 0.09);
+        glyph.outline = approach(glyph.outline, target, dt, 0.115);
         if (Math.abs(glyph.outline - target) > 0.002) moving = true;
         else glyph.outline = target;
       });
@@ -952,6 +958,7 @@ const TechText = ({
         const rect = container.getBoundingClientRect();
         if (Math.hypot(e.clientX - rect.left - press.x, e.clientY - rect.top - press.y) < 6) kick(press.index);
       }
+      if (e.pointerType !== 'mouse' || e.type === 'pointercancel') pointer.inside = false;
       press.index = -1;
       wake();
     };

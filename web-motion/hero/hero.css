@@ -16,3 +16,11 @@ html[data-theme=light] .hero-backdrop{isolation:isolate}
 html[data-theme=light] .hero-backdrop::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(111deg,#c5ccda 0%,#aab4d1 47%,#8291b9 100%);mix-blend-mode:color;opacity:.89}
 html[data-theme=light] .wm-rays-layer{opacity:.93;z-index:1;mask-image:linear-gradient(to bottom,transparent 0%,#000 8%,#000 82%,transparent 100%)}
 @media(forced-colors:active){.hero-backdrop::before{display:none}}
+
+/* Small-screen copy is read directly over the vertical beams. Keep the rays
+   in view, but reserve their full contrast for the gallery below the copy. */
+@media (max-width:700px) {
+  html[data-theme=light] .wm-rays-layer {
+    mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 8%,rgba(0,0,0,.38) 56%,#000 68%,#000 82%,transparent 100%);
+  }
+}

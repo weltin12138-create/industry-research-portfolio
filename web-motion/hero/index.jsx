@@ -82,7 +82,7 @@ export function mountHero() {
       style={{top: (100 * i / lines.length) + '%', height: (100 / lines.length) + '%'}}>
       <TechText text={line} align="left" fontFamily={cs.fontFamily} fontSize={150}
         fontWeight={600} reveal="letter" dashLength={4} dashGap={2} specks={15}
-        intro="type" introDuration={1.6} clickKick guides={false} bounce={0.5} />
+        intro="none" sweep={false} draggable={false} clickKick={false} guides={false} bounce={0.5} />
     </div>)}</>);
   };
   const schedule = () => { if (!closed && !raf) raf = requestAnimationFrame(render); };
