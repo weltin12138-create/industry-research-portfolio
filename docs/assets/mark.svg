@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Weltin Research W and pencil">
-  <defs>
-    <linearGradient id="brandGradient" x1="5" y1="3" x2="60" y2="62" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#194F69"/>
-      <stop offset="1" stop-color="#408E7C"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#brandGradient)"/>
-  <path d="M10.5 20 17.4 42.7 24.1 27.9 30.6 42.7 37.7 20" fill="none" stroke="#F8FCFA" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M49.8 18.3a3.4 3.4 0 0 1 4.7-.9l2 1.4a3.4 3.4 0 0 1 .8 4.7L43.5 43.3l-8 3 .3-8.4z" fill="#F5FAF8"/>
-  <path d="m47.4 21.8 7.5 5.2" fill="none" stroke="#367B75" stroke-width="1.9"/>
-  <path d="m36 39 7.1 4.7m-6.5-.4 2.4 1.7" fill="none" stroke="#367B75" stroke-width="1.35" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="mark-title">
+  <title id="mark-title">Weltin Research — pencil monogram</title>
+  
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .ink{stop-color:#75AFA6}.bridge{stop-color:#ABB09A}.lacquer{stop-color:#DA9762}
+      .wood{fill:#E6BD95}.lead{fill:#A29483}
+    }
+  </style>
+  <defs><linearGradient id="ink-to-pencil" gradientUnits="userSpaceOnUse" x1="23" y1="37" x2="54" y2="27"><stop class="ink" offset="0" stop-color="#397D77"/><stop class="bridge" offset=".47" stop-color="#718675"/><stop class="lacquer" offset="1" stop-color="#B47346"/></linearGradient></defs>
+<path fill="url(#ink-to-pencil)" d="M2.5 15h8.4l8.3 28.1 7.5-21h6.7l7.3 20.8 9.5-26.3 8.9-12.3-.9 15.2-13.4 35h-7.4l-7.5-21-7.3 21h-7.4z"/>
+  <path class="wood" fill="#D9AA80" d="m50.2 16.6 8.9-12.3-.9 15.2-2.2-.2-1.9-1.8-2.1.2z"/>
+  <path class="lead" fill="#756D60" d="m55.7 9 3.4-4.7-.4 5.8z"/>
+  <path fill="#764C38" fill-opacity=".37" d="m54.1 17.5 4.1 2-12.5 32.8z"/>
 </svg>
