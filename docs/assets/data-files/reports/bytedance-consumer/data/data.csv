@@ -1,0 +1,34 @@
+key,metric_zh,metric_en,unit,period,value,source,scope
+internet,网民,Internet users,million people,2025-12,1125,2,China nationwide estimates; overlapping populations
+drama,微短剧用户,Micro-drama users,million people,2025-12,664,2,China nationwide estimates; overlapping populations
+genai,生成式AI用户,Generative AI users,million people,2025-12,602,2,China nationwide estimates; overlapping populations
+internet,网民,Internet users,million people,2026-09,1134,3,China nationwide estimates; overlapping populations
+drama,微短剧用户,Micro-drama users,million people,2026-09,770,3,China nationwide estimates; overlapping populations
+genai,生成式AI用户,Generative AI users,million people,2026-09,711,3,China nationwide estimates; overlapping populations
+short,短视频用户,Short-video users,million,2025-12,1074,2,"China nationwide, rounded"
+shortp,短视频占网民比例,Short video penetration of Internet users,%,2025-12,95.4,2,China nationwide
+sggmv,新加坡交易额同比增长倍数,Singapore GMV YoY multiple,multiple,year to 2026-07 disclosure,1.7,4,Company wording; Singapore; not annual audited
+sgbuyer,新加坡月度买家同比增长倍数,Singapore monthly buyer growth multiple,multiple,year to 2026-07 disclosure,1.6,4,Company wording; Singapore; not annual audited
+sgview,新加坡直播观看增速,Singapore live viewership growth,%,year to Jul 2026 disclosure,150,4,Company disclosure
+salegmv,6.6活动GMV同比增长,6.6 campaign GMV YoY,%,2026 6.6 campaign,80,5,Singapore newsroom; promotion period not full year
+livefreq,6.6活动直播次数/天倍数,6.6 daily stream count multiple,multiple,2026 6.6 campaign,2,5,Singapore newsroom; promotion period not full year
+liveviews,6.6活动直播观看同比增速,6.6 live views YoY,%,2026 6.6 campaign,167,5,Singapore newsroom; promotion period not full year
+creator_target,创作者支持目标下限,Creators support target >,people,by 2026-end,3000,4,TARGET; not achieved count
+seller_target,当地商家培训目标下限,Local seller training target >=,businesses,by 2027-end,1000,4,TARGET; not achieved count
+eureach,公告月度触达,EU monthly reach stated in announcement,million,H2 2025 report,178,6,EU transparency summary; content removal period versus announcement reach distinct
+removals,违规内容清除,Violative content removed,million pieces,H2 2025 report,112,6,EU transparency summary; content removal period versus announcement reach distinct
+auto,自动处理比例,Moderation actioned without human review,%,H2 2025 report,93.8,6,EU transparency summary; content removal period versus announcement reach distinct
+eureach,公告月度触达,EU monthly reach stated in announcement,million,H1 2026 report,189,7,EU transparency summary; content removal period versus announcement reach distinct
+removals,违规内容清除,Violative content removed,million pieces,H1 2026 report,104,7,EU transparency summary; content removal period versus announcement reach distinct
+auto,自动处理比例,Moderation actioned without human review,%,H1 2026 report,94.1,7,EU transparency summary; content removal period versus announcement reach distinct
+ksdau,快手日活平均,Kuaishou average DAU,million,2025Q3,416.2,8,Kuaishou app comparator only
+ksmau,快手月活平均,Kuaishou average MAU,million,2025Q3,731.1,8,Kuaishou app comparator only
+ksper,快手每DAU广告服务收入,Kuaishou average online marketing services revenue per DAU,RMB,2025Q3,48.3,8,Kuaishou app comparator only
+ksdau,快手日活平均,Kuaishou average DAU,million,2026Q3,417.3,8,Kuaishou app comparator only
+ksmau,快手月活平均,Kuaishou average MAU,million,2026Q3,818.5,8,Kuaishou app comparator only
+ksper,快手每DAU广告服务收入,Kuaishou average online marketing services revenue per DAU,RMB,2026Q3,42.8,8,Kuaishou app comparator only
+kslive,快手直播收入,Kuaishou livestreaming revenue,RMB billion,2026Q3,7.8,8,Company rounded
+ksliveY,快手直播收入增速,Kuaishou livestreaming revenue growth,%,2026Q3,-19,8,Company reported YoY
+usbd,USDS合资字节股权,ByteDance stake in USDS JV,%,2026-01-23,19.9,9,USDS JV only
+usmgr,三家管理投资人各持,Stake each of three managing investors,%,2026-01-23,15,9,"Silver Lake, Oracle, MGX; each"
+eufine,欧盟罚款决定金额,Commission fine decision,EUR billion,2026-12-17,1.91,11,"Decision, company announced intention to appeal, actual payment not asserted"

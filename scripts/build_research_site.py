@@ -21,6 +21,8 @@ RAW = 'https://raw.githubusercontent.com/weltin12138-create/industry-research-po
 CANON = os.environ.get('WELTIN_SITE_URL','https://weltin12138-create.github.io/industry-research-portfolio/').rstrip('/')+'/'
 sys.path.insert(0,str(SRC))
 from metrics_ui import row as metric_row
+import portfolio_editorial as editorial
+GUIDES=editorial.guides(SRC)
 CAT = json.loads((SRC/'catalog.json').read_text(encoding='utf-8'))
 INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research')}
 LANGS = ('zh', 'en')
@@ -30,6 +32,7 @@ def t(lang, zh, en): return zh if lang=='zh' else en
 def ch(lang): return 'zh-CN' if lang=='zh' else 'en'
 def idx(lang): return 0 if lang=='zh' else 1
 def doc(lang,slug=None): return ('en/' if lang=='en' else '')+(f'reports/{slug}/' if slug else '')
+def catalog_path(lang): return doc(lang)+'data/'
 def credits_path(lang): return doc(lang)+'photo-credits/'
 def relroot(path): return '../'*len(Path(path).parts) if path else './'
 def public_file(path):
@@ -64,7 +67,7 @@ def header(lang,root,alt):
         items=''.join(f'<a class="nav-item" href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}<span aria-hidden="true">↗</span></a>' for r in CAT if r['industry']==sector)
         if items:groups.append(f'<div class="nav-cluster"><strong>{e(name[i])}</strong>{items}</div>')
     research_menu=''.join(groups)
-    data_items=[(home+'#data',t(lang,'数据选读','Data explorer'),t(lang,'切换市场、性能与成本情景','Explore market data, performance and cost scenarios')),(REPO+'/blob/main/datasets/README.md',t(lang,'数据目录','Datasets'),t(lang,'公开底表与来源','Public datasets and source registers')),(REPO+'/blob/main/models/README.md',t(lang,'复算模型','Models'),t(lang,'公式与情景工作簿','Formulas and scenario workbooks')),(home+'#resources',t(lang,'研究工具包','Research resources'),t(lang,'研究模板和方法','Research templates and methods'))]
+    data_items=[(home+'#data',t(lang,'数据选读','Data explorer'),t(lang,'切换市场、性能与成本情景','Explore market data, performance and cost scenarios')),(root+catalog_path(lang),t(lang,'数据目录','Data catalogue'),t(lang,'公开底表与来源','Public datasets and source registers')),(REPO+'/blob/main/models/README.md',t(lang,'复算模型','Models'),t(lang,'公式与情景工作簿','Formulas and scenario workbooks')),(home+'#resources',t(lang,'研究工具包','Research resources'),t(lang,'研究模板和方法','Research templates and methods'))]
     data=''.join(f'<a class="nav-item nav-data" href="{e(url)}"><span>{e(label)}<small>{e(desc)}</small></span><span aria-hidden="true">↗</span></a>' for url,label,desc in data_items)
     return f"""<a class="skip" href="#main">{SKIP[lang]}</a>
 <header class="site-header" id="top"><div class="wrap header-inner"><a class="brand" href="{home}" aria-label="{t(lang,'Weltin Research 首页','Weltin Research home')}"><img class="sig" src="{root}assets/mark.svg" width="40" height="40" alt="">Weltin Research</a><nav class="header-links" aria-label="{t(lang,'主导航','Primary')}">
@@ -77,13 +80,13 @@ def header(lang,root,alt):
 def footer(lang,root):
     home=root+doc(lang)
     return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部 ↑','Back to top ↑')}</a></nav></div></footer>"""
-def page(lang,path,title,desc,body,slug=None,credits=False):
-    root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
+def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
+    root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(catalog_path(alt_lang) if datasets else credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
     structured={'@context':'https://schema.org','@type':'Article' if slug else 'CollectionPage','name':title,'description':desc,'inLanguage':ch(lang),'url':target,'image':image,'isPartOf':{'@type':'WebSite','name':'Weltin Research','url':CANON}}
     structured['author']={'@type':'Person','name':'Weltin Shao'}
     if slug: structured.update({'headline':title,'author':{'@type':'Person','name':'Weltin Shao'}})
-    alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{CANON}{credits_path(la) if credits else doc(la,slug)}">' for la,code in [('zh','zh-CN'),('en','en'),('zh','x-default')])
+    alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{CANON}{catalog_path(la) if datasets else credits_path(la) if credits else doc(la,slug)}">' for la,code in [('zh','zh-CN'),('en','en'),('zh','x-default')])
     source_meta=''
     if slug:
         md=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
@@ -91,14 +94,16 @@ def page(lang,path,title,desc,body,slug=None,credits=False):
     js = f'<script defer src="{root}assets/nav.js"></script>'
     if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css"><script defer src="{root}assets/engagement-config.js"></script><script defer src="{root}assets/engagement.js"></script>'
     if slug: source_meta+=f'<meta name="research-slug" content="{e(slug)}">'
-    if not slug and not credits: js+=f'<script defer src="{root}assets/filter.js"></script><link rel="stylesheet" href="{root}assets/research-motion.css"><script type="module" src="{root}assets/research-motion.js"></script><script defer src="{root}assets/data.js"></script>'
+    if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
+    if not slug and not credits and not datasets: js+=f'<script defer src="{root}assets/filter.js"></script><link rel="stylesheet" href="{root}assets/research-motion.css"><script type="module" src="{root}assets/research-motion.js"></script><script defer src="{root}assets/data.js"></script>'
     return f'''<!doctype html>
-<html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/theme.css"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}</head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
+<html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/theme.css"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
 def resource_box(lang):
+    root=relroot(doc(lang)); dataurl=root+catalog_path(lang)
     cards=[('datasets/README.md','数据目录','Datasets','按报告查找可下载的 CSV 与来源日志。','Find downloadable CSV tables and source registers by report.'),
            ('models/README.md','复算模型','Models','查看公式、情景假设和工作簿的使用范围。','Find the workbooks behind the calculations and their assumptions.'),
            ('templates/research-toolkit.md','研究工具包','Research toolkit','复用从资料记录到结果复核的研究流程。','Reuse the workflow for recording evidence and checking calculations.')]
-    return ''.join(f'<div class="resource-box"><a href="{REPO}/blob/main/{f}">{e(t(lang,z,n))} ↗</a><p>{e(t(lang,zc,nc))}</p></div>' for f,z,n,zc,nc in cards)
+    return ''.join(f'<div class="resource-box"><a href="{dataurl if f.startswith('datasets/') else REPO+'/blob/main/'+f}">{e(t(lang,z,n))} ↗</a><p>{e(t(lang,zc,nc))}</p></div>' for f,z,n,zc,nc in cards)
 def photo(r,lang,root,lazy=False):
     cred=r['_credit'];w,h=cred['cropped_dimensions']; loading=' loading="lazy"' if lazy else ''
     return f'<img src="{root}assets/{r["slug"]}/cover-photo.jpg" width="{w}" height="{h}" alt="{e(cred["context_"+lang])}"{loading}>'
@@ -153,13 +158,13 @@ def photo_credits(lang):
         exact_changes = '<dt>'+t(lang,'许可与修改说明','License and changes')+'</dt><dd>'+e(c.get('changes_'+lang,c.get('changes','')) )+'</dd>' if r['industry']=='company' else ''
         pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
     desc=t(lang,'列示各研究封面照片的原作品、作者、许可与编辑范围。','Original work, creators, licenses and changes for each research photograph.')
-    body=f"""<main class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
+    body=f"""<main tabindex="-1" class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
     return page(lang,credits_path(lang),title,desc,body,credits=True)
 def home(lang):
     path=doc(lang); root=relroot(path); i=idx(lang); featured=CAT[0]; fslug=featured['slug']; ind=INDUSTRIES[featured['industry']][i]; z=lang=='zh'; dest=root+doc(lang,fslug)
     title=t(lang,'行业研究作品集','Industry research library')
     desc=t(lang,'在线阅读中英文行业研究报告，查阅公开数据与原始来源，下载可复算的研究模型。','Read bilingual industry reports, explore public-source data and disclosures, and download reproducible research models.')
-    hero=f"""<main id="main" class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><p class="hero-lede">{t(lang,'覆盖半导体、具身智能、消费电子等行业以及重点公司的中英文研究报告。在线阅读完整分析，查阅图表及公开数据来源，下载 PDF 和可复算的 Excel 工作簿。','Explore bilingual research across semiconductors, embodied AI, consumer electronics and leading companies. Read full reports, trace charts to public sources, and download PDFs and reproducible Excel models.')}</p><div class="actions">{button('#library',t(lang,'浏览研究报告 →','Explore the research →'),True)}<a class="hero-secondary" href="#data">{t(lang,'探索研究数据','Explore the data')} <span aria-hidden="true">→</span></a></div></div>{album(lang,root)}</section>"""
+    hero=f"""<main tabindex="-1" id="main" class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><p class="hero-lede">{t(lang,'面向研究行业的学生、分析人员和业务团队：从一个经营问题出发，读懂企业数据，追到原始披露，再用 Excel 检验自己的假设。中英文报告和底表均可免费下载。','For students, analysts and business teams investigating an industry: start with a business question, trace the figures to their sources and test your own assumptions in Excel. Bilingual reports and data are free to download.')}</p><div class="actions">{button('#featured',t(lang,'从精选报告开始 →','Start with selected studies →'),True)}<a class="hero-secondary" href="{root+catalog_path(lang)}">{t(lang,'探索研究数据','Explore the data')} <span aria-hidden="true">→</span></a></div></div>{album(lang,root)}</section>"""
     filters=''.join(f'<button type="button" class="chip" data-filter="{key}" aria-pressed="{"true" if key=="all" else "false"}">{e(label)}</button>' for key,label in [('all',t(lang,'全部','All'))]+[(key,val[i]) for key,val in INDUSTRIES.items()] if key=='all' or any(x['industry']==key for x in CAT))
     ctrl=f'''<div class="controls" hidden><div class="tools"><div class="filters" role="group" aria-label="{t(lang,'按行业筛选','Filter by industry')}">{filters}</div><label class="search">{icon('search')}<span class="sr-only">{t(lang,'按行业、公司或方向搜索','Search sector, company or topic')}</span><input id="q" type="search" maxlength="150" placeholder="{t(lang,'搜索行业、公司或研究方向','Search sector, company or topic')}"></label></div><p class="results" id="matches" aria-live="polite"></p></div>'''
     cards=[]
@@ -167,10 +172,10 @@ def home(lang):
         d=root+doc(lang,r['slug']); theme=r['_theme']['accent']
         db=' '.join([r['search'],r['_organizations'],*r['short'],*r['_titles'],*r['desc'],*r['_keywords']])
         slug=r['slug']; preview_id='preview-'+slug; label=e(r['short'][i]); excerpt=e(r['desc'][i])
-        cards.append(f"""<article class="card" style="--accent:{theme}" data-industry="{r['industry']}" data-search="{e(db)}">
+        cards.append(f"""<article class="card" style="--accent:{theme}" data-industry="{r['industry']}" data-search="{e(db)}" data-alias="{e(r['search']+' '+r['_organizations'])}">
           <figure class="card-media"><a class="card-image" href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}" aria-describedby="{preview_id}">{photo(r,lang,root,True)}</a><div class="card-peek"><p id="{preview_id}">{excerpt}</p></div></figure>
           <div class="card-meta"><span class="card-sector">{e(INDUSTRIES[r['industry']][i])}</span>{metric_row(r['slug'],lang)}</div><h3 class="card-title"><a href="{d}" aria-describedby="{preview_id}">{label}</a></h3>
-          <div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')} →</a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
+          <p class="card-visible-brief">{excerpt}</p>{editorial.tags(r,i)}<div class="match-excerpt" hidden></div><div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')} <span aria-hidden="true">→</span></a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
           <details class="card-brief"><summary>{t(lang,'报告简介','Summary')} <span aria-hidden="true">+</span></summary><p>{excerpt}</p></details></article>""")
     empty=f'''<div class="empty" hidden><p>{t(lang,'没有找到匹配的报告。试试其他公司名或清除筛选。','No reports match. Try a different company or clear the filters.')}</p><button type="button" id="reset" class="button">{t(lang,'清除筛选','Clear filters')}</button></div>'''
     pagination=f'<nav class="report-pagination" data-report-pagination hidden aria-label="{t(lang,"研究报告分页","Report pages")}"></nav>'
@@ -181,8 +186,9 @@ def home(lang):
     if any(r['industry']=='company' for r in CAT):
         updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases/tag/company-research-2026-12-25">{t(lang,"公司研究专题版下载","Company Research edition")} ↗</a>'
     updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases">{t(lang,"历史版本","Version history")} ↗</a></p>'
-    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div>{updates}</section></main>'''
-    return page(lang,path,title,desc,hero+library+resources)
+    datalink=f'<p class="catalog-cta">{button(root+catalog_path(lang),t(lang,"打开站内数据目录 →","Browse the data catalogue →"),True)}</p>'
+    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div>{datalink}{updates}</section>{editorial.about(lang,REPO)}</main>'''
+    return page(lang,path,title,desc,hero+editorial.featured(CAT,lang,root,doc)+library+resources)
 def read_rows(slug,name):
     path=Path('reports')/slug/'data'/name
     with (ROOT/path).open(encoding='utf-8-sig') as f: return list(csv.DictReader(f)),public_file(path)
@@ -343,7 +349,8 @@ def report(r,lang):
     for label,url in base+extras:
         if url in seen and (label,url) not in base: continue
         seen.add(url);links.append(f'<a href="{e(url)}">{e(label)} ↗</a>')
-    payload=f'''<main class="wrap" id="main" style="--accent:{r['_theme']['accent']}"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root}{doc(lang)}#library">{t(lang,'研究目录','Library')}</a><span aria-hidden="true">/</span><span>{sector}</span></nav><header class="article-intro"><div class="article-hero"><div><h1>{e(title)}</h1><div class="article-meta"><strong>{t(lang,'Weltin Shao','Weltin Shao')}</strong><span>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></span></div><p class="keywords">{e(r['_keywords'][i])}</p></div><figure class="cover-figure">{photo(r,lang,root)}<figcaption class="photo-credit" id="cover-caption"><a href="#photo-credit">{t(lang,"图片署名与授权","Photo attribution & license")}</a></figcaption></figure></div><div class="actions">{actions}</div></header><div class="doc-layout"><aside class="contents" aria-label="{t(lang,'报告目录','Report contents')}"><h2>{t(lang,'本篇目录','In this report')}</h2>{toc}</aside><div><details class="mobile-toc"><summary>{t(lang,'展开本篇目录','Show report contents')}</summary>{toc}</details><article class="prose" aria-label="{e(title)}">{body}</article><section class="reading-res" id="reader-resources"><h2>{t(lang,'数据与出处','Data and sources')}</h2><div class="resource-links">{''.join(links)}</div></section><div class="end-links"><a href="{root}{doc(lang)}#library">← {t(lang,'返回报告目录','Return to report index')}</a></div></div></div></main>'''
+    guide=editorial.report_guide(r,lang,heads,GUIDES)
+    payload=f'''<main tabindex="-1" class="wrap" id="main" style="--accent:{r['_theme']['accent']}"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root}{doc(lang)}#library">{t(lang,'研究目录','Library')}</a><span aria-hidden="true">/</span><span>{sector}</span></nav><header class="article-intro"><div class="article-hero"><div><h1>{e(title)}</h1><div class="article-meta"><strong>{t(lang,'Weltin Shao','Weltin Shao')}</strong><span>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></span></div><p class="keywords">{e(r['_keywords'][i])}</p></div><figure class="cover-figure">{photo(r,lang,root)}<figcaption class="photo-credit" id="cover-caption"><a href="#photo-credit">{t(lang,"图片署名与授权","Photo attribution & license")}</a></figcaption></figure></div><div class="actions">{actions}</div>{guide}</header><div class="doc-layout"><aside class="contents" aria-label="{t(lang,'报告目录','Report contents')}"><h2>{t(lang,'本篇目录','In this report')}</h2>{toc}</aside><div><details class="mobile-toc"><summary>{t(lang,'展开本篇目录','Show report contents')}</summary>{toc}</details><article class="prose" aria-label="{e(title)}">{body}</article><section class="reading-res" id="reader-resources"><h2>{t(lang,'数据与出处','Data and sources')}</h2><div class="resource-links">{''.join(links)}</div></section><div class="end-links"><a href="{root}{doc(lang)}#library">← {t(lang,'返回报告目录','Return to report index')}</a></div></div></div></main>'''
     return page(lang,doc(lang,slug),title,r['desc'][i],payload,slug)
 def social(r=None):
     slug = r['slug'] if r else 'library'
@@ -381,7 +388,7 @@ def social(r=None):
                 browser.close()
 def build():
     OUT.mkdir(exist_ok=True);(OUT/'assets/social').mkdir(parents=True,exist_ok=True)
-    for f in ('site.css','theme.css','theme.js','engagement.css','engagement-config.js','engagement.js','filter.js','album.js','nav.js','data.js','mark.svg','hero-background.webp','hero-background-dark.webp'): shutil.copyfile(SRC/f,OUT/'assets'/f)
+    for f in ('portfolio.css','dataset-directory.js','site.css','theme.css','theme.js','engagement.css','engagement-config.js','engagement.js','filter.js','album.js','nav.js','data.js','mark.svg','hero-background.webp','hero-background-dark.webp'): shutil.copyfile(SRC/f,OUT/'assets'/f)
     for r in CAT:
         srcdir=ROOT/'reports'/r['slug']; dest=OUT/'assets'/r['slug'];dest.mkdir(exist_ok=True)
         r['_theme']=json.loads((srcdir/'theme.json').read_text(encoding='utf-8'))
@@ -401,6 +408,7 @@ def build():
         shutil.copyfile(source,dest/'cover-photo.jpg')
         # Retain existing public asset URLs for old bookmarked images, when present.
         if (srcdir/'assets/cover.svg').is_file():shutil.copyfile(srcdir/'assets/cover.svg',dest/'cover.svg')
+    assert {r['slug'] for r in CAT} == set(GUIDES), 'Every public report must have an evidence-linked reading guide'
     for r in CAT:
         for lang in LANGS: write(doc(lang,r['slug'])+'index.html',report(r,lang))
     for lang in LANGS:
@@ -408,8 +416,11 @@ def build():
         html=html.replace('<section id="resources"',spotlight(lang)+'<section id="resources"',1)
         write(doc(lang)+'index.html',html)
         write(credits_path(lang)+'index.html',photo_credits(lang))
+        path=catalog_path(lang);dr=relroot(path); name=t(lang,'数据目录','Data catalogue')
+        directory=editorial.data_catalog(lang,dr,ROOT,OUT,CAT,INDUSTRIES,doc,source_log,public_file).replace('<main id="main"','<main tabindex="-1" id="main"')
+        write(path+'index.html',page(lang,path,name,t(lang,'可筛选下载的研究底表、来源记录与可复算模型。','Filter and download research data, source registers and formula workbooks.'),directory,datasets=True))
     write('assets/search-index.json',json.dumps({r['slug']:' '.join(r['_searchtexts']) for r in CAT},ensure_ascii=False,separators=(',',':')))
-    urls=[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]
+    urls=[CANON+catalog_path(la) for la in LANGS]+[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls)+'</urlset>\n')
     write('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+CANON+'sitemap.xml\n');write('.nojekyll','')
     for r in [None]+CAT:

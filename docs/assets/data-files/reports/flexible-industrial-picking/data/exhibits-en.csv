@@ -1,0 +1,105 @@
+﻿section,title,unit,source,row,column,value
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,1,Measure,First-transfer success
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,1,Numerator / denominator,First transfers / assigned requests
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,1,What it tells the buyer,How many avoid a retry?
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,2,Measure,Autonomous accepted rate
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,2,Numerator / denominator,Items accepted without manual rework / scheduled hours
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,2,What it tells the buyer,How much good output reaches the next process?
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,3,Measure,Cost per accepted item
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,3,Numerator / denominator,Cell and recovery costs / all finally accepted items
+1,"Three measures, three denominators",As indicated,Author’s definitions; test and operating contexts from [1][3][5].,3,What it tells the buyer,What does completing the job actually cost?
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,1,Site,"BMW, Germany"
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,1,Required hand-off,Feed one sheet; alternate left/right
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,1,What to verify,Double feeds and minutes of line starvation
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,2,Site,"Seat assembly, China"
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,2,Required hand-off,Four sizes; turn as needed
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,2,What to verify,Measure orientation and changeover by size
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,3,Site,"Zalando, Europe"
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,3,Required hand-off,"Pick, scan and induct each item"
+2,What counts as hand-off at three sites,Site-specific,[3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.,3,What to verify,Lid retention and item-to-sorter match
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",1,Cause of failure,Recognition error
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",1,Count,13
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",2,Cause of failure,Bulky item stuck
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",2,Count,9
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",3,Cause of failure,Imprecise pick on small item
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",3,Count,9
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",4,Cause of failure,Object displaced on approach
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",4,Count,2
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",5,Cause of failure,Suction failed on mesh cup
+3,Where the 35 failed attempts occurred,Attempts; 120 attempts in total,"[2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.",5,Count,2
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,1,Event,First transfer
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,1,Calculation,"1,000 × 90%"
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,1,Result,900
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,2,Event,Recovered by retry
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,2,Calculation,100 × 60%
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,2,Result,60
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,3,Event,Rejected at hand-off
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,3,Calculation,960 × 2.5%
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,3,Result,24
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,4,Event,Autonomously accepted
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,4,Calculation,960 − 24
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,4,Result,936
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,5,Event,Manual pick or rework
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,5,Calculation,40 not transferred + 24 rejected
+4,"How 1,000 assigned requests reach acceptance",Items; illustrative scenario,Author’s scenario; see Flow in the workbook.,5,Result,64
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,1,Station state,Attempts including retries
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,1,Minutes,165
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,2,Station state,Changeover and first-piece check
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,2,Minutes,12
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,3,Station state,Maintenance
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,3,Minutes,8
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,4,Station state,Supply or downstream wait
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,4,Minutes,15
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,5,Station state,Blocked hand-offs to operator
+4,Where station time goes,"Minutes per 1,000 assigned requests",Author’s scenario. The five mutually exclusive states total 210 minutes.,5,Minutes,10
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,1,Reporter and period,"Zalando, Mar 2026"
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,1,Metric,First 10 deployed; up to 50 planned
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,1,What it establishes,Installed versus planned
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,2,Reporter and period,"Zalando, May 2026 release"
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,2,Metric,About 2m picks/month
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,2,What it establishes,European network output
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,3,Reporter and period,"Ocado, FY25 → H1 FY26"
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,3,Metric,10 → 14 centres
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,3,What it establishes,Sites with robotic pick
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,4,Reporter and period,"Ocado, Dec 2026"
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,4,Metric,More than 600 arms
+5,Four different commercial signals,As disclosed,[5][6] Zalando; [7][8][9] Ocado.,4,What it establishes,Picking arms in the network
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",1,Annual requests,"300,000"
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",1,Full cost/item,0.8536
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",1,Annual savings,10.392
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",1,Payback,5.77
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",2,Annual requests,"450,000"
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",2,Full cost/item,0.6403
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",2,Annual savings,19.188
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",2,Payback,3.13
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",3,Annual requests,"600,000"
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",3,Full cost/item,0.5336
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",3,Annual savings,27.984
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",3,Payback,2.14
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",4,Annual requests,"800,000"
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",4,Full cost/item,0.4536
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",4,Annual savings,39.712
+6,The effect of annual volume on cost and payback,"Requests/year; CNY/item, CNY 10,000/year; years","Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.",4,Payback,1.51
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,1,Share of baseline labour avoided,100%
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,1,Payback,2.14
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,2,Share of baseline labour avoided,75%
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,2,Payback,3.75
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,3,Share of baseline labour avoided,50%
+6,Cashable labour savings determine payback,"Years; 600,000 eligible requests/year",Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.,3,Payback,15.06
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",1,Comparison basis,Three-year monthly lease
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",1,Calculation,"(600,000 ÷ 3 + 36,000) ÷ 12"
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",1,Equal-outlay price,"19,667/month"
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",2,Comparison basis,Five-year monthly lease
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",2,Calculation,"(600,000 ÷ 5 + 36,000) ÷ 12"
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",2,Equal-outlay price,"13,000/month"
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",3,Comparison basis,Three-year output fee
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",3,Calculation,"236,000 ÷ 561,600"
+7,Like-for-like prices for equivalent service,CNY; steady-state illustration,"Author’s scenario, not a supplier quotation. Contract structures: [12].",3,Equal-outlay price,0.4202/accepted autonomous item
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",1,Record,12 months of eligible demand
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",1,Decision it supports,"Replay the order mix by month; the base threshold is 463,848/year."
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",2,Record,Full-shift hand-off and exception logs
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",2,Decision it supports,"Check accepted output, peak queues and actual operator coverage."
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",3,Record,Finance-approved roster and payroll
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",3,Decision it supports,"At 600,000 requests, verify at least 83.37% cash realisation."
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",4,Record,Second-site delivery and receipts
+8,Four records to obtain before the next purchase,Project-specific,"Author’s decision tests, based on the scenario and disclosures [3][5][6].",4,Decision it supports,"Verify engineering hours, signed acceptance and cash received before expanding."

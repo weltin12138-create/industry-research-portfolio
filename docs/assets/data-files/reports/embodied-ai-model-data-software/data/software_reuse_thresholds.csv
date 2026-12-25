@@ -1,0 +1,4 @@
+﻿shared_adaptation_hours_per_site,independent_site_cost_rmb,shared_marginal_rmb_per_site,minimum_sites_nonnegative_savings,formula
+80,135000,63000,5,共同开发成本300000÷(独立单站成本−共享单站边际)向上取整；各站必须满足同任务验收
+160,135000,87000,7,共同开发成本300000÷(独立单站成本−共享单站边际)向上取整；各站必须满足同任务验收
+240,135000,111000,13,共同开发成本300000÷(独立单站成本−共享单站边际)向上取整；各站必须满足同任务验收

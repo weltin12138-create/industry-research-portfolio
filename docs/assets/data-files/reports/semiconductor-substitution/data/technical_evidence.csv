@@ -1,0 +1,33 @@
+﻿source_id,case,metric,value,unit,classification,boundary,source_url
+T01,2026年7月现场展示,Atlas 950展出计算卡,1024,卡,现场展示,不是已出售台数,https://www.huawei.com/cn/news/2026/7/atlas-950-superpod
+T01,2026年7月厂商披露,Atlas 950名义FP8总算力,1,EFLOPS/系统,规格值,特定精度,https://www.huawei.com/cn/news/2026/7/atlas-950-superpod
+T01,2026年7月厂商披露,Atlas 950名义FP4总算力,2,EFLOPS/系统,规格值,不与FP8加总,https://www.huawei.com/cn/news/2026/7/atlas-950-superpod
+T01,2026年7月厂商披露,Atlas 950统一内存编址空间,256,TB/系统,规格值,统一地址空间非实物HBM容量,https://www.huawei.com/cn/news/2026/7/atlas-950-superpod
+T01,2026年7月厂商披露,Atlas 384已有部署套数下界,750,套（超过）,厂商披露部署,不同型号、非950既售数量,https://www.huawei.com/cn/news/2026/7/atlas-950-superpod
+T02,2026年9月厂商披露,部署中950集群卡数,256000,卡,部署中,不是已经验收或回款,https://www.huawei.com/cn/news/2026/9/new-computing-architecture-peerium
+T02,2026年9月厂商披露,Atlas 960系统,测试中,状态,厂商披露,仅指9月17日,https://www.huawei.com/cn/news/2026/9/new-computing-architecture-peerium
+T03,Flash-1017 离线解码,两平台各自用于解码的设备数,64,设备/平台,框架作者基准,各自一个高速互联域,https://github.com/deepseek-ai/DeepInfer/tree/5393484725695547dbe5e84f28688ea5b11ea762#performance-benchmarks
+T03,Flash-1017 离线基准,SM100预填充设备数,4,设备,框架作者基准,不与8设备直接算整机比,https://github.com/deepseek-ai/DeepInfer/tree/5393484725695547dbe5e84f28688ea5b11ea762#performance-benchmarks
+T03,Flash-1017 离线基准,950DT预填充设备数,8,设备,框架作者基准,不与4设备直接算整机比,https://github.com/deepseek-ai/DeepInfer/tree/5393484725695547dbe5e84f28688ea5b11ea762#performance-benchmarks
+T04,解码图,上下文,131072,词元/请求,参数,两组相同,https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/examples/README.md#sweeps-and-pareto-curves
+T04,解码图,草稿接受率,75,%,作者统一假设,并非实际接受率,https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/examples/README.md#sweeps-and-pareto-curves
+T04,解码图,每步计入的平均输出,3.25,词元/请求/步,作者折算,1+3×75%,https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/examples/README.md#sweeps-and-pareto-curves
+T05,Flash-1214,训练平台,NVIDIA与昇腾950DT,定性,团队披露,未给拆分卡时、能耗、份额,https://api-docs.deepseek.com/updates/#date-2026-12-14
+T06,V3正式训练,预训练,2664000,H800卡时,团队披露,非国产卡计时,https://arxiv.org/html/2412.19437v2#S1.T1
+T06,V3正式训练,上下文扩展,119000,H800卡时,团队披露,不含试验,https://arxiv.org/html/2412.19437v2#S1.T1
+T06,V3正式训练,后训练,5000,H800卡时,团队披露,不含试验,https://arxiv.org/html/2412.19437v2#S1.T1
+T06,V3正式训练,合计,2788000,H800卡时,团队披露,不含前期研究、消融,https://arxiv.org/html/2412.19437v2#S1.T1
+T07,AWS P7-Rubin八GPU机型,单GPU片上HBM4容量,252,GB/GPU,平台规格,不是72GPU机型,https://aws.amazon.com/ec2/instance-types/p7/
+T07,AWS P7-Rubin八GPU机型,单GPU存储带宽上限,16,TB/s/GPU,平台规格,标称非吞吐,https://aws.amazon.com/ec2/instance-types/p7/
+T07,AWS P7-VeraRubin 72GPU超服务器,单GPU片上HBM4容量上限,288,GB/GPU,平台规格,另一SKU,https://aws.amazon.com/ec2/instance-types/p7/
+T07,AWS P7-VeraRubin 72GPU超服务器,单GPU存储带宽上限,19.2,TB/s/GPU,平台规格,另一SKU,https://aws.amazon.com/ec2/instance-types/p7/
+T08,AWS两种P7 Rubin交付,一般可用,2026-12-01,日期,服务上线,特定美区,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/
+T09,Vera Rubin NVL72,发运状态,开始发运,状态,业绩公告,不同于DeepInfer对照SM100,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/
+T10,Atlas 950 SuperPoD 64卡机柜,每NPU片上存储,96,GB/NPU,具体配置规格,官网列64×96 GB,https://www.hiascend.com/en-sg/hardware/cluster
+T10,Atlas 950 SuperPoD 64卡机柜,规格表列示的峰值存储带宽,4,TB/s,具体配置规格,非64卡聚合带宽；非具体任务实测,https://www.hiascend.com/en-sg/hardware/cluster
+T10,Atlas 950 SuperPoD 64卡机柜,机柜用电规格,100,kW/机柜（约）,具体配置规格,不作为实际能耗,https://www.hiascend.com/en-sg/hardware/cluster
+T11,CoWoS封装,连接对象,系统芯片和HBM堆叠,定性,台积电年报,只用于工艺解释,https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf#page=53
+T12,HGX参考平台H200,HBM容量,141,GB/GPU,平台规格,H200非测试SM100,https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components
+T12,HGX参考平台H200,存储带宽,4.8,TB/s/GPU,平台规格,不是模型输出,https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components
+T13,MLPerf数据中心推理,场景,Offline / Server,定性,方法规范,按质量及约定时延分别评估,https://mlcommons.org/benchmarks/inference-datacenter/
+T14,生产部署架构,离线开源与在线生产区别,在线含调度、负载均衡与缓存管理,定性,框架作者披露,不以64卡解码计整套成本,https://github.com/deepseek-ai/DeepInfer/blob/5393484725695547dbe5e84f28688ea5b11ea762/doc/inference_deployment_qa.md

@@ -1,0 +1,36 @@
+key,metric_zh,metric_en,unit,period,value,source,scope
+stores,新加坡自营门店,Singapore self-operated stores,stores,2025Q4,81,5,Singapore only
+stores,新加坡自营门店,Singapore self-operated stores,stores,2026Q3,103,2,Singapore only
+netopen,新加坡净新开业,Net openings in Singapore,stores,2026Q2,7,4,Singapore only
+netopen,新加坡净新开业,Net openings in Singapore,stores,2026Q3,14,3,Singapore only
+milestone,9月28日第100店,100th store milestone,stores,2026-09-28,100,1,"Opening milestone, not period end count"
+customers,新加坡累计交易顾客下限,Singapore cumulative transacting customers >,million people,2026-09-28,1.9,1,"Company reported lower bound; cumulative, not monthly"
+staff,当地团队人数下限,Singapore team size >,people,2026-09-28,860,1,Team headcount not FTE
+products,新加坡累计创新品下限,Local innovative products >,products,2026-09-28,130,1,Cumulative launches
+coconut,椰拿铁累计销量下限,Coconut Latte cumulative cups >,million cups,2026-09-28,2,1,Cumulative local sales
+butter,小黄油拿铁累计销量下限,Little Butter Latte cumulative cups >,million cups,2026-09-28,2,1,Cumulative local sales
+cafe,咖啡馆销售同比,Cafe sales YoY,%,2026-08,-5.3,6,August-release figure; Singapore market current-price index
+cafe,咖啡馆销售同比,Cafe sales YoY,%,2026-10,3.1,7,Current-price value index
+fast,快餐销售同比,Fast-food sales YoY,%,2026-10,7,7,Singapore current price
+cater,餐饮承办服务销售同比,Food caterer sales YoY,%,2026-10,4.9,7,Singapore current price
+fnb,全部餐饮销售同比,F&B sales YoY,%,2026-10,0.8,7,Singapore current price
+rest,餐厅销售同比,Restaurant sales YoY,%,2026-10,-0.5,7,Singapore current price
+court,食阁及其他场所同比,Food courts and other places sales YoY,%,2026-10,-2.5,7,Singapore current price
+fnbsale,餐饮服务销售额约数,Estimated food service sales,SGD billion,2026-10,1.7,7,"Estimated all F&B sales, not coffee"
+online,餐饮线上销售比例,Online share of F&B sales,%,2026-10,21.7,7,Overall F&B; not Luckin
+rentindex,零售租金指数环比,Retail rental index QoQ,%,2026Q2,0.6,9,URA private retail-space aggregate
+rentindex,零售租金指数环比,Retail rental index QoQ,%,2026Q3,0.7,9,URA private retail-space aggregate
+first,首杯活动公开价,Advertised first drink offer,SGD,2026-12-25 accessed,0.99,12,"Website offer subject to terms, gross consumer-facing price"
+oat,燕麦拿铁历史促销,Historical oat milk latte promotion,SGD,2024-09-06 to 30,4.5,11,Historical offer; not 2026 menu price
+sbux,星巴克早餐套餐起价,Starbucks breakfast set from,SGD,2026-12-25 accessed,8,14,"Bundle, includes brewed coffee"
+yakun,亚坤套餐礼券（税前）,Ya Kun set-meal voucher before GST,SGD,2026-12-25 accessed,6.3,15,"Physical voucher terms, minimum quantity"
+gst,亚坤报价适用GST,GST applicable to listed Ya Kun voucher,%,2026-12-25 accessed,9,15,Published voucher conditions
+stall,食品饮料档口助手,Food/drink stall assistant,SGD/month,2026-07,2220,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+stall,食品饮料档口助手,Food/drink stall assistant,SGD/month,2027-07,2360,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+stall,食品饮料档口助手,Food/drink stall assistant,SGD/month,2028-07,2500,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+counter,快餐柜台员工/厨房助手,Quick-service counter attendant/kitchen assistant,SGD/month,2026-07,2295,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+counter,快餐柜台员工/厨房助手,Quick-service counter attendant/kitchen assistant,SGD/month,2027-07,2435,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+counter,快餐柜台员工/厨房助手,Quick-service counter attendant/kitchen assistant,SGD/month,2028-07,2575,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+cook,快餐厨师,Quick-service cook,SGD/month,2026-07,2470,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+cook,快餐厨师,Quick-service cook,SGD/month,2027-07,2610,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll
+cook,快餐厨师,Quick-service cook,SGD/month,2028-07,2750,8,Official PWM applicable gross wage excluding overtime; not actual Luckin payroll

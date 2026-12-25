@@ -1,0 +1,137 @@
+﻿sheet,data_row,row_label,metric,value,formula,source_or_basis
+GroupQ3,2,收入 Revenue,Q3 2025,415.508,,GroupQ3
+GroupQ3,2,收入 Revenue,Q3 2026,441.457,,GroupQ3
+GroupQ3,2,收入 Revenue,Change S$m,25.949000000000012,=C2-B2,GroupQ3
+GroupQ3,2,收入 Revenue,YoY %,6.24512644762556,"=IFERROR((C2/B2-1)*100,0)",GroupQ3
+GroupQ3,3,销售成本 Cost of sales,Q3 2025,284.448,,GroupQ3
+GroupQ3,3,销售成本 Cost of sales,Q3 2026,299.123,,GroupQ3
+GroupQ3,3,销售成本 Cost of sales,Change S$m,14.675000000000011,=C3-B3,GroupQ3
+GroupQ3,3,销售成本 Cost of sales,YoY %,5.159115198560027,"=IFERROR((C3/B3-1)*100,0)",GroupQ3
+GroupQ3,4,毛利 Gross profit,Q3 2025,131.06,,GroupQ3
+GroupQ3,4,毛利 Gross profit,Q3 2026,142.334,,GroupQ3
+GroupQ3,4,毛利 Gross profit,Change S$m,11.274000000000001,=C4-B4,GroupQ3
+GroupQ3,4,毛利 Gross profit,YoY %,8.60216694643674,"=IFERROR((C4/B4-1)*100,0)",GroupQ3
+GroupQ3,5,其他收入 Other income,Q3 2025,5.869,,GroupQ3
+GroupQ3,5,其他收入 Other income,Q3 2026,6.199,,GroupQ3
+GroupQ3,5,其他收入 Other income,Change S$m,0.33000000000000007,=C5-B5,GroupQ3
+GroupQ3,5,其他收入 Other income,YoY %,5.622763673538933,"=IFERROR((C5/B5-1)*100,0)",GroupQ3
+GroupQ3,6,销售配送 Selling/distribution,Q3 2025,69.316,,GroupQ3
+GroupQ3,6,销售配送 Selling/distribution,Q3 2026,77.202,,GroupQ3
+GroupQ3,6,销售配送 Selling/distribution,Change S$m,7.885999999999996,=C6-B6,GroupQ3
+GroupQ3,6,销售配送 Selling/distribution,YoY %,11.376882682209,"=IFERROR((C6/B6-1)*100,0)",GroupQ3
+GroupQ3,7,管理 Administration,Q3 2025,16.01,,GroupQ3
+GroupQ3,7,管理 Administration,Q3 2026,17.951,,GroupQ3
+GroupQ3,7,管理 Administration,Change S$m,1.940999999999999,=C7-B7,GroupQ3
+GroupQ3,7,管理 Administration,YoY %,12.123672704559652,"=IFERROR((C7/B7-1)*100,0)",GroupQ3
+GroupQ3,8,经营利润 Operating profit,Q3 2025,51.603,,GroupQ3
+GroupQ3,8,经营利润 Operating profit,Q3 2026,53.38,,GroupQ3
+GroupQ3,8,经营利润 Operating profit,Change S$m,1.777000000000001,=C8-B8,GroupQ3
+GroupQ3,8,经营利润 Operating profit,YoY %,3.443598240412382,"=IFERROR((C8/B8-1)*100,0)",GroupQ3
+GroupQ3,9,集团净利润 Group net profit,Q3 2025,43.771,,GroupQ3
+GroupQ3,9,集团净利润 Group net profit,Q3 2026,44.575,,GroupQ3
+GroupQ3,9,集团净利润 Group net profit,Change S$m,0.804000000000002,=C9-B9,GroupQ3
+GroupQ3,9,集团净利润 Group net profit,YoY %,1.8368326060633766,"=IFERROR((C9/B9-1)*100,0)",GroupQ3
+GroupQ3,10,人事费 Staff expense,Q3 2025,65.496,,GroupQ3
+GroupQ3,10,人事费 Staff expense,Q3 2026,71.608,,GroupQ3
+GroupQ3,10,人事费 Staff expense,Change S$m,6.112000000000009,=C10-B10,GroupQ3
+GroupQ3,10,人事费 Staff expense,YoY %,9.331867594967648,"=IFERROR((C10/B10-1)*100,0)",GroupQ3
+GroupQ3,11,使用权资产折旧 ROU depreciation,Q3 2025,11.429,,GroupQ3
+GroupQ3,11,使用权资产折旧 ROU depreciation,Q3 2026,13.627,,GroupQ3
+GroupQ3,11,使用权资产折旧 ROU depreciation,Change S$m,2.1980000000000004,=C11-B11,GroupQ3
+GroupQ3,11,使用权资产折旧 ROU depreciation,YoY %,19.2317788082947,"=IFERROR((C11/B11-1)*100,0)",GroupQ3
+GroupQ3,12,重建经营利润 / Reconstructed profit,Q3 2025,51.603,=B4+B5-B6-B7,[1]
+GroupQ3,12,重建经营利润 / Reconstructed profit,Q3 2026,53.38,=C4+C5-C6-C7,[1]
+GroupQ3,12,重建经营利润 / Reconstructed profit,Change S$m,1.777,=C12-B12,[1]
+GroupQ3,13,毛利率 / Gross margin (%),Q3 2025,31.54211230590025,=B4/B2*100,[1]
+GroupQ3,13,毛利率 / Gross margin (%),Q3 2026,32.24187180178364,=C4/C2*100,[1]
+Coverage,2,新加坡门店 / SG stores,30 Sep 2025,84,,stores
+Coverage,2,新加坡门店 / SG stores,30 Sep 2026,92,,stores
+Coverage,2,新加坡门店 / SG stores,Change / growth,8,=C2-B2,stores
+Coverage,3,中国门店 / China stores,30 Sep 2025,6,,stores
+Coverage,3,中国门店 / China stores,30 Sep 2026,6,,stores
+Coverage,3,中国门店 / China stores,Change / growth,0,=C3-B3,stores
+Coverage,4,新加坡零售面积 / SG selling area,30 Sep 2025,723648,,sq ft; change %
+Coverage,4,新加坡零售面积 / SG selling area,30 Sep 2026,799775,,sq ft; change %
+Coverage,4,新加坡零售面积 / SG selling area,Change / growth,10.519893649951362,=(C4/B4-1)*100,sq ft; change %
+Coverage,5,集团门店 / Group stores,30 Sep 2025,90,=B2+B3,stores. Group sales not a denominator for SG floor area.
+Coverage,5,集团门店 / Group stores,30 Sep 2026,98,=C2+C3,stores. Group sales not a denominator for SG floor area.
+Coverage,5,集团门店 / Group stores,Change / growth,8,=C5-B5,stores. Group sales not a denominator for SG floor area.
+Cohorts,2,新店与较新门店 / New/recent,Q3 YoY (pp),9.1,,Company contributions [1] p.7
+Cohorts,2,新店与较新门店 / New/recent,9M YoY (pp),9.5,,Company contributions [1] p.7
+Cohorts,3,可比老店 / Established,Q3 YoY (pp),-0.5,,Not cohort's own growth
+Cohorts,3,可比老店 / Established,9M YoY (pp),1.9,,Not cohort's own growth
+Cohorts,4,关闭门店 / Closed,Q3 YoY (pp),-2.1,,[1]
+Cohorts,4,关闭门店 / Closed,9M YoY (pp),-1.2,,[1]
+Cohorts,5,中国 / China,Q3 YoY (pp),-0.2,,[1]
+Cohorts,5,中国 / China,9M YoY (pp),-0.3,,[1]
+Cohorts,6,分项求和 / Rounded sum,Q3 YoY (pp),6.3,=SUM(B2:B5),Rounded inputs; Q3 0.1pp difference
+Cohorts,6,分项求和 / Rounded sum,9M YoY (pp),9.9,=SUM(C2:C5),Rounded inputs; Q3 0.1pp difference
+Cohorts,7,集团披露 / Group as reported,Q3 YoY (pp),6.2,,"Growth, %"
+Cohorts,7,集团披露 / Group as reported,9M YoY (pp),9.9,,"Growth, %"
+Cash9M,2,利润 / Profit,9M 2025,116.118,,Cash9M
+Cash9M,2,利润 / Profit,9M 2026,125.539,,Cash9M
+Cash9M,2,利润 / Profit,YoY delta S$m,9.421000000000006,=C2-B2,Cash9M
+Cash9M,3,经营项目调节后小计 / Before WC,9M 2025,180.002,,Cash9M
+Cash9M,3,经营项目调节后小计 / Before WC,9M 2026,203.595,,Cash9M
+Cash9M,3,经营项目调节后小计 / Before WC,YoY delta S$m,23.59299999999999,=C3-B3,Cash9M
+Cash9M,4,存货 / Inventory cash effect,9M 2025,12.127,,Cash9M
+Cash9M,4,存货 / Inventory cash effect,9M 2026,-1.489,,Cash9M
+Cash9M,4,存货 / Inventory cash effect,YoY delta S$m,-13.616000000000001,=C4-B4,Cash9M
+Cash9M,5,应收 / Receivables,9M 2025,1.243,,Cash9M
+Cash9M,5,应收 / Receivables,9M 2026,2.493,,Cash9M
+Cash9M,5,应收 / Receivables,YoY delta S$m,1.2499999999999998,=C5-B5,Cash9M
+Cash9M,6,应付 / Payables,9M 2025,9.958,,Cash9M
+Cash9M,6,应付 / Payables,9M 2026,-56.365,,Cash9M
+Cash9M,6,应付 / Payables,YoY delta S$m,-66.32300000000001,=C6-B6,Cash9M
+Cash9M,7,复原费用拨备 / Reinstatement,9M 2025,0,,Cash9M
+Cash9M,7,复原费用拨备 / Reinstatement,9M 2026,-0.103,,Cash9M
+Cash9M,7,复原费用拨备 / Reinstatement,YoY delta S$m,-0.103,=C7-B7,Cash9M
+Cash9M,8,实缴所得税 / Tax paid (cash effect),9M 2025,-27.941,,Cash9M
+Cash9M,8,实缴所得税 / Tax paid (cash effect),9M 2026,-27.324,,Cash9M
+Cash9M,8,实缴所得税 / Tax paid (cash effect),YoY delta S$m,0.6169999999999973,=C8-B8,Cash9M
+Cash9M,9,经营净现金 / Operating cash,9M 2025,175.389,,Cash9M
+Cash9M,9,经营净现金 / Operating cash,9M 2026,120.807,,Cash9M
+Cash9M,9,经营净现金 / Operating cash,YoY delta S$m,-54.58200000000001,=C9-B9,Cash9M
+Cash9M,10,资本采购 / PP&E purchases,9M 2025,13.023,,Cash9M
+Cash9M,10,资本采购 / PP&E purchases,9M 2026,19.508,,Cash9M
+Cash9M,10,资本采购 / PP&E purchases,YoY delta S$m,6.484999999999999,=C10-B10,Cash9M
+Cash9M,11,租赁本金 / Lease principal,9M 2025,29.521,,Cash9M
+Cash9M,11,租赁本金 / Lease principal,9M 2026,35.03,,Cash9M
+Cash9M,11,租赁本金 / Lease principal,YoY delta S$m,5.509,=C11-B11,Cash9M
+Cash9M,12,租赁利息 / Lease interest,9M 2025,3.804,,Cash9M
+Cash9M,12,租赁利息 / Lease interest,9M 2026,4.273,,Cash9M
+Cash9M,12,租赁利息 / Lease interest,YoY delta S$m,0.46899999999999986,=C12-B12,Cash9M
+Cash9M,13,经营净现金重建 / Rebuilt operating cash,9M 2025,175.389,=SUM(B3:B8),Cash9M
+Cash9M,13,经营净现金重建 / Rebuilt operating cash,9M 2026,120.807,=SUM(C3:C8),Cash9M
+Cash9M,13,经营净现金重建 / Rebuilt operating cash,YoY delta S$m,-54.582,=C13-B13,Cash9M
+Cash9M,14,经营现金扣购置款租赁 / After PP&E and leases,9M 2025,129.041,=B9-SUM(B10:B12),Cash9M
+Cash9M,14,经营现金扣购置款租赁 / After PP&E and leases,9M 2026,61.996,=C9-SUM(C10:C12),Cash9M
+Cash9M,14,经营现金扣购置款租赁 / After PP&E and leases,YoY delta S$m,-67.045,=C14-B14,Cash9M
+StoreInputs,2,营业天数 / Trading days,Value,360,,StoreInputs
+StoreInputs,3,客单 / Basket,Value,18,,StoreInputs
+StoreInputs,4,扣损耗后贡献率 / Contribution rate,Value,0.28,,StoreInputs
+StoreInputs,5,人员固定支出 / Fixed payroll,Value,2000000,,StoreInputs
+StoreInputs,6,年租金 / Rent,Value,500000,,StoreInputs
+StoreInputs,7,其他固定费用 / Other fixed,Value,200000,,StoreInputs
+StoreInputs,8,设备装修 / Fit-out,Value,1250000,,StoreInputs
+StoreInputs,9,初始营运资金 / Working capital,Value,350000,,StoreInputs
+StoreInputs,10,中档转店比例 / Cannibalised base sales,Value,0.1,,StoreInputs
+StoreInputs,11,全部固定费用 / Annual fixed outlay,Value,2700000,=SUM(C5:C7),StoreInputs
+StoreInputs,12,初始投入 / Initial investment,Value,1600000,=SUM(C8:C9),StoreInputs
+StoreInputs,13,保本笔数 / Whole daily transactions,Value,1489,"=ROUNDUP(C11/(C2*C3*C4),0)",StoreInputs
+StoreCases,2,1400,Sales S$,9072000,=A2*StoreInputs!C2*StoreInputs!C3,StoreCases
+StoreCases,2,1400,Gross contribution S$,2540160.0000000005,=B2*StoreInputs!C4,StoreCases
+StoreCases,2,1400,Cash after fixed S$,-159839.99999999953,=C2-StoreInputs!C11,StoreCases
+StoreCases,2,1400,Payback years (0=no payback),0,"=IF(D2>0,StoreInputs!C12/D2,0)",StoreCases
+StoreCases,3,1700,Sales S$,11016000,=A3*StoreInputs!C2*StoreInputs!C3,StoreCases
+StoreCases,3,1700,Gross contribution S$,3084480.0000000005,=B3*StoreInputs!C4,StoreCases
+StoreCases,3,1700,Cash after fixed S$,384480.00000000047,=C3-StoreInputs!C11,StoreCases
+StoreCases,3,1700,Payback years (0=no payback),4.161464835622134,"=IF(D3>0,StoreInputs!C12/D3,0)",StoreCases
+StoreCases,4,2000,Sales S$,12960000,=A4*StoreInputs!C2*StoreInputs!C3,StoreCases
+StoreCases,4,2000,Gross contribution S$,3628800.0000000005,=B4*StoreInputs!C4,StoreCases
+StoreCases,4,2000,Cash after fixed S$,928800.0000000005,=C4-StoreInputs!C11,StoreCases
+StoreCases,4,2000,Payback years (0=no payback),1.7226528854435823,"=IF(D4>0,StoreInputs!C12/D4,0)",StoreCases
+Catchment,2,经济性：新店贡献 / Store-level contribution,Value,384480,=StoreCases!D3,S$
+Catchment,3,老店原贡献损失 / Lost sister-store contribution,Value,308448,=StoreCases!B3*StoreInputs!C10*StoreInputs!C4,S$
+Catchment,4,真正增量 / Network contribution,Value,76032,=B2-B3,S$
+Catchment,5,静态回收 / Network payback,Value,21.043771043771045,"=IF(B4>0,StoreInputs!C12/B4,0)",years; 0 = no positive payback

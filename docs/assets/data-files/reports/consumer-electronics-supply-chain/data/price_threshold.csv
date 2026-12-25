@@ -1,0 +1,3 @@
+﻿metric,value,unit,scope
+constant_annual_price_decline_at_break_even,0.0558281461785153227363220021405,ratio (decimal),All other baseline parameters fixed; compound annual decline
+full_baseline_cash_cost,127392000.00,RMB,"Material, processing, delivery, fixed, equipment"

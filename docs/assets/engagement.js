@@ -30,7 +30,7 @@
     if (!response.ok) throw Error('Unavailable'); return response.json();
   };
   const paint = (slug,r) => {
-    if(!valid(r)) return;state.set(slug,r);const el=cards.get(slug);if(!el)return;
+    if(!valid(r)) return;state.set(slug,r);const el=cards.get(slug);if(!el)return;el.hidden=false;
     const eye=el.querySelector('[data-metric-views]'),heart=el.querySelector('[data-metric-like]');
     eye.querySelector('[data-count]').textContent=fmt.format(r.views);heart.querySelector('[data-count]').textContent=fmt.format(r.likes);
     const viewed=text('统计启用后的阅读次数：','Reads since tracking began: ')+fmt.format(r.views);
@@ -124,7 +124,7 @@
     try {const all=await api('/reports');if(!all||!all.reports)return;
       for(const [slug,r] of Object.entries(all.reports)) if(valid(r)) paint(slug,r);
       init=true; read();
-    } catch { /* Service unavailable: leave the honest dash placeholder. */ }
+    } catch { /* Service unavailable: keep unavailable values hidden. */ }
   }
   load();window.addEventListener('pageshow',e=>{if(e.persisted){articleEpisode=episode();load();}});
 })();

@@ -1,0 +1,66 @@
+bytedance-enterprise
+03|协作软件的续费取决于能否省下重复工时。物美的门店巡检案例展示了从群聊汇总转为统一填报的变化。|Renewal depends on time saved in recurring work. Wumart’s store-inspection example shows how structured reporting replaced manual collection from chat groups.
+05|模型采购要算每项合格任务的成本。在报告的售后情景中，人工复核比重复调用模型更贵。|Buyers need the cost per accepted task. In the illustrative service workflow, human review costs more than repeat model calls.
+07|广告投放要靠新增且最终保留的订单回本。示例中，3,000新元投放需带来200笔这样的订单。|Advertising pays back through additional orders that customers keep. The S$3,000 campaign scenario breaks even at 200 such orders.
+M|分市场对照客户案例与公开价目，分别测算席位升级、模型任务与广告订单。|Compare customer cases and published prices by market, then model seats, accepted tasks and retained orders separately.
+bytedance-consumer
+01|短视频已覆盖多数中国网民，短剧等新内容的增长，使平台更需要关注用户观看之后做什么。|Short video already reaches most Chinese internet users. As formats such as microdramas grow, the next question is what audiences do after watching.
+03|TikTok Shop在新加坡披露的买家和交易额均有增长。评估商家收益时，还要跟踪退款和重复购买。|TikTok Shop reported growth in both buyers and transaction value in Singapore. Refunds and repeat purchases determine what merchants keep.
+08|同样的内容曝光量，可能带来不同的现金结果：下单率、取消率和保留订单的贡献共同影响活动能否回本。|The same audience can produce different cash outcomes: conversion, cancellations and contribution per retained order jointly determine campaign payback.
+M|将中国行业使用统计与新加坡平台披露分开，并以当地货币测算单次商家活动。|Keep Chinese industry usage statistics separate from Singapore platform disclosures; model a merchant campaign in Singapore dollars.
+huawei-enterprise
+02|2025年华为云对外收入321.61亿元，低于计入集团内部业务的720.75亿元；衡量外部客户需求应采用前者。|Huawei’s 2025 external cloud revenue was RMB32.161bn, against RMB72.075bn including internal business. External demand is best assessed using the former.
+04|银行可以按国家和系统选择不同云厂商。标准银行扩大合作范围后，具体负载迁移仍分批实施。|A bank can choose providers by country and system. Standard Bank’s wider partnership still called for migration in stages.
+05|年末剩余履约义务增加，显示已签项目中仍有待交付的工作；收入确认要看交付进度。|Higher remaining performance obligations show more contracted work awaiting delivery. The timing of revenue depends on performance.
+M|核对年报分部及合同披露，再用客户案例与迁移成本模型检查交付和续购。|Reconcile segment and contract disclosures, then test delivery and repeat buying against customer cases and a migration-cost model.
+huawei-consumer
+01|终端收入覆盖多个品类。手机出货反映渠道进货，判断消费者是否继续购买还要看零售售出和补货。|Device revenue spans product categories. Handset shipments track deliveries into channels; sell-through and replenishment reveal subsequent demand.
+03|鸿蒙设备覆盖扩大，为开发者提供更大触达范围；应用是否满足日常任务，才直接影响用户留下来的理由。|A wider HarmonyOS device base increases potential developer reach. Retention depends on whether applications handle everyday tasks.
+05|新加坡在售产品与价格需按当地型号、渠道和售后条件比较，不能直接套用中国大陆组合。|Singapore’s offering must be compared by local models, channel prices and after-sales terms rather than inferred from the mainland range.
+M|分别核对公司年报、出货跟踪、系统公告与本地在售价目，再测算渠道支持成本。|Check company filings, shipment trackers, operating-system releases and local retail prices before modelling channel-support costs.
+sia
+03|运力增速超过客运需求时，客座率会承压。主品牌与酷航的客座率须结合各自的票价和航线解读。|When capacity outgrows passenger demand, load factors come under pressure. Read SIA and Scoot separately against their fares and networks.
+04|半年收入创新高，但净燃油成本的增加吸收了接近九成新增收入，限制了经营利润。|Half-year revenue reached a record, but the increase in net fuel cost absorbed nearly nine-tenths of additional revenue, weighing on operating profit.
+07|新增一班航班的价值取决于净增旅客和现金贡献；若只是分流同集团的另一班，集团受益会更小。|An extra service creates value through additional passengers and cash contribution. Traffic diverted from a sister service adds less at group level.
+M|对照月度运力与客运量、半年度财务数据，按品牌分别分析，并以新元测算新增班次。|Compare monthly capacity and traffic with half-year financials, distinguish the two brands and model additional services in Singapore dollars.
+shengsiong
+02|新加坡门店扩张扩大了覆盖，判断新店成效还要分开看新店贡献与已有门店销售。|Network expansion widened Singapore coverage. New-store contribution and sales at existing stores need separate tracking.
+04|商品组合改善推动毛利增长，但人工和经营费用上升，限制了利润增幅。|A better product mix lifted gross profit, while higher staffing and operating expenses limited profit growth.
+05|提前向供应商付款会改变阶段性经营现金流；扩店预算应与实际付款和租约节奏对应。|Earlier supplier payments can shift period cash flow. Expansion budgets should reflect actual payment timing and lease terms.
+M|结合门店范围、集团财报与本地消费资料，以新元测算单店交易门槛。|Combine store-network, group-financial and local consumer evidence; model the transactions needed per store in Singapore dollars.
+shopee
+01|订单增长快于交易金额。更多订单扩大平台覆盖，却不一定提高每单交易金额。|Orders grew faster than GMV. A broader order base did not translate into a larger average order.
+02|平台收入来自多种服务。总收入与GMV之比同时反映广告、交易及服务组合，不能直接当作佣金率。|Platform revenue spans several services. Revenue divided by GMV reflects the service mix as well as transaction charges, not a standalone commission rate.
+05|第三季度每单分部营业利润有所提高，营销和履约支出仍影响新增订单的收益。|Segment operating profit per order improved in the third quarter, while marketing and fulfilment continued to shape incremental returns.
+M|使用Sea的跨市场披露，以美元复算每单GMV与分部经营指标，并单独检验履约情景。|Use Sea’s cross-market disclosures to calculate GMV and segment results per order in US dollars, then test fulfilment scenarios separately.
+hworld
+02|全网络平均每间可售客房收入相对平稳，但成熟同店口径仍下滑；两组酒店的构成不同。|Network-wide revenue per available room was relatively stable while the mature matched-hotel measure fell. The two groups contain different properties.
+03|管理加盟与特许经营收入占比提高，改变了华住的收入结构，业主仍需承担物业层面的投入。|The rising share of managed and franchised revenue changed H World’s mix, while property owners still fund hotel-level investment.
+07|单店经营取决于净房价、入住率与渠道成本的组合，优惠只有带来足够新增房夜才划算。|Property economics depend on net room rate, occupancy and distribution costs. Discounts pay off only when they bring in enough extra room nights.
+M|区分中国业务、全网及同店样本，用人民币复算房价、入住率与百间客房情景。|Separate China operations, the full network and matched hotels; model room rate, occupancy and a 100-room property in renminbi.
+popmart
+02|星星人等新角色能够承接部分成熟系列的下滑，角色组合在半年之内也会改变。|New characters such as Twinkle Twinkle offset declines in mature lines, reshaping the portfolio even within a half year.
+06|第三季度集团收入大幅回落，说明角色更替并未消除高基数下的季度波动。|A sharp third-quarter decline in group revenue shows that character rotation did not eliminate volatility against a high comparison base.
+08|海外首批备货应按当地原价售出、退款和第二次购买验证，不能仅按另一市场的排队热度下单。|First batches in a new market should be tested against local full-price sales, returns and second purchases, rather than queues elsewhere.
+M|按角色、时期和市场拆分交易所披露，并用首批订货现金模型比较备货条件。|Distinguish characters, reporting periods and regions in exchange filings, then model cash requirements for the first order.
+duolingo
+03|第三季度日活用户同比约增29%，订阅账户约增14%，日常使用增长快于付费账户增长。|Third-quarter daily active users grew about 29% year on year, outpacing paid-subscriber growth of about 14%.
+04|订阅贡献了大部分新增收入，扩大免费用户规模与改善续约是两项不同的经营任务。|Subscriptions supplied most incremental revenue. Growing the free audience and improving renewals are distinct operating tasks.
+08|视频对话的回报取决于它能否带来新增付费和续约，并覆盖持续的模型调用支出。|Video conversation pays off only if incremental subscriptions and renewals cover recurring model-service expenses.
+M|对照期间活跃用户与期末订阅账户，结合公司披露和视频功能情景测算。|Compare period-average activity with end-period subscriber counts, then model the economics of the video feature against company disclosures.
+grab
+01|东南亚即时服务的交易额增长主要来自更多用户完成交易，而非人均交易额大幅上升。|Growth in Southeast Asian on-demand GMV came mainly from more transacting users rather than a large rise in spend per user.
+02|配送交易额较大，出行每百美元交易额对应的调整后分部EBITDA更高。|Deliveries had greater GMV, but mobility generated more adjusted segment EBITDA per US$100 of GMV.
+06|银行存款和贷款进入集团现金流，平台履约效率需要结合配送与出行的分部数据单独观察。|Bank deposits and lending affect group cash flow. Assess platform fulfilment separately using delivery and mobility segment data.
+M|以东南亚披露的美元口径复算分部收益强度，区分区域共用成本和数字银行资金流。|Recalculate segment earnings intensity from Southeast Asian US-dollar disclosures, distinguishing shared costs and banking cash flows.
+luckin-singapore
+01|2026年第三季度末，新加坡自营店增至103家，显示当地覆盖扩大。|Singapore reached 103 self-operated stores at the end of the third quarter of 2026, widening local coverage.
+06|在报告的租金、工资和单杯贡献假设下，一家自提店日均约需340杯才能覆盖月度固定现金支出。|Under the report’s rent, wage and contribution assumptions, a pickup store needs around 340 cups a day to cover monthly fixed cash costs.
+07|首杯补贴是否划算取决于后续回访。在仅考虑一次回购的示例中，边际保本所需回访购杯比例约54.39%。|First-cup promotions depend on return visits. In the one-repeat-purchase scenario, the break-even repurchase share is about 54.39%.
+M|将新加坡门店披露与本地工资、租金和促销条件结合，按新元分别测算单店与首购活动。|Combine Singapore store disclosures with local wages, rent and promotions; model store and acquisition economics separately in Singapore dollars.
+luckin-mainland
+01|截至2025年末，以披露的中国自营店数扣除香港门店，推算中国大陆有20,106家自营店。|Subtracting Hong Kong stores from the disclosed China figure implies 20,106 mainland self-operated stores at year-end 2025.
+03|集团自营同店销售下滑的同时，订单转向自提，配送费用下降；网络扩张与老店表现应分开看。|Company-wide same-store sales declined while the mix shifted toward pickup and delivery expense fell. Network expansion is distinct from mature-store demand.
+04|集团自营门店利润率在2026年第三季度同比改善，考察具体大陆商圈仍需核对每笔订单的履约成本。|The company-wide self-operated store margin improved year on year in Q3 2026. A mainland trade area still needs its own per-order fulfilment analysis.
+M|从集团和含香港的中国口径中分离可识别的大陆观察，再用人民币测算办公区门店订单。|Isolate identifiable mainland observations from group and China-including-Hong-Kong figures, then model office-district orders in renminbi.
+

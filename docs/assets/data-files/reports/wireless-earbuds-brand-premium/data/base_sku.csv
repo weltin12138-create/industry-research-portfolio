@@ -1,0 +1,2 @@
+﻿price,discount,channel_fee,return_rate,manufacture_cost,delivery_cost,recovery_gross,return_handling,warranty_probability_retained,warranty_case_cost,expected_sale_receipt,expected_return_recovery,expected_warranty,expected_contribution
+69,0.15,0.12,0.06,24,3,10,4,0.03,15,48.515280,0.36,0.4230,21.452280

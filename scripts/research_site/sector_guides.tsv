@@ -1,0 +1,101 @@
+power-semiconductors
+02|车型上采用碳化硅电驱是客户导入的证据，跨车型沿用同一设计才有机会进一步分摊验证成本。|A vehicle using a silicon-carbide drive demonstrates design adoption. Reusing that design across models spreads qualification cost further.
+03|车载充电器在不同负载点的效率不同，单一峰值无法说明常用工况下的节能幅度。|An onboard charger has different efficiencies at different loads. Its peak value does not measure savings in normal use.
+05|服务器电源能否收回溢价，取决于实际运行负载、时长和当地电价。|A server power supply earns back its premium through the customer’s actual load profile, operating hours and electricity tariff.
+M|区分量产车型、参考设计与测试样机，再按客户使用条件测算节能回收和验证门槛。|Separate production vehicles, reference designs and test units, then model energy payback and qualification thresholds under customer operating conditions.
+hbm-advanced-dram
+01|服务器所需HBM由加速器数量和单卡配置共同决定；卡数不变，更换容量配置仍会改变内存需求。|Server HBM demand depends on accelerator count and memory per device. Changing capacity alters demand even with the same card count.
+03|在9,600堆订单的示例中，85%通过率导致675堆缺口；补齐交付既需要更多后段名额，也需要额外合格基底。|In the illustrative 9,600-stack order, an 85% pass rate leaves 675 stacks short. Closing the gap requires additional backend slots and qualified base dies.
+06|供应商长期协议覆盖的产品、期限及产能口径各不相同，采购时应落到指定型号和交期。|Long-term agreements cover different products, periods and capacity definitions. Buyers need commitments for the required stack and delivery date.
+M|由服务器配置折算堆栈和裸片需求，对照供应商披露，并测试良率和瓶颈。|Translate server configurations into stack and die requirements, reconcile supplier disclosures, and test yield and capacity bottlenecks.
+warehouse-mobile-robots
+02|仓库案例的吞吐可能以订单行、货箱或工位作业量计量；比较前要先确定货量在何处完成验收。|Warehouse throughput may be measured in lines, totes or workstation tasks. Comparisons require the same acceptance point and unit.
+03|在报告的产能情景中，车队可处理每小时648行，但包装能力只有600行，扩车不会直接提高出库量。|In the capacity scenario the fleet can handle 648 lines an hour, but packing caps output at 600. Adding robots alone does not lift dispatch throughput.
+05|减少行走只有在排班或外包支出实际下降时，才形成可用于收回投入的现金节约。|Less walking becomes cash available for payback only when paid shifts or outsourced costs actually fall.
+M|将公开仓储案例按作业单位对齐，分别核算车队、工位、包装和可兑现的排班节省。|Align the units in published warehouse cases and model fleet, workstation and packing capacity alongside realizable labour savings.
+flexible-industrial-picking
+01|一次抓取成功不等于合格交付：识别、放置、商品状态及后续验收都会影响最终结果。|A successful pick is not yet an accepted delivery. Recognition, placement, item condition and downstream checks all matter.
+04|换型、重试与返工会占用同一班次的可用时间，工位能力应按交付合格件数来衡量。|Changeovers, retries and rework consume time in the same shift. Measure effective station capacity in accepted items.
+06|在年需求60万项的情景中，三年回本要求至少83.37%的原人工支出真正转化为现金节约。|In the 600,000-task annual scenario, at least 83.37% of baseline labour expense must turn into cash savings for three-year payback.
+M|将实验结果与零售、工业买方案例分列，并在统一班表中复算异常工时和每件合格交付的成本。|Separate experiments from retail and industrial deployments, then model exception time and cost per accepted item on one shift schedule.
+consumer-electronics-supply-chain
+03|立讯的消费电子销售要与相应业务范围和成本配对，集团现金流还包含备货与客户结算。|Luxshare’s consumer-electronics sales need their matching scope and costs. Group cash flow also reflects inventory and customer settlement.
+05|大客户订单能提高产线利用率，也会占用备货及应收资金；二者共同影响制造企业的现金。|Large orders can raise utilization while tying up cash in inventory and receivables. Both effects shape manufacturing cash flow.
+06|新增产线能否收回投资，取决于合格交付量、年度降价以及回款节奏，而不只是订单名义金额。|New lines earn back investment through accepted units, pricing after annual reductions and cash collection rather than headline order value.
+M|对照品牌采购披露与制造商财报，连接产品毛利、营运资金及新产线现金模型。|Compare brand procurement disclosures with manufacturer filings, linking product margins, working capital and new-line cash flows.
+gaming-consoles-platform-economics
+01|主机更新与内容销售不必同步。2026年4月至9月，Switch 2硬件出货同比下降，软件销量却增长。|Hardware and content move at different speeds. Switch 2 hardware sell-in fell year on year in April–September 2026 while software units grew.
+08|内容与服务可以在硬件放量之后继续贡献收入，观察平台表现还需要跟踪活跃使用和持续付费。|Content and services can keep contributing after the hardware ramp. Active use and continued payment help explain platform performance.
+08|比较任天堂与索尼时，要先核对数字销售及第三方内容的入账方式，再讨论收入结构。|Nintendo and Sony record digital and third-party content differently; reconcile those definitions before comparing their revenue mixes.
+M|结合硬件出货、软件销量和平台经营披露，比对会计口径并测算软硬件组合。|Compare hardware sell-in, software units and platform results; reconcile accounting definitions and model the hardware–content mix.
+robot-vacuum-globalization
+01|2026年前三季度全球扫地机出货增长，但西欧和中东欧走强的同时，中国、美国及日本出货下滑。|Global robot-vacuum shipments grew in the first nine months of 2026, while gains in Western and Central/Eastern Europe contrasted with declines in China, the US and Japan.
+08|海外销售能否沉淀利润，不仅取决于销量，还取决于当地渠道费用、售后与产品组合。|Overseas sales translate into profit through local distribution costs, after-sales service and product mix, not volume alone.
+08|海外订单的现金回收与账面销售并不同步，备货、结算和售后支出影响扩张节奏。|Cash collection need not coincide with booked overseas sales. Inventory, settlement terms and service costs shape the pace of expansion.
+M|区分地区出货与企业财报，按报告披露的品牌和业务范围对照，再测算出口订单现金。|Separate regional shipments from company accounts, preserve reported brand and business boundaries, then model cash on export orders.
+smart-home-aiot-commercialization
+08|小米平台设备覆盖继续扩大，但设备数、米家活跃用户和多设备家庭描述的是不同层面的使用。|Xiaomi’s platform reached more devices, but installed devices, active app users and multi-device users measure different aspects of adoption.
+08|2026年第三季度，小米IoT与生活消费产品毛利率同比下降，连接规模本身并不保证硬件利润增长。|Xiaomi’s IoT and lifestyle gross margin fell year on year in Q3 2026. Connected scale alone did not guarantee higher hardware profitability.
+08|设备兼容有助于跨品类使用，能否改善商业回报，还要看真实复购、服务付费与维护支出。|Interoperability can support cross-category use. Repeat hardware purchases, paid services and support costs determine the commercial return.
+M|对照平台设备统计、分部财务及连接标准，在一致定义下比较并测试生命周期情景。|Compare platform metrics, segment accounts and interoperability standards, retaining consistent definitions in lifecycle scenarios.
+wireless-earbuds-brand-premium
+08|TWS整体出货下滑时，开放式、半入耳和部分价格带仍有增长，佩戴场景比行业总量更能解释部分机会。|Open designs, semi-in-ear products and selected price bands grew despite weaker overall TWS shipments, pointing to specific use cases.
+08|漫步者耳机类在2026年上半年毛利率小幅提高，但毛利总额下降；单件经济性与产品规模需要一起看。|Edifier’s earphone-category margin edged up in the first half of 2026 while total gross profit fell. Product scale and unit economics matter together.
+08|功能升级带来的溢价只有覆盖新增声学、渠道及售后成本，才会改善产品贡献。|A feature premium improves product contribution only when it covers incremental acoustic, distribution and after-sales costs.
+M|交叉阅读市场出货、芯片分类与耳机产品财务披露，用渠道及功能情景检验增量贡献。|Compare market shipments, chip categories and earphone financials, then test incremental contribution under channel and feature scenarios.
+smart-wearables-health-services
+08|2026年前三季度腕戴设备出货小幅下降，智能戒指却从较小基数增长，新增需求在不同形态之间分化。|Wrist-worn shipments edged down in the first nine months of 2026 while smart rings grew from a smaller base, illustrating divergence by form factor.
+08|专业运动设备与健康告警功能满足不同需求；产品使用价值还取决于证据支持的具体功能范围。|Sports devices and health alerts serve different needs. Their usefulness depends on the specific functions supported by evidence.
+08|把硬件销售做成持续服务收入，关键在用户是否留存、续订，以及服务成本能否被覆盖。|Turning a device sale into recurring service revenue depends on retention, renewal and the cost of serving subscribers.
+M|区分市场出货、公司分部与监管功能范围，再按付费人群测算订阅和留存。|Separate shipment, company-segment and regulated-function evidence, then model subscriptions and retention by paying cohort.
+foldable-smartphones
+01|2026年上半年全球折叠手机出货同比下降，书本式在折叠机内部占比更高，结构变化与总量表现不同。|Global foldable shipments fell year on year in the first half of 2026, while book-style devices comprised most foldables. Mix and volume tell different stories.
+03|柔性显示和铰链需要协同制造，单一部件升级仍要经过整机良率和耐用性检验。|Flexible displays and hinges must work together; a component upgrade still has to pass device-level yield and durability tests.
+06|生产良率、返工和在保维修共同影响单机利润，不能只按上市售价判断规模化收益。|Yield, rework and warranty repairs all affect unit profit. Launch price alone does not establish the economics of scale.
+M|对照分地区出货、关键部件披露和维修条件，将生产损耗与保修责任纳入同一模型。|Compare regional shipments, component disclosures and service terms; model production losses and warranty costs together.
+ai-smart-glasses
+03|对有视力矫正需求的用户，验配、镜片与交付服务都是购买链条的一部分，不只是镜架硬件。|For buyers needing corrective lenses, fitting, lenses and delivery service are part of the purchase, not just frame hardware.
+04|依视路陆逊梯卡披露的可穿戴业务还包括听力眼镜，其销售额应按该业务组合解读。|EssilorLuxottica’s wearables disclosure also includes hearing glasses. Sales figures belong to the combined category.
+06|云服务与退货支出会改变硬件订单的实际贡献，持续服务价值需要稳定使用来支撑。|Cloud and return costs change the contribution from hardware sales. Sustained usage is necessary to support ongoing service value.
+M|将市场与公司口径分开，跟踪验配交付，再测算硬件退货、云成本和使用留存。|Keep market and company definitions separate, trace fitting and delivery, and model returns, cloud costs and retention.
+ai-pc-commercialization
+03|联想AI PC出货从640万台升至760万台，但高端PC出货略降；两个类别的占比提高不等于销量都增长。|Lenovo’s AI PC shipments rose from 6.4m to 7.6m while premium PC units edged down. Higher shares did not mean both categories grew.
+04|整机收入与利润可能方向不同。硬件成本、产品组合和成交价格共同影响新增收入的贡献。|System revenue and profit can move in opposite directions as hardware costs, product mix and realized prices change.
+06|端侧推理是否比云端便宜，取决于任务量、设备溢价和可用年限。|On-device inference is economical only at the right workload, device premium and useful life.
+M|并列市场出货与厂商分部披露，统一任务量比较端侧设备和云端服务的成本。|Compare shipment trackers with vendor segments and hold workload constant when modelling device versus cloud costs.
+smartphone-premiumization
+03|苹果的产品收入和服务收入分别披露，iPhone销售增长与单一机型的利润不能等同。|Apple reports product and service revenue separately. iPhone sales growth does not establish the margin on an individual model.
+04|小米手机平均售价上升，但2026年第三季度手机毛利率同比下降。更高售价并未自动转化为更高毛利率。|Xiaomi’s smartphone selling price rose while its smartphone gross margin fell year on year in Q3 2026. Higher prices did not automatically lift margin.
+06|高端机的渠道回报取决于促销后实收金额和售后成本，销量须足以覆盖新增固定投入。|Premium-handset channel returns depend on net proceeds after promotions and service costs, with sufficient units to recover fixed investment.
+M|按厂商披露拆分收入和毛利范围，比较量价与渠道贡献，再测算销售保本。|Keep the scope of each vendor’s revenue and margin disclosures intact; compare volume, price and channel contribution before modelling break-even.
+embodied-ai-model-data-software
+02|模型的实验成功率属于特定任务、硬件和测试次数，应在相同条件下比较。|A benchmark success rate belongs to a specific task, robot and trial count. Comparisons require aligned conditions.
+04|在报告情景中，仿真混合方案初期节省的费用可能被后续实机验证抵消。|In the modelled scenario, later physical validation can outweigh the savings from a mixed real-and-simulated dataset.
+06|跨站点复用的价值来自减少重复实施工作，取决于新现场仍需要多少适配和支持。|The value of reuse comes from less repeated implementation. It depends on the adaptation and support still needed at each new site.
+M|对照可复核的实验结果、数据采购与软件收费资料，并计算实机验证和多站部署成本。|Compare reproducible experiments, data purchases and software fees, then model physical validation and multi-site deployment costs.
+humanoid-components-cost
+03|整机企业的原材料采购反映采购范围与组合，不能直接当作某一机型的零部件清单。|A manufacturer’s materials purchases reflect its sourcing scope and mix, not the bill of materials for a particular robot.
+05|供应商从样品走向批量订单，需要通过客户工况和质量要求；进入候选名单不等于稳定供货。|Moving from samples to repeat supply requires customer operating and quality qualification. Shortlisting alone does not establish recurring deliveries.
+06|在年需求6,000个合格关节的情景中，自制单位成本约1,236元、外购1,390元，但自制还需先投入设备与工装。|At 6,000 accepted joints a year, the scenario gives about RMB1,236 per unit in-house versus RMB1,390 purchased. In-house production also requires upfront equipment and tooling.
+M|分清集团采购、产品成本和零件报价，在相同质量及产能要求下复算自制与外购。|Distinguish group purchases, product costs and component quotes; recalculate make-or-buy costs under common quality and capacity assumptions.
+industrial-humanoid-robots
+03|真实工厂案例表明部分任务已进入使用验证；试点、采购承诺和正式部署对应不同商业阶段。|Factory cases show real-world trials for selected tasks. Pilots, purchase commitments and operational deployments represent different stages.
+04|对工厂而言，持续运行时的合格产出和人员干预，比单段演示更能说明工序价值。|For a factory, accepted output and required intervention over sustained operation say more about task value than a short demonstration.
+06|在报告的供应商情景中，年度经营贡献为正，月末仍可能出现资金缺口，交付节奏与回款同样重要。|In the supplier scenario, positive annual operating contribution coexists with a month-end funding gap. Delivery and collection timing both matter.
+M|按真实任务比较人工与机器人方案，对照客户验收和供应商披露，再检验逐月现金。|Compare labour and robotic options on the same task, check customer acceptance and supplier disclosures, and model monthly cash.
+semiconductor-substitution
+01|报告区分已经生效的出口管制与仍处立法程序的方案，采购影响取决于具体条款及其生效时间。|The report separates controls already in force from legislative proposals. Procurement effects depend on the provision and its effective date.
+04|同硬件数量下，国产与海外平台的推理吞吐差距随并发量变化，单一数字无法代表所有负载。|At the same device count, the inference-throughput gap changes with concurrency. One figure cannot represent all workloads.
+06|国产方案的商业价值要看达标服务量、运行成本与交期，硬件规格只是比较的起点。|An alternative platform must be judged on service output meeting requirements, operating cost and delivery time, not hardware specifications alone.
+M|核对官方政策状态，统一模型、并发量与测试边界，分别比较离线性能和单位服务成本。|Check official policy status, align model and concurrency conditions, and distinguish offline performance from unit service cost.
+china-ai-chips
+03|寒武纪的存货、预付款和供应商账期一起变化，评估备货压力要将利润与经营现金流连接起来。|Cambricon’s inventory, prepayments and supplier terms move together. Assessing inventory pressure requires reconciling profit with operating cash flow.
+04|壁仞部分客户跨年度跌出披露门槛，复购与回款比首笔订单更能说明收入的延续性。|A Biren customer fell below the disclosure threshold in a later year. Repeat purchases and collections are better evidence of continuity than an initial order alone.
+05|地平线的授权与服务毛利率高于汽车产品方案，销售组合会影响同等收入带来的毛利。|Horizon’s licensing and services margin exceeds that of automotive product solutions, so sales mix changes the gross profit from the same revenue.
+M|按客户、交付和回款链条比对公司披露；区分集团经营、具体业务毛利及示范融资情景。|Trace disclosures from customer purchase through delivery and collection, separating group operations, business gross margins and financing scenarios.
+advanced-packaging-materials
+02|客户认证只是采购的起点。多个补货周期的采购、回款和第二条线的验证，更能说明材料是否能推广。|Qualification starts the buying process. Repeat replenishment, collection and validation on a second line provide stronger evidence of scalability.
+03|艾森不同材料业务的毛利率并未同步变化，评估增长应按产品比较售价、成本及销售结构。|Aisen’s materials categories showed different margin trends. Assess growth through product-level prices, costs and mix.
+05|华海诚科剩余股权的交易金额与并表成本不是同一数字，并购前后业绩需先对齐合并范围。|Huahai Chengke’s remaining-stake payment differs from total consolidation cost. Align scope before comparing results across the acquisition.
+M|把客户验证资料与按产品拆分的财报配对，并复算并购范围、扩产与现金需求。|Pair customer qualification evidence with product-level accounts and reconcile acquisition scope, expansion and cash requirements.
+

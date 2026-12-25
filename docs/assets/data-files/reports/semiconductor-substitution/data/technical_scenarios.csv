@@ -1,0 +1,5 @@
+﻿scenario_id,scheme,capex_wanyuan,depreciation_years,other_opex_wanyuan,facility_kw,active_hours,electricity_rmb_kwh,adaptation_wanyuan,qualified_tps,annual_energy_wanyuan,annual_total_wanyuan,annual_tokens_yi,cost_rmb_per_million,parity_tps_at_same_hours
+Base,基准系统,120,3,20,10,6000,0.8,0,2000,4.80,64.80,432.00,15.000000,2000.000000
+Local_Y1,国产候选首年,90,3,20,12,6000,0.8,10,1500,5.76,65.76,324.00,20.296296,2029.629630
+Local_steady,国产候选后续年度,90,3,20,12,6000,0.8,0,1500,5.76,55.76,324.00,17.209877,1720.987654
+Local_8000h,国产候选首年等量交付,90,3,20,12,8000,0.8,10,1500,7.68,67.68,432.00,15.666667,

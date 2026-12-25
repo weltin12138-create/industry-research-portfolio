@@ -1,0 +1,4 @@
+base_net_price_usd,base_cogs_usd,incremental_cost_usd,fixed_dev_usd,net_price_premium_usd,ai_net_price_usd,ai_cogs_usd,ai_gross_profit_usd,ai_gross_margin_pct,incremental_gp_usd,break_even_units,status
+900,710,100,10000000,80,980,810,170,17.346938775510203,-20,,Author hypothesis
+900,710,100,10000000,150,1050,810,240,22.857142857142858,50,200000,Author hypothesis
+900,710,100,10000000,200,1100,810,290,26.36363636363636,100,100000,Author hypothesis

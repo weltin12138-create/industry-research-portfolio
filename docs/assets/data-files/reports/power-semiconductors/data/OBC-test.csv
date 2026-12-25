@@ -1,0 +1,5 @@
+﻿输出 / Output W,主输入 / Main input W,辅助输入 / Auxiliary W,效率(不含) / Excl. aux %,效率(含) / Incl. aux %,差 / Gap pp,实测来源 / Source
+354.12,391.84,14.67,"=ROUND(100*A2/B2,2)","=ROUND(100*A2/(B2+C2),2)",=D2-E2,[5] §3.4
+2116.85,2212.59,14.48,"=ROUND(100*A3/B3,2)","=ROUND(100*A3/(B3+C3),2)",=D3-E3,[5] §3.4
+4058.4,4204.2,12.24,"=ROUND(100*A4/B4,2)","=ROUND(100*A4/(B4+C4),2)",=D4-E4,[5] §3.4
+6529.8,6812.2,11.47,"=ROUND(100*A5/B5,2)","=ROUND(100*A5/(B5+C5),2)",=D5-E5,[5] §3.4; input rounding may shift last decimal

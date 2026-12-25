@@ -1,0 +1,7 @@
+﻿SKU or case / 型号,裸片 Gb/die,层数 / Layers,每堆GB / GB per stack,证据及状态 / Status
+SK HBM3E 8H,24,8,=B2*C2/8,[5] Shipped
+SK HBM3E 12H,24,12,=B3*C3/8,"[5] Volume production, September 2024"
+Micron HBM4 12H,24,12,=B4*C4/8,"[4][6] Volume shipments, CY Q1 2026"
+Micron HBM4 16H,24,16,=B5*C5/8,"[4][6] Sampled, March 2026 disclosure"
+SK HBM4E 12H,=D6*8/C6,12,48,"[14] 48GB and 12 layers; per-die density inferred; samples, June 2026"
+Capacity uplift 16H vs 12H (%),,,=(D5/D4-1)*100

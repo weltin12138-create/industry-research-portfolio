@@ -1,0 +1,9 @@
+vendor,q3_2025_thousand,q3_2026_thousand,yoy_pct,source_id,scope
+Lenovo,19330,14993,-22.4,S01,Preliminary channel sell-in
+HP,15005,10366,-30.9,S01,Preliminary channel sell-in
+Dell,10168,7583,-25.4,S01,Preliminary channel sell-in
+Apple,6279,5835,-7.1,S01,Preliminary channel sell-in
+ASUS,5374,4677,-13.0,S01,Preliminary channel sell-in
+Acer,4354,3866,-11.2,S01,Preliminary channel sell-in
+Other,9037,8030,-25.6,S01,"Original source inconsistency: 2025 Others 9037 does not reconcile with total; residual 10791 is a calculation, not a published correction; exclude Others from chart"
+Total,71301,55351,-22.4,S01,Preliminary channel sell-in

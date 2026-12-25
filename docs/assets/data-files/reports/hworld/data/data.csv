@@ -1,0 +1,102 @@
+﻿key,metric_zh,metric_en,unit,period,value,source,scope
+adr,平均房价,ADR,RMB,2025Q3,304,1,HWC operating summary and consolidated income statement
+occ,出租率,Occupancy,%,2025Q3,84.1,1,HWC operating summary and consolidated income statement
+revpar,每间可售房收入,RevPAR,RMB,2025Q3,255,1,HWC operating summary and consolidated income statement
+leased,租赁自有收入,Leased/owned revenue,RMB million,2025Q3,3487,1,HWC operating summary and consolidated income statement
+franchise,管理加盟收入,M&F revenue,RMB million,2025Q3,3309,1,HWC operating summary and consolidated income statement
+other,其他业务收入,Other revenue,RMB million,2025Q3,165,1,HWC operating summary and consolidated income statement
+revenue,集团收入,Group revenue,RMB million,2025Q3,6961,1,HWC operating summary and consolidated income statement
+cost,酒店运营成本,Hotel operating costs,RMB million,2025Q3,4062,1,HWC operating summary and consolidated income statement
+opm,集团经营利润率,Group operating margin,%,2025Q3,29.4,1,HWC operating summary and consolidated income statement
+adr,平均房价,ADR,RMB,2026Q2,298,1,HWC operating summary and consolidated income statement
+occ,出租率,Occupancy,%,2026Q2,79.8,1,HWC operating summary and consolidated income statement
+revpar,每间可售房收入,RevPAR,RMB,2026Q2,238,1,HWC operating summary and consolidated income statement
+leased,租赁自有收入,Leased/owned revenue,RMB million,2026Q2,3233,1,HWC operating summary and consolidated income statement
+franchise,管理加盟收入,M&F revenue,RMB million,2026Q2,3586,1,HWC operating summary and consolidated income statement
+other,其他业务收入,Other revenue,RMB million,2026Q2,302,1,HWC operating summary and consolidated income statement
+revenue,集团收入,Group revenue,RMB million,2026Q2,7121,1,HWC operating summary and consolidated income statement
+cost,酒店运营成本,Hotel operating costs,RMB million,2026Q2,4030,1,HWC operating summary and consolidated income statement
+opm,集团经营利润率,Group operating margin,%,2026Q2,31.1,1,HWC operating summary and consolidated income statement
+adr,平均房价,ADR,RMB,2026Q3,309,1,HWC operating summary and consolidated income statement
+occ,出租率,Occupancy,%,2026Q3,82.6,1,HWC operating summary and consolidated income statement
+revpar,每间可售房收入,RevPAR,RMB,2026Q3,256,1,HWC operating summary and consolidated income statement
+leased,租赁自有收入,Leased/owned revenue,RMB million,2026Q3,3229,1,HWC operating summary and consolidated income statement
+franchise,管理加盟收入,M&F revenue,RMB million,2026Q3,4159,1,HWC operating summary and consolidated income statement
+other,其他业务收入,Other revenue,RMB million,2026Q3,362,1,HWC operating summary and consolidated income statement
+revenue,集团收入,Group revenue,RMB million,2026Q3,7750,1,HWC operating summary and consolidated income statement
+cost,酒店运营成本,Hotel operating costs,RMB million,2026Q3,4280,1,HWC operating summary and consolidated income statement
+opm,集团经营利润率,Group operating margin,%,2026Q3,33.2,1,HWC operating summary and consolidated income statement
+adr_eco,经济型房价,Economy ADR,RMB,2025Q3,231,1,Matched properties from Q3 2026 disclosure
+occ_eco,经济型出租率,Economy occupancy,%,2025Q3,86.2,1,Matched properties from Q3 2026 disclosure
+revpar_eco,经济型RevPAR,Economy RevPAR,RMB,2025Q3,199,1,Matched properties from Q3 2026 disclosure
+adr_eco,经济型房价,Economy ADR,RMB,2026Q3,228,1,Matched properties from Q3 2026 disclosure
+occ_eco,经济型出租率,Economy occupancy,%,2026Q3,83.2,1,Matched properties from Q3 2026 disclosure
+revpar_eco,经济型RevPAR,Economy RevPAR,RMB,2026Q3,190,1,Matched properties from Q3 2026 disclosure
+adr_mid,中档中高档及其他房价,Midscale and above ADR,RMB,2025Q3,354,1,Matched properties from Q3 2026 disclosure
+occ_mid,中档中高档及其他出租率,Midscale and above occupancy,%,2025Q3,84.6,1,Matched properties from Q3 2026 disclosure
+revpar_mid,中档中高档及其他RevPAR,Midscale and above RevPAR,RMB,2025Q3,299,1,Matched properties from Q3 2026 disclosure
+adr_mid,中档中高档及其他房价,Midscale and above ADR,RMB,2026Q3,349,1,Matched properties from Q3 2026 disclosure
+occ_mid,中档中高档及其他出租率,Midscale and above occupancy,%,2026Q3,82.2,1,Matched properties from Q3 2026 disclosure
+revpar_mid,中档中高档及其他RevPAR,Midscale and above RevPAR,RMB,2026Q3,287,1,Matched properties from Q3 2026 disclosure
+adr_all,全部同店房价,All matched hotels ADR,RMB,2025Q3,304,1,Matched properties from Q3 2026 disclosure
+occ_all,全部同店出租率,All matched hotels occupancy,%,2025Q3,85.3,1,Matched properties from Q3 2026 disclosure
+revpar_all,全部同店RevPAR,All matched hotels RevPAR,RMB,2025Q3,259,1,Matched properties from Q3 2026 disclosure
+adr_all,全部同店房价,All matched hotels ADR,RMB,2026Q3,300,1,Matched properties from Q3 2026 disclosure
+occ_all,全部同店出租率,All matched hotels occupancy,%,2026Q3,82.6,1,Matched properties from Q3 2026 disclosure
+revpar_all,全部同店RevPAR,All matched hotels RevPAR,RMB,2026Q3,248,1,Matched properties from Q3 2026 disclosure
+adr_midmf,中档及以上加盟房价,M&F midscale and above ADR,RMB,2025Q3,345,1,Matched properties from Q3 2026 disclosure
+occ_midmf,中档及以上加盟出租率,M&F midscale and above occupancy,%,2025Q3,84.5,1,Matched properties from Q3 2026 disclosure
+revpar_midmf,中档及以上加盟RevPAR,M&F midscale and above RevPAR,RMB,2025Q3,292,1,Matched properties from Q3 2026 disclosure
+adr_midmf,中档及以上加盟房价,M&F midscale and above ADR,RMB,2026Q3,340,1,Matched properties from Q3 2026 disclosure
+occ_midmf,中档及以上加盟出租率,M&F midscale and above occupancy,%,2026Q3,82.1,1,Matched properties from Q3 2026 disclosure
+revpar_midmf,中档及以上加盟RevPAR,M&F midscale and above RevPAR,RMB,2026Q3,279,1,Matched properties from Q3 2026 disclosure
+n_eco,经济型同店数,Economy matched hotels,hotels,2026Q3,4790,1,Operating and liquidity highlights
+n_mid,中档及以上同店数,Midscale and above matched hotels,hotels,2026Q3,5360,1,Operating and liquidity highlights
+n_all,全部同店数,Total matched hotels,hotels,2026Q3,10150,1,Operating and liquidity highlights
+rpt_eco,经济型同店RevPAR同比,Economy matched RevPAR YoY,%,2026Q3,-4.5,1,Operating and liquidity highlights
+rpt_mid,中档及以上同店RevPAR同比,Midscale and above matched RevPAR YoY,%,2026Q3,-4.3,1,Operating and liquidity highlights
+rpt_all,全部同店RevPAR同比,Total matched RevPAR YoY,%,2026Q3,-4.4,1,Operating and liquidity highlights
+rpt_midmf,中档及以上加盟RevPAR同比,M&F midscale and above matched RevPAR YoY,%,2026Q3,-4.5,1,Operating and liquidity highlights
+n_total,全球在营酒店,Global operating hotels,hotels,2026Q3,14026,1,Operating and liquidity highlights
+n_china,华住中国酒店,HWC hotels,hotels,2026Q3,13906,1,Operating and liquidity highlights
+n_mf,华住中国加盟管理酒店,HWC M&F hotels,hotels,2026Q3,13430,1,Operating and liquidity highlights
+n_lease,华住中国租赁自有酒店,HWC L&O hotels,hotels,2026Q3,476,1,Operating and liquidity highlights
+openall,华住中国新开业,HWC hotel openings,hotels,2026Q3,664,1,Operating and liquidity highlights
+closeall,华住中国关闭,HWC hotel closures,hotels,2026Q3,175,1,Operating and liquidity highlights
+openmf,新开M&F,M&F openings,hotels,2026Q3,660,1,Operating and liquidity highlights
+closemf,关闭M&F,M&F closures,hotels,2026Q3,163,1,Operating and liquidity highlights
+openlo,新开L&O,L&O openings,hotels,2026Q3,4,1,Operating and liquidity highlights
+closelo,关闭L&O,L&O closures,hotels,2026Q3,12,1,Operating and liquidity highlights
+turnover,全球酒店交易流水,Global hotel turnover,RMB billion,2026Q3,34,1,Operating and liquidity highlights
+turnover_yoy,流水同比增长,Hotel turnover growth,%,2026Q3,11.3,1,Operating and liquidity highlights
+ocf,经营现金流,Operating cash flow,RMB billion,2026Q3,1.6,1,Operating and liquidity highlights
+icf,投资现金流,Investing cash flow,RMB billion,2026Q3,-0.2,1,Operating and liquidity highlights
+fcf,融资现金流,Financing cash flow,RMB billion,2026Q3,1.6,1,Operating and liquidity highlights
+cash,现金等价物,Cash and equivalents,RMB billion,2026Q3,17.3,1,Operating and liquidity highlights
+debt,总债务,Total debt,RMB billion,2026Q3,8.1,1,Operating and liquidity highlights
+netcash,公司口径净现金,Company-defined net cash,RMB billion,2026Q3,9.3,1,Operating and liquidity highlights
+n_total,全球在营酒店,Global operating hotels,hotels,2025Q3,12702,2,Worldwide hotel count
+atourADR,亚朵管理加盟同店房价,Atour manachised same-hotel ADR,RMB,2025Q3,440.8,3,Atour matched manachised properties
+atourOcc,亚朵管理加盟同店出租率,Atour manachised same-hotel occupancy,%,2025Q3,81.1,3,Atour matched manachised properties
+atourRP,亚朵管理加盟同店RevPAR,Atour manachised same-hotel RevPAR,RMB,2025Q3,369.7,3,Atour matched manachised properties
+atourADR,亚朵管理加盟同店房价,Atour manachised same-hotel ADR,RMB,2026Q3,431.2,3,Atour matched manachised properties
+atourOcc,亚朵管理加盟同店出租率,Atour manachised same-hotel occupancy,%,2026Q3,79.4,3,Atour matched manachised properties
+atourRP,亚朵管理加盟同店RevPAR,Atour manachised same-hotel RevPAR,RMB,2026Q3,354.1,3,Atour matched manachised properties
+atourN,亚朵酒店总数,Atour total hotels,hotels,2026Q3,2288,3,Atour all hotels
+atourMF,亚朵管理加盟酒店数,Atour manachised hotels,hotels,2026Q3,2271,3,Atour all hotels
+atourAllADR,亚朵整体ADR,Atour blended ADR,RMB,2026Q3,453,3,Atour all hotels
+atourAllRP,亚朵整体RevPAR,Atour blended RevPAR,RMB,2026Q3,373,3,Atour all hotels
+hwc_rev,华住中国收入,HWC revenue,RMB million,2025Q3,5714,1,Current geographic HWC comparator restated
+hwc_rev,华住中国收入,HWC revenue,RMB million,2026Q3,6603,1,Current geographic HWC
+hwi_rev,华住国际收入,HWI revenue,RMB million,2025Q3,1253,1,Restated comparator
+hwi_rev,华住国际收入,HWI revenue,RMB million,2026Q3,1157,1,Current geographic HWI
+elimination,合并抵销,Intersegment elimination,RMB million,2025Q3,-6,1,Consolidated presentation
+elimination,合并抵销,Intersegment elimination,RMB million,2026Q3,-10,1,Consolidated presentation
+ownedchannel,自有渠道销售房夜占比,Owned-channel room night share,%,2025FY,77,4,Legacy-Huazhu historical segment
+membernight,会员销售房夜占比,Member room-night share,%,2025FY,73,4,Legacy-Huazhu historical segment; categories overlap
+contractmin,典型初始合同最低年限,Typical initial manachise term lower,years,2025FY,8,4,Legacy-Huazhu typical
+contractmax,典型初始合同最长年限,Typical initial manachise term upper,years,2025FY,10,4,Legacy-Huazhu typical
+feemin,典型初始加盟费下限,Typical upfront fee lower,RMB,2025FY,80000,4,Legacy-Huazhu typical
+feemax,典型初始加盟费上限,Typical upfront fee upper,RMB,2025FY,1000000,4,Legacy-Huazhu typical
+feeratemin,典型加盟费率下限,Typical monthly franchise fee lower,%,2025FY,3,4,Gross hotel revenues
+feeratemax,典型加盟费率上限,Typical monthly franchise fee upper,%,2025FY,6.5,4,Gross hotel revenues

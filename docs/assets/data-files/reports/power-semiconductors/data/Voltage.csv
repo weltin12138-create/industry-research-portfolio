@@ -1,0 +1,6 @@
+﻿直流传输示例 / DC transfer scenario,400 V,800 V,单位与口径 / Unit and basis
+传输功率 / Transmitted power,150,150,kW; scenario
+电压 / Voltage,400,800,V; scenario
+导体电阻 / Conductor resistance,10,10,"mΩ; same conductor, scenario"
+电流 / Current,=B2*1000/B3,=C2*1000/C3,A
+电阻损耗 / Resistive loss,=B5^2*B4/1000000,=C5^2*C4/1000000,kW

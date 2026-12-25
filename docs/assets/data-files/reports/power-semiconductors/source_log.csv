@@ -1,0 +1,12 @@
+﻿id,organization,title,date,link,locator
+1,DENSO,首款使用SiC功率器件的逆变器,2023-03-31,https://www.denso.com/global/en/newsroom/news/2023/20230331-g01/,车型、特定巡航工况与晶体缺陷说明
+2,Lexus Europe,新款雷克萨斯RZ的动力与效率,2025,https://newsroom.lexus.eu/the-new-lexus-rz-more-power-efficiency-and-driving-rewards/,Enhanced eAxle performance、Driving range及New high-capacity battery
+3,XPENG,新款G6和G9欧洲版发布,2025-06-12,https://www.xpeng.com/news/019762f4239996d25db58a02820b01b0,发布导语及全系800 V SiC平台、5C电池配置说明
+4,Wolfspeed,与博格华纳的多年SiC器件供货协议,2026-10-28,https://investor.wolfspeed.com/news/news-details/2026/Wolfspeed-Powers-the-Future-of-EVs-with-Multiyear-Silicon-Carbide-Device-Agreement/default.aspx,"800 V平台、1,200 V器件及200 mm制造说明"
+5,Texas Instruments,PMP22650：6.6 kW双向车载充电器实测,2021-09,https://www.ti.com/lit/ug/tidt249/tidt249.pdf,TIDT249，第1、4–6页及第3.4节效率数据
+6,Texas Instruments,PMP23338：3.6 kW功率因数校正前级实测,2024-07,https://www.ti.com/lit/ug/tidt369b/tidt369b.pdf,TIDT369B，第1、14–16页，表4-1、4-2及测试条件
+7,Anker,735 GaNPrime 65 W充电器（A2668）,2026-12-24（查阅 / accessed）,https://www.anker.com/nz/products/a2668,Specs：端口组合；Dimensions and Weight：新西兰页面规格
+8,Renesas,AEC-Q101车用分立半导体资格说明,2026-12-24（查阅 / accessed）,https://www.renesas.com/en/products/automotive-products/aec-q101,新产品、重大变更及数据手册的资格标识
+9,InnoScience / HKEX,英诺赛科2026年中期报告,2026-09-18,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800445.pdf,第8–10、16–17、43、47页：导入、车载应用、制造、损益及现金流
+10,Wolfspeed / SEC,截至2026年6月28日的10-K年报,2026-08-20,https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm,Item 7，第28、30–32页：重整会计、产能利用不足及产品结构
+11,Wolfspeed / SEC,2027财年第一季度业绩公告,2026-11-04,https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/ex991q1-27.htm,Exhibit 99.1，季度要点、经营表与现金流量表（截至2026-09-27）

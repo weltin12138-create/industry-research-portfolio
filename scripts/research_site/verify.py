@@ -37,7 +37,7 @@ def verify(skip_companions=False):
             md_path=ROOT/'reports'/slug/('README.en.md' if lang=='en' else 'README.md')
             md=md_path.read_text(encoding='utf8')
             assert any(t=='meta' and a.get('name')=='research-source-sha256' and a.get('content')==hashlib.sha256(md_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for t,a in h.tags),('Markdown edition mismatch',slug,lang)
-            assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-2,(slug,lang,'chapter count')
+            assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-3,(slug,lang,'chapter count')
             table_count=len(re.findall(r'^\s*\|\s*:?-{3,}',md,re.M))
             assert table_count==h.count['table'],(slug,lang,'table count',table_count,h.count['table'])
             refs=set(re.findall(r'<a name="(user-content-ref-\d+)"></a>',md))
@@ -52,7 +52,7 @@ def verify(skip_companions=False):
                 assert collections.Counter(actual)==collections.Counter(cited),(slug,lang,'plain citation coverage')
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.svg\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
-    assert len(pages)==2*(2+len(catalog)),len(pages)
+    assert len(pages)==2*(3+len(catalog)),len(pages)
     # Both languages contain all three data panels and the same public source data.
     import csv
     def rows(path):
@@ -163,6 +163,31 @@ def verify(skip_companions=False):
         doc=OUT/language/'index.html'
         assert sum(t=='nav' and 'data-report-pagination' in a for t,a in pages[doc].tags)==1
         assert any(t=='noscript' for t,a in pages[doc].tags)
+    approved.update(OUT/'assets'/name for name in ['portfolio.css','dataset-directory.js'])
+    import sys
+    sys.path.insert(0,str(ROOT/'scripts/research_site'))
+    from portfolio_editorial import STD
+    expected={ROOT/'datasets'/(name+'.csv') for name in STD}
+    for r in catalog:
+        rp=ROOT/'reports'/r['slug']
+        expected.update((rp/'data').glob('*.csv'))
+        if (rp/'source_log.csv').is_file(): expected.add(rp/'source_log.csv')
+    for original in expected:
+        published=OUT/'assets/data-files'/original.relative_to(ROOT)
+        assert published.read_bytes()==original.read_bytes(),('CSV copy differs from approved source',published)
+        approved.add(published)
+    for la in ['','en/']:
+        d=OUT/la/'data/index.html'; h=pages[d]
+        assert sum('data-asset' in a for _,a in h.tags)==len(expected)+len(catalog),(d,'data rows')
+        assert {x for x in ['ds-topic','ds-kind','ds-industry','ds-q'] if x in h.ids}=={'ds-topic','ds-kind','ds-industry','ds-q'}
+        home=pages[OUT/la/'index.html']
+        assert {'featured','about','library'}.issubset(home.ids)
+        assert sum(t=='p' and a.get('class')=='card-visible-brief' for t,a in home.tags)==len(catalog)
+        assert all('hidden' in a for t,a in home.tags if 'data-report-metrics' in a)
+        for r in catalog:
+            guide=pages[OUT/la/'reports'/r['slug']/'index.html']
+            assert 'guide-head' in guide.ids
+            assert sum(t=='a' and a.get('aria-label','').startswith(('Read evidence:','查看依据：')) for t,a in guide.tags)==3
     unexpected={f for f in OUT.rglob('*') if f.is_file()}-approved
     assert not unexpected,('Unapproved file in publishing directory',unexpected)
     assert len(list(parse(OUT/'sitemap.xml').getroot()))==len(pages)

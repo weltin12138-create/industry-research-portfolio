@@ -1,0 +1,4 @@
+﻿receipt_lag_months,max_month_end_gap_month,max_month_end_cash_wanyuan,year_end_cash_wanyuan,max_payments_first_gap_month,max_payments_first_cash_wanyuan,year_end_receivables_wanyuan
+1,11,-1590.0,-1520.0,11,-2150.0,560
+2,11,-2150.0,-2080.0,11,-2710.0,1120
+3,11,-2710.0,-2640.0,11,-3270.0,1680

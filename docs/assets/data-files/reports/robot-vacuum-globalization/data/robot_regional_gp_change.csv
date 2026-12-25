@@ -1,0 +1,5 @@
+"company","region","revenue_2025_H1_RMB","cost_2025_H1_RMB","revenue_2026_H1_RMB","cost_2026_H1_RMB","gross_profit_change_RMB_million","source_ids","formula"
+"Roborock","domestic","3953885923","2420440729","4011847617","2635538427","-157.136004","4;5","(2026 revenue-2026 cost)-(2025 revenue-2025 cost), divide 1,000,000"
+"Roborock","overseas","3949176829","1961013124","6072566883","3086277045","998.126133","4;5","same"
+"Ecovacs","domestic","5144803083.51","2582414481.38","5230695120.69","2659020654.89","9.28586367","6;7","same"
+"Ecovacs","overseas","3531563697.71","1780914884.95","5110179998.74","2665926977.51","693.60420847","6;7","same"

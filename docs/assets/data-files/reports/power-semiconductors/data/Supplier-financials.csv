@@ -1,0 +1,13 @@
+﻿集团指标 / Group metric,英诺 25H1 / Inno H1 25,英诺 26H1 / Inno H1 26,"单位与出处 / Unit, source"
+收入 / Revenue,553.354,833.616,RMB m [9] p.43
+毛利 / Gross profit,37.848,97.082,RMB m [9] p.43
+毛利率 / Gross margin,=B3/B2,=C3/C2,"fraction, not product margin"
+经营现金 / Operating cash,-387.275,168.603,RMB m [9] p.47
+购建固定与无形资产支出 / PP&E and intangibles cash paid,50.373,398.248,RMB m [9] p.47
+经营现金减购建支出 / Operating cash less this investment,=B5-B6,=C5-C6,RMB m
+指标 / Metric,Wolfspeed FY27 Q1,计量 / Unit,出处 / Source
+集团收入 / Group revenue,155,USD m,"[11], three months to 27 Sep 2026"
+集团收入成本 / Group cost of revenue,189,USD m,[11]
+毛利 / Gross profit,=B9-B10,USD m,[11]
+毛利率 / Gross margin,=B11/B9,fraction,"[11], GAAP, not an end-market margin"
+经营活动现金净额 / Net operating cash flow,-84.2,USD m,[11]

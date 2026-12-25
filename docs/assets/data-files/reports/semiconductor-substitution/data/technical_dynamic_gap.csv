@@ -1,0 +1,4 @@
+﻿scenario,base_dom_index,base_ref_index,growth_dom_pct,growth_ref_pct,next_dom_index,next_ref_index,next_dom_over_ref_pct,classification
+等速改善,50,100,40,40,70.0,140.0,50.0,作者敏感性假设；同一任务、相同精度与质量/时延门槛；非预报
+国产改善更快,50,100,70,30,85.0,130.0,65.384615,作者敏感性假设；同一任务、相同精度与质量/时延门槛；非预报
+国际对照改善更快,50,100,20,60,60.0,160.0,37.5,作者敏感性假设；同一任务、相同精度与质量/时延门槛；非预报

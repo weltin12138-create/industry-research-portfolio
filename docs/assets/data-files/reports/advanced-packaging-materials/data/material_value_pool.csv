@@ -1,0 +1,8 @@
+material_pool,process_role,technical_barrier,commercial_characteristic,evidence_confidence,representative_companies,source_ids
+ABF and build-up dielectrics,Fine-line substrate insulation and multilayer build-up,High,Qualified-list entry with usage tied to layer count and substrate area,High,Ajinomoto Fine-Techno,S13
+EMC GMC and fan-out encapsulation,Chip protection and warpage/flow control,Medium-High,Repeat material consumption with product mix and package size leverage,High,"Hua Hai Cheng Ke; Lianrui; Resonac; Sumitomo Bakelite; Ajinomoto Fine-Techno",S01;S07;S09;S10;S14
+Underfill adhesion and protection,Interconnect reinforcement and CTE stress buffering,High,Formulation tied to package geometry and reliability class,High,"Darbond; Namics; Henkel",S02;S16;S18;S19
+Temporary bonding and debonding,Thin-wafer carrier support and clean release,High,Joint qualification across material carrier equipment and back-end process,Medium-High,Brewer Science,S15
+Thermal interface materials,Interfacial heat transfer for high-power packages,Medium-High,Upgrade cycle linked to power density and package form factor,High,"Indium; Namics; Henkel",S16;S17;S18
+Process chemistry,Photoresist plating CMP cleaning and stripping,Medium-High,Repeat consumption after recipe entry; portfolio breadth and purity drive differentiation,High,"Feikai; Shanghai Sinyang; Anji; Jingrui; Aisen; Entegris; Element Solutions; TOK",S03;S04;S05;S06;S08;S11;S12;S20
+

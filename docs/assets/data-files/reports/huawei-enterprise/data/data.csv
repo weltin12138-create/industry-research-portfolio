@@ -1,0 +1,60 @@
+﻿Sheet,Metric,Period,Value,Unit,Evidence_or_status,Scope,Formula
+Facts,ICT infrastructure external revenue,FY2024,365424,RMB million,[1],Groups carriers and enterprise infrastructure,
+Facts,ICT infrastructure external revenue,FY2025,375014,RMB million,[1],Groups carriers and enterprise infrastructure,
+Facts,Cloud external revenue,FY2024,33325,RMB million,[1],External customers,
+Facts,Cloud external revenue,FY2025,32161,RMB million,[1],External customers,
+Facts,Cloud including other Huawei segments,FY2025,72075,RMB million,[1],Includes external and internal revenue,
+Facts,Transaction price of remaining performance obligations,End-2024,91764,RMB million,[1],Mainly ICT; group. Original durations <= 1y excluded.,
+Facts,Transaction price of remaining performance obligations,End-2025,116757,RMB million,[1],Mainly ICT; group. Original durations <= 1y excluded.,
+Facts,Proportion expected over following year,End-2024,0.79,fraction,[1],"Management estimate, rounded whole percentage point",
+Facts,Proportion expected over following year,End-2025,0.77,fraction,[1],"Management estimate, rounded whole percentage point",
+Facts,Contract liabilities,End-2024,97461,RMB million,[1],"Group, not additive to RPO; includes consumer and other business",
+Facts,Contract liabilities,End-2025,116816,RMB million,[1],Advance receipts or billing before performance,
+Facts,Cloud regions,End-2025,34,regions,[1],Global,
+Facts,Cloud availability zones,End-2025,101,AZs,[1],Global,
+Facts,Countries and regions served by Huawei Cloud,End-2025,170,countries/regions,[1],> lower bound,
+Facts,Huawei Cloud AI Cluster Service customers,End-2025,1800,customers,[1],"> lower bound; this service, not all cloud customers",
+Contract_Bridge,ICT external revenue growth,FY/period as labelled,0.02624348701782031,fraction,[1],Calculated using audited notes and rounded management proportions.,=Facts!C3/Facts!C2-1
+Contract_Bridge,Cloud external revenue growth,FY/period as labelled,-0.03492873218304571,fraction,[1],Calculated using audited notes and rounded management proportions.,=Facts!C5/Facts!C4-1
+Contract_Bridge,Selected lines FY2024,FY/period as labelled,398749,RMB million,[1],Calculated using audited notes and rounded management proportions.,=Facts!C2+Facts!C4
+Contract_Bridge,Selected lines FY2025,FY/period as labelled,407175,RMB million,[1],Calculated using audited notes and rounded management proportions.,=Facts!C3+Facts!C5
+Contract_Bridge,Growth across selected lines,FY/period as labelled,0.0211310874760815,fraction,[1],Calculated using audited notes and rounded management proportions.,=B5/B4-1
+Contract_Bridge,Selected lines absolute increase,FY/period as labelled,8426,RMB million,[1],Calculated using audited notes and rounded management proportions.,=B5-B4
+Contract_Bridge,Cloud intra-group gap,FY/period as labelled,39914,RMB million,[1],Calculated using audited notes and rounded management proportions.,=Facts!C6-Facts!C5
+Contract_Bridge,External / inclusive cloud revenue,FY/period as labelled,0.4462157474852584,fraction,[1],Calculated using audited notes and rounded management proportions.,=Facts!C5/Facts!C6
+Contract_Bridge,"Year following end-2024 RPO, implied",FY/period as labelled,72493.56,RMB million,[1],Calculated using audited notes and rounded management proportions.,=Facts!C7*Facts!C9
+Contract_Bridge,"Year following end-2025 RPO, implied",FY/period as labelled,89902.89,RMB million,[1],Calculated using audited notes and rounded management proportions.,=Facts!C8*Facts!C10
+Migration_Model,Incumbent annual fixed cost,FY/period as labelled,3600000,RMB / year,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Target annual fixed cost,FY/period as labelled,1800000,RMB / year,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Incumbent unit variable cost,FY/period as labelled,0.08,RMB / transaction,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Target unit variable cost,FY/period as labelled,0.23,RMB / transaction,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Migration implementation,FY/period as labelled,2400000,RMB,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Old fixed-cost overlap,FY/period as labelled,3,months,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Evaluation horizon,FY/period as labelled,3,years,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Low annual volume,FY/period as labelled,3000000,transactions,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Central annual volume,FY/period as labelled,5000000,transactions,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,High annual volume,FY/period as labelled,8000000,transactions,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Extra overlap delay sensitivity,FY/period as labelled,3,months,Illustrative assumption,"Comparable service envelope. Not Huawei pricing, contract data or a forecast.",
+Migration_Model,Overlap fixed cost,FY/period as labelled,900000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B2*B7/12
+Migration_Model,Total non-recurring cost,FY/period as labelled,3300000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B6+B13
+Migration_Model,"Annual operating saving, low volume",FY/period as labelled,1350000,RMB/year,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B2-B3+(B4-B5)*B9
+Migration_Model,"Annual operating saving, central",FY/period as labelled,1050000,RMB/year,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B2-B3+(B4-B5)*B10
+Migration_Model,"Annual operating saving, high",FY/period as labelled,600000,RMB/year,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B2-B3+(B4-B5)*B11
+Migration_Model,"Three-year saving, low",FY/period as labelled,750000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B8*B15-B14
+Migration_Model,"Three-year saving, central",FY/period as labelled,-150000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B8*B16-B14
+Migration_Model,"Three-year saving, high",FY/period as labelled,-1500000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B8*B17-B14
+Migration_Model,Three-year break-even annual workload,FY/period as labelled,4666666.666666666,transactions/year,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=(B2-B3-B14/B8)/(B5-B4)
+Migration_Model,Old platform delayed retirement cost,FY/period as labelled,900000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B2*B12/12
+Migration_Model,Low case saving after delay,FY/period as labelled,-150000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B18-B22
+Migration_Model,"Three-year incumbent cost, central",FY/period as labelled,12000000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B8*(B2+B4*B10)
+Migration_Model,"Three-year migrated cost, central",FY/period as labelled,12150000,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B14+B8*(B3+B5*B10)
+Migration_Model,Reconciliation to central saving,FY/period as labelled,0,RMB,Illustrative result,"Undiscounted; completed transactions, no duplicate variable charges during overlap.",=B24-B25-B19
+Group_Contract_Roll,Opening group contract liabilities,FY/period as labelled,97461,RMB million,"[1], note 26",End-2024,
+Group_Contract_Roll,Revenue from opening contract liabilities,FY/period as labelled,67078,RMB million,"[1], note 26","Recognised during FY2025, positive input for deduction",
+Group_Contract_Roll,Cash received or billing for unperformed obligations,FY/period as labelled,86482,RMB million,"[1], note 26",Increases during FY2025; may include billing not yet collected,
+Group_Contract_Roll,FX adjustments,FY/period as labelled,-49,RMB million,"[1], note 26",Reported signed FY2025 adjustment,
+Group_Contract_Roll,Closing reported group contract liabilities,FY/period as labelled,116816,RMB million,"[1], note 26",End-2025,
+Group_Contract_Roll,Reconstructed FY2025 closing balance,FY/period as labelled,116816,RMB million,"[1], note 26",Opening less revenue plus new obligations and FX.,=B2-B3+B4+B5
+Group_Contract_Roll,Difference vs published close,FY/period as labelled,0,RMB million,[1],Check should equal zero.,=B7-B6
+Group_Contract_Roll,Annual increase in contract liabilities,FY/period as labelled,19355,RMB million,[1],Group data not a B2B cash movement.,=B6-B2
+Group_Contract_Roll,Opening amount recognised / opening balance,FY/period as labelled,0.6882547890951253,fraction,[1],All group contract liabilities; not an individual cloud contract.,=B3/B2

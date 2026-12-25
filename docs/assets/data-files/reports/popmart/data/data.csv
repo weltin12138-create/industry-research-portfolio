@@ -1,0 +1,222 @@
+﻿sheet,data_row,row_label,metric,value,formula,source_or_basis
+IP,2,THE MONSTERS,H1 2025,4814017,,[1] p.25; RMB 000
+IP,2,THE MONSTERS,H1 2026,4454361,,[1] p.25; RMB 000
+IP,2,THE MONSTERS,Change,-359656,=C2-B2,[1] p.25; RMB 000
+IP,2,THE MONSTERS,H1 2025 share (%),34.69242756485962,=B2/B$13*100,[1] p.25; RMB 000
+IP,2,THE MONSTERS,H1 2026 share (%),25.938283883097114,=C2/C$13*100,[1] p.25; RMB 000
+IP,3,Twinkle Twinkle / 星星人,H1 2025,389363,,[1] p.25; RMB 000
+IP,3,Twinkle Twinkle / 星星人,H1 2026,2649969,,[1] p.25; RMB 000
+IP,3,Twinkle Twinkle / 星星人,Change,2260606,=C3-B3,[1] p.25; RMB 000
+IP,3,Twinkle Twinkle / 星星人,H1 2025 share (%),2.805961772452494,=B3/B$13*100,[1] p.25; RMB 000
+IP,3,Twinkle Twinkle / 星星人,H1 2026 share (%),15.431090610618892,=C3/C$13*100,[1] p.25; RMB 000
+IP,4,CRYBABY,H1 2025,1218170,,[1] p.25; RMB 000
+IP,4,CRYBABY,H1 2026,1632570,,[1] p.25; RMB 000
+IP,4,CRYBABY,Change,414400,=C4-B4,[1] p.25; RMB 000
+IP,4,CRYBABY,H1 2025 share (%),8.778796270699718,=B4/B$13*100,[1] p.25; RMB 000
+IP,4,CRYBABY,H1 2026 share (%),9.506652945063918,=C4/C$13*100,[1] p.25; RMB 000
+IP,5,DIMOO,H1 2025,1105135,,[1] p.25; RMB 000
+IP,5,DIMOO,H1 2026,1619217,,[1] p.25; RMB 000
+IP,5,DIMOO,Change,514082,=C5-B5,[1] p.25; RMB 000
+IP,5,DIMOO,H1 2025 share (%),7.964204517119723,=B5/B$13*100,[1] p.25; RMB 000
+IP,5,DIMOO,H1 2026 share (%),9.428896807945486,=C5/C$13*100,[1] p.25; RMB 000
+IP,6,SKULLPANDA,H1 2025,1220504,,[1] p.25; RMB 000
+IP,6,SKULLPANDA,H1 2026,1551211,,[1] p.25; RMB 000
+IP,6,SKULLPANDA,Change,330707,=C6-B6,[1] p.25; RMB 000
+IP,6,SKULLPANDA,H1 2025 share (%),8.795616345480589,=B6/B$13*100,[1] p.25; RMB 000
+IP,6,SKULLPANDA,H1 2026 share (%),9.03288962896877,=C6/C$13*100,[1] p.25; RMB 000
+IP,7,HIRONO,H1 2025,728420,,[1] p.25; RMB 000
+IP,7,HIRONO,H1 2026,1008855,,[1] p.25; RMB 000
+IP,7,HIRONO,Change,280435,=C7-B7,[1] p.25; RMB 000
+IP,7,HIRONO,H1 2025 share (%),5.249391119058168,=B7/B$13*100,[1] p.25; RMB 000
+IP,7,HIRONO,H1 2026 share (%),5.874684918191844,=C7/C$13*100,[1] p.25; RMB 000
+IP,8,MOLLY,H1 2025,1357248,,[1] p.25; RMB 000
+IP,8,MOLLY,H1 2026,900631,,[1] p.25; RMB 000
+IP,8,MOLLY,Change,-456617,=C8-B8,[1] p.25; RMB 000
+IP,8,MOLLY,H1 2025 share (%),9.781068061776805,=B8/B$13*100,[1] p.25; RMB 000
+IP,8,MOLLY,H1 2026 share (%),5.24448345159219,=C8/C$13*100,[1] p.25; RMB 000
+IP,9,Zsiga,H1 2025,211256,,[1] p.25; RMB 000
+IP,9,Zsiga,H1 2026,298341,,[1] p.25; RMB 000
+IP,9,Zsiga,Change,87085,=C9-B9,[1] p.25; RMB 000
+IP,9,Zsiga,H1 2025 share (%),1.5224257574582691,=B9/B$13*100,[1] p.25; RMB 000
+IP,9,Zsiga,H1 2026 share (%),1.7372757960046517,=C9/C$13*100,[1] p.25; RMB 000
+IP,10,其他艺术家IP / Other artist IP,H1 2025,1184452,,[1] p.25; RMB 000
+IP,10,其他艺术家IP / Other artist IP,H1 2026,1174314,,[1] p.25; RMB 000
+IP,10,其他艺术家IP / Other artist IP,Change,-10138,=C10-B10,[1] p.25; RMB 000
+IP,10,其他艺术家IP / Other artist IP,H1 2025 share (%),8.535806004435196,=B10/B$13*100,[1] p.25; RMB 000
+IP,10,其他艺术家IP / Other artist IP,H1 2026 share (%),6.838172725536908,=C10/C$13*100,[1] p.25; RMB 000
+IP,11,授权 / Licensed IP,H1 2025,1524840,,[1] p.25; RMB 000
+IP,11,授权 / Licensed IP,H1 2026,1771199,,[1] p.25; RMB 000
+IP,11,授权 / Licensed IP,Change,246359,=C11-B11,[1] p.25; RMB 000
+IP,11,授权 / Licensed IP,H1 2025 share (%),10.988827261723534,=B11/B$13*100,[1] p.25; RMB 000
+IP,11,授权 / Licensed IP,H1 2026 share (%),10.31390641114578,=C11/C$13*100,[1] p.25; RMB 000
+IP,12,外采及其他 / External and other,H1 2025,122871,,[1] p.25; RMB 000
+IP,12,外采及其他 / External and other,H1 2026,112253,,[1] p.25; RMB 000
+IP,12,外采及其他 / External and other,Change,-10618,=C12-B12,[1] p.25; RMB 000
+IP,12,外采及其他 / External and other,H1 2025 share (%),0.8854753249358833,=B12/B$13*100,[1] p.25; RMB 000
+IP,12,外采及其他 / External and other,H1 2026 share (%),0.653662821834445,=C12/C$13*100,[1] p.25; RMB 000
+IP,13,集团 / Group,H1 2025,13876276,,[1] p.25; RMB 000
+IP,13,集团 / Group,H1 2026,17172921,,[1] p.25; RMB 000
+IP,13,集团 / Group,Change,3296645,=C13-B13,[1] p.25; RMB 000
+IP,13,集团 / Group,H1 2025 share (%),100,=B13/B$13*100,[1] p.25; RMB 000
+IP,13,集团 / Group,H1 2026 share (%),100,=C13/C$13*100,[1] p.25; RMB 000
+IP,14,星星人增量占集团增量 / Twinkle contribution to growth,Change,68.57292793127559,=D3/D13*100,Calculated
+IP,15,前三大 / Top three of each period,H1 2025 share (%),53.26911197211702,"=(LARGE(B2:B9,1)+LARGE(B2:B9,2)+LARGE(B2:B9,3))/B13*100",Only named character lines
+IP,15,前三大 / Top three of each period,H1 2026 share (%),50.87602743877993,"=(LARGE(C2:C9,1)+LARGE(C2:C9,2)+LARGE(C2:C9,3))/C13*100",Only named character lines
+IP,16,分项闭合 / Reconciliation,H1 2025 share (%),0,=SUM(B2:B12)-B13,Zero expected
+IP,16,分项闭合 / Reconciliation,H1 2026 share (%),0,=SUM(C2:C12)-C13,Zero expected
+Cash,2,经营所得现金 / Cash from operations before interest/tax,H1 2025,6975420,,"[1] pp.5, 69; RMB 000"
+Cash,2,经营所得现金 / Cash from operations before interest/tax,H1 2026,6764282,,"[1] pp.5, 69; RMB 000"
+Cash,2,经营所得现金 / Cash from operations before interest/tax,Change,-211138,=C2-B2,"[1] pp.5, 69; RMB 000"
+Cash,3,实收利息 / Interest received,H1 2025,191679,,"[1] pp.5, 69; RMB 000"
+Cash,3,实收利息 / Interest received,H1 2026,92716,,"[1] pp.5, 69; RMB 000"
+Cash,3,实收利息 / Interest received,Change,-98963,=C3-B3,"[1] pp.5, 69; RMB 000"
+Cash,4,所得税款 / Taxes paid (positive outflow),H1 2025,1189626,,"[1] pp.5, 69; RMB 000"
+Cash,4,所得税款 / Taxes paid (positive outflow),H1 2026,3219674,,"[1] pp.5, 69; RMB 000"
+Cash,4,所得税款 / Taxes paid (positive outflow),Change,2030048,=C4-B4,"[1] pp.5, 69; RMB 000"
+Cash,5,经营现金流净额 / Net operating cash flow,H1 2025,5977473,,"[1] pp.5, 69; RMB 000"
+Cash,5,经营现金流净额 / Net operating cash flow,H1 2026,3637324,,"[1] pp.5, 69; RMB 000"
+Cash,5,经营现金流净额 / Net operating cash flow,Change,-2340149,=C5-B5,"[1] pp.5, 69; RMB 000"
+Cash,6,购置固定资产 / PP&E purchases,H1 2025,353623,,"[1] pp.5, 69; RMB 000"
+Cash,6,购置固定资产 / PP&E purchases,H1 2026,673560,,"[1] pp.5, 69; RMB 000"
+Cash,6,购置固定资产 / PP&E purchases,Change,319937,=C6-B6,"[1] pp.5, 69; RMB 000"
+Cash,7,无形资产购置 / Intangible purchases,H1 2025,20900,,"[1] pp.5, 69; RMB 000"
+Cash,7,无形资产购置 / Intangible purchases,H1 2026,50579,,"[1] pp.5, 69; RMB 000"
+Cash,7,无形资产购置 / Intangible purchases,Change,29679,=C7-B7,"[1] pp.5, 69; RMB 000"
+Cash,8,归属普通股东利润 / Profit attributable to owners,H1 2025,4574368,,"[1] pp.5, 69; RMB 000"
+Cash,8,归属普通股东利润 / Profit attributable to owners,H1 2026,5038384,,"[1] pp.5, 69; RMB 000"
+Cash,8,归属普通股东利润 / Profit attributable to owners,Change,464016,=C8-B8,"[1] pp.5, 69; RMB 000"
+Cash,9,经营现金流重建 / Reconstructed OCF,H1 2025,5977473,=B2+B3-B4,RMB 000
+Cash,9,经营现金流重建 / Reconstructed OCF,H1 2026,3637324,=C2+C3-C4,RMB 000
+Cash,9,经营现金流重建 / Reconstructed OCF,Change,-2340149,=C9-B9,RMB 000
+Cash,10,经营现金流减两类购置 / OCF less PP&E/intangibles,H1 2025,5602950,=B5-SUM(B6:B7),RMB 000
+Cash,10,经营现金流减两类购置 / OCF less PP&E/intangibles,H1 2026,2913185,=C5-SUM(C6:C7),RMB 000
+Cash,10,经营现金流减两类购置 / OCF less PP&E/intangibles,Change,-2689765,=C10-B10,RMB 000
+Cash,11,税款增量占OCF降额 / Extra tax as share of OCF decline (%),Change,86.74866429445305,=-D4/D5*100,Ratio
+Channels,2,中国 / China,H1 2025 (RMB 000),8282812,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,2,中国 / China,H1 2026 (RMB 000),12200509,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,2,中国 / China,H1 YoY %,47.299117739241204,=(C2/B2-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,2,中国 / China,Q3 decline minimum (%),25,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,2,中国 / China,Q3 decline maximum (%),30,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,3,亚太（不含中国）/ Asia-Pacific ex-China,H1 2025 (RMB 000),2850902,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,3,亚太（不含中国）/ Asia-Pacific ex-China,H1 2026 (RMB 000),2575045,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,3,亚太（不含中国）/ Asia-Pacific ex-China,H1 YoY %,-9.676130572008434,=(C3/B3-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,3,亚太（不含中国）/ Asia-Pacific ex-China,Q3 decline minimum (%),65,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,3,亚太（不含中国）/ Asia-Pacific ex-China,Q3 decline maximum (%),70,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,4,美洲 / Americas,H1 2025 (RMB 000),2264882,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,4,美洲 / Americas,H1 2026 (RMB 000),1891637,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,4,美洲 / Americas,H1 YoY %,-16.479666490351374,=(C4/B4-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,4,美洲 / Americas,Q3 decline minimum (%),70,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,4,美洲 / Americas,Q3 decline maximum (%),75,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,5,欧洲及其他 / Europe and others,H1 2025 (RMB 000),477680,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,5,欧洲及其他 / Europe and others,H1 2026 (RMB 000),505730,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,5,欧洲及其他 / Europe and others,H1 YoY %,5.8721319711940945,=(C5/B5-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,5,欧洲及其他 / Europe and others,Q3 decline minimum (%),50,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,5,欧洲及其他 / Europe and others,Q3 decline maximum (%),55,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,6,集团 / Group,H1 2025 (RMB 000),13876276,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,6,集团 / Group,H1 2026 (RMB 000),17172921,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,6,集团 / Group,H1 YoY %,23.7574187771993,=(C6/B6-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,6,集团 / Group,Q3 decline minimum (%),45,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,6,集团 / Group,Q3 decline maximum (%),50,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,7,中国线下 / China offline,H1 2025 (RMB 000),5084246,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,7,中国线下 / China offline,H1 2026 (RMB 000),6868639,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,7,中国线下 / China offline,H1 YoY %,35.09651185249494,=(C7/B7-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,7,中国线下 / China offline,Q3 decline minimum (%),5,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,7,中国线下 / China offline,Q3 decline maximum (%),10,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,8,中国线上 / China online,H1 2025 (RMB 000),2937255,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,8,中国线上 / China online,H1 2026 (RMB 000),4778746,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,8,中国线上 / China online,H1 YoY %,62.694284289242844,=(C8/B8-1)*100,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,8,中国线上 / China online,Q3 decline minimum (%),45,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Channels,8,中国线上 / China online,Q3 decline maximum (%),50,,[1] pp.16–17; [2] p.1. Declines as positive magnitudes
+Index,2,2024Q3基期 / Base index,Low,100,,"Normalized index, not currency"
+Index,2,2024Q3基期 / Base index,High,100,,"Normalized index, not currency"
+Index,3,2025Q3集团收入同比增幅 / Q3 2025 growth,Low,245,,[3] p.1
+Index,3,2025Q3集团收入同比增幅 / Q3 2025 growth,High,250,,[3] p.1
+Index,4,2026Q3集团同比降幅 / Q3 2026 decline magnitude,Low,45,,[2] p.1
+Index,4,2026Q3集团同比降幅 / Q3 2026 decline magnitude,High,50,,[2] p.1
+Index,5,2025Q3区间 / Index,Low,345,=C2*(1+C3/100),Group only
+Index,5,2025Q3区间 / Index,High,350,=D2*(1+D3/100),Group only
+Index,6,2026Q3区间 / Index,Low,172.5,=C5*(1-D4/100),Lower endpoint: largest decline; upper: smallest.
+Index,6,2026Q3区间 / Index,High,192.5,=D5*(1-C4/100),Lower endpoint: largest decline; upper: smallest.
+Peer,2,Q3,2025,574523,,[4] Revenue from external customers
+Peer,2,Q3,2026,502517,,[4] Revenue from external customers
+Peer,2,Q3,YoY (%),-12.533179698636953,=(D2/C2-1)*100,[4] Revenue from external customers
+Peer,3,前九个月 / 9M,2025,1316581,,[4] Revenue from external customers
+Peer,3,前九个月 / 9M,2026,1487135,,[4] Revenue from external customers
+Peer,3,前九个月 / 9M,YoY (%),12.954311204551793,=(D3/C3-1)*100,[4] Revenue from external customers
+Peer,4,上半年 / H1=9M−Q3,2025,742058,=C3-C2,[4] Revenue from external customers
+Peer,4,上半年 / H1=9M−Q3,2026,984618,=D3-D2,[4] Revenue from external customers
+Peer,4,上半年 / H1=9M−Q3,YoY (%),32.687471868775766,=(D4/C4-1)*100,[4] Revenue from external customers
+MembershipInventory,2,内地会员 / Mainland members,Value,72.58,,[1] p.13
+MembershipInventory,3,内地会员 / Mainland members,Value,82.44,,[1] p.13
+MembershipInventory,4,会员贡献收入占比 / Member revenue share,Value,92.9,,[1] p.13; Mainland
+MembershipInventory,5,购买会员中的复购占比 / Repeat among purchasing members,Value,51.6,,[1] p.13; Mainland
+MembershipInventory,6,全球门店 / Retail stores,Value,676,,[1] p.11
+MembershipInventory,7,全球机器人商店 / Roboshops,Value,2827,,[1] p.11
+MembershipInventory,8,集团存货 / Group inventories,Value,5472.8,,[1] p.32
+MembershipInventory,9,集团存货 / Group inventories,Value,6101.5,,[1] p.32
+MembershipInventory,10,存货周转天数 / Inventory days,Value,123,,[1] p.32
+MembershipInventory,11,存货周转天数 / Inventory days,Value,201,,[1] p.32
+MembershipInventory,12,毛利率 / Gross margin,Value,70.3,,[1] p.5
+MembershipInventory,13,毛利率 / Gross margin,Value,69.7,,[1] p.5
+MembershipInventory,14,净利率 / Net margin,Value,33.7,,[1] p.5
+MembershipInventory,15,净利率 / Net margin,Value,29.7,,[1] p.5
+BatchInputs,2,生产批量 / Batch,Value,1000,,Assumption
+BatchInputs,3,到货成本 / Landed unit cost,Value,32,,Assumption
+BatchInputs,4,固定投入 / Fixed launch outlay,Value,12000,,Assumption
+BatchInputs,5,单件净销售额 / Net retail sales (ex tax),Value,88,,Assumption
+BatchInputs,6,履约与渠道 / Selling cost per full-price sale,Value,10,,Assumption
+BatchInputs,7,尾货每件净回收 / Net clearance proceeds,Value,12,,Assumption
+BatchInputs,8,初始投入 / Initial cash paid,Value,44000,=C2*C3+C4,Calculation
+BatchInputs,9,满价替代清仓增量 / Full-price uplift,Value,66,=C5-C6-C7,Calculation
+BatchInputs,10,含清仓保本销量 / Units to break even with salvage,Value,485,"=ROUNDUP((C8-C2*C7)/C9,0)",Calculation
+BatchInputs,11,无清仓现金回收门槛 / Cash hurdle without clearance,Value,565,"=ROUNDUP(C8/(C5-C6),0)",Calculation
+BatchResults,2,40,Full-price units,400,=A2/100*BatchInputs!C2,BatchResults
+BatchResults,2,40,Clearance units,600,=BatchInputs!C2-B2,BatchResults
+BatchResults,2,40,Clearance receipts (RMB),7200,=C2*BatchInputs!C7,BatchResults
+BatchResults,2,40,Net cash contribution (RMB),-5600,=B2*(BatchInputs!C5-BatchInputs!C6)+D2-BatchInputs!C8,BatchResults
+BatchResults,3,60,Full-price units,600,=A3/100*BatchInputs!C2,BatchResults
+BatchResults,3,60,Clearance units,400,=BatchInputs!C2-B3,BatchResults
+BatchResults,3,60,Clearance receipts (RMB),4800,=C3*BatchInputs!C7,BatchResults
+BatchResults,3,60,Net cash contribution (RMB),7600,=B3*(BatchInputs!C5-BatchInputs!C6)+D3-BatchInputs!C8,BatchResults
+BatchResults,4,80,Full-price units,800,=A4/100*BatchInputs!C2,BatchResults
+BatchResults,4,80,Clearance units,200,=BatchInputs!C2-B4,BatchResults
+BatchResults,4,80,Clearance receipts (RMB),2400,=C4*BatchInputs!C7,BatchResults
+BatchResults,4,80,Net cash contribution (RMB),20800,=B4*(BatchInputs!C5-BatchInputs!C6)+D4-BatchInputs!C8,BatchResults
+Formats,2,毛绒 / Plush,H1 2025 RMB 000,6139236,,Formats
+Formats,2,毛绒 / Plush,H1 2026 RMB 000,9824944,,Formats
+Formats,2,毛绒 / Plush,Change RMB 000,3685708,=C2-B2,Formats
+Formats,2,毛绒 / Plush,YoY %,60.03528777847929,=(C2/B2-1)*100,Formats
+Formats,2,毛绒 / Plush,Share of group increase %,111.80178636158882,=D2/D$5*100,Formats
+Formats,3,手办 / Figurines,H1 2025 RMB 000,5175875,,Formats
+Formats,3,手办 / Figurines,H1 2026 RMB 000,5192493,,Formats
+Formats,3,手办 / Figurines,Change RMB 000,16618,=C3-B3,Formats
+Formats,3,手办 / Figurines,YoY %,0.32106648634289137,=(C3/B3-1)*100,Formats
+Formats,3,手办 / Figurines,Share of group increase %,0.5040882472938396,=D3/D$5*100,Formats
+Formats,4,衍生品等 / Other,H1 2025 RMB 000,2561165,,Formats
+Formats,4,衍生品等 / Other,H1 2026 RMB 000,2155484,,Formats
+Formats,4,衍生品等 / Other,Change RMB 000,-405681,=C4-B4,Formats
+Formats,4,衍生品等 / Other,YoY %,-15.839705758902689,=(C4/B4-1)*100,Formats
+Formats,4,衍生品等 / Other,Share of group increase %,-12.305874608882666,=D4/D$5*100,Formats
+Formats,5,集团 / Total,H1 2025 RMB 000,13876276,,Formats
+Formats,5,集团 / Total,H1 2026 RMB 000,17172921,,Formats
+Formats,5,集团 / Total,Change RMB 000,3296645,=C5-B5,Formats
+Formats,5,集团 / Total,YoY %,23.7574187771993,=(C5/B5-1)*100,Formats
+Formats,5,集团 / Total,Share of group increase %,100,=D5/D$5*100,Formats
+LocalChannels,2,Mainland retail stores,H1 2025 RMB 000,3648359,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,2,Mainland retail stores,H1 2026 RMB 000,5427444,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,2,Mainland retail stores,YoY %,48.763978544874554,=(C2/B2-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,3,Hong Kong/Macao/Taiwan retail stores,H1 2025 RMB 000,757589,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,3,Hong Kong/Macao/Taiwan retail stores,H1 2026 RMB 000,662242,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,3,Hong Kong/Macao/Taiwan retail stores,YoY %,-12.585584003991613,=(C3/B3-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,4,Americas offline,H1 2025 RMB 000,842390,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,4,Americas offline,H1 2026 RMB 000,1007007,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,4,Americas offline,YoY %,19.541661225798034,=(C4/B4-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,5,Americas online,H1 2025 RMB 000,1326565,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,5,Americas online,H1 2026 RMB 000,722144,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,5,Americas online,YoY %,-45.56286348576963,=(C5/B5-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,6,Europe & others offline,H1 2025 RMB 000,276527,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,6,Europe & others offline,H1 2026 RMB 000,414172,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,6,Europe & others offline,YoY %,49.77633287165448,=(C6/B6-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,7,Europe & others online,H1 2025 RMB 000,164963,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,7,Europe & others online,H1 2026 RMB 000,67631,,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."
+LocalChannels,7,Europe & others online,YoY %,-59.00232173275219,=(C7/B7-1)*100,"Pp.18, 22, 24; offline can include roboshops; first two rows retail stores only."

@@ -1,0 +1,16 @@
+﻿Micron FY27 Q1 / 集团示例,百万美元 / US$m,出处 / Source
+Operating cash flow / 经营现金流,48248,"[12] group, quarter ended 3 December 2026"
+Gross PP&E spend / 购建资产,13210,"[12] cash outlay, positive magnitude"
+Government incentive proceeds / 政府补助,1446,[12] cash inflow
+PP&E sale proceeds / 资产出售,31,[12] cash inflow
+Net capex / 净资本开支,=B3-B4-B5,[12] issuer non-GAAP measure
+Adjusted free cash flow / 调整后自由现金流,=B2-B6,[12] issuer non-GAAP measure
+Net capex / OCF (%),=B6/B2*100,"Derived; group-wide, not HBM project ROI"
+Cloud Memory revenue / 云内存事业部收入,20909,[10] not HBM-only
+Group revenue / 集团收入,63613,[10] consolidated
+CMBU share of group (%),=B9/B10*100,Derived; not HBM share
+RPO / 剩余履约义务,172000,[10] Note 13. Group balance at period end
+Near-term recognition fraction / 12个月内占比,0.25,[10] approximately one-quarter; management expectation
+Approx. next 12 months from opening RPO / 预计金额,=B12*B13,"Derived, not HBM-only or total revenue forecast"
+Customer deposits received / 当期收到合同保证金,13780,"[10] Note 13, US$m, approximate; distinct from financing line below"
+Classified in financing cash flows / 列入筹资现金流,13655,[12] cash flow statement; excluded from operating cash flow above

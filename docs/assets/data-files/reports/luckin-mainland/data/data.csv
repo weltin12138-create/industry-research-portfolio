@@ -1,0 +1,101 @@
+key,metric_zh,metric_en,unit,period,value,source,scope
+stores,期末总店数,Total stores,stores,2025Q1,24097,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2025Q1,15598,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2025Q1,8499,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2025Q1,74272,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2025Q1,9.2,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2025Q2,26206,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2025Q2,16968,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2025Q2,9238,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2025Q2,91697,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2025Q2,13.8,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2025Q3,29214,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2025Q3,18882,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2025Q3,10332,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2025Q3,112295,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2025Q3,14.3,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2025Q4,31048,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2025Q4,20234,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2025Q4,10814,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2025Q4,98351,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2025Q4,1.3,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2026Q1,33596,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2026Q1,21807,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2026Q1,11789,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2026Q1,93089,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2026Q1,-0.1,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2026Q2,36310,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2026Q2,23734,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2026Q2,12576,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2026Q2,112707,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2026Q2,-5.3,1,Key operating data (restated where relevant)
+stores,期末总店数,Total stores,stores,2026Q3,38909,1,Key operating data (restated where relevant)
+self,自营店,Self-operated stores,stores,2026Q3,25402,1,Key operating data (restated where relevant)
+part,联营店,Partnership stores,stores,2026Q3,13507,1,Key operating data (restated where relevant)
+customer,月均交易客户,Monthly transacting customers,thousand,2026Q3,123019,1,Key operating data (restated where relevant)
+sss,同店销售增速,Comparable self-operated sales growth,%,2026Q3,-11.1,1,Key operating data (restated where relevant)
+rev,集团营收,Group net revenue,RMB million,2025Q3,15287.1,2,Q3 financial results and quarterly highlights
+selfRev,自营营收,Self-operated revenue,RMB million,2025Q3,11080.3,2,Q3 financial results and quarterly highlights
+selfOP,自营门店经营利润,Self-operated store operating profit,RMB million,2025Q3,1941.2,2,Q3 financial results and quarterly highlights
+partRev,联营收入,Partnership revenue,RMB million,2025Q3,3798.9,2,Q3 financial results and quarterly highlights
+materialSales,材料销售,Partner materials revenue,RMB million,2025Q3,2023.5,2,Q3 financial results and quarterly highlights
+deliveryFee,配送服务费,Partner delivery fee,RMB million,2025Q3,866.5,2,Q3 financial results and quarterly highlights
+sharing,分成及使用费,Profit share and royalty,RMB million,2025Q3,580.2,2,Q3 financial results and quarterly highlights
+equip,设备销售,Partner equipment revenue,RMB million,2025Q3,308.7,2,Q3 financial results and quarterly highlights
+other,加盟及其他,Franchise and other,RMB million,2025Q3,19.9,2,Q3 financial results and quarterly highlights
+delexp,配送费用,Delivery expense,RMB million,2025Q3,2889.2,2,Q3 financial results and quarterly highlights
+materials,材料成本,Materials cost,RMB million,2025Q3,5539.9,2,Q3 financial results and quarterly highlights
+rental,门店租赁及其他经营成本,Store rental and operating cost,RMB million,2025Q3,3097.1,2,Q3 financial results and quarterly highlights
+sales,销售及营销费用,Sales and marketing,RMB million,2025Q3,751.2,2,Q3 financial results and quarterly highlights
+admin,行政费用,G&A,RMB million,2025Q3,793.4,2,Q3 financial results and quarterly highlights
+op,集团经营利润,Group operating profit,RMB million,2025Q3,1776.6,2,Q3 financial results and quarterly highlights
+profit,集团净利,Group net income,RMB million,2025Q3,1278.3,2,Q3 financial results and quarterly highlights
+ocf,经营现金流,Operating cash flow,RMB million,2025Q3,2069.2,2,Q3 financial results and quarterly highlights
+rev,集团营收,Group net revenue,RMB million,2026Q3,17891.5,1,Q3 financial results and quarterly highlights
+selfRev,自营营收,Self-operated revenue,RMB million,2026Q3,12939.8,1,Q3 financial results and quarterly highlights
+selfOP,自营门店经营利润,Self-operated store operating profit,RMB million,2026Q3,3019.3,1,Q3 financial results and quarterly highlights
+partRev,联营收入,Partnership revenue,RMB million,2026Q3,4242.7,1,Q3 financial results and quarterly highlights
+materialSales,材料销售,Partner materials revenue,RMB million,2026Q3,2811.2,1,Q3 financial results and quarterly highlights
+deliveryFee,配送服务费,Partner delivery fee,RMB million,2026Q3,606.3,1,Q3 financial results and quarterly highlights
+sharing,分成及使用费,Profit share and royalty,RMB million,2026Q3,580.8,1,Q3 financial results and quarterly highlights
+equip,设备销售,Partner equipment revenue,RMB million,2026Q3,214.5,1,Q3 financial results and quarterly highlights
+other,加盟及其他,Franchise and other,RMB million,2026Q3,30,1,Q3 financial results and quarterly highlights
+delexp,配送费用,Delivery expense,RMB million,2026Q3,1789,1,Q3 financial results and quarterly highlights
+materials,材料成本,Materials cost,RMB million,2026Q3,6854.2,1,Q3 financial results and quarterly highlights
+rental,门店租赁及其他经营成本,Store rental and operating cost,RMB million,2026Q3,3925.4,1,Q3 financial results and quarterly highlights
+sales,销售及营销费用,Sales and marketing,RMB million,2026Q3,976.2,1,Q3 financial results and quarterly highlights
+admin,行政费用,G&A,RMB million,2026Q3,1075.3,1,Q3 financial results and quarterly highlights
+op,集团经营利润,Group operating profit,RMB million,2026Q3,2755.9,1,Q3 financial results and quarterly highlights
+profit,集团净利,Group net income,RMB million,2026Q3,1858.9,1,Q3 financial results and quarterly highlights
+ocf,经营现金流,Operating cash flow,RMB million,2026Q3,4131.8,1,Q3 financial results and quarterly highlights
+rev,集团营收,Group net revenue,RMB million,2026Q2,15885.6,3,Quarterly financial results
+selfRev,自营收入,Self-operated revenue,RMB million,2026Q2,11564.1,3,Quarterly financial results
+selfOP,自营经营利润,Store operating profit,RMB million,2026Q2,2468.6,3,Quarterly financial results
+op,经营利润,Group operating profit,RMB million,2026Q2,2122.9,3,Quarterly financial results
+ocf,经营现金流,Operating cash flow,RMB million,2026Q2,2625.3,3,Quarterly financial results
+tsss,Tims自营同店增速,Tims same-store growth,%,2026Q3,-13.3,4,Tims China company-operated stores
+tsys,Tims全系统同店增速,Tims system comps,%,2026Q3,-13.4,4,Tims China company-operated stores
+tsr,Tims自营收入增速,Tims self-operated revenue growth,%,2026Q3,-16.9,4,Tims China company-operated stores
+tn,Tims自营门店,Tims self-operated outlets,stores,2026Q3,548,4,Tims China company-operated stores
+tord,Tims九月日均交易笔数,Tims Sept daily transactions,orders/store/day,2026Q3,222,4,Tims China company-operated stores
+tn,Tims自营门店,Tims self-operated outlets,stores,2025Q3,551,4,Tims China company-operated stores
+balcash,现金、受限资金、定存及短投,Cash and investments incl restricted cash,RMB million,2025-12-31,8964.4,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+ppe,物业及设备净额,Net property and equipment,RMB million,2025-12-31,6289.986,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+inv,存货,Net inventories,RMB million,2025-12-31,2966.506,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+ap,应付账款,Accounts payable,RMB million,2025-12-31,1103.767,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+balcash,现金、受限资金、定存及短投,Cash and investments incl restricted cash,RMB million,2026-09-30,14333.4,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+ppe,物业及设备净额,Net property and equipment,RMB million,2026-09-30,6884.123,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+inv,存货,Net inventories,RMB million,2026-09-30,2850.378,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+ap,应付账款,Accounts payable,RMB million,2026-09-30,1430.827,1,Consolidated balances; balance-sheet amounts converted from RMB thousand except cash summary.
+chinatot,中国市场门店总数（含香港）,China including HK total stores,stores,2026Q3,38630,5,China including Hong Kong
+chinaself,中国市场自营（含香港）,China including HK self-operated,stores,2026Q3,25277,5,China including Hong Kong
+chinapart,中国市场联营（含香港）,China including HK partnership,stores,2026Q3,13353,5,China including Hong Kong
+chinanet,中国市场净开（含香港）,China including HK net openings,stores,2026Q3,2543,5,China including Hong Kong
+chinasnet,中国市场自营净开（含香港）,China including HK net openings self-operated,stores,2026Q3,1652,5,China including Hong Kong
+chinapnet,中国市场联营净开（含香港）,China including HK net openings partnership,stores,2026Q3,891,5,China including Hong Kong
+chinatot,中国市场门店总数（含香港）,China including HK total stores,stores,2025Q4,30888,6,China including Hong Kong
+chinaself,中国市场自营（含香港）,China including HK self-operated,stores,2025Q4,20144,6,China including Hong Kong
+hkself,香港自营门店,Hong Kong self-operated stores,stores,2025Q4,38,6,Hong Kong
+pickup_store,集团自营自提门店占比,Global self-operated pickup stores share,%,2025Q4,99.1,6,Global self-operated; NOT mainland only
+size_min,典型自提店面积下限,Pickup typical store area lower bound,sqm,2025Q4,20,6,Typical format; not all stores
+size_max,典型自提店面积上限,Pickup typical store area upper bound,sqm,2025Q4,60,6,Typical format; not all stores

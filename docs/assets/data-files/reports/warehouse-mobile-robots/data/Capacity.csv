@@ -1,0 +1,24 @@
+﻿参数 / Parameter,数值 / Value,单位 / Unit,含义 / Basis
+车队数 / Fleet size,36,台 / robots,示例输入 / illustrative input
+计划可用率 / Availability,0.9,小数 / fraction,可执行任务小时÷排班小时；充电和停机已扣除 / net of charging and downtime
+可用时间用于拣选 / Pick-cycle share,0.8,小数 / fraction,拣选循环小时÷可用小时，另计补货及任务间空闲 / excludes replenishment and idle time between picks
+平均往返循环 / Mean full cycle,6,分钟 / minutes,从派单到归位，含循环内排队 / includes in-mission queues
+每循环订单行 / Lines per cycle,2.5,行 / lines,一次货物呈现的有效订单行 / confirmed lines per presentation
+工位数 / Active stations,4,个 / stations,示例输入 / illustrative input
+单站能力 / Lines per station-hour,180,行/小时 / lines/h,有供料时可持续的站点能力 / sustained when fed
+包装能力 / Packing capacity,600,行/小时 / lines/h,按订单组合将包装能力折为行 / expressed in matched order lines
+峰时释放 / Peak release,650,行/小时 / lines/h,示例输入 / illustrative input
+持续高峰 / Peak duration,2,小时 / hours,由零积压开始 / no starting backlog
+车队拣选供给 / Fleet line supply,=B2*B3*B4*(60/B5)*B6,行/小时 / lines/h,效率、可用率及任务时间占比均只扣一次 / each factor used once
+工位合计 / Station capacity,=B7*B8,行/小时 / lines/h,
+持续处理上限 / Process capacity,"=MIN(B12,B13,B9)",行/小时 / lines/h,不含需求约束 / before demand cap
+实际可完成 / Feasible output,"=MIN(B14,B10)",行/小时 / lines/h,
+高峰结束时积压 / Closing backlog,"=MAX(0,B10-B15)*B11",行 / lines,
+工作日 / Operating days,300,天/年 / days per year,
+每日作业时长 / Operating hours per day,8,时/日 / hours/day,
+年持续处理上限 / Annual capacity,=B14*B17*B18,行/年 / lines/year,"稳定能力上限；不保证截单前及时处理 / capacity, not proof of on-time fulfilment"
+变更情景 / Scenario,车队 / Fleet,循环分钟 / min,包装行/时 / Packing,车队行/时 / Fleet supply,完成行/时 / Output
+配30台 / 30 robots,30,=$B$5,=$B$9,=B21*$B$3*$B$4*60/C21*$B$6,"=MIN(E21,$B$13,D21,$B$10)"
+配45台 / 45 robots,45,=$B$5,=$B$9,=B22*$B$3*$B$4*60/C22*$B$6,"=MIN(E22,$B$13,D22,$B$10)"
+提升包装 / More packing,=$B$2,=$B$5,720,=B23*$B$3*$B$4*60/C23*$B$6,"=MIN(E23,$B$13,D23,$B$10)"
+循环延长 / Slower cycle,=$B$2,8,=$B$9,=B24*$B$3*$B$4*60/C24*$B$6,"=MIN(E24,$B$13,D24,$B$10)"

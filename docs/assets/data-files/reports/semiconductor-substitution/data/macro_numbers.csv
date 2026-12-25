@@ -1,0 +1,33 @@
+﻿source_id,evidence_id,issuer,period,metric,value,unit,classification,formula,source_section,source_url
+S03,M01,国家统计局,2026年1–11月,规模以上工业集成电路产量,5508,亿块,原始披露,,规模以上工业主要产品产量，集成电路行,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
+S03,M01,国家统计局,2026年1–11月,同口径产量同比,22.2,%,原始披露,,规模以上工业主要产品产量，集成电路行,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
+S16,M02,国家统计局,2025年,进口数量,5917,亿个,原始披露,,表12 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,进口数量同比,7.8,%,原始披露,,表12 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,进口金额,30355,人民币亿元,原始披露,,表12 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,进口金额同比,10.7,%,原始披露,,表12 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,出口数量,3495,亿个,原始披露,,表11 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,出口数量同比,17.4,%,原始披露,,表11 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,出口金额,14442,人民币亿元,原始披露,,表11 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S16,M02,国家统计局,2025年,出口金额同比,27.4,%,原始披露,,表11 集成电路,https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+S14,M03,英伟达,FY2026第一季度,H20许可前当季销售,46,亿美元,原始披露,,开头H20段,https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/
+S14,M03,英伟达,FY2026第一季度,H20当季未能发货,25,亿美元,原始披露,,开头H20段,https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/
+S14,M03,英伟达,FY2026第一季度,H20库存和购买承诺费用,45,亿美元,原始披露,,开头H20段,https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/
+S18,M04,ASML,2026第三季度,全球净系统销售额,84,亿欧元,原始披露,,第9页,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm
+S18,M04,ASML,2026第三季度,中国占全球净系统销售额（按地区）,23,%,原始披露,,第9页,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm
+S18,M04,ASML,2026第三季度,EUV占全球净系统销售额（按技术）,49,%,原始披露,,第9页,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm
+S39,M05,壁仞科技,2024年,客户F收入,183393,人民币千元,原始披露,,PDF第137页（印刷页136）,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137
+S39,M05,壁仞科技,2025年,集团收入,1034614,人民币千元,原始披露,,PDF第137页（印刷页136）,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137
+S39,M05,壁仞科技,2025年,单客披露门槛,10,%,原始披露,,PDF第137页（印刷页136）,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137
+S39,M05,壁仞科技,2025年,客户F收入严格低于的界限,103461.4,人民币千元,作者依据披露计算,1034614 × 10%,PDF第137页（印刷页136）,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137
+S39,M05,壁仞科技,2025年同比,客户F收入降幅严格大于的界限,43.5848697,%,作者依据披露计算,(1 − 103461.4/183393) × 100,PDF第137页（印刷页136）,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200046_c.pdf#page=137
+S40,M06,寒武纪,2025-12-31,存货,4943532510.26,人民币元,原始披露,,合并资产负债表 PDF 第6页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2026-09-30,存货,11664658998.55,人民币元,原始披露,,合并资产负债表 PDF 第6页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2025-12-31,预付账款,744539708.47,人民币元,原始披露,,合并资产负债表 PDF 第6页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2026-09-30,预付账款,3044359094.99,人民币元,原始披露,,合并资产负债表 PDF 第6页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2025-12-31,应付票据,350921628.76,人民币元,原始披露,,合并资产负债表 PDF 第7页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2026-09-30,应付票据,4966114890.12,人民币元,原始披露,,合并资产负债表 PDF 第7页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2025-12-31,应付账款,765008657.58,人民币元,原始披露,,合并资产负债表 PDF 第7页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2026-09-30,应付账款,1826545966.75,人民币元,原始披露,,合并资产负债表 PDF 第7页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2025年末至2026年9月末,存货和预付款项合计增加额,90.2094587481,人民币亿元,作者依据披露计算,两项目期末余额之和－期初余额之和，再除以1亿,合并资产负债表 PDF 第6页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S40,M06,寒武纪,2025年末至2026年9月末,应付票据及应付账款合计增加额,56.7673057053,人民币亿元,作者依据披露计算,两项目期末余额之和－期初余额之和，再除以1亿,合并资产负债表 PDF 第7页,https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6
+S15,P15,NVIDIA Corporation（美国SEC存档）,FY2027前九个月，截至2026年10月25日,H200过量库存和采购承诺计提费用,4,亿美元,原始披露,0.4 billion USD = 4 亿美元,"Part I, Item 2 与 Part II, Item 1A；检索“small amounts of H200”及“$0.4 billion”",https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm

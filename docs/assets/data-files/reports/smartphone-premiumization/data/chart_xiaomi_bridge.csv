@@ -1,0 +1,6 @@
+﻿item,q3_2025,q3_2026,value_rmb_million,cumulative_rmb_million,type,formula,source_id,source_url,pinpoint
+revenue_2025,43.3,30.7,45969.00,45969.00,total,Reported revenue,S05,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,9-10
+shipment_change,43.3,30.7,-13391.28,32577.72,change,(30.7-43.3)*1062.8,S05,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,9-10
+asp_mix_change,1062.8,1486.1,12995.31,45573.03,change,30.7*(1486.1-1062.8),S05,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,9-10
+rounding_residual,,,5.57,45578.60,change,45578.60-45573.03,S05,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,9-10
+revenue_2026,,,45578.60,45578.60,total,Reported revenue,S05,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,9-10

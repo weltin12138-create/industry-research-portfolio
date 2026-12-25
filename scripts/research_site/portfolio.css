@@ -1,0 +1,44 @@
+/* Reading hierarchy and catalog navigation. No visual changes to the wheel mechanics. */
+#main:focus:not(:focus-visible){outline:none}
+.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(1.25rem,3.6vw,3.4rem);padding-block:clamp(1.35rem,3.3vw,2.7rem) 1rem}
+.hero .wr-accordion{--wr-album-height:clamp(145px,15.5vw,226px);padding-top:.4rem}
+.hero .album-window{max-height:240px}.hero .album-photo{max-height:210px}
+.hero-lede{max-width:40em}.hero h1{margin-block:.12em .22em}
+.hero .actions{margin-top:.85rem}
+.featured-research{margin:0 0 1rem;border-block:1px solid var(--outline);padding:.9rem 0 1.1rem}
+.pick-heading{display:flex;gap:1rem;align-items:baseline;justify-content:space-between}
+.pick-heading h2,.about-research h2,.dataset-page h1,.read-guide h2{font-family:var(--serif);font-weight:650;line-height:1.2;color:var(--heading)}
+.pick-heading h2{font-size:clamp(1.4rem,2.2vw,2rem);margin:0}
+.pick-heading>a,.pick a,.guide-method strong,.read-guide li a,.about-grid a,.dataset-table a,.catalog-jump{color:var(--link)}
+.picks,.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,2vw,2rem)}
+.pick{padding:.7rem 0 0}.pick h3,.about-grid h3{margin:0;color:var(--heading);font-size:1.06rem;line-height:1.4}
+.pick p,.about-grid p,.card-visible-brief{margin:.35rem 0;color:var(--text)}
+.pick p{font-size:.94rem;line-height:1.55}
+.card-visible-brief{font-size:1rem;line-height:1.65}
+.card-tags{display:flex;gap:.22rem .75rem;flex-wrap:wrap;padding:0;margin:.5rem 0 .65rem;list-style:none;font-size:.88rem;color:var(--muted)}
+.card-tags li::before{content:'#';margin-right:.09em}
+.card-tail small,.card-meta,.card-brief summary,.keywords,.article-meta,.photo-credit,.guide-updated,.results,.source,.prose p.source,.insight-note,.insight-links,.footer-items,.insight-figure figcaption{font-size:max(.875rem,14px);line-height:1.55}
+.card :is(.card-sector,.card-tail small),.prose .source,.results,.guide-updated{color:var(--muted)}
+.card .card-brief{border-top:0;margin-top:.15em}
+.card mark{background:#ffe09a;color:#28220d;padding:.03em .09em;border-radius:2px}
+:root[data-theme=dark] .card mark{background:#72551c;color:#fff5cf}
+.match-excerpt:not([hidden]){border-inline-start:2px solid var(--outline);padding-inline-start:.65rem;margin:.4rem 0 .6rem;font-size:.9rem;color:var(--text);overflow-wrap:anywhere}
+.match-excerpt small{display:block;color:var(--muted);font-size:.875rem}
+.read-guide{padding:1.25rem 0;margin:1.1rem 0 .7rem;border-block:1px solid var(--outline)}
+.read-guide h2{margin:0 0 .7rem;font-size:clamp(1.45rem,2.8vw,2rem)}
+.read-guide ul{max-width:78ch;margin:0 0 1rem;padding-inline-start:1.45em}
+.read-guide li{margin:.4rem 0}.read-guide li a{font-size:.88rem;white-space:nowrap}
+.guide-method{max-width:80ch;line-height:1.65;margin:.7rem 0}.guide-method strong{margin-inline-end:.4em}.guide-updated{margin:.45rem 0 0}
+.about-research{padding:1.6rem 0 2.5rem;border-top:1px solid var(--outline)}.about-research h2{font-size:clamp(1.75rem,3vw,2.5rem);margin:0 0 1rem}.about-grid p{font-size:1rem;line-height:1.7}
+.dataset-page{padding-block:1rem 3rem}.dataset-page h1{font-size:clamp(2rem,5vw,3.8rem);margin:1em 0 .3em}
+.dataset-page header p{max-width:68ch}.dataset-tools:not([hidden]){display:grid;grid-template-columns:1fr 2fr 1.3fr 1.25fr;gap:.8rem;margin:1.4rem 0 .6rem}
+.dataset-tools label{display:grid;gap:.3rem;font-size:.92rem;font-weight:600}.dataset-tools select,.dataset-tools input,.dataset-actions button{font:inherit;min-height:2.8rem;min-width:0;max-width:100%;background:var(--surface);color:var(--text);border:1px solid var(--outline);border-radius:.3rem;padding:.3rem .5rem}
+.dataset-tools select:focus-visible,.dataset-tools input:focus-visible,.dataset-actions button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.dataset-table-container{width:100%}.dataset-table{width:100%;border-collapse:collapse;font-size:.95rem}.dataset-table th,.dataset-table td{text-align:start;border-bottom:1px solid var(--outline);padding:.7rem .55rem;vertical-align:top;overflow-wrap:anywhere}
+.dataset-table tbody th small{display:block;color:var(--muted);font-weight:400;font-size:.875rem}.dataset-table a{white-space:nowrap;display:inline-flex;min-height:2.2rem;align-items:center}
+.dataset-actions:not([hidden]){display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.dataset-actions button:disabled{opacity:.6}.dataset-actions button:not(:disabled){cursor:pointer}
+.report-metrics[hidden],.match-excerpt[hidden],.dataset-page [hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:.3rem;padding:.95rem 0 .55rem}.hero h1{font-size:clamp(2.15rem,8vw,3rem)}.hero .wr-accordion{--wr-album-height:clamp(108px,29vw,168px);padding:.1rem 0}.hero .album-window,.hero .album-photo{max-height:150px}.hero .actions{margin:.65rem 0 .25rem}.hero-lede{font-size:1rem;line-height:1.55}.featured-research{padding:.75rem 0 .85rem}.picks{gap:.4rem;grid-template-columns:1fr}.pick{border-top:1px solid var(--line);padding:.5rem 0 .05rem}.pick:first-child{border-top:0}.pick p{margin:.15rem 0;font-size:.92rem}.about-grid{grid-template-columns:1fr}.dataset-tools:not([hidden]){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dataset-table{display:block}.dataset-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dataset-table tbody{display:block}.dataset-table tr:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid var(--line);padding:.6rem 0}.dataset-table td,.dataset-table tbody th{border:0;padding:.12rem .15rem;grid-column:1}.dataset-table td:last-child{grid-column:2;grid-row:1 / span 3;align-self:center}.dataset-table-container{overflow-wrap:anywhere}.about-research{padding-top:1rem}}
+@media(max-width:560px){.archive .grid{grid-template-columns:1fr}.card .card-title{font-size:1.3rem}.card-tail{display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}.header-links{gap:.45rem}}
+@media(forced-colors:active){.card mark{border:1px solid Highlight}.dataset-table td,.read-guide,.featured-research{border-color:CanvasText}}
+

@@ -1,0 +1,12 @@
+﻿id,organization,title,date,link,locator
+1,Walmart,Salem 门店 Alphabot 生鲜自提项目,2020-01-08,https://corporate.walmart.com/news/2020/01/08/how-walmarts-alphabot-is-helping-to-revolutionize-online-grocery-pickup-and-delivery,运营方报道；开头三段及生鲜人工挑选说明
+2,DHL Group,比利时 Bornem 仓：联合利华托盘搬运,2022-03-24,https://group.dhl.com/en/media-relations/press-releases/2022/dhl-supply-chain-deploys-first-commercial-fleet-autonomous-rocla-vehicles-logisnext-solutions-unilevers-warehouse-operations-mainland-europe.html,运营方披露；首段及基础托盘量、人工补峰段
+3,GXO Logistics / Exotec,荷兰 Venlo 仓为 Guess 提供的货到人系统,2026-09-17,https://gxo.com/de/news_article/gxo-exotec-guess-fashion-fulfillment-netherlands/,运营方与设备商联合发布；配置、日处理量和峰值小时段
+4,Exotec,迪卡侬欧洲 Skyfleet 多仓项目,2026-03-24,https://www.exotec.com/en-gb/news/decathlon-automates-seven-sites-with-exotec-skyfleet-program/,设备商披露；典型配置、Northampton 步行距离及 Ferrières 增车
+5,DHL Group / Locus Robotics,DHL 与 Locus 累计五亿次拣选,2024-06-14,https://group.dhl.com/en/media-relations/press-releases/2024/dhl-supply-chain-passes-unprecedented-500-million-picks-milestone-using-locus-robotics-autonomous-mobile-robots.html,合作披露；2024年5月18日里程碑及最近一亿次用时
+6,"T. Lamballais, D. Roy, M.B.M. de Koster",移动货架拣选系统的性能估计,2017-02-01,https://pure.eur.nl/en/publications/estimating-performance-in-a-robotic-mobile-fulfillment-system/,"原始论文，EJOR 256(3), 976–990；摘要及工位布局结果"
+7,DHL,机器人与仓储管理系统的统一集成层,2026-04,https://www.dhl.com/global-en/delivered/innovation/so-many-robots-one-simple-integration-layer.html,运营方报道；From then to now 和 Faster deployments 两节
+8,Locus Robotics,西班牙 Makro 项目的常驻与季节车队,2026-12-24 访问 / accessed,https://locusrobotics.com/customers/dhl-makro/,设备商案例；The Solution，95台常驻、28台季节增配
+9,Geekplus / HKEX,极智嘉2025年年报,2026-04-23,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042303218.pdf,印刷页87–88、96、119；审计关键事项、现金流量表、附注4(a)
+10,Geekplus / HKEX,极智嘉2026年中期业绩公告,2026-08-28,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082803684.pdf,公告页1–3、24–25；经营财务比较、新签订单、应收款
+11,ISO,ISO 3691-4:2023：无人驾驶工业车辆及其系统,2023-06,https://www.iso.org/standard/83545.html,公开摘要首段及无人驾驶工业车辆示例；仅用于术语界定

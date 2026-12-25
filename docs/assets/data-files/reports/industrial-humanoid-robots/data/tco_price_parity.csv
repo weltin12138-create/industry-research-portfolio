@@ -1,0 +1,4 @@
+﻿metric,shifts,comparator,humanoid_annual_cash_opex_wanyuan,comparator_annual_total_wanyuan,humanoid_integration_wanyuan,life_years,result,unit,boundary
+equipment_price_parity,1,人工,5.944,10.824,8,5,16.400,万元/台系统本体,其余条件固定，双方在相同需求下均可按期交付
+equipment_price_parity,2,人工,7.888,19.848,8,5,51.800,万元/台系统本体,其余条件固定，双方在相同需求下均可按期交付
+equipment_price_parity,2,移动机械臂,7.888,13.124,8,5,18.180,万元/台系统本体,其余条件固定，双方在相同需求下均可按期交付

@@ -1,0 +1,95 @@
+﻿section,title,unit,source,row,column,value
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,1,Workflow,Assisted picking
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,1,Handoff,Person picks; robot carries the tote
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,1,Primary measure,Correct lines per paid labour-hour
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,2,Workflow,Goods to person
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,2,Handoff,Robot presents a tote or rack; person picks
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,2,Primary measure,Lines passed to packing per peak hour
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,3,Workflow,Pallet movement
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,3,Handoff,Vehicle moves pallets; people handle overflow
+1,"Three workflows, three points of measurement",As indicated,[1][2][3][5]; acceptance measures proposed by the author.,3,Primary measure,On-time pallet moves per shift
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,1,Project and source,Guess / GXO + Exotec [3]
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,1,Reported measure,"127 robots; 8 stations; up to 2,200 lines/h at peak"
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,1,What it establishes,Deployment and partner-reported peak capability
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,2,Project and source,Decathlon / Exotec [4]
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,2,Reported measure,"Typically 150–200 robots, 7–13 stations; 3,000–4,000 lines/h"
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,2,What it establishes,Vendor’s typical installation and design capacity
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,3,Project and source,DHL / Locus [5]
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,3,Reported measure,500m network picks; final 100m in 154 days
+2,"Comparing installed capacity, peak claims and cumulative activity",Site-specific,[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement.,3,What it establishes,Cumulative scale of use across the network
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,1,Stage,Fleet supply
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,1,Capacity or demand,648
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,2,Stage,Station capacity
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,2,Capacity or demand,720
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,3,Stage,Packing capacity
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,3,Capacity or demand,600
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,4,Stage,Peak demand
+3,Illustrative site: packing becomes binding at 600 lines per hour,Order lines per hour,Author’s scenario; full assumptions in the Capacity worksheet.,4,Capacity or demand,650
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",1,Change from base,30 robots only
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",1,Fleet supply,540
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",1,Completed lines,540
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",2,Change from base,45 robots only
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",2,Fleet supply,810
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",2,Completed lines,600
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",3,Change from base,Packing raised to 720/h
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",3,Fleet supply,648
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",3,Completed lines,648
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",4,Change from base,Cycle extended to 8 min
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",4,Fleet supply,486
+3,How the same site responds to four changes,Lines per hour; one change at a time,"Author’s scenario; completions are the minimum of fleet, stations, packing and released demand.",4,Completed lines,486
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,1,Test,Peak wave
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,1,Evidence,"Release, pick and pack timestamps in one window"
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,1,Acceptance basis,Correct lines on time; backlog at cutoff
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,2,Test,Short pick or cancellation
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,2,Evidence,"Line status, stock adjustment and operator log"
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,2,Acceptance basis,Physical reconciliation; no lost or duplicate shipment
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,3,Test,Part of fleet unavailable
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,3,Evidence,"Time affected, recovery and manual fallback log"
+4,Three acceptance tests and the records to retain,By test scenario,[7] provides integration context; tests and acceptance evidence are the author’s proposals.,3,Acceptance basis,Peak service and recovery deadline both met
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,1,Item,Value of all released hours
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,1,Amount,69.82
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,2,Item,Realised labour saving
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,2,Amount,52.36
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,3,Item,Added operating cost
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,3,Amount,12
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,4,Item,Net cash saving
+5,Only part of released labour time becomes cash,"RMB 10,000 per year",Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00.,4,Amount,40.36
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",1,Eligible lines per year,0.90m
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",1,50%,12.69
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",1,75%,6.6
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",1,100%,4.46
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",2,Eligible lines per year,1.20m
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",2,50%,7.86
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",2,75%,4.46
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",2,100%,3.11
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",3,Eligible lines per year,1.32m
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",3,50%,6.82
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",3,75%,3.95
+6,Payback by eligible volume and share of hours monetised,Years; columns show cash realisation,"Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant.",3,100%,2.78
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",1,Measure,New signed orders
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",1,H1 2026 or June-end,2384.8
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",1,Comparator and period,Up 35.5% year on year
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",2,Measure,Of which: subscription orders
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",2,H1 2026 or June-end,155.7
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",2,Comparator and period,Up over 75% year on year
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",3,Measure,Revenue
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",3,H1 2026 or June-end,1283.9
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",3,Comparator and period,"1,024.7 (H1 2025)"
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",4,Measure,Gross profit
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",4,H1 2026 or June-end,459.9
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",4,Comparator and period,359.9 (H1 2025)
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",5,Measure,Net profit (negative = loss)
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",5,H1 2026 or June-end,-176.5
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",5,Comparator and period,−48.0 (H1 2025)
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",6,Measure,Net trade and bill receivables
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",6,H1 2026 or June-end,1113.5
+7,"Geekplus: order intake, reported results and outstanding receivables",RMB million,"[10] Geekplus interim results, pp. 1–3 and 24–25; group figures.",6,Comparator and period,958.2 (Dec 2025)
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,1,Proposition,Integration can be reused
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,1,Leading indicator,Time from go-live to acceptance; engineering hours
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,1,Signal to revise the view,Comparable sites still need similar cost and time
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,2,Proposition,Flexible peak capacity pays
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,2,Leading indicator,"Seasonal fees, overtime avoided, late lines"
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,2,Signal to revise the view,Long minimum term or unchanged packing queues
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,3,Proposition,Repeat orders improve cash flow
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,3,Leading indicator,"Cohort acceptance, renewals and cash received"
+8,Three forward-looking tests,Indicator-specific,[3][4][7][8][10]; indicators and downside conditions are the author’s assessment.,3,Signal to revise the view,Orders grow while overdue balances and lead times rise
