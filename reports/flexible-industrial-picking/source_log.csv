@@ -1,0 +1,14 @@
+﻿id,organization,title,date,link,locator
+1,J. Mahler et al. / UC Berkeley,双夹具机器人抓取策略研究,2019-01-16,https://berkeleyautomation.github.io/dex-net/,"Dex-Net 4.0；论文摘要及任务定义，Science Robotics 4(26), eaau4984，DOI 10.1126/scirobotics.aau4984"
+2,C. Eppner et al. / IJCAI,亚马逊抓取挑战赛复盘,2017,https://ijcai.org/proceedings/2017/676,第2、4节；表1：120次试抓的失败类型
+3,Liebherr-Verzahntechnik,宝马丁戈尔芬工厂车身钣金件供料,Evotion / 2022 edition,https://www.liebherr.com/en-gb/gear-technology-and-automation-systems/information-service/customer-magazine/evotion-22/bmw/bmw-4643196,“Design challenges”“Automated parts feeding”“Advantages of automation”“Installation in record time”
+4,Scape Technologies,中国汽车座椅制造商滑轨装配线,2022-12-12,https://scapetechnologies.com/news/new-case-slide-assembly-line-car-seat-manufacturer,案例正文与“The solution”；客户未具名
+5,Zalando SE,欧洲履约中心引入最多50套Nomagic系统的计划,2026-03-19,https://corporate.zalando.com/en/technology/zalando-install-50-ai-powered-nomagic-robots-its-european-fulfilment-centres,“Enhancing the customer & employee experience”“Solving the shoebox challenge”“A pan-European roll-out”
+6,Zalando SE,2026年一季度业绩公告,2026-05-06,https://corporate.zalando.com/en/financials/zalando-q1-2026-results,“Significant AI advances”中的物流进展
+7,Ocado Group plc,2025财年全年业绩,FY2025,https://www.ocadogroup.com/investors/results-and-presentations/ocado-group-full-year-results-2025,“Operational and strategic progress”中“Re:Imagined rollout”
+8,Ocado Group plc,2026财年半年度业绩,H1 FY2026,https://www.ocadogroup.com/investors/results-and-presentations/half-year-results-2026,“Operational and strategic progress”中“Re:Imagined rollout”；26周截至2026年5月31日
+9,Ocado Group plc,门店自动化与履约能力,2026-12-01,https://www.ocadogroup.com/newsroom/stories/store-based-automation-turning-stores-into-fulfilment-capacity,开篇网络规模及On-Grid Robotic Pick机械臂数
+10,Pickit,诊断料箱抓取停止的原因,2026-12-24（查阅 / accessed）,https://docs.pickit3d.com/en/3.4/optimize-your-application/robot-programming/faq-why-picking-stopped.html,3.4版：停止条件与非空区域快照
+11,Robotiq,EPick真空夹具使用手册,2021-07-09,https://blog.robotiq.com/hubfs/support-files/EPick_Instruction_Manual_e-Series_PDF_20210709.pdf#page=89,第7.1节，第89–90页，表7-2：清洁频率、滤芯与吸盘磨损
+12,Nomagic,面向合作伙伴的软件与硬件采购方案,2026-12-24 (accessed),https://nomagic.ai/partners/,“Robot as a Service (RaaS)”和“CAPEX and SaaS”条款概要
+13,NIST,机器人感知性能研究,2026-12-24 (accessed),https://www.nist.gov/programs-projects/perception-performance-robotic-systems,“Research Plan”：料箱任务、照明、表面特征和柔性件

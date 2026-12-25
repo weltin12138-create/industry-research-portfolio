@@ -174,6 +174,30 @@ The study examines brand procurement, precision manufacturing, product costs and
 
 [English PDF](output/consumer-electronics-supply-chain-report-en.pdf) · [中文 PDF](output/consumer-electronics-supply-chain-report-zh.pdf) · [Editable English text](reports/consumer-electronics-supply-chain/README.en.md) · [中文正文](reports/consumer-electronics-supply-chain/README.md) · [Excel model](output/consumer_electronics_supply_chain_evidence.xlsx) · [Numbered sources](reports/consumer-electronics-supply-chain/source_log.csv)
 
+### 17　HBM and advanced DRAM
+
+Examine deliverable supply through server configurations, wafer output and stack yields.
+
+[Chinese PDF](output/hbm-advanced-dram-report-zh.pdf) · [English PDF](output/hbm-advanced-dram-report-en.pdf) · [Chinese text](reports/hbm-advanced-dram/README.md) · [English text](reports/hbm-advanced-dram/README.en.md) · [Excel research model](output/hbm-advanced-dram-model.xlsx) · [Source log](reports/hbm-advanced-dram/source_log.csv)
+
+### 18　Economics of power semiconductors
+
+Compare SiC and GaN design adoption, cost and efficiency in civilian automotive and power-supply applications.
+
+[Chinese PDF](output/power-semiconductors-report-zh.pdf) · [English PDF](output/power-semiconductors-report-en.pdf) · [Chinese text](reports/power-semiconductors/README.md) · [English text](reports/power-semiconductors/README.en.md) · [Excel research model](output/power-semiconductors-model.xlsx) · [Source log](reports/power-semiconductors/source_log.csv)
+
+### 19　Warehouse mobile robot deployment
+
+Separate picking throughput, fleet utilization, packing bottlenecks and payback.
+
+[Chinese PDF](output/warehouse-mobile-robots-report-zh.pdf) · [English PDF](output/warehouse-mobile-robots-report-en.pdf) · [Chinese text](reports/warehouse-mobile-robots/README.md) · [English text](reports/warehouse-mobile-robots/README.en.md) · [Excel research model](output/warehouse-mobile-robots-model.xlsx) · [Source log](reports/warehouse-mobile-robots/source_log.csv)
+
+### 20　Flexible industrial picking
+
+Translate grasp success, accepted throughput and exception handling into cost per accepted item.
+
+[Chinese PDF](output/flexible-industrial-picking-report-zh.pdf) · [English PDF](output/flexible-industrial-picking-report-en.pdf) · [Chinese text](reports/flexible-industrial-picking/README.md) · [English text](reports/flexible-industrial-picking/README.en.md) · [Excel research model](output/flexible-industrial-picking-model.xlsx) · [Source log](reports/flexible-industrial-picking/source_log.csv)
+
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
@@ -214,3 +238,11 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [wireless-earbuds-brand-premium — image credit](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md): Gameplay010unused; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [gaming-consoles-platform-economics — image credit](reports/gaming-consoles-platform-economics/PHOTO-CREDIT.md): PantheraLeo1359531; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [consumer-electronics-supply-chain — image credit](reports/consumer-electronics-supply-chain/PHOTO-CREDIT.md): Giovanna 27; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [hbm-advanced-dram · image credit](reports/hbm-advanced-dram/PHOTO-CREDIT.md): C. Spille/pcgameshardware.de; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [power-semiconductors · image credit](reports/power-semiconductors/PHOTO-CREDIT.md): TTTNIS; [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+
+- [warehouse-mobile-robots · image credit](reports/warehouse-mobile-robots/PHOTO-CREDIT.md): Geni; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [flexible-industrial-picking · image credit](reports/flexible-industrial-picking/PHOTO-CREDIT.md): Nenad Stojković (Shixart1985); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).

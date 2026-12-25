@@ -174,6 +174,30 @@
 
 [中文 PDF](output/consumer-electronics-supply-chain-report-zh.pdf) · [English PDF](output/consumer-electronics-supply-chain-report-en.pdf) · [可编辑正文](reports/consumer-electronics-supply-chain/README.md) · [English text](reports/consumer-electronics-supply-chain/README.en.md) · [Excel 研究模型](output/consumer_electronics_supply_chain_evidence.xlsx) · [编号来源](reports/consumer-electronics-supply-chain/source_log.csv)
 
+### 17　HBM 与先进 DRAM
+
+从服务器规格、产出与堆叠良率分析供给约束及实际交付能力。
+
+[中文 PDF](output/hbm-advanced-dram-report-zh.pdf) · [English PDF](output/hbm-advanced-dram-report-en.pdf) · [可编辑正文](reports/hbm-advanced-dram/README.md) · [English text](reports/hbm-advanced-dram/README.en.md) · [Excel 研究模型](output/hbm-advanced-dram-model.xlsx) · [编号来源](reports/hbm-advanced-dram/source_log.csv)
+
+### 18　功率半导体应用经济性
+
+对照碳化硅与氮化镓在汽车及电源应用中的设计、成本效率和客户采用。
+
+[中文 PDF](output/power-semiconductors-report-zh.pdf) · [English PDF](output/power-semiconductors-report-en.pdf) · [可编辑正文](reports/power-semiconductors/README.md) · [English text](reports/power-semiconductors/README.en.md) · [Excel 研究模型](output/power-semiconductors-model.xlsx) · [编号来源](reports/power-semiconductors/source_log.csv)
+
+### 19　仓储移动机器人部署价值
+
+分解拣选吞吐、车队利用率、包装瓶颈和投资回收期。
+
+[中文 PDF](output/warehouse-mobile-robots-report-zh.pdf) · [English PDF](output/warehouse-mobile-robots-report-en.pdf) · [可编辑正文](reports/warehouse-mobile-robots/README.md) · [English text](reports/warehouse-mobile-robots/README.en.md) · [Excel 研究模型](output/warehouse-mobile-robots-model.xlsx) · [编号来源](reports/warehouse-mobile-robots/source_log.csv)
+
+### 20　柔性工业抓取商业化
+
+从抓取成功率、合格吞吐及异常接管推导单件合格交付成本。
+
+[中文 PDF](output/flexible-industrial-picking-report-zh.pdf) · [English PDF](output/flexible-industrial-picking-report-en.pdf) · [可编辑正文](reports/flexible-industrial-picking/README.md) · [English text](reports/flexible-industrial-picking/README.en.md) · [Excel 研究模型](output/flexible-industrial-picking-model.xlsx) · [编号来源](reports/flexible-industrial-picking/source_log.csv)
+
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
@@ -214,3 +238,11 @@
 - [wireless-earbuds-brand-premium · 图片来源](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md)：Gameplay010unused；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [gaming-consoles-platform-economics · 图片来源](reports/gaming-consoles-platform-economics/PHOTO-CREDIT.md)：PantheraLeo1359531；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [consumer-electronics-supply-chain · 图片来源](reports/consumer-electronics-supply-chain/PHOTO-CREDIT.md)：Giovanna 27；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+
+- [hbm-advanced-dram · 图片来源](reports/hbm-advanced-dram/PHOTO-CREDIT.md)：C. Spille/pcgameshardware.de；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [power-semiconductors · 图片来源](reports/power-semiconductors/PHOTO-CREDIT.md)：TTTNIS；[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+
+- [warehouse-mobile-robots · 图片来源](reports/warehouse-mobile-robots/PHOTO-CREDIT.md)：Geni；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [flexible-industrial-picking · 图片来源](reports/flexible-industrial-picking/PHOTO-CREDIT.md)：Nenad Stojković (Shixart1985)；[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).

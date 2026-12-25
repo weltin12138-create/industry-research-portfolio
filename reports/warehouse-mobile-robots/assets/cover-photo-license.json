@@ -1,0 +1,25 @@
+{
+  "title": "Amazon warehouse robot 2020.JPG",
+  "creator": "Geni",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse_robot_2020.JPG",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Amazon_warehouse_robot_2020.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "context_zh": "亚马逊仓储移动机器人实拍。Geni 摄影，原图以原比例使用，仅缩放，未裁切。",
+  "context_en": "Photograph of an Amazon warehouse robot by Geni; resized proportionally without cropping.",
+  "cropped_dimensions": [
+    1750,
+    1291
+  ],
+  "original_dimensions": [
+    4624,
+    3412
+  ],
+  "original_sha256": "1de9690aee5618a0fd8f467c9b870ce4c9b5f6d11d9c7f54822c993a4e274a4f",
+  "cropped_sha256": "77b5c068382e388f4adaba8896851049840869a82ca7d011c0bb7579893ac5bc",
+  "original_filename": "cover_original.jpg",
+  "changes": "Proportional resizing only; no crop. Original licence retained.",
+  "changes_zh": "原图等比缩放，未裁切；沿用原许可。",
+  "changes_en": "Proportional resizing only, no crop; original licence retained.",
+  "verified_on": "2026-12-24"
+}

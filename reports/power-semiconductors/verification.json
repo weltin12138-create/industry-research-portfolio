@@ -1,0 +1,143 @@
+{
+  "content_sha256": "593c5b62b9b8e0a480c99a0bc1569f8ef792e927d123cce4d300e5eea0f33385",
+  "sources": 11,
+  "sections": 8,
+  "exhibits": 9,
+  "pdf": {
+    "zh": {
+      "pages": 8,
+      "bytes": 1051236,
+      "sha256": "9230ceea8f6b7b38d525434498a0f6385331b399edcdb7444f9c86b123d6b124",
+      "external_urls": 13,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 113,
+          "last_text_y": 787,
+          "links": 0,
+          "raster_sha256": "aca9f4fbc9d4a19cd9136273f02e24a2dd8e6ea281324762463b12e148408ca3"
+        },
+        {
+          "page": 2,
+          "characters": 1007,
+          "last_text_y": 677,
+          "links": 10,
+          "raster_sha256": "a51ce878f3378a36522a968ad2c5164b38127b05c38950c9cb002b710fa0df45"
+        },
+        {
+          "page": 3,
+          "characters": 1058,
+          "last_text_y": 783,
+          "links": 5,
+          "raster_sha256": "49aed07edf8eb671056c43814444266dcc4f950f9a739a6246a865a64e0272ca"
+        },
+        {
+          "page": 4,
+          "characters": 1011,
+          "last_text_y": 786,
+          "links": 3,
+          "raster_sha256": "217fdb596a8f7b1225b36159004c19810a0d17f06cc9a6d8f35c39a51f0cdaf3"
+        },
+        {
+          "page": 5,
+          "characters": 1210,
+          "last_text_y": 773,
+          "links": 3,
+          "raster_sha256": "14a6f4c0ed14d141533541864dad6e544847b00ce81ff930c455693ff719da06"
+        },
+        {
+          "page": 6,
+          "characters": 1027,
+          "last_text_y": 757,
+          "links": 8,
+          "raster_sha256": "88a862fc91c65b1bb105c05020309fd5befe2d6f219e8401a851a1653b53676c"
+        },
+        {
+          "page": 7,
+          "characters": 440,
+          "last_text_y": 362,
+          "links": 11,
+          "raster_sha256": "be7f9445e1fb96c80eb6d191eada8c82adc65a65dd6fb77e42d71ac507d60d41"
+        },
+        {
+          "page": 8,
+          "characters": 1175,
+          "last_text_y": 530,
+          "links": 14,
+          "raster_sha256": "6201498893a44e3e774a5694cdf927784f5c1f6f0a41d87a42c9fceb8de94236"
+        }
+      ]
+    },
+    "en": {
+      "pages": 8,
+      "bytes": 604624,
+      "sha256": "c09dfb595beaf941c36dee4e5c9475a418dc34fb1a4f7a26b2b45eb1a0e9d028",
+      "external_urls": 13,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 300,
+          "last_text_y": 786,
+          "links": 0,
+          "raster_sha256": "87cf055f0a8be29bc8e9c4e2b19be5d2ed2249e76ccac5d60bb2836d40fdee72"
+        },
+        {
+          "page": 2,
+          "characters": 2769,
+          "last_text_y": 756,
+          "links": 10,
+          "raster_sha256": "d61c4f866d0b67c019d386bdcaa48165ba8e3c452557dd066426323c4853eb73"
+        },
+        {
+          "page": 3,
+          "characters": 2298,
+          "last_text_y": 787,
+          "links": 5,
+          "raster_sha256": "dc9796243e78df615531b5a63565b39e52feb8be292f629a508ed27dd2a03222"
+        },
+        {
+          "page": 4,
+          "characters": 2424,
+          "last_text_y": 772,
+          "links": 3,
+          "raster_sha256": "10be3eb579f9ee9ae67813015552734a961610b8f27974654e54a969a1e7f110"
+        },
+        {
+          "page": 5,
+          "characters": 2319,
+          "last_text_y": 759,
+          "links": 1,
+          "raster_sha256": "34f7ab9e4af8a5f8a50b9443b621519bc3d34f46ac15e95952f7f479490d8a6b"
+        },
+        {
+          "page": 6,
+          "characters": 2135,
+          "last_text_y": 666,
+          "links": 5,
+          "raster_sha256": "552159631106094b84da31b8449c6c086c6f94df36980b2a1c4fb6f85f56c3b8"
+        },
+        {
+          "page": 7,
+          "characters": 2470,
+          "last_text_y": 786,
+          "links": 16,
+          "raster_sha256": "3f50eeaef90ccd4351c30f0a15dcce22c638556799b74f80549584a5f4a42bf6"
+        },
+        {
+          "page": 8,
+          "characters": 2866,
+          "last_text_y": 710,
+          "links": 13,
+          "raster_sha256": "c747936e7240d9dd9f3a87da0d2e29b1024599308acfd79b7400fc426accda35"
+        }
+      ]
+    }
+  },
+  "models": {
+    "sheets": 6,
+    "formulae": 64,
+    "recalculated": true,
+    "sha256": "30daa1d2a05deb0c80e1b338e9aa5e8131e91c82f6676d9cdc7d5fbc9bc62774",
+    "headline_value_assertions": 3
+  }
+}

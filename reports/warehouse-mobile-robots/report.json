@@ -1,0 +1,1392 @@
+{
+  "slug": "warehouse-mobile-robots",
+  "sector": {
+    "zh": "仓储物流自动化",
+    "en": "Warehouse automation"
+  },
+  "title": {
+    "zh": "仓储移动机器人的部署价值：拣选吞吐、车队利用率与回收期",
+    "en": "The Economics of Warehouse Mobile Robots: Picking Throughput, Fleet Utilisation and Payback"
+  },
+  "keywords": {
+    "zh": [
+      "仓储移动机器人",
+      "货到人拣选",
+      "订单行吞吐量",
+      "车队利用率",
+      "仓储管理系统",
+      "投资回收期"
+    ],
+    "en": [
+      "Warehouse mobile robots",
+      "Goods-to-person picking",
+      "Order-line throughput",
+      "Fleet utilisation",
+      "Warehouse management systems",
+      "Investment payback"
+    ]
+  },
+  "accent": "#164C50",
+  "cover": {
+    "file": "cover_original.jpg",
+    "author": "Geni",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse_robot_2020.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "description": {
+      "zh": "亚马逊仓储移动机器人实拍。Geni 摄影，原图以原比例使用，仅缩放，未裁切。",
+      "en": "Photograph of an Amazon warehouse robot by Geni; resized proportionally without cropping."
+    },
+    "original_title": "Amazon warehouse robot 2020.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Amazon_warehouse_robot_2020.JPG"
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "按作业流程选择验收指标",
+        "en": "What the robot moves determines what to measure"
+      },
+      "paragraphs": {
+        "zh": [
+          "同一份杂货订单，罐头可以从货位送到工位，鲜果仍由员工挑选。沃尔玛披露，2020年其美国 Salem 门店启用 Alphabot，无人小车取回常温、冷藏和冷冻商品，员工负责检查、装袋和交付。比利时 Bornem 仓的任务则是为联合利华搬运整托货物：DHL 用无人叉车承担基础货量，高峰可增加人工叉车。[1][2]",
+          "自主移动机器人（AMR）与自动导引车（AGV）是车辆类别，货到人则是把商品送到固定工位的作业方式。[11] 这两种仓库买的是不同能力：前者要缩短员工找货和往返的时间，后者要稳定释放托盘搬运能力。一张订单可以有多行，一行又可含多件；以托盘计量的设备也不能直接折算成拣选行数。项目评估应从订单明细和班次记录重建基线，把可交给机器人处理的货量单列。",
+          "下文的示例站点即使购入36台机器人，包装能力仍把出库限制在每小时600行；当75%的释放工时能从现金开支中扣除时，180万元投资的简单回收期才达到4.46年。吞吐和回收分别回答“能做多少”和“钱从哪里回来”。"
+        ],
+        "en": [
+          "One grocery order can contain canned food a cart can retrieve and fruit a person still needs to select. At Walmart’s Salem store in 2020, autonomous carts retrieved ambient, chilled and frozen goods; employees checked, bagged and handed over the orders. DHL’s Bornem warehouse in Belgium had a different job: automated forklifts moved the base load of Unilever pallets, with manual forklifts available for peaks. [1][2]",
+          "Autonomous mobile robot (AMR) and automated guided vehicle (AGV) describe vehicles. Goods to person describes a workflow: stock travels to a fixed station. [11] The Salem site was buying less walking and searching. Bornem was buying predictable pallet movements. One order may have several lines; one line may contain several units. Pallets do not translate into lines without an order profile. Build the baseline from order details and shift records, separating work the proposed system can actually handle.",
+          "In the illustrative site developed below, 36 robots still leave dispatch capped at 600 lines an hour by packing. A RMB1.8m investment pays back in 4.46 years if 75% of released labour hours reduce cash spending. Capacity and payback answer different questions: how much can leave the building, and which cost will disappear?"
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "三种流程，应在不同交接点计数",
+            "en": "Three workflows, three points of measurement"
+          },
+          "unit": {
+            "zh": "按行注明",
+            "en": "As indicated"
+          },
+          "columns": {
+            "zh": [
+              "流程",
+              "机器人与人员分工",
+              "首选验收指标"
+            ],
+            "en": [
+              "Workflow",
+              "Handoff",
+              "Primary measure"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "人到货辅助",
+                "员工取货，车辆接驳货箱",
+                "每付薪工时完成的合格订单行"
+              ],
+              [
+                "货到人",
+                "车送料箱或货架，员工在站内取货",
+                "峰值窗口移交包装的订单行/小时"
+              ],
+              [
+                "整托搬运",
+                "车辆接送托盘，异常或高峰由人补位",
+                "按时送达的托盘/班"
+              ]
+            ],
+            "en": [
+              [
+                "Assisted picking",
+                "Person picks; robot carries the tote",
+                "Correct lines per paid labour-hour"
+              ],
+              [
+                "Goods to person",
+                "Robot presents a tote or rack; person picks",
+                "Lines passed to packing per peak hour"
+              ],
+              [
+                "Pallet movement",
+                "Vehicle moves pallets; people handle overflow",
+                "On-time pallet moves per shift"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[1][2][3][5]；验收指标为本报告建议。",
+            "en": "[1][2][3][5]; acceptance measures proposed by the author."
+          },
+          "kind": "table",
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "公开案例中的三种吞吐口径",
+        "en": "What the published throughput figures actually measure"
+      },
+      "paragraphs": {
+        "zh": [
+          "荷兰 Venlo 仓的案例同时披露了三类数：GXO 和 Exotec 称，为 Guess 配置了127台机器人、8个货到人工位和200米输送线；项目每日处理4万至7万件，高峰最高每小时2,200个订单行。车数与工位数描述配置，件数描述日货量，订单行描述小时峰值。缺少平均每行件数、有效时长及订单组合，不能用其中一个数验证另外两个。[3]",
+          "Exotec 为迪卡侬列出的每小时3,000至4,000行，是欧洲七仓项目的典型设计能力。DHL 与 Locus 的五亿次则是跨站累计拣选，最后一亿次用时154日。前一个数字适合用来提问“报价配置覆盖什么负荷”，后一个适合说明方案已被反复使用。采用同一套技术的不同站点，也要用自己的高峰窗口核验交付。[4][5]"
+        ],
+        "en": [
+          "In Venlo, the Guess deployment has 127 robots, eight goods-to-person stations and 200 metres of conveyor. GXO and Exotec jointly report 40,000–70,000 pieces processed per day and peak capability of up to 2,200 order lines an hour. Fleet size describes the installation, daily pieces describe physical volume and peak lines describe a short capacity window. Reconciling the last two requires units per line, hours operated and the order mix. [3]",
+          "Exotec’s 3,000–4,000 lines an hour for Decathlon is a typical design capacity in a seven-warehouse European programme. DHL and Locus, by contrast, report 500 million cumulative network picks, the last 100 million taking 154 days. One figure helps a buyer question a proposed design; the other demonstrates repeated use. Neither sets the acceptance target for another site. [4][5]"
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "配置、峰值与累计量分开比较",
+            "en": "Comparing installed capacity, peak claims and cumulative activity"
+          },
+          "unit": {
+            "zh": "见各案例",
+            "en": "Site-specific"
+          },
+          "columns": {
+            "zh": [
+              "项目与来源",
+              "公开数据",
+              "适合验证的问题"
+            ],
+            "en": [
+              "Project and source",
+              "Reported measure",
+              "What it establishes"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "Guess / GXO + Exotec [3]",
+                "127台、8站；峰值最高2,200行/时",
+                "该仓已部署，峰值为合作方口径"
+              ],
+              [
+                "迪卡侬 / Exotec [4]",
+                "典型150–200台、7–13站；3,000–4,000行/时",
+                "供应商的典型配置和设计能力"
+              ],
+              [
+                "DHL / Locus [5]",
+                "跨仓累计5亿次；最后1亿次用时154日",
+                "合作部署持续使用的规模"
+              ]
+            ],
+            "en": [
+              [
+                "Guess / GXO + Exotec [3]",
+                "127 robots; 8 stations; up to 2,200 lines/h at peak",
+                "Deployment and partner-reported peak capability"
+              ],
+              [
+                "Decathlon / Exotec [4]",
+                "Typically 150–200 robots, 7–13 stations; 3,000–4,000 lines/h",
+                "Vendor’s typical installation and design capacity"
+              ],
+              [
+                "DHL / Locus [5]",
+                "500m network picks; final 100m in 154 days",
+                "Cumulative scale of use across the network"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[3] Venlo 运营方与供应商联合公告；[4] 设备商方案；[5] 合作方里程碑公告。",
+            "en": "[3] Joint Venlo release; [4] supplier description; [5] partner milestone announcement."
+          },
+          "kind": "table",
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "车队、工位与包装的容量瓶颈",
+        "en": "Finding the bottleneck across the fleet, stations and packing"
+      },
+      "paragraphs": {
+        "zh": [
+          "货到人系统包含取货、往返和工位排队。Lamballais等人的排队模型发现，工位位置会影响系统最高吞吐。[6] 因而预算中的单车循环时间，应取自代表性波次的任务开始至归位，并包含该任务中的等待；充电、故障或可用但尚未分配任务的时间需另行记录。",
+          "以一个示例站点为例：36台车，可用时间占排班时间90%；可用时间中80%用于订单拣选循环，其余时间包括补货任务和任务间空闲。每个拣选循环6分钟、平均移交2.5行，则车队能力为36×90%×80%×(60÷6)×2.5＝648行/小时。4个工位每站180行/小时，可处理720行；包装只能接收600行。如果每小时释放650行，连续两小时将积压100行。",
+          "只把车队扩大到45台，包装仍限制出库；若先将包装提升至720行/小时，原车队可交付648行，离650行目标只差2行。反过来，若实测平均循环时间延长到8分钟，原配置每小时只能交付486行。先区分包装排队和车辆在途等待，再决定扩哪一段。"
+        ],
+        "en": [
+          "A goods-to-person cycle includes retrieval, transport and time waiting at the station. A queueing study by Lamballais and colleagues found that station location affects maximum throughput. [6] Time a representative mission from assignment through return, counting waits within that cycle once. Log charging, breakdowns and idle time between missions separately.",
+          "Consider 36 robots, available for 90% of scheduled time and assigned to picking for 80% of available time; replenishment and inter-mission idling take the rest. At six minutes per cycle and 2.5 lines per cycle, the fleet can feed 36 × 0.90 × 0.80 × (60 ÷ 6) × 2.5 = 648 lines per hour. Four stations at 180 lines each could process 720, but packing can take only 600. Releasing 650 each hour for two hours creates a backlog of 100 lines.",
+          "Increasing the fleet to 45 leaves dispatch unchanged. Raising packing capacity to 720 instead releases 648 lines with the original fleet, two short of the 650-line target. If the observed robot cycle stretches to eight minutes, throughput falls to 486. Separate the packing queue from waits during robot missions before buying additional capacity."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "示例站点：包装先达到每小时600行的上限",
+            "en": "Illustrative site: packing becomes binding at 600 lines per hour"
+          },
+          "unit": {
+            "zh": "订单行/小时",
+            "en": "Order lines per hour"
+          },
+          "columns": {
+            "zh": [
+              "环节",
+              "能力或需求"
+            ],
+            "en": [
+              "Stage",
+              "Capacity or demand"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "车队可供",
+                "648"
+              ],
+              [
+                "工位可拣",
+                "720"
+              ],
+              [
+                "包装可接",
+                "600"
+              ],
+              [
+                "峰时需求",
+                "650"
+              ]
+            ],
+            "en": [
+              [
+                "Fleet supply",
+                "648"
+              ],
+              [
+                "Station capacity",
+                "720"
+              ],
+              [
+                "Packing capacity",
+                "600"
+              ],
+              [
+                "Peak demand",
+                "650"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算；完整参数见工作簿 Capacity。",
+            "en": "Author’s scenario; full assumptions in the Capacity worksheet."
+          },
+          "kind": "bar",
+          "values": [
+            648,
+            720,
+            600,
+            650
+          ],
+          "labels": {
+            "zh": [
+              "车队可供",
+              "工位可拣",
+              "包装可接",
+              "峰时需求"
+            ],
+            "en": [
+              "Fleet supply",
+              "Station capacity",
+              "Packing capacity",
+              "Peak demand"
+            ]
+          },
+          "after": 2
+        },
+        {
+          "title": {
+            "zh": "四种运行条件下，追加投入的边际效果",
+            "en": "How the same site responds to four changes"
+          },
+          "unit": {
+            "zh": "行/小时；单项变更",
+            "en": "Lines per hour; one change at a time"
+          },
+          "columns": {
+            "zh": [
+              "变更（其余同基准）",
+              "车队供给",
+              "可完成行数"
+            ],
+            "en": [
+              "Change from base",
+              "Fleet supply",
+              "Completed lines"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "仅配30台车",
+                540,
+                540
+              ],
+              [
+                "仅增至45台车",
+                810,
+                600
+              ],
+              [
+                "仅将包装升至720行/时",
+                648,
+                648
+              ],
+              [
+                "仅将循环延长至8分钟",
+                486,
+                486
+              ]
+            ],
+            "en": [
+              [
+                "30 robots only",
+                540,
+                540
+              ],
+              [
+                "45 robots only",
+                810,
+                600
+              ],
+              [
+                "Packing raised to 720/h",
+                648,
+                648
+              ],
+              [
+                "Cycle extended to 8 min",
+                486,
+                486
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算；完成量取车队、工位、包装和已释放需求的最低值。",
+            "en": "Author’s scenario; completions are the minimum of fleet, stations, packing and released demand."
+          },
+          "kind": "table",
+          "after": 3
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "仓储管理系统与履约验收",
+        "en": "Warehouse-system integration and peak acceptance"
+      },
+      "paragraphs": {
+        "zh": [
+          "DHL 在2026年4月披露，过去定制机器人与仓储管理系统（WMS）接口通常需6至8周；后来采用通用连接层，最快在3小时内复制已有接口，当时已在30座仓库启用该平台。[7] 这3小时指复用已验证连接，不含规划货位、培训人员和完成全仓爬坡。",
+          "现场要验的不是两套系统能否互发消息，而是一张真实订单能否只出一次货。订单释放、拣选确认、包装交接三个时点应保留同一订单行号；遇到缺货或中止，工作人员应有权查明该行是仍待处理，还是已完成并正在回传。用最近旺季的真实商品组合回放，再由操作员核对积压行数和库存差异。",
+          "建议把一段连续两小时的高峰波次写进验收条件，同时约定迟交行数、错拣率、恢复时间和未清积压的处理方式。例如每小时需650行而包装仅能接600行，签一项“设备可用率90%”并不能保障按时交货；若承运商截单前还有一小时，须检验能否在处理新订单的同时清掉那100行。"
+        ],
+        "en": [
+          "In April 2026 DHL reported that bespoke integrations with its warehouse management systems (WMS) had typically taken six to eight weeks. A common integration layer allowed a proven connection to be replicated in as little as three hours; the platform was then live at 30 warehouses. [7] Replicating a connection is a much narrower task than slotting goods, training operators and ramping up the whole site.",
+          "A practical test is whether one real order produces one shipment. Keep the same line identifier at release, pick confirmation and handoff to packing. When stock is missing or a task stops, staff should be able to tell whether a line is still open or already picked and awaiting confirmation. Replay the latest peak-season mix and reconcile physical stock against the list of outstanding lines.",
+          "Specify a continuous two-hour peak window alongside late lines, picking errors, recovery time and residual backlog. In the example, 90% equipment availability does not guarantee a 650-line commitment when packing handles only 600. If one hour remains before the carrier cutoff, acceptance should test whether the site can clear the 100 deferred lines while keeping up with new releases."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "三个验收场景及签收凭证",
+            "en": "Three acceptance tests and the records to retain"
+          },
+          "unit": {
+            "zh": "按测试场景",
+            "en": "By test scenario"
+          },
+          "columns": {
+            "zh": [
+              "测试场景",
+              "留存数据",
+              "合格依据"
+            ],
+            "en": [
+              "Test",
+              "Evidence",
+              "Acceptance basis"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "正常高峰",
+                "同一时窗的释放、确认、包装时间戳",
+                "按时完成的合格行数和截止时积压"
+              ],
+              [
+                "缺货或取消",
+                "订单行状态、库存调整与操作日志",
+                "实物和系统对账；无漏发、重发"
+              ],
+              [
+                "车队部分不可用",
+                "异常期间、恢复时间及转人工记录",
+                "高峰服务与恢复期限均达约定"
+              ]
+            ],
+            "en": [
+              [
+                "Peak wave",
+                "Release, pick and pack timestamps in one window",
+                "Correct lines on time; backlog at cutoff"
+              ],
+              [
+                "Short pick or cancellation",
+                "Line status, stock adjustment and operator log",
+                "Physical reconciliation; no lost or duplicate shipment"
+              ],
+              [
+                "Part of fleet unavailable",
+                "Time affected, recovery and manual fallback log",
+                "Peak service and recovery deadline both met"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[7] 为集成背景；场景、凭证和验收条件为本报告建议。",
+            "en": "[7] provides integration context; tests and acceptance evidence are the author’s proposals."
+          },
+          "kind": "table",
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "从节省步行到减少现金开支",
+        "en": "From shorter walks to cash savings"
+      },
+      "paragraphs": {
+        "zh": [
+          "Exotec 称，迪卡侬英国 Northampton 仓的拣选员日均步行距离从10公里降到1公里。[4] 步行减少让员工能在原班次内做更多事；是否节省现金，还要看外包工时、加班支出或原拟新增的班次是否真的减少。调去做盘点的员工仍在领薪，不能把整段工时计入还本。",
+          "示例仓每年有120万条适合自动化的订单行。假设同一作业范围内，原流程每付薪工时完成55行，改造后完成110行，两者均包括相应的拣选和搬运人员。每年释放约10,909工时。按每小时综合可避免成本64元、75%的工时可兑现，实际少支出52.36万元；再扣除每年12万元新增运维现金支出，年净节省40.36万元。",
+          "一次性投入180万元，其中车辆及充电设施120万元、工位和配套35万元、接口实施与培训25万元。以稳定运行后的净节省计算，简单回收期为4.46年。若客户只承诺三年货量，期末仍有58.91万元尚未回收；是否转仓或续约，应在合同里明确费用和责任。"
+        ],
+        "en": [
+          "Exotec reports that a picker at Decathlon’s Northampton warehouse went from walking ten kilometres per day to one. [4] Shorter walks can free time for other work. They reduce cash spending only if agency hours, overtime or a planned additional shift genuinely disappear. An employee reassigned to stocktaking is still on the payroll.",
+          "Assume 1.2 million eligible lines per year. Across the same picking and transport labour pool, the manual process completes 55 lines per paid hour and the automated operation 110. That frees about 10,909 hours annually. At a fully avoidable RMB64 per hour and 75% cash realisation, the annual labour saving is RMB523,636. Subtracting RMB120,000 of additional operating cost leaves RMB403,636.",
+          "The illustrative RMB1.8m investment comprises RMB1.20m for robots and charging, RMB0.35m for stations and ancillary equipment, and RMB0.25m for integration and training. Simple payback from stable operation is 4.46 years. If the customer commits volume for only three years, RMB589,091 remains unrecovered at expiry. Relocation costs and renewal responsibilities therefore belong in the contract."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "同样的释放工时，只有一部分成为现金",
+            "en": "Only part of released labour time becomes cash"
+          },
+          "unit": {
+            "zh": "人民币万元/年",
+            "en": "RMB 10,000 per year"
+          },
+          "columns": {
+            "zh": [
+              "项目",
+              "金额"
+            ],
+            "en": [
+              "Item",
+              "Amount"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "全部释放工时的成本",
+                69.82
+              ],
+              [
+                "可兑现的人工节省",
+                52.36
+              ],
+              [
+                "新增年度运维费",
+                12
+              ],
+              [
+                "扣运维后净节省",
+                40.36
+              ]
+            ],
+            "en": [
+              [
+                "Value of all released hours",
+                69.82
+              ],
+              [
+                "Realised labour saving",
+                52.36
+              ],
+              [
+                "Added operating cost",
+                12
+              ],
+              [
+                "Net cash saving",
+                40.36
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算；运维为正数列示的支出；最后一项为52.36减12.00。",
+            "en": "Author’s scenario; operating cost is shown as a positive outlay. Net saving is 52.36 less 12.00."
+          },
+          "kind": "bar",
+          "values": [
+            69.82,
+            52.36,
+            12,
+            40.36
+          ],
+          "labels": {
+            "zh": [
+              "全部释放工时的成本",
+              "可兑现的人工节省",
+              "新增年度运维费",
+              "扣运维后净节省"
+            ],
+            "en": [
+              "Value of all released hours",
+              "Realised labour saving",
+              "Added operating cost",
+              "Net cash saving"
+            ]
+          },
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "五年回本所需的货量与排班调整",
+        "en": "The volume and staffing conditions for a five-year payback"
+      },
+      "paragraphs": {
+        "zh": [
+          "示例站点分300个工作日、每天8小时运营，120万行对应每小时平均500行，比600行的稳定处理上限低。但均值掩盖了高峰积压，经营模型必须同时满足旺季交付和年度可兑现货量两个条件。按基准效率，若一年只能承接90万行、工时兑现率仍为75%，回收期将由4.46年延长至6.60年。",
+          "若目标是在五年内回收180万元，每年至少要留下36万元净节省。从人工节省中扣除12万元运维后，需有48万元的人工预算真正退出。照基准货量计算，工时兑现率至少须为68.75%；照75%的兑现率计算，至少需要每年110万行适配订单。可要求运营方提供排班表、外包采购额与最近旺季的可用订单明细，再核对是否达到这两个门槛。",
+          "Locus 披露，西班牙 Makro 项目有95台常驻车及28台季节增配车。[8] 对于高峰短、基础流量不足的仓库，租用旺季增量是购买固定车队以外的方案。比较租买时，要把服务费、最低租期、调拨运输费与部署费放进同一时间表；供应商未披露该项目价格，因此此处未给该项目测算回报。"
+        ],
+        "en": [
+          "The site works 300 eight-hour days. Its 1.2m eligible lines average 500 per hour, below the 600-line steady-state limit, yet the peak example still creates a queue. A viable project needs both timely peak fulfilment and enough yearly volume. At 900,000 lines and the same 75% cash realisation, payback lengthens from 4.46 to 6.60 years.",
+          "Recovering RMB1.8m in five years requires RMB360,000 of annual net savings. With RMB120,000 of extra annual operating cost, RMB480,000 must actually leave the labour budget. At base volume, at least 68.75% of released hours must turn into cash; at 75% realisation, at least 1.10m eligible lines are needed each year. Staffing rosters, agency invoices and last season’s eligible orders can test these thresholds.",
+          "Locus describes the Makro deployment in Spain as 95 permanent robots plus 28 seasonal units. [8] A site with short peaks can lease the marginal fleet rather than own it year-round. Compare service fees, minimum terms, transfers and installation on the same timeline. Locus did not disclose the contract price, so this case provides a fleet design rather than a reported return."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "年度适配货量与排班兑现率对回收期的影响",
+            "en": "Payback by eligible volume and share of hours monetised"
+          },
+          "unit": {
+            "zh": "年；列为工时兑现率",
+            "en": "Years; columns show cash realisation"
+          },
+          "columns": {
+            "zh": [
+              "年适配订单行",
+              "50%",
+              "75%",
+              "100%"
+            ],
+            "en": [
+              "Eligible lines per year",
+              "50%",
+              "75%",
+              "100%"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "90万",
+                12.69,
+                6.6,
+                4.46
+              ],
+              [
+                "120万",
+                7.86,
+                4.46,
+                3.11
+              ],
+              [
+                "132万",
+                6.82,
+                3.95,
+                2.78
+              ]
+            ],
+            "en": [
+              [
+                "0.90m",
+                12.69,
+                6.6,
+                4.46
+              ],
+              [
+                "1.20m",
+                7.86,
+                4.46,
+                3.11
+              ],
+              [
+                "1.32m",
+                6.82,
+                3.95,
+                2.78
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算；各格均保持工资、单位工效、资本支出与年度运维不变。",
+            "en": "Author’s scenario; pay rate, labour productivity, capital cost and annual operating cost held constant."
+          },
+          "kind": "table",
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "供应商的签约、验收与回款",
+        "en": "When the supplier’s orders turn into revenue and cash"
+      },
+      "paragraphs": {
+        "zh": [
+          "极智嘉2026年上半年新签订单23.848亿元，其中订阅服务订单1.557亿元；同期集团营业收入12.839亿元、毛利4.599亿元，净亏损1.765亿元。[10] 新签订单可来自本期签署、以后实施的项目，而当期收入也可能来自以前年度的合同。两数相除不是当期验收率，相减也不是在手订单增加额。",
+          "2025年年报把客户验收列为机器人解决方案销售的重要收入确认依据。附注4按确认时点另行列示：集团全年30.507亿元收入在某一时点确认，1.203亿元在一段时间内确认。[9] 这是会计确认口径，与2026年上半年“订阅服务新签订单”分属不同期间和分类，不能相互替代。",
+          "账款还要再往后追。2026年6月底，极智嘉应收贸易款及应收票据净额为11.135亿元，高于2025年底的9.582亿元。[10] 要判断订单增长是否带来现金，应按签约批次核对安装进度、验收款及逾期账龄。对仓库客户而言，同样的节点也能用于安排预付款、性能考核款和质保尾款。"
+        ],
+        "en": [
+          "Geekplus reported RMB2,384.8m of new orders in H1 2026, including RMB155.7m of subscription-service orders. Group revenue was RMB1,283.9m, gross profit RMB459.9m and net loss RMB176.5m. [10] A new order can be delivered later, while current sales may come from earlier contracts. Dividing sales by new orders does not give an acceptance rate; subtracting one from the other does not measure the change in backlog.",
+          "The 2025 audit highlights customer acceptance as an important trigger for recognising robotics-solution sales. Note 4 separately classifies RMB3,050.7m of group revenue as recognised at a point in time and RMB120.3m over time. [9] Revenue timing is an accounting classification. It cannot be substituted for the following half-year’s subscription order intake.",
+          "At June 2026, net trade and bill receivables were RMB1,113.5m, against RMB958.2m in December 2025. [10] To track cash conversion, follow each contract cohort through installation, customer sign-off, invoicing and overdue balances. The same milestones help a buyer structure its deposit, performance payment and warranty retention."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "极智嘉：订单、财务结果与应收余额",
+            "en": "Geekplus: order intake, reported results and outstanding receivables"
+          },
+          "unit": {
+            "zh": "人民币百万元",
+            "en": "RMB million"
+          },
+          "columns": {
+            "zh": [
+              "口径",
+              "2026年上半年或期末",
+              "对照数与期间"
+            ],
+            "en": [
+              "Measure",
+              "H1 2026 or June-end",
+              "Comparator and period"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "新签订单",
+                2384.8,
+                "同比增长35.5%"
+              ],
+              [
+                "其中：订阅服务新签",
+                155.7,
+                "同比增长超过75%"
+              ],
+              [
+                "收入",
+                1283.9,
+                "1,024.7（2025年上半年）"
+              ],
+              [
+                "毛利",
+                459.9,
+                "359.9（2025年上半年）"
+              ],
+              [
+                "净利润（负数为亏损）",
+                -176.5,
+                "−48.0（2025年上半年）"
+              ],
+              [
+                "应收贸易款及票据净额",
+                1113.5,
+                "958.2（2025年末）"
+              ]
+            ],
+            "en": [
+              [
+                "New signed orders",
+                2384.8,
+                "Up 35.5% year on year"
+              ],
+              [
+                "Of which: subscription orders",
+                155.7,
+                "Up over 75% year on year"
+              ],
+              [
+                "Revenue",
+                1283.9,
+                "1,024.7 (H1 2025)"
+              ],
+              [
+                "Gross profit",
+                459.9,
+                "359.9 (H1 2025)"
+              ],
+              [
+                "Net profit (negative = loss)",
+                -176.5,
+                "−48.0 (H1 2025)"
+              ],
+              [
+                "Net trade and bill receivables",
+                1113.5,
+                "958.2 (Dec 2025)"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[10] 极智嘉中期业绩公告，第1–3、24–25页；为集团口径。",
+            "en": "[10] Geekplus interim results, pp. 1–3 and 24–25; group figures."
+          },
+          "kind": "table",
+          "after": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "行业展望：多仓复制与弹性运力",
+        "en": "Outlook: repeatable deployments and flexible peak capacity"
+      },
+      "paragraphs": {
+        "zh": [
+          "迪卡侬项目提供了一组可以长期追踪的迹象：据 Exotec 披露，七仓方案使用相同的软件代码，法国 Ferrières 仓已追加13台机器人。DHL 则披露了三十个已采用统一集成平台的仓库。[4][7] 两家公司描述的是不同场景，但都指向一个采购问题：第二个站点还能避免多少重复实施工作？",
+          "我们的判断是，仓储机器人的下一轮扩张更可能先发生在三类客户：同类订单在多仓重复出现、既有订单足以覆盖基础班次、旺季可通过租赁或人工补位的客户。条件若得到满足，新增车辆的价值在于把已验证流程复制到更多货量。若包装或补货持续排队，或客户只愿承诺短期货量，单纯扩车很难改善回收。",
+          "对运营方，下一次采购应从最忙时段的逾期行数、每付薪工时的合格行数以及现金排班三张表开始。对跟踪供应商的人，同一客户在第二站点的验收时间、单位部署费用与按期回款，比笼统的出货总数更能说明扩张质量。"
+        ],
+        "en": [
+          "Exotec reports that the seven-site Decathlon programme shares one software codebase and that Ferrières in France has already added 13 robots. DHL separately reports a common integration platform live in 30 warehouses. [4][7] These are different deployments, but they pose the same purchasing question: how much engineering can the next site avoid repeating?",
+          "We expect the strongest candidates for expansion to be customers whose sites share order profiles, whose base load supports steady shifts and whose peaks can be covered by leasing or manual overflow. Under those conditions, the next robots extend a proven workflow to more volume. Persistent packing or replenishment queues and short volume commitments weaken the case for fleet expansion.",
+          "For an operator, the next purchasing decision starts with three records: late lines at peak, correct lines per paid labour-hour and shifts that can genuinely come off the budget. For a supplier’s investors, time to acceptance, deployment cost per comparable site and collections on schedule reveal more about repeatability than total shipments alone."
+        ]
+      },
+      "exhibits": [
+        {
+          "title": {
+            "zh": "未来可验证的三项判断",
+            "en": "Three forward-looking tests"
+          },
+          "unit": {
+            "zh": "依指标定义",
+            "en": "Indicator-specific"
+          },
+          "columns": {
+            "zh": [
+              "判断",
+              "跟踪指标",
+              "出现何种情况需下调预期"
+            ],
+            "en": [
+              "Proposition",
+              "Leading indicator",
+              "Signal to revise the view"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "同类仓可复用接口",
+                "第二站上线至验收的天数、工程工时",
+                "定制费用、工期不降，且订单结构相近"
+              ],
+              [
+                "旺季用弹性运力更合算",
+                "旺季租金总额、避免的加班费、迟交行数",
+                "租期过长或临时增车后包装仍堵塞"
+              ],
+              [
+                "复购能改善供应商现金流",
+                "同批次验收、续约与实际回款",
+                "订单增长但逾期余额与实施周期同时上升"
+              ]
+            ],
+            "en": [
+              [
+                "Integration can be reused",
+                "Time from go-live to acceptance; engineering hours",
+                "Comparable sites still need similar cost and time"
+              ],
+              [
+                "Flexible peak capacity pays",
+                "Seasonal fees, overtime avoided, late lines",
+                "Long minimum term or unchanged packing queues"
+              ],
+              [
+                "Repeat orders improve cash flow",
+                "Cohort acceptance, renewals and cash received",
+                "Orders grow while overdue balances and lead times rise"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[3][4][7][8][10]；跟踪指标和下调条件为本报告判断。",
+            "en": "[3][4][7][8][10]; indicators and downside conditions are the author’s assessment."
+          },
+          "kind": "table",
+          "after": 2
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "org": "Walmart",
+      "title": {
+        "zh": "Salem 门店 Alphabot 生鲜自提项目",
+        "en": "How Walmart’s Alphabot is Helping to Revolutionize Online Grocery Pickup and Delivery"
+      },
+      "url": "https://corporate.walmart.com/news/2020/01/08/how-walmarts-alphabot-is-helping-to-revolutionize-online-grocery-pickup-and-delivery",
+      "locator": {
+        "zh": "运营方报道；开头三段及生鲜人工挑选说明",
+        "en": "Retailer account; opening three paragraphs and hand-picking of fresh items"
+      },
+      "date": "2020-01-08"
+    },
+    {
+      "id": 2,
+      "org": "DHL Group",
+      "title": {
+        "zh": "比利时 Bornem 仓：联合利华托盘搬运",
+        "en": "Autonomous Rocla Vehicles for Unilever’s Warehouse Operations"
+      },
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2022/dhl-supply-chain-deploys-first-commercial-fleet-autonomous-rocla-vehicles-logisnext-solutions-unilevers-warehouse-operations-mainland-europe.html",
+      "locator": {
+        "zh": "运营方披露；首段及基础托盘量、人工补峰段",
+        "en": "Operator release; highlights and base-load / manual overflow discussion"
+      },
+      "date": "2022-03-24"
+    },
+    {
+      "id": 3,
+      "org": "GXO Logistics / Exotec",
+      "title": {
+        "zh": "荷兰 Venlo 仓为 Guess 提供的货到人系统",
+        "en": "GXO and Exotec Partner to Advance Fashion Fulfillment for Guess"
+      },
+      "url": "https://gxo.com/de/news_article/gxo-exotec-guess-fashion-fulfillment-netherlands/",
+      "locator": {
+        "zh": "运营方与设备商联合发布；配置、日处理量和峰值小时段",
+        "en": "Joint operator / supplier release; configuration, daily pieces and peak lines"
+      },
+      "date": "2026-09-17"
+    },
+    {
+      "id": 4,
+      "org": "Exotec",
+      "title": {
+        "zh": "迪卡侬欧洲 Skyfleet 多仓项目",
+        "en": "Decathlon Scales European Logistics with Exotec’s Skyfleet Multi-Site Automation Program"
+      },
+      "url": "https://www.exotec.com/en-gb/news/decathlon-automates-seven-sites-with-exotec-skyfleet-program/",
+      "locator": {
+        "zh": "设备商披露；典型配置、Northampton 步行距离及 Ferrières 增车",
+        "en": "Supplier release; typical configuration, Northampton walking distance and extra robots at Ferrières"
+      },
+      "date": "2026-03-24"
+    },
+    {
+      "id": 5,
+      "org": "DHL Group / Locus Robotics",
+      "title": {
+        "zh": "DHL 与 Locus 累计五亿次拣选",
+        "en": "DHL Supply Chain Passes 500 Million Picks Using Locus AMRs"
+      },
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2024/dhl-supply-chain-passes-unprecedented-500-million-picks-milestone-using-locus-robotics-autonomous-mobile-robots.html",
+      "locator": {
+        "zh": "合作披露；2024年5月18日里程碑及最近一亿次用时",
+        "en": "Partner disclosure; 18 May 2024 milestone and time for last 100 million picks"
+      },
+      "date": "2024-06-14"
+    },
+    {
+      "id": 6,
+      "org": "T. Lamballais, D. Roy, M.B.M. de Koster",
+      "title": {
+        "zh": "移动货架拣选系统的性能估计",
+        "en": "Estimating Performance in a Robotic Mobile Fulfillment System"
+      },
+      "url": "https://pure.eur.nl/en/publications/estimating-performance-in-a-robotic-mobile-fulfillment-system/",
+      "locator": {
+        "zh": "原始论文，EJOR 256(3), 976–990；摘要及工位布局结果",
+        "en": "Original paper, EJOR 256(3), 976–990; abstract and workstation-location result"
+      },
+      "date": "2017-02-01"
+    },
+    {
+      "id": 7,
+      "org": "DHL",
+      "title": {
+        "zh": "机器人与仓储管理系统的统一集成层",
+        "en": "Robot Integration Platform: One Layer for Many Robots"
+      },
+      "url": "https://www.dhl.com/global-en/delivered/innovation/so-many-robots-one-simple-integration-layer.html",
+      "locator": {
+        "zh": "运营方报道；From then to now 和 Faster deployments 两节",
+        "en": "Operator account; sections ‘From then to now’ and ‘Faster deployments’"
+      },
+      "date": "2026-04"
+    },
+    {
+      "id": 8,
+      "org": "Locus Robotics",
+      "title": {
+        "zh": "西班牙 Makro 项目的常驻与季节车队",
+        "en": "DHL Makro Boosts Productivity 120% with Locus Robots"
+      },
+      "url": "https://locusrobotics.com/customers/dhl-makro/",
+      "locator": {
+        "zh": "设备商案例；The Solution，95台常驻、28台季节增配",
+        "en": "Supplier case study, ‘The Solution’: 95 permanent and 28 seasonal robots"
+      },
+      "date": "2026-12-24 访问 / accessed"
+    },
+    {
+      "id": 9,
+      "org": "Geekplus / HKEX",
+      "title": {
+        "zh": "极智嘉2025年年报",
+        "en": "Beijing Geekplus Technology: Annual Report 2025"
+      },
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042303218.pdf",
+      "locator": {
+        "zh": "印刷页87–88、96、119；审计关键事项、现金流量表、附注4(a)",
+        "en": "Printed pp. 87–88, 96 and 119: key audit matter, cash flows, Note 4(a)"
+      },
+      "date": "2026-04-23"
+    },
+    {
+      "id": 10,
+      "org": "Geekplus / HKEX",
+      "title": {
+        "zh": "极智嘉2026年中期业绩公告",
+        "en": "Interim Results Announcement for the Six Months Ended June 30, 2026"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082803684.pdf",
+      "locator": {
+        "zh": "公告页1–3、24–25；经营财务比较、新签订单、应收款",
+        "en": "pp. 1–3, 24–25: comparative results, new signed orders and receivables"
+      },
+      "date": "2026-08-28"
+    },
+    {
+      "id": 11,
+      "org": "ISO",
+      "title": {
+        "zh": "ISO 3691-4:2023：无人驾驶工业车辆及其系统",
+        "en": "ISO 3691-4:2023: Driverless Industrial Trucks and Their Systems"
+      },
+      "url": "https://www.iso.org/standard/83545.html",
+      "locator": {
+        "zh": "公开摘要首段及无人驾驶工业车辆示例；仅用于术语界定",
+        "en": "Public abstract, opening and examples of driverless vehicles; terminology only"
+      },
+      "date": "2023-06"
+    }
+  ],
+  "scope": {
+    "zh": "研究覆盖民用仓内拣选与托盘搬运。案例按发布主体和计量单位呈现；订单行指同一订单内某个商品规格的一行，可含多件。测算采用稳定负荷下的平均参数，供逐环节筛查瓶颈。收益按税前、未折现的增量现金口径估算，假定规模与节省均匀实现；实施工期、利息、税费、残值、额外销售及未经落实的减员收益均未计入。",
+    "en": "This report covers picking and pallet movements inside civilian warehouses. Site evidence is attributed to its publisher and retains its original unit. An order line is one item entry on an order and can contain several units. The capacity model uses steady-load averages to screen for bottlenecks. Payback uses uniform pre-tax incremental cash flows without discounting; implementation time, financing, taxes, residual value, incremental sales and uncommitted headcount reductions are excluded."
+  },
+  "workbook": [
+    {
+      "name": "Capacity",
+      "rows": [
+        [
+          "参数 / Parameter",
+          "数值 / Value",
+          "单位 / Unit",
+          "含义 / Basis"
+        ],
+        [
+          "车队数 / Fleet size",
+          36,
+          "台 / robots",
+          "示例输入 / illustrative input"
+        ],
+        [
+          "计划可用率 / Availability",
+          0.9,
+          "小数 / fraction",
+          "可执行任务小时÷排班小时；充电和停机已扣除 / net of charging and downtime"
+        ],
+        [
+          "可用时间用于拣选 / Pick-cycle share",
+          0.8,
+          "小数 / fraction",
+          "拣选循环小时÷可用小时，另计补货及任务间空闲 / excludes replenishment and idle time between picks"
+        ],
+        [
+          "平均往返循环 / Mean full cycle",
+          6,
+          "分钟 / minutes",
+          "从派单到归位，含循环内排队 / includes in-mission queues"
+        ],
+        [
+          "每循环订单行 / Lines per cycle",
+          2.5,
+          "行 / lines",
+          "一次货物呈现的有效订单行 / confirmed lines per presentation"
+        ],
+        [
+          "工位数 / Active stations",
+          4,
+          "个 / stations",
+          "示例输入 / illustrative input"
+        ],
+        [
+          "单站能力 / Lines per station-hour",
+          180,
+          "行/小时 / lines/h",
+          "有供料时可持续的站点能力 / sustained when fed"
+        ],
+        [
+          "包装能力 / Packing capacity",
+          600,
+          "行/小时 / lines/h",
+          "按订单组合将包装能力折为行 / expressed in matched order lines"
+        ],
+        [
+          "峰时释放 / Peak release",
+          650,
+          "行/小时 / lines/h",
+          "示例输入 / illustrative input"
+        ],
+        [
+          "持续高峰 / Peak duration",
+          2,
+          "小时 / hours",
+          "由零积压开始 / no starting backlog"
+        ],
+        [
+          "车队拣选供给 / Fleet line supply",
+          "=B2*B3*B4*(60/B5)*B6",
+          "行/小时 / lines/h",
+          "效率、可用率及任务时间占比均只扣一次 / each factor used once"
+        ],
+        [
+          "工位合计 / Station capacity",
+          "=B7*B8",
+          "行/小时 / lines/h",
+          ""
+        ],
+        [
+          "持续处理上限 / Process capacity",
+          "=MIN(B12,B13,B9)",
+          "行/小时 / lines/h",
+          "不含需求约束 / before demand cap"
+        ],
+        [
+          "实际可完成 / Feasible output",
+          "=MIN(B14,B10)",
+          "行/小时 / lines/h",
+          ""
+        ],
+        [
+          "高峰结束时积压 / Closing backlog",
+          "=MAX(0,B10-B15)*B11",
+          "行 / lines",
+          ""
+        ],
+        [
+          "工作日 / Operating days",
+          300,
+          "天/年 / days per year",
+          ""
+        ],
+        [
+          "每日作业时长 / Operating hours per day",
+          8,
+          "时/日 / hours/day",
+          ""
+        ],
+        [
+          "年持续处理上限 / Annual capacity",
+          "=B14*B17*B18",
+          "行/年 / lines/year",
+          "稳定能力上限；不保证截单前及时处理 / capacity, not proof of on-time fulfilment"
+        ],
+        [
+          "变更情景 / Scenario",
+          "车队 / Fleet",
+          "循环分钟 / min",
+          "包装行/时 / Packing",
+          "车队行/时 / Fleet supply",
+          "完成行/时 / Output"
+        ],
+        [
+          "配30台 / 30 robots",
+          30,
+          "=$B$5",
+          "=$B$9",
+          "=B21*$B$3*$B$4*60/C21*$B$6",
+          "=MIN(E21,$B$13,D21,$B$10)"
+        ],
+        [
+          "配45台 / 45 robots",
+          45,
+          "=$B$5",
+          "=$B$9",
+          "=B22*$B$3*$B$4*60/C22*$B$6",
+          "=MIN(E22,$B$13,D22,$B$10)"
+        ],
+        [
+          "提升包装 / More packing",
+          "=$B$2",
+          "=$B$5",
+          720,
+          "=B23*$B$3*$B$4*60/C23*$B$6",
+          "=MIN(E23,$B$13,D23,$B$10)"
+        ],
+        [
+          "循环延长 / Slower cycle",
+          "=$B$2",
+          8,
+          "=$B$9",
+          "=B24*$B$3*$B$4*60/C24*$B$6",
+          "=MIN(E24,$B$13,D24,$B$10)"
+        ]
+      ]
+    },
+    {
+      "name": "Payback",
+      "rows": [
+        [
+          "参数 / Parameter",
+          "数值 / Value",
+          "单位 / Unit",
+          "假设或含义 / Basis"
+        ],
+        [
+          "年适配需求 / Eligible demand",
+          1200000,
+          "行/年 / lines/year",
+          "示例输入 / illustrative input"
+        ],
+        [
+          "持续可处理量 / Accessible volume",
+          "=MIN(B2,Capacity!B19)",
+          "行/年 / lines/year",
+          "取需求与稳定年产能之小值；仍需满足高峰 / bounded by annual capacity, subject to peak test"
+        ],
+        [
+          "人工工效 / Manual line productivity",
+          55,
+          "行/付薪工时 / lines per paid hour",
+          "同一拣选+搬运作业范围 / same pick-and-move labour boundary"
+        ],
+        [
+          "改造后工效 / Automated line productivity",
+          110,
+          "行/付薪工时 / lines per paid hour",
+          "与工位小时不同；含范围内全部付薪工时 / all paid hours, not workstation hours"
+        ],
+        [
+          "可避免的综合时薪 / Avoidable hourly cost",
+          64,
+          "人民币元/时 / RMB per hour",
+          "示例输入 / illustrative input"
+        ],
+        [
+          "工时转现金比例 / Cash realisation",
+          0.75,
+          "小数 / fraction",
+          "确实退出预算的减少工时比例 / released hours actually removed from budget"
+        ],
+        [
+          "年度增量运维 / Incremental running cost",
+          120000,
+          "人民币元/年 / RMB per year",
+          "能源、维保及软件等 / power, maintenance and software"
+        ],
+        [
+          "车辆与充电 / Robots and charging",
+          1200000,
+          "人民币元 / RMB",
+          "示例成本并非报价 / illustrative cost, not a quote"
+        ],
+        [
+          "工位及配套 / Stations and ancillary",
+          350000,
+          "人民币元 / RMB",
+          ""
+        ],
+        [
+          "接口、实施与培训 / Integration and training",
+          250000,
+          "人民币元 / RMB",
+          ""
+        ],
+        [
+          "初始总投资 / Total investment",
+          "=SUM(B9:B11)",
+          "人民币元 / RMB",
+          ""
+        ],
+        [
+          "改造前付薪工时 / Manual hours",
+          "=B3/B4",
+          "时/年 / hours/year",
+          ""
+        ],
+        [
+          "改造后付薪工时 / Automated hours",
+          "=B3/B5",
+          "时/年 / hours/year",
+          ""
+        ],
+        [
+          "释放工时 / Released hours",
+          "=B13-B14",
+          "时/年 / hours/year",
+          ""
+        ],
+        [
+          "全部释放工时价值 / Value of released hours",
+          "=B15*B6",
+          "人民币元/年 / RMB per year",
+          ""
+        ],
+        [
+          "可兑现节省 / Realised labour saving",
+          "=B16*B7",
+          "人民币元/年 / RMB per year",
+          ""
+        ],
+        [
+          "净现金节省 / Net cash saving",
+          "=B17-B8",
+          "人民币元/年 / RMB per year",
+          ""
+        ],
+        [
+          "简单回收期 / Simple payback",
+          "=IF(B18>0,B12/B18,\"No payback\")",
+          "年 / years",
+          "从稳定运行起算，静态税前 / from steady operation, pre-tax, undiscounted"
+        ],
+        [
+          "承诺期 / Contract term",
+          3,
+          "年 / years",
+          "无转仓残值和合同续期 / no relocation value or renewal"
+        ],
+        [
+          "到期未收回 / Unrecovered at expiry",
+          "=MAX(0,B12-B18*B20)",
+          "人民币元 / RMB",
+          ""
+        ],
+        [
+          "目标回收期 / Target payback",
+          5,
+          "年 / years",
+          ""
+        ],
+        [
+          "给定货量所需兑现率 / Required realisation",
+          "=IF(B16>0,(B12/B22+B8)/B16,\"N/A\")",
+          "小数 / fraction",
+          ""
+        ],
+        [
+          "给定兑现率所需年订单行 / Required annual lines",
+          "=IF((1/B4-1/B5)*B6*B7>0,(B12/B22+B8)/((1/B4-1/B5)*B6*B7),\"N/A\")",
+          "行/年 / lines/year",
+          "若高于年可处理量则目标不可行 / must fit annual capacity"
+        ],
+        [
+          "平均每小时负荷 / Mean hourly load",
+          "=B3/(Capacity!B17*Capacity!B18)",
+          "行/小时 / lines/h",
+          ""
+        ],
+        [
+          "未满足的适配需求 / Unserved eligible demand",
+          "=MAX(0,B2-B3)",
+          "行/年 / lines/year",
+          "模型不计丢单或补班成本 / lost sales and extra shifts not valued"
+        ]
+      ]
+    },
+    {
+      "name": "Sensitivity",
+      "rows": [
+        [
+          "年货量 / Eligible demand (lines)",
+          "50%",
+          "75%",
+          "100%"
+        ],
+        [
+          "兑现率 / Cash realisation",
+          0.5,
+          0.75,
+          1
+        ],
+        [
+          900000,
+          "=IF((MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A3,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8),\"No payback\")"
+        ],
+        [
+          1200000,
+          "=IF((MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A4,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8),\"No payback\")"
+        ],
+        [
+          1320000,
+          "=IF((MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*B$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*C$2-Payback!$B$8),\"No payback\")",
+          "=IF((MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8)>0,Payback!$B$12/(MIN($A5,Capacity!$B$19)*(1/Payback!$B$4-1/Payback!$B$5)*Payback!$B$6*D$2-Payback!$B$8),\"No payback\")"
+        ],
+        [
+          "单位 / Unit",
+          "各格为简单回收年数。Cells show years to simple payback."
+        ],
+        [
+          "说明 / Basis",
+          "各格取年适配货量与年持续处理能力之小值。Volumes are capped at steady annual capacity."
+        ]
+      ]
+    }
+  ]
+}

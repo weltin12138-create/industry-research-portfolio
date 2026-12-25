@@ -1,0 +1,8 @@
+﻿平台 / Platform,每节点GPU数 / GPUs,GB/GPU,台数示例 / Nodes,GB/node,总TB / Fleet TB,峰值TB/s/卡 / Peak,证据及假设 / Basis
+HGX H200 SXM,8,141,100,=B2*C2,=D2*E2/1000,4.8,[1] Table 1; 100 nodes illustrative
+HGX B200 SXM,8,180,100,=B3*C3,=D3*E3/1000,8,[1] Table 1; up to 8 TB/s
+HGX B300 SXM,8,288,100,=B4*C4,=D4*E4/1000,8,[1] Tables 1–2; up to 8 TB/s
+EC2 P7-Rubin,8,252,100,=B5*C5,=D5*E5/1000,16,"[2] Eight-GPU instance, up to 16 TB/s"
+P7-VeraRubin UltraServer,72,288,100,=B6*C6,=D6*E6/1000,19.2,"[2] 72-GPU system, up to 19.2 TB/s"
+"B300 vs B200, demand gain (%)",,,,,=(F4/F3-1)*100
+Using wrong per-GPU capacity on P7-Rubin: overstatement (%),,,,,=(C6/C5-1)*100

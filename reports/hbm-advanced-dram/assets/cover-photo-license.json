@@ -1,0 +1,25 @@
+{
+  "title": "AMD Fiji GPU package with GPU, HBM memory and interposer.jpg",
+  "creator": "C. Spille/pcgameshardware.de",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AMD_Fiji_GPU_package_with_GPU,_HBM_memory_and_interposer.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/AMD_Fiji_GPU_package_with_GPU%2C_HBM_memory_and_interposer.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "context_zh": "AMD Fiji图形处理器与早期HBM堆栈实拍，2015年。",
+  "context_en": "AMD Fiji graphics processor with an early generation of HBM stacks, photographed in 2015.",
+  "cropped_dimensions": [
+    1750,
+    1171
+  ],
+  "original_dimensions": [
+    3872,
+    2592
+  ],
+  "original_sha256": "9394dd142e1971b8575d3a967ac69d89a1069e77bd89d9bfa4b81a7d5a0237c1",
+  "cropped_sha256": "23f9fa9253cd490b31d1ff4dfeb6253d694da3df2b34f9e6d537ea2a13eac37d",
+  "original_filename": "cover.jpg",
+  "changes": "Proportional resizing only; no crop. Original licence retained.",
+  "changes_zh": "原图等比缩放，未裁切；沿用原许可。",
+  "changes_en": "Proportional resizing only, no crop; original licence retained.",
+  "verified_on": "2026-12-24"
+}

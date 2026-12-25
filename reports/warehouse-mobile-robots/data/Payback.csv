@@ -1,0 +1,26 @@
+﻿参数 / Parameter,数值 / Value,单位 / Unit,假设或含义 / Basis
+年适配需求 / Eligible demand,1200000,行/年 / lines/year,示例输入 / illustrative input
+持续可处理量 / Accessible volume,"=MIN(B2,Capacity!B19)",行/年 / lines/year,"取需求与稳定年产能之小值；仍需满足高峰 / bounded by annual capacity, subject to peak test"
+人工工效 / Manual line productivity,55,行/付薪工时 / lines per paid hour,同一拣选+搬运作业范围 / same pick-and-move labour boundary
+改造后工效 / Automated line productivity,110,行/付薪工时 / lines per paid hour,"与工位小时不同；含范围内全部付薪工时 / all paid hours, not workstation hours"
+可避免的综合时薪 / Avoidable hourly cost,64,人民币元/时 / RMB per hour,示例输入 / illustrative input
+工时转现金比例 / Cash realisation,0.75,小数 / fraction,确实退出预算的减少工时比例 / released hours actually removed from budget
+年度增量运维 / Incremental running cost,120000,人民币元/年 / RMB per year,"能源、维保及软件等 / power, maintenance and software"
+车辆与充电 / Robots and charging,1200000,人民币元 / RMB,"示例成本并非报价 / illustrative cost, not a quote"
+工位及配套 / Stations and ancillary,350000,人民币元 / RMB,
+接口、实施与培训 / Integration and training,250000,人民币元 / RMB,
+初始总投资 / Total investment,=SUM(B9:B11),人民币元 / RMB,
+改造前付薪工时 / Manual hours,=B3/B4,时/年 / hours/year,
+改造后付薪工时 / Automated hours,=B3/B5,时/年 / hours/year,
+释放工时 / Released hours,=B13-B14,时/年 / hours/year,
+全部释放工时价值 / Value of released hours,=B15*B6,人民币元/年 / RMB per year,
+可兑现节省 / Realised labour saving,=B16*B7,人民币元/年 / RMB per year,
+净现金节省 / Net cash saving,=B17-B8,人民币元/年 / RMB per year,
+简单回收期 / Simple payback,"=IF(B18>0,B12/B18,""No payback"")",年 / years,"从稳定运行起算，静态税前 / from steady operation, pre-tax, undiscounted"
+承诺期 / Contract term,3,年 / years,无转仓残值和合同续期 / no relocation value or renewal
+到期未收回 / Unrecovered at expiry,"=MAX(0,B12-B18*B20)",人民币元 / RMB,
+目标回收期 / Target payback,5,年 / years,
+给定货量所需兑现率 / Required realisation,"=IF(B16>0,(B12/B22+B8)/B16,""N/A"")",小数 / fraction,
+给定兑现率所需年订单行 / Required annual lines,"=IF((1/B4-1/B5)*B6*B7>0,(B12/B22+B8)/((1/B4-1/B5)*B6*B7),""N/A"")",行/年 / lines/year,若高于年可处理量则目标不可行 / must fit annual capacity
+平均每小时负荷 / Mean hourly load,=B3/(Capacity!B17*Capacity!B18),行/小时 / lines/h,
+未满足的适配需求 / Unserved eligible demand,"=MAX(0,B2-B3)",行/年 / lines/year,模型不计丢单或补班成本 / lost sales and extra shifts not valued

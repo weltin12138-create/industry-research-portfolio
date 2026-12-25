@@ -1,0 +1,16 @@
+﻿采购情景 / Buyer scenario,参数值 / Value,单位 / Units
+整机输出 / Delivered power,2,kW; illustrative
+基准效率 / Reference efficiency,0.96,fraction
+候选效率 / Candidate efficiency,0.975,fraction
+电价 / Energy tariff,0.12,USD/kWh
+折现率 / Discount rate,0.08,fraction per year
+期限 / Horizon,3,years
+购置溢价 / Upfront premium,50,USD/unit
+节省输入功率 / Input power saved,=B2*(1/B3-1/B4),kW
+年金现值系数 / PV factor,"=IF(B6=0,B7,(1-(1+B6)^(-B7))/B6)",year-end savings
+临界年运行小时 / Threshold h/y,=B8/(B9*B5*B10),hours/year
+年小时(整数) / Next whole hour,"=ROUNDUP(B11,0)",hours/year
+年小时 / Hours per year,年节电 / kWh/y,年电费 / USD saved,现值 / Savings PV USD,净现值 / Net PV USD
+2000,=A14*$B$9,=B14*$B$5,=C14*$B$10,=D14-$B$8
+5000,=A15*$B$9,=B15*$B$5,=C15*$B$10,=D15-$B$8
+8000,=A16*$B$9,=B16*$B$5,=C16*$B$10,=D16-$B$8

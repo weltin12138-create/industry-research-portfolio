@@ -53,3 +53,13 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [游戏主机与掌机：模型与复现](../reports/gaming-consoles-platform-economics/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
 
 - [消费电子精密制造与供应链：模型与复现](../reports/consumer-electronics-supply-chain/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
+
+### 半导体与具身智能专题 / Semiconductor and embodied intelligence models
+
+- **HBM 与先进 DRAM / HBM and advanced DRAM**：[可编辑 Excel](../output/hbm-advanced-dram-model.xlsx) · [复现说明](../reports/hbm-advanced-dram/REPRODUCE.md) · [编号来源](../reports/hbm-advanced-dram/source_log.csv)。从服务器规格、产出与堆叠良率分析供给约束及实际交付能力。
+
+- **功率半导体应用经济性 / Economics of power semiconductors**：[可编辑 Excel](../output/power-semiconductors-model.xlsx) · [复现说明](../reports/power-semiconductors/REPRODUCE.md) · [编号来源](../reports/power-semiconductors/source_log.csv)。对照碳化硅与氮化镓在汽车及电源应用中的设计、成本效率和客户采用。
+
+- **仓储移动机器人部署价值 / Warehouse mobile robot deployment**：[可编辑 Excel](../output/warehouse-mobile-robots-model.xlsx) · [复现说明](../reports/warehouse-mobile-robots/REPRODUCE.md) · [编号来源](../reports/warehouse-mobile-robots/source_log.csv)。分解拣选吞吐、车队利用率、包装瓶颈和投资回收期。
+
+- **柔性工业抓取商业化 / Flexible industrial picking**：[可编辑 Excel](../output/flexible-industrial-picking-model.xlsx) · [复现说明](../reports/flexible-industrial-picking/REPRODUCE.md) · [编号来源](../reports/flexible-industrial-picking/source_log.csv)。从抓取成功率、合格吞吐及异常接管推导单件合格交付成本。

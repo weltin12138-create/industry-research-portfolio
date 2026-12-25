@@ -1,0 +1,33 @@
+﻿参数 / Parameter,数值 / Value,单位或口径 / Unit or basis
+每批适配需求 / Eligible requests,1000,单件需求 / single-item requests
+首次转移比例 / First transfer rate,0.9,按全部需求 / all assigned requests
+重试转移比例 / Retry recovery,0.6,仅首次失败 / first failures only; one retry
+交接退回比例 / Reject rate,0.025,按已成功转移 / successful transfers only
+尝试用时 / Seconds per attempt,9,"含失败返回与检查 / includes return, checks"
+换型 / Changeover,12,分钟/批 / minutes per batch
+维护 / Maintenance,8,分钟/批 / minutes per batch
+等料及下游阻塞 / Flow waits,15,分钟/批 / minutes per batch
+每次转人工的工位阻塞 / Blocked time,15,秒/重试后仍未转移项 / seconds per unresolved item
+人工补做工时 / Manual pick,1.5,人·分钟/件 / person-minutes per unresolved item
+质量返工工时 / Rework,3,人·分钟/件 / person-minutes per reject
+年度排班 / Scheduled hours,3000,工位小时/年 / cell-hours/year
+首次成功 / First transfers,=B2*B3,件/批 / per batch
+重试尝试 / Retry attempts,=B2-B14,次/批 / per batch
+重试新增转移 / Retry transfers,=B15*B4,件/批 / per batch
+总转移 / Total transfers,=B14+B16,件/批 / per batch
+质量退回 / QA rejects,=B17*B5,件/批 / per batch
+自主合格 / Autonomously accepted,=B17-B18,件/批 / per batch
+未转移待补做 / Unresolved picks,=B2-B17,件/批 / per batch
+尝试共计 / Total attempts,=B2+B15,次/批 / per batch
+尝试时间 / Attempt time,=B21*B6/60,分钟/批 / minutes per batch
+异常交接阻塞 / Handoff blocking,=B20*B10/60,分钟/批 / minutes per batch
+工位整批时间 / Batch time,=SUM(B7:B9)+B22+B23,分钟/批 / mutually exclusive minutes
+工位整批小时 / Loaded hours,=B24/60,小时/批 / hours per batch
+自主合格速度 / Accepted rate,=B19/B25,件/有任务的排班小时 / items per loaded hour
+人工兜底工时 / Exception labour,=(B20*B11+B18*B12)/60,人·小时/批 / person-hours per batch
+一台工位平均用人 / Labour per cell,=B27/B25,人/运行工位 / workers per loaded cell
+两台合计用人 / Labour for two cells,=2*B28,人 / workers
+年度最大可接需求 / Annual eligible capacity,"=ROUNDDOWN(B13*B2/B25,0)",项/年；满负荷 / per year at full load
+额外换型时长 / Extra changeover,12,分钟/批 / illustrative minutes
+增加换型后速度 / Rate after longer changeover,=B19*60/(B24+B31),件/有任务的排班小时 / items per loaded hour
+自主合格比例 / Autonomous acceptance,=B19/B2,占分配需求 / fraction of assigned requests

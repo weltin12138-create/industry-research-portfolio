@@ -1,0 +1,36 @@
+﻿参数 / Parameter,数值 / Value,单位或口径 / Unit or basis
+年适配需求 / Annual eligible demand,600000,项/年 / requests per year
+已安装投入 / Installed capital,600000,人民币元 / CNY
+软件与服务 / Software and service,36000,人民币元/年 / CNY per year
+现场固定费用 / On-site fixed expenses,36000,人民币元/年 / excluding exception labour
+经济寿命 / Economic life,5,年 / years; zero salvage
+目标回收期 / Target simple payback,3,年 / years
+人工全成本时薪 / Loaded wage,48,人民币元/人·小时 / CNY per labour hour
+人工基准产出 / Baseline manual rate,60,合格件/人·小时 / accepted items per labour hour
+人工开支兑现率 / Baseline cash realisation,1,比例；1=100% / share
+能源和耗材 / Power and consumables,0.06,人民币元/项 / CNY per request
+返工材料损失 / Rework material cost,2,人民币元/退回件 / CNY per reject
+实际纳入需求 / Requests handled,"=MIN(B2,Flow!B30)","项/年，上限为工位容量 / requests/year, capped at capacity"
+年自主合格件 / Autonomous accepts,=B13*Flow!B33,件/年 / items/year
+年人工兜底交付件 / Manual completions,=B13-B14,件/年，假设最终全部合格 / all eventually accepted
+实际有任务工位小时 / Loaded hours,=B13/Flow!B2*Flow!B25,小时/年 / hours per year
+全排班自主合格速度 / All-schedule rate,=B14/Flow!B13,件/排班小时 / items per scheduled hour
+人工基准单价 / Manual baseline unit cost,=B8/B9,人民币元/合格件 / CNY per accepted item
+补做与返工人力单价 / Recovery labour unit cost,=Flow!B27*B8/Flow!B2,人民币元/分配项 / CNY per assigned request
+返工材料摊额 / Rework materials per request,=Flow!B18*B12/Flow!B2,人民币元/分配项 / CNY per assigned request
+变动成本 / Variable unit cost,=B11+B19+B20,人民币元/分配项 / CNY per assigned request
+固定现金成本 / Fixed cash cost,=B4+B5,人民币元/年 / CNY per year
+现金运营成本 / Cash operating cost,"=IF(B13>0,B21+B22/B13,""N/A"")",人民币元/最终合格件 / CNY per final accepted item
+含资本分摊单件成本 / Full cost per item,"=IF(B13>0,B23+B3/B6/B13,""N/A"")",人民币元/最终合格件 / CNY per final accepted item
+年度避免费用 / Annual baseline spend avoided,=B13*B18*B10,人民币元/年 / CNY per year
+年度运营支出 / Annual operating cash expense,=B13*B21+B22,人民币元/年 / CNY per year
+年度净节约 / Annual cash savings,=B25-B26,人民币元/年 / CNY per year
+静态回收期 / Simple payback,"=IF(B27>0,B3/B27,""N/A"")",年，超出经济寿命须标记 / years; flag if above life
+目标回收年度门槛 / Annual threshold,"=IF(B18*B10>B21,ROUNDUP((B3/B7+B22)/(B18*B10-B21),0),""N/A"")",项/年；与容量比对 / requests/year; compare with capacity
+基准需求门槛兑现率 / Required realisation,"=IF(B13>0,((B3/B7+B22)/B13+B21)/B18,""N/A"")",比例 / share of manual baseline
+目标期等支出月租 / Monthly fee over target term,=(B3/B7+B4)/12,人民币元/月 / CNY per month
+寿命期等支出月租 / Monthly fee over asset life,=(B3/B6+B4)/12,人民币元/月 / CNY per month
+目标期等支出按件费 / Equal-outlay output fee,"=IF(B14>0,(B3/B7+B4)/B14,""N/A"")",人民币元/自主合格件 / CNY per autonomous accept
+年度异常处理人力 / Annual exception labour,=B13/Flow!B2*Flow!B27,人·小时/年 / person-hours per year
+物理需求超过容量 / Unserved overflow,"=MAX(B2-B13,0)",项/年；由工位外处理，不计节约 / outside cell economics
+三年门槛可行性 / Target volume feasible,"=IF(ISNUMBER(B29),IF(B29<=Flow!B30,""YES"",""NO""),""NO"")",按工位容量；另需人力容量 / separately verify operator capacity

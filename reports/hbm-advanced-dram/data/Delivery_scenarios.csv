@@ -1,0 +1,20 @@
+﻿"单期单型号 / One period, one qualified part",承压 / Stress,基准 / Base,改善 / High,参数单位及性质 / Unit and basis
+期内合格芯片 / Screened DRAM dies,144000,144000,144000,dies/period; illustrative; already screened
+裸片层数 / DRAM layers,12,12,12,dies/stack; [4] 36GB model
+期内合格基底 / Screened logic bases,11000,11000,11000,bases/period; assumed
+可处理名额 / Assembly & test slots,10500,10500,10500,stack starts/period; assumed
+最终通过率 / Final pass rate,0.85,0.9,0.95,fraction of starts; illustrative; not a vendor yield
+订单 / Order,9600,9600,9600,qualified stacks due this period; assumed
+单堆容量 / GB per stack,36,36,36,GB/stack; [4]
+裸片可组堆 / DRAM-supported starts,=INT(B2/B3),=INT(C2/C3),=INT(D2/D3),sets/period
+可开工 / Feasible starts,"=MIN(B9,B4,B5)","=MIN(C9,C4,C5)","=MIN(D9,D4,D5)",minimum of three constraints
+合格产出 / Good stacks,=INT(B10*B6),=INT(C10*C6),=INT(D10*D6),"stacks, rounded down; no additional front-end yield factor"
+余量或缺口 / Surplus or shortfall,=B11-B7,=C11-C7,=D11-D7,stacks; negative = short
+容量差 / Surplus or shortfall in GB,=B12*B8,=C12*C8,=D12*D8,GB; negative = short
+保交付所需通过率 / Required pass rate,=B7/B10,=C7/C10,=D7/D10,fraction; actual threshold before rounding
+保交付所需投产 / Starts required,"=ROUNDUP(B7/B6,0)","=ROUNDUP(C7/C6,0)","=ROUNDUP(D7/D6,0)",starts/period
+需新增名额 / Additional slots needed,"=MAX(0,B15-B5)","=MAX(0,C15-C5)","=MAX(0,D15-D5)",additional assembly-and-test slots needed; see base and die requirements below
+本单可交付 / Delivered against order,"=MIN(B11,B7)","=MIN(C11,C7)","=MIN(D11,D7)",stacks
+需新增合格基底 / Additional screened logic bases,"=MAX(0,B15-B4)","=MAX(0,C15-C4)","=MAX(0,D15-D4)",bases/period; one per start
+需新增合格裸片 / Additional screened DRAM dies,"=MAX(0,B15*B3-B2)","=MAX(0,C15*C3-C2)","=MAX(0,D15*D3-D2)",dies/period; layers × required starts
+只增加后段名额时最大良品 / Good stacks: add slots only,"=INT(MIN(B9,B4,MAX(B5,B15))*B6)","=INT(MIN(C9,C4,MAX(C5,C15))*C6)","=INT(MIN(D9,D4,MAX(D5,D15))*D6)","existing screened DRAM and bases, assembly-and-test slots expanded as needed"

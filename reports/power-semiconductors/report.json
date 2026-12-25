@@ -1,0 +1,1466 @@
+{
+  "slug": "power-semiconductors",
+  "sector": {
+    "zh": "半导体",
+    "en": "Semiconductors"
+  },
+  "title": {
+    "zh": "功率半导体的应用经济性：碳化硅与氮化镓如何进入客户设计",
+    "en": "The Economics of Power Semiconductors: How SiC and GaN Win Customer Designs"
+  },
+  "keywords": {
+    "zh": [
+      "功率半导体",
+      "碳化硅",
+      "氮化镓",
+      "牵引逆变器",
+      "电源效率",
+      "产能利用率"
+    ],
+    "en": [
+      "Power semiconductors",
+      "Silicon carbide",
+      "Gallium nitride",
+      "Traction inverters",
+      "Power efficiency",
+      "Capacity utilisation"
+    ]
+  },
+  "accent": "#244A50",
+  "cover": {
+    "file": "cover.jpg",
+    "author": "TTTNIS",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aisin_Xin1_Electric_Drive_Unit.jpg",
+    "license": "CC0 1.0 Universal",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Aisin_Xin1_Electric_Drive_Unit.jpg",
+    "description": {
+      "zh": "爱信九合一电驱总成，2025年日本移动出行展。用于展示应用场景，非正文所述车型的拆解。",
+      "en": "Aisin nine-in-one electric drive unit at Japan Mobility Show 2025. An application illustration, not a teardown of a vehicle discussed in the report."
+    },
+    "original_title": "Aisin Xin1 Electric Drive Unit.jpg",
+    "photograph_date": "2025-11-02",
+    "sha256": "10cef4a063998086f7c856a0f274eaa01c83afe15d04981aba7826e03bac7dfb"
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "四类应用的采购标准",
+        "en": "Procurement criteria across four applications"
+      },
+      "paragraphs": {
+        "zh": [
+          "一辆汽车和一台笔记本电脑都可以使用宽禁带功率半导体，但买方看重的并不是同一种收益。雷克萨斯把碳化硅（SiC）用在电驱逆变器上，希望电池送出的能量有更多到达电机；安克的氮化镓（GaN）充电器则把三个充电接口装进一只可随身携带的电源。出差用户关注尺寸与端口配置，服务器运营方还要比较全年的用电支出。[1][6][7]",
+          "功率器件用作高速开关，电流流过时和开关切换时都会产生损耗。碳化硅和氮化镓为降低这些损耗提供了手段，器件所在的电路、散热条件及常用负载决定最终收益。一颗元件的额定耐压回答“可以承受什么”，整机效率回答“给出同样的功率要用多少电”，而客户是否下单还取决于改版费用和量产周期。",
+          "本研究把门槛分成两道。第一道在客户侧：能否用可复测的整机指标解释多花的钱；第二道在供应商侧：设计被选中以后，良品是否能按期、按能覆盖成本的价格售出。前者解释技术为何进入一个项目，后者决定项目能否成为持续的收入来源。"
+        ],
+        "en": [
+          "A vehicle and a laptop charger can both use wide-bandgap power semiconductors, but their buyers pay for different outcomes. Lexus uses silicon carbide (SiC) in a traction inverter to deliver more of the battery’s energy to the motor. Anker packages three charging ports in a portable gallium nitride (GaN) adapter. Travellers value the adapter’s dimensions and port layout. Server operators also compare annual electricity costs. [1][6][7]",
+          "A power device acts as a switch. Energy is lost both while current flows and during switching. SiC and GaN offer ways to limit those losses, but the circuit, cooling conditions and operating load determine the benefit at system level. Voltage rating describes what a component can withstand. System efficiency measures the energy needed for the same output. Neither tells a buyer what a redesign will cost or how long production approval will take.",
+          "Two decisions follow. A customer needs a reproducible system benefit large enough to justify the premium. A supplier then needs enough conforming units sold on time and at a price that covers production costs. The first explains how a device enters a design. The second explains how the design becomes recurring revenue."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "四种应用的采购问题",
+            "en": "Four applications, four procurement questions"
+          },
+          "unit": {
+            "zh": "按应用列示",
+            "en": "by application"
+          },
+          "columns": {
+            "zh": [
+              "场景",
+              "可核实案例",
+              "采购重点"
+            ],
+            "en": [
+              "Application",
+              "Documented example",
+              "Buying criterion"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "车用牵引",
+                "雷克萨斯RZ，SiC逆变器",
+                "行驶工况下的损耗与冷却余量"
+              ],
+              [
+                "车载交流充电",
+                "TI 6.6 kW双向GaN原型",
+                "常用功率效率与安装空间"
+              ],
+              [
+                "便携电源",
+                "安克735，65 W GaN成品",
+                "多口同时使用时的输出、体积"
+              ],
+              [
+                "服务器电源",
+                "TI 3.6 kW GaN前级",
+                "负载分布与整机输入电量"
+              ]
+            ],
+            "en": [
+              [
+                "Traction",
+                "Lexus RZ, SiC inverter",
+                "Drive-cycle loss and cooling margin"
+              ],
+              [
+                "On-board AC charging",
+                "TI 6.6 kW GaN prototype",
+                "Typical-load efficiency and space"
+              ],
+              [
+                "Portable adapter",
+                "Anker 735, 65 W GaN product",
+                "Concurrent output and size"
+              ],
+              [
+                "Server power",
+                "TI 3.6 kW GaN front end",
+                "Load profile and total input energy"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[1][5][6][7]；采购重点为作者分析。",
+            "en": "[1][5][6][7]; procurement criteria are the author’s interpretation."
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "碳化硅在电驱平台的应用",
+        "en": "Silicon carbide in traction platforms"
+      },
+      "paragraphs": {
+        "zh": [
+          "电装2023年公布，雷克萨斯RZ采用的电驱总成装入了其SiC逆变器。在公司指定的巡航测试中，该逆变器的损耗低于硅器件方案的一半。这里比较的是逆变器原有的损耗，不是驱动车辆所需的全部电量。到后续车型更新时，雷克萨斯同时改进了电池、逆变器、电机及机械传动；新车型的续航变化来自整套系统。[1][2]",
+          "电压架构和半导体材料也有各自的贡献。以150 kW的理想直流传输为例，400 V电路需要375 A，800 V只需要187.5 A；同一段电阻为10 mΩ的导体，其电阻损耗从1.406 kW降至0.352 kW。这个差异来自电流减半，与换用了哪种半导体无关。小鹏在欧洲发布的新款G6和G9全系配备800 V SiC平台和5C电池，说明平台设计可以跨车型复用；快充速度则同时取决于电池和充电设施。[3]",
+          "平台电压也不是器件的耐压规格。博格华纳下一代800 V逆变器平台采用Wolfspeed的1,200 V技术，供货双方在2026年10月公布多年协议。该协议说明了客户、平台和器件三者的对应关系。采购量仍应由车型实际排产、供应商分配比例和每台装用数量来核实。[4]"
+        ],
+        "en": [
+          "DENSO identified the Lexus RZ as the first application of its SiC traction inverter in 2023. In a specific cruising test, it reported inverter losses of less than half those of the silicon version. The denominator was the original inverter loss, not the energy used to drive the car. In a later RZ update Lexus changed the battery, inverter, motor and mechanical drive together. Range changes therefore belong to the revised vehicle as a whole. [1][2]",
+          "Voltage architecture has its own economics. Delivering 150 kW of ideal DC power requires 375 A at 400 V but 187.5 A at 800 V. In a conductor with the same 10 mΩ resistance, dissipation falls from 1.406 to 0.352 kW. This effect follows from halving the current, independently of the switch material. XPENG offered an 800 V SiC platform and 5C batteries across all trims of its new European G6 and G9, demonstrating platform reuse. Charging speed also depends on the battery and charger. [3]",
+          "The platform voltage is not the device rating. An October 2026 agreement names Wolfspeed’s 1,200 V technology for BorgWarner’s next-generation 800 V inverter platform. That links a customer, a platform and a technology. Translating it into purchases requires a vehicle production schedule, the supplier’s allocated share and the number of devices per vehicle. [4]"
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "bar",
+          "title": {
+            "zh": "固定功率下，升高电压如何减少导体损耗",
+            "en": "Higher voltage lowers conductor losses at the same power"
+          },
+          "unit": {
+            "zh": "导体损耗kW；同为150 kW直流传输",
+            "en": "conductor loss in kW at 150 kW DC transfer"
+          },
+          "columns": {
+            "zh": [
+              "直流电压",
+              "传输功率",
+              "电流",
+              "电阻损耗"
+            ],
+            "en": [
+              "DC voltage",
+              "Power",
+              "Current",
+              "Resistive loss"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                400,
+                150,
+                375,
+                "1.406 kW"
+              ],
+              [
+                800,
+                150,
+                187.5,
+                "0.352 kW"
+              ]
+            ],
+            "en": [
+              [
+                400,
+                150,
+                375,
+                "1.406 kW"
+              ],
+              [
+                800,
+                150,
+                187.5,
+                "0.352 kW"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算：两套电路均取10 mΩ；I=P/V，损耗=I²R。非实车测量。",
+            "en": "Author’s scenario: both conductors have 10 mΩ resistance; I=P/V and loss=I²R. Not a vehicle measurement."
+          },
+          "values": [
+            1.406,
+            0.352
+          ],
+          "labels": {
+            "zh": [
+              "400 V",
+              "800 V"
+            ],
+            "en": [
+              "400 V",
+              "800 V"
+            ]
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "车载充电：同一台样机也有不同效率",
+        "en": "On-board charging: one unit, several efficiencies"
+      },
+      "paragraphs": {
+        "zh": [
+          "车载充电器把交流电变为电池需要的直流电。TI的6.6 kW双向GaN样机把功率因数校正前级和隔离变换后级串联起来，报告给出的开架功率密度为3.8 kW/L。它说明功率电路能做得多紧凑；供应商若要把它装上车，还要为外壳、接口、冷却回路和安装空间留出余量。[5]",
+          "原始测试表给出了比峰值更有采购价值的信息。交流输入标称240 V，输出标称350 V，冷却液20°C。提供控制、隔离与栅极驱动供电的12 V辅助电源也要耗电。输出约0.35 kW时，计入这部分功耗后，效率由90.37%降至87.11%；输出约4.06 kW时，两种口径仅差0.28个百分点。对长期处于低负载的设备，规格页上的峰值会高估全年收益。[5]",
+          "样机与量产应用各回答一个问题。英诺赛科披露，面向6.6 kW车载充电器和3.5 kW直流变换器组合系统的GaN芯片已量产上车。这个案例说明车载交流充电已出现实际采用，所披露的是芯片在该系统中量产应用；整车热环境中的效率还需取得客户产品的数据。[9]"
+        ],
+        "en": [
+          "An on-board charger converts AC power to the DC supply required by the battery. TI’s 6.6 kW bidirectional GaN prototype combines a power-factor-correction front end with an isolated conversion stage. The reported open-frame density was 3.8 kW/L. It describes the power hardware, while a vehicle package must also accommodate the enclosure, connectors, cooling loop and mounting envelope. [5]",
+          "The test table is more informative than a peak figure. Conditions were nominally 240 V AC input, 350 V DC output and 20°C coolant. A separate 12 V supply powers the controls, isolation and gate drives. At roughly 0.35 kW output, including it cuts reported efficiency from 90.37% to 87.11%; around 4.06 kW the gap is only 0.28 percentage points. A system that spends much of its life lightly loaded will realise less than a peak specification suggests. [5]",
+          "A prototype and a production disclosure answer different questions. InnoScience reported that its GaN chips for a combined 6.6 kW on-board charger and 3.5 kW DC converter had entered vehicle production. This establishes adoption in that charging application. Measuring actual in-vehicle efficiency still requires the production unit under the customer’s thermal conditions. [9]"
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "车载充电样机：辅助电源对低负载效率影响最大",
+            "en": "The auxiliary supply matters most at light load"
+          },
+          "unit": {
+            "zh": "输出W；效率%；差值为百分点",
+            "en": "W; efficiency in %; difference in percentage points"
+          },
+          "columns": {
+            "zh": [
+              "输出功率",
+              "不含辅助电源",
+              "含辅助电源",
+              "效率差"
+            ],
+            "en": [
+              "Output power",
+              "Excluding auxiliary",
+              "Including auxiliary",
+              "Difference"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                354.12,
+                90.37,
+                87.11,
+                3.26
+              ],
+              [
+                2116.85,
+                95.67,
+                95.05,
+                0.62
+              ],
+              [
+                4058.4,
+                96.53,
+                96.25,
+                0.28
+              ],
+              [
+                6529.8,
+                95.85,
+                95.69,
+                0.16
+              ]
+            ],
+            "en": [
+              [
+                354.12,
+                90.37,
+                87.11,
+                3.26
+              ],
+              [
+                2116.85,
+                95.67,
+                95.05,
+                0.62
+              ],
+              [
+                4058.4,
+                96.53,
+                96.25,
+                0.28
+              ],
+              [
+                6529.8,
+                95.85,
+                95.69,
+                0.16
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[5] TIDT249，第3.1、3.4节；差值按披露的效率计算。",
+            "en": "[5] TIDT249, §§3.1 and 3.4; differences calculated from reported efficiencies."
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "便携充电器和服务器电源的不同取舍",
+        "en": "Portable adapters and server power supplies"
+      },
+      "paragraphs": {
+        "zh": [
+          "安克735的规格直接体现了消费端的价值取舍。新西兰产品页列示尺寸38 × 29 × 66 mm、重量132 g；任一USB-C口单独工作最高65 W，三个口同时使用合计最高65 W，而中间USB-C口与USB-A口组合时合计最高24 W。对出差者而言，能不能用一个适配器替代两个、插上第二台设备后笔记本还能否按需充电，比器件的开关速度更直接。[7]",
+          "服务器首先要保持规定的输出功率。TI一款服务器用GaN功率因数校正（PFC）前级，在230 V、50 Hz输入及385 V输出下，约1.59 kW输出时效率为98.927%，约3.54 kW时为98.524%。两者只差约0.4个百分点，但输入功率减输出功率得到的热损耗从17.24 W升到53.00 W；电源能否持续满载，要看散热能否带走这个绝对热量。[6]",
+          "这组前级测量旁路了继电器和部分旁路开关，也未计辅助电源。机架运营方真正购买的是经过后级变换、在目标输出端口交付的电力。评估新方案时，可让两个供应商在相同输入电压、入口温度与负载分布下给出整机输入功率和风扇功耗，再比较积算电量。"
+        ],
+        "en": [
+          "Anker’s 735 specification puts the consumer trade-off in concrete terms. The New Zealand listing gives dimensions of 38 × 29 × 66 mm and a weight of 132 g. Either USB-C port delivers up to 65 W alone; all three ports share up to 65 W, while the middle USB-C port and the USB-A port together are capped at 24 W. A traveller can decide whether one adapter replaces two and whether the laptop can still charge when a second device is connected. [7]",
+          "A server supply must sustain a specified output. TI measured a GaN power-factor-correction (PFC) front end at 230 V, 50 Hz input and 385 V output. Efficiency was 98.927% at about 1.59 kW output and 98.524% at about 3.54 kW. The difference was only about 0.4 percentage points, yet heat dissipation, calculated as input less output, rose from 17.24 to 53.00 W. The cooling design must accommodate that absolute loss at high load. [6]",
+          "The measurement bypassed the relay and certain bypass switches and excluded the auxiliary supply. A rack operator pays for electricity delivered at the final output after subsequent conversion. A useful tender would ask competing suppliers for wall-input and fan power over the same load distribution, input voltage and inlet temperature, then compare accumulated energy."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "bar",
+          "title": {
+            "zh": "服务器PFC前级在不同输出下的损耗",
+            "en": "Front-end heat loss at selected server loads"
+          },
+          "unit": {
+            "zh": "损耗W；标签为输出kW",
+            "en": "loss in W; labels show kW output"
+          },
+          "columns": {
+            "zh": [
+              "输出功率（kW）",
+              "损耗（W）"
+            ],
+            "en": [
+              "Output (kW)",
+              "Loss (W)"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                0.176,
+                7.18
+              ],
+              [
+                0.711,
+                9.66
+              ],
+              [
+                1.589,
+                17.24
+              ],
+              [
+                3.538,
+                53
+              ]
+            ],
+            "en": [
+              [
+                0.176,
+                7.18
+              ],
+              [
+                0.711,
+                9.66
+              ],
+              [
+                1.589,
+                17.24
+              ],
+              [
+                3.538,
+                53
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[6] TIDT369B，表4-2；损耗=实测输入－实测输出，标签四舍五入。",
+            "en": "[6] TIDT369B, Table 4-2; loss = measured input less output. Output labels rounded."
+          },
+          "values": [
+            7.18,
+            9.66,
+            17.24,
+            53
+          ],
+          "labels": {
+            "zh": [
+              "0.176 kW",
+              "0.711 kW",
+              "1.589 kW",
+              "3.538 kW"
+            ],
+            "en": [
+              "0.176 kW",
+              "0.711 kW",
+              "1.589 kW",
+              "3.538 kW"
+            ]
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "电源溢价的回收门槛",
+        "en": "The payback threshold for a power-supply premium"
+      },
+      "paragraphs": {
+        "zh": [
+          "效率改善能省多少钱，取决于买电的人怎样使用设备。设某客户比较两台整机，在相同的2 kW连续输出点，基准方案效率为96.0%，候选方案为97.5%。它们需要的输入功率分别为2.0833 kW和2.0513 kW，差约32.05 W。两项效率都是示例假设，与上一节的前级台架数据独立。",
+          "设电价为0.12美元/kWh，候选整机一次性贵50美元，使用三年，折现率为8%；两台设备除设定时间外均关闭，各年节省的电费按年末计。每年运行5,000小时能少用约160.26 kWh，三年电费节省现值为49.56美元，仍比购置差价少0.44美元。若按整小时计，运行时间至少为每年5,045小时，才可仅凭节电收回差价。",
+          "这条门槛说明同一方案可能值得卖给一类客户，却不适合另一类。年运行8,000小时的客户可承受约79.30美元的溢价；2,000小时的客户最多约19.82美元。若采购方另有风扇降速、机架扩容或保修收益，可以按实测值单列，但不能把已经包含在整机输入差额中的风扇节电再算一次。"
+        ],
+        "en": [
+          "The price a buyer can pay for efficiency depends on actual use. In a scenario with 2 kW of continuous output, a reference complete supply is 96.0% efficient and a candidate is 97.5% efficient. Their input draws are 2.0833 kW and 2.0513 kW, a difference of about 32.05 W. These are assumed system efficiencies, independent of the front-end bench measurements above.",
+          "Assume electricity costs USD 0.12/kWh, the candidate costs USD 50 more up front, the service period is three years and the discount rate is 8%. Both units are off outside the stated hours. At 5,000 hours per year, annual savings are about 160.26 kWh. Discounting each year’s bill reduction at year-end gives USD 49.56, leaving USD 0.44 unrecovered. The first whole-hour schedule to clear the premium is 5,045 hours per year.",
+          "A unit running 8,000 hours a year can justify about USD 79.30 on energy alone. At 2,000 hours the ceiling is USD 19.82. Buyers can add separately verified benefits from cooling, rack space or reliability. Fan electricity already included in the measured wall-input difference should be counted only once."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "不同使用强度下可承受的购置溢价",
+            "en": "The purchase premium supported by energy savings"
+          },
+          "unit": {
+            "zh": "每台；小时、kWh、美元",
+            "en": "per unit; hours, kWh and USD"
+          },
+          "columns": {
+            "zh": [
+              "年运行小时",
+              "年节电量",
+              "三年节电现值",
+              "扣除50美元后"
+            ],
+            "en": [
+              "Hours/year",
+              "kWh saved/year",
+              "3-year savings PV",
+              "PV less USD 50"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                2000,
+                64.1,
+                19.82,
+                -30.18
+              ],
+              [
+                5000,
+                160.26,
+                49.56,
+                -0.44
+              ],
+              [
+                8000,
+                256.41,
+                79.3,
+                29.3
+              ]
+            ],
+            "en": [
+              [
+                2000,
+                64.1,
+                19.82,
+                -30.18
+              ],
+              [
+                5000,
+                160.26,
+                49.56,
+                -0.44
+              ],
+              [
+                8000,
+                256.41,
+                79.3,
+                29.3
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算：年节电量=输出功率×(1/基准效率－1/候选效率)×运行小时。",
+            "en": "Author’s scenario: annual kWh saved = output × (1/reference efficiency − 1/candidate efficiency) × hours."
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "设计验证的盈亏平衡点",
+        "en": "The break-even volume for design validation"
+      },
+      "paragraphs": {
+        "zh": [
+          "车用分立器件的资格考核和整车客户的批准处于不同环节。瑞萨在产品资料中说明，AEC-Q101针对车用分立半导体的新产品和重大变更，以应力测试评价可靠性，具体器件是否满足要求标在数据手册中。整车厂仍需在目标平台上核实温度、负载和工作寿命；技术达标之后，项目还要经得起量产规模的检验。[8]",
+          "设一家电源制造商需要为改版设计、治具、测试和客户验证一次性支付120万元。每交付一台合格产品，客户为功能提升多付110元；扣除半导体、其他器件、加工和保修等净增加的可变成本70元，每台多贡献40元。覆盖前期支出需累计交付30,000台。若项目期内满负荷可投产45,000台，良率为90%，合格品全部售出，则至少要投产33,334台，所需利用率约74.1%；良率提高到95%时，所需利用率降至约70.2%。",
+          "在假设合格品全部售出的情况下，实际投产30,000台、良率90%，只能交付27,000台，少覆盖12万元。相同投产量下，良率提高到95%仍有6万元缺口；实际投产40,000台且良率90%，则可覆盖前期支出并多出24万元。这里70元是每台可售良品的假设增量成本，已含相应损耗；现实中良率变动还会改变该成本，商务报价应随良率和价格一同更新。"
+        ],
+        "en": [
+          "A discrete component’s qualification and an automaker’s platform release are separate steps. Renesas explains that AEC-Q101 uses stress tests for new and significantly changed automotive discrete semiconductors, and identifies qualifying parts in its datasheets. The customer still has to verify temperature, load and lifetime in its application. Once the engineering case works, the production case must hold as well. [8]",
+          "Consider a power-supply manufacturer spending RMB 1.20 million up front on redesign, tooling, tests and customer validation. An accepted unit earns an incremental RMB 110; net additional variable costs, including components, processing and warranty, are RMB 70. Each saleable unit contributes an incremental RMB 40, so 30,000 deliveries recover the initial spend. At full capacity of 45,000 starts over the project, with a 90% yield and every good unit sold, at least 33,334 starts are needed: about 74.1% utilisation. If yield rises to 95%, required utilisation falls to about 70.2%.",
+          "Assuming every conforming unit sells, 30,000 starts at 90% yield produce 27,000 deliveries, leaving RMB 120,000 unrecovered. At 95% yield on the same starts, RMB 60,000 remains. At 40,000 starts and 90% yield there is RMB 240,000 left after recovery. The assumed RMB 70 is per saleable unit and includes scrap for each scenario. In an actual quote, changing yield can move that cost as well, so yield and price should be updated together."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "改版项目收支平衡取决于实际交付",
+            "en": "Redesign cost recovery depends on actual deliveries"
+          },
+          "unit": {
+            "zh": "台、%；余额为人民币万元",
+            "en": "units, %; balance in RMB 10,000"
+          },
+          "columns": {
+            "zh": [
+              "实际投产",
+              "良率",
+              "交付良品",
+              "回收前期支出后余额"
+            ],
+            "en": [
+              "Actual starts",
+              "Yield",
+              "Units shipped",
+              "After upfront cost"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                30000,
+                "90%",
+                27000,
+                -12
+              ],
+              [
+                30000,
+                "95%",
+                28500,
+                -6
+              ],
+              [
+                40000,
+                "90%",
+                36000,
+                24
+              ]
+            ],
+            "en": [
+              [
+                30000,
+                "90%",
+                27000,
+                -12
+              ],
+              [
+                30000,
+                "95%",
+                28500,
+                -6
+              ],
+              [
+                40000,
+                "90%",
+                36000,
+                24
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者情景测算；余额=实际投产×良率×每台增量贡献－120万元。未计时间价值。",
+            "en": "Author’s scenario; balance = starts × yield × incremental contribution per unit − RMB 1.20m; undiscounted."
+          },
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "客户导入怎样体现在供应商财报中",
+        "en": "When design activity reaches the accounts"
+      },
+      "paragraphs": {
+        "zh": [
+          "英诺赛科在2026年上半年披露新增747项客户导入，同期新增17家直销客户及2家授权经销商。导入项目数、客户数和收入对应三个不同问题：一家客户可有多个项目；项目进入客户设计后，仍需经过客户量产排期才有机会持续出货。公司另披露数据中心芯片中有部分已量产交付，而另一些产品仅完成样品测试，同一领域内也存在阶段差异。[9]",
+          "在人民币口径下，英诺赛科上半年的集团收入由上年同期5.53亿元增至8.34亿元，毛利由0.38亿元增至0.97亿元。本期经营活动现金净流入1.69亿元，但购建固定资产及无形资产支付3.98亿元，两者相差2.30亿元。经营现金转正与投资开支尚未被覆盖可以同时发生。采购方关注产线，可跟踪合格批次的交付；投资方还要看设备支出能否由后续经营现金持续支撑。[9]",
+          "Wolfspeed展示了另一种结果。2026财年报称，Siler City材料工厂达到可生产状态后出现产能利用不足成本；Durham材料工厂为匹配较弱的终端需求降低投产量。重整后的库存增值和无形资产摊销也影响毛利。随后，截至2026年9月27日的单季收入为1.55亿美元，收入成本为1.89亿美元，发生成本高于收入3,400万美元。单纯增加产能不会解决订单密度不足的问题。[10][11]",
+          "两家公司金额的币种、期间和业务结构不同。英诺赛科的半年现金流体现了收入增长后的资金需求，Wolfspeed的单季数据说明即使能够制造并销售器件，集团仍可能录得毛亏。要判断具体车载或服务器项目，需继续取得项目出货、净售价、合格率和相应生产线的利用率。"
+        ],
+        "en": [
+          "InnoScience reported 747 new customer design-ins in the first half of 2026. Over the same period it added 17 direct customers and two authorised distributors. Projects, customers and revenue are different measures: one customer can have several designs, and recurring shipments depend on that customer’s production schedule. The issuer also distinguished data-centre products already being delivered in volume from others that had only completed sample testing. [9]",
+          "Group revenue rose from RMB 553.4m to RMB 833.6m year on year and gross profit from RMB 37.8m to RMB 97.1m. Operating cash inflow was RMB 168.6m, against RMB 398.2m spent on property, plant, equipment and intangibles, leaving a gap of RMB 229.6m. Positive operating cash and an investment funding gap can coexist. Buyers need delivery evidence from qualified lots; investors also need to know how much subsequent equipment spending can be supported by operations. [9]",
+          "Wolfspeed illustrates a different outcome. Its FY2026 annual report traced underutilisation costs to the production-ready Siler City materials facility and to reduced loading at Durham as demand softened. Inventory revaluation and intangible amortisation after reorganisation also affected gross profit. In the subsequent quarter to 27 September 2026, revenue of USD 155m was below cost of revenue of USD 189m, leaving a USD 34m gross loss. Additional capacity does not resolve a shortage of orders. [10][11]",
+          "The two companies report in different currencies, periods and business mixes. InnoScience’s six-month cash flow illustrates the funding needs that can accompany revenue growth; Wolfspeed’s quarter illustrates how a manufacturer with product sales can still have a group gross loss. Assessing a particular automotive or server contract requires its shipments, net price, good-unit yield and the utilisation of its production line."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "英诺赛科：经营现金回正后，资本支出仍需资金",
+            "en": "InnoScience: investment still exceeds operating cash inflow"
+          },
+          "unit": {
+            "zh": "人民币百万元，半年",
+            "en": "RMB million; six months"
+          },
+          "columns": {
+            "zh": [
+              "集团口径",
+              "2025年上半年",
+              "2026年上半年"
+            ],
+            "en": [
+              "Group metric",
+              "H1 2025",
+              "H1 2026"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "收入",
+                553.354,
+                833.616
+              ],
+              [
+                "毛利",
+                37.848,
+                97.082
+              ],
+              [
+                "经营活动现金净额",
+                -387.275,
+                168.603
+              ],
+              [
+                "购建固定及无形资产的现金支出",
+                50.373,
+                398.248
+              ],
+              [
+                "经营现金减上述支出",
+                -437.648,
+                -229.645
+              ]
+            ],
+            "en": [
+              [
+                "Revenue",
+                553.354,
+                833.616
+              ],
+              [
+                "Gross profit",
+                37.848,
+                97.082
+              ],
+              [
+                "Net operating cash flow",
+                -387.275,
+                168.603
+              ],
+              [
+                "Cash paid for PP&E and intangibles",
+                50.373,
+                398.248
+              ],
+              [
+                "Operating cash less that spending",
+                -437.648,
+                -229.645
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[9] 中期报告第43、47页；末行为作者计算，并非公司定义的自由现金流。",
+            "en": "[9] Interim report, pp. 43 and 47. Last line is author’s calculation, not a company-defined free cash flow measure."
+          },
+          "after": 2
+        },
+        {
+          "kind": "table",
+          "title": {
+            "zh": "Wolfspeed：销售收入与生产成本之间的缺口",
+            "en": "Wolfspeed: the gap between revenue and cost of revenue"
+          },
+          "unit": {
+            "zh": "百万美元；2027财年第一季度",
+            "en": "USD million; Q1 FY2027"
+          },
+          "columns": {
+            "zh": [
+              "合并指标",
+              "金额",
+              "含义"
+            ],
+            "en": [
+              "Group metric",
+              "Amount",
+              "Interpretation"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "收入",
+                155,
+                "材料及器件等合并销售"
+              ],
+              [
+                "收入成本",
+                189,
+                "超过当季收入"
+              ],
+              [
+                "毛利",
+                -34,
+                "毛利率约−22%"
+              ],
+              [
+                "经营活动现金净额",
+                -84.2,
+                "与毛亏属于不同口径"
+              ]
+            ],
+            "en": [
+              [
+                "Revenue",
+                155,
+                "Consolidated sales, including materials and devices"
+              ],
+              [
+                "Cost of revenue",
+                189,
+                "Exceeds quarterly revenue"
+              ],
+              [
+                "Gross profit",
+                -34,
+                "Gross margin about −22%"
+              ],
+              [
+                "Net operating cash flow",
+                -84.2,
+                "Cash measure, distinct from gross loss"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "[11] 截至2026-09-27的季度业绩，经营表及现金流量表；[10] 重整后为新会计主体。",
+            "en": "[11] Quarter ended 27 Sep 2026, statements of operations and cash flows; [10] fresh-start reporting entity."
+          },
+          "after": 3
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "结论与展望：优先看续用、负载和可售良品",
+        "en": "Outlook: platform reuse, operating load and saleable output"
+      },
+      "paragraphs": {
+        "zh": [
+          "现有案例表明，SiC在车用牵引中的较强证据来自有名称的车型、跨车型的平台配置及器件供货关系。下一步最有价值的信息，是后续量产车型是否继续采用、采用在哪些配置、供应商实际出货了多少。如果同一电驱设计能跨车型复用，已支付的验证费用可由更多车辆分担；如果客户缩减配置或启用第二货源，就应调低原供应商的预计交付量。[1][3][4]",
+          "GaN的机会取决于价值落在哪一层。在便携充电器上，更小的空间和更合用的接口组合可以直接体现在成品规格中；在服务器上，足以收回溢价的是整机在客户运行时段内节省的电费。在车载交流充电中，已有车企供应链披露量产应用，下一步应核对目标平台的持续出货和客户环境下的低负载效率。[5][6][7][9]",
+          "对准备扩产的供应商，分阶段投入比按客户导入数量一次性建设更有依据。首阶段以关键工况测试和量产资格为条件；第二阶段在客户排产与售价明确后，核算可售良品是否越过项目收支平衡线；扩建时再比较现有合格产线的排产、积压和现金回收。如果设计项目在增多而空置成本仍高，优先盘活既有产线比新增设备更能改善单位成本。"
+        ],
+        "en": [
+          "The strongest evidence for traction SiC is a named production vehicle, use across model variants and an identified device supply relationship. What matters next is whether the follow-on vehicle retains the design, which trims use it and how many devices the supplier actually ships. Reuse spreads an existing validation bill over more vehicles. A narrower trim mix or second source reduces the incumbent’s expected deliveries. [1][3][4]",
+          "GaN creates value at different points. In a portable adapter, space and useful port combinations are visible product attributes. In a server supply, a premium is recoverable only to the extent that the complete unit saves money under the operator’s actual load. Automotive AC charging already has issuer-reported production uses; the next questions are repeat volume and light-load efficiency in the customer’s thermal environment. [5][6][7][9]",
+          "For capacity decisions, stage the investment. First establish performance at the critical operating points and product qualification. Once the customer discloses a schedule and negotiates a price, test whether saleable units can recover the project cost. Before expanding the factory, compare qualified-line bookings, available capacity and cash collections. If design activity rises while underutilisation remains costly, filling an existing line can do more for unit economics than adding another one."
+        ]
+      },
+      "exhibits": [
+        {
+          "kind": "table",
+          "title": {
+            "zh": "哪些新增信息会改变采购或扩产判断",
+            "en": "Evidence that would change a buying or capacity decision"
+          },
+          "unit": {
+            "zh": "按决策列示",
+            "en": "by decision"
+          },
+          "columns": {
+            "zh": [
+              "对象",
+              "优先核实",
+              "改变决策的信号"
+            ],
+            "en": [
+              "Decision",
+              "Evidence to request",
+              "Signal to revise"
+            ]
+          },
+          "rows": {
+            "zh": [
+              [
+                "牵引平台",
+                "后续车型的配置与供应份额",
+                "仅高配保留或转为双供：下调销量"
+              ],
+              [
+                "服务器电源",
+                "整机实测及负载小时",
+                "低于节电门槛：降低可接受溢价"
+              ],
+              [
+                "车载充电",
+                "客户批量订单及返修记录",
+                "重复交付且损耗达标：推进下一车型"
+              ],
+              [
+                "新产线",
+                "合格产出、排产、投资付款",
+                "订单不足或回款变慢：分期投产"
+              ]
+            ],
+            "en": [
+              [
+                "Traction",
+                "Follow-on trims and sourcing share",
+                "Premium trims only or dual source: lower volume"
+              ],
+              [
+                "Server supplies",
+                "Full-system tests and hours at load",
+                "Below payback hours: reduce premium"
+              ],
+              [
+                "On-board charging",
+                "Volume orders and warranty returns",
+                "Repeat deliveries and target losses: extend design"
+              ],
+              [
+                "New line",
+                "Qualified output, bookings and capex",
+                "Weak orders or slower collections: stage capacity"
+              ]
+            ]
+          },
+          "source": {
+            "zh": "作者归纳；应用及经营依据见[1][4][5][6][9][10][11]。",
+            "en": "Author’s synthesis from application and financial evidence in [1][4][5][6][9][10][11]."
+          },
+          "after": 2
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "org": "DENSO",
+      "title": {
+        "zh": "首款使用SiC功率器件的逆变器",
+        "en": "DENSO’s first inverter using SiC power semiconductors"
+      },
+      "url": "https://www.denso.com/global/en/newsroom/news/2023/20230331-g01/",
+      "locator": {
+        "zh": "车型、特定巡航工况与晶体缺陷说明",
+        "en": "Vehicle application, conditional cruising test and crystal defects"
+      },
+      "date": "2023-03-31"
+    },
+    {
+      "id": 2,
+      "org": "Lexus Europe",
+      "title": {
+        "zh": "新款雷克萨斯RZ的动力与效率",
+        "en": "The new Lexus RZ: more power, efficiency and driving rewards"
+      },
+      "url": "https://newsroom.lexus.eu/the-new-lexus-rz-more-power-efficiency-and-driving-rewards/",
+      "locator": {
+        "zh": "Enhanced eAxle performance、Driving range及New high-capacity battery",
+        "en": "Enhanced eAxle performance; Driving range; New high-capacity battery"
+      },
+      "date": "2025"
+    },
+    {
+      "id": 3,
+      "org": "XPENG",
+      "title": {
+        "zh": "新款G6和G9欧洲版发布",
+        "en": "New G6 and G9 SUVs for Europe"
+      },
+      "url": "https://www.xpeng.com/news/019762f4239996d25db58a02820b01b0",
+      "locator": {
+        "zh": "发布导语及全系800 V SiC平台、5C电池配置说明",
+        "en": "Launch summary; 800 V SiC platform and 5C battery availability across trims"
+      },
+      "date": "2025-06-12"
+    },
+    {
+      "id": 4,
+      "org": "Wolfspeed",
+      "title": {
+        "zh": "与博格华纳的多年SiC器件供货协议",
+        "en": "Multiyear SiC device agreement for BorgWarner’s inverter platform"
+      },
+      "url": "https://investor.wolfspeed.com/news/news-details/2026/Wolfspeed-Powers-the-Future-of-EVs-with-Multiyear-Silicon-Carbide-Device-Agreement/default.aspx",
+      "locator": {
+        "zh": "800 V平台、1,200 V器件及200 mm制造说明",
+        "en": "Announcement, platform/device voltage and 200 mm manufacturing"
+      },
+      "date": "2026-10-28"
+    },
+    {
+      "id": 5,
+      "org": "Texas Instruments",
+      "title": {
+        "zh": "PMP22650：6.6 kW双向车载充电器实测",
+        "en": "PMP22650: GaN-based 6.6 kW bidirectional on-board charger"
+      },
+      "url": "https://www.ti.com/lit/ug/tidt249/tidt249.pdf",
+      "locator": {
+        "zh": "TIDT249，第1、4–6页及第3.4节效率数据",
+        "en": "TIDT249, pp. 1, 4–6 and §3.4, efficiency and regulation data"
+      },
+      "date": "2021-09"
+    },
+    {
+      "id": 6,
+      "org": "Texas Instruments",
+      "title": {
+        "zh": "PMP23338：3.6 kW功率因数校正前级实测",
+        "en": "PMP23338: 3.6 kW single-phase PFC front-end test report"
+      },
+      "url": "https://www.ti.com/lit/ug/tidt369b/tidt369b.pdf",
+      "locator": {
+        "zh": "TIDT369B，第1、14–16页，表4-1、4-2及测试条件",
+        "en": "TIDT369B, pp. 1, 14–16, test conditions and Tables 4-1 and 4-2"
+      },
+      "date": "2024-07"
+    },
+    {
+      "id": 7,
+      "org": "Anker",
+      "title": {
+        "zh": "735 GaNPrime 65 W充电器（A2668）",
+        "en": "735 GaNPrime 65 W charger (A2668)"
+      },
+      "url": "https://www.anker.com/nz/products/a2668",
+      "locator": {
+        "zh": "Specs：端口组合；Dimensions and Weight：新西兰页面规格",
+        "en": "Specs: port combinations; Dimensions and Weight on the NZ product page"
+      },
+      "date": "2026-12-24（查阅 / accessed）"
+    },
+    {
+      "id": 8,
+      "org": "Renesas",
+      "title": {
+        "zh": "AEC-Q101车用分立半导体资格说明",
+        "en": "AEC-Q101: qualification for automotive discrete semiconductors"
+      },
+      "url": "https://www.renesas.com/en/products/automotive-products/aec-q101",
+      "locator": {
+        "zh": "新产品、重大变更及数据手册的资格标识",
+        "en": "New products, major changes and qualification marks on datasheets"
+      },
+      "date": "2026-12-24（查阅 / accessed）"
+    },
+    {
+      "id": 9,
+      "org": "InnoScience / HKEX",
+      "title": {
+        "zh": "英诺赛科2026年中期报告",
+        "en": "InnoScience 2026 interim report"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800445.pdf",
+      "locator": {
+        "zh": "第8–10、16–17、43、47页：导入、车载应用、制造、损益及现金流",
+        "en": "pp. 8–10, 16–17, 43 and 47: design-ins, OBCs, manufacturing, P&L and cash flow"
+      },
+      "date": "2026-09-18"
+    },
+    {
+      "id": 10,
+      "org": "Wolfspeed / SEC",
+      "title": {
+        "zh": "截至2026年6月28日的10-K年报",
+        "en": "Form 10-K for the year ended 28 June 2026"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+      "locator": {
+        "zh": "Item 7，第28、30–32页：重整会计、产能利用不足及产品结构",
+        "en": "Item 7, pp. 28, 30–32: fresh-start accounting, underutilisation and product mix"
+      },
+      "date": "2026-08-20"
+    },
+    {
+      "id": 11,
+      "org": "Wolfspeed / SEC",
+      "title": {
+        "zh": "2027财年第一季度业绩公告",
+        "en": "First-quarter fiscal 2027 results"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/ex991q1-27.htm",
+      "locator": {
+        "zh": "Exhibit 99.1，季度要点、经营表与现金流量表（截至2026-09-27）",
+        "en": "Exhibit 99.1, highlights, statements of operations and cash flows (to 27 Sep 2026)"
+      },
+      "date": "2026-11-04"
+    }
+  ],
+  "workbook": [
+    {
+      "name": "Voltage",
+      "rows": [
+        [
+          "直流传输示例 / DC transfer scenario",
+          "400 V",
+          "800 V",
+          "单位与口径 / Unit and basis"
+        ],
+        [
+          "传输功率 / Transmitted power",
+          150,
+          150,
+          "kW; scenario"
+        ],
+        [
+          "电压 / Voltage",
+          400,
+          800,
+          "V; scenario"
+        ],
+        [
+          "导体电阻 / Conductor resistance",
+          10,
+          10,
+          "mΩ; same conductor, scenario"
+        ],
+        [
+          "电流 / Current",
+          "=B2*1000/B3",
+          "=C2*1000/C3",
+          "A"
+        ],
+        [
+          "电阻损耗 / Resistive loss",
+          "=B5^2*B4/1000000",
+          "=C5^2*C4/1000000",
+          "kW"
+        ]
+      ]
+    },
+    {
+      "name": "OBC-test",
+      "rows": [
+        [
+          "输出 / Output W",
+          "主输入 / Main input W",
+          "辅助输入 / Auxiliary W",
+          "效率(不含) / Excl. aux %",
+          "效率(含) / Incl. aux %",
+          "差 / Gap pp",
+          "实测来源 / Source"
+        ],
+        [
+          354.12,
+          391.84,
+          14.67,
+          "=ROUND(100*A2/B2,2)",
+          "=ROUND(100*A2/(B2+C2),2)",
+          "=D2-E2",
+          "[5] §3.4"
+        ],
+        [
+          2116.85,
+          2212.59,
+          14.48,
+          "=ROUND(100*A3/B3,2)",
+          "=ROUND(100*A3/(B3+C3),2)",
+          "=D3-E3",
+          "[5] §3.4"
+        ],
+        [
+          4058.4,
+          4204.2,
+          12.24,
+          "=ROUND(100*A4/B4,2)",
+          "=ROUND(100*A4/(B4+C4),2)",
+          "=D4-E4",
+          "[5] §3.4"
+        ],
+        [
+          6529.8,
+          6812.2,
+          11.47,
+          "=ROUND(100*A5/B5,2)",
+          "=ROUND(100*A5/(B5+C5),2)",
+          "=D5-E5",
+          "[5] §3.4; input rounding may shift last decimal"
+        ]
+      ]
+    },
+    {
+      "name": "Server-PFC",
+      "rows": [
+        [
+          "交流输入 / AC input W",
+          "前级输出 / PFC output W",
+          "热损耗 / Loss W",
+          "效率 / Efficiency %",
+          "实测来源 / Source"
+        ],
+        [
+          183.31,
+          176.13,
+          "=A2-B2",
+          "=100*B2/A2",
+          "[6] Table 4-2; 230 VAC, 50 Hz"
+        ],
+        [
+          720.86,
+          711.2,
+          "=A3-B3",
+          "=100*B3/A3",
+          "[6] Table 4-2"
+        ],
+        [
+          1606.04,
+          1588.8,
+          "=A4-B4",
+          "=100*B4/A4",
+          "[6] Table 4-2"
+        ],
+        [
+          3590.67,
+          3537.67,
+          "=A5-B5",
+          "=100*B5/A5",
+          "[6] Table 4-2"
+        ]
+      ]
+    },
+    {
+      "name": "Buyer-payback",
+      "rows": [
+        [
+          "采购情景 / Buyer scenario",
+          "参数值 / Value",
+          "单位 / Units"
+        ],
+        [
+          "整机输出 / Delivered power",
+          2,
+          "kW; illustrative"
+        ],
+        [
+          "基准效率 / Reference efficiency",
+          0.96,
+          "fraction"
+        ],
+        [
+          "候选效率 / Candidate efficiency",
+          0.975,
+          "fraction"
+        ],
+        [
+          "电价 / Energy tariff",
+          0.12,
+          "USD/kWh"
+        ],
+        [
+          "折现率 / Discount rate",
+          0.08,
+          "fraction per year"
+        ],
+        [
+          "期限 / Horizon",
+          3,
+          "years"
+        ],
+        [
+          "购置溢价 / Upfront premium",
+          50,
+          "USD/unit"
+        ],
+        [
+          "节省输入功率 / Input power saved",
+          "=B2*(1/B3-1/B4)",
+          "kW"
+        ],
+        [
+          "年金现值系数 / PV factor",
+          "=IF(B6=0,B7,(1-(1+B6)^(-B7))/B6)",
+          "year-end savings"
+        ],
+        [
+          "临界年运行小时 / Threshold h/y",
+          "=B8/(B9*B5*B10)",
+          "hours/year"
+        ],
+        [
+          "年小时(整数) / Next whole hour",
+          "=ROUNDUP(B11,0)",
+          "hours/year"
+        ],
+        [
+          "年小时 / Hours per year",
+          "年节电 / kWh/y",
+          "年电费 / USD saved",
+          "现值 / Savings PV USD",
+          "净现值 / Net PV USD"
+        ],
+        [
+          2000,
+          "=A14*$B$9",
+          "=B14*$B$5",
+          "=C14*$B$10",
+          "=D14-$B$8"
+        ],
+        [
+          5000,
+          "=A15*$B$9",
+          "=B15*$B$5",
+          "=C15*$B$10",
+          "=D15-$B$8"
+        ],
+        [
+          8000,
+          "=A16*$B$9",
+          "=B16*$B$5",
+          "=C16*$B$10",
+          "=D16-$B$8"
+        ]
+      ]
+    },
+    {
+      "name": "Project-yield",
+      "rows": [
+        [
+          "改版示例 / Redesign scenario",
+          "参数值 / Value",
+          "单位 / Units"
+        ],
+        [
+          "一次性投入 / Project fixed spend",
+          1200000,
+          "RMB"
+        ],
+        [
+          "单台良品增量收入 / Incremental price per unit sold",
+          110,
+          "RMB/unit"
+        ],
+        [
+          "单台良品可变成本净增额 / Net variable cost increase per saleable unit",
+          70,
+          "RMB/unit; assumed inclusive of scrap"
+        ],
+        [
+          "每台良品增量贡献 / Contribution per delivery",
+          "=B3-B4",
+          "RMB/unit"
+        ],
+        [
+          "保本交付数 / Break-even sales",
+          "=ROUNDUP(B2/B5,0)",
+          "units"
+        ],
+        [
+          "实际投产 / Starts",
+          "良率 / Yield",
+          "交付 / Units sold",
+          "贡献 / Contribution RMB",
+          "余额 / Net RMB",
+          "余额 / RMB 10,000"
+        ],
+        [
+          30000,
+          0.9,
+          "=A8*B8",
+          "=C8*$B$5",
+          "=D8-$B$2",
+          "=E8/10000"
+        ],
+        [
+          30000,
+          0.95,
+          "=A9*B9",
+          "=C9*$B$5",
+          "=D9-$B$2",
+          "=E9/10000"
+        ],
+        [
+          40000,
+          0.9,
+          "=A10*B10",
+          "=C10*$B$5",
+          "=D10-$B$2",
+          "=E10/10000"
+        ],
+        [
+          "项目满负荷产能 / Available starts over project",
+          45000,
+          "units; scenario"
+        ],
+        [
+          "指标 / Metric",
+          "情景1 / Case 1",
+          "情景2 / Case 2",
+          "单位 / Units"
+        ],
+        [
+          "可售良率 / Saleable yield",
+          0.9,
+          0.95,
+          "fraction"
+        ],
+        [
+          "保本投产数 / Required starts",
+          "=ROUNDUP($B$6/B13,0)",
+          "=ROUNDUP($B$6/C13,0)",
+          "units"
+        ],
+        [
+          "所需利用率 / Required utilisation",
+          "=B14/$B$11",
+          "=C14/$B$11",
+          "fraction of available starts"
+        ]
+      ]
+    },
+    {
+      "name": "Supplier-financials",
+      "rows": [
+        [
+          "集团指标 / Group metric",
+          "英诺 25H1 / Inno H1 25",
+          "英诺 26H1 / Inno H1 26",
+          "单位与出处 / Unit, source"
+        ],
+        [
+          "收入 / Revenue",
+          553.354,
+          833.616,
+          "RMB m [9] p.43"
+        ],
+        [
+          "毛利 / Gross profit",
+          37.848,
+          97.082,
+          "RMB m [9] p.43"
+        ],
+        [
+          "毛利率 / Gross margin",
+          "=B3/B2",
+          "=C3/C2",
+          "fraction, not product margin"
+        ],
+        [
+          "经营现金 / Operating cash",
+          -387.275,
+          168.603,
+          "RMB m [9] p.47"
+        ],
+        [
+          "购建固定与无形资产支出 / PP&E and intangibles cash paid",
+          50.373,
+          398.248,
+          "RMB m [9] p.47"
+        ],
+        [
+          "经营现金减购建支出 / Operating cash less this investment",
+          "=B5-B6",
+          "=C5-C6",
+          "RMB m"
+        ],
+        [
+          "指标 / Metric",
+          "Wolfspeed FY27 Q1",
+          "计量 / Unit",
+          "出处 / Source"
+        ],
+        [
+          "集团收入 / Group revenue",
+          155,
+          "USD m",
+          "[11], three months to 27 Sep 2026"
+        ],
+        [
+          "集团收入成本 / Group cost of revenue",
+          189,
+          "USD m",
+          "[11]"
+        ],
+        [
+          "毛利 / Gross profit",
+          "=B9-B10",
+          "USD m",
+          "[11]"
+        ],
+        [
+          "毛利率 / Gross margin",
+          "=B11/B9",
+          "fraction",
+          "[11], GAAP, not an end-market margin"
+        ],
+        [
+          "经营活动现金净额 / Net operating cash flow",
+          -84.2,
+          "USD m",
+          "[11]"
+        ]
+      ]
+    }
+  ],
+  "scope": {
+    "zh": "研究对象为民用汽车牵引、车载交流充电、消费和服务器电源。实测、厂商披露和情景计算分别列示；机架电源前级不含后级和设施制冷。财务数据保留原币及财报期间，页码按报告印刷页或测试报告页计。",
+    "en": "Scope: civilian traction drives, on-board AC charging, consumer adapters and server supplies. Bench results, issuer disclosures and scenarios are identified separately. The server front end excludes downstream conversion and facility cooling. Financials retain the original currency and period. Page references use the original document’s pagination."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "content_sha256": "ac87c110fb43ff0cbee2dd346508f0307c3727f322679f5bd58c11221db9d7b0",
+  "sources": 15,
+  "sections": 7,
+  "exhibits": 8,
+  "pdf": {
+    "zh": {
+      "pages": 7,
+      "bytes": 880854,
+      "sha256": "5176949d4d45f37a9d10f17e1a3139d4c6eb85557ddbb37436126d60807aaab8",
+      "external_urls": 17,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 118,
+          "last_text_y": 787,
+          "links": 0,
+          "raster_sha256": "f5ccef8d8bb7d200039cee9eccbaf0cfc06098eabe37f093bca1d1ad28082692"
+        },
+        {
+          "page": 2,
+          "characters": 1022,
+          "last_text_y": 629,
+          "links": 12,
+          "raster_sha256": "eef4f450db078d6beac3bbbd253df997ab5a58742a1a6d92d40763490836244a"
+        },
+        {
+          "page": 3,
+          "characters": 1069,
+          "last_text_y": 767,
+          "links": 12,
+          "raster_sha256": "11487eb5223c6dfc31686b757a2c80aa7f22cc686c00570633942784f4d5b847"
+        },
+        {
+          "page": 4,
+          "characters": 1097,
+          "last_text_y": 697,
+          "links": 8,
+          "raster_sha256": "db0179a8f296debbeb3eaf63657aabc86e8725d2f2be2a30a368e6c5ae65708b"
+        },
+        {
+          "page": 5,
+          "characters": 1198,
+          "last_text_y": 746,
+          "links": 16,
+          "raster_sha256": "7a13229d15ab30ffc0e71630b0ec8131457b3ab4d5aca894105d413a32ac984b"
+        },
+        {
+          "page": 6,
+          "characters": 1210,
+          "last_text_y": 773,
+          "links": 13,
+          "raster_sha256": "f9c5af93975c5accfe2e5c04501d86a09489ba8eba5df14d39d99c3773bbc50d"
+        },
+        {
+          "page": 7,
+          "characters": 1526,
+          "last_text_y": 607,
+          "links": 17,
+          "raster_sha256": "966a3506cba5f451d0109d6b5065c4b7f4378447496d160bb997619cc6e43720"
+        }
+      ]
+    },
+    "en": {
+      "pages": 8,
+      "bytes": 450937,
+      "sha256": "9409e9e122352379a0cbfe84a4ea943f2e12af7e8dad1cf5e253407b6fdc5a90",
+      "external_urls": 17,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 283,
+          "last_text_y": 786,
+          "links": 0,
+          "raster_sha256": "d34a0562fcc4f875bce2f1f36d6827f727fbb1bbdb30598f4e1143f1147e07dd"
+        },
+        {
+          "page": 2,
+          "characters": 2132,
+          "last_text_y": 696,
+          "links": 12,
+          "raster_sha256": "22236e226a61c4bd26190a2f2ec621a505b76f338813896d7bed3ad81bb49c23"
+        },
+        {
+          "page": 3,
+          "characters": 2248,
+          "last_text_y": 670,
+          "links": 10,
+          "raster_sha256": "b15c65712af7e54abf1d26fd69e1a8594e00c810984c8d4aa5d89cf533fd56d2"
+        },
+        {
+          "page": 4,
+          "characters": 2022,
+          "last_text_y": 762,
+          "links": 6,
+          "raster_sha256": "a8a1eb49b1f61189ad319f6424ff8216e169031130f44ff2bbc3ddf0b14af1d0"
+        },
+        {
+          "page": 5,
+          "characters": 2761,
+          "last_text_y": 785,
+          "links": 12,
+          "raster_sha256": "b42d04c3e82740e27a9f39d0c2737e53b9525e4d5fd2bc64ab90b389ff5f4214"
+        },
+        {
+          "page": 6,
+          "characters": 2186,
+          "last_text_y": 785,
+          "links": 10,
+          "raster_sha256": "1381cbf5bebf9313908cc3025f7a496fc4f76f298c453c39b1e6be664f124a40"
+        },
+        {
+          "page": 7,
+          "characters": 2705,
+          "last_text_y": 764,
+          "links": 11,
+          "raster_sha256": "0c2ece2a77e9695f6998897ab10b4e640580c233dd9fe935bf957dd6414e245a"
+        },
+        {
+          "page": 8,
+          "characters": 2557,
+          "last_text_y": 568,
+          "links": 18,
+          "raster_sha256": "b2b37dcdaf494b0dba455fa1f7abf050528014da9ac8c26e4e5caed0b0dedd1b"
+        }
+      ]
+    }
+  },
+  "models": {
+    "sheets": 5,
+    "formulae": 75,
+    "recalculated": true,
+    "sha256": "bbb834a681234464430070a1a97a01a96e09ac2df23a67c35257867be260f604",
+    "headline_value_assertions": 9
+  }
+}
