@@ -64,10 +64,10 @@ export function mountHero() {
     const choice = document.documentElement.dataset.theme;
     const light = choice === 'light' || (choice !== 'dark' && !scheme.matches);
     if (!connection?.saveData) {
-      rays.render(<ParticleRays color="#10b989" particleColor="#ff9270" angle={0} spread={1.5}
+      rays.render(<ParticleRays color={light ? "#4A64BE" : "#10b989"} particleColor={light ? "#B8623B" : "#ff9270"} angle={0} spread={1.5}
         particleCount={narrow.matches ? 5000 : medium.matches ? 10500 : 19000}
-        sparkle={1.35} rippleStrength={1} intro intensity={1.05} length={1.4} rayCount={17}
-        particleSize={1.25} speed={1.1} lightMode={light} />);
+        sparkle={light ? 1.65 : 1.35} rippleStrength={1} intro intensity={light ? 1.55 : 1.05} length={1.4} rayCount={17}
+        particleSize={light ? 1.48 : 1.25} speed={light ? 1.55 : 1.1} lightMode={light} />);
     } else rays.render(null);
     if (!has2d) return;
     const r = h.getBoundingClientRect(), p = copy.getBoundingClientRect();

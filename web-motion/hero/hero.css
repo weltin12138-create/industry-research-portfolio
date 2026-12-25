@@ -10,3 +10,9 @@ html[data-theme=dark] .wm-rays-layer{opacity:.64}
 @media(prefers-reduced-motion:reduce),(forced-colors:active){.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}
 @media print{.wm-rays-layer,.wm-hero-title{display:none!important}.hero h1.wm-title-rendered{opacity:1}}
 .wm-rays-layer canvas[data-ray-mode^="static-"]{display:none}
+
+/* Daylight needs pigment against paper; the dark asset is untouched. */
+html[data-theme=light] .hero-backdrop{isolation:isolate}
+html[data-theme=light] .hero-backdrop::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(111deg,#c5ccda 0%,#aab4d1 47%,#8291b9 100%);mix-blend-mode:color;opacity:.89}
+html[data-theme=light] .wm-rays-layer{opacity:.93;z-index:1;mask-image:linear-gradient(to bottom,transparent 0%,#000 8%,#000 82%,transparent 100%)}
+@media(forced-colors:active){.hero-backdrop::before{display:none}}
