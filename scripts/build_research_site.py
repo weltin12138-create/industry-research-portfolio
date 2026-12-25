@@ -172,7 +172,7 @@ def home(lang):
           <details class="card-brief"><summary>{t(lang,'报告简介','Summary')} <span aria-hidden="true">+</span></summary><p>{excerpt}</p></details></article>""")
     empty=f'''<div class="empty" hidden><p>{t(lang,'没有找到匹配的报告。试试其他公司名或清除筛选。','No reports match. Try a different company or clear the filters.')}</p><button type="button" id="reset" class="button">{t(lang,'清除筛选','Clear filters')}</button></div>'''
     library=f'''<section class="archive" id="library"><div class="section-head"><div><h2>{t(lang,"研究报告","Browse the studies")}</h2></div></div>{ctrl}<div class="grid">{''.join(cards)}</div>{empty}</section>'''
-    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div></section></main>'''
+    resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div><p><a href="{REPO}/releases/latest">{t(lang,"下载本期研究报告与工作簿","Download the current reports and workbooks")} ↗</a></p></section></main>'''
     return page(lang,path,title,desc,hero+library+resources)
 def read_rows(slug,name):
     path=Path('reports')/slug/'data'/name
