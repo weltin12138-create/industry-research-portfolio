@@ -18,6 +18,8 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 | [扫地机器人：海外订单贡献与资金缺口](../output/robot_vacuum_globalization_evidence.xlsx) | 订单模型可编辑输入、六情景订单复算、逐月资金复算及地区毛利变动复算表分别处理关税、汇率、退货、价格和回款期。 |
 | [智能穿戴与健康服务](../output/smart_wearables_health_services_evidence.xlsx) | 模型可编辑参数、五情景经营复算、逐月会员贡献复算及Zepp利润累计桥复算表。 |
 | [无线耳机功能与品牌溢价](../output/wireless_earbuds_brand_premium_evidence.xlsx) | 原款订单经济性、六情景增量经营复算、企业分部毛利与现金流、芯片量价及耳机成本构成复算。 |
+| [游戏主机与掌机](../output/gaming_consoles_platform_economics_evidence.xlsx) | 共享情景输入、六种平台情景、24月逐月贡献和经济门槛表。 |
+| [消费电子精密制造与供应链](../output/consumer_electronics_supply_chain_evidence.xlsx) | 可编辑生产参数、逐月现金计算、年度项目贡献、五种资金情景与基准年降价门槛表。 |
 
 ### 从输入走到结果 · Six worked checks
 
@@ -47,3 +49,7 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [智能穿戴与健康服务：模型与复现](../reports/smart-wearables-health-services/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
 
 - [无线耳机功能与品牌溢价：模型与复现](../reports/wireless-earbuds-brand-premium/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
+
+- [游戏主机与掌机：模型与复现](../reports/gaming-consoles-platform-economics/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。
+
+- [消费电子精密制造与供应链：模型与复现](../reports/consumer-electronics-supply-chain/REPRODUCE.md)，含可编辑 Excel 和逐项 CSV 对照。本报告的作者情景与披露数据分别列示。

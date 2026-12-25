@@ -1,0 +1,5 @@
+"metric","value","unit","formula"
+"minimum_initial_active_accounts","85860.6505435968","accounts","90000*8000000/base 24m content and services contribution"
+"minimum_initial_active_accounts_rounded_up","85861","accounts","CEILING(minimum,1)"
+"threshold_price","395.4625800209484","USD/device","(hardware cost per unit*100000 + fixed - future contribution)/(100000*net share)"
+"threshold_price_rounded_up","395.47","USD/device","CEILING(threshold,0.01)"

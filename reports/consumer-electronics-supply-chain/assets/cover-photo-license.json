@@ -1,0 +1,46 @@
+{
+  "title": "Electrolytic capacitors mounted on a circuit board",
+  "creator": "Giovanna 27",
+  "creator_url": "https://commons.wikimedia.org/wiki/User:Giovanna_27",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors_mounted_on_a_circuit_board.jpg",
+  "source_version_url": "https://commons.wikimedia.org/w/index.php?title=File:Electrolytic_capacitors_mounted_on_a_circuit_board.jpg&oldid=1227380903",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Electrolytic_capacitors_mounted_on_a_circuit_board.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "verified_on": "2026-12-24",
+  "work_date_or_upload_date": "2021-11-30",
+  "source_evidence": "Wikimedia Commons individual file page identifies the photographer, own work, CC BY 4.0, and matching original image dimensions. Original bytes downloaded from the file link; actual contents visually checked.",
+  "source_sha1": "7ba5c8daa363b980bdf12d298c4e9173a6841690",
+  "published_sha1_match": true,
+  "original_filename": "cover-photo-original.jpg",
+  "cover_ratio": [
+    3,
+    2
+  ],
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "印刷电路板上的电解电容等真实电子元件实拍，示意电子零部件结构。",
+  "context_en": "Photograph of electrolytic capacitors and other physical components on a printed circuit board; an illustration of electronic components.",
+  "rights_scope": "The original and cropped photograph retain CC BY 4.0 independently of report/repository licensing; no endorsement implied.",
+  "original_dimensions": [
+    5510,
+    3673
+  ],
+  "oriented_dimensions": [
+    5510,
+    3673
+  ],
+  "crop_box": [
+    1,
+    0,
+    5509,
+    3672
+  ],
+  "cropped_dimensions": [
+    2250,
+    1500
+  ],
+  "original_sha256": "ca2ea4250149df2e6ff1bb9244954400f6e0d42d97d3af8063af306b92631eea",
+  "cropped_sha256": "a83417aad137fc6456e51af3d1e07c1924a53a971dd3004cc87249df129f65e0",
+  "changes": "Proportional cropping and resizing; original colors retained. Original EXIF image orientation respected."
+}

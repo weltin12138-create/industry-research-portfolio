@@ -298,3 +298,15 @@ if __name__=='__main__':
             subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
             src=report/'output/wireless_earbuds_brand_premium_evidence.xlsx'
             shutil.copy2(src,ROOT/'output'/'wireless_earbuds_brand_premium_evidence.xlsx')
+
+        elif report.name=='gaming-consoles-platform-economics' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/gaming_consoles_platform_economics_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'gaming_consoles_platform_economics_evidence.xlsx')
+
+        elif report.name=='consumer-electronics-supply-chain' and (report/'scripts/workbook.py').exists():
+            import sys,subprocess
+            subprocess.run([sys.executable,str(report/'scripts/workbook.py')],check=True)
+            src=report/'output/consumer_electronics_supply_chain_evidence.xlsx'
+            shutil.copy2(src,ROOT/'output'/'consumer_electronics_supply_chain_evidence.xlsx')

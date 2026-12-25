@@ -154,6 +154,26 @@
 
 [中文 PDF](output/robot-vacuum-globalization-report-zh.pdf) · [English PDF](output/robot-vacuum-globalization-report-en.pdf) · [可编辑正文](reports/robot-vacuum-globalization/README.md) · [English text](reports/robot-vacuum-globalization/README.en.md) · [Excel 研究模型](output/robot_vacuum_globalization_evidence.xlsx) · [编号来源](reports/robot-vacuum-globalization/source_log.csv)
 
+### 15　游戏主机与掌机
+
+**硬件销售、内容生态和平台服务如何共同影响经营收益？**
+
+报告对照主机与掌机产品、硬件销售、平台内容和持续服务。图表为作者订单群体情景，区分初始硬件贡献与后续内容服务贡献。
+
+![作者情景：主机订单群体贡献](reports/gaming-consoles-platform-economics/assets/console-cohort-contribution.zh.svg)
+
+[中文 PDF](output/gaming-consoles-platform-economics-report-zh.pdf) · [English PDF](output/gaming-consoles-platform-economics-report-en.pdf) · [可编辑正文](reports/gaming-consoles-platform-economics/README.md) · [English text](reports/gaming-consoles-platform-economics/README.en.md) · [Excel 研究模型](output/gaming_consoles_platform_economics_evidence.xlsx) · [编号来源](reports/gaming-consoles-platform-economics/source_log.csv)
+
+### 16　消费电子精密制造与供应链
+
+**供应商议价能力如何影响订单盈利、产能投资和现金回收？**
+
+报告从品牌采购、精密制造、产品成本和账期考察供应商经营与资金需求。图表为作者资金情景，区分收款延迟、产能爬坡、价格变化及期末现金。
+
+![作者情景：生产订单与资金缺口](reports/consumer-electronics-supply-chain/assets/cash-scenarios.zh.svg)
+
+[中文 PDF](output/consumer-electronics-supply-chain-report-zh.pdf) · [English PDF](output/consumer-electronics-supply-chain-report-en.pdf) · [可编辑正文](reports/consumer-electronics-supply-chain/README.md) · [English text](reports/consumer-electronics-supply-chain/README.en.md) · [Excel 研究模型](output/consumer_electronics_supply_chain_evidence.xlsx) · [编号来源](reports/consumer-electronics-supply-chain/source_log.csv)
+
 ## 可复用研究资料
 
 - [半导体企业财务](datasets/semiconductor-companies.csv)（29家公司）和 [AI 芯片商业化数据](datasets/ai-chip-commercialization.csv)（105项观察）
@@ -170,7 +190,7 @@
 
 - 安装 Python 3.10+、Pandoc、Noto CJK 与 DejaVu 字体，执行 `python -m pip install -r requirements-render.txt`。
 - 执行 `npm run build`（亦可依次运行 `python scripts/render_editorial_pdfs.py`、`python scripts/build_workbooks.py`）。
-- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md) · [智能家居与 AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [扫地机器人](reports/robot-vacuum-globalization/REPRODUCE.md) · [智能穿戴与健康服务](reports/smart-wearables-health-services/REPRODUCE.md) · [无线耳机功能与品牌溢价](reports/wireless-earbuds-brand-premium/REPRODUCE.md)。
+- 主题专用复现：[半导体国产替代](reports/semiconductor-substitution/复现说明.md) · [工业人形机器人](reports/industrial-humanoid-robots/复现说明.md) · [核心零部件与成本](reports/humanoid-components-cost/REPRODUCE.md) · [模型、训练数据与软件平台](reports/embodied-ai-model-data-software/REPRODUCE.md) · [智能手机高端化](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC 商业化](reports/ai-pc-commercialization/REPRODUCE.md) · [AI 智能眼镜](reports/ai-smart-glasses/REPRODUCE.md) · [折叠屏手机](reports/foldable-smartphones/REPRODUCE.md) · [智能家居与 AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [扫地机器人](reports/robot-vacuum-globalization/REPRODUCE.md) · [智能穿戴与健康服务](reports/smart-wearables-health-services/REPRODUCE.md) · [无线耳机功能与品牌溢价](reports/wireless-earbuds-brand-premium/REPRODUCE.md) · [游戏主机与掌机](reports/gaming-consoles-platform-economics/REPRODUCE.md) · [消费电子精密制造与供应链](reports/consumer-electronics-supply-chain/REPRODUCE.md)。
 
 作者情景为可复算假设，并非公司实绩。研究用于学习与交流，不构成投资建议。引用的第三方财报、公告及其他资料仍适用原有权利、许可和使用条款；本仓库不另行授予第三方资料的许可。
 
@@ -192,3 +212,5 @@
 - [robot-vacuum-globalization · 图片来源](reports/robot-vacuum-globalization/PHOTO-CREDIT.md)：Raysonho @ Open Grid Scheduler / Grid Engine；[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
 - [smart-wearables-health-services · 图片来源](reports/smart-wearables-health-services/PHOTO-CREDIT.md)：Fletcher (Matthew Hill)；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 - [wireless-earbuds-brand-premium · 图片来源](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md)：Gameplay010unused；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [gaming-consoles-platform-economics · 图片来源](reports/gaming-consoles-platform-economics/PHOTO-CREDIT.md)：PantheraLeo1359531；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- [consumer-electronics-supply-chain · 图片来源](reports/consumer-electronics-supply-chain/PHOTO-CREDIT.md)：Giovanna 27；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

@@ -1,0 +1,46 @@
+{
+  "title": "Nintendo Switch 2-Spieleequipment 20250605",
+  "creator": "PantheraLeo1359531",
+  "creator_url": "https://commons.wikimedia.org/wiki/User:PantheraLeo1359531",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4954_RAW-Export.png",
+  "source_version_url": "https://commons.wikimedia.org/w/index.php?title=File:Nintendo_Switch_2_20250605_HOF4954_RAW-Export.png&oldid=1277628477",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nintendo_Switch_2_20250605_HOF4954_RAW-Export.png",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_full_name": "Creative Commons Attribution 4.0 International",
+  "verified_on": "2026-12-24",
+  "work_date_or_upload_date": "2025-06-05",
+  "source_evidence": "Wikimedia Commons individual file page identifies the photographer, own work, CC BY 4.0, and matching original image dimensions. Original bytes downloaded from the file link; actual contents visually checked.",
+  "source_sha1": "51cf00e039da6737cd2c685ec2c2af889f982711",
+  "published_sha1_match": null,
+  "original_filename": "cover-photo-original.png",
+  "cover_ratio": [
+    9,
+    4
+  ],
+  "rotation_degrees_clockwise": 0,
+  "context_zh": "Nintendo Switch 2底座和Joy-Con 2握把实拍，示意家庭游戏主机硬件形态。",
+  "context_en": "Photograph of the Nintendo Switch 2 dock and Joy-Con 2 grip, illustrating home-console hardware.",
+  "rights_scope": "The original and cropped photograph retain CC BY 4.0 independently of report/repository licensing; no endorsement implied.",
+  "original_dimensions": [
+    8868,
+    4046
+  ],
+  "oriented_dimensions": [
+    8868,
+    4046
+  ],
+  "crop_box": [
+    4,
+    55,
+    8863,
+    3992
+  ],
+  "cropped_dimensions": [
+    2250,
+    1000
+  ],
+  "original_sha256": "ac2359c6b878ebcf8b92f0c68ca17c46965dac3b183c27c610d160d40cd03913",
+  "cropped_sha256": "fc3fc2b88e3ade87764b1b78bbbd811bc5b955d2a3a0d20c08145cca1338ad70",
+  "changes": "Proportional cropping and resizing; original colors retained. Original EXIF image orientation respected."
+}

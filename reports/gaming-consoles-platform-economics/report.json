@@ -1,0 +1,19 @@
+{
+  "short_title": "游戏主机平台经济研究",
+  "short_title_en": "Gaming console platform economics",
+  "masthead": "行业研究报告/消费电子",
+  "masthead_en": "Industry Research Report / Consumer Electronics",
+  "cutoff_cn": "2026年12月24日",
+  "cover_font": 27,
+  "cover_font_en": 21,
+  "keep_shorter_than": 160,
+  "keep_readout": [],
+  "release_readout": [],
+  "break_before_section": [],
+  "output_zh": "gaming-consoles-platform-economics-report-zh.pdf",
+  "output_en": "gaming-consoles-platform-economics-report-en.pdf",
+  "cover_break_after_en": [
+    "A Study of Game Consoles",
+    "Hardware Sales, Content Ecosystems"
+  ]
+}

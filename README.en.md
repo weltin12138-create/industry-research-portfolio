@@ -154,6 +154,26 @@ The report connects IDC market data and company disclosures with regional demand
 
 [English PDF](output/robot-vacuum-globalization-report-en.pdf) · [中文 PDF](output/robot-vacuum-globalization-report-zh.pdf) · [Editable English text](reports/robot-vacuum-globalization/README.en.md) · [中文正文](reports/robot-vacuum-globalization/README.md) · [Excel model](output/robot_vacuum_globalization_evidence.xlsx) · [Numbered sources](reports/robot-vacuum-globalization/source_log.csv)
 
+### 15　Game consoles and handhelds
+
+**How do hardware sales, content ecosystems and platform services combine to shape operating returns?**
+
+The report compares console and handheld products, hardware sales, platform content and recurring services. The illustrative cohort separates initial hardware contribution from subsequent content and service contribution.
+
+![Illustrative scenario: console cohort contribution](reports/gaming-consoles-platform-economics/assets/console-cohort-contribution.en.svg)
+
+[English PDF](output/gaming-consoles-platform-economics-report-en.pdf) · [中文 PDF](output/gaming-consoles-platform-economics-report-zh.pdf) · [Editable English text](reports/gaming-consoles-platform-economics/README.en.md) · [中文正文](reports/gaming-consoles-platform-economics/README.md) · [Excel model](output/gaming_consoles_platform_economics_evidence.xlsx) · [Numbered sources](reports/gaming-consoles-platform-economics/source_log.csv)
+
+### 16　Consumer electronics supply chain
+
+**How does bargaining power affect order profitability, capacity investment and cash collection?**
+
+The study examines brand procurement, precision manufacturing, product costs and payment terms. The illustrative cash model distinguishes collection delays, production ramp-up, price changes and period-end cash.
+
+![Illustrative scenarios: production orders and funding gaps](reports/consumer-electronics-supply-chain/assets/cash-scenarios.en.svg)
+
+[English PDF](output/consumer-electronics-supply-chain-report-en.pdf) · [中文 PDF](output/consumer-electronics-supply-chain-report-zh.pdf) · [Editable English text](reports/consumer-electronics-supply-chain/README.en.md) · [中文正文](reports/consumer-electronics-supply-chain/README.md) · [Excel model](output/consumer_electronics_supply_chain_evidence.xlsx) · [Numbered sources](reports/consumer-electronics-supply-chain/source_log.csv)
+
 ## Reusable research resources
 
 - [Semiconductor company financials](datasets/semiconductor-companies.csv) (29 companies) and [AI chip commercialization](datasets/ai-chip-commercialization.csv) (105 observations)
@@ -170,7 +190,7 @@ Each report directory contains its authoritative editable Markdown, numbered pub
 
 - Install Python 3.10+, Pandoc, Noto CJK and DejaVu fonts. Run `python -m pip install -r requirements-render.txt`.
 - Run `npm run build` (or `python scripts/render_editorial_pdfs.py` followed by `python scripts/build_workbooks.py`).
-- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md) · [Smart home and AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [Robot vacuums](reports/robot-vacuum-globalization/REPRODUCE.md) · [Smart wearables and health services](reports/smart-wearables-health-services/REPRODUCE.md) · [Wireless earbuds and brand premiums](reports/wireless-earbuds-brand-premium/REPRODUCE.md).
+- Report-specific instructions: [Semiconductor substitution](reports/semiconductor-substitution/复现说明.md) · [Industrial humanoid robots](reports/industrial-humanoid-robots/REPRODUCE.md) · [Core components](reports/humanoid-components-cost/REPRODUCE.md) · [Embodied AI software](reports/embodied-ai-model-data-software/REPRODUCE.md) · [Smartphone premiumization](reports/smartphone-premiumization/REPRODUCE.md) · [AI PC commercialization](reports/ai-pc-commercialization/REPRODUCE.md) · [AI smart glasses](reports/ai-smart-glasses/REPRODUCE.md) · [Foldable smartphones](reports/foldable-smartphones/REPRODUCE.md) · [Smart home and AIoT](reports/smart-home-aiot-commercialization/REPRODUCE.md) · [Robot vacuums](reports/robot-vacuum-globalization/REPRODUCE.md) · [Smart wearables and health services](reports/smart-wearables-health-services/REPRODUCE.md) · [Wireless earbuds and brand premiums](reports/wireless-earbuds-brand-premium/REPRODUCE.md) · [Game consoles and handhelds](reports/gaming-consoles-platform-economics/REPRODUCE.md) · [Consumer electronics supply chain](reports/consumer-electronics-supply-chain/REPRODUCE.md).
 
 Scenario inputs are illustrative, not disclosed operating results or forecasts. The research is for learning and discussion, not investment advice. Third-party filings, disclosures and other referenced materials remain subject to their original rights and terms; this repository grants no additional license to those materials.
 
@@ -192,3 +212,5 @@ The reports use a sourced real photograph as a cover illustration, not as eviden
 - [robot-vacuum-globalization — image credit](reports/robot-vacuum-globalization/PHOTO-CREDIT.md): Raysonho @ Open Grid Scheduler / Grid Engine; [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [smart-wearables-health-services — image credit](reports/smart-wearables-health-services/PHOTO-CREDIT.md): Fletcher (Matthew Hill); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [wireless-earbuds-brand-premium — image credit](reports/wireless-earbuds-brand-premium/PHOTO-CREDIT.md): Gameplay010unused; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [gaming-consoles-platform-economics — image credit](reports/gaming-consoles-platform-economics/PHOTO-CREDIT.md): PantheraLeo1359531; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [consumer-electronics-supply-chain — image credit](reports/consumer-electronics-supply-chain/PHOTO-CREDIT.md): Giovanna 27; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
