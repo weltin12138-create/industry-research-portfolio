@@ -8,13 +8,14 @@ const wrap=(i,n)=>((i%n)+n)%n;
 
 // Adaptation of the supplied React Bits AccordionGallery. Virtual positions, not
 // report IDs or viewport slots, key each cover as it moves around the ring.
-// One off-stage cover at either end lets both edges travel without a hard cut.
+// Offstage buffers keep departing covers mounted, even when the outermost
+// preview is selected directly rather than with a single arrow step.
 export default function AccordionGallery({items,cursor,onStep,groupLabel,reducedMotion,
   span=5,height=460,gap=10,radius=16,expandRatio=.52,duration=.72,
   ease='power2.inOut',parallax=.5,tilt=8,accentColor='#ffffff',
   overlayColor='#060010',textColor='#ffffff'}) {
   const root=useRef(null), previous=useRef(null), tl=useRef(null);
-  const half=(span-1)/2, positions=Array.from({length:span+2},(_,i)=>cursor+i-half-1);
+  const half=(span-1)/2, positions=Array.from({length:span+2*half},(_,i)=>cursor+i-2*half);
   useLayoutEffect(()=>{
     const el=root.current;
     const render=(animate)=>{

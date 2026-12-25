@@ -53,6 +53,13 @@ def run():
                 page.wait_for_timeout(after)
                 assert item.evaluate("e=>e.isConnected && e.getAttribute('aria-current')==='true'")
                 errs.append(centered(page,j));i=j
+            if not rm and g.locator('[data-report-index]').count()>=5:
+                for d in (2,-2):
+                    far=g.locator('[data-report-index="%s"]'%((i+d)%n))
+                    opposite=g.locator('[data-report-index="%s"]'%((i-d)%n)).element_handle()
+                    far.evaluate('e=>e.click()')
+                    page.wait_for_timeout(120);assert opposite.evaluate('e=>e.isConnected')
+                    page.wait_for_timeout(after);i=(i+d)%n;errs.append(centered(page,i))
             # Keyboard, a deliberate side click, horizontal wheel; no vertical trap.
             g.locator('[aria-current=true]').focus();page.keyboard.press('ArrowRight');page.wait_for_timeout(after);i=(i+1)%n
             errs.append(centered(page,i))
