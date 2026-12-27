@@ -355,7 +355,12 @@ export default function ParticleRays({
     const rotation = new Float32Array(4);
     const waves = new Float32Array(MAX_WAVES * 4);
     let waveCount = 0;
-    let visible = true;
+    // The fixed homepage art remains visible even after the hero itself leaves
+    // the viewport. Its own fade state, not the hero's intersection, gates draws.
+    const drawer = canvas.closest('.home-main');
+    let intersects = true;
+    let visible = !drawer?.hasAttribute('data-drawer-ready') ||
+      drawer.dataset.drawerState !== 'closed';
     let contextLost = false;
     let resizePending = true;
     let raf = 0, slowFrames = 0, qualityStopped = false;
@@ -508,12 +513,32 @@ export default function ParticleRays({
     const restored = () => setGeneration(n => n + 1);
     const observer = new ResizeObserver(resize);
     observer.observe(canvas);
+    const syncVisibility = () => {
+      const next = drawer?.hasAttribute('data-drawer-ready')
+        ? drawer.dataset.drawerState !== 'closed' : intersects;
+      if (next === visible) return;
+      visible = next;
+      if (!visible) {
+        leave();
+        cancelAnimationFrame(raf);
+        raf = 0;
+      } else if (!document.hidden && !contextLost && !qualityStopped) {
+        // Restoring an already-mounted surface should neither reveal a blank frame
+        // nor replay the introduction. Resume the existing simulation and time.
+        last = performance.now();
+        slowFrames = 0;
+        frame(last);
+      }
+    };
     const intersection = new IntersectionObserver(entries => {
-      visible = entries.some(entry => entry.isIntersecting);
-      if (!visible) leave();
-      wake();
+      intersects = entries.some(entry => entry.isIntersecting);
+      syncVisibility();
     });
     intersection.observe(canvas);
+    const drawerObserver = drawer && new MutationObserver(syncVisibility);
+    drawerObserver?.observe(drawer, {
+      attributes: true, attributeFilter: ['data-drawer-ready', 'data-drawer-state']
+    });
 
     const events = new AbortController();
     const options = { passive: true, signal: events.signal };
@@ -535,6 +560,7 @@ export default function ParticleRays({
       events.abort();
       observer.disconnect();
       intersection.disconnect();
+      drawerObserver?.disconnect();
       cancelAnimationFrame(raf);
       if (!contextLost) {
         gl.deleteProgram(beam.program);
