@@ -47,6 +47,7 @@ def idx(lang): return 0 if lang=='zh' else 1
 def doc(lang,slug=None): return ('en/' if lang=='en' else '')+(f'reports/{slug}/' if slug else '')
 def catalog_path(lang): return doc(lang)+'data/'
 def credits_path(lang): return doc(lang)+'photo-credits/'
+def privacy_path(lang): return doc(lang)+'privacy/'
 def relroot(path): return '../'*len(Path(path).parts) if path else './'
 def public_file(path):
     f=(ROOT/path).resolve(); rp=f.relative_to(ROOT)
@@ -95,7 +96,7 @@ def header(lang,root,alt):
 {theme_control(lang)}<a class="lang-link" href="{alt}" lang="{t(lang,'en','zh-CN')}" hreflang="{t(lang,'en','zh-CN')}">{t(lang,'English','中文')}</a></nav></div></header>"""
 def footer(lang,root):
     home=root+doc(lang)
-    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部','Back to top')}</a></nav></div></footer>"""
+    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="{root+privacy_path(lang)}">{t(lang,'隐私','Privacy')}</a><a href="#top">{t(lang,'回到顶部','Back to top')}</a></nav></div></footer>"""
 ASSET_V = '20261228-cand3'
 def is_external_github(url):
     host = (urlsplit(unescape(url)).hostname or '').lower()
@@ -119,25 +120,36 @@ def apply_github_targets(html):
             tag = tag[:-1] + ' rel="noopener noreferrer">'
         return tag
     return re.sub(r'<a\b[^>]*>', patch, html)
-def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
-    root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(catalog_path(alt_lang) if datasets else credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
+def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False,privacy=False):
+    def route_for(la):
+        return privacy_path(la) if privacy else catalog_path(la) if datasets else credits_path(la) if credits else doc(la,slug)
+    root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+route_for(alt_lang); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
-    structured={'@context':'https://schema.org','@type':'Article' if slug else 'CollectionPage','name':title,'description':desc,'inLanguage':ch(lang),'url':target,'image':image,'isPartOf':{'@type':'WebSite','name':'Weltin Research','url':CANON}}
+    structured={'@context':'https://schema.org','@type':'Article' if slug else 'WebPage' if privacy else 'CollectionPage','name':title,'description':desc,'inLanguage':ch(lang),'url':target,'image':image,'isPartOf':{'@type':'WebSite','name':'Weltin Research','url':CANON}}
     structured['author']={'@type':'Person','name':'Weltin Shao'}
     if slug: structured.update({'headline':title,'author':{'@type':'Person','name':'Weltin Shao'}})
-    alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{CANON}{catalog_path(la) if datasets else credits_path(la) if credits else doc(la,slug)}">' for la,code in [('zh','zh-CN'),('en','en'),('zh','x-default')])
+    alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{CANON}{route_for(la)}">' for la,code in [('zh','zh-CN'),('en','en'),('zh','x-default')])
     source_meta=''
     if slug:
         md=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
         source_meta=f'<meta name="research-source-sha256" content="{hashlib.sha256(md.read_bytes().replace(bytes((13,10)),bytes((10,)))).hexdigest()}">'
     js = f'<script defer src="{root}assets/nav.js"></script>'
-    if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4-sync"><script defer src="{root}assets/engagement-config.js?v=metrics4-sync"></script><script defer src="{root}assets/engagement.js?v=metrics4-sync"></script>'
+    if not credits and not privacy: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4-polish"><script defer src="{root}assets/engagement-config.js?v=metrics4-polish"></script><script defer src="{root}assets/engagement.js?v=metrics4-polish"></script>'
     if slug: source_meta+=f'<meta name="research-slug" content="{e(slug)}">'
     if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
-    if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'
+    if not slug and not credits and not datasets and not privacy: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'
     out=f'''<!doctype html>
 <html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js?v={ASSET_V}"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}"><link rel="stylesheet" href="{root}assets/theme.css?v={ASSET_V}"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css?v={ASSET_V}"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
     return apply_github_targets(out)
+def privacy_page(lang):
+    path=privacy_path(lang);root=relroot(path)
+    title=t(lang,'隐私','Privacy')
+    desc=t(lang,'阅读与喜欢统计如何运作。','How reading and like statistics work.')
+    copy=t(lang,'本站记录统计启用后的主动阅读、PDF 下载点击和喜欢，重复阅读可以累计。浏览器内保存随机标识，以便记住喜欢状态，无需登录。','The site counts intentional reads, PDF download clicks and likes since statistics began. Repeat reads can count again. A random identifier stored in your browser remembers likes; no sign-in is required.')
+    choices=t(lang,'计数服务由 Cloudflare 提供，服务商处理请求所需的网络信息。统计应用保存随机标识的摘要与统计记录，不保存姓名、邮箱或原始 IP。开启浏览器的 GPC 或 DNT 隐私设置，或禁用本地存储时，只显示统计，不记录互动。','Cloudflare provides the counting service and processes network information necessary for requests. The application stores a digest of the random identifier and statistics records, not names, email addresses or raw IP addresses. With GPC or DNT enabled, or local storage disabled, statistics are read-only.')
+    body=f'''<main tabindex="-1" class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{copy}</p><p>{choices}</p></div></main>'''
+    return page(lang,path,title,desc,body,privacy=True)
+
 def resource_box(lang):
     root=relroot(doc(lang)); dataurl=root+catalog_path(lang)
     cards=[('datasets/README.md','数据目录','Datasets','按报告查找可下载的 CSV 与来源日志。','Find downloadable CSV tables and source registers by report.'),
@@ -227,7 +239,7 @@ def home(lang):
         cards.append(f"""<article class="card" style="--accent:{theme}" data-industry="{r['industry']}" data-search="{e(db)}" data-alias="{e(r['search']+' '+r['_organizations'])}">
           <figure class="card-media"><a class="card-image" href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}" aria-describedby="{preview_id}">{photo(r,lang,root,True)}</a><div class="card-peek"><p id="{preview_id}">{excerpt}</p></div></figure>
           <div class="card-meta"><span class="card-sector">{e(INDUSTRIES[r['industry']][i])}</span></div><h3 class="card-title"><a href="{d}" aria-describedby="{preview_id}">{label}</a></h3>
-          <p class="card-visible-brief">{excerpt}</p>{editorial.tags(r,i)}{metric_row(slug,lang)}<div class="match-excerpt" hidden></div><div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')}</a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
+          <p class="card-visible-brief">{excerpt}</p><div class="match-excerpt" hidden></div>{editorial.tags(r,i)}{metric_row(slug,lang)}<div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')}</a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
           <details class="card-brief"><summary>{t(lang,'报告简介','Summary')} <span aria-hidden="true">+</span></summary><p>{excerpt}</p></details></article>""")
     empty=f'''<div class="empty" hidden><p>{t(lang,'没有找到匹配的报告。试试其他公司名或清除筛选。','No reports match. Try a different company or clear the filters.')}</p><button type="button" id="reset" class="button">{t(lang,'清除筛选','Clear filters')}</button></div>'''
     pagination=f'<nav class="report-pagination" data-report-pagination hidden aria-label="{t(lang,"研究报告分页","Report pages")}"></nav>'
@@ -503,11 +515,12 @@ def build():
         html=html.replace('<section id="resources"',spotlight(lang)+'<section id="resources"',1)
         write(doc(lang)+'index.html',apply_github_targets(html))
         write(credits_path(lang)+'index.html',photo_credits(lang))
+        write(privacy_path(lang)+'index.html',privacy_page(lang))
         path=catalog_path(lang);dr=relroot(path); name=t(lang,'数据目录','Data catalogue')
         directory=editorial.data_catalog(lang,dr,ROOT,OUT,CAT,INDUSTRIES,doc,source_log,public_file).replace('<main id="main"','<main tabindex="-1" id="main"')
         write(path+'index.html',page(lang,path,name,t(lang,'可筛选下载的研究底表、来源记录与可复算模型。','Filter and download research data, source registers and formula workbooks.'),directory,datasets=True))
     write('assets/search-index.json',json.dumps({r['slug']:' '.join(r['_searchtexts']) for r in CAT},ensure_ascii=False,separators=(',',':')))
-    urls=[CANON+catalog_path(la) for la in LANGS]+[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]
+    urls=[CANON+catalog_path(la) for la in LANGS]+[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]+[CANON+privacy_path(lang) for lang in LANGS]
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{e(u)}</loc></url>\n' for u in urls)+'</urlset>\n')
     write('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+CANON+'sitemap.xml\n');write('.nojekyll','')
     for r in [None]+CAT:

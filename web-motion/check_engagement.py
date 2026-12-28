@@ -69,6 +69,12 @@ with sync_playwright() as pw:
   like.hover();p.wait_for_timeout(2900); assert flags['views']==34
   like.focus();p.keyboard.press('Space');p.wait_for_function("document.querySelector('[data-metric-like]').getAttribute('aria-pressed')==='true'");assert flags['likes']==8
   assert (like.get_attribute('data-burst') is not None)==(not rm)
+  if not rm:
+   assert like.locator('.report-like-heart').evaluate("e=>getComputedStyle(e).animationName")=='wr-heart-pop'
+   p.wait_for_function("Array.from(document.querySelectorAll('article.card:first-child .burst-heart')).some(e=>Number(getComputedStyle(e).opacity)>.1)",timeout=900)
+   assert like.locator('.report-like-heart').evaluate("e=>getComputedStyle(e).transform").startswith('matrix3d')
+  else:
+   assert like.locator('.report-like-heart').evaluate("e=>getComputedStyle(e).animationName")=='none'
   shot(card,'card-liked-'+theme+'.png')
   like.press('Enter');p.wait_for_function("document.querySelector('[data-metric-like]').getAttribute('aria-pressed')==='false'")
   assert flags['likes']==7 and like.get_attribute('data-burst') is None
@@ -87,15 +93,15 @@ with sync_playwright() as pw:
   intro.locator('a[href$=".pdf" i]').first.click(modifiers=['Control'],no_wait_after=True);p.wait_for_timeout(400);assert flags['downloads']>=1,logs
   assert not errors,errors;assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
   c.close()
- # Confirmed zero has no visible zero digits; service unavailable above is '—'.
+ # Confirmed zero has no visible reading label or zero digits; service unavailable above is '—'.
  for lang in ('','en/'):
   c=b.new_context(viewport={'width':1200,'height':850},reduced_motion='reduce')
   flags,logs,faults=mock(c);p=c.new_page();p.goto(url+lang)
   p.wait_for_function("!document.querySelector('[data-metric-like]').disabled")
   card=p.locator('article.card').first;eye=card.locator('[data-metric-views]');heart=card.locator('[data-metric-like]')
-  assert eye.locator('.report-views-empty').inner_text()==('New' if lang else '新上线')
-  assert eye.locator('.report-views-empty').is_visible()
-  assert eye.locator('[data-count]').is_hidden() and heart.locator('[data-count]').is_hidden()
+  assert eye.get_attribute('data-zero')=='true'
+  assert eye.evaluate("e=>getComputedStyle(e).clipPath==='inset(50%)' && e.getBoundingClientRect().width<=1")
+  assert not eye.locator('.report-views-empty').count() and heart.locator('[data-count]').is_hidden()
   assert '0' in eye.get_attribute('aria-label') and '0' in heart.get_attribute('aria-label')
   stamp(p);shot(card,'card-zero-'+('en' if lang else 'zh')+'.png');c.close()
  # Independent open CN catalogue and EN article, both use the same persisted
@@ -111,7 +117,7 @@ with sync_playwright() as pw:
   catalog.wait_for_function("!document.querySelector('[data-metric-like]').disabled")
   reader.wait_for_function("!document.querySelector('[data-metric-like]').disabled")
   assert ck.locator('[data-count]').is_hidden() and rk.locator('[data-count]').is_hidden()
-  assert catalog.locator('article.card').first.locator('.report-views-empty').is_visible() or flags['views']==1
+  assert catalog.locator('article.card').first.locator('[data-metric-views]').get_attribute('data-zero')=='true' or flags['views']==1
   reader.wait_for_timeout(2200);assert flags['views']==1,logs
   # Existing article updates without reload after a confirmed catalogue like.
   catalog.bring_to_front();faults['abort_like']=True;ck.focus();catalog.keyboard.press('Space')

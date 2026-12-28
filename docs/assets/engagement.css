@@ -1,281 +1,171 @@
-.card .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.35rem .75rem;flex-wrap:wrap}
-.card-sector{min-width:0;line-height:1.3}
+/* Anchor each card's engagement row after its tags, above the aligned CTA.
+   Flexible space above the tags absorbs unequal title/summary/search heights. */
+.archive .grid { align-items: stretch; }
+.archive .card .card-tags { margin-top: auto; padding-top: .5rem; }
+.archive .card .card-tail { margin-top: 0; }
+.card .card-meta { display: flex; align-items: center; justify-content: space-between; gap: .35rem .75rem; flex-wrap: wrap; }
+.card-sector { min-width: 0; line-height: 1.3; }
 
-.report-metrics{
-  --heart-stroke:#9f364e;
-  --heart-stroke-hover:#b82949;
-  --heart-grad-1:#f25f7c;
-  --heart-grad-2:#cf2447;
-  --heart-grad-3:#8c1430;
-  --heart-rim:#7f122b;
-  --heart-shadow:rgba(140,20,48,.28);
-  --heart-p1:#d42b4e;
-  --heart-p2:#e86b85;
-  --heart-p3:#9e2340;
-  --like-focus:#9f364e;
-  display:flex;
-  align-items:center;
-  justify-content:flex-start;
-  flex-wrap:wrap;
-  gap:.2rem .95rem;
-  position:relative;
-  z-index:3;
-  isolation:isolate;
-  overflow:visible;
-  font-variant-numeric:tabular-nums;
-  font-size:.875rem;
-  font-weight:500;
-  line-height:1.3;
-  letter-spacing:0;
-  text-transform:none;
-  color:var(--ink,currentColor);
+.report-metrics {
+  --heart-color: #c92f4c;
+  --heart-hover: #dc3251;
+  --particle-1: #d74761;
+  --particle-2: #ef8192;
+  --particle-3: #b92747;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: .2rem .85rem;
+  min-height: 2.75rem;
+  isolation: isolate;
+  font-variant-numeric: tabular-nums;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink,currentColor);
 }
-
-.report-views{
-  display:inline;
-  white-space:nowrap;
+.report-views { white-space: nowrap; }
+.report-metrics [hidden] { display: none !important; }
+/* Real zero occupies no visible space; its actual value remains accessible.
+   Unknown (no confirmed response) keeps the existing dash and label. */
+.report-views[data-zero=true] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
-
-.report-metrics [data-count]{
-  font-variant-numeric:tabular-nums;
+.report-like {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .32rem;
+  margin: 0;
+  padding: .35rem .25rem;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  font: inherit;
+  line-height: 1.2;
+  letter-spacing: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  box-shadow: none;
+  appearance: none;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: visible;
 }
-
-.report-like{
-  position:relative;
-  z-index:1;
-  display:inline-flex;
-  align-items:center;
-  justify-content:flex-start;
-  gap:.28rem;
-  margin:0;
-  padding:.35rem .25rem;
-  min-height:2.25rem;
-  min-width:2.75rem;
-  font:inherit;
-  line-height:1.2;
-  letter-spacing:inherit;
-  color:inherit;
-  background:transparent;
-  border:0;
-  border-radius:4px;
-  box-shadow:none;
-  appearance:none;
-  cursor:pointer;
-  white-space:nowrap;
-  overflow:visible;
-  transition:color .22s ease;
+.report-like:disabled { opacity: 1; cursor: default; }
+.report-like:focus-visible { outline: 2px solid var(--heart-color); outline-offset: 2px; }
+.report-like-icon {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+  pointer-events: none;
+  overflow: visible;
 }
-
-.report-like:disabled{
-  opacity:1;
-  cursor:default;
+.report-like-heart {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  color: var(--heart-color);
+  transform-origin: center;
+  transition: transform .28s cubic-bezier(.22,1,.36,1), color .2s ease;
 }
-
-.report-like:focus-visible{
-  outline:2px solid var(--like-focus);
-  outline-offset:2px;
+.report-like-heart path {
+  fill: transparent;
+  stroke: currentColor;
+  transition: fill .22s ease;
 }
-
-.report-like-icon{
-  position:relative;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  width:1.05rem;
-  height:1.05rem;
-  flex:none;
-  pointer-events:none;
-  overflow:visible;
+.report-like[aria-pressed=true] .report-like-heart path { fill: currentColor; }
+.report-like:not(:disabled):hover .report-like-heart {
+  color: var(--heart-hover);
+  transform: perspective(140px) rotateY(-10deg) scale(1.08);
 }
-
-.report-like-heart{
-  width:100%;
-  height:100%;
-  display:block;
-  overflow:visible;
-  transform-origin:center;
-  transition:transform .28s cubic-bezier(.22,1,.36,1),filter .28s ease;
+.report-like-burst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  overflow: visible;
 }
-
-.wr-heart-stop-hi{stop-color:var(--heart-grad-1)}
-.wr-heart-stop-mid{stop-color:var(--heart-grad-2)}
-.wr-heart-stop-lo{stop-color:var(--heart-grad-3)}
-
-.report-like-heart .heart-outline{
-  stroke:var(--heart-stroke);
-  stroke-opacity:1;
-  transition:stroke .22s ease,stroke-opacity .26s ease;
+.burst-heart {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: .43rem;
+  height: .43rem;
+  margin: -.215rem 0 0 -.215rem;
+  fill: var(--burst-color,var(--particle-1));
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(0,0) scale(.3);
 }
-
-.report-like-heart .heart-fill,
-.report-like-heart .heart-sheen,
-.report-like-heart .heart-spec{
-  opacity:0;
-  transition:opacity .26s ease;
+.burst-heart.p1 { --tx: -23px; --ty: -12px; --rot: -28deg; --delay: 22ms; --burst-color: var(--particle-3); }
+.burst-heart.p2 { --tx: -13px; --ty: -24px; --rot: -16deg; --delay: 0ms; --burst-color: var(--particle-1); }
+.burst-heart.p3 { --tx: 1px; --ty: -29px; --rot: 4deg; --delay: 45ms; --burst-color: var(--particle-2); }
+.burst-heart.p4 { --tx: 17px; --ty: -21px; --rot: 25deg; --delay: 18ms; --burst-color: var(--particle-1); }
+.burst-heart.p5 { --tx: -22px; --ty: 10px; --rot: -26deg; --delay: 60ms; --burst-color: var(--particle-2); }
+.burst-heart.p6 { --tx: 5px; --ty: 20px; --rot: 15deg; --delay: 35ms; --burst-color: var(--particle-3); }
+.report-like[aria-pressed=true][data-burst] .report-like-heart {
+  animation: wr-heart-pop .49s cubic-bezier(.2,.74,.3,1) both;
 }
-
-.report-like:not(:disabled):hover .report-like-heart{
-  transform:scale(1.07);
+.report-like[aria-pressed=true][data-burst] .burst-heart {
+  animation: wr-heart-burst .62s cubic-bezier(.14,.68,.24,1) var(--delay,0ms) both;
 }
-
-.report-like:not(:disabled):hover .heart-outline{
-  stroke:var(--heart-stroke-hover);
+@keyframes wr-heart-pop {
+  0% { transform: perspective(140px) rotateY(-25deg) scale(.83); }
+  32% { transform: perspective(140px) rotateY(21deg) rotateZ(5deg) scale(1.24); }
+  68% { transform: perspective(140px) rotateY(-8deg) scale(.98); }
+  100% { transform: perspective(140px) rotateY(0) scale(1); }
 }
-
-.report-like[aria-pressed=true] .report-like-heart{
-  filter:drop-shadow(0 1px 1.5px var(--heart-shadow));
+@keyframes wr-heart-burst {
+  0% { opacity: 0; transform: translate(0,0) rotate(0) scale(.3); }
+  20% { opacity: .92; transform: translate(calc(var(--tx)*.38),calc(var(--ty)*.38)) rotate(calc(var(--rot)*.35)) scale(.95); }
+  100% { opacity: 0; transform: translate(var(--tx),var(--ty)) rotate(var(--rot)) scale(.42); }
 }
-
-.report-like[aria-pressed=true] .heart-fill{
-  opacity:1;
+html[data-theme=dark] .report-metrics {
+  --heart-color: #f1748b;
+  --heart-hover: #ff8fa2;
+  --particle-1: #f1748b;
+  --particle-2: #ffa4b5;
+  --particle-3: #e35070;
 }
-
-.report-like[aria-pressed=true] .heart-sheen{
-  opacity:1;
-}
-
-.report-like[aria-pressed=true] .heart-spec{
-  opacity:.62;
-}
-
-.report-like[aria-pressed=true] .heart-outline{
-  stroke:var(--heart-rim);
-  stroke-opacity:.38;
-}
-
-.report-like-burst{
-  position:absolute;
-  top:50%;
-  left:50%;
-  width:0;
-  height:0;
-  pointer-events:none;
-  overflow:visible;
-}
-
-.burst-heart{
-  position:absolute;
-  top:0;
-  left:0;
-  width:.56rem;
-  height:.56rem;
-  margin:-.28rem 0 0 -.28rem;
-  fill:var(--burst-color,var(--heart-p1));
-  opacity:0;
-  pointer-events:none;
-  transform:translate(0,0) rotate(0deg) scale(.3);
-}
-
-.burst-heart.p1{--tx:-18px;--ty:-11px;--rot:-26deg;--scale:.70;--delay:40ms;--burst-color:var(--heart-p3)}
-.burst-heart.p2{--tx:-12px;--ty:-21px;--rot:-16deg;--scale:.92;--delay:0ms;--burst-color:var(--heart-p1)}
-.burst-heart.p3{--tx:-1px;--ty:-25px;--rot:-5deg;--scale:.76;--delay:25ms;--burst-color:var(--heart-p2)}
-.burst-heart.p4{--tx:10px;--ty:-21px;--rot:16deg;--scale:.86;--delay:10ms;--burst-color:var(--heart-p1)}
-.burst-heart.p5{--tx:16px;--ty:-12px;--rot:28deg;--scale:.66;--delay:45ms;--burst-color:var(--heart-p2)}
-.burst-heart.p6{--tx:-12px;--ty:7px;--rot:-18deg;--scale:.56;--delay:55ms;--burst-color:var(--heart-p3)}
-
-.report-like[aria-pressed=true][data-burst]:not([data-burst="0"]):not([data-burst="false"]) .report-like-heart{
-  animation:wr-heart-pop .44s cubic-bezier(.22,1,.36,1) both;
-}
-
-.report-like[aria-pressed=true][data-burst]:not([data-burst="0"]):not([data-burst="false"]) .burst-heart{
-  animation:wr-heart-burst .68s cubic-bezier(.22,1,.36,1) var(--delay,0ms) both;
-}
-
-@keyframes wr-heart-pop{
-  0%{transform:scale(1)}
-  34%{transform:scale(1.24)}
-  68%{transform:scale(.95)}
-  100%{transform:scale(1)}
-}
-
-@keyframes wr-heart-burst{
-  0%{
-    opacity:0;
-    transform:translate(0,0) rotate(0deg) scale(.32);
-  }
-  18%{
-    opacity:.95;
-    transform:translate(calc(var(--tx) * .36),calc(var(--ty) * .36)) rotate(calc(var(--rot) * .4)) scale(var(--scale));
-  }
-  72%{
-    opacity:.72;
-  }
-  100%{
-    opacity:0;
-    transform:translate(var(--tx),var(--ty)) rotate(var(--rot)) scale(calc(var(--scale) * .42));
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme=light]) .report-metrics {
+    --heart-color: #f1748b;
+    --heart-hover: #ff8fa2;
+    --particle-1: #f1748b;
+    --particle-2: #ffa4b5;
+    --particle-3: #e35070;
   }
 }
-
-html[data-theme=dark] .report-metrics{
-  --heart-stroke:#e28298;
-  --heart-stroke-hover:#f39ab0;
-  --heart-grad-1:#ff8aa1;
-  --heart-grad-2:#e63b5e;
-  --heart-grad-3:#a61c3d;
-  --heart-rim:#8b1834;
-  --heart-shadow:rgba(0,0,0,.42);
-  --heart-p1:#ff7a96;
-  --heart-p2:#f4a3b5;
-  --heart-p3:#d94666;
-  --like-focus:#f39ab0;
+@media (max-width:700px) {
+  .report-metrics { gap: .12rem .65rem; }
+  .report-like-icon { width: 1.3rem; height: 1.3rem; }
 }
-
-@media(prefers-color-scheme:dark){
-  html:not([data-theme=light]) .report-metrics{
-    --heart-stroke:#e28298;
-    --heart-stroke-hover:#f39ab0;
-    --heart-grad-1:#ff8aa1;
-    --heart-grad-2:#e63b5e;
-    --heart-grad-3:#a61c3d;
-    --heart-rim:#8b1834;
-    --heart-shadow:rgba(0,0,0,.42);
-    --heart-p1:#ff7a96;
-    --heart-p2:#f4a3b5;
-    --heart-p3:#d94666;
-    --like-focus:#f39ab0;
-  }
-}
-
-@media(pointer:coarse){
-  .report-like{
-    min-height:2.75rem;
-    padding:.5rem .3rem;
-  }
-}
-
-@media(max-width:700px){
-  .report-metrics{
-    font-size:.875rem;
-    gap:.15rem .75rem;
-  }
-  .report-like-icon{
-    width:.95rem;
-    height:.95rem;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  .report-like,
-  .report-like-heart,
-  .report-like-heart .heart-outline,
-  .report-like-heart .heart-fill,
-  .report-like-heart .heart-sheen,
-  .report-like-heart .heart-spec{
-    transition:none;
-    animation:none;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .report-like-heart, .report-like-heart path { transition: none; animation: none; }
   .report-like:not(:disabled):hover .report-like-heart,
-  .report-like[aria-pressed=true][data-burst]:not([data-burst="0"]):not([data-burst="false"]) .report-like-heart{
-    transform:none;
-    animation:none;
-  }
-  .report-like-burst,
-  .burst-heart{
-    display:none;
-    animation:none;
-  }
+  .report-like[aria-pressed=true][data-burst] .report-like-heart { transform: none; animation: none; }
+  .report-like-burst, .burst-heart { display: none; animation: none; }
 }
-
-/* An intentionally quiet zero state; unknown stays distinct from a known zero. */
-.report-metrics [hidden]{display:none!important}
-.report-views-empty{color:var(--muted,var(--ink,currentColor))}

@@ -65,7 +65,7 @@ def verify(skip_companions=False):
                 assert collections.Counter(actual)==collections.Counter(cited),(slug,lang,'plain citation coverage')
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.svg\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
-    assert len(pages)==2*(3+len(catalog)),len(pages)
+    assert len(pages)==2*(4+len(catalog)),len(pages)
     # Verify SEO origin and precise route, not just metadata counts.
     for f,h in pages.items():
         rel=f.relative_to(OUT).parent.as_posix()
@@ -231,7 +231,12 @@ def verify(skip_companions=False):
         d=OUT/la/'data/index.html'; h=pages[d]
         assert sum('data-asset' in a for _,a in h.tags)==len(expected)+len(catalog),(d,'data rows')
         assert {x for x in ['ds-topic','ds-kind','ds-industry','ds-q'] if x in h.ids}=={'ds-topic','ds-kind','ds-industry','ds-q'}
+        privacy=pages[OUT/la/'privacy/index.html']
+        assert not any('data-report-metrics' in a for _,a in privacy.tags)
+        assert not any('engagement.js' in a.get('src','') for _,a in privacy.tags)
         home=pages[OUT/la/'index.html']
+        assert not any(a.get('class')=='about-statistics' for _,a in home.tags)
+        assert any(link.endswith('privacy/') for link in home.links)
         assert {'featured','about','library'}.issubset(home.ids)
         assert sum(t=='p' and a.get('class')=='card-visible-brief' for t,a in home.tags)==len(catalog)
         assert {a['data-report-metrics'] for _,a in home.tags if 'data-report-metrics' in a} == {r['slug'] for r in catalog}

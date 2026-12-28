@@ -69,15 +69,13 @@
     const eye=el.querySelector('[data-metric-views]'),heart=el.querySelector('[data-metric-like]');
     const reads=eye.querySelector('[data-count]'),likes=heart.querySelector('[data-count]');
     reads.textContent=fmt.format(r.views);likes.textContent=fmt.format(r.likes);
-    // Only a confirmed numerical zero gets the editorial launch label. An
-    // unavailable service remains “—”, and positive actual totals are visible.
-    reads.hidden=r.views===0;
-    eye.querySelector('.report-views-label').hidden=r.views===0;
-    eye.querySelector('.report-views-empty').hidden=r.views!==0;
+    // A confirmed zero has no visible label or digit, but is announced.
+    // Unknown is still distinct: the server-independent initial value is “—”.
+    eye.dataset.zero=String(r.views===0);
     likes.hidden=r.likes===0;
     const viewed=text('统计启用后的阅读次数：','Reads since tracking began: ')+fmt.format(r.views);
     const note=viewed+text('（主动阅读简介或正文；重新打开可再次计入）。无需账号；浏览器记住喜欢。GPC/DNT 开启时仅显示统计。',' (intentional summary or article views; repeat visits count). No account needed; this browser remembers your like. GPC/DNT switches to read-only.');
-    eye.title=(r.views===0?text('统计新上线。','Statistics newly enabled. '):'')+note;eye.setAttribute('aria-label',note);
+    eye.title=note;eye.setAttribute('aria-label',note);
     heart.disabled=readOnly;heart.setAttribute('aria-pressed',String(r.liked));
     const label=(r.liked?text('取消喜欢','Remove your like'):text('喜欢这篇研究','Like this study'))+' · '+text('喜欢次数：','Likes: ')+fmt.format(r.likes);
     const finalLabel=readOnly?text('只读统计，未记录互动。','Read-only statistics; interactions are not recorded. ')+text('喜欢次数：','Likes: ')+fmt.format(r.likes):label;heart.title=finalLabel;heart.setAttribute('aria-label',finalLabel);
