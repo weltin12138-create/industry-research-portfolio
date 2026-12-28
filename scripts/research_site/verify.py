@@ -198,6 +198,9 @@ def verify(skip_companions=False):
             for m in re.findall(r'!\[.+?\]\((assets/[^)]+?)\)',md):
                 chart=OUT/'assets'/slug/Path(m).name
                 assert chart.read_bytes().replace(b'\r\n',b'\n')==(report/m).read_bytes().replace(b'\r\n',b'\n'),('Chart edition mismatch',slug,m)
+                if chart.name.startswith('chart-') and chart.suffix=='.svg':
+                    # External SVG documents require the SVG namespace; inline HTML alone does not.
+                    assert parse(chart).getroot().tag=='{http://www.w3.org/2000/svg}svg',('Chart SVG namespace',slug,m)
                 approved.add(chart)
     # Only the homepages load the locally bundled progressive motion layer.
     for asset in ('research-motion.js','research-motion.css','research-motion.NOTICES.txt'):
