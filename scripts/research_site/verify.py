@@ -234,9 +234,12 @@ def verify(skip_companions=False):
         home=pages[OUT/la/'index.html']
         assert {'featured','about','library'}.issubset(home.ids)
         assert sum(t=='p' and a.get('class')=='card-visible-brief' for t,a in home.tags)==len(catalog)
-        assert all('hidden' in a for t,a in home.tags if 'data-report-metrics' in a)
+        assert {a['data-report-metrics'] for _,a in home.tags if 'data-report-metrics' in a} == {r['slug'] for r in catalog}
+        assert sum('data-metric-like' in a and 'disabled' in a for _,a in home.tags)==len(catalog)
+        assert all('data-metric-downloads' not in a for _,a in home.tags)
         for r in catalog:
             guide=pages[OUT/la/'reports'/r['slug']/'index.html']
+            assert [a['data-report-metrics'] for _,a in guide.tags if 'data-report-metrics' in a] == [r['slug']]
             assert 'guide-head' in guide.ids
             assert sum(t=='a' and a.get('aria-label','').startswith(('Read evidence:','查看依据：')) for t,a in guide.tags)==3
     cname=OUT/'CNAME'

@@ -15,7 +15,16 @@
   } catch { return; }
   const fmt = new Intl.NumberFormat(text('zh-CN','en'));
   const valid = r => r && typeof r.liked === 'boolean' && [r.views,r.likes,r.downloads].every(v=>Number.isSafeInteger(v) && v>=0);
-  const state = new Map(); const busy = new Set(); let init = false, timer;
+  const state = new Map(), chains = new Map(), busy = new Set();
+  let init = false, timer;
+  // Keep a slower read response from overwriting a newer like (and vice versa).
+  function ordered(slug, fn) {
+    const next=(chains.get(slug)||Promise.resolve()).catch(()=>{}).then(fn);
+    chains.set(slug,next);
+    const release=()=>{if(chains.get(slug)===next)chains.delete(slug);};
+    next.then(release,release);
+    return next;
+  }
   const eventId=()=>{
     if(crypto.randomUUID)return crypto.randomUUID();
     const a=crypto.getRandomValues(new Uint8Array(16));a[6]=(a[6]&15)|64;a[8]=(a[8]&63)|128;
@@ -23,11 +32,29 @@
     return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20);
   };
   const episode=()=>({id:eventId(),done:false,pending:false});
-  let articleEpisode=episode();
-  const api = async (route, method='GET', data, keepalive=false) => {
-    const response = await fetch(base+route,{method,credentials:'include',cache:'no-store',mode:'cors',keepalive,referrerPolicy:'strict-origin-when-cross-origin',
-      headers:data?{'Content-Type':'application/json'}:undefined, body:data?JSON.stringify(data):undefined,signal:AbortSignal.timeout(8500)});
-    if (!response.ok) throw Error('Unavailable'); return response.json();
+  let articleEpisode=privacy?null:episode();
+  const managed = window.WELTIN_METRICS_AUTH === 'client';
+  let client;
+  if (managed && !privacy) {
+    try {
+      const key='weltin.metrics.client.v1', stored=localStorage.getItem(key);
+      if (/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(stored || '')) client=stored;
+      else { const fresh=eventId(); localStorage.setItem(key,fresh); if(localStorage.getItem(key)===fresh) client=fresh; }
+    } catch { /* Storage blocked: show anonymous totals only. */ }
+  }
+  const readOnly=privacy || (managed&&!client);
+  const api = async (route, method='GET', data, keepalive=false, retried=false) => {
+    const opts={method,credentials:(managed||privacy)?'omit':'include',cache:'no-store',mode:'cors',keepalive,referrerPolicy:'no-referrer',
+      headers:{...(data?{'Content-Type':'application/json'}:{}),...(client?{'X-Weltin-Client':client}:{})}, body:data?JSON.stringify(data):undefined};
+    let response;
+    try { response=await fetch(base+route,{...opts,signal:AbortSignal.timeout(8500)}); }
+    catch(err){
+      // Replay only idempotent event writes, with the SAME UUID, on a transient transport failure.
+      if(data?.event_id&&!retried&&!keepalive&&document.visibilityState==='visible')return api(route,method,data,keepalive,true);
+      throw err;
+    }
+    if (!response.ok) throw Error('Unavailable');
+    return response.json();
   };
   const paint = (slug,r) => {
     if(!valid(r)) return;state.set(slug,r);const el=cards.get(slug);if(!el)return;el.hidden=false;
@@ -36,21 +63,19 @@
     const viewed=text('统计启用后的阅读次数：','Reads since tracking began: ')+fmt.format(r.views);
     const note=viewed+text('（主动阅读简介或正文；重新打开可再次计入）',' (intentional summary or article views; repeat visits count)');
     eye.title=note;eye.setAttribute('aria-label',note);
-    const down=el.querySelector('[data-metric-downloads]'), downloads=text('PDF 下载点击：','PDF download clicks: ')+fmt.format(r.downloads)+text('（统计实际点击，不代表下载完成）',' (initiated PDF requests, not completed transfers)');
-    down.querySelector('[data-count]').textContent=fmt.format(r.downloads);down.title=downloads;down.setAttribute('aria-label',downloads);heart.disabled=privacy;heart.setAttribute('aria-pressed',String(r.liked));
+    heart.disabled=readOnly;heart.setAttribute('aria-pressed',String(r.liked));
     const label=(r.liked?text('取消喜欢','Remove your like'):text('喜欢这篇研究','Like this study'))+' · '+text('喜欢次数：','Likes: ')+fmt.format(r.likes);
-    const finalLabel=privacy?text('已尊重你的隐私偏好，不记录点赞。','Privacy preference active; likes disabled.'):label;heart.title=finalLabel;heart.setAttribute('aria-label',finalLabel);
+    const finalLabel=readOnly?text('只读统计，未记录互动。','Read-only statistics; interactions are not recorded.'):label;heart.title=finalLabel;heart.setAttribute('aria-label',finalLabel);
   };
   const markRead=async (slug,ev,surface)=>{
-    if(privacy||!init||!ev||ev.done||ev.pending||document.visibilityState!=='visible')return;
+    if(readOnly||!state.has(slug)||!init||!ev||ev.done||ev.pending||document.visibilityState!=='visible')return;
     ev.pending=true;
-    try{const r=await api('/reports/'+encodeURIComponent(slug)+'/view','POST',{event_id:ev.id,surface});
-      if(r.slug===slug&&valid(r)){ev.done=true;paint(slug,r);}}
+    try{await ordered(slug,async()=>{const r=await api('/reports/'+encodeURIComponent(slug)+'/view','POST',{event_id:ev.id,surface});if(r.slug===slug&&valid(r)){ev.done=true;paint(slug,r);}});}
     catch {/* A telemetry failure has no effect on reading. */}finally{ev.pending=false;}
   };
   const read = () => {
     clearTimeout(timer);
-    if (!privacy && init && article && document.visibilityState==='visible')timer=setTimeout(()=>markRead(article,articleEpisode,'article'),1800);
+    if (!readOnly && init && article && document.visibilityState==='visible')timer=setTimeout(()=>markRead(article,articleEpisode,'article'),1800);
   };
   const visible=el=>{
     if(!el || document.visibilityState!=='visible') return false;
@@ -60,7 +85,8 @@
     return height*width/(box.height*box.width)>=.80;
   };
   for(const [slug,el] of cards){
-    const card=el.closest('article.card'),details=card.querySelector('.card-brief'),hover=card.querySelector('.card-peek'),media=card.querySelector('.card-media');
+    const card=el.closest('article.card');if(!card)continue;
+    const details=card.querySelector('.card-brief'),hover=card.querySelector('.card-peek'),media=card.querySelector('.card-media');
     let hoverTimer,briefTimer,hoverActive=false,focusActive=false,peekEpisode=null,briefEpisode=null;
     const schedulePeek=()=>{clearTimeout(hoverTimer);if(!peekEpisode)peekEpisode=episode();const ev=peekEpisode;hoverTimer=setTimeout(()=>{
       if(ev===peekEpisode&&(hoverActive||focusActive)&&!card.hasAttribute('data-peek-dismissed')&& !((details?.open)&&visible(details.querySelector('p'))) && visible(hover))markRead(slug,ev,'summary');
@@ -70,6 +96,20 @@
     media?.addEventListener('pointerleave',()=>{hoverActive=false;closePeek();});
     card.addEventListener('focusin',e=>{if(e.target.closest('.card-image,.card-title')){focusActive=true;schedulePeek();}});
     card.addEventListener('focusout',e=>{if(!e.relatedTarget || !card.contains(e.relatedTarget) || !e.relatedTarget.closest?.('.card-image,.card-title a')){focusActive=false;closePeek();}});
+    // Summaries are already printed on the front of the new editorial cards. Require
+    // a deliberate pointer dwell on the actual paragraph, not an impression or a heart hover.
+    const front=card.querySelector('.card-visible-brief');
+    let frontTimer,frontEpisode=null;
+    const leaveFront=()=>{clearTimeout(frontTimer);frontEpisode=null;};
+    front?.addEventListener('pointermove',e=>{
+      if(!e.isTrusted||e.pointerType==='touch'||frontEpisode||readOnly||!init)return;
+      frontEpisode=episode();const ev=frontEpisode;
+      frontTimer=setTimeout(()=>{
+        if(frontEpisode===ev&&front.matches(':hover')&&!card.hidden&&visible(front))markRead(slug,ev,'summary');
+      },2550);
+    });
+    front?.addEventListener('pointerleave',leaveFront);
+    card.addEventListener('weltin:card-hidden',leaveFront);
     // The reverse of a report cover is another explicit summary-reading surface.
     let flipOpen=false, flipTimer;
     card.addEventListener('weltin:flip', e=>{
@@ -97,7 +137,7 @@
 
   }
   const onDownload=e=>{
-    if(!article||!init||privacy||!e.isTrusted||(e.type==='auxclick'&&e.button!==1))return;
+    if(!article||!init||readOnly||!e.isTrusted||(e.type==='auxclick'&&e.button!==1))return;
     const a=e.target.closest?.('a[href]');if(!a||e.defaultPrevented)return;
     let u;try{u=new URL(a.href,location.href);}catch{return;}
     const own=(u.origin===location.origin && u.pathname.includes('/downloads/')) ||
@@ -106,16 +146,17 @@
     const filename=u.pathname.split('/').pop(),lang=filename===article+'-report-zh.pdf'?'zh':filename===article+'-report-en.pdf'?'en':null;
     if(!lang)return;
     // Do not block navigation or claim a transfer has completed.
-    api('/reports/'+encodeURIComponent(article)+'/download','POST',{language:lang,event_id:eventId()},true).then(r=>{if(r.slug===article&&valid(r))paint(article,r);}).catch(()=>{});
+    api('/reports/'+encodeURIComponent(article)+'/download','POST',{language:lang,event_id:eventId()},true).catch(()=>{});
   };
   document.addEventListener('click',onDownload);document.addEventListener('auxclick',onDownload);
   for(const [slug,el] of cards) el.querySelector('[data-metric-like]').addEventListener('click',async event=>{
     event.stopPropagation();const r=state.get(slug),status=el.querySelector('[data-metric-status]'),btn=event.currentTarget;
-    if (privacy||!r||busy.has(slug))return;busy.add(slug);btn.setAttribute('aria-busy','true');
+    if (!event.isTrusted||readOnly||!r||busy.has(slug))return;busy.add(slug);btn.setAttribute('aria-busy','true');
     try {
-      const updated=await api('/reports/'+encodeURIComponent(slug)+'/like','PUT',{liked:!r.liked});
-      if(updated.slug!==slug||!valid(updated))throw Error('Invalid');
-      paint(slug,updated);status.textContent=updated.liked?text('已喜欢','Liked'):text('已取消喜欢','Like removed');
+      const updated=await ordered(slug,async()=>{const u=await api('/reports/'+encodeURIComponent(slug)+'/like','PUT',{liked:!r.liked,...(managed?{event_id:eventId()}:{})});if(u.slug!==slug||!valid(u))throw Error('Invalid');paint(slug,u);return u;});
+      btn.removeAttribute('data-burst');
+      if(updated.liked&&!r.liked&&!matchMedia('(prefers-reduced-motion: reduce)').matches){btn.dataset.burst='';setTimeout(()=>btn.removeAttribute('data-burst'),850);}
+      status.textContent=updated.liked?text('已喜欢','Liked'):text('已取消喜欢','Like removed');
     } catch {status.textContent=text('暂时无法保存，请稍后重试。','Could not save. Please try again later.');}
     finally {busy.delete(slug);btn.removeAttribute('aria-busy');}
   });
@@ -126,5 +167,5 @@
       init=true; read();
     } catch { /* Service unavailable: keep unavailable values hidden. */ }
   }
-  load();window.addEventListener('pageshow',e=>{if(e.persisted){articleEpisode=episode();load();}});
+  load();window.addEventListener('pageshow',e=>{if(e.persisted){articleEpisode=readOnly?null:episode();load();}});
 })();
