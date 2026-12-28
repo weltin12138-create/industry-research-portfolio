@@ -132,6 +132,11 @@ html[data-theme="dark"] .album-spotlight {
 .dataset-table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface2) 70%, transparent); }
 .dataset-table tbody th small { display: block; color: var(--muted); font-weight: 400; font-size: .875rem; }
 .dataset-table a { white-space: nowrap; display: inline-flex; min-height: 2.2rem; align-items: center; }
+@media (min-width: 761px) {
+  .dataset-table thead th { white-space: nowrap; overflow-wrap: normal; }
+  .dataset-table thead th:last-child,
+  .dataset-table tbody td:last-child { min-width: 7rem; width: 7.5rem; white-space: nowrap; overflow-wrap: normal; }
+}
 .dataset-actions:not([hidden]) { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.2rem 0; }
 .dataset-actions button:disabled { opacity: .6; }
 .dataset-actions button:not(:disabled) { cursor: pointer; }
