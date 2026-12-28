@@ -51,7 +51,7 @@ M|区分市场出货、公司分部与监管功能范围，再按付费人群测
 foldable-smartphones
 01|2026年上半年全球折叠手机出货同比下降，书本式在折叠机内部占比更高，结构变化与总量表现不同。|Global foldable shipments fell year on year in the first half of 2026, while book-style devices comprised most foldables. Mix and volume tell different stories.
 03|柔性显示和铰链需要协同制造，单一部件升级仍要经过整机良率和耐用性检验。|Flexible displays and hinges must work together; a component upgrade still has to pass device-level yield and durability tests.
-06|生产良率、返工和在保维修共同影响单机利润，不能只按上市售价判断规模化收益。|Yield, rework and warranty repairs all affect unit profit. Launch price alone does not establish the economics of scale.
+06|生产良率、返工与保修影响单机贡献；已支付制造费用后，还要单独核算库存变现和资金回收。|Yield, rework and warranty costs affect unit contribution; full production also requires inventory conversion and cash recovery.
 M|对照分地区出货、关键部件披露和维修条件，将生产损耗与保修责任纳入同一模型。|Compare regional shipments, component disclosures and service terms; model production losses and warranty costs together.
 ai-smart-glasses
 03|对有视力矫正需求的用户，验配、镜片与交付服务都是购买链条的一部分，不只是镜架硬件。|For buyers needing corrective lenses, fitting, lenses and delivery service are part of the purchase, not just frame hardware.
@@ -61,7 +61,7 @@ M|将市场与公司口径分开，跟踪验配交付，再测算硬件退货、
 ai-pc-commercialization
 03|联想AI PC出货从640万台升至760万台，但高端PC出货略降；两个类别的占比提高不等于销量都增长。|Lenovo’s AI PC shipments rose from 6.4m to 7.6m while premium PC units edged down. Higher shares did not mean both categories grew.
 04|整机收入与利润可能方向不同。硬件成本、产品组合和成交价格共同影响新增收入的贡献。|System revenue and profit can move in opposite directions as hardware costs, product mix and realized prices change.
-06|端侧推理是否比云端便宜，取决于任务量、设备溢价和可用年限。|On-device inference is economical only at the right workload, device premium and useful life.
+06|端侧推理的直接支出优势取决于任务量、设备溢价和使用年限，也要核算相对全云的净新增人工成本。|On-device inference depends on workload, device premium, useful life and net additional labor cost versus cloud.
 M|并列市场出货与厂商分部披露，统一任务量比较端侧设备和云端服务的成本。|Compare shipment trackers with vendor segments and hold workload constant when modelling device versus cloud costs.
 smartphone-premiumization
 03|苹果的产品收入和服务收入分别披露，iPhone销售增长与单一机型的利润不能等同。|Apple reports product and service revenue separately. iPhone sales growth does not establish the margin on an individual model.

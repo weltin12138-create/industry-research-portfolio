@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: foldable smartphones, flexible OLED, ultra-thin glass, precision hinges, manufacturing yield, repair reliability
 
+[中文](README.md) · [Download PDF](output/foldable-smartphones-report-en.pdf) · [Main model Excel](output/foldable_smartphones_evidence.xlsx) · [Supplemental calculations: shipment scenario and cash-recovery threshold](../../output/foldable-smartphones-decision-supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Demand Structure of the Foldable Smartphone Market
 
 Advances in flexible displays, folding hinges, and mobile software have enabled smartphones to offer larger displays within relatively compact bodies. In 2026, Samsung introduced its next-generation Galaxy Z foldables, which went on sale in August. Apple introduced its first foldable smartphone, iPhone Duo, in September and made it available in retail stores on October 23. Meanwhile, foldable smartphone shipments in China remain under year-on-year pressure. Further market expansion will depend on consumers' assessment of large-screen usability, device prices and long-term reliability, and on manufacturers' ability to deliver products and after-sales services consistently.[\[2\]](#user-content-ref-2)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6)[\[9\]](#user-content-ref-9)[\[10\]](#user-content-ref-10)
@@ -16,9 +18,9 @@ Advances in flexible displays, folding hinges, and mobile software have enabled 
 
 Sources: [\[1\]](#user-content-ref-1) Omdia, August 20, 2026. The 2025 figure is a historical shipment estimate; 2026 is the forecast lower bound (more than 22 million units); 2028 and 2030 are forecasts.
 
-Omdia estimates that global foldable smartphone shipments reached 18.2 million in 2025, up 6% year on year. Shipments in H1 2026 declined 21.6% to 5.1 million devices. Clamshell foldable shipments declined 47%, while sideways-opening book-style devices remained roughly flat. Book-style devices represented 69% of global foldable shipments in H1, with Huawei and Samsung together accounting for 75% of that category. Demand has therefore diverged across form factors, with sideways-opening devices resembling a small tablet exhibiting stronger relative demand during H1.[\[1\]](#user-content-ref-1)
+Omdia estimates that global foldable smartphone shipments reached 18.2 million in 2025, up 6% year on year. Shipments in H1 2026 declined 21.6% to 5.1 million devices. Clamshell foldable shipments declined 47%, while sideways-opening book-style devices remained roughly flat. Book-style devices represented 69% of global foldable shipments in H1, with Huawei and Samsung together accounting for 75% of that category. Book-style volumes were roughly flat while clamshell shipments contracted markedly, leaving book-style devices with a high share in a declining market. Track absolute shipments, realized prices and sustained usage to see whether that relative position creates additional volume.[\[1\]](#user-content-ref-1)
 
-In August, Omdia projected that wider foldables and new product launches could lift full-year 2026 foldable shipments above 22 million, reaching 36 million in 2028 and 45 million in 2030. These forecasts reflected product plans and market assumptions at the time; final 2026 shipment estimates were not yet available at the research cutoff. Counterpoint Research's publicly available Q3 research summary, published in December, reported that global foldable smartphone shipments more than doubled from Q2, primarily driven by Samsung's new products. The public summary did not provide specific quarterly shipment volumes.[\[1\]](#user-content-ref-1)[\[4\]](#user-content-ref-4)
+In August, Omdia projected that wider foldables and new product launches could lift full-year 2026 foldable shipments above 22 million, reaching 36 million in 2028 and 45 million in 2030. Using the same provider’s rounded historical figures, exceeding 22 million for the year requires H2 shipments above 16.9 million, more than 3.31 times H1. The approximate H2 2025 base is 18.2−5.1/(1−21.6%) = 11.69 million devices. The implied H2 threshold is therefore about 45% above the prior-year period. This checks the August forecast’s lower bound; it is not a realized sales figure. Final 2026 shipment estimates were not yet available at the research cutoff. Counterpoint Research's publicly available Q3 research summary, published in December, reported that global foldable smartphone shipments more than doubled from Q2, primarily driven by Samsung's new products. The public summary did not provide specific quarterly shipment volumes. Sequential growth alone cannot establish that the H2 threshold was reached; track comparable device shipments.[\[1\]](#user-content-ref-1)[\[4\]](#user-content-ref-4)
 
 Panel shipments reflect upstream production and deliveries, which follow a different schedule from device shipments and sales. Counterpoint Research reports that global foldable smartphone panel shipments declined 13% year on year in H1 2026. In October, Omdia forecast 29 million AMOLED panels for foldable smartphones in 2026, up 44%. Panels may be stocked in advance, retained as replacements or used in different products, so the panel and device shipment forecasts use distinct measures.[\[3\]](#user-content-ref-3)[\[27\]](#user-content-ref-27)
 
@@ -73,7 +75,7 @@ Wider screens can increase usable horizontal space and provide more suitable mul
 
 Foldable display upgrades involve flexible OLED panels, protective surfaces, ultra-thin glass (UTG), bonding layers and mechanical supports. The flexible OLED produces the image, cover layers reduce external damage, and support layers protect the display during opening and closing. Hinges, device frames and the flexible circuits running between device sections must be designed together with the display stack to maintain reliable mechanical motion and electrical connections.
 
-**Exhibit 05    Key foldable manufacturing processes and quality measures｜Author's industry framework**
+**Exhibit 05    Key foldable manufacturing processes and quality measures**
 
 | Stage | Key components or processes | Production and customer acceptance criteria |
 | --- | --- | --- |
@@ -82,6 +84,8 @@ Foldable display upgrades involve flexible OLED panels, protective surfaces, ult
 | Module bonding and support | Transparent adhesives, multilayer bonding, lightweight support | Bubbles and contamination, crease, alignment and delamination under stress |
 | Hinge and frame | Precision metal parts, machining, surface finishing and assembly | Opening and closing torque, angle, clearance and changes after repeated operation |
 | Device assembly and final inspection | Cables, battery, connections and device sealing | Communication, charging, touch and folding functions, ingress protection and reliability |
+
+Source: Author's industry framework
 
 The flexibility of ultra-thin glass depends on its material, thickness, edge defects and strengthening treatment. German glassmaker SCHOTT states that its aluminosilicate UTG substrate is manufactured by down-draw processing and suitable for further strengthening, with bend radii below 2 mm after processing. Triumph Science & Technology reports a thickness of 30 micrometers for its ultra-thin flexible glass and covers high-strength glass, ultra-thinning and subsequent processing. Published bend radii and thicknesses refer to each supplier's sample and processing conditions. In a complete device, multiple display layers fold together, and their reliability depends on testing with the hinge and support structure.[\[14\]](#user-content-ref-14)[\[21\]](#user-content-ref-21)
 
@@ -210,11 +214,11 @@ Long-term device design must also support repair services. Annex II B of the con
 
 ## 06　Project Economics: Yield, Rework and Warranty
 
-As flexible displays, hinges and other components enter device assembly in sequence, rejected units upstream have already consumed some inputs, while a rejection in final inspection can waste several preceding processing costs. Improving yield at any stage may change manufacturing costs, but the implications differ across stages. The following independent author scenarios compare ramp-up, base and mature processes for the same foldable device under the same acceptance requirements, focusing on qualified output and operating contribution.
+As flexible displays, hinges and other components enter device assembly in sequence, rejected units upstream have already consumed some inputs, while a rejection in final inspection can waste several preceding processing costs. Rejected units at different stages embody different amounts of materials and processing cost, so the effect of yield improvements on unit cost also varies by stage. The following independent author scenarios compare ramp-up, base and mature processes for the same foldable device under the same acceptance requirements, focusing on qualified output and operating contribution.
 
 ### Processes and cumulative yield
 
-**Exhibit 14    Staged foldable manufacturing and cost assumptions｜Author scenario; Unit: RMB per starting set or qualified device, sets, %**
+**Exhibit 14    Staged foldable manufacturing and cost assumptions｜Unit: RMB per starting set or qualified device, sets, %**
 
 | Standard item | Assumption | Cost basis |
 | --- | ---: | --- |
@@ -228,9 +232,11 @@ As flexible displays, hinges and other components enter device assembly in seque
 | Assumed average net warranty event cost | 1,200 | Per warranty event, at most one in 24 months |
 | Period fixed costs | 90,000,000 | Fixed operating cash payments in the period |
 
+Source: Author scenario
+
 The assumed production line starts at most 100,000 sets annually. Three stages proceed in sequence, with incremental costs of the next stage incurred only after passage of the preceding inspection. Rejects at the first two stages are scrapped. Eligible rejects at the final stage undergo one rework attempt and must meet all final inspection requirements before being counted as qualified. No salvage value is obtained from scrap. Manufacturing costs are calculated from actual process inputs and rework attempts. Warranty expenses are estimated by multiplying the probability of one warranty event within 24 months after sale by its average net cost. All parameters are assumed by the author and independent of any brand's actual accounts and of the retail repair prices in Section 05.
 
-**Exhibit 15    Conditional yields and final qualified output at three process stages｜Author scenario, common initial input of 100,000 sets; Unit: %, sets or devices**
+**Exhibit 15    Conditional yields and final qualified output at three process stages｜Unit: %, sets or devices**
 
 | Metric | Ramp-up | Base process | Mature process |
 | --- | ---: | ---: | ---: |
@@ -245,19 +251,23 @@ The assumed production line starts at most 100,000 sets annually. Three stages p
 | Cumulative final yield | 72.76% | 82.76% | 92.57% |
 | Warranty probability within 24 months of sale | 5% | 3% | 2% |
 
+Source: Author scenario, common initial input of 100,000 sets
+
 Let initial input be N, stage-one and stage-two conditional yields a and b, stage-three first-pass rate c, the share of qualified-for-rework final rejects r, and the rework pass rate t. First-pass final output is Nabc, rework attempts R = Nab(1−c)r, qualified reworked output Rt, and final qualified output Q = Nab[c+(1−c)rt]. In the base process, of 100,000 starts, 90,000 pass the first stage and 85,500 pass the second. At stage three, 78,660 pass on their first attempt and 6,840 fail. Of these, 5,130 are eligible for rework and 4,104 subsequently qualify, yielding 82,764 qualified devices in total. The cumulative final yield is 82.764%, calculated through the sequential stages and rework recovery; costs of units rejected in the first two stages or after final inspection have already been incurred. Non-integer results represent statistical expectations at batch scale, while actual production and purchasing quantities are integers.
 
 ### Qualified unit costs and break-even
 
-**Exhibit 16    Process maturity and project operating contribution｜Author scenario; Unit: %, RMB per qualified device sold, RMB 10,000**
+**Exhibit 16    Process maturity and project operating contribution｜Unit: %, RMB per qualified device sold, RMB 10,000**
 
 ![Cumulative yield, process cost per qualified unit and project operating contribution](assets/yield-profit.en.svg)
+
+Source: Author scenario; inputs and staged yields in Exhibits 14–15.
 
 For the same starting input, total manufacturing expenditure on the three stages and rework in the period is C = 1,200N+650Na+2,400Nab+180R. Average process manufacturing cost per qualified device is C ÷ Q. The base process entails RMB 384.6234 million (38,462.34 in RMB 10,000) in total manufacturing expenditure, comprising RMB 120 million, RMB 58.50 million and RMB 205.20 million in the three stages and RMB 0.9234 million of rework cost. Dividing expenditure by 82,764 qualified devices gives an average process cost of around RMB 4,647.23.
 
 If all qualified devices sell during the period at net settlement revenue of RMB 6,200 per unit and fulfillment cost of RMB 300, the base warranty probability implies an expected service expense of RMB 36 (3% × 1,200). Each device then contributes approximately RMB 1,216.77 on an expected lifecycle basis toward covering fixed costs. After RMB 90 million in period fixed costs, the production cohort's expected operating contribution is RMB 10.7047 million (1,070.47 in RMB 10,000). The scenario incorporates this cohort's expected future warranty expenses over 24 months, distinct from annual accounting operating profit and actual warranty cash payments in the period.
 
-**Exhibit 17    Unit costs and break-even at different process stages｜Author scenario, common start limit of 100,000 sets; Unit: RMB/device, devices or sets, RMB 10,000**
+**Exhibit 17    Unit costs and break-even at different process stages｜Unit: RMB/device, devices or sets, RMB 10,000**
 
 | Metric | Ramp-up | Base process | Mature process |
 | --- | ---: | ---: | ---: |
@@ -268,11 +278,13 @@ If all qualified devices sell during the period at net settlement revenue of RMB
 | Qualified devices sold required to break even (rounded up) | 107,419 | 73,967 | 61,594 |
 | Corresponding initial starts to break even (rounded up) | 147,641 | 89,371 | 66,535 |
 
-During ramp-up, rejections across stages generate considerable losses of manufacturing inputs. The average process cost per qualified device is RMB 5,002.16, with the 100,000-set start limit falling short of the 147,641 starts required for break-even. At base-process yields, expected qualified output rises by approximately 10,007 units and unit process cost falls by approximately RMB 355. Improved after-sales costs also contribute to covering fixed costs. A mature process lifts cumulative yield further to around 92.57%, increasing qualified output and unit contribution. This scenario shows how high-value components and stronger device manufacturing capabilities can jointly improve operating returns. Where yields remain low, manufacturers should first address processing and acceptance issues and schedule additional inputs based on qualified output.
+Source: Author scenario, common start limit of 100,000 sets
+
+During ramp-up, rejections across stages generate considerable losses of manufacturing inputs. The average process cost per qualified device is RMB 5,002.16, with the 100,000-set start limit falling short of the 147,641 starts required for break-even. At base-process yields, expected qualified output rises by approximately 10,007 units and unit process cost falls by approximately RMB 355. Improved after-sales costs also contribute to covering fixed costs. A mature process lifts cumulative yield further to around 92.57%, increasing qualified output and unit contribution. The net unit selling price remains RMB 6,200 across all three scenarios. Returns improve through additional qualified output, lower allocated process cost and lower warranty expense. Where yields remain low, first address processing and acceptance issues and schedule inputs against qualified output. The base-case 73,967 in Exhibit 17 is contribution break-even using allocated manufacturing cost per qualified unit; Exhibit 19 addresses the separate cash threshold for full production.
 
 ### Warranty expenses and demand shortfalls
 
-**Exhibit 18    Effect of warranty probability on project contribution｜Author scenario, base yield and all qualified units sold; Unit: %, RMB/device, RMB 10,000**
+**Exhibit 18    Effect of warranty probability on project contribution｜Unit: %, RMB/device, RMB 10,000**
 
 | Expected warranty probability within 24 months | Expected warranty expense per device sold | Cohort expected operating contribution after fixed costs |
 | ---: | ---: | ---: |
@@ -281,9 +293,11 @@ During ramp-up, rejections across stages generate considerable losses of manufac
 | 8% | 96 | 573.89 |
 | 14% | 168 | −22.02 |
 
+Source: Author scenario, base yield and all qualified units sold
+
 With the base manufacturing cost and sales volumes, one warranty event costing RMB 1,200 implies a break-even ceiling of around 13.78% for the expected 24-month warranty probability. Increasing the assumed probability from 3% to 8% raises expected after-sales costs by RMB 60 per device sold, reducing cohort operating contribution by around RMB 4.9658 million. This analysis helps manufacturers trace reliability costs to actual warranty units and net expenses and evaluate whether further structural or material upgrades are appropriate. For different failure modes, manufacturers should record the number of repairs per device, occurrence dates, warranty coverage and costs borne by external suppliers.
 
-**Exhibit 19    Demand shortfall and inventory funding at base yield｜Author scenario, common 100,000 starts; Unit: devices, RMB 10,000**
+**Exhibit 19    Demand shortfall and inventory funding at base yield｜Unit: devices, RMB 10,000**
 
 | Metric | All qualified sold | Demand of 75,000 devices |
 | --- | ---: | ---: |
@@ -301,13 +315,17 @@ With the base manufacturing cost and sales volumes, one warranty event costing R
 | Sales cash received less actual manufacturing, fulfillment and fixed payments (before future warranty costs) | 1,368.42 | −3,212.34 |
 | Cash balance after earmarking expected warranty funds | 1,070.47 | −3,482.34 |
 
-If the same 100,000 sets are started at base yield, but orders support sales of only 75,000 devices during the year, 7,764 qualified devices remain unsold. Approximately RMB 36.0811 million of process expenditure is allocated to those units. Assuming all production payments are made, all period sales collected and fulfillment and fixed costs fully paid, the balance before future warranty costs is negative RMB 32.1234 million. If RMB 2.70 million is earmarked to cover expected future warranty expenses for the sold cohort, the balance is negative RMB 34.8234 million. The sold cohort still generates an expected contribution of approximately RMB 1.2577 million after allocated manufacturing costs, fulfillment, expected warranty and fixed costs. The difference primarily reflects completed inventory that has not yet been converted into cash. The benefit of improving yield therefore needs to be assessed alongside inventory conversion and actual cash receipts and payments. Firms should set their production schedules based on orders, settlements and cash planning, and further assess pricing and impairment risks of unsold devices.
+Source: Author scenario, common 100,000 starts
+
+If the same 100,000 sets are started at base yield, but orders support sales of only 75,000 devices during the year, 7,764 qualified devices remain unsold. Approximately RMB 36.0811 million of process expenditure is allocated to those units. Assuming all production payments are made, all period sales collected and fulfillment and fixed costs fully paid, the balance before future warranty costs is negative RMB 32.1234 million. If RMB 2.70 million is earmarked to cover expected future warranty expenses for the sold cohort, the balance is negative RMB 34.8234 million. The sold cohort still generates an expected contribution of approximately RMB 1.2577 million after allocated manufacturing costs, fulfillment, expected warranty and fixed costs. The difference primarily reflects completed inventory that has not yet been converted into cash.
+
+When all 100,000 starts have been completed, manufacturing cash of RMB 384,623,400 and fixed costs of RMB 90,000,000 have been paid, every sale is fully collected during the period at RMB 6,200 and fulfillment costs of RMB 300/device are paid, a nonnegative period cash balance requires at least (384,623,400+90,000,000)/(6,200−300), rounded up to 80,445 sales. Earmarking RMB 36/device for expected warranty expenses reduces net cash per sale to RMB 5,864, raising that threshold to 80,939 sales. At 75,000 sales, the shortfall is 5,939 units. This full-start cash threshold differs from the 73,967 contribution break-even volume based on allocated costs. Before production begins, use irreversible purchase commitments, still-avoidable spending and actual payment terms to build a rolling cash plan; assess markdown risks of unsold devices.
 
 ## 07　Paths to Scalable Operations
 
 From component development to the sale of complete foldable devices, businesses need continuous validation records for the same products and processes. Suppliers can track prototype production, qualification, batch orders, acceptance and collections by product model. Device manufacturers need to align their product portfolios, production inputs and actual after-sales obligations.
 
-**Exhibit 20    Verification indicators from prototype to mass sales｜Author's operating decision framework**
+**Exhibit 20    Verification indicators from prototype to mass sales**
 
 | Stage | Records to obtain | Decision basis |
 | --- | --- | --- |
@@ -316,6 +334,8 @@ From component development to the sale of complete foldable devices, businesses 
 | Scale manufacturing | Qualified batch output, equipment utilization, actual orders and accepted deliveries | Set starts and additional equipment based on effective output and customer purchase plans |
 | Distribution and funding | End-customer purchases, paid orders, retained inventory, net settlement and cash timing | Manage starts, inventory, collections and fixed investment |
 | Device use and after-sales | Repair incidence by model over a common 24-month or other observation window, net expenditure and parts availability | Validate complete device reliability and long-term service capabilities |
+
+Source: Author's operating decision framework
 
 Manufacturers should prioritize stages where high-value components are scrapped, reducing wasted materials and downstream processing while maintaining the same quality and safety standards. Suppliers can establish feedback and continuous improvement processes for critical operations, for example verifying optical and mechanical performance of high-value display modules before final device assembly. Rework requires specific eligible defect categories, repeat inspection requirements and subsequent batch reliability checks to avoid increasing short-term yield at the cost of long-term warranty losses.
 
@@ -327,9 +347,9 @@ On the consumer side, device usage surveys can help establish buyers' demand for
 
 ### Integrated assessment
 
-Global foldable shipments reached approximately 18.2 million devices in 2025, but H1 2026 shipments declined by 21.6% to just 5.1 million. China Q3 foldable shipments fell 32.7% to 1.77 million, around 3.05% of smartphone shipments during the quarter. At the same time, book-style devices represented 69% of global H1 2026 foldable shipments, Samsung's new devices went on sale in August and Apple's iPhone Duo reached stores in October. Structural shifts are clearer than overall volume growth at present. Sustained expansion will depend on configurations that customers purchase and use, actual transaction prices and reliable experiences.
+Global foldable shipments reached approximately 18.2 million devices in 2025, but H1 2026 shipments declined by 21.6% to just 5.1 million. China Q3 foldable shipments fell 32.7% to 1.77 million, around 3.05% of smartphone shipments during the quarter. At the same time, book-style devices represented 69% of global H1 2026 foldable shipments, Samsung's new devices went on sale in August and Apple's iPhone Duo reached stores in October. The August full-year forecast’s lower bound implies H2 device shipments above 16.9 million. Structural shifts are clearer than overall volume growth at present. Sustained expansion will depend on configurations that customers purchase and use, actual transaction prices and reliable experiences.
 
-Manufacturing a qualified foldable requires flexible displays, UTG, adhesives and precision hinges to work together. Triumph Science & Technology's UTG Phase II project, with annual design capacity of 15 million pieces, reached intended usable condition in April 2026, having invested approximately RMB 728 million of earmarked proceeds by June. The interim report disclosed RMB 19.44 million of realized benefits in the year. Component and device manufacturers need to verify capacity value using qualified output, sales and actual cash recovery. In this report's yield scenarios, with 100,000 starts, cumulative yield improves from about 72.76% to 82.76%, reducing average process cost from about RMB 5,002 to RMB 4,647 and changing expected cohort contribution after fixed costs from negative RMB 29.04 million to positive RMB 10.70 million. If demand supports sales of only 75,000 devices, unsold inventory is allocated approximately RMB 36.08 million of costs and the cash balance after earmarking expected warranty funds remains negative RMB 34.82 million. Both process improvement and actual sales must therefore materialize.
+Manufacturing a qualified foldable requires flexible displays, UTG, adhesives and precision hinges to work together. Triumph Science & Technology's UTG Phase II project, with annual design capacity of 15 million pieces, reached intended usable condition in April 2026, having invested approximately RMB 728 million of earmarked proceeds by June. The interim report disclosed RMB 19.44 million of realized benefits in the year. Component and device manufacturers need to verify capacity value using qualified output, sales and actual cash recovery. In this report's yield scenarios, with 100,000 starts, cumulative yield improves from about 72.76% to 82.76%, reducing average process cost from about RMB 5,002 to RMB 4,647 and changing expected cohort contribution after fixed costs from negative RMB 29.04 million to positive RMB 10.70 million. If demand supports sales of only 75,000 devices, unsold inventory is allocated approximately RMB 36.08 million of costs and the cash balance after earmarking expected warranty funds remains negative RMB 34.82 million. Under the full-start and full-settlement assumptions, a nonnegative cash balance after earmarking warranty funds requires 80,939 sales. Both process improvement and actual sales must therefore materialize.
 
 Long-term reliability is also significant. Fold7's panel completed 500,000 folds under specified room-temperature test conditions, and Samsung's next-generation devices underwent more than 100 reliability tests. Where consumers require non-warranty inner-screen service, the published US recommended retail prices of $479, $419 and $249 for Fold8 Ultra, Fold8 and Flip8 respectively correspond to over one-fifth of launch starting prices. Brands should monitor repair incidence, net expenditure and availability for inner screens, hinges and other components. The independent scenarios illustrate how warranty and rework expenses affect scalable manufacturing returns; product-specific investment and purchasing decisions should be based on actual repair volumes and costs for the same models.
 

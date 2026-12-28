@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "Lenovo’s AI PC shipments rose from 6.4m to 7.6m while premium PC units edged down. Higher shares did not mean both categories grew.",
+    "System revenue and profit can move in opposite directions as hardware costs, product mix and realized prices change.",
+    "On-device inference depends on workload, device premium, useful life and net additional labor cost versus cloud."
+  ],
+  "method": "Method Compare shipment trackers with vendor segments and hold workload constant when modelling device versus cloud costs."
+}

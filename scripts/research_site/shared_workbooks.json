@@ -33,5 +33,38 @@
     "studies": {
       "china-ai-chips": "Decision supplement"
     }
+  },
+  {
+    "filename": "smartphone-premiumization-decision-supplement.xlsx",
+    "title": [
+      "补充测算工作簿：高端渠道份额与费用回收",
+      "Supplemental calculations: premium-channel share and overhead recovery"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "smartphone-premiumization": "Decision supplement"
+    }
+  },
+  {
+    "filename": "ai-pc-commercialization-decision-supplement.xlsx",
+    "title": [
+      "补充测算工作簿：高价位出货与端侧推理人工成本",
+      "Supplemental calculations: premium shipments and on-device inference labor cost"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "ai-pc-commercialization": "Decision supplement"
+    }
+  },
+  {
+    "filename": "foldable-smartphones-decision-supplement.xlsx",
+    "title": [
+      "补充测算工作簿：出货情景与现金回收门槛",
+      "Supplemental calculations: shipment scenario and cash-recovery threshold"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "foldable-smartphones": "Decision supplement"
+    }
   }
 ]

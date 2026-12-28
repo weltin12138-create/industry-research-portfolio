@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Smartphones, Premium market, Average selling price, Product mix, Retail channels, After-sales service
 
+[中文](README.md) · [Download PDF](output/smartphone-premiumization-report-en.pdf) · [Main model Excel](output/smartphone_premiumization_evidence.xlsx) · [Supplemental calculations: premium-channel share and overhead recovery](../../output/smartphone-premiumization-decision-supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Premium demand in a mature market
 
 Smartphones are an established consumer electronics category. Annual market changes reflect replacement demand, product launch cycles and consumer budgets. According to the China Academy of Information and Communications Technology (CAICT), domestic smartphone shipments in January–November 2026 totaled 223 million units, down 14.6% year on year. November shipments alone were 19.861 million, down 30.9%. With overall shipments under pressure, brands are adjusting product mix, launching flagships and organizing promotions to compete for limited purchasing demand. [\[1\]](#user-content-ref-1)
@@ -23,7 +25,7 @@ Domestic brands accounted for approximately 83.0% of all mobile phone shipments 
 
 Company disclosures offer different perspectives on premiumization. In the fiscal year ended September 26, 2026, Apple reported iPhone net sales of USD 254.098 billion, approximately 21% higher year on year, attributing the increase to higher net sales of Pro models. In the third quarter of 2026, Xiaomi's smartphone shipments declined 29.1% year on year while its average selling price (ASP) rose 39.8%, leaving smartphone revenue broadly stable. Samsung's Mobile eXperience and Networks businesses recorded higher combined revenue year on year but moved from operating profit to loss. These outcomes highlight the roles of product mix, revenue changes and cost pressures, respectively. [\[8\]](#user-content-ref-8)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6)
 
-**Exhibit 02    Key measures for analyzing the premium market｜Research framework**
+**Exhibit 02    Key measures for analyzing the premium market**
 
 | Measure | Transaction or operating outcome measured | Evidence to verify |
 | --- | --- | --- |
@@ -32,6 +34,8 @@ Company disclosures offer different perspectives on premiumization. In the fisca
 | Product gross profit | Recognized revenue less related cost of sales | Financial product categories on a consistent accounting basis |
 | Channel contribution | Earnings available to cover fixed costs after supply discounts, returns, marketing and other direct service costs | Actual settlements, fulfillment costs, retained sales and after-sales records |
 | Usage value | Useful functionality and services delivered over the customer's period of ownership | Usage frequency, replacement cycle, repairs, system compatibility and customer feedback |
+
+Source: Author's research framework
 
 These measures are connected but answer distinct operating questions. Once a brand moves toward premium positioning, sustainable R&D and channel investment depend on corresponding improvements in actual sales, costs and cash returns. This report examines Apple, Xiaomi and Samsung through official financial disclosures, publicly listed retail prices and promotional rules, and then develops an independent operating scenario to assess conditions for sustained profitability in premium products.
 
@@ -131,7 +135,7 @@ Apple's Products gross margin rose 2.5 percentage points in FY2026 from the prio
 
 Sources: [\[8\]](#user-content-ref-8). Apple FY2026 Form 10-K, Part I, Markets and Distribution, and Part II, printed page 25. Greater China includes China mainland, Hong Kong and Taiwan.
 
-Greater China's group net sales increased approximately 28% in FY2026. Apple attributes the growth primarily to higher iPhone and Mac sales, with appreciation of the renminbi against the US dollar also benefiting year-on-year net sales. Regional revenue includes other products and services, so it differs from iPhone revenue specifically in mainland China. Apple also sells through its retail and online stores and direct sales force, as well as indirect channels including cellular carriers and other resellers. In FY2026, the latter represented approximately 60% of total group net sales. Direct and indirect channels incur different marketing, inventory, fulfillment and service obligations. Evaluating premium product profitability requires matching actual settlement revenue against channel expenditure.
+Greater China's group net sales increased approximately 28% in FY2026. Apple attributes the growth primarily to higher iPhone and Mac sales, with appreciation of the renminbi against the US dollar also benefiting year-on-year net sales. The regional figure reflects sales of all products and services across Greater China. An analysis of mainland iPhone sales calls for its own product and market definition. Apple also sells through its retail and online stores and direct sales force, as well as indirect channels including cellular carriers and other resellers. In FY2026, the latter represented approximately 60% of total group net sales. Direct and indirect channels incur different marketing, inventory, fulfillment and service obligations. Evaluating premium product profitability requires matching actual settlement revenue against channel expenditure.
 
 
 ## 04　Xiaomi: Higher ASP and changing smartphone margins
@@ -158,13 +162,13 @@ In Q3 2026, global smartphone shipments declined 29.1% year on year and ASP rose
 
 Sources: [\[5\]](#user-content-ref-5). Xiaomi Q3 2026 results announcement, printed pages 9–10. Uses disclosed rounded shipments and ASP; volume measured first, then ASP. The residual reconciles the rounded measures and is not a separately reported financial item.
 
-Starting from prior-year revenue of RMB 45,969.00 million, the volume effect equals the shipment change times the previous ASP: (30.7 − 43.3) × 1,062.8 = −13,391.28 million. The ASP effect equals current shipments times the ASP change: 30.7 × (1,486.1 − 1,062.8) = 12,995.31 million. A final positive adjustment of RMB 5.57 million reconciles rounding differences between the reported shipment and ASP figures and actual revenue for the two periods. The two principal factors largely offset each other, leaving Q3 2026 actual smartphone revenue at RMB 45,578.60 million. ASP changes reflect shifts in price tiers, configurations, regions and other aspects of the sales mix; the full increase cannot be interpreted as price increases for identical phones.
+Starting from prior-year revenue of RMB 45,969.00 million, the volume effect equals the shipment change times the previous ASP: (30.7 − 43.3) × 1,062.8 = −13,391.28 million. The ASP effect equals current shipments times the ASP change: 30.7 × (1,486.1 − 1,062.8) = 12,995.31 million. A final positive adjustment of RMB 5.57 million reconciles rounding differences between the reported shipment and ASP figures and actual revenue for the two periods. The two principal factors largely offset each other, leaving Q3 2026 actual smartphone revenue at RMB 45,578.60 million. ASP reflects shifts in price tiers, configurations, regions and other aspects of the sales mix. Compare actual prices of the same model and configuration to assess like-for-like pricing.
 
-For the mainland premium market, Xiaomi's quarterly announcement cites third-party data showing that among smartphones with retail prices of at least RMB 6,000 in China mainland, Xiaomi had a 4.4% unit sales market share in Q3 2026, up 1.2 percentage points year on year. This market share uses unit sales in the mainland high-price smartphone segment covered by the third-party survey as its denominator. The company cited the survey's results in its public disclosures; the underlying survey details were not disclosed. The company introduced a new Pro flagship series and other premium products in September. Their commercial results require further verification against subsequent retail sales, actual prices and product costs. [\[5\]](#user-content-ref-5)
+For the mainland premium market, Xiaomi's quarterly announcement cites third-party data showing that among smartphones with retail prices of at least RMB 6,000 in China mainland, Xiaomi had a 4.4% unit sales market share in Q3 2026, up 1.2 percentage points year on year. The prior-year share was 3.2%. If total unit sales in the same price band were M25 and M26, Xiaomi's implied units would be 3.2%×M25 and 4.4%×M26. Given the published shares, its absolute volume rises only if M26/M25 exceeds 3.2%/4.4%, or about 72.7%. The survey did not publish both segment totals; comparable quarterly retail data are needed, rather than shipments across all price bands. The company introduced a new Pro flagship series and other premium products in September. Their commercial results require further verification against subsequent retail sales, actual prices and product costs. [\[5\]](#user-content-ref-5)
 
 ### Smartphone margin changes and other business lines
 
-Premium product mix can support price and revenue improvement, while manufacturing and customer service costs also require management. Xiaomi's smartphone gross margin declined from 11.1% in the prior-year period to 9.2%, mainly attributed by the company to higher key component prices, partly offset by improved product mix in the mainland. Conversely, margin recovered by 0.7 percentage points from 8.5% in Q2 2026. Year-on-year competitive pressures and sequential improvement following launches should therefore be analyzed separately.
+Premium product mix can support price and revenue improvement, while manufacturing and customer service costs also require management. Xiaomi's smartphone gross margin declined from 11.1% in the prior-year period to 9.2%, mainly attributed by the company to higher key component prices, partly offset by improved product mix in the mainland. Conversely, margin recovered by 0.7 percentage points from 8.5% in Q2 2026. The year-on-year deterioration and sequential recovery are distinct observations. Assess the contribution of new launches using product mix, component purchasing costs and changes in cost of sales.
 
 **Exhibit 11    Smartphone costs and gross profit per shipped device｜Calculated from reported rounded quantities; Unit: RMB/device, RMB million**
 
@@ -188,11 +192,11 @@ In Q3 2026, approximate gross profit per shipped device increased from RMB 117.6
 
 Sources: [\[5\]](#user-content-ref-5). Xiaomi quarterly results announcement, printed pages 9 and 13. The table covers selected lines of the Smartphone × AIoT segment, which also includes other related businesses; it is not total group revenue.
 
-In Q3 2026, Xiaomi's internet services revenue totaled approximately RMB 9.450 billion, at a gross margin of 73.8%. Gross profit declined from RMB 7,210.7 million to RMB 6,972.4 million year on year. The revenue covers several company services and user markets and cannot all be attributed to smartphones alone. For businesses expanding a premium consumer electronics ecosystem, device usage frequency, related product purchases and paid services can generate incremental value, but operating and investment assessment also requires verifying corresponding renewals, support costs and sustained customer use.
+In Q3 2026, Xiaomi's internet services revenue totaled approximately RMB 9.450 billion, at a gross margin of 73.8%. Gross profit declined from RMB 7,210.7 million to RMB 6,972.4 million year on year. These revenues and profits describe the combined performance of several company services and user markets. For businesses expanding a premium consumer electronics ecosystem, device usage frequency, related product purchases and paid services can generate incremental value, but operating and investment assessment also requires verifying corresponding renewals, support costs and sustained customer use.
 
 ## 05　Samsung: Flagships and cost pressures
 
-Samsung's quarterly earnings materials disclose Mobile eXperience (MX) revenue separately, but operating profit is reported for Mobile eXperience and Networks (NW) combined. The same earnings materials allow observation of flagship sales growth and combined business profitability. Business unit sales include intersegment transactions and are therefore not directly comparable for market-share purposes with Xiaomi smartphone product revenue or Apple's iPhone net sales.
+Samsung's quarterly earnings materials disclose Mobile eXperience (MX) revenue separately, but operating profit is reported for Mobile eXperience and Networks (NW) combined. The same earnings materials allow observation of flagship sales growth and combined business profitability. Business unit sales include intersegment transactions. Brand market share is best assessed from handset shipments or retail sales on a common regional and product basis.
 
 **Exhibit 13    MX revenue increased while combined profits remained under pressure｜Samsung Electronics quarterly earnings presentation; Unit: KRW trillion, %**
 
@@ -213,7 +217,7 @@ In Q3 2026, Samsung MX revenue increased to KRW 37.3 trillion from KRW 32.3 tril
 
 Sources: [\[6\]](#user-content-ref-6). Samsung Electronics Q3 2026 earnings presentation, PDF pages 10 and 13. Operating profit for the combined businesses uses original reported figures.
 
-On a combined MX+NW basis, Q3 2026 recorded an operating loss of KRW 0.6 trillion, slightly narrower than KRW 0.7 trillion in Q2 but down KRW 4.2 trillion from operating profit of KRW 3.6 trillion in Q3 2025. The two businesses entail related production, sales and other operating expenses, and Samsung's disclosures do not provide standalone MX operating profit. This case therefore illustrates flagship-related revenue growth alongside cost pressure. Analysis should separately examine mobile revenue and product mix, cost movement, the network business's earnings effects and the two businesses' combined operating expenses, rather than assigning the combined loss to particular phones.
+On a combined MX+NW basis, Q3 2026 recorded an operating loss of KRW 0.6 trillion, slightly narrower than KRW 0.7 trillion in Q2 but down KRW 4.2 trillion from operating profit of KRW 3.6 trillion in Q3 2025. The two businesses entail related production, sales and other operating expenses, and Samsung's disclosures do not provide standalone MX operating profit. This case illustrates flagship-related revenue growth alongside cost pressure in the combined businesses. Track mobile revenue and product mix, component costs, network-business contributions and common expenses separately; assess reported operating profit on the combined basis.
 
 Samsung Electronics' Q3 2026 group results also illustrate these differences. Group operating profit reached approximately KRW 107.4 trillion, including approximately KRW 106.5 trillion from Device Solutions (DS, semiconductor-related businesses), while MX+NW reported a loss. Business lines have substantially different profitability and drivers, so changes in group profit do not establish smartphone product economics. [\[6\]](#user-content-ref-6)
 
@@ -221,7 +225,7 @@ Samsung Electronics' Q3 2026 group results also illustrate these differences. Gr
 
 Brands may generate smartphone revenue through directly operated retail channels or by selling to resellers. Even where the consumer transaction price for the same product is similar, brand settlement revenue, direct fulfillment costs and funding arrangements can differ. The following independent illustrative scenario uses an identical flagship phone to compare two channel paths from the brand seller's perspective. The scenario's prices, tax calculations, manufacturing costs, rebates and after-sales expenses are author assumptions for comparing channel contribution. One ultimately retained sold phone of the same model is the common measurement unit; government subsidies, trade-in residual value and service subscription revenue are excluded.
 
-**Exhibit 15    Operating assumptions for the same phone in two channels｜Author's scenario; Unit: RMB/device, %**
+**Exhibit 15    Operating assumptions for the same phone in two channels｜Unit: RMB/device, %**
 
 | Metric | Brand direct sales | Wholesale supply |
 | --- | ---: | ---: |
@@ -236,11 +240,13 @@ Brands may generate smartphone revenue through directly operated retail channels
 | Net incremental cost per return | 250 | 180 |
 | Expected warranty service per unit | 30 | 30 |
 
+Source: Author's scenario
+
 Both channels use the same tax-inclusive consumer transaction price of RMB 6,328. Brand direct revenue is 6,328 ÷ 1.13 = RMB 5,600. For wholesale, the brand invoices RMB 4,900 exclusive of tax, less a price rebate of RMB 150 per device, resulting in net-of-tax brand settlement revenue of RMB 4,750. The rebate reduces brand settlement revenue in the model, while joint marketing is a separate expense. The retailer's own expenses and profit are not included. Expected warranty expense of RMB 30 per phone is based on an assumed 5% repair-service probability multiplied by average expense of RMB 600.
 
 For returns occurring before a final retained sale, refunded or credited amounts are excluded from retained sales revenue, and the brand bears additional processing, transport or markdown losses, measured net of recoverable value. With an 8% return rate on direct shipments, expected returns per retained phone are 8% ÷ (1−8%), giving expected return-related losses of approximately RMB 21.74 per retained phone. The wholesale equivalent is approximately RMB 5.57. Manufacturing cost per retained sale includes one complete set of components and production costs; return losses include only incremental net expenses, to avoid double counting. Actual return responsibilities and recoverable amounts should be verified against individual channel agreements.
 
-**Exhibit 16    The same consumer price generates different channel contributions｜Author's scenario; Unit: RMB per retained sold device**
+**Exhibit 16    The same consumer price generates different channel contributions｜Unit: RMB per retained sold device**
 
 | Item | Brand direct sales | Wholesale supply |
 | --- | ---: | ---: |
@@ -252,9 +258,11 @@ For returns occurring before a final retained sale, refunded or credited amounts
 | Less: expected warranty expense | 30.00 | 30.00 |
 | Unit channel contribution | 2,118.26 | 1,399.43 |
 
+Source: Author's scenario
+
 Brand settlement revenue per retained sale is RMB 850 higher in direct sales than wholesale. Direct fulfillment, payment/acquisition and expected returns costs are also higher, leaving a difference of approximately RMB 718.83 in modeled unit contribution. Contribution is available to cover fixed business expenses and more closely reflects the brand's operating economics than simply subtracting manufacturing cost from the public retail price. Direct sales may also generate higher fixed store, team, customer acquisition, warehousing and service costs, so expansion decisions depend on stable sales volumes and additional fixed investments.
 
-**Exhibit 17    Fixed spending and break-even volume for two-channel operations｜Author's scenario; Unit: RMB 10,000, devices, RMB/device, %**
+**Exhibit 17    Fixed spending and break-even volume for two-channel operations｜Unit: RMB 10,000, devices, RMB/device, %**
 
 | Baseline annual measure | Assumption or calculation |
 | --- | ---: |
@@ -268,13 +276,19 @@ Brand settlement revenue per retained sale is RMB 850 higher in direct sales tha
 | Annual project contribution after fixed expenses | 934.82 (RMB 10,000) |
 | Retained sales needed to break even (rounded up) | 44,459 devices |
 
+Source: Author's scenario
+
 With both channels operating, annual retained sales of 50,000 devices and a direct sales share of 40%, modeled annual contribution is 50,000 × (40% × 2,118.260869… + 60% × 1,399.432989…). After deducting RMB 75 million of fixed expenses, approximately RMB 9.3482 million remains. Break-even sales equal fixed expenses divided by weighted unit contribution, rounded up to 44,459 devices. This represents modeled operating contribution after specified costs, before income tax, financing and other unspecified expenses, rather than any company's reported net profit.
 
-**Exhibit 18    Sensitivity to sales mix, promotions and manufacturing cost｜Author's scenario; Unit: RMB 10,000**
+**Exhibit 18    Sensitivity to sales mix, promotions and manufacturing cost｜Unit: RMB 10,000**
 
 ![Annual project contribution under alternative channel shares, cost and promotional assumptions](assets/premium-channel-contribution.en.svg)
 
+Source: Author's scenario; channel assumptions and break-even model in Exhibits 15–17.
+
 With common and channel fixed expenses unchanged at RMB 75 million and annual retained sales held at 50,000 devices, reducing the direct sales share from 40% to 20% reduces contribution after fixed expenses from RMB 9.3482 million to RMB 2.1599 million and increases break-even sales from 44,459 to 48,601 devices. Raising the direct share to 60% increases project contribution to RMB 16.5365 million and lowers break-even volume to 40,968. The comparison holds fixed expenses, unit fulfillment costs and return rates constant across channel shares. In practice, a direct-channel expansion requiring additional stores or warehouse investment warrants recalculation of fixed expenses and sales volumes.
+
+Consider opening direct sales from a wholesale-only baseline. Maintain 50,000 retained annual sales, each channel’s fulfillment costs and return-rate assumptions, RMB 60 million of common fixed costs and RMB 3 million of wholesale fixed costs. If the RMB 12 million direct-channel overhead is an additional, still avoidable expense, each migrated sale adds approximately RMB 718.82788 of contribution. Recovering this expense requires migrating at least 16,694 sales per year (RMB 12 million divided by incremental unit contribution, rounded up). Migrating 20,000 sales increases net contribution by about RMB 2.3766 million. This incremental opening threshold differs from the two-channel total break-even volume of 44,459. For genuinely additional sales, use their full unit contribution; costs already committed and unavoidable are not an incremental avoidable expense.
 
 If component price changes increase manufacturing cost per retained unit by RMB 300, with prices and volume unchanged in both channels and the direct sales share held at 40%, annual project contribution after fixed expenses turns negative at approximately −RMB 5.6518 million, requiring at least 54,075 devices to break even. In another scenario, only the direct-sale consumer price is discounted by an additional RMB 226 inclusive of tax (equivalent to RMB 200 net of tax at the assumed rate), wholesale settlement remains unchanged, there is no subsidy, and volumes and other expenses remain unchanged. Project contribution falls to RMB 5.3482 million and break-even volume rises to 46,672 units. Promotions can generate additional sales, but if they fail to increase retained volume or reduce inventory and after-sales costs, lower prices directly compress unit contribution.
 
@@ -283,7 +297,7 @@ If component price changes increase manufacturing cost per retained unit by RMB 
 
 In a mature smartphone market, premium products need to build lasting value through actual user experience and reliable ongoing service. Companies should link consumer demand, production costs, channel inventory and after-sales arrangements when deciding the product mix and scale of investment, while maintaining quality standards.
 
-**Exhibit 19    Operating checks from flagship launch to sustained sales｜Implementation framework for brands and channels**
+**Exhibit 19    Operating checks from flagship launch to sustained sales**
 
 | Operating stage | Records to obtain | Decision |
 | --- | --- | --- |
@@ -292,6 +306,8 @@ In a mature smartphone market, premium products need to build lasting value thro
 | Manufacturing and supply | Component purchase prices, production volume, inventory age, quality testing and model transition plans | Arrange inventory and capacity based on actual orders and quality records |
 | Channel sales and settlement | Actual brand settlement revenue, channel rebates, customer acquisition costs, return costs and collection dates | Compare channel value based on retained sales and full costs |
 | Long-term device use | Repair rates and turnaround time, software availability, device replacement and actual payments for related services | Improve product reliability, support and the demand assessment for the next generation |
+
+Source: Author's implementation framework for brands and channels
 
 For smartphone companies making continuing investment in research and development, improving a single flagship specification is only one aspect of product development. Once performance and quality standards are established, companies can assess the value of new functions against actual usage time and frequent user tasks. Functions requiring a long-term subscription, network connectivity or regional approval need separate assessment of service availability and charges. Customer feedback and repair records can help identify the main drivers of long-term device use and inform development priorities for the next generation.
 
@@ -309,7 +325,7 @@ China's smartphone shipments were under pressure in 2026, while certain brands r
 
 **Second, changes in the sales mix can raise average selling prices, while profitability also depends on volume, costs and other businesses.** Apple's FY2026 iPhone net sales reached USD 254.098 billion, which it attributed to higher net sales of Pro models. Its overall product gross margin increased from 36.8% to 39.3%, partly reflecting tariff refunds. In Q3 2026, Xiaomi's smartphone shipments declined 29.1% year on year, ASP increased 39.8%, and smartphone revenue declined about 0.8%; gross profit fell from RMB 5.0955 billion to RMB 4.1819 billion over the same period. Samsung's MX revenue increased while combined MX+NW operating profit was negative, illustrating the combined effects of the flagship mix, component costs and profitability of other activities. These three sets of disclosures use different financial scopes, but each emphasizes the need to translate higher prices or flagship revenue growth into sustainable volumes, costs and business profits. [\[8\]](#user-content-ref-8)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6)
 
-**Third, a lasting move into the premium segment relies on operating contribution after actual purchases.** The illustrative channel model uses an identical handset at the same tax-inclusive consumer transaction price, manufacturing cost and retained sales volume, generating a contribution of about RMB 2,118 per direct sale and RMB 1,399 per dealer sale. With combined fixed spending of RMB 75 million, 50,000 retained sales per year and a 40% direct-sales share, annual project contribution after fixed spending is about RMB 9.3482 million. An increase of RMB 300 in manufacturing cost per device, with volume and prices unchanged, produces a negative contribution of about RMB 5.6518 million. Actual companies' pricing, sales, returns and repair arrangements differ from the illustration. This scenario shows the importance of measuring actual revenue, accepted and retained sales, and direct fulfillment costs before calculating the operating scale required to cover fixed R&D and channel spending. With repeat purchases and consistent service quality, brands can develop more lasting returns from premium products.
+**Third, a lasting move into the premium segment relies on operating contribution after actual purchases.** The illustrative channel model uses an identical handset at the same tax-inclusive consumer transaction price, manufacturing cost and retained sales volume, generating a contribution of about RMB 2,118 per direct sale and RMB 1,399 per dealer sale. With combined fixed spending of RMB 75 million, 50,000 retained sales per year and a 40% direct-sales share, annual project contribution after fixed spending is about RMB 9.3482 million. An increase of RMB 300 in manufacturing cost per device, with volume and prices unchanged, produces a negative contribution of about RMB 5.6518 million. Opening direct sales from wholesale alone calls for a separate migration threshold based on avoidable incremental fixed expenses. This scenario shows the importance of measuring actual revenue, accepted and retained sales, and direct fulfillment costs before calculating the operating scale required to cover fixed R&D and channel spending. With repeat purchases and consistent service quality, brands can develop more lasting returns from premium products.
 
 ### Outlook
 
@@ -321,7 +337,7 @@ China's smartphone shipments were under pressure in 2026, while certain brands r
 
 ### Decision and tracking indicators
 
-**Exhibit 20    Indicators that could change the assessment of the premium market｜Author's monitoring framework**
+**Exhibit 20    Indicators that could change the assessment of the premium market**
 
 | Question to answer | Indicators and evidence to check | Decision |
 | --- | --- | --- |
@@ -330,6 +346,8 @@ China's smartphone shipments were under pressure in 2026, while certain brands r
 | Which channels provide more value? | Actual retained sales, settlements, fixed spending, return losses, payment and collection | Recalculate unit contribution, channel mix and break-even volume |
 | Can user value be sustained? | Device life, repairs and replacement, feature use, payments for services and renewals | Maintain reliable service and guide R&D with actual usage feedback |
 | Can operations support further R&D? | Actual gross profit, R&D and channel spending, inventory and changes in operating cash within the same business | Increase investment in stages subject to stable quality and funding capacity |
+
+Source: Author's monitoring framework
 
 The core of smartphone premiumization is to improve real user value and generate operating returns through sustainable product quality, sales mix and service. Brands can establish a sound economic basis for later product and channel investment by starting with records of actual consumer purchases and use, then analyzing product revenue, channel expenses, manufacturing and after-sales costs, profitability and cash requirements.
 

@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: AI PCs, PC replacement, on-device inference, neural processing units, hybrid AI, PC profitability
 
+[中文](README.md) · [Download PDF](output/ai-pc-commercialization-report-en.pdf) · [Main model Excel](output/ai_pc_commercialization_evidence.xlsx) · [Supplemental calculations: premium shipments and on-device inference labor cost](../../output/ai-pc-commercialization-decision-supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Volume and pricing in the PC market
 
 The global personal computer market recovered in 2025. Gartner's preliminary figures showed annual shipment growth of 9.1%, supported in part by Windows 11 upgrades, enterprise device renewal and recovering consumer demand. In 2026, rising costs for memory and other components changed purchasing behavior among channel partners and customers. Worldwide PC shipments reached approximately 62.8 million in the first quarter, up 4% year on year, then fell to 55.351 million in the third quarter, down 22.4%. Over the same period, Lenovo reported growth in AI PC shipments and revenue, while HP increased Personal Systems revenue despite falling unit volume.[\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[3\]](#user-content-ref-3)[\[12\]](#user-content-ref-12)[\[13\]](#user-content-ref-13)
@@ -30,14 +32,14 @@ PC unit volume, revenue and product mix depend on different factors. Conventiona
 | Mainland China desktops | 2026Q3 | 3.0 | −9% |
 | Mainland China notebooks | 2026Q3 | 7.3 | −9% |
 | US PCs (excluding tablets) | 2026Q3 | 15.3 | −13.6% |
-| Share of mainland China PCs priced below USD 500 | 2026Q3 | 15% | — |
+| Mainland China shipments below USD 500 (Omdia price-band definition) | 2026Q3 | 15% | — |
 | Share of US PCs priced at USD 1,500 or above | 2025Q3 → 2026Q3 | 15.0% → 27.0% | — |
 
 Sources: [\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6) Omdia, September 22, December 9 and December 21, 2026.
 
 Mainland China's second-quarter shipments of 11.4 million PCs were supported primarily by commercial renewal demand. Commercial shipments grew 29% year on year, while consumer shipments declined 2%. Third-quarter desktop and notebook shipments reached 3.0 million and 7.3 million, respectively, both down 9%. Omdia also reported 7% growth in public-sector shipments, a 7% decline in enterprise shipments and declines of up to 20% among small and medium-sized businesses. Procurement budgets and refresh cycles therefore differ across customers: public-sector projects can sustain orders for specified configurations, whereas smaller businesses and consumers are particularly sensitive to rising initial purchase costs.[\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)
 
-In the US, PCs priced at USD 1,500 or above rose from 15% of third-quarter shipments a year earlier to 27%, while shipments below USD 700 fell 28.7%. Movement into higher price bands can reflect deliberate purchases of better-equipped products, increases in prices of previously inexpensive models, supply constraints and manufacturer product-mix decisions. To assess whether premiumization is sustainable, manufacturers need to track absolute premium shipment volumes, actual transaction prices and contribution after discounts alongside the premium mix.[\[6\]](#user-content-ref-6)
+In the US, the USD 1,500-and-above band rose from 15% of shipments in Q3 2025 to 27% in Q3 2026, while shipments below USD 700 fell 28.7%. The same Omdia release puts current US PC shipments, excluding tablets, at 15.3 million, down 13.6% year on year. Using its rounded inputs, premium-band volumes were approximately 15.3/(1−13.6%)×15% = 2.66 million a year earlier and 15.3×27% = 4.13 million currently, or about 55.5% growth. These are approximate channel shipments, not retail sell-through. Rising prices from cost pressures, supply constraints and changing product mix may contribute alongside demand for better configurations. Assess sustainability through like-for-like transaction prices, post-discount contribution and customers’ willingness to pay separately for AI functions.[\[6\]](#user-content-ref-6)
 
 **Exhibit 03    Worldwide PC shipment outlook｜IDC November 2026 forecast; Unit: million units, %**
 
@@ -173,7 +175,7 @@ Microsoft's Windows AI APIs use locally executed models on supported devices for
 
 ### From product demonstrations to user workflows
 
-**Exhibit 11    Acceptance criteria for on-device workflows｜Author's analytical framework**
+**Exhibit 11    Acceptance criteria for on-device workflows**
 
 | Workflow | Technical verification | Commercial metrics |
 | --- | --- | --- |
@@ -181,6 +183,8 @@ Microsoft's Windows AI APIs use locally executed models on supported devices for
 | Offline meeting transcription and translation | Recognition and translation quality under consistent language, noise and vocabulary, power use | Meeting hours actually processed, editing time, battery runtime |
 | Local search and document retrieval | File permissions, index coverage, response time, verifiable references | Time to find accurate information, task completion rate |
 | Multi-tool and agentic workflow | End-to-end duration and success under common tool interfaces, objectives and permissions | Manual interventions, verified time saved, renewals |
+
+Source: Author's analytical framework
 
 In December 2026, MLCommons released MLPerf Client v2.5, incorporating Qwen3 8B and Phi-4 Mini Instruct into baseline language-model tests and extending workflows such as local document retrieval, data analysis and tool use. It reports responsiveness and throughput, and agentic tests also report complete task time and tool execution durations. Separate offline accuracy tests qualify acceleration paths for the benchmark. Procurement teams can then test representative business documents, meetings or workflows of their own, measuring acceptance rates, latency and energy per completed task to connect hardware capabilities with actual costs.[\[18\]](#user-content-ref-18)[\[19\]](#user-content-ref-19)
 
@@ -221,7 +225,7 @@ Sources: [\[21\]](#user-content-ref-21) published API rates; remaining figures a
 
 At 100 daily tasks and Terra rates, a local acceptance rate of approximately 62.48% is required to cover USD 290 of incremental fixed expense, calculated as (290 / 72,000 + e) / p. A fall from 80% to 60% turns the three-year direct savings of USD 82 into additional cost of USD 11.60. At 80% acceptance, the maximum recoverable hardware premium is USD 282: the variable savings over three years less the USD 30 deployment and USD 60 support costs. Procurement teams can test a small set of workloads for actual acceptance before selecting configurations at observed prices.
 
-Direct expenses account for only part of enterprise purchasing economics. Validated reductions in reviewing time, the ability to operate offline and satisfaction of specific data-retention requirements can be measured separately. If fallback increases waiting or manual rework, that time and quality cost should be deducted from the benefit. Customers with compatible devices should assess the capabilities of existing CPUs or GPUs first and compare incremental processor, memory and other configuration costs at the next planned refresh.
+The Terra baseline (80% local acceptance, 100 daily tasks, 72,000 over three years) leaves only USD 82/device in direct savings, approximately USD 0.001139/task. Net additional labor cost above the all-cloud comparator in excess of that amount reverses the saving. At an illustrative loaded labor rate of USD 30/hour, allowable incremental labor totals 82/30 ≈ 2.73 hours over three years: about 0.137 seconds per task, or 0.683 seconds per fallback if all net extra labor occurs in the 14,400 fallbacks. A pilot should measure actual human review and rework time in both workflows against common task and acceptance standards. A 30-second device runtime is not 30 seconds of staff time; subtract labor required by the all-cloud workflow. Quantify validated labor savings and offline benefits separately. Customers with compatible devices should assess the capabilities of existing CPUs or GPUs first and compare incremental processor, memory and other configuration costs at the next planned refresh.
 
 ## 07　Device premiums and software economics
 
@@ -229,7 +233,7 @@ Commercial returns from on-device intelligence require manufacturers, chip suppl
 
 Consider an independent hypothetical business AI PC project. A conventional configuration sells for a net USD 900 and costs USD 710 per unit. The AI configuration incurs USD 100 of incremental unit cost, covering additional hardware and quality or warranty provisions classified as cost of revenue, plus USD 10 million of one-off incremental development and validation expenditure. Holding channel conditions and sales volume constant, the scenario compares different realizable prices. These assumed prices and costs are independent from the buyer scenario in the preceding section.
 
-**Exhibit 14    AI configuration pricing and recovery of project investment｜Independent author scenario; Unit: USD/device, %, devices**
+**Exhibit 14    AI configuration pricing and recovery of project investment｜Unit: USD/device, %, devices**
 
 | Net price premium per unit | AI configuration net price | Unit gross profit | Gross margin | Incremental gross profit versus conventional | Incremental-configuration units needed to cover fixed cost |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -237,11 +241,13 @@ Consider an independent hypothetical business AI PC project. A conventional conf
 | 150 | 1,050 | 240 | 22.86% | 50 | 200,000 |
 | 200 | 1,100 | 290 | 26.36% | 100 | 100,000 |
 
+Source: Independent author scenario
+
 The conventional configuration earns USD 190 gross profit per unit. At an actual net price premium of USD 80, additional costs exceed the premium and the AI configuration contributes USD 20 less gross profit per device. A USD 150 premium adds USD 50 of gross profit per device; recovering USD 10 million of incremental fixed development expense requires 200,000 units. At a USD 200 premium, 100,000 units are needed. Incremental unit gross profit equals net price premium less incremental cost of revenue; the recovery volume equals fixed investment divided by positive incremental unit gross profit, rounded up. This compares incremental contribution at equal sales volumes in place of conventional configurations. Overall sales volume, payment terms, discounts and inventory can affect actual cash recovery.
 
 Lenovo's 48% AI PC revenue growth and approximately 18.8% shipment growth demonstrate that this category already sells at scale. HP's 28.3% full-year average PC selling-price increase alongside declining Personal Systems gross margin shows how the profit implication of price increases depends on costs. Together, these observed results motivate analysis of distinct opportunities: high-specification devices with paid repeat purchases, local applications reusable across hardware platforms, and ongoing services that improve buyers' costs or endpoint management. Each has a distinct source of revenue.
 
-**Exhibit 15    Metrics from device delivery to recurring business｜Author's analytical framework**
+**Exhibit 15    Metrics from device delivery to recurring business**
 
 | Business | Activities | Evidence to obtain |
 | --- | --- | --- |
@@ -249,6 +255,8 @@ Lenovo's 48% AI PC revenue growth and approximately 18.8% shipment growth demons
 | Local AI applications | Model adaptation, cross-platform execution, feature releases | Adaptation hours per platform, active tasks per workday, accepted completion rates on the same workload |
 | Enterprise management and hybrid services | Data management, version updates, cloud routing and maintenance | Paid devices or seats, fallback rate, service cost per unit, renewals and collection |
 | Channels and after-sales | Actual sales, returns, repair and deployment | End sales volume, discounts, return rates and maintenance time |
+
+Source: Author's analytical framework
 
 Businesses monetizing devices should integrate price premiums, accepted shipments and inventory management when planning funding needs. Software and service firms should establish whether active tasks convert into paid contracts. Increased hardware coverage can make applications available to more users, while sustained purchasing depends on demonstrated value in actual use.
 
@@ -258,13 +266,13 @@ At the research cutoff, worldwide PC demand is affected by rising component cost
 
 In the near term, enterprise Windows migration and normal device replacement remain important routes for AI PCs to reach customer environments. Hardware and component companies should monitor executable orders, approved customer budgets, recovery in availability of lower-priced configurations and changes in cost of revenue. They should distinguish customers replacing devices for security upgrades from those allocating additional budget for local AI. Application developers can begin with defined workflows such as document summaries, meetings and cross-document search, validating task acceptance, power consumption and completion time under comparable conditions. More complex tool-using workflows can incorporate controlled cloud fallback where data permissions allow.
 
-Over the medium term, as PC acceleration capabilities improve, local applications may run on a broader range of hardware. Customers can establish common acceptance criteria and expand deployment in stages across suitable departments. The scenario in this report shows how cloud prices, local acceptance rates and usage intensity materially change cost advantage even at the same device premium. In the three-year scenario in Section 06, break-even volumes at Luna and Terra rates are 828 and 78 tasks per workday, respectively; at Terra rates and 100 daily tasks, local acceptance must reach approximately 62.48% to cover incremental fixed costs. These conditions are directly reproducible for customer budgets. Software and service providers should raise real-workload coverage, reduce cross-device adaptation and maintenance costs, and use paid renewals and service revenue to validate customer value. For device manufacturers, the independent Section 07 scenario gives USD 50 incremental gross profit per unit at a USD 150 realizable net price premium and USD 100 incremental unit cost. Recovering USD 10 million of development expenditure requires delivering 200,000 units, illustrating how pricing and scale determine recovery.
+Over the medium term, as PC acceleration capabilities improve, local applications may run on a broader range of hardware. Customers can establish common acceptance criteria and expand deployment in stages across suitable departments. The scenario in this report shows how cloud prices, local acceptance rates and usage intensity materially change cost advantage even at the same device premium. In the three-year scenario in Section 06, break-even volumes at Luna and Terra rates are 828 and 78 tasks per workday, respectively; at Terra rates and 100 daily tasks, local acceptance must reach approximately 62.48% to cover incremental fixed costs. These conditions are directly reproducible for customer budgets; test whether net additional labor costs versus all-cloud stay within the baseline’s USD 82/device over three years. Software and service providers should raise real-workload coverage, reduce cross-device adaptation and maintenance costs, and use paid renewals and service revenue to validate customer value. For device manufacturers, the independent Section 07 scenario gives USD 50 incremental gross profit per unit at a USD 150 realizable net price premium and USD 100 incremental unit cost. Recovering USD 10 million of development expenditure requires delivering 200,000 units, illustrating how pricing and scale determine recovery.
 
 Over the longer term, the personal computer may evolve from an endpoint that runs standalone office applications into an intelligent computing interface cooperating with cloud models. The pace will depend on local-model effectiveness, hardware and energy constraints, governance and sustainable software business models. Monitor workload performance and quality, device and model adaptation costs, manufacturer unit profitability and customer retention. For investment analysis, large-scale device shipments and sustained customer payments are distinct but related categories of evidence for assessing whether on-device intelligence can generate durable business value.
 
 ## Research scope and methodology
 
-This report draws on public information available through December 2026. Channel shipment estimates, segment revenues, hardware specifications, customer cases, forecasts and author scenarios retain their respective definitions. Section 06 compares incremental direct costs at a planned refresh; actual contract fees, labor, connectivity, licenses, additional data governance, tax and losses from early replacement require separate assessment. The scenario assumes that all accepted tasks are completed on time. Section 07 compares incremental gross profit and fixed investment recovery at equal sales volumes, rather than forecasting accounting profit, working capital or individual securities returns.
+This report draws on public information available through December 2026. Channel shipment estimates, segment revenues, hardware specifications, customer cases, forecasts and author scenarios retain their respective definitions. Mainland China price bands retain Omdia’s published USD categories. Section 06 compares incremental direct costs at a planned refresh; actual contract fees, labor, connectivity, licenses, additional data governance, tax and losses from early replacement require separate assessment. The scenario assumes that all accepted tasks are completed on time. Section 07 compares incremental gross profit and fixed investment recovery at equal sales volumes, rather than forecasting accounting profit, working capital or individual securities returns.
 
 ## Sources
 

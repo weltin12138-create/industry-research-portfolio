@@ -16,3 +16,6 @@ reports/california-grid-battery-economics/source/** -text -whitespace
 reports/china-public-fast-charging-economics/data/*.csv -text whitespace=cr-at-eol
 reports/china-public-fast-charging-economics/source_log.csv -text whitespace=cr-at-eol
 reports/china-public-fast-charging-economics/source/** -text -whitespace
+reports/smartphone-premiumization/source/** -text -whitespace
+reports/ai-pc-commercialization/source/** -text -whitespace
+reports/foldable-smartphones/source/** -text -whitespace

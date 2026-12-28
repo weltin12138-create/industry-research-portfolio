@@ -541,7 +541,10 @@
       "Examine foldable shipments, prices, flexible displays and hinges alongside manufacturing yield, repair, warranty, inventory and scalable profitability."
     ],
     "search": "消费电子 折叠屏手机 折叠屏 柔性OLED UTG 超薄玻璃 铰链 良率 保修 维修 华为 三星 苹果 Omdia IDC Counterpoint foldable smartphone flexible display hinge yield warranty Huawei Samsung Apple",
-    "excel": "foldable_smartphones_evidence.xlsx"
+    "excel": "foldable_smartphones_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "ai-smart-glasses",
@@ -573,7 +576,10 @@
       "Compare PC shipments and OEM disclosures with replacement demand, on-device AI and the economics of local versus cloud inference."
     ],
     "search": "消费电子 个人电脑 笔记本 AI PC 换机 端侧智能 NPU 联想 惠普 戴尔 苹果 Gartner Omdia IDC Lenovo HP Dell Apple PC on-device inference neural processing unit",
-    "excel": "ai_pc_commercialization_evidence.xlsx"
+    "excel": "ai_pc_commercialization_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "smartphone-premiumization",
@@ -589,7 +595,10 @@
       "Study smartphone profitability through shipments, selling prices, product mix and channel contribution using public disclosures from Apple, Xiaomi and Samsung."
     ],
     "search": "消费电子 智能手机 高端市场 平均销售单价 产品组合 零售渠道 售后服务 苹果 小米 三星 Apple Xiaomi Samsung average selling price smartphone premiumization retail channel",
-    "excel": "smartphone_premiumization_evidence.xlsx"
+    "excel": "smartphone_premiumization_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "embodied-ai-model-data-software",

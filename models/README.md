@@ -105,3 +105,10 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 
 - [补充测算工作簿：二供切换与扩产增量现金 / Supplemental calculations: supplier switching and expansion cash flow](../output/advanced-packaging-materials-decision-supplement.xlsx)
 - [补充测算工作簿：采购成本、降价门槛与月内资金缺口 / Supplemental calculations: purchase cost, price thresholds and within-month funding gap](../output/china-ai-chips-decision-supplement.xlsx)
+
+
+## 消费电子补充决策模型 / Consumer electronics supplemental models
+
+- [补充测算工作簿：高端渠道份额与费用回收 / Supplemental calculations: premium-channel share and overhead recovery](../output/smartphone-premiumization-decision-supplement.xlsx)
+- [补充测算工作簿：高价位出货与端侧推理人工成本 / Supplemental calculations: premium shipments and on-device inference labor cost](../output/ai-pc-commercialization-decision-supplement.xlsx)
+- [补充测算工作簿：出货情景与现金回收门槛 / Supplemental calculations: shipment scenario and cash-recovery threshold](../output/foldable-smartphones-decision-supplement.xlsx)
