@@ -125,3 +125,9 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [补充测算工作簿：海外出货现金与折扣退货 / Supplemental calculations: export cash flow, discounts and returns](../output/robot_vacuum_globalization_review_supplement.xlsx)
 - [补充测算工作簿：主机与内容组合情景 / Supplemental calculations: hardware and content mix scenarios](../output/gaming_consoles_platform_economics_review_supplement.xlsx)
 - [补充测算工作簿：订单价格、生产现金与投资回报 / Supplemental calculations: order pricing, manufacturing cash flow and investment returns](../output/consumer_electronics_supply_chain_review_supplement.xlsx)
+
+## 具身智能补充决策模型 / Embodied AI supplemental models
+
+- [具身智能补充测算：工位经济性、模组采购、软件复用 / Embodied AI: supplemental workstation economics, component sourcing and software reuse](../output/Weltin-Embodied-R2-supplementary-calculations.xlsx) · industrial-humanoid-robots: I2; humanoid-components-cost: C1; C2; embodied-ai-model-data-software: S1; S2.
+- [补充测算工作簿：货量与排班兑现门槛 / Supplemental calculations: volume and staffing-realisation thresholds](../output/warehouse-mobile-robots-supplement-r2.xlsx) · warehouse-mobile-robots: Decision.
+- [补充测算工作簿：工位经济性与人工支出回收门槛 / Supplemental calculations: station economics and labour-cost recovery thresholds](../output/flexible-industrial-picking-supplement-r2.xlsx) · flexible-industrial-picking: Decision.

@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Robot foundation models, Vision-language-action models, Training data, Simulation-based validation, Industrial software
 
+[中文](README.md) · [Download PDF](../../output/embodied-ai-model-data-software-report-en.pdf) · [Main model workbook](../../output/embodied_ai_model_data_software_evidence.xlsx) · [Supplemental calculations (S1; S2 sheets)](../../output/Weltin-Embodied-R2-supplementary-calculations.xlsx)
+
 ## 01　The industrial value of embodied AI software
 
 Industrial robots have traditionally been developed around specific workpieces, equipment and production environments. Advances in machine vision, language models and robotic control are allowing individual models to understand instructions, identify objects and generate actions. In 2026, AgiBot published experimental results for the same world-action model on two robots at different training-data scales. Google DeepMind used separate embodied reasoning and action models in a proof of concept for automotive parts kitting at Mercedes-Benz factories. On the commercial side, Physical Intelligence began offering hosted fine-tuning and inference to robot developers in October. These developments broaden the industry's focus beyond the performance of an individual robot to whether its capabilities can become software and services that can be reused across tasks and customers. [\[1\]](#user-content-ref-1)[\[3\]](#user-content-ref-3)[\[15\]](#user-content-ref-15)
@@ -18,6 +20,8 @@ Vision-language-action (VLA) models generally turn observations, such as camera 
 | Foundation models and adaptation | Task reasoning, action generation, fine-tuning and model evaluation | Completion of target tasks on specified equipment and in unseen environments |
 | Industrial applications and systems integration | Workstation interfaces, production systems, workflow configuration and exception handling | Engineering hours for initial launch, line modifications, on-site quality and safety |
 | Operations and ongoing services | Inference, version upgrades, data feedback, monitoring and maintenance | Actual service usage, human intervention, continuous availability and renewals |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 01).
 
 A single company may provide all four services, or several suppliers may deliver them together. Foundation models can reduce the work of learning action representations from scratch. However, equipment, product batches and production requirements still vary by factory. Better model-training efficiency can therefore result in measurable procurement benefits when it is accompanied by reductions in the time and cost of equipment adaptation and on-site validation. Using public experiments and business disclosures, this report examines model generalization, data acquisition and validation, software pricing, and the cost of reuse across sites.
 
@@ -128,6 +132,8 @@ Suppose a company needs 6,000 records meeting its internal screening requirement
 | Raw real video hours | 250 | 125 |
 | Accepted real video hours after screening | 200 | 100 |
 
+Source: Author’s scenario for Exhibit 07. See the accompanying workbook for inputs and calculations.
+
 Under the all-real recipe, obtaining 6,000 accepted trajectories requires 7,500 attempts. Each attempt takes 3 minutes, including reset time, and 75% of scheduled time is used for these attempts. Scheduled collection time is therefore 7,500 × 3 ÷ 60 ÷ 75% = 500 hours. Real video retained after screening accounts for 200 hours; the remaining time includes resets, unsuccessful attempts and waiting. Actual data costs depend on the total collection resources, not merely the duration of the saved video. This example selects trajectories meeting the requirements for training demonstrations of a specific task. For models learning to handle exceptions or recover actions, companies can also preserve useful failure records rather than discard every unsuccessful attempt.
 
 **Exhibit 08    Simulation reduces collection volumes but physical testing remains necessary｜Illustrative scenario; Units: RMB 10,000, records**
@@ -143,6 +149,8 @@ Under the all-real recipe, obtaining 6,000 accepted trajectories requires 7,500 
 | Independent physical workstation validation | 1.000 | 1.000 | 1.000 |
 | Additional on-site validation | 0 | 0 | 3.000 |
 | Total | 17.000 | 14.625 | 17.625 |
+
+Source: Author’s scenario for Exhibit 08. See the accompanying workbook for inputs and calculations.
 
 For the 3,000 simulated records in the mixed recipe, an 80% screening pass rate requires 3,750 raw records at a cost of RMB 11,250. Establishing and calibrating the simulation environment costs another RMB 40,000. The total collection, simulation and independent validation costs for the two initial recipes are RMB 170,000 and RMB 146,250, respectively. If both recipes yield models that meet the same physical workstation quality and safety requirements after training, the mixed recipe saves RMB 23,750. If additional on-site validation costing RMB 30,000 is required, the total increases to RMB 176,250, exceeding the all-real recipe.
 
@@ -210,13 +218,13 @@ According to Google's official pricing page, Gemini Robotics ER 2 Preview is a v
 | --- | ---: | ---: |
 | Per million input tokens | 1 | 2 |
 | Per million output tokens (including thinking tokens) | 5 | 10 |
-| 10,000 operations per month, 3 base requests per operation, 0% requiring an additional retry | 120 | 240 |
+| 10,000 initiated billable operations per month, 3 base requests per operation, 0% requiring an additional retry | 120 | 240 |
 | Same number of operations, 20% requiring 1 additional retry request | 128 | 256 |
 | Same number of operations, 50% requiring 1 additional retry request | 140 | 280 |
 
 Sources: [\[16\]](#user-content-ref-16). Only the rates are official; operation volumes, requests and token usage are illustrative assumptions.
 
-Suppose each high-level inference request contains 2,000 input tokens and 400 output tokens, including thinking tokens. If 20% of operations require one additional retry, monthly calls reach 32,000, using 64 million input tokens and 12.8 million output tokens. At the standard rates applicable at the end of 2026, the monthly cost is 64 × 1 + 12.8 × 5 = US$128, or approximately US$0.0128 per operation. At the announced rates for the following period, the cost is US$256. Changing models or increasing input from on-site observations may alter actual token usage. Companies should calculate expenses using actual bills and task acceptance records.
+Suppose each high-level inference request contains 2,000 input tokens and 400 output tokens, including thinking tokens. If 20% of operations require one additional retry, monthly calls reach 32,000, using 64 million input tokens and 12.8 million output tokens. At the standard rates applicable at the end of 2026, the monthly cost is 64 × 1 + 12.8 × 5 = US$128, or approximately US$0.0128 per initiated operation. Cost allocated to each physically accepted operation equals US$128 divided by the actual number of accepted operations in that month (if positive); the scenario has no such acceptance count. A 20% retry share is not a final failure rate, and success rates from other experiments cannot supply this missing denominator. Supplementary worksheet S1 shows the calculation. At the announced rates for the following period, the cost is US$256. Changing models or increasing input from on-site observations may alter actual token usage. Companies should calculate expenses using actual bills and task acceptance records.
 
 The calculation covers only high-level inference. It excludes low-level action models, local equipment, internet connectivity, integration, human monitoring, additional tool calls and on-site maintenance. It also assumes no alternative pricing conditions such as caching or batching. In deployment, the API's cost should be assessed alongside latency, availability and local control capability as part of the cost and stability of the complete operation.
 
@@ -258,13 +266,19 @@ Suppose a software integration team deploys an operation with clearly defined ac
 | First-year inference and operational support per site | 1.5 | 1.5 |
 | Incremental cost per site | 13.5 | 6.3 |
 
+Source: Author’s scenario for Exhibit 14. See the accompanying workbook for inputs and calculations.
+
 Independent development requires 400 engineering hours per site at a cost of RMB 120,000, plus RMB 15,000 in first-year operational expenses. Shared development still requires 160 engineering hours per site at a cost of RMB 48,000 and the same operational expenses. The shared approach saves approximately RMB 72,000 for each additional site, but incurs RMB 300,000 in common development expenditure at the start. As the number of sites grows, more projects can share this initial cost. If the customer base remains small, the shared approach may initially cost more per site.
 
 **Exhibit 15    Initial development investment is spread across additional sites｜Illustrative scenario; Units: RMB 10,000/site**
 
 ![First-year average costs of independent site development and a shared software platform at different numbers of sites](assets/software-reuse.en.svg)
 
+Source: Author’s scenario for Exhibit 15. See the accompanying workbook for inputs and calculations.
+
 If 5 sites all pass the same operational acceptance test, total independent development costs are RMB 675,000. For the shared approach, costs in units of RMB 10,000 are 30 + 5 × 6.3 = 61.5, or RMB 123,000 per site. If deployment expands to 10 sites, the shared approach costs RMB 930,000 in total and RMB 93,000 on average per site; the independent approach remains at RMB 135,000 per site. The initial fixed investment is progressively offset by savings of RMB 72,000 per site. At least 5 accepted sites are therefore required for the shared approach to cost less than independent development in its first year.
+
+For a budget covering five accepted sites, keep the shared development cost at RMB 300,000, the engineering rate at RMB 300 per hour, physical validation at 80 hours per site and first-year operational support at RMB 15,000 per site. At an average of 120 adaptation hours per site, both alternatives cost RMB 675,000; strict savings require less than 120 hours. At the baseline 80 adaptation hours per site, if only four sites are accepted, shared development costs RMB 552,000 rather than RMB 540,000, a RMB 12,000 premium; acceptance at all five sites saves RMB 60,000. Compare sites actually accepted under the same standards and first-year support scope, not orders; these savings are not software revenue or renewal data. Supplementary worksheet S2 allows adaptation hours to vary.
 
 **Exhibit 16    Greater differences between sites reduce the value of reuse｜Illustrative scenario; Units: hours, RMB 10,000, sites**
 
@@ -273,6 +287,8 @@ If 5 sites all pass the same operational acceptance test, total independent deve
 | 80 | 6.3 | 7.2 | 5 |
 | 160 | 8.7 | 4.8 | 7 |
 | 240 | 11.1 | 2.4 | 13 |
+
+Source: Author’s scenario for Exhibit 16. See the accompanying workbook for inputs and calculations.
 
 If different equipment, vision systems or processes require additional adaptation time, the common development investment is harder to recover. For example, as adaptation increases from 80 hours to 160 hours per site, the cost of adding a shared-platform site increases to RMB 87,000 even if independent physical validation remains at 80 hours. With the same common development cost, at least 7 sites are required for total shared costs to be lower than independent development. When the eventual customer base is uncertain and tasks change frequently, companies should first identify which development modules are reusable, maintain resources for physical validation and exception handling, and then determine the initial shared development investment.
 
@@ -294,13 +310,15 @@ China's recommended industry standard YD/T 6771-2026 on quality requirements and
 | On-site acceptance and exception handling | Task passing criteria, human takeover records, and failure and maintenance arrangements | Establish when production can begin and support continuous operation |
 | Service charges and renewals | Pricing units, service term, additional delivery expenses, and handling of data and equipment upon exit | Help assess the customer budget and supplier's actual long-term obligations |
 
+Source: Author’s analytical framework based on the cases in this report (Exhibit 17).
+
 Maintaining task and version records during data collection helps R&D teams identify failures for particular objects or on-site conditions. Customers should also establish whether their process data may be used to train for other customers, who retains records of abnormal operations, and how regression testing will be performed on-site if a supplier changes a model. Clear, enforceable arrangements and ongoing maintenance help platform companies reduce repeat integration work while protecting customer data and production stability.
 
 ## 08　Conclusions and outlook
 
 ### Principal findings
 
-Commercial progress in embodied AI software can be assessed across three areas: model capabilities, data investment and transactions, and the economics of software deployment.
+A higher experimental success rate, a paid training-data order and a renewed software contract are three different outcomes. Public evidence documents the first two. Repeatable factory software revenue turns on adaptation hours at the next site, acceptance against the same standard, and whether the customer renews.
 
 **First, sharing data and models is improving robots' ability to adapt to new tasks, while industrial operations still require independent validation.** In AgiBot's GE-Act 2.0 experiment, task success improved by 27.0 and 17.7 percentage points on the two robots as joint-training data increased. Physical Intelligence's latest model also improved its research-defined capability for sequential tasks. The Mercedes-Benz parts kitting proof of concept shows that embodied reasoning and action models can work together in a specific real production workflow. As models improve, customers can prioritize physical acceptance tests for repetitive work with similar equipment interfaces and clearly defined demand, tracking software reuse through adaptation hours and consistent accepted output. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[3\]](#user-content-ref-3)
 
@@ -308,7 +326,7 @@ Commercial progress in embodied AI software can be assessed across three areas: 
 
 Under the illustrative data-collection scenario, initial development using mixed real and simulated records costs RMB 23,750 less than all-real collection. If actual validation requires an additional RMB 30,000, the total exceeds that of the all-real approach. This comparison illustrates that the value of simulation and data reuse depends on the extent to which they reduce remeasurement and additional real-robot training, in addition to the number of records they generate. Customers can compare training recipes against the same held-out tests and workstation quality standards.
 
-**Third, software revenue growth depends on actual deployment and marginal service costs.** Embodied AI model companies are exploring paid services through hosted fine-tuning and inference, equipment sales with software support and other models. Established industrial engineering tools and mature warehouse automation companies already report paid licensing, maintenance revenue and operational system counts. In the illustrative first-year multi-site scenario, shared development begins to save costs once 5 sites pass the same task acceptance criteria, and average costs at 10 sites fall to RMB 93,000. If adaptation time rises to 240 hours per site, at least 13 sites are required. Future business analysis of embodied AI software should focus on actual revenue from new sites, development reuse, technical support costs and contract renewals. [\[15\]](#user-content-ref-15)[\[19\]](#user-content-ref-19)[\[20\]](#user-content-ref-20)
+**Third, software revenue growth depends on actual deployment and marginal service costs.** Embodied AI model companies are exploring paid services through hosted fine-tuning and inference, equipment sales with software support and other models. Established industrial engineering tools and mature warehouse automation companies already report paid licensing, maintenance revenue and operational system counts. In the illustrative first-year multi-site scenario, shared development begins to save costs once 5 sites pass the same task acceptance criteria, and average costs at 10 sites fall to RMB 93,000. If adaptation time rises to 240 hours per site, at least 13 sites are required. With five sites, average adaptation time must be below 120 hours per site for strict savings. Future business analysis of embodied AI software should focus on actual revenue from new sites, development reuse, technical support costs and contract renewals. [\[15\]](#user-content-ref-15)[\[19\]](#user-content-ref-19)[\[20\]](#user-content-ref-20)
 
 ### Outlook
 
@@ -329,6 +347,8 @@ Under the illustrative data-collection scenario, initial development using mixed
 | Does a shared platform reduce engineering costs? | Actual adaptation, integration and physical validation hours at subsequent independent sites | Adjust common-platform investment based on actual reuse |
 | Can customer payments be sustained? | Recognized service revenue, customer systems in deployment, renewals and operating costs | Expand in line with contract performance, collections and gross profit |
 | Are responsibilities for data and software clear? | Authorized uses, version traceability, workplace risk assessment and regression testing after model updates | Deploy once rights and acceptance requirements are satisfied |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 18).
 
 The commercial value of embodied AI software ultimately depends on concrete tasks: data that can be lawfully obtained and continually used to improve models; models that satisfy acceptance criteria on physical equipment and at actual workstations; and software development, deployment and support costs that can be shared as more customers adopt the technology. Suppliers that make repeatable, verifiable progress in these areas have stronger grounds for expanding R&D and commercial investment.
 

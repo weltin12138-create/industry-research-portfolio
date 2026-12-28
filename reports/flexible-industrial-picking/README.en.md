@@ -4,6 +4,8 @@ Author: Weltin Shao
 Keywords: Flexible grasping; Bin picking; Line feeding; Exception handling; Accepted throughput; Cost per accepted item
 Data as of December 2026
 
+[中文](README.md) · [Download PDF](../../output/flexible-industrial-picking-report-en.pdf) · [Main model workbook](../../output/flexible-industrial-picking-model.xlsx) · [Supplemental calculations (Decision sheet)](../../output/flexible-industrial-picking-supplement-r2.xlsx)
+
 ## 01 What happens after a successful grasp
 
 In Berkeley’s Dex-Net 4.0 trials, a robot with two different grippers cleared bins containing up to 25 previously unseen objects. The authors reported reliability above 95% and more than 300 successful picks per hour on average. Moving exactly one object to a receptacle counted as success. Retail orders specify which item; an assembly fixture may also require a particular orientation. Those conditions change how many items the cell actually delivers. [1][3][5]
@@ -13,15 +15,15 @@ Unit: As indicated
 
 | Measure | Numerator / denominator | What it tells the buyer |
 | --- | --- | --- |
-| First-transfer success | First transfers / assigned requests | How many avoid a retry? |
-| Autonomous accepted rate | Items accepted without manual rework / scheduled hours | How much good output reaches the next process? |
+| First-transfer success | Successful first transfers / all assigned requests | How many avoid a retry? |
+| Autonomous accepted rate | Downstream-accepted items with neither manual completion nor rework / cell-hours | Output per loaded cell-hour and per full scheduled hour? |
 | Cost per accepted item | Cell and recovery costs / all finally accepted items | What does completing the job actually cost? |
 
 Source: Author’s definitions; test and operating contexts from [1][3][5].
 
 The analysis begins when a job and its source tote are available and ends at downstream acceptance. For mixed merchandise, acceptance covers item identity, count and package condition. For line feeding, it covers part variant, orientation and hand-off position. Tote transport vehicles are outside the equipment boundary, but a cell waiting for its next tote still consumes scheduled time.
 
-A purchase decision needs two linked records: who completed each request and to what quality, and how scheduled hours and cash labour expense changed. Linking the records makes it possible to decide whether a second station is worth buying.
+The buyer should match each request to the shift record. Was the item accepted directly from the cell, completed by a person after a failed transfer, or accepted only after rework? How much cell time and labour time did each route use? The first record tests delivery quality; the second, together with payroll and agency costs, determines what spending another cell could actually avoid.
 
 ## 02 How the downstream task shapes the cell
 
@@ -40,7 +42,7 @@ Unit: Site-specific
 
 Source: [3] Liebherr; [4] Scape; [5] Zalando. Verification items proposed by the author.
 
-For a factory, the useful starting point is units produced between changeovers. For a retailer it is the number of order lines actually contributed by supported SKUs. A technically successful test on an item ordered only a few times a year does little to pay for a cell.
+For a factory, rank candidate stations by actual units between changeovers. For a retailer, rank supported SKUs by units ordered, not by the count of distinct SKUs. A successful test on a product ordered only a few times a year contributes little to equipment use or capital recovery.
 
 ## 03 Different errors need different responses
 
@@ -49,13 +51,7 @@ Eppner and colleagues repeated a shelf-picking challenge in ten runs using the 2
 ### Where the 35 failed attempts occurred
 Unit: Attempts; 120 attempts in total
 
-| Cause of failure | Count |
-| --- | --- |
-| Recognition error | 13 |
-| Bulky item stuck | 9 |
-| Imprecise pick on small item | 9 |
-| Object displaced on approach | 2 |
-| Suction failed on mesh cup | 2 |
+![Where the 35 failed attempts occurred](assets/reviewed-exhibit-01.en.svg)
 
 Source: [2] Section 4, Table 1. Five categories total 35; the remaining 85 were correct.
 
@@ -65,14 +61,14 @@ An exception record should retain the job ID, initial fault, retry outcome, wait
 
 ## 04 Putting retries, rework and changeovers back on the clock
 
-The illustrative model begins with 1,000 eligible single-item requests assigned to one station. Assume 900 first transfers succeed and each of the remaining 100 gets one retry, of which 60 succeed. The retry rate uses those 100 failures as its denominator; persistent occlusion or a packaging fault makes first-pass reliability a poor substitute. Of 960 transfers, 24 fail hand-off inspection, leaving 936 accepted without manual work. Another 40 requests need a manual pick. The two exception queues are disjoint.
+Start with 1,000 eligible single-item requests. Assume 900 successful first transfers; each of the remaining 100 gets one retry, of which 60 succeed. Of 960 transferred items, 24 fail downstream inspection; only 936 are accepted without either manual completion or rework. The separate queues comprise 40 failed transfers and 24 quality rejects. Final accepted output is 1,000 only if all 64 recovered items pass the downstream check; otherwise use actual accepted output.
 
 ### How 1,000 assigned requests reach acceptance
 Unit: Items; illustrative scenario
 
 | Event | Calculation | Result |
 | --- | --- | --- |
-| First transfer | 1,000 × 90% | 900 |
+| Successful first transfer | 1,000 × 90% | 900 |
 | Recovered by retry | 100 × 60% | 60 |
 | Rejected at hand-off | 960 × 2.5% | 24 |
 | Autonomously accepted | 960 − 24 | 936 |
@@ -80,22 +76,16 @@ Unit: Items; illustrative scenario
 
 Source: Author’s scenario; see Flow in the workbook.
 
-Assume an attempt averages nine seconds for localisation, motion, release and result checking or failure return. The 1,100 attempts take 165 minutes. Changeovers, maintenance, flow delays and blocked hand-offs account for another 45. The cell therefore delivers 267.4 accepted items per scheduled hour with work available, versus a theoretical 400 attempts from the nine-second cycle. Another 12 minutes of changeover brings the rate down to 253.0 with the same output. Maintenance depends on conditions: the Robotiq manual for this gripper lists monthly cleaning in normal conditions and daily cleaning in dirty conditions. Record the actual lost time on each shift. [11]
+Assume nine seconds per attempt, including localisation, motion, release, checking or failure return. The 1,100 attempts take 165 minutes; changeover, maintenance, flow waits and blocked handoffs add 45. The autonomous accepted rate is 936 ÷ 3.5 = 267.4 per loaded cell-hour; 400/h from nine seconds is a theoretical attempt rate only. Another 12 minutes of changeover lowers the same 936 items to 253.0/h. Robotiq lists monthly cleaning for this gripper in normal conditions and daily in dirty conditions; record actual downtime. [11]
 
 ### Where station time goes
 Unit: Minutes per 1,000 assigned requests
 
-| Station state | Minutes |
-| --- | --- |
-| Attempts including retries | 165 |
-| Changeover and first-piece check | 12 |
-| Maintenance | 8 |
-| Supply or downstream wait | 15 |
-| Blocked hand-offs to operator | 10 |
+![Where station time goes](assets/reviewed-exhibit-02.en.svg)
 
 Source: Author’s scenario. The five mutually exclusive states total 210 minutes.
 
-Exception capacity is part of throughput. At 1.5 labour minutes for each of 40 manual picks and three minutes for each of 24 reworks, the batch needs 132 person-minutes: 2.2 hours of recovery work for every 3.5 cell-hours. A single person covering two identical cells would be at 126% average load before other duties. Backlogs would invalidate the throughput estimate. Measure peak queues and time to attendance before sharing that role across stations.
+Each batch requires 40 manual completions at 1.5 labour minutes and 24 reworks at three minutes: 132 person-minutes in total. One cell therefore consumes 2.2 hours of recovery labour over 3.5 loaded cell-hours. Two continuously loaded cells would require 126% of one worker’s available hours on average. This is a staffing requirement, not observed utilisation: even if the average times are accurate, one person cannot clear both queues indefinitely. Test coverage and peak backlogs by shift before adding a second cell.
 
 ## 05 From a working pilot to repeat deployment
 
@@ -133,18 +123,14 @@ Unit: Requests/year; CNY/item, CNY 10,000/year; years
 | 600,000 | 0.5336 | 27.984 | 2.14 |
 | 800,000 | 0.4536 | 39.712 | 1.51 |
 
-Source: Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year.
+Source: Author’s scenario: manual cost CNY 0.80/item, 100% cash realisation; savings shown in CNY 10,000 per year. At 300,000 requests, 5.77 years exceeds the five-year life.
 
-If all baseline labour spending can be removed or avoided, the cell saves CNY 279,840 annually and has a simple payback of 2.14 years. Three-year payback requires at least 463,848 eligible requests each year. If finance can substantiate cash savings on only 75% of baseline labour, payback at 600,000 requests stretches to 3.75 years, and the three-year threshold rises to 703,934. Peak agency labour and overtime that can actually be avoided may matter more than trimming another second from the nominal cycle.
+With 100% of baseline labour spending avoidable, the 600,000-request case saves CNY 279,840 annually; payback is 2.14 years and three-year payback needs at least 463,848 requests/year. At 75% cash realisation, payback is 3.75 years and the three-year threshold is 703,934 requests/year. At 50%, the threshold is 1,459,228, above single-cell capacity of 857,142 per year (3,000 scheduled hours). Even at that full capacity, annual net savings are only about CNY 87,771 and payback 6.84 years, beyond the five-year life. More demand alone cannot justify purchase at the target. See the supplemental workbook.
 
 ### Cashable labour savings determine payback
 Unit: Years; 600,000 eligible requests/year
 
-| Share of baseline labour avoided | Payback |
-| --- | --- |
-| 100% | 2.14 |
-| 75% | 3.75 |
-| 50% | 15.06 |
+![Cashable labour savings determine payback](assets/reviewed-exhibit-03.en.svg)
 
 Source: Author’s scenario; 15.06 years is an extrapolation beyond the assumed five-year useful life.
 
@@ -165,27 +151,27 @@ Unit: CNY; steady-state illustration
 
 Source: Author’s scenario, not a supplier quotation. Contract structures: [12].
 
-If the parties negotiate an output fee instead, dividing the annualised three-year hardware-and-service outlay by 561,600 autonomously accepted items gives a comparison price of about CNY 0.42 per billed item. Charging per attempt could bill the same order twice. Billing only accepted hand-offs, with credits for later-confirmed errors or damage, gives the vendor, warehouse and finance team the same unit of account.
+For an output fee, divide annualised three-year hardware and software-service outlay by 561,600 autonomously accepted items: about CNY 0.42 per billable item. It excludes on-site, energy, manual completion and rework costs and has a different denominator from the CNY 0.5336 full cost per final accepted item. Bill each autonomously accepted item once by unique job ID, exclude manual completions and attempts, and credit later-confirmed errors or damage.
 
 ## 08 Outlook: when to authorise the next station
 
 Multi-site use and buyer expansion decisions are already visible in retail and industrial feeding. The best candidate to replicate has stable eligible demand, distinguishable error causes and spare recovery capacity. A station with frequent new SKUs and sparse orders is more likely to need a manual lane. A packaging redesign should trigger batch-level requalification rather than automatic carryover of past results. [3][5][6][8][10]
 
-In the 600,000-request scenario, at least 83.37% of baseline labour must translate into cash savings to meet three-year payback. A two-week pilot cannot establish that annual figure on its own. Check comparable prior periods, peak and off-peak rosters, and agency contracts. The strongest evidence for expansion would be a second station that needs fewer engineering hours yet maintains accepted output on the original shift plan and reduces actual spending.
+At 600,000 eligible requests annually, three-year payback requires at least 83.37% of baseline labour spending to be removed or avoided. A two-week pilot can test delivery and exception handling, but it cannot stand in for a full-year roster. Compare the pilot with the same period of the prior year, peak and off-peak staffing, and agency contracts. A second station supports the expansion case only if it requires less commissioning work, maintains accepted output and reduces actual spending.
 
 ### Four records to obtain before the next purchase
 Unit: Project-specific
 
 | Record | Decision it supports |
 | --- | --- |
-| 12 months of eligible demand | Replay the order mix by month; the base threshold is 463,848/year. |
+| 12 months of eligible demand | Three-year threshold: 463,848 at 100% cash realisation; 703,934 at 75%; infeasible at 50%. |
 | Full-shift hand-off and exception logs | Check accepted output, peak queues and actual operator coverage. |
 | Finance-approved roster and payroll | At 600,000 requests, verify at least 83.37% cash realisation. |
 | Second-site delivery and receipts | Verify engineering hours, signed acceptance and cash received before expanding. |
 
 Source: Author’s decision tests, based on the scenario and disclosures [3][5][6].
 
-## Scope and assumptions
+## Scope and notes
 
 The unit of analysis is civilian item transfer from a bin to a downstream process at a fixed station. Test results, purchaser disclosures and supplier accounts retain their own scope and date. Illustrative economics are in CNY before tax for a steady-state year, with no residual value or financing cost. Major plant works, large conveyors, ramp losses and common downstream costs are excluded. Compare alternatives at equal service quality; charge any additional central logistics system to the project.
 

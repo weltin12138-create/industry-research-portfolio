@@ -413,7 +413,10 @@
       "Evaluate warehouse robot deployments through picking throughput, fleet and station utilisation, staffing, payback and rollout conditions."
     ],
     "search": "仓储移动机器人 Warehouse mobile robots 仓储移动机器人 货到人拣选 订单行吞吐量 车队利用率 仓储管理系统 投资回收期 Warehouse mobile robots Goods-to-person picking Order-line throughput Fleet utilisation Warehouse management systems Investment payback",
-    "excel": "warehouse-mobile-robots-model.xlsx"
+    "excel": "warehouse-mobile-robots-model.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "flexible-industrial-picking",
@@ -429,7 +432,10 @@
       "Connect grasp success, exception handling, accepted throughput and cost per item to deployment economics and multi-station rollout."
     ],
     "search": "柔性工业抓取 Flexible industrial picking 柔性抓取 料箱拆拣 产线上料 异常接管 合格吞吐量 单件交付成本 Flexible grasping Bin picking Line feeding Exception handling Accepted throughput Cost per accepted item",
-    "excel": "flexible-industrial-picking-model.xlsx"
+    "excel": "flexible-industrial-picking-model.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "consumer-electronics-supply-chain",
@@ -635,7 +641,10 @@
       "Examine foundation models, training data and simulation tools alongside data procurement costs, software pricing and the economics of deployment across sites."
     ],
     "search": "具身智能 人形机器人 机器人基础模型 视觉语言动作 VLA WAM 训练数据 仿真验证 工业软件 智元 宇树 NVIDIA GE-Act GR00T Agility Robotics Nexscient Symbotic foundation models training data simulation industrial software",
-    "excel": "embodied_ai_model_data_software_evidence.xlsx"
+    "excel": "embodied_ai_model_data_software_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "humanoid-components-cost",
@@ -651,7 +660,10 @@
       "Use disclosures from Unitree, Leader Harmonious Drive and other suppliers to study procurement, transmission and sensing components, manufacturing costs and make-or-buy decisions."
     ],
     "search": "具身智能 人形机器人 零部件 减速器 滚柱丝杠 电机 传感器 关节模组 宇树 绿的谐波 柯力传感 拓普 Unitree Leaderdrive Harmonic Drive Nabtesco Neugart SKF Kollmorgen ATI components actuators sensors gearboxes make-or-buy",
-    "excel": "humanoid_components_cost_evidence.xlsx"
+    "excel": "humanoid_components_cost_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "industrial-humanoid-robots",
@@ -667,7 +679,10 @@
       "What separates a factory trial from repeat deployments? BMW, SAIC and UBTECH disclosures help connect cycle time and accepted output to unit cost and cash collection."
     ],
     "search": "具身智能 人形机器人 工业自动化 单件成本 工厂 TCO 安全 机器人即服务 宝马 美的 智元 上汽 优必选 龙旗 BMW Midea AgiBot SAIC UBTECH Longcheer Agility Robotics GXO RaaS humanoids embodied AI automation total cost of ownership",
-    "excel": "industrial_humanoid_robots_evidence.xlsx"
+    "excel": "industrial_humanoid_robots_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "semiconductor-substitution",

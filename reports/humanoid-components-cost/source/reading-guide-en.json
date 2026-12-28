@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "A manufacturer’s materials purchases reflect its sourcing scope and mix, not the bill of materials for a particular robot.",
+    "Moving from samples to repeat supply requires customer operating and quality qualification. Shortlisting alone does not establish recurring deliveries.",
+    "At 6,000 accepted joints a year, the scenario gives about RMB1,236 per unit in-house versus RMB1,390 purchased. In-house production also requires upfront equipment and tooling."
+  ],
+  "method": "Method Distinguish group purchases, product costs and component quotes; recalculate make-or-buy costs under common quality and capacity assumptions."
+}

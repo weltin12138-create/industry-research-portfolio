@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "A benchmark success rate belongs to a specific task, robot and trial count. Comparisons require aligned conditions.",
+    "In the modelled scenario, later physical validation can outweigh the savings from a mixed real-and-simulated dataset.",
+    "The value of reuse comes from less repeated implementation. It depends on the adaptation and support still needed at each new site."
+  ],
+  "method": "Method Compare reproducible experiments, data purchases and software fees, then model physical validation and multi-site deployment costs."
+}

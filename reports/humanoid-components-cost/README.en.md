@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Precision reducers, Joint actuators, Screw drives, Force sensing, Manufacturing costs
 
+[中文](README.md) · [Download PDF](../../output/humanoid-components-cost-report-en.pdf) · [Main model workbook](../../output/humanoid_components_cost_evidence.xlsx) · [Supplemental calculations (C1; C2 sheets)](../../output/Weltin-Embodied-R2-supplementary-calculations.xlsx)
+
 ## 01　The market foundation for core components
 
 The continued development of industrial automation has established a supply system centered on motion control, precision transmission, sensing and system integration. Advances in embodied AI are creating new product requirements across these components. Robots must move, grasp objects and adapt to different tasks in changing environments while meeting load, energy consumption and safety requirements. For industrial and commercial robots, the critical question is moving beyond whether a particular action can be demonstrated toward whether robots can perform reliably throughout the required service life and whether hardware can be sourced economically.
@@ -229,6 +231,8 @@ Once a joint design has been chosen, the OEM decides whether to source finished 
 | Annual scheduled hours / productive uptime | — | 2,000 hours / 85% |
 | Bottleneck time per initial attempt / additional rework attempt | — | 5 / 10 minutes |
 
+Source: Author’s scenario for Exhibit 16. See the accompanying workbook for inputs and calculations.
+
 The external supplier replaces or accepts returns of delivered components that fail contractual quality requirements. Delivered purchase and incoming inspection costs total RMB 1,390 per accepted module. For the make option, equipment investment is allocated over five years and tooling over three, resulting in annual depreciation of RMB 960,000 and tooling amortization of RMB 200,000. Adding RMB 340,000 in annual fixed cash expenditure gives annual fixed cost of RMB 1.50 million.
 
 Assume first-pass yield is 92%, rework is attempted on half of the 8% failed units, and rework succeeds 75% of the time. A further 3% of units therefore pass acceptance after rework, resulting in a final yield of 95%. Average cost per initial production attempt, including materials, machining, routine inspection, expected rework and final scrap disposal, is RMB 937. Rework also consumes bottleneck processing time, so average bottleneck time per initial attempt is 5.4 minutes. At 2,000 scheduled hours and 85% productive uptime, the annual initial production attempt limit is approximately 18,888, corresponding to planned qualifying output of approximately 17,943 modules.
@@ -236,6 +240,8 @@ Assume first-pass yield is 92%, rework is attempted on half of the 8% failed uni
 **Exhibit 17    In-house unit cost falls as volume increases｜Baseline scenario in which the full demand for qualified modules is feasible; Unit: RMB per qualified unit**
 
 ![Make-or-buy unit cost at different levels of demand for qualified components](assets/make-buy-volume.en.svg)
+
+Source: Author’s scenario for Exhibit 17. See the accompanying workbook for inputs and calculations.
 
 At annual demand of just 2,000 qualified modules, in-house unit cost is RMB 1,736.66, above external purchasing cost of RMB 1,390. At demand of 6,000 modules, in-house unit cost falls to RMB 1,236.35. The line must undertake 6,316 initial production attempts, and total annual in-house cost is approximately RMB 7.4181 million, providing a standard annual cost saving of approximately RMB 921,900 versus RMB 8.3400 million for purchased modules. At demand of 15,000, if quality and productive uptime are maintained, in-house unit cost declines further to RMB 1,086.35. Higher volume spreads fixed equipment, tooling and management expenses across more accepted units.
 
@@ -250,7 +256,11 @@ On a continuous approximation, annual break-even demand is RMB 1.50 million ÷ (
 | 80% | 87.50% | 14,875 | 125 | — |
 | 65% | 78.125% | 11,805 | 3,195 | — |
 
+Source: Author’s scenario for Exhibit 18. See the accompanying workbook for inputs and calculations.
+
 In this scenario, first-pass yield declining from 92% to 85% increases rework inputs and unit costs and reduces annual deliverable qualified volume by 1,868. If first-pass yield falls further to 80%, the line can produce only 14,875 planned qualified units, falling short of annual demand of 15,000. Improving design and manufacturing consistency can both reduce direct rework expenditure and free machining and inspection hours. Process improvement should therefore track first-pass yield, final yield after rework and output per working hour while keeping acceptance standards unchanged.
+
+On an equal-delivery basis, the in-house cost for 14,875 pieces is RMB 17,607,500. Buying the remaining 125 pieces at RMB 1,390 each, including incoming inspection, adds RMB 173,750. The mixed-source alternative therefore costs RMB 17,781,250, versus RMB 20,850,000 for full outsourcing. This holds only if the supplier confirms equivalent quality, the same delivered price, delivery on time and no expediting premium. Otherwise do not compare the partial-output in-house unit cost against that of full delivery. Supplementary worksheet C1 reproduces the calculation.
 
 **Exhibit 19    Changes in supplier quotes affect in-house economics｜Baseline first-pass yield of 92%; Unit: RMB per qualified unit, RMB 10,000**
 
@@ -261,7 +271,11 @@ In this scenario, first-pass yield declining from 92% to 85% increases rework in
 | 6,000 | 950 | 990 | 1,236.35 | −147.81 |
 | 15,000 | 1,150 | 1,190 | 1,086.35 | +155.48 |
 
+Source: Author’s scenario for Exhibit 19. See the accompanying workbook for inputs and calculations.
+
 At annual demand of 6,000 modules, the break-even external delivered quotation is approximately RMB 1,196.35 (in-house unit cost less RMB 40 of incoming inspection). If the external supplier reduces the delivered quotation from RMB 1,350 to RMB 1,150, buying yields a lower standard cost. At annual demand of 15,000, making remains cheaper at the same external quotation. Purchasing agreements, volumes and capacity for qualified parts must therefore be updated dynamically. More firm demand plans and qualified production records allow a more accurate assessment of the efficiency of in-house investment.
+
+If the delivered quote falls to RMB 950, the external cost including inspection is RMB 990 per qualified piece. With annual fixed costs of RMB 1.50 million, RMB 937 per initial production attempt and final yield of 95%, continuous break-even demand is 1,500,000 ÷ (990 − 937/95%) ≈ 407,143 pieces, well above the baseline single-line capacity of 17,943 qualified pieces. Under these assumptions, increasing volume on the same line alone cannot achieve cost parity. Supplementary worksheet C2 reproduces this calculation.
 
 **Exhibit 20    Investment funding and annual cash savings｜Baseline annual demand of 6,000 modules; Unit: RMB 10,000, years**
 
@@ -274,6 +288,8 @@ At annual demand of 6,000 modules, the break-even external delivered quotation i
 | Annual external purchasing cash expenditure | 834.00 |
 | Annual operating cash savings | 208.19 |
 | Simple payback on initial equipment and tooling | Approximately 2.59 years |
+
+Source: Author’s scenario for Exhibit 20. See the accompanying workbook for inputs and calculations.
 
 Unlike standard cost analysis, cash flow analysis distinguishes one-time equipment and tooling investment from actual annual payments for materials, machining and maintenance. With baseline demand evenly distributed, producing 500 qualified modules in the first month requires 527 initial production attempts and approximately RMB 493,800 in production cash plus RMB 28,300 in monthly fixed expenditure. Including initial equipment and tooling investment, approximately RMB 5.9221 million is required. At baseline annual volume, assuming both alternatives are paid within the year and excluding additional equipment purchases, annual operating cash savings amount to approximately RMB 2.0819 million. The RMB 5.4 million initial equipment and tooling investment thus has a simple payback of approximately 2.59 years. Actual start-up funding also depends on customer payments, supplier terms, work-in-process reserves and equipment commissioning schedules. If demand falls short or actual qualified capacity is below plan, annual expenses and additional funding requirements for in-house manufacturing must be recalculated.
 
@@ -291,6 +307,8 @@ After a make-or-buy decision, OEMs must still verify whether qualified products 
 | Reuse across customers and models | Same product range used by an independent customer or another robot model, with repeat paid purchases | Prioritize common manufacturing, testing and service capacity while verifying acceptance and payment at each customer |
 | Sustained supply | Component life, returns, downtime and replacement costs meet factory operating requirements | Maintain quality records, spare parts and maintenance service; align subsequent capacity with actual usage demand |
 
+Source: Author’s analytical framework based on the cases in this report (Exhibit 21).
+
 Once customers nominate a component for a project, suppliers should progressively map demand onto production and inspection capacity, based on concrete delivery periods and expected volume. For joints required to operate over long periods, failures and maintenance expenses should be tracked even after consecutive successful technical qualification. Manufacturing yield improvements help reduce unit manufacturing cost when reflected in actual order volumes and deliveries of qualified components.
 
 OEMs should develop supply strategies according to the importance of individual joints and sensors. General-purpose components qualified under the same operating conditions by multiple suppliers can be sourced from several vendors with common quality standards. Parts critical to control, load-bearing or precision fit require more comprehensive qualification, design documentation and supplier cooperation. By retaining actual purchasing and in-house cost data, OEMs can reassess internal and external resource allocation whenever demand, product iterations or supplier prices change.
@@ -299,7 +317,7 @@ OEMs should develop supply strategies according to the importance of individual 
 
 ### Overall assessment
 
-The development of the embodied AI core components sector rests on physical manufacturing and actual customer requirements. Reviewing the existing industrial automation market, disclosed procurement costs, product deliveries and company financial data, this report identifies three aspects of commercial progress along the supply chain.
+The make-or-buy decision starts with the cost of an accepted module of a specified design. A manufacturer’s average cost across robot models is not the bill of materials for any one robot, and a supplier’s cumulative orders do not establish this year’s production load. Customer requirements, realized costs and payment for deliveries answer different questions.
 
 **First, precision transmission, motion control and sensing components have an established industrial application base, while new robotic configurations create additional requirements.** In 2025, global new industrial robot installations reached 603,307, of which 354,226 were in China. Meanwhile, the IFR reported sales of approximately 6,900 full-size humanoids over 140 cm tall for commercial and professional applications, including units used in research and pilots. The established market allows component suppliers to accumulate production, inspection, purchasing and service experience, while new robot applications require motors, reducers, screw drives and sensing components to be selected for specific operating conditions. Suppliers need to translate emerging demand into product specifications, named customers and actual purchase orders, estimating quantities based on model-level joint configurations. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[22\]](#user-content-ref-22)
 
@@ -327,6 +345,8 @@ In the author's like-for-like rotary joint scenario, at annual demand of 6,000 q
 | Does internal manufacturing offer a cost advantage? | Total finished unit cost at equivalent quality, supplier quote, fixed investment, capacity and first-pass yield | Recalculate break-even demand and deliverable line capacity; retain external sourcing if necessary |
 | Can products be used reliably over time? | Continuous operating life, failure and return records, maintenance cost and spare parts availability | Evaluate products and suppliers in actual use conditions; expand applications once confirmed |
 | Can production investment yield cash receipts? | Production prepayments, inventory, receivables upon acceptance, bills and payments at maturity, and available funding | Align funding with order schedules, manufacturing and acceptance cycles |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 22).
 
 Commercial opportunities in embodied AI hardware will emerge where individual components have been validated in specific processes. For component suppliers, expanding the capability to manufacture qualified parts and sustain supply is the basis for translating incremental purchasing demand into business results. For OEMs and buyers, selecting products for actual operating conditions and comparing cost under equivalent quality and supply conditions can ensure that additional investment delivers clear customer value.
 

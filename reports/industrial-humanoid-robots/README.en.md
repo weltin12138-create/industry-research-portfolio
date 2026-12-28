@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Embodied AI, Humanoid robots, Industrial automation, Bipedal mobile manipulation, Robotics as a service, Delivery at scale
 
+[中文](README.md) · [Download PDF](../../output/industrial-humanoid-robots-report-en.pdf) · [Main model workbook](../../output/industrial_humanoid_robots_evidence.xlsx) · [Supplemental calculations (I2 sheet)](../../output/Weltin-Embodied-R2-supplementary-calculations.xlsx)
+
 ## 01　The demand base for industrial automation
 
 Industrial companies already use different types of robots for material handling, welding, assembly and inspection. According to the International Federation of Robotics (IFR), factories worldwide installed 603,000 industrial robots in 2025, up 11% year on year. The operational stock reached 5.079 million units, an increase of 9%. Chinese factories installed 354,000 robots in the same year, up 20% and accounting for approximately 59% of global installations. These figures indicate an established market for industrial automation equipment, as well as the experience factories have accumulated in systems integration, safety management and production data. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)
@@ -28,6 +30,8 @@ Customers seek higher production efficiency and reliable material transfer and l
 | Repeat purchasing | Existing customer places a separate additional order; equipment consistently meets operational standards | Subsequent contracts, reliable operating hours, maintenance records and actual cash collection |
 | Replication across customers | Reuse products, software and delivery services with another independent customer | Deployment time and cost, quality, safety and after-sales outcomes across customers |
 
+Source: Author’s analytical framework based on the cases in this report (Exhibit 02).
+
 These stages address whether the product can operate, whether customers are willing to pay, whether suppliers can deliver reliably and whether the service can expand. If a supplier reuses its software and workflows at a second plant, the on-site engineering resources needed for each additional unit may decline. Buyers can then compare the complete automation solution's procurement, modification, operation and maintenance costs. This report examines factory tasks, customer deployment, technical acceptance, supplier operations and same-task economics to identify the conditions for commercializing industrial humanoids at scale.
 
 ## 02　Factory tasks and automation options
@@ -43,6 +47,8 @@ Industrial embodied AI allows machines to perceive their environments through se
 | Picking and manipulating objects across multiple stations on an existing line | Humanoid or other mobile manipulation equipment | Success rate across stations, on-site adaptation hours, human recovery interventions and maintenance cost |
 | Small orders, frequent changes or complex human judgment | Manual work, assistive tools or selective automation | Labor cost per accepted unit, training time, occupational safety and capacity flexibility |
 
+Source: Author’s analytical framework based on the cases in this report (Exhibit 03).
+
 At a high-volume fixed workstation, for example, a mature robotic arm with a dedicated fixture can operate on a predetermined cycle. If operations, routes and product specifications frequently change at adjacent stations, each modification's time and cost become important. Mobile manipulation capability may add unnecessary complexity at a fixed high-volume station, but it can be more valuable where several workstations require costly recurring changes. Selection therefore depends on the entire process's accepted output, equipment cost and the practical value of additional flexibility. In DHL's loading and unloading operations, its 2025 disclosure stated that the Stretch robot could unload cartons at up to 700 cartons per hour and that the companies had signed a memorandum of understanding for additional purchases. The robot had entered commercial deployment in 2023. Because this maximum rate applies to a particular unloading task and operating conditions, customers should compare actual qualifying output under the same unloading conditions. [\[7\]](#user-content-ref-7)[\[8\]](#user-content-ref-8)
 
 **Exhibit 04    Estimating serviceable demand from real tasks｜Author's staged validation framework**
@@ -53,6 +59,8 @@ At a high-volume fixed workstation, for example, a mature robotic arm with a ded
 | The machine can complete tasks in the existing production environment | On-site demonstration and cross-shift retesting with the same parts and workflow | Identify modifications required to stations, fixtures, conveyors and safety equipment |
 | Continuous production meets quality and safety requirements | First-pass acceptance, faults, human interventions and productive operating hours | Progress from a pilot to usable production capacity |
 | The purchasing or operating budget covers full costs | Equipment, rental, operation, on-site integration and after-sales costs | Decide whether to expand procurement and which payment or rental model to adopt |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 04).
 
 Actual factory output depends on the proportion of actions a robot completes, whether the resulting workpiece passes inspection and whether the process causes production stoppages. Starting with current production tasks, buyers can assess task frequency and acceptable downtime before identifying workstations suitable for automation. If each process requires separately developed software and tools, suppliers should include customer-specific on-site engineering resources in the real delivery cost.
 
@@ -85,7 +93,7 @@ Dividing approximately 90,000 reported parts by about 1,250 operating hours yiel
 
 Sources: [\[6\]](#user-content-ref-6)[\[9\]](#user-content-ref-9). GXO announcements of its multi-year service contract and expanded partnership.
 
-Under a robotics-as-a-service (RaaS) agreement, a robot supplier or service provider supplies equipment and related operational support for an agreed fee. Compared with buying and maintaining equipment outright, this can reduce the customer's initial outlay while requiring the supplier to maintain committed service capability over time. GXO's multi-year contract and cumulative movement of more than 100,000 totes illustrate progress from proof of concept to actual operations. Deployment at two additional sites is expected in 2027. After they go live, comparing installation time, human interventions and service economics at the original and new sites can help assess the potential for replication across locations and customers.
+Under a robotics-as-a-service (RaaS) agreement, a robot supplier or service provider supplies equipment and related operational support for an agreed fee. Compared with buying and maintaining equipment outright, this can reduce the customer's initial outlay while requiring the supplier to maintain committed service capability over time. GXO's multi-year contract and cumulative movement of more than 100,000 totes illustrate progress from proof of concept to actual operations. The two additional sites are planned for 2027 and belong to the same customer, GXO; they have not yet been delivered. Once they operate and pass acceptance, comparing installation time, interventions and service costs can test replication within that customer. Evidence of replication across customers requires a contract, deployment and acceptance records from another independent customer.
 
 **Exhibit 07    Mobile manipulation and site validation in Chinese factories｜Customer or manufacturer disclosures; Unit: seconds per unit, %, screws, months, hours**
 
@@ -112,6 +120,8 @@ Humanoid locomotion and two-arm manipulation offer flexibility for tasks requiri
 | First-pass acceptance rate | Quantity meeting quality and positioning requirements on first attempt divided by total attempts | Determines resources needed for rework and repeated inspection |
 | Site safety and exceptions | Record the frequency and duration of stops, human interventions, faults and restarts | Affects worker safety and production downtime |
 | Deployment reuse | Time and cost to deploy the same type of workpiece task at the next station or customer | Determines marginal delivery cost as deployment expands |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 08).
 
 Several related measures connect technical capability with service capability. A robotic arm may execute actions rapidly, but repeated inaccurate placement or manual repositioning reduces actual qualifying output. When a humanoid switches between several stations, navigation, grasping and changeover time must also be monitored; for work in a fixed position, compare operating continuity and maintenance needs with dedicated equipment. Consistent output and safety standards help customers translate different vendors' trial results into comparable operating data.
 
@@ -216,6 +226,8 @@ The following scenario involves moving a standard tote weighing no more than 5 k
 | Productive time as a share of scheduled time | 80% | 82% | 70% |
 | Acceptance rate per attempt | 99.5% | 99.5% | 98.0% |
 
+Source: Author’s scenario for Exhibit 13. See the accompanying workbook for inputs and calculations.
+
 Under these assumptions, initial equipment and integration investment for the humanoid is RMB 360,000, below RMB 410,000 for the mobile manipulator. However, each humanoid task cycle is longer and productive uptime is lower. Both automation options still need some human supervision and exception handling time, so their cost calculations retain equivalent labor expenses. Each solution follows the same shift schedule and acceptance definition: 250 operating days per year and 8 hours per shift. Average facility electricity consumption includes charging and standby. Productive operating time includes time spent on both accepted and unsuccessful task attempts; the acceptance rate is applied separately.
 
 **Exhibit 14    Compare service costs only after capacity meets demand｜Author's scenario; Unit: hours, accepted totes per year**
@@ -225,15 +237,21 @@ Under these assumptions, initial equipment and integration investment for the hu
 | One shift: 2,000 hours; demand of 80,000 totes | 127,360 | 139,868 | 89,803 |
 | Two shifts: 4,000 hours; demand of 160,000 totes | 254,720 | 279,737 | 179,607 |
 
+Source: Author’s scenario for Exhibit 14. See the accompanying workbook for inputs and calculations.
+
 Potential annual accepted tote volume equals scheduled hours × 3,600 × productive time share ÷ cycle time in seconds × acceptance rate, rounded down. For example, the two-shift humanoid scenario yields approximately 179,607 totes: 4,000 × 3,600 × 70% ÷ 55 × 98%. All three options satisfy the assumed demand of 80,000 totes on one shift and 160,000 on two shifts. Costs below therefore use the same actual demand volume as their denominator. Higher potential capacity in the exhibit establishes whether demand can be served; unused capacity does not count towards actual output for the unit cost calculation.
 
 **Exhibit 15    Operating scale affects the unit cost of alternative solutions｜Author's scenario; Unit: RMB per accepted tote**
 
 ![Unit cost per accepted tote for three options under one- and two-shift operation](assets/workload-cost.en.svg)
 
+Source: Author’s scenario for Exhibit 15. See the accompanying workbook for inputs and calculations.
+
 Equipment and one-time integration investment are spread evenly over five years. In one-shift operation, annual humanoid costs total RMB 131,440: allocated equipment and integration cost of RMB 72,000; supervision of RMB 18,000; maintenance of RMB 30,000; safety management and software of RMB 10,000; and electricity of RMB 1,440. At actual demand of 80,000 totes, unit cost is approximately RMB 1.643, above RMB 1.353 for a manual workstation and RMB 1.514 for a mobile manipulator.
 
 In two-shift operation, higher demand spreads fixed costs across additional output. Annual costs for the three options are RMB 198,480, RMB 131,240 and RMB 150,880, respectively, or approximately RMB 1.241, RMB 0.820 and RMB 0.943 per accepted tote. In this stable material transfer scenario, the humanoid costs less than manual work, while the mobile manipulator has the lowest unit cost. If humanoid deployment could reduce separate integration and line modification expenses at other workstations, that benefit would need to be measured alongside actual multi-station delivery capability.
+
+Where both devices meet the same annual demand of 160,000 accepted totes under the same acceptance standard, the humanoid costs RMB 150,880 − 131,240 = RMB 19,640 more per year, or approximately RMB 0.123 per accepted tote. To justify choosing it, any additional annual net savings from line changes, repeated integration or downtime elsewhere must at least offset RMB 19,640. Do not count unmeasured flexibility as savings. Supplementary worksheet I2 reproduces this difference.
 
 **Exhibit 16    Conditions for viable humanoid economics and sensitivity analysis｜Author's scenario; Unit: RMB, RMB per accepted tote, totes, %, years**
 
@@ -246,6 +264,8 @@ In two-shift operation, higher demand spreads fixed costs across additional outp
 | Two-shift humanoid hardware prices at parity with manual work and mobile manipulator respectively | Maximum approximately RMB 518,000 and RMB 181,800 | Acceptable hardware price ceilings differ across competing options |
 | One-shift parity with manual work | Maximum hardware price approximately RMB 164,000 | Low-demand scenarios require lower hardware and operating costs |
 | New two-shift humanoid workstation compared with a new manual workstation | Incremental initial investment of RMB 310,000; annual operating expense savings of RMB 109,600; simple payback approximately 2.83 years | Payback depends on stable demand and actual operating performance |
+
+Source: Author’s scenario for Exhibit 16. See the accompanying workbook for inputs and calculations.
 
 With two-shift output targets, a decrease in productive uptime from 70% to 55% produces a shortfall of about 18,900 totes. If maintenance increases or peak-time queues develop, buyers must first restore reliable service capacity before comparing unit costs. Simple payback on incremental upfront investment likewise depends on stable annual output and expense savings. For existing workstations, the value of installed equipment and adaptation costs require separate assessment for each project.
 
@@ -271,6 +291,8 @@ To illustrate volume delivery economics, assume an equipment vendor sells a robo
 | Annual sales contribution from accepted units | 1,440 |
 | Annual operating contribution after fixed expenses | 240 |
 
+Source: Author’s scenario for Exhibit 17. See the accompanying workbook for inputs and calculations.
+
 Sales contribution is 28 − 20 − 2 = 6, or RMB 60,000 per accepted robot. With an 80% acceptance rate and manufacturing costs of unaccepted units excluded from the accepted units' contribution, 200 accepted robots cover fixed cash expenses, requiring 250 installations. The baseline scenario assumes 240 accepted units annually, producing RMB 2.4 million in annual operating contribution after fixed expenses. Unaccepted inventory nevertheless ties up cash, and some accepted sales may still be uncollected.
 
 **Exhibit 18    Positive contribution on acceptance can still require working capital｜Author's supplier sales scenario; Unit: RMB 10,000**
@@ -282,6 +304,8 @@ Sales contribution is 28 − 20 − 2 = 6, or RMB 60,000 per accepted robot. Wit
 | Months 2–11, per month | −80 | −1,590 at end of month 11 |
 | Month 12 | +70 | −1,520 |
 
+Source: Author’s scenario for Exhibit 18. See the accompanying workbook for inputs and calculations.
+
 The model assumes that 30% of manufacturing costs are prepaid in the prior month and the remaining 70% are paid in the installation month. Deployment costs are paid in the month of acceptance, and customers pay in full the month after acceptance, without prepayments. No manufacturing prepayment for the following year is required in month 12. In the first month, the supplier pays RMB 3.5 million in manufacturing balances, RMB 1.5 million in manufacturing prepayments for the next month, RMB 400,000 in deployment costs and RMB 1 million in fixed spending, totaling RMB 6.4 million, while customer receipts have yet to begin. From month 2 through month 11, the supplier receives RMB 5.6 million per month, but still records a net cash outflow of RMB 800,000 per month. The cumulative funding deficit reaches RMB 15.9 million at the end of month 11.
 
 At year-end, manufacturing funds tied up in 60 unaccepted robots reach RMB 12 million, and receivables for 20 robots accepted in the final month but not yet paid for amount to RMB 5.6 million. After deducting these amounts from RMB 2.4 million in annual operating contribution, cumulative net cash movement is −RMB 15.2 million, reconciling with the monthly scenario. Thus even after reaching annual contribution break-even, suppliers need working capital based on inventory, actual acceptance and payment collection schedules. The baseline scenario excludes financing, taxes, capital expenditure and the order of intramonth receipts and payments. Actual funding arrangements must be calculated separately based on contracts and necessary cash buffers.
@@ -289,6 +313,8 @@ At year-end, manufacturing funds tied up in 60 unaccepted robots reach RMB 12 mi
 **Exhibit 19    Later payments increase funding needs for the same delivery project｜Author's supplier sales scenario; Unit: RMB 10,000**
 
 ![Month-end cash flow positions when payment arrives one, two or three months after acceptance](assets/supplier-cash-scenarios.en.svg)
+
+Source: Author’s scenario for Exhibit 19. See the accompanying workbook for inputs and calculations.
 
 Maintain the baseline of 25 installations and 20 acceptances per month, with other costs unchanged. If customers pay in the second or third month after acceptance rather than the following month, year-end receivables rise from RMB 5.6 million to RMB 11.2 million and RMB 16.8 million, respectively. The maximum month-end funding deficits for the three cases are RMB 15.9 million, RMB 21.5 million and RMB 27.1 million, all at the end of month 11. Corresponding cumulative year-end cash movements are −RMB 15.2 million, −RMB 20.8 million and −RMB 26.4 million, while annual operating contribution from accepted units remains RMB 2.4 million. If all monthly outlays are additionally assumed to occur before receipts from customers, potential intramonth funding requirements reach RMB 21.5 million, RMB 27.1 million and RMB 32.7 million respectively. Before scaling deliveries, suppliers should assess peak funding requirements using actual collection terms and payment sequencing, alongside annual contribution, when planning production capacity.
 
@@ -305,6 +331,8 @@ Industrial humanoid companies seeking to turn pilots into sales at scale must ad
 | Volume delivery and new sites | Expand purchases in batches based on installation, acceptance and payment milestones; prioritize reuse of validated workpieces and workflows | New contracts with the same customer, cross-site delivery costs and equipment counts, supplier monthly funding gaps |
 | Standardized products and ongoing services | Validate interfaces, troubleshooting and spare parts supply across customers; develop repeatable service procedures | Independent customer repeat orders, deployment hours for a common software version, contribution per robot, continued operating cash collection |
 
+Source: Author’s analytical framework based on the cases in this report (Exhibit 20).
+
 Industrial customers should prioritize workstations with well-defined recurring tasks, measurable modification benefits and safe test arrangements. Processes requiring multiple machines to cooperate can use open communication and data interfaces, incorporating each device's safety responsibilities and human exception handling into the site design. For solutions satisfying the same production requirements, customers can compare five-year total costs and replacement arrangements using expected annual qualifying output before deciding between outright purchase and paid ongoing service.
 
 For robot manufacturers, customer qualification can help establish the specifications and expectations driving component and controls R&D. Once repeat orders are secured, manufacturers should further improve manufacturing consistency, ease of maintenance and delivery lead times. When similar adaptation needs emerge across different customers, a common hardware and software platform can help reduce additional development cost per robot. Arranging funding around actual prepayments, acceptance and collection milestones, while maintaining cash for unaccepted inventory and intramonth payments, helps align production scale with financial capacity.
@@ -315,7 +343,7 @@ For growth-stage investors, trial records and signed customer contracts can offe
 
 ### Overall assessment
 
-Industrial humanoids are progressing from technical demonstrations toward practical validation at selected factories. In light of the established automation market, customer deployment evidence and corporate operating disclosures, the industry's main current opportunity is to convert proven product capability into sustainable process services.
+The purchasing decision turns on accepted output per shift and its cost relative to a robot arm or a staffed station. For a supplier, a shipment is only one milestone: recognized revenue, customer acceptance and cash collection need to be tracked separately.
 
 **First, established industrial automation offers numerous specific tasks, but the appropriate robot configuration varies by workload.** More than 600,000 industrial robots were newly installed worldwide in 2025, with electronics, automotive and metal and machinery among the leading application industries. In the same year, the IFR reported sales of approximately 6,900 full-size humanoids designed for commercial and professional applications, with some still purchased for testing and other uses. Traditional automation already provides mature solutions for fixed high-volume processes. For work involving frequent workstation changes and site modifications, the flexibility of humanoids warrants further examination for tangible cost benefits. Purchasing potential should be derived progressively from actual factory workload, tasks suitable for automation and acceptance outcomes. [\[1\]](#user-content-ref-1)[\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[2\]](#user-content-ref-2)
 
@@ -343,6 +371,8 @@ In the author's supplier model, annual acceptance of 240 robots yields RMB 2.4 m
 | Does the humanoid solution deliver actual benefits? | Qualifying output, maintenance expense, human recovery time, changeover cost and safety requirements for the same task | Advance after meeting same-task cost targets; reconsider the solution if other equipment is more efficient |
 | Can manufacturing and delivery be sustained? | Production, shipments, acceptance and inventory by product, alongside cash collection and monthly payments | Adjust inventory preparation and funding to acceptance schedules; invest in batches after confirming orders |
 | Can additional investment be reused? | Development and installation time for the second independent customer, unit delivery costs and continuous operation records | Expand shared platforms and after-sales capabilities when reliable reuse is demonstrated |
+
+Source: Author’s analytical framework based on the cases in this report (Exhibit 21).
 
 Industrial humanoid commercialization should start with processes that have real demand, improve the quality of continuous operation, and enhance commercial efficiency through software reuse, dependable supply and timely cash collection. As more factories establish verifiable economic benefits on the same tasks, investment in additional capacity can be supported by clearer evidence of customer purchasing and cash recovery.
 

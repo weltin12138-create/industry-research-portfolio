@@ -123,5 +123,40 @@
     "studies": {
       "consumer-electronics-supply-chain": "Decision supplement"
     }
+  },
+  {
+    "filename": "Weltin-Embodied-R2-supplementary-calculations.xlsx",
+    "title": [
+      "具身智能补充测算：工位经济性、模组采购、软件复用",
+      "Embodied AI: supplemental workstation economics, component sourcing and software reuse"
+    ],
+    "industry": "embodied",
+    "studies": {
+      "industrial-humanoid-robots": "I2",
+      "humanoid-components-cost": "C1; C2",
+      "embodied-ai-model-data-software": "S1; S2"
+    }
+  },
+  {
+    "filename": "warehouse-mobile-robots-supplement-r2.xlsx",
+    "title": [
+      "补充测算工作簿：货量与排班兑现门槛",
+      "Supplemental calculations: volume and staffing-realisation thresholds"
+    ],
+    "industry": "embodied",
+    "studies": {
+      "warehouse-mobile-robots": "Decision"
+    }
+  },
+  {
+    "filename": "flexible-industrial-picking-supplement-r2.xlsx",
+    "title": [
+      "补充测算工作簿：工位经济性与人工支出回收门槛",
+      "Supplemental calculations: station economics and labour-cost recovery thresholds"
+    ],
+    "industry": "embodied",
+    "studies": {
+      "flexible-industrial-picking": "Decision"
+    }
   }
 ]
