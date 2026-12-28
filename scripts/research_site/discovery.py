@@ -7,6 +7,8 @@ from urllib.parse import quote
 # This is public Google Search Console HTML-tag proof for this exact property, not an API credential.
 VERIFIED_HOME = 'https://weltinresearch.cn/'
 GSC_META = '<meta name="google-site-verification" content="cGERce8mzO8wPPqtjk65rD4iZ38mKpR9FGKCya9cx1Q">'
+# Public HTML-tag proof for the same Bing Webmaster Tools property.
+BING_META = '<meta name="msvalidate.01" content="B125BC3DCD3BDEB3291EA76E27ECFCB5">'
 DATA_DESCRIPTIONS = {
  'semiconductor-companies': ('按公司、报告期和披露币种整理收入、成本、净利润和经营现金流。','Revenue, cost, net income and operating cash flow by company, reporting period and reported currency.'),
  'ai-chip-commercialization': ('区分 AI 芯片公司的公开披露、复算结果与数值上下限。','Disclosures, calculated measures and numerical bounds for AI chip companies, distinguished by evidence type.'),
