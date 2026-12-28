@@ -60,8 +60,14 @@ def report_guide(r,lang,heads,records):
     items=[]
     for n,zh,en in d['take']:
         anc,lab=indexes[n]
-        items.append(f'<li><span>{escape(text(zh,en))}</span> <a href="#{escape(anc)}" aria-label="{escape(text("查看依据：","Read evidence: ")+lab)}">{text("见第","§ ")}{n:02d}{text("节","")} →</a></li>')
+        items.append(f'<li><span>{escape(text(zh,en))}</span> <a href="#{escape(anc)}" aria-label="{escape(text("查看依据：","Read evidence: ")+lab)}">{text("见第","§ ")}{n:02d}{text("节","")}</a></li>')
     return f'<section class="read-guide" aria-labelledby="guide-head"><h2 id="guide-head">{text("三条结论","Three findings")}</h2><ul>{"".join(items)}</ul><p class="guide-method"><strong>{text("研究方法","Method")}</strong> {escape(d["method"][i])}</p><p class="guide-updated">{text("本页更新：","Page updated: ")}<time datetime="2026-12-25">{text("2026年12月25日","25 December 2026")}</time></p></section>'
+
+FEATURED_HOOKS={
+    'luckin-singapore':('新加坡的第100家店开业后，怎样判断下一家是否值得开？','After Luckin’s 100th Singapore store, what would justify another opening?'),
+    'warehouse-mobile-robots':('仓库增加机器人，为什么出库速度可能不变？','Why might adding warehouse robots leave dispatch speed unchanged?'),
+    'hbm-advanced-dram':('从一台AI服务器，到一张能按期交付的内存订单。','From one AI server to a memory order that can ship on time.'),
+}
 
 def tags(r,i):
     words=re.sub(r'^.*?[:：]\s*','',r['_keywords'][i],count=1)
@@ -71,18 +77,14 @@ def tags(r,i):
 
 def featured(catalog,lang,root,doc):
     i=int(lang=='en'); text=lambda z,a:(z,a)[i]
-    picks=[
-        ('luckin-singapore','新加坡的第100家店开业后，怎样判断下一家是否值得开？','After Luckin’s 100th Singapore store, what would justify another opening?'),
-        ('warehouse-mobile-robots','仓库增加机器人，为什么出库速度可能不变？','Why might adding warehouse robots leave dispatch speed unchanged?'),
-        ('hbm-advanced-dram','从一台AI服务器，到一张能按期交付的内存订单。','From one AI server to a memory order that can ship on time.')]
     by={r['slug']:r for r in catalog}; blocks=[]
-    for slug,z,en in picks:
+    for slug,(z,en) in FEATURED_HOOKS.items():
         r=by[slug];blocks.append(f'<article class="pick"><h3><a href="{root+doc(lang,slug)}">{escape(r["short"][i])}</a></h3><p>{escape(text(z,en))}</p></article>')
-    return '<section class="featured-research" id="featured" aria-labelledby="featured-head"><div class="pick-heading"><h2 id="featured-head">'+text('精选报告','Selected studies')+'</h2><a href="#library">'+text('全部研究','All research')+' →</a></div><div class="picks">'+''.join(blocks)+'</div></section>'
+    return '<section class="featured-research" id="featured" aria-labelledby="featured-head"><div class="pick-heading"><h2 id="featured-head">'+text('精选报告','Selected studies')+'</h2><a href="#library">'+text('全部研究','All research')+'</a></div><div class="picks">'+''.join(blocks)+'</div></section>'
 
 def about(lang,repo):
     i=int(lang=='en');text=lambda z,a:(z,a)[i]
-    return f'''<section class="about-research" id="about" aria-labelledby="about-head"><h2 id="about-head">{text('关于作品集','About the portfolio')}</h2><div class="about-grid"><div><h3>Weltin Shao</h3><p>{text('对不同行业如何运营、企业如何赚钱有浓厚兴趣。我独立制作行业和公司研究，并公开报告及其依据，方便读者沿着数字回到原始披露。','I am interested in how industries work and how companies earn money. I independently produce industry and company studies and share the evidence behind them so readers can trace the numbers back to their sources.')}</p></div><div><h3>{text('研究方法','How I research')}</h3><p>{text('先定义市场、时期和比较对象，再核对公司披露与公开统计。报告将披露值、据此复算的指标和假设情景分开；工作簿保留输入与公式。','I define the market, period and comparison group before checking disclosures and official statistics. Reports distinguish reported figures, derived metrics and illustrative assumptions. Workbooks retain the inputs and formulas.')}</p></div><div><h3>{text('联系与勘误','Contact and corrections')}</h3><p>{text('发现数字、链接或口径有误？可通过公开的问题页提供报告名称、对应位置及来源，或从作者主页了解其他公开项目。','Found an incorrect figure, definition or link? Use the public issue tracker with the report title, location and source, or visit the author profile for other public projects.')}</p><a href="{repo}/issues">{text('公开反馈','Public feedback')} ↗</a> · <a href="https://github.com/weltin12138-create">{text('GitHub 主页','GitHub profile')} ↗</a></div></div></section>'''
+    return f'''<section class="about-research" id="about" aria-labelledby="about-head"><h2 id="about-head">{text('关于作品集','About the portfolio')}</h2><div class="about-grid"><div><h3>Weltin Shao</h3><p>{text('对不同行业如何运营、企业如何赚钱有浓厚兴趣。我独立制作行业和公司研究，并公开报告及其依据，方便读者沿着数字回到原始披露。','I am interested in how industries work and how companies earn money. I independently produce industry and company studies and share the evidence behind them so readers can trace the numbers back to their sources.')}</p></div><div><h3>{text('研究方法','How I research')}</h3><p>{text('先定义市场、时期和比较对象，再核对公司披露与公开统计。报告将披露值、据此复算的指标和假设情景分开；工作簿保留输入与公式。','I define the market, period and comparison group before checking disclosures and official statistics. Reports distinguish reported figures, derived metrics and illustrative assumptions. Workbooks retain the inputs and formulas.')}</p></div><div><h3>{text('联系与勘误','Contact and corrections')}</h3><p>{text('发现数字、链接或口径有误？可通过公开的问题页提供报告名称、对应位置及来源，或从作者主页了解其他公开项目。','Found an incorrect figure, definition or link? Use the public issue tracker with the report title, location and source, or visit the author profile for other public projects.')}</p><a href="{repo}/issues">{text('公开反馈','Public feedback')}</a> · <a href="https://github.com/weltin12138-create">{text('GitHub 主页','GitHub profile')}</a></div></div></section>'''
 
 STD={
 'semiconductor-companies':('semi','advanced-packaging-materials china-ai-chips','半导体公司财务','Semiconductor company financials'),
@@ -107,7 +109,7 @@ def data_catalog(lang,root,base,out,catalog,inds,doc,source_log,public_file):
             href=root+'assets/data-files/'+quote(rel.as_posix())
         else: href=public_file(rel)
         association=' · '.join(by[s]['short'][i] for s in slugs.split())
-        rows.append(f'<tr data-asset data-sector="{esc(sector)}" data-topics="{esc(slugs)}" data-kind="{kind}"><th scope="row"><span>{esc(label)}</span><small>{esc(path.name)}</small></th><td>{esc(association)}</td><td>{esc(KIND[kind][i])}</td><td><a download="{esc(path.name)}" href="{esc(href)}" aria-label="{esc(text("下载：","Download: ")+label+" · "+path.name)}">{text("下载","Download")} ↓</a></td></tr>')
+        rows.append(f'<tr data-asset data-sector="{esc(sector)}" data-topics="{esc(slugs)}" data-kind="{kind}"><th scope="row"><span>{esc(label)}</span><small>{esc(path.name)}</small></th><td>{esc(association)}</td><td>{esc(KIND[kind][i])}</td><td><a download="{esc(path.name)}" href="{esc(href)}" aria-label="{esc(text("下载：","Download: ")+label+" · "+path.name)}">{text("下载","Download")}</a></td></tr>')
     for key,(sect,slugs,z,en) in STD.items():add('standard',sect,slugs,base/'datasets'/(key+'.csv'),text(z,en))
     for r in catalog:
         slug=r['slug'];sect=r['industry'];src=(base/source_log(slug)).resolve()

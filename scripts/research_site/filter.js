@@ -30,9 +30,12 @@ function ensureIndex(){
 function go(n){
  page=n;draw('push',true);
 }
-function pageButton(label,n,{disabled=false,current=false,title='' }={}){
+function pageButton(label,n,{disabled=false,current=false,title='',arrow=''}={}){
  const b=document.createElement('button');b.type='button';b.className='pagination-button';
- b.textContent=label;b.disabled=disabled;b.dataset.page=String(n);
+ if(arrow==='prev'){const s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent='‹';b.append(s,document.createTextNode(' '+label));}
+ else if(arrow==='next'){const s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent='›';b.append(document.createTextNode(label+' '),s);}
+ else b.textContent=label;
+ b.disabled=disabled;b.dataset.page=String(n);
  if(title)b.setAttribute('aria-label',title);if(current)b.setAttribute('aria-current','page');
  b.addEventListener('click',()=>go(n));return b;
 }
@@ -40,9 +43,9 @@ function paintNav(pages){
  nav.replaceChildren();
  nav.hidden=pages<2;
  if(pages<2)return;
- nav.append(pageButton(words('上一页','Previous'),page-1,{disabled:page===1}));
+ nav.append(pageButton(words('上一页','Previous'),page-1,{disabled:page===1,arrow:'prev'}));
  for(let n=1;n<=pages;n++)nav.append(pageButton(String(n),n,{current:n===page,title:words('第 '+n+' 页','Page '+n)}));
- nav.append(pageButton(words('下一页','Next'),page+1,{disabled:page===pages}));
+ nav.append(pageButton(words('下一页','Next'),page+1,{disabled:page===pages,arrow:'next'}));
 }
 const fields='.card-title a,.card-visible-brief,.card-tags li,.card-sector';
 const escRe=s=>s.replace(/[.*+?^$\x7b}()|[\]\\]/g,'\\$&');

@@ -25,7 +25,8 @@ def verify(skip_companions=False):
         assert not any(a.get('class')=='eyebrow' for t,a in h.tags),('Decorative heading marker',f)
         assert any(t=='meta' and a.get('property')=='og:site_name' and a.get('content')=='Weltin Research' for t,a in h.tags),('OG brand',f)
         assert any(x.endswith('photo-credits/') for x in h.links),('Photo rights link',f)
-        assert sum(1 for t,a in h.tags if 'data-theme-select' in a)==1, ('Theme control',f)
+        assert sum(1 for t,a in h.tags if 'data-theme-control' in a)==1, ('Theme control',f)
+        assert sum(1 for t,a in h.tags if 'data-theme-option' in a)==3, ('Theme options',f)
         assert any(t=='script' and a.get('src','').endswith('/theme.js') for t,a in h.tags),('Theme bootstrap',f)
         assert h.count['h1']==1 and h.count['main']==1,(f,h.count)
         assert len(set(h.ids))==len(h.ids),(f,[k for k,n in collections.Counter(h.ids).items() if n>1])
@@ -107,7 +108,7 @@ def verify(skip_companions=False):
                 url_count['repository']+=1
     for name in ['library']+[r['slug'] for r in catalog]:
         f=OUT/'assets/social'/(name+'.png');b=f.read_bytes();assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
-    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/engagement.css','assets/engagement-config.js','assets/engagement.js','assets/theme.css','assets/theme.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
+    approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/engagement.css','assets/engagement-config.js','assets/engagement.js','assets/theme.css','assets/theme.js','assets/home-drawer.css','assets/home-drawer.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
     for r in catalog:
         slug=r['slug'];report=ROOT/'reports'/slug
         image=OUT/'assets'/slug/'cover-photo.jpg'
@@ -148,7 +149,7 @@ def verify(skip_companions=False):
         approved.add(path)
     for language in ('','en'):
         doc=OUT/language/'index.html'
-        assert sum(t=='script' and a.get('type')=='module' and a.get('src','').endswith('assets/research-motion.js') for t,a in pages[doc].tags)==1
+        assert sum(t=='script' and a.get('type')=='module' and urlparse(a.get('src','')).path.endswith('assets/research-motion.js') for t,a in pages[doc].tags)==1
         assert sum(t=='link' and a.get('href','').endswith('assets/research-motion.css') for t,a in pages[doc].tags)==1
         assert not any(t=='script' and a.get('src','').endswith('/album.js') for t,a in pages[doc].tags)
         for report in catalog:

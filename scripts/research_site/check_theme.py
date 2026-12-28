@@ -18,7 +18,8 @@ def run():
         assert p.locator('html').get_attribute('data-theme')==mode
         if pref:
             assert p.locator('html').get_attribute('data-preference')==pref
-            assert p.locator('[data-theme-select]').input_value()==pref
+            assert p.locator(f'[data-theme-option="{pref}"]').get_attribute('aria-checked')=='true'
+            assert p.locator('[data-theme-control]').get_attribute('data-mode')==pref
     def check_art(p,mode):
         name='hero-background-dark.webp' if mode=='dark' else 'hero-background.webp'
         actual=p.locator('.hero-backdrop').evaluate('e=>getComputedStyle(e).backgroundImage')
@@ -39,12 +40,13 @@ def run():
             p=ctx.new_page();errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
             p.on('response',lambda r:errors.append(str(r.status)+' '+r.url) if r.url.startswith(base) and r.status>=400 else None)
             for lang in ['', 'en/']:
-                p.goto(base+lang);p.locator('[data-theme-select]').select_option('system');assert_mode(p,'dark','system');width(p)
+                p.goto(base+lang);p.locator('[data-theme-option="system"]').click();assert_mode(p,'dark','system');width(p)
                 assert p.locator('.hero-provenance').count()==0
-                assert p.locator('.site-footer a').first.is_visible() and p.locator('.site-footer a').first.get_attribute('href').endswith('photo-credits/')
+                credits_link=p.locator('.site-footer a[href$="photo-credits/"]')
+                assert credits_link.is_visible()
                 check_art(p,'dark')
                 for mode in ['light','dark']:
-                    p.locator('[data-theme-select]').select_option(mode);assert_mode(p,mode,mode);check_art(p,mode);width(p)
+                    p.locator(f'[data-theme-option="{mode}"]').click();assert_mode(p,mode,mode);check_art(p,mode);width(p)
                     for s in ['.brand','.nav-mobile summary' if w<=760 else '.nav-desktop summary','.card-meta','.card-title a','.card-tail small','.insight-intro>p','.insight-tabs button[aria-selected=true]','.insight-kicker','.insight-number','.insight-note','.footer-items a']:
                         contrast(p,s)
                     if w in [390,1440] and not lang:
@@ -58,20 +60,26 @@ def run():
                     if p.locator('.chart-link').count():assert p.locator('.chart-link').first.evaluate('e=>getComputedStyle(e).backgroundColor')=='rgb(255, 255, 255)'
                     if w in [390,1440] and not lang:
                         p.evaluate('scrollTo(0,0)');p.screenshot(path=str(shots/f'reader-{w}-{mode}.png'))
-                    p.locator('.site-footer a').first.click();assert_mode(p,mode,mode);width(p)
+                    p.locator('.site-footer a[href$="photo-credits/"]').click();assert_mode(p,mode,mode);width(p)
                     assert p.locator('.background-credit').count()==0 and p.locator('.rights-head p').is_visible() and 'AI' in p.locator('.rights-head p').inner_text()
                     p.locator('.brand').click();assert_mode(p,mode,mode)
+                # Keyboard navigation on the segmented theme switcher.
+                p.locator('[data-theme-option="system"]').click()
+                p.locator('[data-theme-option="system"]').focus()
+                p.keyboard.press('ArrowRight');assert_mode(p,'light','light')
+                p.keyboard.press('ArrowRight');assert_mode(p,'dark','dark')
+                p.keyboard.press('ArrowRight');assert_mode(p,'dark','system')
                 # System changes take effect in-page, whereas an explicit mode does not.
-                p.locator('[data-theme-select]').select_option('system');p.emulate_media(color_scheme='light',reduced_motion='reduce');p.wait_for_function("document.documentElement.dataset.theme==='light'");assert_mode(p,'light','system')
-                p.locator('[data-theme-select]').select_option('light')
+                p.emulate_media(color_scheme='light',reduced_motion='reduce');p.wait_for_function("document.documentElement.dataset.theme==='light'");assert_mode(p,'light','system')
+                p.locator('[data-theme-option="light"]').click()
                 p.emulate_media(color_scheme='dark',reduced_motion='reduce');assert_mode(p,'light','light');check_art(p,'light')
-                p.locator('[data-theme-select]').select_option('system');assert_mode(p,'dark','system')
+                p.locator('[data-theme-option="system"]').click();assert_mode(p,'dark','system')
             assert not errors,errors;ctx.close()
         # Every bilingual report and credits page respects both preferences; chart bytes remain part of verify.py.
         ctx=browser.new_context(viewport={'width':1440,'height':900},color_scheme='light',reduced_motion='reduce')
         p=ctx.new_page();p.goto(base)
         for mode in ['light','dark']:
-            p.locator('[data-theme-select]').select_option(mode)
+            p.locator(f'[data-theme-option="{mode}"]').click()
             for lang in ['', 'en/']:
                 for row in catalog:
                     assert p.goto(base+lang+'reports/'+row['slug']+'/').status==200
@@ -79,8 +87,8 @@ def run():
                     assert p.locator('.prose').is_visible()
                     contrast(p,'.prose p');contrast(p,'.prose h2')
         p2=ctx.new_page();p2.goto(base);assert_mode(p2,'dark','dark')
-        p.locator('[data-theme-select]').select_option('light');p2.wait_for_function("document.documentElement.dataset.theme==='light'");assert_mode(p2,'light','light')
-        p2.locator('[data-theme-select]').select_option('system');p.wait_for_function("document.documentElement.dataset.preference==='system'");assert_mode(p,'light','system')
+        p.locator('[data-theme-option="light"]').click();p2.wait_for_function("document.documentElement.dataset.theme==='light'");assert_mode(p2,'light','light')
+        p2.locator('[data-theme-option="system"]').click();p.wait_for_function("document.documentElement.dataset.preference==='system'");assert_mode(p,'light','system')
         ctx.close()
         # JS-disabled system fallback; no broken appearance selector.
         ctx=browser.new_context(java_script_enabled=False,viewport={'width':320,'height':800},color_scheme='dark')

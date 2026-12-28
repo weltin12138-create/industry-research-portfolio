@@ -25,8 +25,9 @@ function Icon({ name }) {
 }
 function Album({ items, parent, en, onReady }) {
   const n = items.length, root = useRef(null);
-  const [cursor, setCursor] = useState(Math.min(2,n-1));
+  const [cursor, setCursor] = useState(0);
   const selected = modulo(cursor,n);
+  const active = items[selected];
   const reduced = useReduced(), [playing,setPlaying] = useState(!reduced);
   const [span, setSpan] = useState(() => window.innerWidth < 600 ? 3 : 5);
   const [pointing,hover] = useState(false), [focusWithin,focus] = useState(false);
@@ -36,8 +37,11 @@ function Album({ items, parent, en, onReady }) {
   const refocus = useRef(false), touchStart=useRef(null), blockClick=useRef(0);
   const words = en ? {
     group:'Featured research covers',prev:'Previous report',next:'Next report',
-    play:'Play the gallery',pause:'Pause the gallery'
-  } : {group:'研究报告封面',prev:'上一份报告',next:'下一份报告',play:'继续轮播',pause:'暂停轮播'};
+    play:'Play the gallery',pause:'Pause the gallery',
+    featured:'Featured study',spotlight:'Study spotlight',
+    asOf:'Data as of ',read:'Read report'
+  } : {group:'研究报告封面',prev:'上一份报告',next:'下一份报告',play:'继续轮播',pause:'暂停轮播',
+    featured:'精选研究',spotlight:'研究封面',asOf:'数据截至 ',read:'阅读全文'};
   useLayoutEffect(() => {onReady();},[onReady]);
   useLayoutEffect(() => {
     const el = root.current;
@@ -102,7 +106,7 @@ function Album({ items, parent, en, onReady }) {
       onPointerUpCapture={e=>{const p=touchStart.current;touchStart.current=null;if(!p||p.id!==e.pointerId)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.45){blockClick.current=performance.now()+440;step(dx<0?1:-1);}}}
       onClickCapture={e=>{if(performance.now()<blockClick.current){e.preventDefault();e.stopPropagation();}}}>
       <AccordionGallery items={items} cursor={cursor} span={span} onStep={step}
-        reducedMotion={reduced} groupLabel={words.group} expandRatio={.52}
+        reducedMotion={reduced} groupLabel={words.group} expandRatio={.54}
         overlayColor="#0b0b0c" accentColor="#e9f5ef" duration={.72}
         radius={19} gap={span===3?7:10} height="var(--wr-album-height)"/>
       <div className="wr-accordion__edge-controls">
@@ -115,7 +119,22 @@ function Album({ items, parent, en, onReady }) {
       <button type="button" className="wr-album-play" data-album-play="" aria-label={playing?words.pause:words.play}
         onClick={()=>{setPlaying(!playing);setOverride(!playing);}}><Icon name={playing?'pause':'play'}/></button>
     </div>
-    <span className="wr-album-sr" aria-live={announce?'polite':'off'} aria-atomic="true">{items[selected].label}</span>
+    <div className="wr-album-spotlight" data-album-spotlight="" aria-live="off">
+      <div className="wr-spotlight-copy">
+        <p className="wr-spotlight-meta">
+          <span className={'wr-spotlight-badge'+(active.featured?' is-featured':'')}>{active.featured?words.featured:words.spotlight}</span>
+          {active.sector && <span>{active.sector}</span>}
+          {active.date && <span>{words.asOf}{active.date}</span>}
+          <span className="wr-spotlight-counter">{String(selected+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
+        </p>
+        <h2 className="wr-spotlight-title"><a href={active.link}>{active.label}</a></h2>
+        {active.brief && <p className="wr-spotlight-brief">{active.brief}</p>}
+      </div>
+      <div className="wr-spotlight-actions">
+        <a className="wr-spotlight-link" href={active.link} aria-label={active.linkLabel}>{words.read}</a>
+      </div>
+    </div>
+    <span className="wr-album-sr" aria-live={announce?'polite':'off'} aria-atomic="true">{active.label}</span>
   </div>;
 }
 export function mountAlbum() {
@@ -127,7 +146,11 @@ export function mountAlbum() {
     if(!a||!img)return null;
     return {index, image:img.getAttribute('src'), link:a.getAttribute('href'),
       label:a.querySelector('.album-name')?.textContent.trim() || a.title,
-      linkLabel:a.getAttribute('aria-label') || a.title, alt:img.alt};
+      linkLabel:a.getAttribute('aria-label') || a.title, alt:img.alt,
+      sector:slide.dataset.sector || '',
+      date:slide.dataset.date || '',
+      brief:slide.dataset.brief || '',
+      featured:slide.dataset.featured==='true'};
   }).filter(Boolean);
   if(items.length<2)return;
   const host = document.createElement('div');

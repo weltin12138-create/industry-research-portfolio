@@ -60,7 +60,7 @@ function ReportFlip({ article, media, img, title, summary, href, copy, summaryId
       radius={22} background="var(--wr-flip-bg, #1c1c1e)" color="var(--wr-flip-fg, #f5f5f5)"
       shadow shadowColor="#000000" shadowOpacity={0.45}
       ariaLabel={`${back ? copy.close : copy.open} · ${title}`}/>
-    {back && <a className="wr-flip-read" aria-label={`${copy.read} · ${title}`} href={href}>{copy.read} <span aria-hidden="true">→</span></a>}
+    {back && <a className="wr-flip-read" aria-label={`${copy.read} · ${title}`} href={href}>{copy.read}</a>}
   </div>;
 }
 

@@ -78,10 +78,11 @@ export function mountHero() {
       left: (r.left - p.left) + 'px', top: (r.top - p.top) + 'px',
       width: r.width + 'px', height: r.height + 'px', color: cs.color, fontFamily: cs.fontFamily
     });
+    const isEn = document.documentElement.lang.toLowerCase().startsWith('en');
     tech.render(<>{lines.map((line, i) => <div className="wm-tech-line" key={line}
       style={{top: (100 * i / lines.length) + '%', height: (100 / lines.length) + '%'}}>
       <TechText text={line} align="left" fontFamily={cs.fontFamily} fontSize={150}
-        fontWeight={600} reveal="letter" dashLength={4} dashGap={2} specks={15}
+        fontWeight={600} letterSpacing={isEn ? -0.025 : 0} reveal="letter" dashLength={4} dashGap={2} specks={15}
         intro="none" sweep={false} draggable={false} clickKick={false} guides={false} bounce={0.5} />
     </div>)}</>);
   };

@@ -44,10 +44,16 @@ def run():
    if width==1440 and theme=='dark':
     card.locator('.card-media').screenshot(path=str(output/'Weltin-Research-report-reverse.png'))
    page.keyboard.press('Enter');assert flip.get_attribute('aria-pressed')=='false'
-   selector=page.locator('[data-theme-select]')
-   if selector.count() and selector.locator('option[value="system"]').count():
-    selector.select_option('dark' if theme=='light' else 'light');expected='dark' if theme=='light' else 'light';assert page.locator('html').get_attribute('data-theme')==expected
-    selector.select_option('system');assert page.locator('html').get_attribute('data-theme')==theme
+   other='dark' if theme=='light' else 'light'
+   opt=page.locator(f'[data-theme-option="{other}"]')
+   if opt.count():
+    opt.click();assert page.locator('html').get_attribute('data-theme')==other
+    page.locator('[data-theme-option="system"]').click();assert page.locator('html').get_attribute('data-theme')==theme
+   else:
+    selector=page.locator('[data-theme-select]')
+    if selector.count() and selector.locator('option[value="system"]').count():
+     selector.select_option(other);assert page.locator('html').get_attribute('data-theme')==other
+     selector.select_option('system');assert page.locator('html').get_attribute('data-theme')==theme
    assert not errors,errors;assert not external,external
    results.append([width,lang or 'zh',theme,'ok']);ctx.close()
   ctx=browser.new_context(java_script_enabled=False);p=ctx.new_page();assert p.goto(base).ok;assert p.locator('h1').is_visible() and p.locator('.card-title a').count()==count;assert p.locator('[data-album-slide] a').count()>=count or p.locator('a[data-album-slide]').count()>=count;ctx.close();browser.close()

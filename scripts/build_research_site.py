@@ -56,30 +56,33 @@ def icon(name):
     return '<span aria-hidden="true">↗</span>'
 def button(url, label, primary=False): return f'<a class="button{" primary" if primary else ""}" href="{e(url)}">{e(label)}</a>'
 def theme_control(lang):
-    return f"""<label class="theme-setting" data-theme-control hidden title="{t(lang,'外观设置','Appearance settings')}">
-    <span class="theme-symbols" aria-hidden="true"><svg data-mode-icon="system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3m-5 0h10"/></svg><svg data-mode-icon="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg data-mode-icon="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 16.4A9.2 9.2 0 0 1 7.6 3.6 9.3 9.3 0 1 0 20.4 16.4Z"/></svg></span>
-    <span class="sr-only">{t(lang,'外观设置','Appearance')}</span><select data-theme-select aria-label="{t(lang,'外观设置','Appearance')}"><option value="system">{t(lang,'跟随系统','System')}</option><option value="light">{t(lang,'浅色','Light')}</option><option value="dark">{t(lang,'深色','Dark')}</option></select></label>"""
+    sys_lbl=t(lang,'跟随系统','Follow system')
+    sys_short=t(lang,'自动','Auto')
+    light_lbl=t(lang,'浅色','Light')
+    dark_lbl=t(lang,'深色','Dark')
+    group_lbl=t(lang,'外观主题','Appearance')
+    return f"""<div class="theme-switcher" data-theme-control data-mode="system" role="radiogroup" aria-label="{group_lbl}" hidden><button type="button" class="theme-option" role="radio" aria-checked="true" data-theme-option="system" tabindex="0" title="{sys_lbl}" aria-label="{sys_lbl}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3m-4.5 0h9"/></svg><span class="theme-option-label">{sys_short}</span></button><button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-option="light" tabindex="-1" title="{light_lbl}" aria-label="{light_lbl}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg><span class="theme-option-label">{light_lbl}</span></button><button type="button" class="theme-option" role="radio" aria-checked="false" data-theme-option="dark" tabindex="-1" title="{dark_lbl}" aria-label="{dark_lbl}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.8A8.8 8.8 0 0 1 8.2 3.8 8.9 8.9 0 1 0 20.2 15.8Z"/></svg><span class="theme-option-label">{dark_lbl}</span></button></div>"""
 def header(lang,root,alt):
     home=root+doc(lang);i=idx(lang)
     chevron='<svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3.5 6 4.5 4 4.5-4"/></svg>'
     groups=[]
     for sector,name in INDUSTRIES.items():
-        items=''.join(f'<a class="nav-item" href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}<span aria-hidden="true">↗</span></a>' for r in CAT if r['industry']==sector)
+        items=''.join(f'<a class="nav-item" href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}</a>' for r in CAT if r['industry']==sector)
         if items:groups.append(f'<div class="nav-cluster"><strong>{e(name[i])}</strong>{items}</div>')
     research_menu=''.join(groups)
     data_items=[(home+'#data',t(lang,'数据选读','Data explorer'),t(lang,'切换市场、性能与成本情景','Explore market data, performance and cost scenarios')),(root+catalog_path(lang),t(lang,'数据目录','Data catalogue'),t(lang,'公开底表与来源','Public datasets and source registers')),(REPO+'/blob/main/models/README.md',t(lang,'复算模型','Models'),t(lang,'公式与情景工作簿','Formulas and scenario workbooks')),(home+'#resources',t(lang,'研究工具包','Research resources'),t(lang,'研究模板和方法','Research templates and methods'))]
-    data=''.join(f'<a class="nav-item nav-data" href="{e(url)}"><span>{e(label)}<small>{e(desc)}</small></span><span aria-hidden="true">↗</span></a>' for url,label,desc in data_items)
+    data=''.join(f'<a class="nav-item nav-data" href="{e(url)}"><span>{e(label)}<small>{e(desc)}</small></span></a>' for url,label,desc in data_items)
     return f"""<a class="skip" href="#main">{SKIP[lang]}</a>
 <header class="site-header" id="top"><div class="wrap header-inner"><a class="brand" href="{home}" aria-label="{t(lang,'Weltin Research 首页','Weltin Research home')}"><img class="sig" src="{root}assets/mark.svg" width="40" height="40" alt="">Weltin Research</a><nav class="header-links" aria-label="{t(lang,'主导航','Primary')}">
 <div class="nav-desktop">
-<details class="nav-group" data-nav><summary>{t(lang,'研究报告','Research')} {chevron}</summary><div class="nav-panel nav-research">{research_menu}<a class="nav-all" href="{home}#library">{t(lang,'浏览全部研究报告','View all research')} →</a></div></details>
+<details class="nav-group" data-nav><summary>{t(lang,'研究报告','Research')} {chevron}</summary><div class="nav-panel nav-research">{research_menu}<a class="nav-all" href="{home}#library">{t(lang,'浏览全部研究报告','View all research')}</a></div></details>
 <details class="nav-group" data-nav><summary>{t(lang,'数据与模型','Data & models')} {chevron}</summary><div class="nav-panel nav-resources">{data}</div></details>
-<a class="nav-github" href="{REPO}">GitHub ↗</a></div>
-<details class="nav-group nav-mobile" data-nav><summary>{t(lang,'菜单','Menu')} {chevron}</summary><div class="nav-panel nav-mobile-panel"><a class="nav-all" href="{home}#library">{t(lang,'浏览全部研究报告','View all research')} →</a>{research_menu}<div class="nav-mobile-data">{data}<a class="nav-item" href="{REPO}">GitHub ↗</a></div></div></details>
+<a class="nav-github" href="{REPO}">GitHub</a></div>
+<details class="nav-group nav-mobile" data-nav><summary>{t(lang,'菜单','Menu')} {chevron}</summary><div class="nav-panel nav-mobile-panel"><a class="nav-all" href="{home}#library">{t(lang,'浏览全部研究报告','View all research')}</a>{research_menu}<div class="nav-mobile-data">{data}<a class="nav-item" href="{REPO}">GitHub</a></div></div></details>
 {theme_control(lang)}<a class="lang-link" href="{alt}" lang="{t(lang,'en','zh-CN')}" hreflang="{t(lang,'en','zh-CN')}">{t(lang,'English','中文')}</a></nav></div></header>"""
 def footer(lang,root):
     home=root+doc(lang)
-    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部 ↑','Back to top ↑')}</a></nav></div></footer>"""
+    return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部','Back to top')}</a></nav></div></footer>"""
 def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
     root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(catalog_path(alt_lang) if datasets else credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
@@ -95,7 +98,7 @@ def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
     if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css"><script defer src="{root}assets/engagement-config.js"></script><script defer src="{root}assets/engagement.js"></script>'
     if slug: source_meta+=f'<meta name="research-slug" content="{e(slug)}">'
     if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
-    if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js"></script><link rel="stylesheet" href="{root}assets/research-motion.css"><script type="module" src="{root}assets/research-motion.js?v=20261227-fixedfade"></script><script defer src="{root}assets/data.js"></script>'
+    if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js"></script><link rel="stylesheet" href="{root}assets/research-motion.css"><script type="module" src="{root}assets/research-motion.js?v=20261228-redesign"></script><script defer src="{root}assets/data.js"></script>'
     return f'''<!doctype html>
 <html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/theme.css"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
 def resource_box(lang):
@@ -103,7 +106,7 @@ def resource_box(lang):
     cards=[('datasets/README.md','数据目录','Datasets','按报告查找可下载的 CSV 与来源日志。','Find downloadable CSV tables and source registers by report.'),
            ('models/README.md','复算模型','Models','查看公式、情景假设和工作簿的使用范围。','Find the workbooks behind the calculations and their assumptions.'),
            ('templates/research-toolkit.md','研究工具包','Research toolkit','复用从资料记录到结果复核的研究流程。','Reuse the workflow for recording evidence and checking calculations.')]
-    return ''.join(f'<div class="resource-box"><a href="{dataurl if f.startswith('datasets/') else REPO+'/blob/main/'+f}">{e(t(lang,z,n))} ↗</a><p>{e(t(lang,zc,nc))}</p></div>' for f,z,n,zc,nc in cards)
+    return ''.join(f'<div class="resource-box"><a href="{dataurl if f.startswith('datasets/') else REPO+'/blob/main/'+f}">{e(t(lang,z,n))}</a><p>{e(t(lang,zc,nc))}</p></div>' for f,z,n,zc,nc in cards)
 def photo(r,lang,root,lazy=False):
     cred=r['_credit'];w,h=cred['cropped_dimensions']; loading=' loading="lazy"' if lazy else ''
     return f'<img src="{root}assets/{r["slug"]}/cover-photo.jpg" width="{w}" height="{h}" alt="{e(cred["context_"+lang])}"{loading}>'
@@ -128,19 +131,30 @@ def source_log(slug):
 def album(lang,root):
     i=idx(lang)
     cards=[]
-    preferred=['industrial-humanoid-robots','semiconductor-substitution']
+    preferred=['luckin-singapore','warehouse-mobile-robots','hbm-advanced-dram','industrial-humanoid-robots','semiconductor-substitution']
     ordered=[r for slug in preferred for r in CAT if r['slug']==slug]+[r for r in CAT if r['slug'] not in preferred]
+    hooks=editorial.FEATURED_HOOKS
     for n,r in enumerate(ordered):
         href=root+doc(lang,r['slug'])
         label=e(r['short'][i])
-        cards.append(f"""<div class="album-slide{' is-current' if n==0 else ''}" data-album-slide="{n}" role="group" aria-label="{n+1} / {len(CAT)}"><a class="album-photo" href="{href}" title="{label}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{photo(r,lang,root,n>1)}<span class="album-name">{label}</span><span class="album-arrow" aria-hidden="true">↗</span></a></div>""")
+        sector=e(INDUSTRIES[r['industry']][i])
+        cutoff=e(cutoff_month(r['date'],lang))
+        is_feat=r['slug'] in hooks
+        brief=e(hooks[r['slug']][i] if is_feat else r['desc'][i])
+        feat_attr=' data-featured="true"' if is_feat else ''
+        cards.append(f"""<div class="album-slide{' is-current' if n==0 else ''}" data-album-slide="{n}" data-sector="{sector}" data-date="{cutoff}" data-brief="{brief}"{feat_attr} role="group" aria-label="{n+1} / {len(CAT)}"><a class="album-photo" href="{href}" title="{label}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{photo(r,lang,root,n>1)}<span class="album-name">{label}</span></a></div>""")
     dots=''.join(f'<button class="album-dot" data-album-go="{n}" aria-label="{e(t(lang,"切换至：","Show: ")+r["short"][i])}" aria-current="{"true" if n==0 else "false"}"></button>' for n,r in enumerate(ordered))
-    return f"""<section class="album" data-album aria-label="{t(lang,'研究封面相册','Research cover album')}" aria-roledescription="{t(lang,'轮播相册','carousel')}">
+    first=ordered[0]; fhref=root+doc(lang,first['slug']); flabel=e(first['short'][i]); fsector=e(INDUSTRIES[first['industry']][i]); fdate=e(cutoff_month(first['date'],lang))
+    fbadge=t(lang,'精选研究','Featured study') if first['slug'] in hooks else t(lang,'研究封面','Study spotlight')
+    fbrief=e(hooks[first['slug']][i] if first['slug'] in hooks else first['desc'][i])
+    spotlight_html=f"""<div class="album-spotlight" data-album-spotlight><div class="album-spotlight-copy"><p class="album-spotlight-meta"><span class="album-spotlight-badge">{fbadge}</span><span>{fsector}</span><span>{t(lang,'数据截至 ','Data as of ')}{fdate}</span><span class="album-spotlight-counter">01 / {len(ordered):02d}</span></p><h2 class="album-spotlight-title"><a href="{fhref}">{flabel}</a></h2><p class="album-spotlight-brief">{fbrief}</p></div><div class="album-spotlight-actions"><a class="album-spotlight-link" href="{fhref}">{t(lang,'阅读全文','Read report')}</a></div></div>"""
+    return f"""<section class="album hero-showcase" id="featured" data-album aria-label="{t(lang,'精选研究与封面相册','Featured studies and cover album')}" aria-roledescription="{t(lang,'轮播相册','carousel')}">
       <div class="album-window"><div class="album-track">{''.join(cards)}</div>
       <div class="album-edges" hidden><button class="album-edge album-edge-prev" type="button" data-album-prev aria-label="{t(lang,'上一张','Previous slide')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 4.5-7 7.5 7 7.5"/></svg></button>
       <button class="album-edge album-edge-next" type="button" data-album-next aria-label="{t(lang,'下一张','Next slide')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 4.5 7 7.5-7 7.5"/></svg></button></div></div>
       <div class="album-controls" hidden><div class="album-dots" aria-label="{t(lang,'选择封面','Select a cover')}">{dots}</div>
       <button class="album-control album-play" type="button" data-album-play aria-label="{t(lang,'暂停自动播放','Pause automatic rotation')}" data-pause-label="{t(lang,'暂停自动播放','Pause automatic rotation')}" data-play-label="{t(lang,'播放相册','Play album')}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path data-pause-icon d="M8 6h3v12H8zm5 0h3v12h-3z"/><path data-play-icon d="m8 5 11 7-11 7Z" hidden/></svg></button></div>
+      {spotlight_html}
       <p class="sr-only" data-album-status aria-live="off"></p>
     </section>"""
 def photo_credits(lang):
@@ -156,7 +170,7 @@ def photo_credits(lang):
         source=f'<a href="{e(c["source_url"])}">{e(c["title"])}</a>'
         lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
         exact_changes = '<dt>'+t(lang,'许可与修改说明','License and changes')+'</dt><dd>'+e(c.get('changes_'+lang,c.get('changes','')) )+'</dd>' if r['industry']=='company' else ''
-        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')} ↗</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')} ↗</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')} →</a></p></article>""")
+        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')}</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')}</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')}</a></p></article>""")
     desc=t(lang,'列示各研究封面照片的原作品、作者、许可与编辑范围。','Original work, creators, licenses and changes for each research photograph.')
     body=f"""<main tabindex="-1" class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
     return page(lang,credits_path(lang),title,desc,body,credits=True)
@@ -164,7 +178,7 @@ def home(lang):
     path=doc(lang); root=relroot(path); i=idx(lang); featured=CAT[0]; fslug=featured['slug']; ind=INDUSTRIES[featured['industry']][i]; z=lang=='zh'; dest=root+doc(lang,fslug)
     title=t(lang,'行业研究作品集','Industry research library')
     desc=t(lang,'在线阅读中英文行业研究报告，查阅公开数据与原始来源，下载可复算的研究模型。','Read bilingual industry reports, explore public-source data and disclosures, and download reproducible research models.')
-    hero=f"""<main tabindex="-1" id="main" class="wrap home-main"><div class="home-stage"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><p class="hero-lede">{t(lang,'面向研究行业的学生、分析人员和业务团队：从一个经营问题出发，读懂企业数据，追到原始披露，再用 Excel 检验自己的假设。中英文报告和底表均可免费下载。','For students, analysts and business teams investigating an industry: start with a business question, trace the figures to their sources and test your own assumptions in Excel. Bilingual reports and data are free to download.')}</p><div class="actions">{button('#featured',t(lang,'从精选报告开始 →','Start with selected studies →'),True)}<a class="hero-secondary" href="{root+catalog_path(lang)}">{t(lang,'探索研究数据','Explore the data')} <span aria-hidden="true">→</span></a></div></div>{album(lang,root)}</section>"""
+    hero=f"""<main tabindex="-1" id="main" class="wrap home-main"><div class="home-stage"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><div class="hero-aside"><p class="hero-lede">{t(lang,'面向研究行业的学生、分析人员和业务团队：从一个经营问题出发，读懂企业数据，追到原始披露，再用 Excel 检验自己的假设。中英文报告和底表均可免费下载。','For students, analysts and business teams investigating an industry: start with a business question, trace the figures to their sources and test your own assumptions in Excel. Bilingual reports and data are free to download.')}</p><div class="actions">{button('#library',t(lang,'浏览全部研究','Browse all studies'),True)}<a class="hero-secondary" href="{root+catalog_path(lang)}">{t(lang,'探索研究数据','Explore the data')}</a></div></div></div>{album(lang,root)}</section>"""
     filters=''.join(f'<button type="button" class="chip" data-filter="{key}" aria-pressed="{"true" if key=="all" else "false"}">{e(label)}</button>' for key,label in [('all',t(lang,'全部','All'))]+[(key,val[i]) for key,val in INDUSTRIES.items()] if key=='all' or any(x['industry']==key for x in CAT))
     ctrl=f'''<div class="controls" hidden><div class="tools"><div class="filters" role="group" aria-label="{t(lang,'按行业筛选','Filter by industry')}">{filters}</div><label class="search">{icon('search')}<span class="sr-only">{t(lang,'按行业、公司或方向搜索','Search sector, company or topic')}</span><input id="q" type="search" maxlength="150" placeholder="{t(lang,'搜索行业、公司或研究方向','Search sector, company or topic')}"></label></div><p class="results" id="matches" aria-live="polite"></p></div>'''
     cards=[]
@@ -175,20 +189,20 @@ def home(lang):
         cards.append(f"""<article class="card" style="--accent:{theme}" data-industry="{r['industry']}" data-search="{e(db)}" data-alias="{e(r['search']+' '+r['_organizations'])}">
           <figure class="card-media"><a class="card-image" href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}" aria-describedby="{preview_id}">{photo(r,lang,root,True)}</a><div class="card-peek"><p id="{preview_id}">{excerpt}</p></div></figure>
           <div class="card-meta"><span class="card-sector">{e(INDUSTRIES[r['industry']][i])}</span>{metric_row(r['slug'],lang)}</div><h3 class="card-title"><a href="{d}" aria-describedby="{preview_id}">{label}</a></h3>
-          <p class="card-visible-brief">{excerpt}</p>{editorial.tags(r,i)}<div class="match-excerpt" hidden></div><div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')} <span aria-hidden="true">→</span></a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
+          <p class="card-visible-brief">{excerpt}</p>{editorial.tags(r,i)}<div class="match-excerpt" hidden></div><div class="card-tail"><a href="{d}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{t(lang,'阅读全文','Read report')}</a><small>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></small></div>
           <details class="card-brief"><summary>{t(lang,'报告简介','Summary')} <span aria-hidden="true">+</span></summary><p>{excerpt}</p></details></article>""")
     empty=f'''<div class="empty" hidden><p>{t(lang,'没有找到匹配的报告。试试其他公司名或清除筛选。','No reports match. Try a different company or clear the filters.')}</p><button type="button" id="reset" class="button">{t(lang,'清除筛选','Clear filters')}</button></div>'''
     pagination=f'<nav class="report-pagination" data-report-pagination hidden aria-label="{t(lang,"研究报告分页","Report pages")}"></nav>'
     directory=''.join(f'<li><a href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}</a></li>' for r in CAT)
     fallback=f'<noscript><style>.archive .grid>.card:nth-child(n+16){{display:none!important}}</style><details class="report-directory"><summary>{t(lang,"完整报告目录","Complete report directory")}</summary><ul>{directory}</ul></details></noscript>'
     library=f'''<section class="archive" id="library"><div class="section-head"><div><h2>{t(lang,"研究报告","Browse the studies")}</h2></div></div>{ctrl}<div class="grid">{''.join(cards)}</div>{empty}{pagination}{fallback}</section>'''
-    updates=f'<p class="edition-downloads"><a href="{REPO}/releases/tag/weltin-research-2026-12-monthly">{t(lang,"行业研究月度版下载","Industry research monthly edition")} ↗</a>'
+    updates=f'<p class="edition-downloads"><a href="{REPO}/releases/tag/weltin-research-2026-12-monthly">{t(lang,"行业研究月度版下载","Industry research monthly edition")}</a>'
     if any(r['industry']=='company' for r in CAT):
-        updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases/tag/company-research-2026-12-25">{t(lang,"公司研究专题版下载","Company Research edition")} ↗</a>'
-    updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases">{t(lang,"历史版本","Version history")} ↗</a></p>'
-    datalink=f'<p class="catalog-cta">{button(root+catalog_path(lang),t(lang,"打开站内数据目录 →","Browse the data catalogue →"),True)}</p>'
+        updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases/tag/company-research-2026-12-25">{t(lang,"公司研究专题版下载","Company Research edition")}</a>'
+    updates+=f' <span aria-hidden="true">·</span> <a href="{REPO}/releases">{t(lang,"历史版本","Version history")}</a></p>'
+    datalink=f'<p class="catalog-cta">{button(root+catalog_path(lang),t(lang,"打开站内数据目录","Browse the data catalogue"),True)}</p>'
     resources=f'''<section id="resources" class="resources"><h2>{t(lang,"数据与模型","Behind the findings")}</h2><div class="resource-grid">{resource_box(lang)}</div>{datalink}{updates}</section>{editorial.about(lang,REPO)}</main>'''
-    return page(lang,path,title,desc,hero+editorial.featured(CAT,lang,root,doc)+'</div>'+library+resources)
+    return page(lang,path,title,desc,hero+'</div>'+library+resources)
 def read_rows(slug,name):
     path=Path('reports')/slug/'data'/name
     with (ROOT/path).open(encoding='utf-8-sig') as f: return list(csv.DictReader(f)),public_file(path)
@@ -205,7 +219,7 @@ def spotlight(lang):
     # Panel links use stable report IDs and published CSVs, without making new datafiles.
     def links(slug,data,source=None,rep_title=None):
         label=t(lang,'阅读对应研究报告','Read the underlying report')
-        return f'<div class="insight-links"><a class="insight-report" href="{root+doc(lang,slug)}">{label} <span aria-hidden="true">→</span></a><a href="{e(data)}">{t(lang,"数据底表 CSV","Source table CSV")} ↗</a>{f"<a href={chr(34)+e(source)+chr(34)}>{t(lang,'原始公开来源','Original source')} ↗</a>" if source else ""}</div>'
+        return f'<div class="insight-links"><a class="insight-report" href="{root+doc(lang,slug)}">{label}</a><a href="{e(data)}">{t(lang,"数据底表 CSV","Source table CSV")}</a>{f"<a href={chr(34)+e(source)+chr(34)}>{t(lang,'原始公开来源','Original source')}</a>" if source else ""}</div>'
     share_chart=f"""<figure class="insight-figure market-figure"><figcaption>{t(lang,'2025年新增工业机器人安装量','New industrial robot installations, 2025')} <small>{t(lang,'单位：台','Unit: robots')}</small></figcaption><div class="market-total"><strong>{worldwide:,}</strong><span>{t(lang,'全球新增安装','Global installations')}</span></div><div class="market-bar" aria-hidden="true"><i style="width:{share:.6f}%"></i><i style="width:{100-share:.6f}%"></i></div><div class="market-legend"><div><span class="legend-swatch series-a"></span><span>{t(lang,'中国','China')}<b>{china:,}</b></span></div><div><span class="legend-swatch series-b"></span><span>{t(lang,'其他市场','Other markets')}<b>{rest:,}</b></span></div></div><p class="insight-note">{t(lang,'来源：国际机器人联合会（IFR），《World Robotics 2026》工业机器人摘要，第4–5页；中国包含在全球总数中。','Source: IFR, World Robotics 2026, Industrial Robots executive summary, pp. 4–5. China is included in the world total.')}</p></figure>"""
     meta1={'key':'market','tab':t(lang,'市场需求','Market demand'),'tag':t(lang,'公开统计 · 2025','Published statistics · 2025'),'heading':t(lang,'工业自动化需求的地域结构','Where industrial automation demand sits'),'number':f'{share:.1f}%','metric':t(lang,'中国占全球新增工业机器人安装量的比例','China’s share of worldwide industrial robot installations'),'copy':t(lang,'中国是全球工业机器人安装的重要市场，为具身智能在既有自动化工位中的验证提供了现实产业背景。统计范围为全部工业机器人。','China is a major installation market, providing an existing automation base for embodied AI pilots. This statistic covers all industrial robots.'),'chart':share_chart,'links':links('industrial-humanoid-robots',data1,g[0]['source_url'])}
     def comparison(groups,maximum,legend1,legend2,caption,units,format_value,note):
@@ -307,55 +321,85 @@ def html_citations(body,md,lang):
 def report(r,lang):
     i=idx(lang); root=relroot(doc(lang,r['slug'])); slug=r['slug']
     mdpath=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
+    md_bytes=mdpath.read_bytes().replace(b'\r\n',b'\n')
+    md_sha=hashlib.sha256(md_bytes).hexdigest()
     md=mdpath.read_text(encoding='utf-8-sig')
-    # Pandoc combines adjacent Markdown source-register lines into one paragraph. Keep reusable
-    # source files immutable; separate only genuine numbered bibliography records for rendering.
-    rendered_md=re.sub(r'(?m)(?<=\S)\n(?=\[\d+\]\s)', '\n\n', md)
-    for photo_url in (r['_credit']['license_url'],r['_credit']['source_url']):
-        rendered_md=re.sub(r'(?<![<(])'+re.escape(photo_url)+r'(?=[。，；]|$)',lambda m: '<'+m[0]+'>',rendered_md,flags=re.M)
-    converted=subprocess.run(['pandoc','--from=gfm','--to=html5','--wrap=none'],input=rendered_md,encoding='utf-8',capture_output=True,check=True).stdout
-    if re.search(r'<(?:script|iframe|object|embed|style)\b|\son\w+=',converted,re.I): raise ValueError(f'Active content in {mdpath}')
-    # Use original h2/h3 and individual source anchors. Header/byline/resource links are presented in the reading header.
-    start=re.search(r'(?:<p>(?:<a name="(?:user-content-)?section-\d+"></a>)+</p>\s*)*<h2\b',converted)
-    if not start: raise ValueError(f'No report sections: {mdpath}')
-    pre=converted[:start.start()]; body=converted[start.start():]
-    extras=[(unescape(label),scoped_link(slug,lang,url)) for url,label in re.findall(r'<a href="([^"]+)">([^<]+)</a>',pre) if not url.startswith(('README.md','README.en.md'))]
-    body=html_citations(body,md,lang)
-    body=re.sub(r'<a name="([^"]+)"></a>',r'<a id="\1"></a>',body)
-    body=re.sub(r'<p>((?:<a id="[^"]+"></a>\s*)+)</p>',r'<p class="anchors">\1</p>',body)
-    body=re.sub(r'href="([^"]+)"',lambda m:'href="'+e(scoped_link(slug,lang,m.group(1)))+'"',body)
-    def image(match):
-        tag=match.group(0); src=re.search(r'src="([^"]+)"',tag)
-        if not src: raise ValueError(tag)
-        given=src.group(1); p=Path(given)
-        if p.parent.as_posix()!='assets' or p.suffix.lower()!='.svg': raise ValueError(given)
-        local=root+'assets/'+slug+'/'+p.name
-        srcfile=ROOT/'reports'/slug/p
-        if not srcfile.is_file(): raise FileNotFoundError(srcfile)
-        shutil.copyfile(srcfile,OUT/'assets'/slug/p.name)
-        tag=tag.replace(src.group(0),'src="'+e(local)+'" loading="lazy"')
-        return f'<a class="chart-link" href="{e(local)}" title="{t(lang,"打开原图","Open full-size chart")}">{tag}</a>'
-    body=re.sub(r'<img\b[^>]+>',image,body)
-    body=body.replace('<table>','<div class="table-wrap" role="region" tabindex="0" aria-label="'+t(lang,'数据表，可横向滚动','Data table; scroll horizontally if needed')+'"><table>').replace('</table>','</table></div>').replace('<th>','<th scope="col">')
-    body=re.sub(r'<p>(?=(?:资料来源：|资料来源:|Sources?:))','<p class="source">',body)
-    body=re.sub(r'<p>(?=<strong>(?:图表|Exhibit)\s*\d)','<p class="exhibit">',body)
-    heads=re.findall(r'<h2 id="([^"]+)">(.+?)</h2>',body)
-    credit_headers=[anchor for anchor,label in heads if re.search(r'图片来源|image credit|photo credit',label,re.I)]
-    if len(credit_headers)!=1:raise ValueError(f'Expected one photo attribution section in {mdpath}, got {credit_headers}')
-    body=body.replace(f'<h2 id="{credit_headers[0]}">',f'<a id="photo-credit"></a><h2 id="{credit_headers[0]}">',1)
+    pandoc_bin=shutil.which('pandoc')
+    if pandoc_bin:
+        # Pandoc combines adjacent Markdown source-register lines into one paragraph. Keep reusable
+        # source files immutable; separate only genuine numbered bibliography records for rendering.
+        rendered_md=re.sub(r'(?m)(?<=\S)\n(?=\[\d+\]\s)', '\n\n', md)
+        for photo_url in (r['_credit']['license_url'],r['_credit']['source_url']):
+            rendered_md=re.sub(r'(?<![<(])'+re.escape(photo_url)+r'(?=[。，；]|$)',lambda m: '<'+m[0]+'>',rendered_md,flags=re.M)
+        converted=subprocess.run([pandoc_bin,'--from=gfm','--to=html5','--wrap=none'],input=rendered_md,encoding='utf-8',capture_output=True,check=True).stdout
+        if re.search(r'<(?:script|iframe|object|embed|style)\b|\son\w+=',converted,re.I): raise ValueError(f'Active content in {mdpath}')
+        # Use original h2/h3 and individual source anchors. Header/byline/resource links are presented in the reading header.
+        start=re.search(r'(?:<p>(?:<a name="(?:user-content-)?section-\d+"></a>)+</p>\s*)*<h2\b',converted)
+        if not start: raise ValueError(f'No report sections: {mdpath}')
+        pre=converted[:start.start()]; body=converted[start.start():]
+        extras=[(unescape(label),scoped_link(slug,lang,url)) for url,label in re.findall(r'<a href="([^"]+)">([^<]+)</a>',pre) if not url.startswith(('README.md','README.en.md'))]
+        body=html_citations(body,md,lang)
+        body=re.sub(r'<a name="([^"]+)"></a>',r'<a id="\1"></a>',body)
+        body=re.sub(r'<p>((?:<a id="[^"]+"></a>\s*)+)</p>',r'<p class="anchors">\1</p>',body)
+        body=re.sub(r'href="([^"]+)"',lambda m:'href="'+e(scoped_link(slug,lang,m.group(1)))+'"',body)
+        def image(match):
+            tag=match.group(0); src=re.search(r'src="([^"]+)"',tag)
+            if not src: raise ValueError(tag)
+            given=src.group(1); p=Path(given)
+            if p.parent.as_posix()!='assets' or p.suffix.lower()!='.svg': raise ValueError(given)
+            local=root+'assets/'+slug+'/'+p.name
+            srcfile=ROOT/'reports'/slug/p
+            if not srcfile.is_file(): raise FileNotFoundError(srcfile)
+            shutil.copyfile(srcfile,OUT/'assets'/slug/p.name)
+            tag=tag.replace(src.group(0),'src="'+e(local)+'" loading="lazy"')
+            return f'<a class="chart-link" href="{e(local)}" title="{t(lang,"打开原图","Open full-size chart")}">{tag}</a>'
+        body=re.sub(r'<img\b[^>]+>',image,body)
+        body=body.replace('<table>','<div class="table-wrap" role="region" tabindex="0" aria-label="'+t(lang,'数据表，可横向滚动','Data table; scroll horizontally if needed')+'"><table>').replace('</table>','</table></div>').replace('<th>','<th scope="col">')
+        body=re.sub(r'<p>(?=(?:资料来源：|资料来源:|Sources?:))','<p class="source">',body)
+        body=re.sub(r'<p>(?=<strong>(?:图表|Exhibit)\s*\d)','<p class="exhibit">',body)
+        heads=re.findall(r'<h2 id="([^"]+)">(.+?)</h2>',body)
+        credit_headers=[anchor for anchor,label in heads if re.search(r'图片来源|image credit|photo credit',label,re.I)]
+        if len(credit_headers)!=1:raise ValueError(f'Expected one photo attribution section in {mdpath}, got {credit_headers}')
+        body=body.replace(f'<h2 id="{credit_headers[0]}">',f'<a id="photo-credit"></a><h2 id="{credit_headers[0]}">',1)
+    else:
+        existing=OUT/doc(lang,slug)/'index.html'
+        if not existing.is_file():
+            raise FileNotFoundError(f'Pandoc is unavailable and no pre-rendered report exists for {existing}')
+        old_html=existing.read_text(encoding='utf-8')
+        sha_match=re.search(r'<meta name="research-source-sha256" content="([0-9a-f]{64})">',old_html)
+        if not sha_match or sha_match.group(1)!=md_sha:
+            raise ValueError(f'SHA-256 mismatch for pre-rendered {existing}; pandoc is required to rebuild changed Markdown')
+        art_match=re.search(r'<article class="prose"[^>]*>(.*?)</article>',old_html,re.S)
+        if not art_match:
+            raise ValueError(f'Missing <article class="prose"> in {existing}')
+        body=art_match.group(1)
+        sec_match=re.search(r'^## ',md,re.M)
+        preamble=md[:sec_match.start()] if sec_match else ''
+        extras=[(unescape(label),scoped_link(slug,lang,url)) for label,url in re.findall(r'\[([^\]]+)\]\(([^)]+)\)',preamble) if not url.startswith(('README.md','README.en.md'))]
+        for svg_rel in re.findall(r'!\[.+?\]\((assets/[^)]+?\.svg)\)',md):
+            p=Path(svg_rel)
+            if p.parent.as_posix()!='assets' or p.suffix.lower()!='.svg': raise ValueError(svg_rel)
+            srcfile=ROOT/'reports'/slug/p
+            if not srcfile.is_file(): raise FileNotFoundError(srcfile)
+            shutil.copyfile(srcfile,OUT/'assets'/slug/p.name)
+        heads=re.findall(r'<h2 id="([^"]+)">(.+?)</h2>',body)
+        credit_headers=[anchor for anchor,label in heads if re.search(r'图片来源|image credit|photo credit',label,re.I)]
+        if len(credit_headers)!=1:raise ValueError(f'Expected one photo attribution section in {mdpath}, got {credit_headers}')
+        if 'id="photo-credit"' not in body:
+            body=body.replace(f'<h2 id="{credit_headers[0]}">',f'<a id="photo-credit"></a><h2 id="{credit_headers[0]}">',1)
     if len(heads)!=len(re.findall('^## ',md,re.M)): raise ValueError('Missing sections in '+str(mdpath))
     sections=''.join(f'<li><a href="#{anchor}">{label}</a></li>' for anchor,label in heads); toc=f'<ul class="toc-list">{sections}</ul>'
     title=r['_titles'][i]; sector=INDUSTRIES[r['industry']][i]; alt=t(lang,'en','zh')
     pdf=public_file(Path('output')/(slug+'-report-'+lang+'.pdf')); xls=public_file(Path('output')/r['excel']); log=public_file(source_log(slug))
-    actions=button(pdf,t(lang,'下载中文 PDF','Download English PDF'),True)+button(xls,t(lang,'Excel 工作簿','Excel workbook'))+button('#reader-resources',t(lang,'数据与出处 ↓','Data & sources ↓'))
+    actions=button(pdf,t(lang,'下载中文 PDF','Download English PDF'),True)+button(xls,t(lang,'Excel 工作簿','Excel workbook'))+button('#reader-resources',t(lang,'数据与出处','Data & sources'))
     base=[(t(lang,'图片来源与许可','Photo source and license'),public_file(Path('reports')/slug/'PHOTO-CREDIT.md')),(t(lang,'图片元数据','Photo provenance'),public_file(Path('reports')/slug/'assets/cover-photo-license.json')),(t(lang,'全部数据文件','All data files'),REPO+'/tree/main/reports/'+slug+'/data'),(t(lang,'来源日志 CSV','Source log CSV'),log),(t(lang,'可编辑正文','Editable Markdown'),public_file(mdpath)),(t(lang,'另一语言 PDF','Chinese PDF'),public_file(Path('output')/(slug+'-report-'+alt+'.pdf')))]
     seen={pdf,xls,base[-1][1]}
     links=[]
     for label,url in base+extras:
         if url in seen and (label,url) not in base: continue
-        seen.add(url);links.append(f'<a href="{e(url)}">{e(label)} ↗</a>')
+        seen.add(url);links.append(f'<a href="{e(url)}">{e(label)}</a>')
     guide=editorial.report_guide(r,lang,heads,GUIDES)
-    payload=f'''<main tabindex="-1" class="wrap" id="main" style="--accent:{r['_theme']['accent']}"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root}{doc(lang)}#library">{t(lang,'研究目录','Library')}</a><span aria-hidden="true">/</span><span>{sector}</span></nav><header class="article-intro"><div class="article-hero"><div><h1>{e(title)}</h1><div class="article-meta"><strong>{t(lang,'Weltin Shao','Weltin Shao')}</strong><span>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></span></div><p class="keywords">{e(r['_keywords'][i])}</p></div><figure class="cover-figure">{photo(r,lang,root)}<figcaption class="photo-credit" id="cover-caption"><a href="#photo-credit">{t(lang,"图片署名与授权","Photo attribution & license")}</a></figcaption></figure></div><div class="actions">{actions}</div>{guide}</header><div class="doc-layout"><aside class="contents" aria-label="{t(lang,'报告目录','Report contents')}"><h2>{t(lang,'本篇目录','In this report')}</h2>{toc}</aside><div><details class="mobile-toc"><summary>{t(lang,'展开本篇目录','Show report contents')}</summary>{toc}</details><article class="prose" aria-label="{e(title)}">{body}</article><section class="reading-res" id="reader-resources"><h2>{t(lang,'数据与出处','Data and sources')}</h2><div class="resource-links">{''.join(links)}</div></section><div class="end-links"><a href="{root}{doc(lang)}#library">← {t(lang,'返回报告目录','Return to report index')}</a></div></div></div></main>'''
+    payload=f'''<main tabindex="-1" class="wrap" id="main" style="--accent:{r['_theme']['accent']}"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root}{doc(lang)}#library">{t(lang,'研究目录','Library')}</a><span aria-hidden="true">/</span><span>{sector}</span></nav><header class="article-intro"><div class="article-hero"><div><h1>{e(title)}</h1><div class="article-meta"><strong>{t(lang,'Weltin Shao','Weltin Shao')}</strong><span>{t(lang,'数据截至 ','Data as of ')}<time datetime="{r['date'][:7]}">{cutoff_month(r['date'],lang)}</time></span></div><p class="keywords">{e(r['_keywords'][i])}</p></div><figure class="cover-figure">{photo(r,lang,root)}<figcaption class="photo-credit" id="cover-caption"><a href="#photo-credit">{t(lang,"图片署名与授权","Photo attribution & license")}</a></figcaption></figure></div><div class="actions">{actions}</div>{guide}</header><div class="doc-layout"><aside class="contents" aria-label="{t(lang,'报告目录','Report contents')}"><h2>{t(lang,'本篇目录','In this report')}</h2>{toc}</aside><div><details class="mobile-toc"><summary>{t(lang,'展开本篇目录','Show report contents')}</summary>{toc}</details><article class="prose" aria-label="{e(title)}">{body}</article><section class="reading-res" id="reader-resources"><h2>{t(lang,'数据与出处','Data and sources')}</h2><div class="resource-links">{''.join(links)}</div></section><div class="end-links"><a href="{root}{doc(lang)}#library">{t(lang,'返回报告目录','Return to report index')}</a></div></div></div></main>'''
     return page(lang,doc(lang,slug),title,r['desc'][i],payload,slug)
 def social(r=None):
     slug = r['slug'] if r else 'library'
