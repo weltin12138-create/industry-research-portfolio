@@ -127,7 +127,7 @@ function Album({ items, parent, en, onReady }) {
               <span className="wr-spotlight-badge">{item.featured?words.featured:words.spotlight}</span>
               {item.sector && <span>{item.sector}</span>}
               {item.date && <span>{words.asOf}{item.date}</span>}
-              <span className="wr-spotlight-counter">{String(idx+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
+              <span className="wr-spotlight-counter">{idx+1} / {n}</span>
             </p>
             <p className="wr-spotlight-title">{item.label}</p>
             {item.brief && <p className="wr-spotlight-brief">{item.brief}</p>}
@@ -138,7 +138,7 @@ function Album({ items, parent, en, onReady }) {
             <span className={'wr-spotlight-badge'+(active.featured?' is-featured':'')}>{active.featured?words.featured:words.spotlight}</span>
             {active.sector && <span>{active.sector}</span>}
             {active.date && <span>{words.asOf}{active.date}</span>}
-            <span className="wr-spotlight-counter">{String(selected+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
+            <span className="wr-spotlight-counter">{selected+1} / {n}</span>
           </p>
           <h2 className="wr-spotlight-title"><a href={active.link}>{active.label}</a></h2>
           {active.brief && <p className="wr-spotlight-brief">{active.brief}</p>}
