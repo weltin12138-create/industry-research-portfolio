@@ -54,16 +54,11 @@ Consider an illustrative order for 9,600 customer-qualified 36GB, 12-high stacks
 ### Qualified output against an order for 9,600 stacks
 Unit: Stacks per period; illustrative scenarios
 
-| Case | Value |
-| --- | --- |
-| 85% pass rate | 8925 |
-| 90% pass rate | 9450 |
-| Order target | 9600 |
-| 95% pass rate | 9975 |
+![Qualified output against an order for 9,600 stacks](assets/hbm-output-target.en.svg)
 
-Source: [4][7] Stack design and test stages. Counts and pass rates are assumptions. Current starts = 10,500; expansion also requires qualified bases and dies.
+Source: [4][7] Stack design and test stages. Counts and pass rates are assumptions. Current starts = 10,500; expansion also requires qualified bases and dies. Dashed line marks demand separately from the modeled output.
 
-At 10,500 starts, the final pass rate must reach 9,600 ÷ 10,500, or 91.43%. At a 90% pass rate, the minimum is 10,667 starts, 167 more than planned. At an 85% pass rate, the requirement rises to 11,295 starts: 795 additional assembly-and-test slots and 295 additional qualified logic bases. Even with enough assembly-and-test slots, the original 11,000 bases support only 9,350 good stacks, creating a second bottleneck.
+At 10,500 starts, the final pass rate must reach 9,600 ÷ 10,500, or 91.43%. At 90%, the minimum is 10,667 starts, 167 more than planned. At 85%, at least 11,295 starts are needed: 11,295 × 85% = 9,600.75, or 9,600 whole good stacks. This requires a minimum of 795 additional assembly-and-test slots and 295 qualified bases relative to the base case. The original 11,000 bases support 9,350 good stacks at that pass rate. These are minimum quantities at fixed pass rates. Before confirming delivery, obtain actual pass rates across consecutive lots of the specified part and reserved slots for the period, then recalculate at a lower evidenced rate or allow spare capacity as needed.
 
 ## 04 Wafer allocation and product mix
 
@@ -125,11 +120,7 @@ Quarterly operating cash flow was US$48.248bn. Micron spent US$13.210bn on prope
 ### Micron operating cash flow and net capital spending
 Unit: US$ million; Micron group, FY27 Q1
 
-| Measure | Amount |
-| --- | --- |
-| Operating cash flow | 48248 |
-| Net capital spending | 11733 |
-| Adjusted free cash flow | 36515 |
+![Micron operating cash flow and net capital spending](assets/chart-02.en.svg)
 
 Source: [12] Cash flow and reconciliation. Net capex shown as a positive outlay; adjusted free cash flow = 48,248 − 11,733.
 
@@ -139,21 +130,21 @@ Funding can arrive before the products. At quarter-end Micron reported US$172bn 
 
 By December 2026, AWS offered commercial HBM4 configurations, and both Micron and SK hynix had reported progress in HBM4 shipments. Higher-density parts were still moving through distinct qualification paths. Micron said its 2027 HBM pricing and volumes were finalized; SK hynix reported long-term contracts covering more than half of total 2027–28 production capacity. The first statement is specific to Micron’s HBM; the second covers SK hynix’s total capacity. A delivery commitment for a particular system still requires qualified parts and a date. [2][3][6][8]
 
-Buyers can track three monthly figures for each part: required stacks, available starts and stacks passing final test. They also need to establish whether the customer will accept an alternative. In the 9,600-stack example, an 85% pass rate leaves 675 stacks unfilled, while 95% makes 375 stacks available beyond the order. In the stress case, securing the 795 additional assembly-and-test slots and 295 additional qualified bases together aligns the two supply steps.
+Buyers can track required stacks, available starts and final accepted stacks by specified part each month, and confirm any approved substitute. In the 9,600-stack example, an 85% pass rate leaves 675 stacks unfilled and 95% makes 375 available beyond demand. With the fixed 85% assumption, 795 additional backend slots and 295 additional bases are minimum modeled quantities for the order. Delivery commitments require actual yield across consecutive lots of the same part, reserved customer allocations and appropriate spare capacity.
 
 ### Milestones for procurement and expansion
 Unit: Milestones, qualified stacks for the same part, or calendar quarters
 
 | Question | Evidence to obtain | Planning consequence |
 | --- | --- | --- |
-| HBM4 crossover | SK hynix Q4 volume and sales; Micron’s early-2027 bit measure | Raise the new-generation mix once confirmed |
+| HBM4 crossover | Supplier crossover; accepted specified part or substitute, customer allocation and delivery date | Crossover prompts verification; raise schedule only after acceptance and confirmed allocation/date |
 | 48GB parts or HBM4E | Customer-qualified target part enters volume shipments | Add it to monthly deliverable supply |
-| 9,600-stack example | 10,667 slots at 90%; 11,295 slots and bases at 85% | Stress: add 795 slots and 295 bases |
+| 9,600-stack example | 10,667 slots at 90%; 11,295 slots and bases at 85% | Minimum at fixed 85%: add 795 slots and 295 bases; verify actual pass rate and reservations before commitment |
 | Future packaging site | Development and samples, followed by production and deliveries | Count capacity from the relevant lots |
 
 Source: [4][6][8][15] Product and site milestones. The third row is an author scenario; see workbook.
 
-For producers, the near-term tests are whether HBM4 overtakes its predecessor on the announced measure and whether 48GB parts and HBM4E progress from samples to repeatable shipments. More distant assets have separate dates. Micron plans to invest US$25bn in Marcy, New York. It aims to establish R&D and a low-volume pilot line in an existing cleanroom by 2028; its new facility is expected to support HBM production beginning in 2031. If qualification slips while DDR demand holds, uncommitted wafers can remain in standard DRAM. Once qualified demand and stack output are in place, the expansion budget can follow the step that actually limits deliveries. [6][8][15]
+For producers, look for HBM4 crossing its predecessor on the stated measures and for 48GB or HBM4E moving from samples to repeatable deliveries. For buyers, a crossover prompts verification; production plans for the new generation require customer acceptance of the specified part or validated substitute, committed allocation to that customer and delivery dates. Micron plans to invest US$25bn in Marcy, New York, with R&D and a low-volume pilot line in an existing cleanroom by 2028 and the new facility supporting HBM from 2031. If qualification slips while DDR demand holds, uncommitted wafers can remain in standard DRAM. With stack output and qualified demand in place, the expansion budget can follow the bottleneck. [6][8][15]
 
 ## Scope and assumptions
 

@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "Server HBM demand depends on accelerator count and memory per device. Changing capacity alters demand even with the same card count.",
+    "For 9,600 stacks, minimum capacity at a fixed 85% pass rate must be checked against actual lot yield, reserved capacity and spare allowance before committing.",
+    "Long-term agreements cover different products, periods and capacity definitions. Buyers need commitments for the required stack and delivery date."
+  ],
+  "method": "Method Translate server configurations into stack and die requirements, reconcile supplier disclosures, and test yield and capacity bottlenecks."
+}

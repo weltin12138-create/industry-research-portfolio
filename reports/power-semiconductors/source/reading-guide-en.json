@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "A shared 800 V SiC approach is disclosed; spreading validation cost requires confirmed parts, transferable qualification and production schedules.",
+    "An onboard charger has different efficiencies at different loads. Its peak value does not measure savings in normal use.",
+    "A server power supply earns back its premium through the customer’s actual load profile, operating hours and electricity tariff."
+  ],
+  "method": "Method Separate production vehicles, reference designs and test units, then model energy payback and qualification thresholds under customer operating conditions."
+}

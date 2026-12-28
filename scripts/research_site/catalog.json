@@ -375,7 +375,10 @@
       "Compare SiC and GaN efficiency benefits, design qualification and volume-production economics in automotive and power-supply applications."
     ],
     "search": "功率半导体（SiC/GaN） Power semiconductors (SiC/GaN) 功率半导体 碳化硅 氮化镓 牵引逆变器 电源效率 产能利用率 Power semiconductors Silicon carbide Gallium nitride Traction inverters Power efficiency Capacity utilisation",
-    "excel": "power-semiconductors-model.xlsx"
+    "excel": "power-semiconductors-model.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "hbm-advanced-dram",
@@ -391,7 +394,10 @@
       "Trace AI server memory requirements, stack yields and wafer allocation to HBM deliveries, supplier capacity and expansion financing."
     ],
     "search": "HBM与先进DRAM HBM and advanced DRAM 高带宽存储器 服务器内存 堆叠良率 晶圆产出 长期供货协议 资本开支 High-bandwidth memory Server DRAM Stack yield Wafer output Supply agreements Capital expenditure",
-    "excel": "hbm-advanced-dram-model.xlsx"
+    "excel": "hbm-advanced-dram-model.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "warehouse-mobile-robots",
@@ -647,7 +653,10 @@
       "Separate rules already in effect from pending legislation, then compare task-level inference throughput, migration costs and customer qualification across the chip supply chain."
     ],
     "search": "半导体 国产替代 出口管制 国产化 晶圆制造 先进封装 推理吞吐 HBM 大模型 政策 中芯国际 华为 昇腾 长电科技 艾森 NVIDIA Huawei Ascend DeepSeek JCET SMIC AMEC BIS MATCH S.6088 export controls inference wafer fabrication",
-    "excel": "semiconductor_substitution_evidence.xlsx"
+    "excel": "semiconductor_substitution_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "china-ai-chips",

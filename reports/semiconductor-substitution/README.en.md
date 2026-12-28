@@ -34,7 +34,7 @@ Section 3 brings certain advanced packaging equipment used in through-silicon vi
 | --- | --- | --- |
 | Quarter ended April 27, 2025, H20 | Sales of 4.6 before new license requirements; 2.5 in additional revenue associated with products not shipped in that quarter | Recognized sales and products customers did not receive |
 | Same quarter, H20 | Charge of 4.5 for excess inventory and purchase obligations | Suppliers have already procured inventory or incurred purchase commitments; demand changes affect inventory valuation and profit |
-| Nine months ended October 25, 2026, H200 | Licenses for certain Chinese customers obtained from February; restrictions on sales in China prevented the sale of all authorized units; related inventory and purchase obligation charge of approximately 0.4 | After licensing, actual customer procurement, delivery and inventory management are still necessary |
+| Nine months ended October 25, 2026, H200 | Licenses for certain Chinese customers obtained from February; only part of the licensed volume was actually shipped; related inventory and purchase obligation charge of approximately 0.4 | After licensing, actual customer procurement, delivery and inventory management are still necessary |
 
 Sources: [\[14\]](#user-content-ref-14)[\[15\]](#user-content-ref-15). NVIDIA FY2026 first-quarter earnings release and FY2027 third-quarter Form 10-Q, export control and inventory disclosures.
 
@@ -139,13 +139,15 @@ The decoding benchmark uses Flash-1017 by default. It assumes the model accepts 
 
 Actual deployment also depends on whether memory can accommodate the model and whether data can be read promptly when generating each token. Huawei's published specifications for one 64-NPU Atlas 950 rack indicate 96 GB per processor and peak memory bandwidth of 4.0 TB/s. AWS's specifications for its P7-Rubin instances list 252 GB of HBM4 per GPU and up to 16 TB/s of peak bandwidth. This is approximately four times the rated memory bandwidth of the former, although actual usable bandwidth depends on model architecture, batching, parallel execution and software scheduling. Customers can first check that memory and multi-device configurations can accommodate weights and runtime caches, then compare solutions that meet the capacity requirement on practical workloads. [\[36\]](#user-content-ref-36)[\[37\]](#user-content-ref-37)
 
-**Exhibit 10    The performance gap depends on the relative growth of effective throughput｜Author's normalized scenario; Unit: index points, %**
+**Exhibit 10    The performance gap depends on the relative growth of effective throughput｜Unit: index points, %**
 
 | Next iteration | Domestic / overseas throughput growth | Next domestic / overseas index | Next domestic throughput as % of overseas |
 | --- | --- | --- | ---: |
 | Both improve at the same rate | 40% / 40% | 70 / 140 | 50.0% |
 | Domestic platform improves faster | 70% / 30% | 85 / 130 | 65.4% |
 | Overseas platform improves faster | 20% / 60% | 60 / 160 | 37.5% |
+
+Source: Author's normalized scenario
 
 To illustrate how the gap can evolve, assume that on a fixed task the current effective throughput is indexed at 100 for an overseas platform and 50 for a domestic platform. If both improve by 40%, the domestic-to-overseas ratio remains 50%. If the domestic platform improves by 70% and the overseas platform by 30%, the ratio rises to 85 ÷ 130, or approximately 65.4%. Conversely, even if the domestic platform improves by 20%, the ratio falls to 37.5% if the overseas platform improves by 60%. The starting points and growth rates are hypothetical and do not derive from the measured platforms discussed earlier. Whether domestic system improvements translate into catching up depends on timely software optimization for new hardware and the ability to meet quality, energy consumption and response-time requirements after scaling.
 
@@ -167,11 +169,11 @@ When customers move from trials to large-scale purchasing, suppliers must addres
 
 ## 06　Unit service cost and delivery capacity
 
-Lower hardware purchase costs do not always reduce the cost per request for a text inference service. Customers also pay for electricity, migration and operating support. Annual qualifying output from a system depends on actually available operating hours and throughput. The following scenario compares two hypothetical systems, holding model quality, input and output length, concurrency distribution and tail-latency limits constant, then spreading equipment costs across output tokens that meet these requirements.
+Lower hardware purchase costs do not always reduce the cost per request for a text inference service. Customers also pay for electricity, migration and operating support. Annual qualifying output from a system depends on actually available operating hours and throughput. The following scenario compares two hypothetical new purchases from the same starting point, holding model quality, input and output length, concurrency distribution and tail-latency limits constant. Equipment costs are allocated across qualifying output. An owner considering early replacement instead compares future avoidable cash flows: continued operation against new investment, migration and parallel-operation costs, net of proceeds from disposing of existing hardware. Past payments are sunk costs.
 
-**Exhibit 12    Procurement and operating assumptions for two inference systems｜Author's scenario; Unit: RMB thousand, hours, kW, RMB/kWh, tokens per second**
+**Exhibit 12    Procurement and operating assumptions for two inference systems｜Unit: RMB thousand, hours, kW, RMB/kWh, tokens per second**
 
-| Item | Existing system | Domestic candidate |
+| Item | Reference new purchase | Domestic candidate |
 | --- | ---: | ---: |
 | System purchase price / useful life | RMB 1,200 thousand / 3 years | RMB 900 thousand / 3 years |
 | Annual other operating expenses / one-time first-year migration | RMB 200 thousand / 0 | RMB 200 thousand / RMB 100 thousand |
@@ -179,30 +181,36 @@ Lower hardware purchase costs do not always reduce the cost per request for a te
 | Annual operating time under the scenario | 6,000 hours | 6,000 hours |
 | Full-system output meeting service quality and latency requirements | 2,000 tokens/s | 1,500 tokens/s |
 
-The purchase price is spread equally over three years. Facility power includes cooling, while other operating expenses cover standby during non-operating periods and other outlays. Under these assumptions, the existing system produces 2,000 × 3,600 × 6,000, or 43.2 billion qualifying tokens annually; the domestic candidate produces 32.4 billion. These are the author's full-system workload assumptions, distinct from the previous section's per-device offline benchmark results.
+Source: Author's scenario
 
-**Exhibit 13    A lower purchase price can coexist with a higher unit service cost｜Author's scenario; no repeated migration in later years; Unit: RMB per million qualifying output tokens**
+The purchase price is spread equally over three years. Facility power includes cooling, while other operating expenses cover standby during non-operating periods and other outlays. Under these assumptions, the reference system produces 2,000 × 3,600 × 6,000, or 43.2 billion qualifying tokens annually; the domestic candidate produces 32.4 billion. These are the author's full-system workload assumptions, distinct from the previous section's per-device offline benchmark results.
+
+**Exhibit 13    A lower purchase price can coexist with a higher unit service cost｜no repeated migration in later years; Unit: RMB per million qualifying output tokens**
 
 ![Unit service cost for the same workload in year one and after migration](assets/tech-model-cost.en.svg)
 
-The existing system incurs annual equipment cost allocation of RMB 400,000, operating expenses of RMB 200,000 and electricity costs of RMB 48,000, totaling RMB 648,000. This results in a cost of RMB 15.00 per million qualifying tokens. The domestic candidate costs 25% less to purchase but requires RMB 100,000 in first-year migration expenditure, bringing the annual cost to RMB 657,600. This amount is spread over only 32.4 billion tokens, yielding RMB 20.30 per million. After the one-time migration is completed, its unit cost falls to RMB 17.21. Suppliers who can reuse the same software for a subsequent customer can reduce repeated migration effort. Further narrowing the cost gap requires increasing qualifying output per unit of time.
+Source: Author's scenario; inputs are in Exhibit 12.
 
-**Exhibit 14    Cost parity and on-time delivery require different conditions｜Author's scenario; Unit: tokens per second, hours, billion tokens, RMB per million tokens**
+The reference new purchase incurs annual equipment cost allocation of RMB 400,000, operating expenses of RMB 200,000 and electricity costs of RMB 48,000, totaling RMB 648,000. This results in a cost of RMB 15.00 per million qualifying tokens. The domestic candidate costs 25% less to purchase but requires RMB 100,000 in first-year migration expenditure, bringing the annual cost to RMB 657,600. This amount is spread over only 32.4 billion tokens, yielding RMB 20.30 per million. After the one-time migration is completed, its unit cost falls to RMB 17.21. Suppliers who can reuse the same software for a subsequent customer can reduce repeated migration effort. Further narrowing the cost gap requires increasing qualifying output per unit of time.
+
+**Exhibit 14    Cost parity and on-time delivery require different conditions｜Unit: tokens per second, hours, billion tokens, RMB per million tokens**
 
 | Decision question | Constraint | Required outcome |
 | --- | --- | --- |
-| Reach the existing system's unit cost in the first year | 6,000 operating hours annually; target RMB 15.00 per million tokens | Full-system throughput of at least approximately 2,030 tokens/s |
-| Reach the same unit cost after migration | Annual cost falls from RMB 657,600 to RMB 557,600 | At least approximately 1,721 tokens/s |
-| Deliver the same 43.2 billion tokens in year one | Domestic candidate remains at 1,500 tokens/s with additional operating hours available | Requires 8,000 hours; first-year unit cost approximately RMB 15.67 |
+| Reach the reference system's unit cost in the first year | 6,000 operating hours annually; target RMB 15.00 per million tokens | Full-system throughput of at least approximately 2,030 tokens/s |
+| Reach the same unit cost after migration | Annual cost falls from RMB 657,600 to RMB 557,600 | At least approximately 1,721 tokens/s (cost parity only) |
+| Deliver the same 43.2 billion tokens in year one | Domestic candidate stays at 1,500 tokens/s; work is deferrable and extra hours available | Requires 8,000 hours; first-year unit cost approximately RMB 15.67 |
 | Available operating time remains limited to 6,000 hours | Domestic candidate remains at 1,500 tokens/s | Only 32.4 billion tokens delivered, a shortfall of 10.8 billion |
 
-The domestic candidate's first-year cost-parity throughput exceeds the existing system's 2,000 tokens per second because its first-year total cost is slightly higher. If it can operate for 2,000 more hours while meeting latency requirements, annual electricity expense increases to RMB 76,800 and total first-year cost reaches RMB 676,800, while annual output reaches 43.2 billion tokens. With 8,760 hours in the year, this schedule leaves only 760 hours for maintenance or inactivity. Available machine time, peak-hour queues and power supply must therefore be validated first. If the workload must be completed in 6,000 hours, the full cost of acquiring additional equipment, networking and power must be assessed separately.
+Source: Author's scenario
+
+Delivering 43.2 billion qualifying tokens within 6,000 hours at no more than RMB 15 per million requires both the volume and cost thresholds. Cost parity alone needs 2,030 tokens/s in year one or 1,721 thereafter. At the latter rate, 1,721 × 3,600 × 6,000 yields only 37.1736 billion tokens. The volume threshold is 2,000 tokens/s, so meeting both requirements takes at least 2,030 in year one and 2,000 thereafter. At the original 1,500 tokens/s, 8,000 operating hours raise electricity cost to RMB 76,800 and first-year total cost to RMB 676,800 while delivering 43.2 billion tokens; this schedule applies to deferrable or time-shiftable work. Only 760 of 8,760 annual hours remain for maintenance or idle time. Live services must meet peak concurrency and latency at the time users submit requests; spare machine time later does not recover missed deadlines. If peak capacity is insufficient, assess the full cost of additional equipment, networking and power.
 
 ## 07　Priorities for domestic substitution by stage
 
 For buyers, longer delivery times, rising prices or changes in the scope of available supply increase the value of identifying a second supplier. Reliable supply also depends on technology, financing and service. Investment should correspond to the evidence available at each stage: products that already receive volume orders can be qualified with more customers or lines, while products still being sampled are better suited to a pilot that can be discontinued.
 
-**Exhibit 15    Criteria for advancing different supply chain segments｜Author's recommendations**
+**Exhibit 15    Criteria for advancing different supply chain segments**
 
 | Segment | Near-term actions | Conditions for advancing |
 | --- | --- | --- |
@@ -210,6 +218,8 @@ For buyers, longer delivery times, rising prices or changes in the scope of avai
 | Advanced processes, HBM and new packaging | Jointly qualify a complete product, recording design, memory, packaging and testing results separately | Successive batches meet the agreed specifications; the system customer has accepted delivery and after-sales support and further supply are feasible |
 | Text inference and enterprise applications | Begin with real workloads using lawfully accessible data and manageable request volumes; compare output quality, latency, energy and migration effort on both systems | Consistently meet standards during actual peak demand, with unit cost and expansion spending within the purchasing budget |
 | Long-duration general-purpose training | Test model convergence, cluster stability, communication overhead and recovery early; expand in stages while retaining a reference solution | Larger training runs continue to meet the same target quality, supported by verifiable schedules, power and maintenance plans |
+
+Source: Author's recommendations
 
 For industrial customers, the quickest gains generally start with existing procurement contracts. Identify the specific components that would be most difficult to replenish following a disruption, and reserve shared qualification windows for alternatives. Software and accelerator suppliers can create value beyond their initial large-scale demonstrations by investing in reusable software, failure records and customer acceptance tools. These can lower deployment costs for the second customer and help buyers determine expansion timing based on real operating evidence.
 
@@ -229,7 +239,7 @@ Domestic suppliers need to demonstrate sustained delivery after securing trial o
 
 **Third, the relative AI computing gap varies by workload, and actual service costs will affect the scope for adoption.** In the DeepInfer offline decoding benchmark, Ascend 950DT per-device throughput was approximately 87% of SM100 at 16 requests per replica, but approximately 36% at 256 requests per replica. High-concurrency workloads warrant close assessment of actual service speed, energy and software efficiency. Shipments of NVIDIA's Vera Rubin have already begun, with overseas platforms continuing to advance. [\[17\]](#user-content-ref-17)[\[35\]](#user-content-ref-35)[\[32\]](#user-content-ref-32)
 
-In the illustrative cost scenario, even with a 25% lower system purchase price, the domestic candidate's first-year cost was RMB 20.30 per million qualifying output tokens, versus RMB 15.00 for the existing system. The unit cost after migration was RMB 17.21. Given 6,000 annual operating hours, parity requires qualifying throughput to rise from 1,500 tokens per second to approximately 2,030 in the first year or 1,721 in subsequent years. At the original throughput, delivering the same volume requires 8,000 hours, leaving only 760 hours a year for maintenance or inactivity; the first-year unit cost remains approximately RMB 15.67 per million qualifying output tokens. Adoption can therefore be expanded first where quality, delivery schedules and unit cost have passed acceptance requirements, with software reuse gradually reducing deployment cost for additional customers.
+In the same-start new-purchase scenario, the domestic candidate costs 25% less up front, yet first-year service cost is RMB 20.30 per million qualifying tokens versus RMB 15.00 for the reference system. After migration, the candidate costs RMB 17.21 per million. Delivering 43.2 billion qualifying tokens in 6,000 hours at or below RMB 15 per million requires at least 2,030 tokens/s in year one and 2,000 thereafter. At the original throughput, time-flexible work requires 8,000 hours, leaving only 760 hours for maintenance or inactivity; first-year unit cost is about RMB 15.67 per million. Separately verify live peak concurrency and tail latency. Expand deployments that pass quality, delivery and unit-cost acceptance together, using software reuse to reduce deployment costs for subsequent customers.
 
 ### Future outlook
 
@@ -243,7 +253,7 @@ The following three periods are observation windows in which progress should be 
 
 ### Decisions and monitoring indicators
 
-**Exhibit 16    Developments that could change procurement and industry investment｜Author's monitoring framework**
+**Exhibit 16    Developments that could change procurement and industry investment**
 
 | Question | Information and review milestones | Decision triggers |
 | --- | --- | --- |
@@ -251,6 +261,8 @@ The following three periods are observation windows in which progress should be 
 | Can domestic supply be sustained? | Quarterly review of customer acceptance, repeat purchases, actual shipments, spare parts and service timelines by product | Increase second-source purchases for products with reliable deliveries; keep products in qualification at limited quantities, without early annual commitments |
 | Is the computing gap narrowing or widening? | Retest the same workloads with each hardware or software upgrade; record peak concurrency, training completion time, energy use and actual customer usage separately | Move resources from trials to production services only once the target workload meets requirements at an acceptable unit cost |
 | What is driving improvement? | Separate growth in actual usage, existing customer repeat orders, price changes and product mix; monitor inventory, collections and after-sales service | Reassess capacity plans and cash budgets if growth mainly reflects prices or one-time stockpiling |
+
+Source: Author's monitoring framework
 
 China's semiconductor industry can build sustained supply from products with completed customer acceptance, while directing R&D toward constraints in complementary inputs needed for advanced products. As effective throughput increases for the same workload, unit service cost declines and repeat purchases materialize, new investment can gradually translate into durable industry competitiveness.
 

@@ -28,15 +28,12 @@ Two decisions follow. A customer needs a reproducible system benefit large enoug
 
 DENSO identified the Lexus RZ as the first application of its SiC traction inverter in 2023. In a specific cruising test, it reported inverter losses of less than half those of the silicon version. The denominator was the original inverter loss, not the energy used to drive the car. In a later RZ update Lexus changed the battery, inverter, motor and mechanical drive together. Range changes therefore belong to the revised vehicle as a whole. [1][2]
 
-Voltage architecture has its own economics. Delivering 150 kW of ideal DC power requires 375 A at 400 V but 187.5 A at 800 V. In a conductor with the same 10 mΩ resistance, dissipation falls from 1.406 to 0.352 kW. This effect follows from halving the current, independently of the switch material. XPENG offered an 800 V SiC platform and 5C batteries across all trims of its new European G6 and G9, demonstrating platform reuse. Charging speed also depends on the battery and charger. [3]
+Voltage architecture and semiconductor material contribute in different ways. Delivering 150 kW of ideal DC power takes 375 A at 400 V and 187.5 A at 800 V. Loss in a 10 mΩ conductor falls from 1.406 to 0.352 kW because the current halves. The new European XPENG G6 and G9 use 800 V SiC platforms and 5C batteries across their trims, establishing a shared voltage and technology approach. Reuse of a particular component or validation requires customer confirmation of the part number, transferable qualification scope and production schedule. Charging speed also depends on the battery and charger. [3]
 
 ### Higher voltage lowers conductor losses at the same power
 Unit: conductor loss in kW at 150 kW DC transfer
 
-| DC voltage | Power | Current | Resistive loss |
-| --- | --- | --- | --- |
-| 400 | 150 | 375 | 1.406 kW |
-| 800 | 150 | 187.5 | 0.352 kW |
+![Higher voltage lowers conductor losses at the same power](assets/chart-01.en.svg)
 
 Source: Author’s scenario: both conductors have 10 mΩ resistance; I=P/V and loss=I²R. Not a vehicle measurement.
 
@@ -71,12 +68,7 @@ A server supply must sustain a specified output. TI measured a GaN power-factor-
 ### Front-end heat loss at selected server loads
 Unit: loss in W; labels show kW output
 
-| Output (kW) | Loss (W) |
-| --- | --- |
-| 0.176 | 7.18 |
-| 0.711 | 9.66 |
-| 1.589 | 17.24 |
-| 3.538 | 53 |
+![Front-end heat loss at selected server loads](assets/chart-02.en.svg)
 
 Source: [6] TIDT369B, Table 4-2; loss = measured input less output. Output labels rounded.
 
@@ -86,7 +78,7 @@ The measurement bypassed the relay and certain bypass switches and excluded the 
 
 The price a buyer can pay for efficiency depends on actual use. In a scenario with 2 kW of continuous output, a reference complete supply is 96.0% efficient and a candidate is 97.5% efficient. Their input draws are 2.0833 kW and 2.0513 kW, a difference of about 32.05 W. These are assumed system efficiencies, independent of the front-end bench measurements above.
 
-Assume electricity costs USD 0.12/kWh, the candidate costs USD 50 more up front, the service period is three years and the discount rate is 8%. Both units are off outside the stated hours. At 5,000 hours per year, annual savings are about 160.26 kWh. Discounting each year’s bill reduction at year-end gives USD 49.56, leaving USD 0.44 unrecovered. The first whole-hour schedule to clear the premium is 5,045 hours per year.
+Assume electricity costs USD 0.12/kWh, the candidate costs USD 50 more, the service period is three years and the discount rate is 8%. Both units are off outside the stated hours, and bill savings are discounted at each year-end. At constant 2 kW output over 5,000 hours annually, energy savings are about 160.26 kWh per year and USD 49.56 in three-year present value, just USD 0.44 short of the premium. Small measurement errors or tariff changes can reverse the decision. The 5,045 whole-hour threshold applies to this fixed load, tariff and usage scenario.
 
 ### The purchase premium supported by energy savings
 Unit: per unit; hours, kWh and USD
@@ -99,7 +91,7 @@ Unit: per unit; hours, kWh and USD
 
 Source: Author’s scenario: annual kWh saved = output × (1/reference efficiency − 1/candidate efficiency) × hours.
 
-A unit running 8,000 hours a year can justify about USD 79.30 on energy alone. At 2,000 hours the ceiling is USD 19.82. Buyers can add separately verified benefits from cooling, rack space or reliability. Fan electricity already included in the measured wall-input difference should be counted only once.
+Under the same constant-load assumptions, 8,000 annual hours support about USD 79.30 of premium and 2,000 hours support about USD 19.82. For an actual rack, measure both complete units at matching input voltage, environment and output loads. For each load and tariff interval, multiply the measured input-power difference by hours and the applicable electricity price, sum the savings, and discount over three years. Measure standby draw separately and count fan savings only once when included in wall-input differences. Total uptime is only part of the duty-cycle record; compare the resulting savings present value with the actual premium.
 
 ## 06 The break-even volume for design validation
 
@@ -157,7 +149,7 @@ The two companies report in different currencies, periods and business mixes. In
 
 ## 08 Outlook: platform reuse, operating load and saleable output
 
-The strongest evidence for traction SiC is a named production vehicle, use across model variants and an identified device supply relationship. What matters next is whether the follow-on vehicle retains the design, which trims use it and how many devices the supplier actually ships. Reuse spreads an existing validation bill over more vehicles. A narrower trim mix or second source reduces the incumbent’s expected deliveries. [1][3][4]
+Evidence for traction SiC comes from identified production vehicles, reported platform configurations and device-supply relationships. The two XPENG 800 V SiC models establish a common technical approach. Shared qualification cost requires customer confirmation of the same part or transferable certification, and a corresponding production schedule. Track follow-on trims, confirmed supplier allocation and deliveries; if the customer reduces trim coverage or adds a second source, revise volume using actual allocation. [1][3][4]
 
 GaN creates value at different points. In a portable adapter, space and useful port combinations are visible product attributes. In a server supply, a premium is recoverable only to the extent that the complete unit saves money under the operator’s actual load. Automotive AC charging already has issuer-reported production uses; the next questions are repeat volume and light-load efficiency in the customer’s thermal environment. [5][6][7][9]
 
@@ -166,8 +158,8 @@ Unit: by decision
 
 | Decision | Evidence to request | Signal to revise |
 | --- | --- | --- |
-| Traction | Follow-on trims and sourcing share | Premium trims only or dual source: lower volume |
-| Server supplies | Full-system tests and hours at load | Below payback hours: reduce premium |
+| Traction | Follow-on trims, same part or transferable qualification, schedule and supplier allocation | Premium trims only or dual source: lower volume |
+| Server supplies | Measured complete-unit input by load, tariff and hours | Savings PV below premium: reduce acceptable price |
 | On-board charging | Volume orders and warranty returns | Repeat deliveries and target losses: extend design |
 | New line | Qualified output, bookings and capex | Weak orders or slower collections: stage capacity |
 

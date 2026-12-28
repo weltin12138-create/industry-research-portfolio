@@ -1,11 +1,11 @@
 power-semiconductors
-02|车型上采用碳化硅电驱是客户导入的证据，跨车型沿用同一设计才有机会进一步分摊验证成本。|A vehicle using a silicon-carbide drive demonstrates design adoption. Reusing that design across models spreads qualification cost further.
+02|两款车型共用800 V SiC技术路线；同料号、可沿用认证和实际排产才决定验证费用的复用机会。|A shared 800 V SiC approach is disclosed; spreading validation cost requires confirmed parts, transferable qualification and production schedules.
 03|车载充电器在不同负载点的效率不同，单一峰值无法说明常用工况下的节能幅度。|An onboard charger has different efficiencies at different loads. Its peak value does not measure savings in normal use.
 05|服务器电源能否收回溢价，取决于实际运行负载、时长和当地电价。|A server power supply earns back its premium through the customer’s actual load profile, operating hours and electricity tariff.
 M|区分量产车型、参考设计与测试样机，再按客户使用条件测算节能回收和验证门槛。|Separate production vehicles, reference designs and test units, then model energy payback and qualification thresholds under customer operating conditions.
 hbm-advanced-dram
 01|服务器所需HBM由加速器数量和单卡配置共同决定；卡数不变，更换容量配置仍会改变内存需求。|Server HBM demand depends on accelerator count and memory per device. Changing capacity alters demand even with the same card count.
-03|在9,600堆订单的示例中，85%通过率导致675堆缺口；补齐交付既需要更多后段名额，也需要额外合格基底。|In the illustrative 9,600-stack order, an 85% pass rate leaves 675 stacks short. Closing the gap requires additional backend slots and qualified base dies.
+03|在9,600堆订单示例中，85%固定通过率下的最小产能要求需以真实批次良率、预留量及备用余量核实后才能承诺交期。|For 9,600 stacks, minimum capacity at a fixed 85% pass rate must be checked against actual lot yield, reserved capacity and spare allowance before committing.
 06|供应商长期协议覆盖的产品、期限及产能口径各不相同，采购时应落到指定型号和交期。|Long-term agreements cover different products, periods and capacity definitions. Buyers need commitments for the required stack and delivery date.
 M|由服务器配置折算堆栈和裸片需求，对照供应商披露，并测试良率和瓶颈。|Translate server configurations into stack and die requirements, reconcile supplier disclosures, and test yield and capacity bottlenecks.
 warehouse-mobile-robots

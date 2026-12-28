@@ -145,12 +145,12 @@
       "paragraphs": {
         "zh": [
           "电装2023年公布，雷克萨斯RZ采用的电驱总成装入了其SiC逆变器。在公司指定的巡航测试中，该逆变器的损耗低于硅器件方案的一半。这里比较的是逆变器原有的损耗，不是驱动车辆所需的全部电量。到后续车型更新时，雷克萨斯同时改进了电池、逆变器、电机及机械传动；新车型的续航变化来自整套系统。[1][2]",
-          "电压架构和半导体材料也有各自的贡献。以150 kW的理想直流传输为例，400 V电路需要375 A，800 V只需要187.5 A；同一段电阻为10 mΩ的导体，其电阻损耗从1.406 kW降至0.352 kW。这个差异来自电流减半，与换用了哪种半导体无关。小鹏在欧洲发布的新款G6和G9全系配备800 V SiC平台和5C电池，说明平台设计可以跨车型复用；快充速度则同时取决于电池和充电设施。[3]",
+          "电压架构和半导体材料各有贡献。以150 kW的理想直流传输为例，400 V电路需要375 A，800 V只需要187.5 A；同一段10 mΩ导体的电阻损耗由1.406 kW降至0.352 kW，原因是电流减半。小鹏欧洲新款G6和G9全系均采用800 V SiC平台与5C电池，说明两款车型的电压和技术路线一致。确认具体部件与验证是否可以跨车型复用，还需向客户核实料号、可沿用的认证范围及对应排产。充电速度同时取决于电池与充电设施。[3]",
           "平台电压也不是器件的耐压规格。博格华纳下一代800 V逆变器平台采用Wolfspeed的1,200 V技术，供货双方在2026年10月公布多年协议。该协议说明了客户、平台和器件三者的对应关系。采购量仍应由车型实际排产、供应商分配比例和每台装用数量来核实。[4]"
         ],
         "en": [
           "DENSO identified the Lexus RZ as the first application of its SiC traction inverter in 2023. In a specific cruising test, it reported inverter losses of less than half those of the silicon version. The denominator was the original inverter loss, not the energy used to drive the car. In a later RZ update Lexus changed the battery, inverter, motor and mechanical drive together. Range changes therefore belong to the revised vehicle as a whole. [1][2]",
-          "Voltage architecture has its own economics. Delivering 150 kW of ideal DC power requires 375 A at 400 V but 187.5 A at 800 V. In a conductor with the same 10 mΩ resistance, dissipation falls from 1.406 to 0.352 kW. This effect follows from halving the current, independently of the switch material. XPENG offered an 800 V SiC platform and 5C batteries across all trims of its new European G6 and G9, demonstrating platform reuse. Charging speed also depends on the battery and charger. [3]",
+          "Voltage architecture and semiconductor material contribute in different ways. Delivering 150 kW of ideal DC power takes 375 A at 400 V and 187.5 A at 800 V. Loss in a 10 mΩ conductor falls from 1.406 to 0.352 kW because the current halves. The new European XPENG G6 and G9 use 800 V SiC platforms and 5C batteries across their trims, establishing a shared voltage and technology approach. Reuse of a particular component or validation requires customer confirmation of the part number, transferable qualification scope and production schedule. Charging speed also depends on the battery and charger. [3]",
           "The platform voltage is not the device rating. An October 2026 agreement names Wolfspeed’s 1,200 V technology for BorgWarner’s next-generation 800 V inverter platform. That links a customer, a platform and a technology. Translating it into purchases requires a vehicle production schedule, the supplier’s allocated share and the number of devices per vehicle. [4]"
         ]
       },
@@ -447,13 +447,13 @@
       "paragraphs": {
         "zh": [
           "效率改善能省多少钱，取决于买电的人怎样使用设备。设某客户比较两台整机，在相同的2 kW连续输出点，基准方案效率为96.0%，候选方案为97.5%。它们需要的输入功率分别为2.0833 kW和2.0513 kW，差约32.05 W。两项效率都是示例假设，与上一节的前级台架数据独立。",
-          "设电价为0.12美元/kWh，候选整机一次性贵50美元，使用三年，折现率为8%；两台设备除设定时间外均关闭，各年节省的电费按年末计。每年运行5,000小时能少用约160.26 kWh，三年电费节省现值为49.56美元，仍比购置差价少0.44美元。若按整小时计，运行时间至少为每年5,045小时，才可仅凭节电收回差价。",
-          "这条门槛说明同一方案可能值得卖给一类客户，却不适合另一类。年运行8,000小时的客户可承受约79.30美元的溢价；2,000小时的客户最多约19.82美元。若采购方另有风扇降速、机架扩容或保修收益，可以按实测值单列，但不能把已经包含在整机输入差额中的风扇节电再算一次。"
+          "设电价为0.12美元/kWh，候选整机一次性贵50美元，使用三年，折现率为8%；两台设备除设定时间外均关闭，各年节省的电费按年末计。在相同2 kW恒定输出下，每年运行5,000小时能少用约160.26 kWh，三年节电现值为49.56美元，距购置差价仅0.44美元，微小的测量误差或电价变化就可能改变结果。按上述固定负载、电价及使用假设，整小时回收门槛为每年5,045小时。",
+          "同一恒载示例下，每年运行8,000小时的客户可承受约79.30美元溢价；2,000小时的客户约为19.82美元。实际机架应在相同输入电压、环境和输出负载下逐档实测两台整机输入功率，将各档运行小时对应到实际分时电价，用各档功率差×使用时长×电价相加，再折现三年。待机及非工作功耗另行计量，风扇能耗已含在整机输入差额中则只计算一次。设备全年开机时间只是工况记录的一部分，采购上以这套积分后的节电现值和实际购置溢价比较。"
         ],
         "en": [
           "The price a buyer can pay for efficiency depends on actual use. In a scenario with 2 kW of continuous output, a reference complete supply is 96.0% efficient and a candidate is 97.5% efficient. Their input draws are 2.0833 kW and 2.0513 kW, a difference of about 32.05 W. These are assumed system efficiencies, independent of the front-end bench measurements above.",
-          "Assume electricity costs USD 0.12/kWh, the candidate costs USD 50 more up front, the service period is three years and the discount rate is 8%. Both units are off outside the stated hours. At 5,000 hours per year, annual savings are about 160.26 kWh. Discounting each year’s bill reduction at year-end gives USD 49.56, leaving USD 0.44 unrecovered. The first whole-hour schedule to clear the premium is 5,045 hours per year.",
-          "A unit running 8,000 hours a year can justify about USD 79.30 on energy alone. At 2,000 hours the ceiling is USD 19.82. Buyers can add separately verified benefits from cooling, rack space or reliability. Fan electricity already included in the measured wall-input difference should be counted only once."
+          "Assume electricity costs USD 0.12/kWh, the candidate costs USD 50 more, the service period is three years and the discount rate is 8%. Both units are off outside the stated hours, and bill savings are discounted at each year-end. At constant 2 kW output over 5,000 hours annually, energy savings are about 160.26 kWh per year and USD 49.56 in three-year present value, just USD 0.44 short of the premium. Small measurement errors or tariff changes can reverse the decision. The 5,045 whole-hour threshold applies to this fixed load, tariff and usage scenario.",
+          "Under the same constant-load assumptions, 8,000 annual hours support about USD 79.30 of premium and 2,000 hours support about USD 19.82. For an actual rack, measure both complete units at matching input voltage, environment and output loads. For each load and tariff interval, multiply the measured input-power difference by hours and the applicable electricity price, sum the savings, and discount over three years. Measure standby draw separately and count fan savings only once when included in wall-input differences. Total uptime is only part of the duty-cycle record; compare the resulting savings present value with the actual premium."
         ]
       },
       "exhibits": [
@@ -810,12 +810,12 @@
       },
       "paragraphs": {
         "zh": [
-          "现有案例表明，SiC在车用牵引中的较强证据来自有名称的车型、跨车型的平台配置及器件供货关系。下一步最有价值的信息，是后续量产车型是否继续采用、采用在哪些配置、供应商实际出货了多少。如果同一电驱设计能跨车型复用，已支付的验证费用可由更多车辆分担；如果客户缩减配置或启用第二货源，就应调低原供应商的预计交付量。[1][3][4]",
+          "SiC车用牵引的证据来自具体量产车型、已披露的平台配置与器件供货关系。小鹏两款800 V SiC车型反映共同技术路线，实际复用验证费用须由客户确认同一部件或可沿用的认证范围，并有对应量产排产。后续应观察车型配置、已确认的供应份额与实际交付；若客户缩减配置或引入第二来源，供应商应据实际分配重新估算销量。[1][3][4]",
           "GaN的机会取决于价值落在哪一层。在便携充电器上，更小的空间和更合用的接口组合可以直接体现在成品规格中；在服务器上，足以收回溢价的是整机在客户运行时段内节省的电费。在车载交流充电中，已有车企供应链披露量产应用，下一步应核对目标平台的持续出货和客户环境下的低负载效率。[5][6][7][9]",
           "对准备扩产的供应商，分阶段投入比按客户导入数量一次性建设更有依据。首阶段以关键工况测试和量产资格为条件；第二阶段在客户排产与售价明确后，核算可售良品是否越过项目收支平衡线；扩建时再比较现有合格产线的排产、积压和现金回收。如果设计项目在增多而空置成本仍高，优先盘活既有产线比新增设备更能改善单位成本。"
         ],
         "en": [
-          "The strongest evidence for traction SiC is a named production vehicle, use across model variants and an identified device supply relationship. What matters next is whether the follow-on vehicle retains the design, which trims use it and how many devices the supplier actually ships. Reuse spreads an existing validation bill over more vehicles. A narrower trim mix or second source reduces the incumbent’s expected deliveries. [1][3][4]",
+          "Evidence for traction SiC comes from identified production vehicles, reported platform configurations and device-supply relationships. The two XPENG 800 V SiC models establish a common technical approach. Shared qualification cost requires customer confirmation of the same part or transferable certification, and a corresponding production schedule. Track follow-on trims, confirmed supplier allocation and deliveries; if the customer reduces trim coverage or adds a second source, revise volume using actual allocation. [1][3][4]",
           "GaN creates value at different points. In a portable adapter, space and useful port combinations are visible product attributes. In a server supply, a premium is recoverable only to the extent that the complete unit saves money under the operator’s actual load. Automotive AC charging already has issuer-reported production uses; the next questions are repeat volume and light-load efficiency in the customer’s thermal environment. [5][6][7][9]",
           "For capacity decisions, stage the investment. First establish performance at the critical operating points and product qualification. Once the customer discloses a schedule and negotiates a price, test whether saleable units can recover the project cost. Before expanding the factory, compare qualified-line bookings, available capacity and cash collections. If design activity rises while underutilisation remains costly, filling an existing line can do more for unit economics than adding another one."
         ]
@@ -847,13 +847,13 @@
             "zh": [
               [
                 "牵引平台",
-                "后续车型的配置与供应份额",
+                "后续车型配置、同料号/可沿用认证、排产及供应份额",
                 "仅高配保留或转为双供：下调销量"
               ],
               [
                 "服务器电源",
-                "整机实测及负载小时",
-                "低于节电门槛：降低可接受溢价"
+                "两整机各负载输入功率、分时电价及使用时间",
+                "节电现值低于溢价：降低可接受价格"
               ],
               [
                 "车载充电",
@@ -869,13 +869,13 @@
             "en": [
               [
                 "Traction",
-                "Follow-on trims and sourcing share",
+                "Follow-on trims, same part or transferable qualification, schedule and supplier allocation",
                 "Premium trims only or dual source: lower volume"
               ],
               [
                 "Server supplies",
-                "Full-system tests and hours at load",
-                "Below payback hours: reduce premium"
+                "Measured complete-unit input by load, tariff and hours",
+                "Savings PV below premium: reduce acceptable price"
               ],
               [
                 "On-board charging",

@@ -513,12 +513,12 @@
         "zh": [
           "一颗加速器需要的HBM齐套后，才能进入后续集成。测试设备供应商爱德万说明，DRAM和逻辑基底分别经过晶圆测试，完成堆叠后还要再测；客户对温度和测试项目的要求也会改变所需工时。供应商要承诺某个月的交期，需要同时检查合格裸片、逻辑基底和当月可完成的堆叠测试数量。[7]",
           "设一个已经通过客户型号认证的36GB 12层堆栈，某期订单为9,600堆。假定期内有14.4万片已筛选的DRAM裸片，足够组装12,000堆；合格基底只有11,000片，堆叠及测试的工时则仅够处理10,500堆。最小的数决定投产上限。若投产后有90%通过最终检测，能交付9,450堆，短缺150堆、合5,400GB。裸片此前已经筛选，因此无需再乘一次前道良率。[4][7]",
-          "保持10,500个投产名额，最终通过率至少须达到9,600÷10,500，即91.43%；维持90%通过率，则至少需要10,667个名额，比原计划多167个。若通过率降至85%，所需名额增至11,295个，须同时增加795个堆叠及测试名额和295片合格基底。即使后段名额充足，原有11,000片基底也只能支持交付9,350堆，由此形成第二道瓶颈。"
+          "保持10,500个投产名额，最终通过率至少须达到9,600÷10,500，即91.43%；若通过率为90%，最低投产名额为10,667个，较基准多167个。若通过率降为85%，需要至少11,295个投产名额，11,295×85%=9,600.75，按完整堆取整可交付9,600堆。相对基准，最低需增加795个堆叠及测试名额和295片合格基底；原有11,000片基底在85%通过率下仅能支持9,350堆。这些是固定通过率下的最低测算值。确认交期前，应取得指定型号连续批次的实际通过率和当期预留名额，并按有证据支持的较低通过率重算或留出备用余量。"
         ],
         "en": [
           "An accelerator can move to integration only when its required HBM is available. Advantest describes separate wafer tests for the DRAM and logic base, followed by tests on the bonded stack. Customer-specific temperatures and test conditions can change the time required. A supplier promising a delivery month needs to reconcile screened dies, logic bases and the number of stacks that assembly and test can process in that month. [7]",
           "Consider an illustrative order for 9,600 customer-qualified 36GB, 12-high stacks in one period. Suppose 144,000 screened DRAM dies can form 12,000 stacks. Only 11,000 qualified logic bases are available, and assembly and test can process 10,500 stacks. The smallest of the three determines starts. A 90% final pass rate delivers 9,450 stacks, leaving 150 stacks or 5,400GB unfilled. Applying front-end yield again would double-count losses already screened out. [4][7]",
-          "At 10,500 starts, the final pass rate must reach 9,600 ÷ 10,500, or 91.43%. At a 90% pass rate, the minimum is 10,667 starts, 167 more than planned. At an 85% pass rate, the requirement rises to 11,295 starts: 795 additional assembly-and-test slots and 295 additional qualified logic bases. Even with enough assembly-and-test slots, the original 11,000 bases support only 9,350 good stacks, creating a second bottleneck."
+          "At 10,500 starts, the final pass rate must reach 9,600 ÷ 10,500, or 91.43%. At 90%, the minimum is 10,667 starts, 167 more than planned. At 85%, at least 11,295 starts are needed: 11,295 × 85% = 9,600.75, or 9,600 whole good stacks. This requires a minimum of 795 additional assembly-and-test slots and 295 qualified bases relative to the base case. The original 11,000 bases support 9,350 good stacks at that pass rate. These are minimum quantities at fixed pass rates. Before confirming delivery, obtain actual pass rates across consecutive lots of the specified part and reserved slots for the period, then recalculate at a lower evidenced rate or allow spare capacity as needed."
         ]
       },
       "exhibits": [
@@ -553,8 +553,8 @@
             9975
           ],
           "source": {
-            "zh": "[4][7] 提供12层规格和工序依据；数量与通过率为作者假设。当前投产上限为10,500堆；扩产还需匹配合格基底及裸片。",
-            "en": "[4][7] Stack design and test stages. Counts and pass rates are assumptions. Current starts = 10,500; expansion also requires qualified bases and dies."
+            "zh": "[4][7] 提供12层规格和工序依据；数量与通过率为作者假设。当前投产上限为10,500堆；扩产还需匹配合格基底及裸片。 虚线代表订单要求，与情景合格产出分开。",
+            "en": "[4][7] Stack design and test stages. Counts and pass rates are assumptions. Current starts = 10,500; expansion also requires qualified bases and dies. Dashed line marks demand separately from the modeled output."
           },
           "columns": {
             "zh": [
@@ -604,7 +604,8 @@
               ]
             ]
           },
-          "after": 2
+          "after": 2,
+          "chart_design": "three actual-output scenario bars plus separate dashed order-demand reference at 9600; integer stack axis 0–10000"
         }
       ]
     },
@@ -991,13 +992,13 @@
       "paragraphs": {
         "zh": [
           "到2026年12月，AWS已有面向用户的HBM4系统，美光和SK海力士也都确认HBM4出货进展。与此同时，更高密度产品仍有多条验证路线。美光称2027自然年的HBM约定价格与数量均已确定；SK海力士称长期协议覆盖2027年至2028年总产能的一半以上。前者针对美光HBM，后者针对SK海力士总产能，两项数字反映的都是供货承诺，落到单个机型仍需合格堆栈和明确交期。[2][3][6][8]",
-          "对采购方，当前可执行的做法是按月记录每个型号的需求、可开工堆数和已检合格堆数，再核实客户是否接受替代型号。在前述9,600堆的订单中，85%通过率会留下675堆未交，而95%通过率会多出375堆可供调配。在承压情景下，应同步落实增加的795个后段名额和295片合格基底，保证两个工序的供应衔接。",
-          "对扩产方，近期值得追踪的是HBM4出货能否跨过前代、48GB及HBM4E能否由样品转入稳定交付。更远期的厂房应分阶段计入：美光计划在纽约州马西投入250亿美元，先利用现有洁净室，于2028年建立研发及小批量试产线；新厂计划自2031年起支持HBM生产。若产品切换推迟而DDR需求仍强，可将部分尚未锁定的晶圆留给普通DRAM；若堆栈和客户认证都已就绪，再把增量预算投向真正限制交期的工序。[6][8][15]"
+          "对采购方，按月记录指定型号的需求、可开工堆数和最终合格堆数，并确认客户已认可的替代型号。9,600堆订单示例中，85%通过率会留下675堆缺口，而95%通过率会多出375堆。在85%的固定比率下，增加795个后段名额及295片基底恰好达到整堆交付的最低测算要求；实际承诺需要以同型号连续批次的实测良率、客户预留量及必要的备用余量为依据。",
+          "对扩产方，HBM4能否超过前代、48GB及HBM4E能否从样品转向稳定交付，是值得核实的换代信号。采购方上调新代排产则要依据指定料号或客户已验证替代料的验收、落实给该客户的分配量和交期。更远期的厂房应分阶段计入：美光计划在纽约州马西投入250亿美元，先利用现有洁净室，于2028年建立研发及小批量试产线；新厂计划自2031年起支持HBM生产。若产品切换推迟而DDR需求仍强，可将尚未锁定的晶圆留给普通DRAM；若堆栈和客户认证都已就绪，再把增量预算投向限制交期的工序。[6][8][15]"
         ],
         "en": [
           "By December 2026, AWS offered commercial HBM4 configurations, and both Micron and SK hynix had reported progress in HBM4 shipments. Higher-density parts were still moving through distinct qualification paths. Micron said its 2027 HBM pricing and volumes were finalized; SK hynix reported long-term contracts covering more than half of total 2027–28 production capacity. The first statement is specific to Micron’s HBM; the second covers SK hynix’s total capacity. A delivery commitment for a particular system still requires qualified parts and a date. [2][3][6][8]",
-          "Buyers can track three monthly figures for each part: required stacks, available starts and stacks passing final test. They also need to establish whether the customer will accept an alternative. In the 9,600-stack example, an 85% pass rate leaves 675 stacks unfilled, while 95% makes 375 stacks available beyond the order. In the stress case, securing the 795 additional assembly-and-test slots and 295 additional qualified bases together aligns the two supply steps.",
-          "For producers, the near-term tests are whether HBM4 overtakes its predecessor on the announced measure and whether 48GB parts and HBM4E progress from samples to repeatable shipments. More distant assets have separate dates. Micron plans to invest US$25bn in Marcy, New York. It aims to establish R&D and a low-volume pilot line in an existing cleanroom by 2028; its new facility is expected to support HBM production beginning in 2031. If qualification slips while DDR demand holds, uncommitted wafers can remain in standard DRAM. Once qualified demand and stack output are in place, the expansion budget can follow the step that actually limits deliveries. [6][8][15]"
+          "Buyers can track required stacks, available starts and final accepted stacks by specified part each month, and confirm any approved substitute. In the 9,600-stack example, an 85% pass rate leaves 675 stacks unfilled and 95% makes 375 available beyond demand. With the fixed 85% assumption, 795 additional backend slots and 295 additional bases are minimum modeled quantities for the order. Delivery commitments require actual yield across consecutive lots of the same part, reserved customer allocations and appropriate spare capacity.",
+          "For producers, look for HBM4 crossing its predecessor on the stated measures and for 48GB or HBM4E moving from samples to repeatable deliveries. For buyers, a crossover prompts verification; production plans for the new generation require customer acceptance of the specified part or validated substitute, committed allocation to that customer and delivery dates. Micron plans to invest US$25bn in Marcy, New York, with R&D and a low-volume pilot line in an existing cleanroom by 2028 and the new facility supporting HBM from 2031. If qualification slips while DDR demand holds, uncommitted wafers can remain in standard DRAM. With stack output and qualified demand in place, the expansion budget can follow the bottleneck. [6][8][15]"
         ]
       },
       "exhibits": [
@@ -1027,8 +1028,8 @@
             "zh": [
               [
                 "HBM4替换HBM3E",
-                "SK海力士四季度量、收两项结果；美光2027年初比特口径",
-                "实际超过后再提高新代占比"
+                "厂商换代信号；指定料号或获认可替代料、客户分配量及交期",
+                "换代信号触发核实；客户验收且分配量与交期落实后再提高排产"
               ],
               [
                 "48GB与HBM4E",
@@ -1038,7 +1039,7 @@
               [
                 "9,600堆订单示例",
                 "90%时需10,667个名额；85%时需11,295个名额及基底",
-                "承压时同步补795个名额、295片基底"
+                "85%固定通过率下最低补795个名额、295片基底；承诺前核实实测通过率和预留量"
               ],
               [
                 "远期封装设施",
@@ -1049,8 +1050,8 @@
             "en": [
               [
                 "HBM4 crossover",
-                "SK hynix Q4 volume and sales; Micron’s early-2027 bit measure",
-                "Raise the new-generation mix once confirmed"
+                "Supplier crossover; accepted specified part or substitute, customer allocation and delivery date",
+                "Crossover prompts verification; raise schedule only after acceptance and confirmed allocation/date"
               ],
               [
                 "48GB parts or HBM4E",
@@ -1060,7 +1061,7 @@
               [
                 "9,600-stack example",
                 "10,667 slots at 90%; 11,295 slots and bases at 85%",
-                "Stress: add 795 slots and 295 bases"
+                "Minimum at fixed 85%: add 795 slots and 295 bases; verify actual pass rate and reservations before commitment"
               ],
               [
                 "Future packaging site",
