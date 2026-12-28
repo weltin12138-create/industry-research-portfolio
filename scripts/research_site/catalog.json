@@ -445,7 +445,10 @@
       "Assess suppliers’ bargaining power, capital expenditure and working-capital needs through brand procurement, precision manufacturing, cost structures and collection terms."
     ],
     "search": "消费电子 精密制造 立讯精密 歌尔股份 蓝思科技 工业富联 供应链 议价能力 采购 账期 现金流 precision manufacturing consumer electronics supply chain bargaining power working capital Luxshare Goertek Lens Technology Foxconn",
-    "excel": "consumer_electronics_supply_chain_evidence.xlsx"
+    "excel": "consumer_electronics_supply_chain_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "gaming-consoles-platform-economics",
@@ -461,7 +464,10 @@
       "Compare console and handheld hardware sales, content ecosystems, platform users and recurring economics to study hardware and content returns."
     ],
     "search": "消费电子 游戏主机 掌机 游戏硬件 内容生态 平台经营 Nintendo Sony PlayStation Switch Steam Deck Microsoft Xbox game consoles handheld gaming platform content ecosystem Nintendo Sony",
-    "excel": "gaming_consoles_platform_economics_evidence.xlsx"
+    "excel": "gaming_consoles_platform_economics_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "robot-vacuum-globalization",
@@ -477,7 +483,10 @@
       "Connect global market demand, overseas channels, cleaning performance and support with export order contribution, exchange rates, tariffs, inventory and cash collection."
     ],
     "search": "消费电子 扫地机器人 清洁机器人 海外渠道 清洁能力 关税 汇率 库存 回款 石头 科沃斯 追觅 IDC robot vacuum smart cleaning overseas channels tariff exchange rate working capital Roborock Ecovacs Dreame",
-    "excel": "robot_vacuum_globalization_evidence.xlsx"
+    "excel": "robot_vacuum_globalization_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "smart-home-aiot-commercialization",
@@ -493,7 +502,10 @@
       "Use public Xiaomi and Tuya data to examine device connections, active use, interoperability, support, ecosystem commercialization and lifecycle cost."
     ],
     "search": "消费电子 智能家居 AIoT Matter 设备互联 涂鸦 小米 生命周期成本 云服务 smart home interoperability device ecosystem Xiaomi Tuya lifecycle cost",
-    "excel": "smart_home_aiot_commercialization_evidence.xlsx"
+    "excel": "smart_home_aiot_commercialization_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "wireless-earbuds-brand-premium",

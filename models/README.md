@@ -117,3 +117,11 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 ## 消费电子补充决策模型 / Consumer electronics supplemental models
 
 - [消费级眼镜、穿戴及耳机共享情景模型 / Shared consumer wearables & earbuds scenarios](../output/Batch5-R2-decision-calculations.xlsx) · G1 and G2 眼镜；W1 穿戴出货；W2 穿戴订阅；E2 耳机联动。
+
+
+## 消费电子补充决策模型 / Consumer electronics supplemental models
+
+- [补充测算工作簿：平台共享方案与业务毛利 / Supplemental calculations: shared platform economics and business gross profit](../output/smart_home_aiot_commercialization_review_supplement.xlsx)
+- [补充测算工作簿：海外出货现金与折扣退货 / Supplemental calculations: export cash flow, discounts and returns](../output/robot_vacuum_globalization_review_supplement.xlsx)
+- [补充测算工作簿：主机与内容组合情景 / Supplemental calculations: hardware and content mix scenarios](../output/gaming_consoles_platform_economics_review_supplement.xlsx)
+- [补充测算工作簿：订单价格、生产现金与投资回报 / Supplemental calculations: order pricing, manufacturing cash flow and investment returns](../output/consumer_electronics_supply_chain_review_supplement.xlsx)

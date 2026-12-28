@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: smart home, AIoT, Matter, device interoperability, cloud services, lifecycle cost
 
+[中文](README.md) · [Download PDF](output/smart-home-aiot-commercialization-report-en.pdf) · [Main model Excel](output/smart_home_aiot_commercialization_evidence.xlsx) · [Supplemental calculations: shared platform economics and business gross profit](../../output/smart_home_aiot_commercialization_review_supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Consumer Demand and Device Ecosystems
 
 Connected household devices have expanded from smart speakers, lighting and plugs to climate control, cleaning, environmental monitoring and other appliances. Devices work together through communication protocols and control platforms, allowing consumers to use multiple products within a home. As connected devices proliferate, competition is expanding into initial setup, cross-device automation, sustained use and after-sales service.
@@ -44,6 +46,8 @@ Smart home products commonly involve end devices, home networks, controllers, mo
 | Controller and gateway | Onboarding, rule execution, bridging older devices | Completed setup, compatibility, offline operation |
 | Platform and application | User authorization, device display, automation management | Multi-admin permissions, consistent state and removal process |
 | Cloud services | Remote access, backup, selected intelligent analytics | Usage, response, ongoing service costs and data protection |
+
+Source: Author’s analytical framework (Exhibit 03).
 
 Matter is a smart home interoperability protocol developed by the Connectivity Standards Alliance (CSA). It defines common interactions for supported device types, enabling compatible controllers to read device capabilities and state and issue corresponding commands. CSA describes Matter as a local connectivity technology: remote access to Matter-only devices still requires appropriate infrastructure such as an internet-connected controller at home. Legacy devices using protocols such as Zigbee can expose supported functions to Matter via bridges. Consumers still need to verify the control platforms, device types, features and versions involved.[\[4\]](#user-content-ref-4)
 
@@ -107,7 +111,7 @@ Tuya provides cloud connectivity, device software, developer tools and other ser
 
 Sources: [\[9\]](#user-content-ref-9) Tuya Q3 2026 results, p. 5. Revenue and margins are published rounded values; sums of category revenues may differ from consolidated figures because of rounding.
 
-In Q3, PaaS revenue increased 18.3% from USD 59.2 million to USD 70.1 million, while gross margin fell from 48.8% to 45.7%. AI application & others revenue rose from USD 11.5 million to USD 13.6 million and gross margin increased from 70.8% to 75.7%; the company primarily attributed the revenue increase to cloud services. Smart home & robot product revenue increased from USD 11.8 million to USD 15.0 million while its gross margin decreased from 23.8% to 19.3%. The three categories offer distinct purchased goods, services and cost structures. The incremental gross profit associated with revenue growth should be evaluated by business.
+In Q3, PaaS revenue increased 18.3% from USD 59.2 million to USD 70.1 million, while gross margin fell from 48.8% to 45.7%. AI application & others revenue rose from USD 11.5 million to USD 13.6 million and gross margin increased from 70.8% to 75.7%; the company primarily attributed the revenue increase to cloud services. Smart home & robot product revenue increased from USD 11.8 million to USD 15.0 million while its gross margin decreased from 23.8% to 19.3%. Multiplying the disclosed, rounded revenues and margins yields approximate quarterly gross profit increases of USD 3.1461 million for PaaS, USD 2.1532 million for AI application & others, and USD 86,600 for smart home & robot products. The last category added USD 3.2 million of revenue but only about USD 86,600 of gross profit: 2.7% is the ratio of those increments, not the current-period gross margin or operating profit. The rounded Exhibit 07 inputs need not reconcile to unrounded consolidated totals. See H2 in the supplementary workbook.
 
 **Exhibit 08    Tuya consolidated revenue, profitability and operating cash flow｜Public consolidated financial statements; Unit: USD thousand, USD million, %**
 
@@ -212,6 +216,8 @@ Manufacturers serving multiple smart home ecosystems can develop, test and maint
 | Expected 5-year warranty event probability × net event expense | 4% × 30 | 3% × 30 |
 | Annual connectivity and service support per device (RMB) | 0.6 | 0.6 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 13.
+
 Assume the full device cohort completes sales, meets the same acceptance criteria and is retained by purchasers. Net settlement revenue deducts refunds and channel discounts. Net return and exchange losses allocated to retained devices include only incremental handling and unrecovered product losses, avoiding duplicate treatment of customer refunds. Setup support and repair events are measured through assumed probabilities of at most one event for each category; both designs provide the same five-year support capability. Actual security support periods should be determined using expected product lifetimes and applicable regulation; expected warranty events over five years are a separate cost scenario from actual contractual warranty terms. All parameters are independent author assumptions, separate from brand-specific expenses, certification fees and actual failure rates.
 
 Let K be the number of ecosystems and assume five support years. Fixed costs for ecosystem-specific versions are F₁ = 60+K×(45+15)+5×(15+12K), in RMB 10,000. For shared versions, F₂ = 120+K×(12+10)+5×(26+5.5K), in RMB 10,000. With K=3, the separate architecture requires RMB 2.40 million of prelaunch spending and RMB 2.55 million of fixed support spending over five years, totaling RMB 4.95 million. Shared architecture costs RMB 1.86 million upfront and RMB 2.125 million fixed support spending, totaling RMB 3.985 million and saving RMB 0.965 million. Variable cost per separate device is 58+8+4+12%×20+4%×30+5×0.6 = RMB 76.60; the shared version costs 62+8+3+8%×20+3%×30+5×0.6 = RMB 78.50. Despite hypothetical savings in setup support and returns, the higher component expense raises variable cost by RMB 1.90 per shared device.
@@ -219,6 +225,8 @@ Let K be the number of ecosystems and assume five support years. Fixed costs for
 **Exhibit 14    Lifecycle cost for shared and separate product architectures｜Author scenarios, common acceptance, three ecosystems and five years of support; Unit: thousand devices, RMB 10,000**
 
 ![Lifecycle costs of both architectures across sales volumes](assets/lifecycle-cost.en.svg)
+
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 14.
 
 If N is the number of retained sales, the total lifecycle costs (RMB) of separate and shared versions are C₁ = 4,950,000+76.60N and C₂ = 3,985,000+78.50N respectively. Costs converge at N = 965,000÷1.90 ≈ 507,895 devices. In this scenario, additional variable costs per device gradually offset fixed savings from sharing. For very large markets, firms should also assess whether ecosystem-specific hardware provides a cost advantage.
 
@@ -231,6 +239,8 @@ If N is the number of retained sales, the total lifecycle costs (RMB) of separat
 | 500,000 | 4,325.00 | 4,323.50 | 675.00 | 676.50 |
 | 750,000 | 6,240.00 | 6,286.00 | 1,260.00 | 1,214.00 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 15.
+
 At 250,000 units, separate versions incur total costs of RMB 24.10 million, or RMB 96.40 per device. The shared version costs RMB 23.61 million, or RMB 94.44 per unit. At RMB 100 of net revenue per unit, their respective expected lifecycle contributions are RMB 0.90 million and RMB 1.39 million. With only 100,000 retained sales, neither covers assumed fixed development and five-year support costs. Dividing fixed costs by net revenue less unit variable cost, the separate architecture requires at least 211,539 retained sales and shared architecture requires at least 185,349 to cover all lifecycle costs under these assumptions. This contribution combines upfront development and expected subsequent five-year expenses; an independent cash receipt and payment schedule is needed to assess startup funding and actual payback.
 
 **Exhibit 16    Effect of ecosystem count and incremental component cost on architecture selection｜Author scenario, 250,000 sales and five years; Unit: RMB 10,000, RMB/device, devices**
@@ -241,6 +251,8 @@ At 250,000 units, separate versions incur total costs of RMB 24.10 million, or R
 | 2 | 375.0 | 349.0 | −21.5 |
 | 3 | 495.0 | 398.5 | +49.0 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 16.
+
 | Incremental shared component cost per device across three ecosystems | Net variable cost increase per device | Shared total cost savings | Cost crossover volume (approx.) |
 | ---: | ---: | ---: | ---: |
 | 2 | −0.10 | +99.0 | — |
@@ -248,7 +260,9 @@ At 250,000 units, separate versions incur total costs of RMB 24.10 million, or R
 | 6 | 3.90 | −1.0 | 247,436 |
 | 8 | 5.90 | −51.0 | 163,559 |
 
-When serving just one ecosystem, higher assumed core development costs for the shared version bring little benefit from reduced duplication. With two ecosystems, fixed savings of RMB 260,000 are offset by larger variable costs at 250,000 units, leaving total costs RMB 215,000 higher for sharing. At three ecosystems, fixed savings of RMB 965,000 provide a benefit at the same sales volume. Assuming all other service savings remain constant, total shared cost does not exceed separate versions when additional component cost per device is below or equal to RMB 5.96 (RMB 965,000÷250,000 devices + RMB 2.10). At an increment of RMB 6, shared costs are slightly higher. Manufacturers should therefore compare actual sales by ecosystem, costs of compatible modules, platform-specific testing time and service performance in the same model, with separate verification of basic functionality, data authorization and long-term maintenance.
+When serving just one ecosystem, higher assumed core development costs for the shared version bring little benefit from reduced duplication. With two ecosystems, fixed savings of RMB 260,000 are offset by larger variable costs at 250,000 units, leaving total costs RMB 215,000 higher for sharing. At three ecosystems, fixed savings of RMB 965,000 provide a benefit at the same sales volume. Assuming all other service savings remain constant, total shared cost does not exceed separate versions when additional component cost per device is below or equal to RMB 5.96 (RMB 965,000÷250,000 devices + RMB 2.10). At an increment of RMB 6, shared costs are slightly higher. At identical sales of 250,000 devices, sharing across three ecosystems saves RMB 490,000 versus building three separate versions. That does not establish a business case for adding the third ecosystem. If the shared architecture is already chosen, moving from two to three ecosystems adds RMB 495,000 of fixed development and five-year support costs. Lifetime contribution per additional retained sale is RMB 21.50, requiring at least 23,024 genuinely incremental retained devices; orders merely transferred from an existing ecosystem do not count. Starting from scratch, two separate versions earn RMB 2.10 million at 250,000 units, versus RMB 1.39 million for three shared versions. Covering this RMB 710,000 difference requires at least 33,024 additional retained devices. The first comparison treats the two-ecosystem commitment as given; the second compares new projects without migration costs. Irreversible fixed investment and actual incremental demand still require project-specific assessment. See H1 in the supplementary workbook.
+
+Manufacturers should therefore compare actual sales by ecosystem, costs of compatible modules, platform-specific testing time and service performance in the same model, with separate verification of basic functionality, data authorization and long-term maintenance.
 
 ## 07　From Connections to Sustainable Operations
 
@@ -265,6 +279,8 @@ Connecting home devices creates opportunities for repeated use, but operating re
 | Cloud and recurring services | Paid contracts, performance periods, usage, net settlement and direct costs | Assess sustainable service profit |
 | Lifecycle maintenance | Products and versions covered, vulnerability handling and support personnel costs | Quantify security commitments and risks |
 
+Source: Author’s analytical framework (Exhibit 17).
+
 When developing smart home systems, firms should align functionality with customers' actual needs, including basic control in different ecosystems, local operation and additional services required by particular applications. Repeat purchases should be measured from a first-purchase cohort of consumers or households, separating device reconnections, overlapping activity across applications and actual incremental sales to avoid measurement distortions. New subscriptions should have clearly defined service coverage, with payments matched to service periods.
 
 Brands and platform providers should include compatibility, networking, security and service in a shared lifecycle budget and define lowest acceptable performance criteria by product category. Cross-platform sharing still requires resources for each ecosystem's requirements, regression testing and version support. For products that can deliver automation or energy-saving outcomes, long-term field data and customer feedback can establish effectiveness, followed by capacity and investment decisions based on actual orders and gross profit.
@@ -273,7 +289,7 @@ Brands and platform providers should include compatibility, networking, security
 
 ### Integrated assessment
 
-Smart home products already support broad device connectivity and multi-device operations. In Q3 2026 Xiaomi reported approximately 1.204 billion connected devices, 25.6 million users with at least five connected devices, and 124.1 million monthly active users for Xiaomi Home; device reporting scope changed in 2026. Its IoT and lifestyle products generated approximately RMB 27.153 billion of revenue and RMB 5.890 billion of gross profit, with gross margin falling from 23.94% to 21.69%. Platform reach and usage opportunities can support subsequent sales, but revenue and profit eventually reflect consumer demand, product mix and costs. Firms should link actual additional orders, active functionality, prices and qualified deliveries to measure the contribution from multi-device purchases.
+Smart home products already support broad device connectivity and multi-device operations. In Q3 2026 Xiaomi reported approximately 1.204 billion connected devices, 25.6 million users with at least five connected devices, and 124.1 million monthly active users for Xiaomi Home; the 2026 device and multi-device-user measures no longer exclude laptops, so their year-on-year movements also reflect a change in reporting scope. Its IoT and lifestyle products generated approximately RMB 27.153 billion of revenue and RMB 5.890 billion of gross profit, with gross margin falling from 23.94% to 21.69%. Connected devices measure the installed base at period-end; app activity covers a month, and product revenue and gross profit reflect sales in the period. To assess incremental value from multi-device homes, compare repeat purchases, realized prices and service costs for similar first-purchase cohorts of single- and multi-device households.
 
 For platform providers, Tuya's Q3 2026 PaaS revenue was approximately USD 70.1 million at a 45.7% gross margin; AI application & others generated USD 13.6 million at 75.7% gross margin, and smart home and robot products generated USD 15.0 million at 19.3%. Gross margins differ markedly across business categories. The FY2025 existing PaaS customer revenue expansion rate was 102%, and connectivity and basic IoT services revenue is recognized over actual estimated device lifecycles. Priority commercialization indicators include repeat procurement from brand customers, measurable service revenue and cost, and the ability to fulfill ongoing commitments.
 
@@ -379,5 +395,5 @@ This report is based on public information through December 2026; device and use
 
 ## Image credit
 
-[TP-Link-Kasa-Amazon-Alexa-Zubehör-Smart-Home-WLAN-Steckdose-HS110.4](https://commons.wikimedia.org/wiki/File:TP-Link-Kasa-Amazon-Alexa-Zubeh%C3%B6r-Smart-Home-WLAN-Steckdose-HS110.4.jpg)[ · www.digitalpush.net](https://www.digitalpush.net/)[ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cropped and resized. Photograph of a TP-Link HS110 Wi-Fi smart plug installed in a wall outlet in 2020, illustrating connected-home hardware.
+[TP-Link-Kasa-Amazon-Alexa-Zubehör-Smart-Home-WLAN-Steckdose-HS110.4](https://commons.wikimedia.org/wiki/File:TP-Link-Kasa-Amazon-Alexa-Zubeh%C3%B6r-Smart-Home-WLAN-Steckdose-HS110.4.jpg) · <a href="https://www.digitalpush.net/">Digitalpush</a> [ · CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cropped and resized. Photograph of a TP-Link HS110 Wi-Fi smart plug installed in a wall outlet in 2020, illustrating connected-home hardware.
 

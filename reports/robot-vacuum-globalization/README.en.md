@@ -4,6 +4,8 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Robot vacuums, smart cleaning, overseas channels, cleaning reliability, tariffs and exchange rates, working capital
 
+[中文](README.md) · [Download PDF](output/robot-vacuum-globalization-report-en.pdf) · [Main model Excel](output/robot_vacuum_globalization_evidence.xlsx) · [Supplemental calculations: export cash flow, discounts and returns](../../output/robot_vacuum_globalization_review_supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Global Market and Regional Structure
 
 Robot vacuums have become an important category of household cleaning equipment. Improvements in autonomous navigation, combined vacuuming and mopping, and self-maintaining docking stations have expanded their role from vacuuming alone to floor cleaning and parts of everyday maintenance. At the same time, markets differ in maturity, home environments and purchasing budgets. Brands expanding abroad need to tailor product configurations, retail channels and after-sales support to each market.
@@ -37,7 +39,7 @@ Dividing IDC's reported sales value by shipments gives approximately USD 501.62 
 
 Sources: [\[1\]](#user-content-ref-1) IDC market analysis, section on robot vacuums.
 
-While global robot vacuum shipments continued to expand, shipments in China, the United States and Japan fell in the first nine months. Western Europe and Central and Eastern Europe, by contrast, grew by 53.2% and 44.9%, respectively. The five largest manufacturers accounted for 73.8% of global shipments, indicating that companies with established technology and distribution capabilities have built strong supply positions. Differences in regional growth directly affect market allocation. Companies need to verify actual end-user sales and demand for higher-priced products in growing markets, then plan inventory based on each market's competitive conditions and stock turnover rather than extrapolate the global growth rate to every region.
+While global robot vacuum shipments continued to expand, shipments in China, the United States and Japan fell in the first nine months. Western Europe and Central and Eastern Europe, by contrast, grew by 53.2% and 44.9%, respectively. The five largest manufacturers accounted for 73.8% of global shipments. This is a measure of worldwide shipment concentration. Local brand shares and retail sell-through are the relevant evidence when choosing a distributor in a particular country. Differences in regional growth directly affect market allocation. Companies need to verify actual end-user sales and demand for higher-priced products in growing markets, then plan inventory based on each market's competitive conditions and stock turnover rather than extrapolate the global growth rate to every region.
 
 ## 02　Cleaning Performance and Actual Product Value
 
@@ -63,6 +65,8 @@ Pa (pascal) is a unit of pressure. Published suction figures generally describe 
 | Multiple rooms and obstacles | Identical route, furniture layout, threshold height and obstacles | Coverage, missed areas, accidental contacts and manual interventions |
 | Dock maintenance | Common task cycle, dust collection and clean/dirty water storage arrangements | Return-to-dock success, cleaning time, manual maintenance and consumables |
 | Continued operation and software support | Common operating period, network and failure scenarios | Repairs, remote support, interrupted tasks and usage frequency |
+
+Source: Author’s analytical framework (Exhibit 04).
 
 Specialized premium products can improve the user experience by reducing repeat cleaning and manual maintenance. Effective edge coverage can reduce the need for additional spot cleaning, while a dock that reliably handles charging, dust collection and mop washing can reduce everyday effort. Companies should translate these experiences into measurable tests of specific tasks and track repair costs, spare-parts availability and customer feedback. Cleaning quality, long-term reliability and convenience together determine the value that supports premium pricing.
 
@@ -251,6 +255,8 @@ Overseas operations involve renminbi-denominated manufacturing costs, internatio
 | Estimated warranty cost per retained unit sold | USD 12 |
 | Local fixed promotional and operating expenses | USD 200,000 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 14.
+
 The model assumes that all units in the batch are ultimately sold or returned. The brand dispatches the 10,000 units over four months, incurring all manufacturing, import and outbound costs on every unit. Customers returning products receive the full pre-tax purchase price; platform deductions apply only to retained sales; return processing costs are paid in the month of sale, with the recovery value received in month six. USD is the assumed settlement currency. The RMB procurement cost is converted at the scenario exchange rate, and import duties are calculated using the assumed factory cost in USD multiplied by the scenario tariff rate.
 
 **Exhibit 15    Project contribution for a batch of 10,000 devices｜Base scenario, 9,200 retained sales; Unit: USD**
@@ -270,9 +276,13 @@ The model assumes that all units in the batch are ultimately sold or returned. T
 | Fixed promotional and operating expenses | −200,000 |
 | Project contribution after fixed expenses | +677,680 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 15.
+
 Under the assumptions, factory cost is USD 200 per unit. Adding USD 30 in assumed import tariffs, USD 18 for international freight and USD 7 for clearance and warehousing results in a landed and warehoused cost of USD 255 per unit. The 9,200 retained sales generate USD 4.416 million, of which 88% is retained after platform settlement. Deducting landed, fulfillment, marketing, return and warranty costs for the whole batch leaves USD 877,680 in contribution before fixed expenses. After a further USD 200,000 in fixed promotion and operations, project contribution is USD 677,680. This independent operating model accounts separately for actual retained sales and returns within the hypothetical batch.
 
 With other parameters fixed, the price required for the project to cover all listed expenses equals total expenses less the recovery value of returned units, divided by retained units sold multiplied by the share of revenue remaining after platform deductions (9,200 × 88%). The mathematical base-case threshold is approximately USD 396.2945 per unit; the transaction price must therefore be at least USD 396.30 when expressed to the nearest cent or above. A brand planning additional fixed investment, better after-sales service or promotions should recalculate the corresponding price and funding requirements based on expected realized sales and costs.
+
+If all 10,000 devices are stocked and paid for but fewer sell, assume zero terminal recovery on undispatched inventory, the baseline 8% return rate and all other baseline inputs unchanged. Expected net receipts are USD 342.768 per dispatched device after retained-sale settlement, delivery, marketing, returns processing and recovery, and warranty. The purchased inventory plus fixed expense costs USD 2.75 million, requiring at least 8,023 dispatches to break even. This is dispatch volume rather than final retained sales or a demand forecast. Unsold inventory salvage, extra warehousing and promotional costs must be assessed separately. See R1 in the supplementary workbook.
 
 ### Inventory commitments and cash tied up before collection
 
@@ -289,11 +299,15 @@ With other parameters fixed, the price required for the project to cover all lis
 | M6 | Receive net settlement for M5 retained sales and total net recovery value of returned units |
 | M7 | Pay estimated warranty costs for all retained units sold |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 16.
+
 The model assumes refunds for returns occurring in a given sales month are deducted before the following month's net platform settlement. Local delivery and marketing costs apply to all units dispatched each month; return processing costs apply to units returned in that sales month (e.g., 2,000 × 8% = 160 units in M2, at USD 5,600). In the alternative two-month collection scenario, net settlement for the relevant sales is delayed by one additional month, while other costs and return recoveries are unchanged. The hypothetical project begins with zero cash; negative cumulative net movements measure the amount of project funding that needs to be arranged in advance.
 
 **Exhibit 17    Operating cash movements through import, sale and collection｜Base case, delayed collections and combined stress scenario; Unit: USD thousand**
 
 ![Cumulative operating cash movements for the initial overseas batch](assets/robot-export-cash.en.svg)
+
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 17.
 
 In the base case, M0 entails a cumulative USD 800,000 outflow from the procurement prepayment and fixed expenses. The balance reaches a USD 2.75 million cumulative outflow in M1 after settlement of the remaining procurement cost and payment of international logistics and import costs. In M2, 2,000 units are dispatched before any platform receipts, adding USD 85,600 in delivery, marketing and return handling costs. The month-end funding gap reaches USD 2.8356 million. As settlements are collected over the following months, cumulative net cash turns positive at USD 788,080 in M6. Payment of the USD 110,400 estimated warranty costs in M7 leaves positive cumulative net cash of USD 677,680, matching project contribution. If platform collection takes two months after sale instead, with the other assumptions unchanged, the M3 month-end gap increases to USD 2.964 million, while cumulative contribution after all receipts and payments remains the same.
 
@@ -312,9 +326,11 @@ The combined stress scenario changes the exchange rate, assumed tariffs, selling
 | Delayed collections | 7.0 / 15% | 480 / 8% | 2 months | +677.68 | 2,964.00 | 396.30 |
 | Combined stress | 6.6 / 25% | 450 / 15% | 2 months | −140.02 | 3,327.77 | 468.72 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 18.
+
 If the assumed tariff rises from 15% to 25%, landed and warehoused cost increases by USD 20 per unit, reducing the 10,000-unit project's contribution by USD 200,000 and increasing its month-end funding gap by the same amount. If the RMB appreciates against the USD (changing the exchange rate assumption from 7 to 6.6 RMB/USD), the factory procurement cost in USD and the assumed taxable value both increase, bringing project contribution after fixed expenses down to approximately USD 538,300. A longer collection lag changes primarily the timing of cash tied up. With other inputs unchanged, contribution after all receipts remains USD 677,680. Overseas brands therefore need to manage product profitability and short-term working capital together.
 
-The discount and higher-return-rate scenario assumes a USD 450 transaction price and a 15% return rate, reducing project contribution to USD 211,500. Under the combined stress scenario, the final contribution is approximately negative USD 140,000; the maximum month-end funding gap is approximately USD 3.3278 million, while the break-even price increases to at least USD 468.72 if all other assumptions are held constant. In practice, brands can reassess sales commitments, actual import and after-sales costs, procurement timing and funding reserves under applicable local laws and contracts before deciding whether to expand orders.
+Changing one input at a time in a specified order helps interpret the sensitivity. First reduce the price from USD 480 to USD 450 while retaining the 8% return rate: contribution falls from USD 677,680 to USD 434,800, a USD 242,880 reduction. Then increase returns to 15%: contribution falls to USD 211,500, another USD 223,300. The interaction means reversing the bridge order changes the attributed amounts. Returns alone do not account for the entire USD 466,180 decline. Obtain actual net promotional prices and return rates separately. See R2 in the supplementary workbook. Under the combined stress scenario, the final contribution is approximately negative USD 140,000; the maximum month-end funding gap is approximately USD 3.3278 million, while the break-even price increases to at least USD 468.72 if all other assumptions are held constant. In practice, brands can reassess sales commitments, actual import and after-sales costs, procurement timing and funding reserves under applicable local laws and contracts before deciding whether to expand orders.
 
 ## 07　Operating Decisions for Global Brands
 
@@ -330,6 +346,8 @@ The long-term value of robot vacuum businesses depends on reliable cleaning perf
 | Channel sales | Actual net settlement, platform expenses, retained sales and promotional expense allocation | Optimize long-term channel and pricing mix |
 | Service and collection | Returns, repair parts, warranty costs, payment dates and remaining inventory | Recalculate contribution and funding needs to validate sustainable operations |
 
+Source: Author’s analytical framework (Exhibit 19).
+
 Manufacturers should use validated, frequently occurring cleaning tasks as the basis of product development, then adjust manufacturing and inventory plans by model, region and observed quality. Channel operations need to account for hardware, consumables, logistics, repairs and local compliance in the same order economics, and regularly evaluate how promotions affect retained sales. For investors, geographical revenue growth, incremental gross profit, inventory and cash collection are related evidence. Increased overseas investment should be evaluated by whether the same product batch can actually be delivered profitably within the available funding.
 
 ## 08　Conclusions and Outlook
@@ -338,7 +356,7 @@ Manufacturers should use validated, frequently occurring cleaning tasks as the b
 
 The global home cleaning robot industry has developed an established robot vacuum market and is expanding into other household cleaning categories. Public market information and operating results from the two Chinese companies indicate that overseas markets are already important to brand growth and profitability, while their sustainable value depends on more than shipment volume.
 
-First, overseas growth varies substantially by region. IDC reported about 21.627 million global robot vacuum shipments in the first nine months of 2026, up 16.7%, with Western Europe and Central and Eastern Europe growing by 53.2% and 44.9% respectively. Shipments fell in China, the United States and Japan. The five largest manufacturers accounted for 73.8% of global shipments, reflecting the influence of brand, product and distribution capabilities on the market. Brands seeking premium positions overseas should first verify actual cleaning performance in local homes, reliable operation and service arrangements. [\[1\]](#user-content-ref-1)
+First, overseas growth varies substantially by region. IDC reported about 21.627 million global robot vacuum shipments in the first nine months of 2026, up 16.7%, with Western Europe and Central and Eastern Europe growing by 53.2% and 44.9% respectively. Shipments fell in China, the United States and Japan. The five largest manufacturers accounted for 73.8% of global shipments. That aggregate gives neither the local retail ranking nor the separate contributions of branding, product features and distribution to sales. Brands seeking premium positions overseas should first verify actual cleaning performance in local homes, reliable operation and service arrangements. [\[1\]](#user-content-ref-1)
 
 Second, overseas operations generated substantial incremental gross profit for the sample companies, but sales growth and funding arrangements need to improve together. Roborock's overseas revenue rose by approximately 53.77% in H1 2026 and contributed approximately 97.34% of its consolidated revenue growth. The corresponding figures at Ecovacs were 44.70% and 94.84%. Their overseas gross profits increased by approximately RMB 998 million and RMB 694 million, respectively, while their overseas gross margins both fell. By September-end, consolidated inventories had increased by approximately RMB 3.608 billion at Roborock and RMB 2.157 billion at Ecovacs from the previous year-end. To assess actual operating returns from overseas expansion, brands therefore need to connect geographical gross profit growth with channel inventory, supplier payments, after-sales costs and collections. [\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)[\[6\]](#user-content-ref-6)[\[7\]](#user-content-ref-7)[\[8\]](#user-content-ref-8)[\[9\]](#user-content-ref-9)
 

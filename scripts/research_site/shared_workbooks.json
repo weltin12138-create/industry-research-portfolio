@@ -79,5 +79,49 @@
       "smart-wearables-health-services": "W1 穿戴出货; W2 穿戴订阅",
       "wireless-earbuds-brand-premium": "E2 耳机联动"
     }
+  },
+  {
+    "filename": "smart_home_aiot_commercialization_review_supplement.xlsx",
+    "title": [
+      "补充测算工作簿：平台共享方案与业务毛利",
+      "Supplemental calculations: shared platform economics and business gross profit"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "smart-home-aiot-commercialization": "Decision supplement"
+    }
+  },
+  {
+    "filename": "robot_vacuum_globalization_review_supplement.xlsx",
+    "title": [
+      "补充测算工作簿：海外出货现金与折扣退货",
+      "Supplemental calculations: export cash flow, discounts and returns"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "robot-vacuum-globalization": "Decision supplement"
+    }
+  },
+  {
+    "filename": "gaming_consoles_platform_economics_review_supplement.xlsx",
+    "title": [
+      "补充测算工作簿：主机与内容组合情景",
+      "Supplemental calculations: hardware and content mix scenarios"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "gaming-consoles-platform-economics": "Decision supplement"
+    }
+  },
+  {
+    "filename": "consumer_electronics_supply_chain_review_supplement.xlsx",
+    "title": [
+      "补充测算工作簿：订单价格、生产现金与投资回报",
+      "Supplemental calculations: order pricing, manufacturing cash flow and investment returns"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "consumer-electronics-supply-chain": "Decision supplement"
+    }
   }
 ]

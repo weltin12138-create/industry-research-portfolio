@@ -22,3 +22,15 @@ reports/foldable-smartphones/source/** -text -whitespace
 reports/ai-smart-glasses/source/** -text -whitespace
 reports/smart-wearables-health-services/source/** -text -whitespace
 reports/wireless-earbuds-brand-premium/source/** -text -whitespace
+reports/smart-home-aiot-commercialization/source/** -text -whitespace
+reports/robot-vacuum-globalization/source/** -text -whitespace
+reports/gaming-consoles-platform-economics/source/** -text -whitespace
+reports/consumer-electronics-supply-chain/source/** -text -whitespace
+reports/gaming-consoles-platform-economics/assets/nintendo-sales-mix.en.svg -text -whitespace
+docs/assets/gaming-consoles-platform-economics/nintendo-sales-mix.en.svg -text -whitespace
+reports/gaming-consoles-platform-economics/assets/nintendo-sales-mix.zh.svg -text -whitespace
+docs/assets/gaming-consoles-platform-economics/nintendo-sales-mix.zh.svg -text -whitespace
+reports/gaming-consoles-platform-economics/assets/sony-segment-revenue-change.en.svg -text -whitespace
+docs/assets/gaming-consoles-platform-economics/sony-segment-revenue-change.en.svg -text -whitespace
+reports/gaming-consoles-platform-economics/assets/sony-segment-revenue-change.zh.svg -text -whitespace
+docs/assets/gaming-consoles-platform-economics/sony-segment-revenue-change.zh.svg -text -whitespace

@@ -4,11 +4,13 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Game consoles, gaming handhelds, hardware distribution, content distribution, platform revenue, user lifecycle
 
+[中文](README.md) · [Download PDF](output/gaming-consoles-platform-economics-report-en.pdf) · [Main model Excel](output/gaming_consoles_platform_economics_evidence.xlsx) · [Supplemental calculations: hardware and content mix scenarios](../../output/gaming_consoles_platform_economics_review_supplement.xlsx) · [Source log](source_log.csv)
+
 ## 01　Industry Structure and Platform Competition
 
 The console industry encompasses consumer electronics hardware, games and digital services. Manufacturers provide the device experience through processors, storage, displays and controllers, and extend the user lifecycle through first-party content, third-party games, online services and accessories. In recent years, dedicated game systems and handheld gaming PCs have increasingly addressed similar playing scenarios, enabling more flexible transitions between television, desktop and portable play. Consumers choosing devices also consider their existing game libraries, online services and game compatibility.
 
-From April to September 2026, Nintendo sold 6.49 million Switch 2 hardware units, down 37.4% year on year, while software unit sales increased by 18.8% to 24.49 million; software sales for the previous-generation Switch still reached 65.73 million units. In Sony's quarter ended September 2026, PlayStation 5 hardware sales fell to 2.6 million units from 4.0 million a year earlier, while full game software sales across both PlayStation generations increased from 80.3 million to 88.2 million units. [\[1\]](#user-content-ref-1)[\[5\]](#user-content-ref-5) These cases indicate how, after the hardware launch, platform operations increasingly extend to content purchases and continued use by the installed user base.
+From April to September 2026, Nintendo reported sell-in of 6.49 million Switch 2 hardware units, down 37.4% year on year, while software unit sales increased by 18.8% to 24.49 million; software sales for the previous-generation Switch still reached 65.73 million units. In July–September 2026, Sony reported PS5 hardware sell-in of 2.6 million units, down from 4.0 million in the same period of 2025, while full game software sales across both PlayStation generations increased from 80.3 million to 88.2 million units. [\[1\]](#user-content-ref-1)[\[5\]](#user-content-ref-5) Both companies shipped fewer new devices while selling more software units. To assess software purchases per device, use the installed base able to run the titles, not just hardware shipped during the period.
 
 **Exhibit 01    Hardware and software unit sales of the two platforms｜Published company metrics; Unit: million hardware units, million software units**
 
@@ -50,6 +52,8 @@ The hybrid Switch 2 supports switching between a connected television and portab
 | Content library and compatibility | Continued use of purchased games and choice of new titles | Compatible target software, launch and subsequent purchases |
 | Accounts and digital services | Online play, saves, household or cross-device use | Activation, actual activity, payments and service costs |
 | Repair and upgrades | Extending the useful device life | Warranty, parts, update cycle and repair expenses |
+
+Source: Author’s analytical framework (Exhibit 03).
 
 Valve's Steam Deck Verified system assesses game input, display, operating interface and system compatibility, presenting results as Verified, Playable, Unsupported or Unknown. Software that relies on the Proton compatibility layer also requires verification of its relevant components. [\[10\]](#user-content-ref-10) Handheld manufacturers may reduce the burden of rebuilding an entire game library by supporting existing PC content, while continuing investment in control interfaces, system updates and compatibility testing. For users, compatibility should be checked against the status of the target game. This study uses public Steam Deck product and ecosystem materials and does not estimate undisclosed device sales, platform profits or actual market penetration.
 
@@ -131,7 +135,7 @@ Sony's Game & Network Services (G&NS) segment includes consoles, game software, 
 
 Sources: [\[11\]](#user-content-ref-11) Sony consolidated financial summary for the half-year ended September 2026, PDF pages 14–17. Segment sales and operating income are stated before intersegment elimination, and operating income includes the share of profit or loss of equity-method investments.
 
-Sony G&NS segment sales increased approximately 8.56% year on year in July–September 2026, while operating income rose by JPY 99.706 billion and operating margin rose from 10.81% to 18.21%. Management attributed the results to higher network services and first- and third-party software sales, positive foreign exchange effects on sales and income, and lower hardware revenue due to fewer units sold. Comparisons of operating income also need to account for the JPY 31.5 billion impairment of certain Bungie assets and JPY 18.3 billion expense from a correction of previously capitalized development costs in the prior-year quarter, which did not recur. [\[12\]](#user-content-ref-12) The operating income change therefore reflects the combined effects of content, network services, exchange rates and accounting expenses.
+Sony G&NS segment sales increased approximately 8.56% year on year in July–September 2026, while operating income rose by JPY 99.706 billion and operating margin rose from 10.81% to 18.21%. Management attributed the results to higher network services and first- and third-party software sales, positive foreign exchange effects on sales and income, and lower hardware revenue due to fewer units sold. Comparisons of operating income also need to account for the JPY 31.5 billion impairment of certain Bungie assets and JPY 18.3 billion expense from a correction of previously capitalized development costs in the prior-year quarter, which did not recur. [\[12\]](#user-content-ref-12) Those two non-repeated prior-period expenses total JPY 49.8 billion, equivalent to about 49.95% of the JPY 99.706 billion year-on-year increase in operating income. The arithmetic remainder, about JPY 49.906 billion, still reflects content, network services, exchange rates and other costs; it is neither the software profit contribution, recurring earnings nor cash. This calculation uses management’s rounded expense disclosures (supplementary workbook G1).
 
 **Exhibit 09    Sony G&NS revenue mix｜Jul–Sep 2025 and 2026, before elimination, rounded company disclosures; Unit: JPY billion**
 
@@ -228,6 +232,8 @@ Console operating value comes from hardware transactions, game purchases and ser
 | Fixed hardware-platform development and launch investment | USD 2,000,000 |
 | First-party content and ecosystem fixed investment allocated to this batch | USD 2,500,000 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 14.
+
 For each retained hardware sale, the manufacturer receives net settlement of USD 340, or 85% of the USD 400 consumer transaction price. Manufacturing, logistics, warranty and initial support total USD 375, resulting in a direct negative contribution of USD 35 per device. At 100,000 units, direct contribution is negative USD 3.5 million. Deducting USD 4.5 million in fixed hardware and content-platform costs allocated to this cohort gives initial cumulative contribution of negative USD 8 million. Warranty and initial support are included as upfront expected costs for the entire batch; the model does not calculate actual payment dates. A platform that seeks to offset the initial hardware deficit through subsequent software and services needs to establish achievable active user numbers, transactions, revenue shares and service costs.
 
 ### Content purchases and continuing services over 24 months
@@ -250,6 +256,8 @@ For each retained hardware sale, the manufacturer receives net settlement of USD
 | Third-party physical game: platform royalty / direct processing cost | 6 / 1 |
 | Monthly net subscription revenue / monthly service and content cost | 8 / 4.5 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 15.
+
 The model assumes that there is one distinct active account per active device, starting at 90,000 in M1. Paid subscriptions initially number 27,000 and form a subset of these accounts. Active account retention and subscription renewal are applied to the previous month's accounts; there are no new activations, new subscriptions, duplicate multi-device accounts or restarted subscriptions. Each month's accounts are expectation values and may be non-integer. The four game categories represent independent retained sales, excluding games bundled with hardware or obtained through subscriptions. Add-on content, advertising and publishing on external platforms are not separately modeled. Direct costs of first-party digital games include delivery and payment expenses; physical titles include replication and fulfillment. Fixed costs of shared content development and platform operations allocated to the batch are already included in initial investment.
 
 For month m (1–24), first-month active accounts A₁ = 90,000 and Aₘ = 90,000 × 0.97^(m−1); paid subscription accounts Sₘ = 27,000 × 0.95^(m−1). Monthly purchase quantities in each game category equal Aₘ multiplied by the corresponding monthly purchase frequency, then by transaction contribution: USD 45 for first-party digital, USD 26 for first-party physical, USD 10 for third-party digital (50 × 25% − 2.5) and USD 5 for third-party physical. Subscription contribution is Sₘ × USD 3.5. The assumed economic share of third-party digital sales is independent of any company's actual accounting presentation of revenue and costs, which depends on its contracts and applicable accounting principles.
@@ -266,6 +274,8 @@ For month m (1–24), first-month active accounts A₁ = 90,000 and Aₘ = 90,00
 | Total subsequent content and service contribution | — | — | 8,385,681 |
 | Cumulative project contribution after initial hardware and fixed costs | — | — | 385,681 |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 16.
+
 The model calculates using unrounded expected accounts and transactions; displayed volumes and contributions are rounded to whole units. Across 24 months, cumulative active account-months total approximately 1.5557 million and paid subscription account-months approximately 382,300. Total content and service contribution is approximately USD 8.3857 million, including approximately USD 5.414 million from first-party digital and physical games, USD 1.6335 million from the two third-party game categories and USD 1.3381 million from subscriptions. After the initial negative USD 8 million contribution, the cohort generates cumulative positive contribution of approximately USD 385,700. A higher first-party content contribution also comes with fixed investment, continued supply and business risk inherent in development or publishing rights. The USD 2.5 million fixed content-related investment assumed here is an allocation to this cohort alone.
 
 ### Sensitivity of lifecycle economics and break-even
@@ -273,6 +283,8 @@ The model calculates using unrounded expected accounts and transactions; display
 **Exhibit 17    Cumulative contribution from hardware launch to content and services｜Independent author scenarios; Unit: USD million**
 
 ![Cumulative contribution over 24 months: base, higher manufacturing cost and combined stress](assets/console-cohort-contribution.en.svg)
+
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 17.
 
 In the base case, initial hardware and fixed costs are accounted for in M0 and subsequently offset by monthly content and service contribution, with cumulative contribution first becoming positive in month 23. At M24, active and paying subscription accounts are estimated at approximately 44,668 and 8,299 respectively. If per-unit manufacturing cost increases by USD 30 with price and other parameters unchanged, initial negative contribution rises to USD 11 million and cumulative 24-month contribution falls to negative approximately USD 2.6143 million. The combined stress path in the chart further assumes lower activation and retention, content purchases and third-party digital economic share, compounding the reduction in subsequent contribution.
 
@@ -287,7 +299,11 @@ In the base case, initial hardware and fixed costs are accounted for in M0 and s
 | Lower third-party digital economic share | 350 / 400 | Economic share 20%; other base parameters | +0.036 | 24 |
 | Combined stress | 380 / 400 | Lower activity and purchases plus 20% digital economic share | −7.065 | — |
 
+Source: Author’s scenario model. The accompanying workbook contains the assumptions and calculations for Exhibit 18.
+
 With the base account and transaction inputs unchanged, a USD 50 selling price increase alone raises net device settlement by USD 42.50 per unit. The scenario combining a higher selling price and higher manufacturing costs includes an additional USD 30 manufacturing cost per unit, so cumulative project contribution improves by approximately USD 1.25 million. This sensitivity holds sales volume and user behavior fixed; the effect of actual price increases on sales, activation and software spending would require further verification. When the assumed third-party digital economic share falls from 25% to 20%, the corresponding contribution per transaction declines from USD 10 to USD 7.50, reducing subsequent project contribution. In the lower activity and purchase case, the same initial hardware costs are incurred, but fewer accounts and transactions generate continuing returns, reducing cumulative 24-month contribution.
+
+If production adjusts one-for-one to retained sales with no unsold inventory, fixed costs remain USD 4.5 million and the base account and transaction inputs are unchanged, pricing at USD 450 with manufacturing cost of USD 380 yields negative USD 22.50 of hardware contribution and USD 83.856807 of 24-month content and service contribution per retained device. At least 73,342 retained units are required for break-even. This permits a decline of at most about 26.66% from the original 100,000 units in this scenario, not a prediction of price elasticity. The threshold cannot be applied directly if 100,000 units have already been produced. See G2 in the supplementary workbook.
 
 Holding other base parameters fixed and allowing initial paying accounts to change proportionally with initial active accounts, the mathematical threshold to cover the initial USD 8 million is about 85,860.65 active accounts in the first month. The integer planning threshold is therefore at least 85,861 accounts, or approximately 85.86% of retained device sales. Varying only the device price, the base-case mathematical break-even price is approximately USD 395.4626 per device, requiring at least USD 395.47 in whole-cent pricing. These thresholds relate respectively to initial user acquisition and hardware pricing. Actual platform expansion must account for other shared expenditure, payment dates and available funding before increasing production.
 
@@ -304,6 +320,8 @@ Long-term platform operations require coordinated device distribution, content d
 | Content development and distribution | First-party development investment, contractual net settlements, retained software units and variable costs | Allocate development and third-party partnerships based on actual content returns |
 | Digital services | Paying users, renewals, service periods, contractual costs and support expenses | Evaluate long-term service contribution |
 | Integrated operating budget | Batch-level hardware and content contribution, stocks, cash receipts and payments, future content investment | Expand only after validating total operating economics and liquidity capacity |
+
+Source: Author’s analytical framework (Exhibit 19).
 
 Console brands should determine hardware performance, storage, battery life and input capability based on particular software and actual playing tasks, then optimize pricing and related products based on observed consumer purchases. Third-party publishing and service arrangements require clear licensing, settlement, support cost and software quality responsibilities. For investors, an installed device base creates opportunities to distribute content, while economic returns need to be assessed through spending, renewal, contractual costs and fixed platform expenses for each user cohort.
 
