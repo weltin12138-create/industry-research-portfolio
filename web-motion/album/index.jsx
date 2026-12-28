@@ -121,14 +121,28 @@ function Album({ items, parent, en, onReady }) {
     </div>
     <div className="wr-album-spotlight" data-album-spotlight="" aria-live="off">
       <div className="wr-spotlight-copy">
-        <p className="wr-spotlight-meta">
-          <span className={'wr-spotlight-badge'+(active.featured?' is-featured':'')}>{active.featured?words.featured:words.spotlight}</span>
-          {active.sector && <span>{active.sector}</span>}
-          {active.date && <span>{words.asOf}{active.date}</span>}
-          <span className="wr-spotlight-counter">{String(selected+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
-        </p>
-        <h2 className="wr-spotlight-title"><a href={active.link}>{active.label}</a></h2>
-        {active.brief && <p className="wr-spotlight-brief">{active.brief}</p>}
+        {items.map((item, idx) => (
+          <div className="wr-spotlight-sizer" key={'sizer-'+idx} aria-hidden="true">
+            <p className="wr-spotlight-meta">
+              <span className="wr-spotlight-badge">{item.featured?words.featured:words.spotlight}</span>
+              {item.sector && <span>{item.sector}</span>}
+              {item.date && <span>{words.asOf}{item.date}</span>}
+              <span className="wr-spotlight-counter">{String(idx+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
+            </p>
+            <p className="wr-spotlight-title">{item.label}</p>
+            {item.brief && <p className="wr-spotlight-brief">{item.brief}</p>}
+          </div>
+        ))}
+        <div className="wr-spotlight-live">
+          <p className="wr-spotlight-meta">
+            <span className={'wr-spotlight-badge'+(active.featured?' is-featured':'')}>{active.featured?words.featured:words.spotlight}</span>
+            {active.sector && <span>{active.sector}</span>}
+            {active.date && <span>{words.asOf}{active.date}</span>}
+            <span className="wr-spotlight-counter">{String(selected+1).padStart(2,'0')} / {String(n).padStart(2,'0')}</span>
+          </p>
+          <h2 className="wr-spotlight-title"><a href={active.link}>{active.label}</a></h2>
+          {active.brief && <p className="wr-spotlight-brief">{active.brief}</p>}
+        </div>
       </div>
       <div className="wr-spotlight-actions">
         <a className="wr-spotlight-link" href={active.link} aria-label={active.linkLabel}>{words.read}</a>

@@ -27,7 +27,16 @@ def verify(skip_companions=False):
         assert any(x.endswith('photo-credits/') for x in h.links),('Photo rights link',f)
         assert sum(1 for t,a in h.tags if 'data-theme-control' in a)==1, ('Theme control',f)
         assert sum(1 for t,a in h.tags if 'data-theme-option' in a)==3, ('Theme options',f)
-        assert any(t=='script' and a.get('src','').endswith('/theme.js') for t,a in h.tags),('Theme bootstrap',f)
+        assert any(t=='script' and urlparse(a.get('src','')).path.endswith('/theme.js') for t,a in h.tags),('Theme bootstrap',f)
+        for t,a in h.tags:
+            if t!='a' or 'href' not in a: continue
+            href=a['href']; host=(urlparse(href).hostname or '').lower()
+            is_gh=host=='github.com' or host.endswith('.github.com') or host=='raw.githubusercontent.com'
+            if is_gh:
+                rels=set((a.get('rel') or '').split())
+                assert a.get('target')=='_blank' and {'noopener','noreferrer'}<=rels,('GitHub link missing _blank/noopener/noreferrer',f,href,a)
+            elif not host or host=='weltin12138-create.github.io':
+                assert a.get('target')!='_blank',('Same-origin link should not open blank tab',f,href,a)
         assert h.count['h1']==1 and h.count['main']==1,(f,h.count)
         assert len(set(h.ids))==len(h.ids),(f,[k for k,n in collections.Counter(h.ids).items() if n>1])
         assert any(t=='meta' and a.get('property')=='og:image' and a['content'].endswith('.png') for t,a in h.tags),f
@@ -92,7 +101,7 @@ def verify(skip_companions=False):
     url_count=collections.Counter()
     for f,h in pages.items():
         base=SITE+f.relative_to(OUT).parent.as_posix().strip('.')+'/'
-        for raw in h.links+h.images+[a['href'] for t,a in h.tags if t=='link' and a.get('rel') in ('stylesheet','icon')]+[a['src'] for t,a in h.tags if t=='script' and 'src' in a]:
+        for raw in h.links+h.images+[urlparse(a['href']).path for t,a in h.tags if t=='link' and a.get('rel') in ('stylesheet','icon')]+[urlparse(a['src']).path for t,a in h.tags if t=='script' and 'src' in a]:
             full=urljoin(base,raw); p=urlparse(full)
             if full.startswith(SITE):
                 rel=unquote(p.path).removeprefix('/industry-research-portfolio/').lstrip('/');target=OUT/rel
@@ -150,8 +159,8 @@ def verify(skip_companions=False):
     for language in ('','en'):
         doc=OUT/language/'index.html'
         assert sum(t=='script' and a.get('type')=='module' and urlparse(a.get('src','')).path.endswith('assets/research-motion.js') for t,a in pages[doc].tags)==1
-        assert sum(t=='link' and a.get('href','').endswith('assets/research-motion.css') for t,a in pages[doc].tags)==1
-        assert not any(t=='script' and a.get('src','').endswith('/album.js') for t,a in pages[doc].tags)
+        assert sum(t=='link' and urlparse(a.get('href','')).path.endswith('assets/research-motion.css') for t,a in pages[doc].tags)==1
+        assert not any(t=='script' and urlparse(a.get('src','')).path.endswith('/album.js') for t,a in pages[doc].tags)
         for report in catalog:
             article=OUT/language/'reports'/report['slug']/'index.html'
             assert any(t=='time' and a.get('datetime')==report['date'][:7] for t,a in pages[article].tags),('Month-only report cutoff',article)

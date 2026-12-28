@@ -83,6 +83,29 @@ def header(lang,root,alt):
 def footer(lang,root):
     home=root+doc(lang)
     return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部','Back to top')}</a></nav></div></footer>"""
+ASSET_V = '20261228-fix2'
+def is_external_github(url):
+    host = (urlsplit(unescape(url)).hostname or '').lower()
+    return host == 'github.com' or host.endswith('.github.com') or host == 'raw.githubusercontent.com'
+def apply_github_targets(html):
+    def patch(m):
+        tag = m.group(0)
+        href = re.search(r'\bhref="([^"]+)"', tag, re.I)
+        if not href or not is_external_github(href.group(1)):
+            return tag
+        if not re.search(r'\btarget\s*=', tag, re.I):
+            tag = tag[:-1] + ' target="_blank">'
+        rel = re.search(r'\brel="([^"]*)"', tag, re.I)
+        if rel:
+            tokens = rel.group(1).split()
+            for req in ('noopener', 'noreferrer'):
+                if req not in tokens:
+                    tokens.append(req)
+            tag = tag[:rel.start()] + f'rel="{" ".join(tokens)}"' + tag[rel.end():]
+        else:
+            tag = tag[:-1] + ' rel="noopener noreferrer">'
+        return tag
+    return re.sub(r'<a\b[^>]*>', patch, html)
 def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
     root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+(catalog_path(alt_lang) if datasets else credits_path(alt_lang) if credits else doc(alt_lang,slug)); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
@@ -98,9 +121,10 @@ def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
     if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css"><script defer src="{root}assets/engagement-config.js"></script><script defer src="{root}assets/engagement.js"></script>'
     if slug: source_meta+=f'<meta name="research-slug" content="{e(slug)}">'
     if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
-    if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js"></script><link rel="stylesheet" href="{root}assets/research-motion.css"><script type="module" src="{root}assets/research-motion.js?v=20261228-redesign"></script><script defer src="{root}assets/data.js"></script>'
-    return f'''<!doctype html>
-<html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/theme.css"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
+    if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'
+    out=f'''<!doctype html>
+<html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js?v={ASSET_V}"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}"><link rel="stylesheet" href="{root}assets/theme.css?v={ASSET_V}"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css?v={ASSET_V}"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
+    return apply_github_targets(out)
 def resource_box(lang):
     root=relroot(doc(lang)); dataurl=root+catalog_path(lang)
     cards=[('datasets/README.md','数据目录','Datasets','按报告查找可下载的 CSV 与来源日志。','Find downloadable CSV tables and source registers by report.'),
@@ -463,7 +487,7 @@ def build():
     for lang in LANGS:
         html=home(lang)
         html=html.replace('<section id="resources"',spotlight(lang)+'<section id="resources"',1)
-        write(doc(lang)+'index.html',html)
+        write(doc(lang)+'index.html',apply_github_targets(html))
         write(credits_path(lang)+'index.html',photo_credits(lang))
         path=catalog_path(lang);dr=relroot(path); name=t(lang,'数据目录','Data catalogue')
         directory=editorial.data_catalog(lang,dr,ROOT,OUT,CAT,INDUSTRIES,doc,source_log,public_file).replace('<main id="main"','<main tabindex="-1" id="main"')
