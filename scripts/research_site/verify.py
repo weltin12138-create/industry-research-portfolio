@@ -118,17 +118,36 @@ def verify(skip_companions=False):
     for name in ['library']+[r['slug'] for r in catalog]:
         f=OUT/'assets/social'/(name+'.png');b=f.read_bytes();assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
     approved={f for f in pages}|{OUT/r for r in ['robots.txt','sitemap.xml','.nojekyll','assets/site.css','assets/engagement.css','assets/engagement-config.js','assets/engagement.js','assets/theme.css','assets/theme.js','assets/home-drawer.css','assets/home-drawer.js','assets/hero-background.webp','assets/hero-background-dark.webp','assets/filter.js','assets/album.js','assets/nav.js','assets/data.js','assets/mark.svg','assets/social/library.png']}
+    import sys
+    sys.path.insert(0,str(ROOT/'scripts'))
+    from build_research_site import FEATURED_ALBUM_SLUGS
+    featured_set=set(FEATURED_ALBUM_SLUGS)
+    assert len(featured_set)==len(FEATURED_ALBUM_SLUGS)==10,('Featured album slugs count',FEATURED_ALBUM_SLUGS)
+    album_orders={}
+    for f in (OUT/'index.html',OUT/'en/index.html'):
+        h=pages[f]
+        raw_home=f.read_text(encoding='utf8')
+        slides=[a for t,a in h.tags if 'data-album-slide' in a]
+        assert len(slides)==len(FEATURED_ALBUM_SLUGS),('Album originals',f,len(slides))
+        order=[a.get('data-album-slug') for a in slides]
+        assert order==list(FEATURED_ALBUM_SLUGS),('Album order mismatch',f,order)
+        album_orders[f]=order
+        spot_pos=raw_home.find('data-album-spotlight')
+        intro_pos=raw_home.find('class="hero-intro"')
+        lib_pos=raw_home.find('id="library"')
+        assert 0<spot_pos<intro_pos<lib_pos,('Intro block must follow album spotlight and precede library',f,spot_pos,intro_pos,lib_pos)
+    assert len(set(tuple(v) for v in album_orders.values()))==1,('Bilingual album order drift',album_orders)
     for r in catalog:
         slug=r['slug'];report=ROOT/'reports'/slug
         image=OUT/'assets'/slug/'cover-photo.jpg'
         cred=json.loads((report/'assets/cover-photo-license.json').read_text(encoding='utf-8-sig'))
         assert hashlib.sha256(image.read_bytes()).hexdigest()==cred['cropped_sha256'],('Photo hash',slug)
         assert (report/'PHOTO-CREDIT.md').is_file(),slug
+        expected_imgs=2 if slug in featured_set else 1
         for f in (OUT/'index.html',OUT/'en/index.html'):
             h=pages[f]
             assert any(x.endswith('/'+slug+'/') for x in h.links),('Missing album or report link',f,slug)
-            assert sum(1 for x in h.images if '/'+slug+'/cover-photo.jpg' in x)==2,('Missing album or grid photo',f,slug)
-            assert len([a for t,a in h.tags if 'data-album-slide' in a])==len(catalog),('Album originals',f)
+            assert sum(1 for x in h.images if '/'+slug+'/cover-photo.jpg' in x)==expected_imgs,('Unexpected album/grid photo count',f,slug,expected_imgs)
             assert not any(a.get('class') in ('photo-credit','stats','footer-meta') for t,a in h.tags),('Unexpected homepage disclosure block',f)
         for f in (OUT/'photo-credits/index.html',OUT/'en/photo-credits/index.html'):
             h=pages[f]

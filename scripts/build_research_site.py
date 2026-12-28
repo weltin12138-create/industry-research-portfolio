@@ -24,6 +24,18 @@ from metrics_ui import row as metric_row
 import portfolio_editorial as editorial
 GUIDES=editorial.guides(SRC)
 CAT = json.loads((SRC/'catalog.json').read_text(encoding='utf-8'))
+FEATURED_ALBUM_SLUGS = (
+    'byd-new-energy-vehicles',
+    'tsmc-foundry-economics',
+    'ai-smart-glasses',
+    'warehouse-mobile-robots',
+    'microsoft-cloud-ai',
+    'meituan-local-commerce',
+    'china-ai-chips',
+    'popmart',
+    'luckin-singapore',
+    'robot-vacuum-globalization',
+)
 INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research')}
 LANGS = ('zh', 'en')
 SKIP = {'zh':'跳至正文','en':'Skip to content'}
@@ -83,7 +95,7 @@ def header(lang,root,alt):
 def footer(lang,root):
     home=root+doc(lang)
     return f"""<footer class="site-footer"><div class="wrap footer-inner"><nav class="footer-items" aria-label="{t(lang,'页脚','Footer')}"><a href="{home}#about">{t(lang,'作者与联系','Author & contact')}</a><a href="{root+catalog_path(lang)}">{t(lang,'数据目录','Data catalogue')}</a><a href="{root+credits_path(lang)}">{t(lang,'图片来源与授权','Photo credits & licenses')}</a><a href="{REPO}">GitHub</a><a href="#top">{t(lang,'回到顶部','Back to top')}</a></nav></div></footer>"""
-ASSET_V = '20261228-fix2'
+ASSET_V = '20261228-cand3'
 def is_external_github(url):
     host = (urlsplit(unescape(url)).hostname or '').lower()
     return host == 'github.com' or host.endswith('.github.com') or host == 'raw.githubusercontent.com'
@@ -154,22 +166,23 @@ def source_log(slug):
     raise FileNotFoundError(f'No source log for {slug}')
 def album(lang,root):
     i=idx(lang)
-    cards=[]
-    preferred=['luckin-singapore','warehouse-mobile-robots','hbm-advanced-dram','industrial-humanoid-robots','semiconductor-substitution']
-    ordered=[r for slug in preferred for r in CAT if r['slug']==slug]+[r for r in CAT if r['slug'] not in preferred]
+    by_slug={r['slug']:r for r in CAT}
+    assert len(set(FEATURED_ALBUM_SLUGS))==len(FEATURED_ALBUM_SLUGS)==10, 'Featured album must list 10 unique slugs'
+    missing=[s for s in FEATURED_ALBUM_SLUGS if s not in by_slug]
+    assert not missing, f'Unknown featured album slugs: {missing}'
+    ordered=[by_slug[slug] for slug in FEATURED_ALBUM_SLUGS]
     hooks=editorial.FEATURED_HOOKS
+    cards=[]
     for n,r in enumerate(ordered):
         href=root+doc(lang,r['slug'])
         label=e(r['short'][i])
         sector=e(INDUSTRIES[r['industry']][i])
         cutoff=e(cutoff_month(r['date'],lang))
-        is_feat=r['slug'] in hooks
-        brief=e(hooks[r['slug']][i] if is_feat else r['desc'][i])
-        feat_attr=' data-featured="true"' if is_feat else ''
-        cards.append(f"""<div class="album-slide{' is-current' if n==0 else ''}" data-album-slide="{n}" data-sector="{sector}" data-date="{cutoff}" data-brief="{brief}"{feat_attr} role="group" aria-label="{n+1} / {len(CAT)}"><a class="album-photo" href="{href}" title="{label}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{photo(r,lang,root,n>1)}<span class="album-name">{label}</span></a></div>""")
+        brief=e(hooks[r['slug']][i] if r['slug'] in hooks else r['desc'][i])
+        cards.append(f"""<div class="album-slide{' is-current' if n==0 else ''}" data-album-slide="{n}" data-album-slug="{e(r['slug'])}" data-sector="{sector}" data-date="{cutoff}" data-brief="{brief}" data-featured="true" role="group" aria-label="{n+1} / {len(ordered)}"><a class="album-photo" href="{href}" title="{label}" aria-label="{e(t(lang,'阅读全文：','Read report: ')+r['short'][i])}">{photo(r,lang,root,n>1)}<span class="album-name">{label}</span></a></div>""")
     dots=''.join(f'<button class="album-dot" data-album-go="{n}" aria-label="{e(t(lang,"切换至：","Show: ")+r["short"][i])}" aria-current="{"true" if n==0 else "false"}"></button>' for n,r in enumerate(ordered))
     first=ordered[0]; fhref=root+doc(lang,first['slug']); flabel=e(first['short'][i]); fsector=e(INDUSTRIES[first['industry']][i]); fdate=e(cutoff_month(first['date'],lang))
-    fbadge=t(lang,'精选研究','Featured study') if first['slug'] in hooks else t(lang,'研究封面','Study spotlight')
+    fbadge=t(lang,'精选研究','Featured study')
     fbrief=e(hooks[first['slug']][i] if first['slug'] in hooks else first['desc'][i])
     spotlight_html=f"""<div class="album-spotlight" data-album-spotlight><div class="album-spotlight-copy"><p class="album-spotlight-meta"><span class="album-spotlight-badge">{fbadge}</span><span>{fsector}</span><span>{t(lang,'数据截至 ','Data as of ')}{fdate}</span><span class="album-spotlight-counter">01 / {len(ordered):02d}</span></p><h2 class="album-spotlight-title"><a href="{fhref}">{flabel}</a></h2><p class="album-spotlight-brief">{fbrief}</p></div><div class="album-spotlight-actions"><a class="album-spotlight-link" href="{fhref}">{t(lang,'阅读全文','Read report')}</a></div></div>"""
     return f"""<section class="album hero-showcase" id="featured" data-album aria-label="{t(lang,'精选研究与封面相册','Featured studies and cover album')}" aria-roledescription="{t(lang,'轮播相册','carousel')}">
@@ -202,7 +215,7 @@ def home(lang):
     path=doc(lang); root=relroot(path); i=idx(lang); featured=CAT[0]; fslug=featured['slug']; ind=INDUSTRIES[featured['industry']][i]; z=lang=='zh'; dest=root+doc(lang,fslug)
     title=t(lang,'行业研究作品集','Industry research library')
     desc=t(lang,'在线阅读中英文行业研究报告，查阅公开数据与原始来源，下载可复算的研究模型。','Read bilingual industry reports, explore public-source data and disclosures, and download reproducible research models.')
-    hero=f"""<main tabindex="-1" id="main" class="wrap home-main"><div class="home-stage"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1><div class="hero-aside"><p class="hero-lede">{t(lang,'面向研究行业的学生、分析人员和业务团队：从一个经营问题出发，读懂企业数据，追到原始披露，再用 Excel 检验自己的假设。中英文报告和底表均可免费下载。','For students, analysts and business teams investigating an industry: start with a business question, trace the figures to their sources and test your own assumptions in Excel. Bilingual reports and data are free to download.')}</p><div class="actions">{button('#library',t(lang,'浏览全部研究','Browse all studies'),True)}<a class="hero-secondary" href="{root+catalog_path(lang)}">{t(lang,'探索研究数据','Explore the data')}</a></div></div></div>{album(lang,root)}</section>"""
+    hero=f"""<main tabindex="-1" id="main" class="wrap home-main"><div class="home-stage"><section class="hero" aria-labelledby="hero-title"><div class="hero-backdrop" data-hero-backdrop aria-hidden="true"></div><div class="hero-copy"><h1 id="hero-title">{t(lang,'行业研究作品集','Industry research library')}</h1></div>{album(lang,root)}</section><div class="hero-intro"><p class="hero-lede">{t(lang,'面向研究行业的学生、分析人员和业务团队：从一个经营问题出发，读懂企业数据，追到原始披露，再用 Excel 检验自己的假设。中英文报告和底表均可免费下载。','For students, analysts and business teams investigating an industry: start with a business question, trace the figures to their sources and test your own assumptions in Excel. Bilingual reports and data are free to download.')}</p><div class="actions">{button('#library',t(lang,'浏览全部研究','Browse all studies'),True)}<a class="hero-secondary" href="{root+catalog_path(lang)}">{t(lang,'探索研究数据','Explore the data')}</a></div></div>"""
     filters=''.join(f'<button type="button" class="chip" data-filter="{key}" aria-pressed="{"true" if key=="all" else "false"}">{e(label)}</button>' for key,label in [('all',t(lang,'全部','All'))]+[(key,val[i]) for key,val in INDUSTRIES.items()] if key=='all' or any(x['industry']==key for x in CAT))
     ctrl=f'''<div class="controls" hidden><div class="tools"><div class="filters" role="group" aria-label="{t(lang,'按行业筛选','Filter by industry')}">{filters}</div><label class="search">{icon('search')}<span class="sr-only">{t(lang,'按行业、公司或方向搜索','Search sector, company or topic')}</span><input id="q" type="search" maxlength="150" placeholder="{t(lang,'搜索行业、公司或研究方向','Search sector, company or topic')}"></label></div><p class="results" id="matches" aria-live="polite"></p></div>'''
     cards=[]

@@ -4,33 +4,37 @@
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: clamp(.95rem, 1.8vw, 1.45rem);
-  padding-block: clamp(1.15rem, 2.2vw, 1.85rem) clamp(1.3rem, 2.5vw, 2.2rem);
+  gap: clamp(.75rem, 1.5vw, 1.2rem);
+  padding-block: clamp(.95rem, 1.9vw, 1.55rem) clamp(.85rem, 1.5vw, 1.25rem);
   align-items: start;
 }
 .hero-copy {
   position: relative;
   max-width: none;
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(1.2rem, 3.4vw, 3.2rem);
-  align-items: end;
+  display: block;
 }
-.hero-aside { min-width: 0; }
 .hero h1 {
-  font-size: clamp(2.35rem, 4.1vw, 3.75rem);
+  font-size: clamp(2.25rem, 3.85vw, 3.55rem);
   margin: 0;
-  line-height: 1.15;
-  align-self: end;
+  line-height: 1.14;
+}
+.hero-intro {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .9rem clamp(1.5rem, 3.5vw, 3.5rem);
+  padding: clamp(.45rem, 1vw, .85rem) 0 clamp(.45rem, 1vw, .85rem);
 }
 .hero-lede {
-  max-width: 46em;
-  font-size: clamp(.98rem, 1.25vw, 1.08rem);
+  max-width: 58ch;
+  font-size: clamp(.98rem, 1.2vw, 1.06rem);
   line-height: 1.72;
   margin: 0;
 }
-.hero .actions { margin-top: 1rem; gap: .75rem 1.2rem; }
+.hero-intro .actions { margin: 0; gap: .75rem 1.25rem; flex-wrap: wrap; }
 .hero-secondary { margin-left: 0; }
+.home-main .archive { padding-top: clamp(1.9rem, 3.5vw, 3rem); }
 .hero .album,
 .hero .hero-showcase { width: 100%; min-width: 0; }
 
@@ -143,14 +147,16 @@ html[data-theme="dark"] .album-spotlight {
 .report-metrics[hidden], .match-excerpt[hidden], .dataset-page [hidden] { display: none !important; }
 
 @media (max-width: 959px) {
-  .hero-copy { grid-template-columns: minmax(0, 1fr); gap: .85rem; }
-  .hero h1 { font-size: clamp(2.15rem, 6.2vw, 3.2rem); }
+  .hero-intro { grid-template-columns: minmax(0, 1fr); gap: .9rem; align-items: start; }
+  .hero h1 { font-size: clamp(2.1rem, 5.8vw, 3.1rem); }
 }
 @media (max-width: 760px) {
-  .hero { gap: .85rem; padding: 1.15rem 0 1.2rem; }
-  .hero h1 { font-size: clamp(2rem, 7.6vw, 2.8rem); }
-  .hero .actions { margin: .8rem 0 0; }
+  .hero { gap: .65rem; padding: .95rem 0 .85rem; }
+  .hero h1 { font-size: clamp(1.95rem, 7.2vw, 2.7rem); }
+  .hero-intro { padding: .35rem 0 .45rem; gap: .8rem; }
+  .hero-intro .actions { margin: 0; }
   .hero-lede { font-size: .98rem; line-height: 1.62; }
+  .home-main .archive { padding-top: 1.65rem; }
   .album-spotlight { grid-template-columns: minmax(0, 1fr); gap: .75rem; padding: 1rem 1.05rem; }
   .album-spotlight-counter { margin-inline-start: 0; }
   .about-grid { grid-template-columns: 1fr; gap: 1.4rem; }
