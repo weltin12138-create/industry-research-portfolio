@@ -54,7 +54,7 @@ with sync_playwright() as pw:
  exe=os.getenv('CHROMIUM_BIN') or shutil.which('google-chrome') or next((str(x) for x in [Path(os.getenv('ProgramFiles',''))/'Google/Chrome/Application/chrome.exe'] if x.is_file()),None)
  b=pw.chromium.launch(headless=True,**({'executable_path':exe} if exe else {}))
  # No backend: visible unavailability, never a fake zero or local-only social proof.
- c=b.new_context(viewport={'width':1200,'height':850});p=c.new_page();assert p.goto(url).ok
+ c=b.new_context(viewport={'width':1200,'height':850});c.route('**/assets/engagement-config.js*',lambda r:r.fulfill(content_type='application/javascript',body="window.WELTIN_METRICS_API='';window.WELTIN_METRICS_AUTH='client';"));p=c.new_page();assert p.goto(url).ok
  card=p.locator('article.card').first;check_tags(p,card);assert card.locator('[data-metric-like]').is_disabled(); assert card.locator('[data-metric-views] [data-count]').inner_text()=='—';assert p.evaluate("localStorage.getItem('weltin.metrics.client.v1')===null");c.close()
  for lang,width,theme,rm in [('',1360,'light',False),('en/',390,'dark',True)]:
   c=b.new_context(viewport={'width':width,'height':850},color_scheme=theme,reduced_motion='reduce' if rm else 'no-preference')
