@@ -30,10 +30,12 @@ def run():
    if not page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'):
     print(page.evaluate('Array.from(document.querySelectorAll("*")).map(e=>[e.tagName,e.className?.baseVal||String(e.className),Math.round(e.getBoundingClientRect().right)]).filter(r=>r[2]>innerWidth+1).slice(0,15)'),flush=True);page.screenshot(path=str(output/'overflow.png'));raise AssertionError('overflow')
    assert page.locator('[data-report-index]').count() == (3 if page.locator('[data-motion-album]').evaluate('e=>e.clientWidth')<510 else 5)
+   featured_count=page.locator('.wr-album-progress span').count()
+   assert featured_count==10, ('Featured count',featured_count)
    page.locator('.wr-accordion [data-album-next]').focus()
    before=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)")
    page.locator('.wr-accordion [data-album-next]').click()
-   after=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)");assert after==(before+1)%count,(before,after)
+   after=page.locator('.wr-album-progress [data-current]').evaluate("n=>[...n.parentElement.children].indexOf(n)");assert after==(before+1)%featured_count,(before,after)
    if width in (1440,390):
     page.evaluate('scrollTo(0,0)');page.mouse.move(0,0);page.wait_for_timeout(1800);page.screenshot(path=str(output/f'Weltin-Research-{width}-{theme}.png'),timeout=30000,animations='allow')
    card=page.locator('article.card').first;card.scroll_into_view_if_needed();flip=card.locator('.flip-card');flip.wait_for()
@@ -56,7 +58,19 @@ def run():
      selector.select_option('system');assert page.locator('html').get_attribute('data-theme')==theme
    assert not errors,errors;assert not external,external
    results.append([width,lang or 'zh',theme,'ok']);ctx.close()
-  ctx=browser.new_context(java_script_enabled=False);p=ctx.new_page();assert p.goto(base).ok;assert p.locator('h1').is_visible() and p.locator('.card-title a').count()==count;assert p.locator('[data-album-slide] a').count()>=count or p.locator('a[data-album-slide]').count()>=count;ctx.close();browser.close()
+  ctx=browser.new_context(java_script_enabled=False)
+  for lang in ('','en/'):
+   p=ctx.new_page();assert p.goto(base+lang).ok
+   assert p.locator('h1').is_visible() and p.locator('.card-title a:visible').count()==min(count,15)
+   directory=p.locator('details.report-directory')
+   directory.locator('summary').click()
+   assert directory.locator('a:visible').count()==count
+   assert set(directory.locator('a').evaluate_all('xs=>xs.map(x=>x.href)'))==set(p.locator('.card-title a').evaluate_all('xs=>xs.map(x=>x.href)'))
+   covers=p.locator('[data-album-slide] a')
+   assert covers.count()==10 and len(set(covers.evaluate_all('xs=>xs.map(x=>x.href)')))==10
+   assert p.locator('.hero-intro .hero-lede').is_visible() and p.locator('.hero-intro .actions a:visible').count()==2
+   p.close()
+  ctx.close();browser.close()
  srv.shutdown(); print(json.dumps(results), 'no-JS OK',output)
 if __name__=='__main__':run()
 
