@@ -4,7 +4,9 @@ Weltin Shao　｜　Data as of December 2026
 
 Keywords: Smartwatches, Wrist bands, Smart rings, Health monitoring, Sports technology, Subscription services
 
-## 01　The wrist-worn market and diverging consumer needs
+[中文](README.md) · [Download PDF](output/smart-wearables-health-services-report-en.pdf) · [Main model Excel](output/smart_wearables_health_services_evidence.xlsx) · [Supplemental calculations (sheets “W1 穿戴出货” and “W2 穿戴订阅”)](../../output/Batch5-R2-decision-calculations.xlsx) · [Source log](source_log.csv)
+
+## 01　The wrist-worn market and shipments by form factor
 
 Smartwatches and wrist bands are the two major categories of wrist-worn devices. As basic heart rate, activity and sleep functions become widespread, brands are sharpening product positioning around specialist sports, wearing comfort, battery life and long-term data analysis. IDC's research published on December 22, 2026 reported approximately 150 million global wrist-worn shipments in the first three quarters of the year, down 1.3% year on year. Smartwatch shipments were approximately 120 million, down 1.1%, while wrist bands reached 32.97 million, down 2.1%. Across the broader wearable market, smart rings have grown quickly from a smaller shipment base, providing another form factor for continuous wear and health services. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)
 
@@ -14,7 +16,7 @@ Smartwatches and wrist bands are the two major categories of wrist-worn devices.
 
 Sources: [\[2\]](#user-content-ref-2) IDC Worldwide Quarterly Wearable Device Tracker, Q3 2026 market commentary.
 
-IDC estimates that global wearable shipments reached approximately 164 million units in Q3 2026, down 3.6% year on year. This broader measure includes earwear and glasses. Earwear represented 61.3% of shipments, smartwatches 28.7%, wrist bands 7.1%, and smart rings 1.0%. Smartwatch shipments declined 2.5%, while wrist bands increased 1.8% and rings rose 67.4%. Based on the quarterly total and rounded shares, rings accounted for approximately 1.64 million units and smartwatches 47.07 million. Smart rings are growing quickly, but their current shipment base remains relatively small. Shipments help assess manufacturer supply and market structure; retail sales, device activation and subsequent usage records can further establish actual consumer demand. [\[2\]](#user-content-ref-2)
+IDC estimates that global wearable shipments reached approximately 164 million units in Q3 2026, down 3.6% year on year. This broader measure includes earwear and glasses. Earwear represented 61.3% of shipments, smartwatches 28.7%, wrist bands 7.1%, and smart rings 1.0%. Smartwatch shipments declined 2.5%, while wrist bands increased 1.8% and rings rose 67.4%. Based on the quarterly total and rounded shares, rings accounted for approximately 1.64 million units and smartwatches 47.07 million. Reversing the reported year-on-year growth rates for the same quarter implies roughly 0.66 million additional ring shipments and 1.21 million fewer smartwatch shipments; both estimates use rounded shares and growth rates. This is a change in shipments, not net user additions or evidence that rings displaced watches. Product teams should check retail transactions and activations in the same market and quarter to distinguish wearing both devices, replacing a watch with a ring, and buying a wearable for the first time. [\[2\]](#user-content-ref-2)
 
 **Exhibit 02    Global wrist-worn market scale, regional and price-band differences｜IDC first three quarters and Q3 2026; Unit: 10,000 devices, %**
 
@@ -30,7 +32,7 @@ IDC estimates that global wearable shipments reached approximately 164 million u
 
 Sources: [\[1\]](#user-content-ref-1) IDC, December 22, 2026; global wrist-worn shipments and price bands. The three-quarter totals and category figures reflect the source's separate approximations and rounding.
 
-The wrist-worn statistics above cover only smartwatches and bands and use a different period from the broader third-quarter wearable market in the previous exhibit. IDC also observed that China's wrist-worn shipments were broadly flat in the first three quarters, while the USD 100–200 and above-USD 500 price bands grew in Q3. Brands thus face multiple levels of demand: some consumers seek basic activity and health tracking within a budget, while others are willing to pay more for specialist training, less intrusive wear and deeper analysis. Understanding which development investments generate purchase demand requires examining product sales, after-sales performance and related service payments for each use case.
+The wrist-worn statistics above cover only smartwatches and bands and use a different period from the broader third-quarter wearable market in the previous exhibit. IDC also observed that China's wrist-worn shipments were broadly flat in the first three quarters, while the USD 100–200 and above-USD 500 price bands grew in Q3. The shipment pattern shows changing channel mix, with growth in both mid- and high-price tiers. To identify what buyers pay a premium for, compare retail sales at realized prices by model in the same market, then examine wear, returns and service renewals for professional training, comfort or ongoing analysis.
 
 ## 02　Hardware form factors and continuous wear
 
@@ -48,7 +50,7 @@ Sources: [\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[5\]](#user-c
 
 Although their published prices and battery testing conditions differ, these devices illustrate different design priorities. Smartwatches provide display, interaction and multiple tasks, balancing screen, sensors, communication and battery life. Garmin's screen-free band relies on a mobile application for everyday data viewing, while the ring offers a smaller form factor for activity and sleep records. Different requirements for displays, training interactions, comfort and charging frequency affect willingness to pay. Product tests and purchase evaluations should use consistent tasks and operating conditions to compare continuous recording time, usable data and accuracy.
 
-**Exhibit 04    Verification from sensor recording to actual user adoption｜Author's analytical framework**
+**Exhibit 04    Verification from sensor recording to actual user adoption**
 
 | Functional stage | Relevant validation metrics | Operating impact |
 | --- | --- | --- |
@@ -57,6 +59,8 @@ Although their published prices and battery testing conditions differ, these dev
 | Energy and reliability | Battery life, charging downtime, failures and returns under identical tasks and configurations | Affects long-term use and warranty cost |
 | Applications and feedback | Access to usable records, use of analytic features and customer feedback | Determines whether software meets a real need |
 | Services and renewals | First-time paying users, renewals within each cohort, cancellations and refunds | Tests willingness to pay repeatedly for data services |
+
+Source: Author’s framework linking sensor records, wear and continued use.
 
 The practical value of device features depends on the tasks users need to perform. Sports device manufacturers can prioritize actual training tasks, checking whether positioning and heart rate records are usable during specific activities. For sleep and everyday wellness applications, actual wearing periods help assess whether continuous data can be collected. Lasting product value is established through users' understanding and repeated use of results, alongside device reliability.
 
@@ -203,13 +207,15 @@ Of the 2,229 enrolled subjects, 1,863 met the primary endpoint analysis data req
 | Data authorization and storage | Data categories, purpose, necessity, separate consent and retention periods | Assess compliance costs, permissions and user control |
 | Downstream services | Cancellation and export mechanisms, user explanations, referral processes for professional services | Assess actual service costs against contractual responsibilities |
 
+Source: Author’s framework based on the intended use and service process for each function.
+
 China's Personal Information Protection Law includes medical and health information in the category of sensitive personal information. Its processing requires a specific purpose, sufficient necessity, strict protection, and separate consent in accordance with applicable law. When designing long-term health services, manufacturers should determine which data are necessary for the service and how processing scope, retention and exit arrangements are explained to users. Continuous collection supports longitudinal analyses while adding information security, maintenance, user support and compliance costs. Firms need to include those expenses in their service operating plans. [\[14\]](#user-content-ref-14)
 
 ## 06　A two-year operating scenario for hardware and subscriptions
 
 Membership revenue depends on device sales, activation, first paid conversion, monthly renewals and direct service costs. Consider an independent wearable brand developing a new device and accompanying health service. An illustrative two-year scenario follows a single purchase cohort of 100,000 retained device sales, all assumed to occur in the first month. Eighty percent of buyers activate their devices and begin a one-month free trial. The brand pays the direct service cost during the trial, and some trial users become paying members in month two. No other cohorts, repeat purchases or reactivations are added over the two years.
 
-**Exhibit 14    Hardware, membership and fixed cost assumptions for a new device purchase cohort｜Author's independent scenario; Unit: USD, devices, people, %**
+**Exhibit 14    Hardware, membership and fixed cost assumptions for a new device purchase cohort｜Unit: USD, devices, people, %**
 
 | Model parameter | Base case |
 | --- | ---: |
@@ -230,15 +236,19 @@ Membership revenue depends on device sales, activation, first paid conversion, m
 | Direct service contribution per paid month | USD 4.00 |
 | Two-year fixed product development and service spending | USD 2,400,000 |
 
+Source: Author’s illustrative two-year assumptions for one purchase cohort at an independent brand.
+
 The model assumes that brand net settlement revenue already reflects channel discounts and refunds to consumers, while manufacturing, fulfillment, expected warranty and acquisition costs are allocated per retained sale. The 100,000 retained hardware sales thus generate USD 1.3 million in cumulative direct contribution. In month one, 80,000 activated users generate direct trial-service expenses of USD 120,000, and 20,000 of them become first-time paying members in month two. There are 23 paid months in the 24-month period, from months two through 24. If the monthly renewal share is r and the number of first-time paying members in month two is P, expected paying members in month m are P×r^(m−2), and the total paid member-months over 23 months are P×(1−r^23)÷(1−r). Expected member counts are rounded for display, while financial calculations use full precision.
 
 **Exhibit 15    Continuing paid membership for the same new customer cohort｜Three monthly retention scenarios from months two to 24; Unit: users**
 
 ![Paid membership retention curves](assets/wearable-cohort-retention.en.svg)
 
+Source: Author’s cohort calculations using Exhibit 14 and three monthly retention assumptions.
+
 In the base case paying members decrease from 20,000 in month two to approximately 6,471 in month 24, contributing about 277,057 paid member-months across the 23 paid months. One member-month represents one person receiving paid services and generating the corresponding payment for one month. If monthly retention is only 90%, there are about 1,970 paying users in month 24; at 97% monthly retention, there are about 10,233. All three scenarios start with the same number of first-time paying users, but subsequent service revenue and scale differ significantly. For real companies, renewal and churn can be assessed with subscription data for cohorts grouped by activation or initial payment month.
 
-**Exhibit 16    Two-year operating contribution and required conversion under different retention assumptions｜Author's scenario, trial conversion of 25%; Unit: users, member-months, USD, %**
+**Exhibit 16    Two-year operating contribution and required conversion under different retention assumptions｜trial conversion of 25%; Unit: users, member-months, USD, %**
 
 | Measure | Monthly retention 90% | Monthly retention 95% | Monthly retention 97% |
 | --- | ---: | ---: | ---: |
@@ -252,9 +262,11 @@ In the base case paying members decrease from 20,000 in month two to approximate
 | Two-year project contribution after fixed costs (approx.) | −490,904 | −111,771 | +123,183 |
 | Trial conversion required for project break-even (approx.) | 41.83% | 27.52% | 22.71% |
 
-Two-year project contribution equals hardware direct contribution plus paid member-months multiplied by USD 4, less the first month's direct trial spending and two years of fixed costs. In the base case, USD 1.3 million hardware contribution, USD 120,000 trial expenses and about USD 1.1082 million direct paid service contribution leave approximately USD 2.2882 million toward fixed costs, around USD 111,800 short of the USD 2.4 million break-even target. At the same retention rate, initial trial conversion would need to increase from 25% to about 27.52% to cover fixed costs. At monthly retention of 90%, the operating contribution still falls short even with the same initial conversion; at 97% retention, two-year project contribution turns positive at approximately USD 123,200. The model shows that improving conversion for useful services and sustaining renewals may help recover development spending more effectively than simply increasing hardware sales and customer acquisition spending.
+Source: Author’s calculations from the hardware contribution, trial costs and paid member-months in Exhibits 14–15.
 
-**Exhibit 17    Initial paid conversion and hardware break-even volumes｜Author's scenario at 95% monthly retention; Unit: %, users, USD, devices**
+Two-year project contribution equals hardware direct contribution plus paid member-months multiplied by USD 4, less the first month's direct trial spending and two years of fixed costs. In the base case, USD 1.3 million hardware contribution, USD 120,000 trial expenses and about USD 1.1082 million direct paid service contribution leave approximately USD 2.2882 million toward fixed costs, around USD 111,800 short of the USD 2.4 million break-even target. At the same retention rate, initial trial conversion would need to increase from 25% to about 27.52% to cover fixed costs. At monthly retention of 90%, the operating contribution still falls short even with the same initial conversion; at 97% retention, two-year project contribution turns positive at approximately USD 123,200. For this cohort of retained device buyers, higher paid conversion or longer renewals would add paid member-months and narrow the shortfall against fixed spending. Choosing between a membership initiative and new hardware acquisition requires a separate estimate of the cost of changing conversion or retention and of acquiring the additional device buyers.
+
+**Exhibit 17    Initial paid conversion and hardware break-even volumes｜At 95% monthly retention; Unit: %, users, USD, devices**
 
 | Trial-to-paid conversion | 15% | 25% | 35% |
 | --- | ---: | ---: | ---: |
@@ -262,7 +274,11 @@ Two-year project contribution equals hardware direct contribution plus paid memb
 | Two-year project contribution after fixed costs (approx.) | −555,063 | −111,771 | +331,521 |
 | Hardware sales needed to cover fixed costs at otherwise identical assumptions | 130,086 | 104,885 | 87,864 |
 
+Source: Author’s conversion and sales-volume calculations from the model in Exhibits 14–16.
+
 The break-even hardware volumes use USD 13 direct hardware contribution per unit, expected trial expenses of 80%×USD 1.50 and the expected 23-month service contribution from initial paying users. The calculation divides fixed spending of USD 2.4 million by total contribution per retained device, rounding up. With conversion and retention unchanged in the base case, approximately 104,885 retained device sales are needed for break-even. Relative to simply increasing shipments, improving trial users' understanding of features and delivering reliable subsequent service may enable the same hardware volume to produce more contribution. Conversely, the parameters need to be revised if incremental subscriptions result from significant discounts, higher acquisition expenses or higher service costs.
+
+**Conversion investment ceiling.** Of 100,000 retained device buyers in the base case, 80,000 trial the service. Raising paid conversion from 25% to 35% yields 8,000 more first-time paying members, holding monthly retention at 95%, net settlement at $5.50 and direct cost at $1.50 per paid month, and original acquisition expense unchanged. Two-year project contribution increases from approximately −$111,771 to +$331,521, an improvement of roughly $443,292. Spending more than $55.41 per incremental paying member on conversion would lower contribution relative to doing nothing. Keeping the entire project at or above break-even permits at most $331,521 in incremental spending, or $41.44 per incremental paying member. These are illustrative cohort economics. A control group is needed to establish real incremental conversion; recalculate if retention, net realized billing or acquisition expense changes. Do not multiply the published US service price by global membership.
 
 The scenario calculates project contribution, with fixed costs unallocated across individual months. Hardware settlements, subscription payments and supplier deliveries may occur at different times, so inventory financing and R&D plans require separate cash flow schedules. Free trial cost is included in the first month; the model assumes that basic-service costs for users who do not convert are included in fixed spending. For annual fees collected in advance with services provided throughout the year, firms should distinguish collection, service fulfillment and recognized revenue.
 
@@ -270,7 +286,7 @@ The scenario calculates project contribution, with fixed costs unallocated acros
 
 The value of wearable products emerges through the device itself, dependable software and services users continue to use. Companies need to build on the features that initially sell a device and use actual costs and customer demand to plan subsequent products and services.
 
-**Exhibit 18    Operating checks for smart wearable businesses｜Author's operating and investment framework**
+**Exhibit 18    Operating checks for smart wearable businesses**
 
 | Business or stage | Core indicators | Decision |
 | --- | --- | --- |
@@ -280,15 +296,17 @@ The value of wearable products emerges through the device itself, dependable sof
 | Usage and service results | Continuous wear, share of usable records, tasks, feedback and support workload | Choose features that improve actual user experience |
 | Regulation and data management | Intended use, market access, validation, authorization, data exit and retention | Expand services in stages subject to compliance and user authorization |
 
+Source: Author’s operating and investment framework.
+
 Device and component companies should focus on differentiated product use cases and reduce manufacturing and quality costs against actual sales records. Sports and wellness algorithm or application providers need to assess development through actual use and reliable feedback, building sustainable operations through payments, renewals and adequate data authorization. Long-term service spending should distinguish acquisition, trials, version updates, storage and processing, and user support. Companies should examine whether efficiency improves as user numbers rise. For products with potentially medical intended uses, applicable validation, regulatory authorization and user information are prerequisites for entering the target market.
 
 ## 08　Conclusions and outlook
 
 ### Overall assessment
 
-The global wrist-worn market has broadly matured, while demand for specialist sports, lighter wear and health analysis continues to diversify. The current market data, financial performance and membership disclosures illustrate three dimensions of commercialization quality in smart wearables.
+The global wrist-worn market has broadly matured. Manufacturers are exploring specialized sports, lighter form factors and more detailed health analysis. The current market data, financial performance and membership disclosures illustrate three dimensions of commercialization quality in smart wearables.
 
-First, product demand is moving beyond broadly available basic features toward specific use cases. In the first three quarters of 2026, global wrist-worn shipments were about 150 million, down 1.3% year on year. Global ring shipments, by contrast, increased 67.4% in Q3 and represented about 1.0% of all wearable shipments. Garmin's screen-free CIRQA, the Oura ring and Apple Watch with its display address different wearing and interaction requirements. Manufacturers expanding their portfolios need to consider actual consumer prices, wearing coverage, usable data and after-sales arrangements. Improvements in recording quality can encourage sustained use and purchase demand. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)
+First, divergent shipments provide a starting point for product positioning. On the same Q3 2026 basis, smart rings shipped about 1.64 million units, approximately 0.66 million more year on year; watches shipped about 47.07 million units, approximately 1.21 million fewer. These figures do not establish user migration. Garmin CIRQA, Oura rings and Apple Watch offer a screen-free band, ring and display-equipped watch respectively. Check actual purchases, wear, simultaneous use or replacement and data quality in the same market before expanding the portfolio. [\[1\]](#user-content-ref-1)[\[2\]](#user-content-ref-2)[\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[5\]](#user-content-ref-5)
 
 Second, product sales growth and cost management together determine the scale of profitability. Garmin's Q3 2026 Fitness segment generated an additional USD 71.607 million of gross profit and an increase of USD 37.034 million in operating income after higher research and operating expenses. Zepp's gross profit fell USD 5.05 million in the same quarter and its selling and marketing expenses increased USD 5.978 million, widening operating loss. Both companies face decisions around product R&D, brand building and supply-chain costs but have different operating results. Companies investing in new functions, specialist sports and health services should connect actual additional purchases to gross profit and expenses, testing whether product and brand development creates the resources needed for continuing investment. [\[6\]](#user-content-ref-6)[\[7\]](#user-content-ref-7)
 

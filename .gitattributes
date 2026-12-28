@@ -19,3 +19,6 @@ reports/china-public-fast-charging-economics/source/** -text -whitespace
 reports/smartphone-premiumization/source/** -text -whitespace
 reports/ai-pc-commercialization/source/** -text -whitespace
 reports/foldable-smartphones/source/** -text -whitespace
+reports/ai-smart-glasses/source/** -text -whitespace
+reports/smart-wearables-health-services/source/** -text -whitespace
+reports/wireless-earbuds-brand-premium/source/** -text -whitespace

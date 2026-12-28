@@ -112,3 +112,8 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [补充测算工作簿：高端渠道份额与费用回收 / Supplemental calculations: premium-channel share and overhead recovery](../output/smartphone-premiumization-decision-supplement.xlsx)
 - [补充测算工作簿：高价位出货与端侧推理人工成本 / Supplemental calculations: premium shipments and on-device inference labor cost](../output/ai-pc-commercialization-decision-supplement.xlsx)
 - [补充测算工作簿：出货情景与现金回收门槛 / Supplemental calculations: shipment scenario and cash-recovery threshold](../output/foldable-smartphones-decision-supplement.xlsx)
+
+
+## 消费电子补充决策模型 / Consumer electronics supplemental models
+
+- [消费级眼镜、穿戴及耳机共享情景模型 / Shared consumer wearables & earbuds scenarios](../output/Batch5-R2-decision-calculations.xlsx) · G1 and G2 眼镜；W1 穿戴出货；W2 穿戴订阅；E2 耳机联动。

@@ -509,7 +509,10 @@
       "Study market trends, functional differentiation, realized pricing, brand premiums and channel economics using public disclosures."
     ],
     "search": "消费电子 无线耳机 TWS 耳塞 主动降噪 品牌溢价 漫步者 苹果 小米 wireless earbuds TWS ANC brand premium audio Edifier Apple Xiaomi",
-    "excel": "wireless_earbuds_brand_premium_evidence.xlsx"
+    "excel": "wireless_earbuds_brand_premium_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "smart-wearables-health-services",
@@ -525,7 +528,10 @@
       "Examine wearable demand, health features, device economics, retained use and recurring services through public market and financial evidence."
     ],
     "search": "消费电子 智能穿戴 智能手表 健康功能 用户留存 心率 会员服务 华米 Zepp Apple Garmin Huawei Xiaomi wearable smartwatch health features retention recurring services",
-    "excel": "smart_wearables_health_services_evidence.xlsx"
+    "excel": "smart_wearables_health_services_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "foldable-smartphones",
@@ -560,7 +566,10 @@
       "Study market shipments, eyewear design and optical fitting alongside activation, retained use, after-sales support and recurring service costs."
     ],
     "search": "消费电子 AI 智能眼镜 音频眼镜 近眼显示 光学验配 用户留存 Meta Ray-Ban EssilorLuxottica 小米 雷鸟 智能穿戴 smart glasses optical fitting near-eye display user retention audio wearable",
-    "excel": "ai_smart_glasses_evidence.xlsx"
+    "excel": "ai_smart_glasses_evidence.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "ai-pc-commercialization",

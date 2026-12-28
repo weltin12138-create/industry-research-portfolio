@@ -55,7 +55,15 @@ def verify(skip_companions=False):
                 assert not any('math' in a.get('class','').split() for _,a in h.tags),(slug,lang,'currency parsed as math')
                 from html import unescape
                 doc_text=unescape(' '.join(re.sub('<[^>]+>',' ',f.read_text(encoding='utf8')).split()))
-                for value in set(re.findall(r'(?:US|NT|S)?\$\s*\d[\d,.]*',md)):
+                money=r'(?:US|NT|S)?\$\s*\d[\d,.]*'
+                # Markdown chart alternative text is represented by the img alt attribute, not
+                # by visible paragraph text. Verify those currency labels independently.
+                image_md=r'!\[([^\]]*)\]\([^)]*\)'
+                alts=' '.join(a.get('alt','') for t,a in h.tags if t=='img')
+                for label in re.findall(image_md,md):
+                    for value in re.findall(money,label):
+                        assert ''.join(value.split()) in ''.join(alts.split()),(slug,lang,'currency in chart alt missing',value)
+                for value in set(re.findall(money,re.sub(image_md,'',md))):
                     assert ''.join(value.split()) in ''.join(doc_text.split()),(slug,lang,'currency literal missing',value)
             assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-4,(slug,lang,'chapter count')
             table_count=len(re.findall(r'^\s*\|\s*:?-{3,}',md,re.M))

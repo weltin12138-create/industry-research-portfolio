@@ -4,6 +4,8 @@ By Weltin Shao　｜　Data as of December 2026
 
 Keywords: AI smart glasses, optical fitting, audio glasses, near-eye displays, user retention, unit economics
 
+[中文](README.md) · [Download PDF](output/ai-smart-glasses-report-en.pdf) · [Main model Excel](output/ai_smart_glasses_evidence.xlsx) · [Supplemental calculations (sheet “G1 and G2 眼镜”): orders, paid months and returns](../../output/Batch5-R2-decision-calculations.xlsx) · [Source log](source_log.csv)
+
 ## 01　Market Structure and the Basis for Growth
 
 Smart glasses are bringing some interactions that used to take place on phones, earphones and cameras into the wearer's field of view and acoustic environment. Unlike most electronic devices, they are also optical products. Consumers therefore consider not only AI features, but how long the glasses can be worn, whether they accommodate their vision needs, whether functions work in their region and whether those functions offer a compelling alternative to devices they already own.
@@ -117,7 +119,7 @@ Sources: [\[14\]](#user-content-ref-14). EssilorLuxottica Q3 2026 revenue releas
 
 EssilorLuxottica separately reports wearables revenue in its third-quarter 2026 release. Category revenue increased from €402 million in the third quarter of 2025 to €486 million in the third quarter of 2026. The displayed euro amounts imply growth of about 20.90 percent; the company reported 20 percent at constant exchange rates. The category produced €1,091 million in the fourth quarter of 2025. In the first three quarters of 2026, it generated €405 million, €370 million and €486 million, respectively; the release gives a cumulative €1,261 million for those three quarters. Adding the displayed quarters for the first nine months of 2025 gives €704 million. The published 2025 full-year amount is €1,796 million, with a €1 million rounding difference relative to the sum of the displayed quarterly amounts.
 
-This category covers both AI glasses and Nuance Audio hearing-assistance glasses. It establishes a distinct financial contribution from intelligent eyewear-related products; individual product revenues and consumer unit counts require further disaggregation. Quarterly results can reflect consumer demand, holiday sales, launch timing, product mix and supply. Brands and retailers should combine them with end-customer transaction and after-sales data to assess the durability of growth.
+The €486 million quarterly figure combines revenue from AI glasses and Nuance Audio hearing-assistance glasses. Isolating AI-glasses revenue, retail unit sales or margin requires separate product disclosures. Quarterly results can reflect consumer demand, holiday sales, launch timing, product mix and supply. Brands and retailers should combine them with end-customer transaction and after-sales data to assess the durability of growth.
 
 **Exhibit 08    Wearables revenue and the broader optical retail network｜EssilorLuxottica; Unit: € million, %, stores**
 
@@ -151,7 +153,7 @@ Both companies report growth in eyewear-related sales within their respective bu
 
 Whether consumers keep wearing smart glasses depends on the recurring value of actual tasks. Display-less products can deliver voice and open-ear audio without requiring additional hand movements. Cameras can support capture and visual questions from the wearer's point of view, while near-eye displays can present text, directions and other brief information. The utility of each function also depends on battery life, network connections, supported software and surrounding conditions.
 
-**Exhibit 10    Evaluating recurring value through actual consumer tasks｜Author's user-research framework**
+**Exhibit 10    Evaluating recurring value through actual consumer tasks**
 
 | Common, lawful consumer task | Outcome to record | Commercialization relevance |
 | --- | --- | --- |
@@ -159,6 +161,8 @@ Whether consumers keep wearing smart glasses depends on the recurring value of a
 | Personal capture and permitted visual questions | Proportion of usable photos or answers, response time, whether users deliberately return to the feature | Verify that camera and AI services deliver repeated value |
 | Directions, text and brief prompts | Readability in safe settings, number of checks, power consumed and continued need to retrieve a phone | Assess whether a display makes the task meaningfully easier |
 | Everyday extended wear | Actual wear time, charging habits, fitting satisfaction and discontinuation due to discomfort | Identify causes of retention and returns |
+
+Source: Author’s user-research framework.
 
 A new product should track the original retail purchase, completed pairing, first-week or first-month activation, successful tasks and sustained use separately. Logins and device starts are indicators of onboarding, but successful recurring tasks provide more evidence of utility. This report defines an “effectively active” user as someone completing at least one intended, permitted and successful task within the defined month. Ongoing retention should follow the same cohort and definition. Paid adoption should correspond to the period for which a user actually purchases a service.
 
@@ -181,7 +185,7 @@ China's Personal Information Protection Law and the EU GDPR establish principles
 
 Smart glasses operating costs include hardware and retail delivery as well as cloud services, updates and customer support after purchase. To illustrate how pricing, returns, continued activity and payments affect the operating outcome, this section uses a hypothetical integrated brand and retail operator and one customer cohort. It sets an assumed pretax price of US$379 using the September 17, 2025 Ray-Ban Meta Gen 2 launch starting price as a numerical benchmark. All hardware costs, returns, activity, fitting and service payment rates are author assumptions. [\[3\]](#user-content-ref-3)
 
-**Exhibit 12    Hardware and retail assumptions for the initial cohort｜Author scenario; Unit: US$, orders, %**
+**Exhibit 12    Hardware and retail assumptions for the initial cohort｜Unit: US$, orders, %**
 
 | Item | Base assumption |
 | --- | ---: |
@@ -195,9 +199,11 @@ Smart glasses operating costs include hardware and retail delivery as well as cl
 | Incremental fitting revenue / cost per fitting | $100 / $85 |
 | Project fixed expenditure assigned to cohort | $100,000 |
 
+Source: Author’s scenario inputs for initial orders, returns and fitting.
+
 The model assumes that a returned purchase receives a full hardware-price refund, while every initially shipped unit incurs its entire manufacturing cost. Recoverable value is assumed to be realized during the study horizon and the reverse-processing charge is paid separately. For retained purchases that include a fitting add-on, the modeled operator receives the incremental fee and pays its associated cost. Thus, 1,000 orders yield 920 kept orders, 80 returns and approximately 276 optical add-ons. The modeled fitting charge is an independent assumption, distinct from the actual Display prescription increment.
 
-**Exhibit 13    Activity and service payment assumptions｜Author's twelve-month cohort; Unit: %, US$/user-month**
+**Exhibit 13    Activity and service payment assumptions｜Unit: %, US$/user-month**
 
 | Item | Base case | Higher activity alternative |
 | --- | ---: | ---: |
@@ -207,11 +213,15 @@ The model assumes that a returned purchase receives a full hardware-price refund
 | Subscription revenue / incremental cost per paid month | 8 / 1 | 8 / 1 |
 | Paid share of effective active user-months | 10% | 10% |
 
+Source: Author’s 12-month cohort assumptions for activity and paid use.
+
 An effective active user-month is the monthly count of users completing an intended successful task under the specified definition. With a constant conditional continuation rate and no reactivation or new users, let K denote kept orders, a first-month activation and s monthly continuation. Effective active users in month m are A_m = K × a × s^(m−1), where the exponent m−1 applies only to the continuation rate s. Adding months 1 through 12 gives total expected effective active user-months.
 
 **Exhibit 14    Higher retention generates more effective service use｜Same 1,000 orders and 8% return rate; Unit: expected users**
 
 ![Expected effective active users under base and higher-activity scenarios across twelve months](assets/cohort-active.en.svg)
+
+Source: Author’s monthly cohort calculations using the order, activation and retention inputs in Exhibits 12–13.
 
 In the base case, 920 kept orders yield 736 expected effective users in month one, and approximately 180.38 in month twelve, totaling approximately 4,810.55 effective active user-months. Raising first-month activation to 90 percent and conditional continuation to 94 percent yields 828 in month one, about 419.21 in month twelve and approximately 7,232.30 effective active user-months. These expected values illustrate the link between retention and demand for service resources; observed consumer use may follow a different path.
 
@@ -232,13 +242,17 @@ In the base case, 920 kept orders yield 736 expected effective users in month on
 | Contribution before fixed expenditure | 91,755.73 |
 | After project fixed expenditure | −8,244.27 |
 
+Source: Author’s calculations from the hardware and service assumptions in Exhibits 12–14.
+
 The hardware and fitting contribution is $102,820. Ten percent of effective active user-months generate subscription revenue. After deducting the incremental $1 per paid month and the cloud expense for every active month, the service contribution per active month is 7 × 10% − 3, or −$2.30. Using the unrounded expected active user-months, contribution before fixed expenditure is approximately $91.76 per initial order. With project fixed expenditure of $100,000 and the same unit economics, the model requires about 1,090 initial orders for static break-even.
 
-**Exhibit 16    Pricing, retention and service costs change order contribution｜Author scenarios; Unit: US$/initial order**
+**Exhibit 16    Pricing, retention and service costs change order contribution｜Unit: US$/initial order**
 
 ![Contribution per initial order before fixed expenditure for five scenarios, with a US$100 break-even reference](assets/cohort-profit.en.svg)
 
-For the same 1,000 initial orders and $100,000 in fixed expenditure, the cohort breaks even at $100 of contribution per initial order. Among the five illustrated cases, only the higher-activity and higher-paid-share scenario exceeds that reference line. The assumptions and corresponding order thresholds are set out below.
+Source: Author’s order-level scenario model; inputs and break-even volumes for each case are in Exhibit 17.
+
+With 1,000 initial orders and $100,000 of fixed expenditure, the project breaks even at $100 of contribution per initial order before fixed costs. Initial orders form the denominator; returns, activation and paid usage affect the numerator. Among the five illustrated cases, only the higher-activity and higher-paid-share scenario exceeds that reference line. The assumptions and corresponding order thresholds are set out below.
 
 **Exhibit 17    Sensitivity of cohort economics｜1,000 initial orders, twelve months; Unit: US$, %, orders**
 
@@ -250,6 +264,8 @@ For the same 1,000 initial orders and $100,000 in fixed expenditure, the cohort 
 | Higher activity and paid share | 379 / 8% | 90% / 94% | 3 / 50% | 106.44 | 940 |
 | Higher cloud cost | 379 / 8% | 80% / 88% | 5 / 10% | 82.13 | 1,218 |
 
+Source: Author’s scenario analysis; baseline inputs appear in Exhibits 12–13 and each row changes the indicated conditions.
+
 In the discount and higher-return scenario, retained hardware revenue declines while the cost of initially shipped devices remains. Contribution per initial order before fixed costs falls to approximately $37.17. Higher activity with a 10-percent paid-month share also increases net service expenditure as cloud usage grows. In contrast, raising the paid share to 50 percent in the higher-activity scenario turns service contribution positive and increases overall before-fixed contribution to approximately $106.44 per initial order. Greater usage helps demonstrate product value; sustainable operations also require lower service delivery costs, appropriate service revenue or other realized business benefits to support repeated use.
 
 **Exhibit 18    Conditions for base-case break-even｜1,000 initial orders, other parameters unchanged; Unit: US$, %, orders**
@@ -260,13 +276,19 @@ In the discount and higher-return scenario, retained hardware revenue declines w
 | Paid share of effective active user-months | About 34.48% |
 | Initial orders at base price and operating conditions | At least 1,090 |
 
+Source: Author’s break-even calculations using the baseline in Exhibits 12–15.
+
 With the initial cohort fixed, a $1 increase in price adds $920 to retained-order revenue, implying a mathematical pretax break-even threshold of approximately $387.96. If the transaction price is set to the nearest cent, the upward-rounded threshold is $387.97. Holding price constant instead requires paid service revenue net of the incremental expense and cloud costs to cover the remaining fixed expenditure; the calculated paid-month share is approximately 34.48 percent. In the discount and higher-return case, increased paid adoption alone is insufficient under the modeled assumptions because the implied threshold exceeds 100 percent. Promotions, fitting, returns and software delivery should therefore be evaluated using a consistent customer cohort, alongside shipments, actual activation and sustained use.
+
+**Project break-even versus marginal service break-even.** The 34.48% paid-month share breaks even for the original purchase cohort as a whole. Hardware and fitting contribution can subsidize software service. For paid-month share p, each additional active user-month contributes 7p−3 dollars. It adds positive contribution only above 42.86%. At the whole-project threshold of 34.48%, one more active month still reduces contribution by about $0.59. If improving usage requires additional development or operating investment, subtract incremental service and fixed costs from the expected benefits of the additional active months, changes in paid adoption and any other measurable gains.
 
 ## 07　Product Rollout and Operating Decisions
 
 Consumer smart glasses need demonstrated use cases that connect the first purchase to continued use. Hardware companies can reduce support costs by addressing comfort, fitting compatibility and operating reliability early. For software companies, voice recognition, successful task completion and connectivity are important measures of service value. When adding functionality, teams can use actual consumer behavior to determine whether the additional device and cloud resources are justified.
 
-**Exhibit 19    From the first trial to a sustainable customer relationship｜Author decision framework**
+**Fitting investment ceiling.** With the assumptions of Exhibits 12–15 otherwise unchanged, reducing returns from 8% to 7% retains ten more of 1,000 initial orders. Moving one order from return to retention adds $379 of sales, deducts $72 of distribution and warranty expense, adds 30%×$15 of fitting contribution, forfeits $78 of net return recovery, and incurs additional net service cost of (3−7×10%)×80%×Σ0.88^k (k=0…11). The resulting increment is about $221.47 per order, or $2,214.74 in total. This is the spending ceiling supported solely by avoided returns, not enough to close the base project loss of $8,244.27. Use comparable stores, customers and products to identify which returns fitting actually prevents; account separately for additional purchases and costs. This is an author scenario rather than an observed return on channel investment.
+
+**Exhibit 19    From the first trial to a sustainable customer relationship**
 
 | Stage | Core measures | Advancement condition |
 | --- | --- | --- |
@@ -275,6 +297,8 @@ Consumer smart glasses need demonstrated use cases that connect the first purcha
 | First-month use | Activation among kept orders, useful tasks per week, support and charging burden | Initial trials lead to sustained repeat use |
 | Sustained retention and payment | Effective active user-months for the same cohort, paid active-month share, cost per active month | Adjust features and pricing based on actual cloud cost and realized service revenue |
 | New products and channels | Returns for new models, incremental channel expense, locally eligible fitting and service coverage | Expand configurations and geographic reach after user and operating measures meet targets |
+
+Source: Author’s staged commercial validation framework.
 
 When establishing in-person retail capacity, companies can separately validate staffing and inventory needs for standard frames, prescription glasses and display devices. Direct retail can shorten delivery where complex fitting is unnecessary. New software functions should be tested in lawful, permission-based situations against the same task standard, combining invocation counts with successful completion, repeated use and operating cost. Linking observed transactions, support costs and service load provides the evidence needed to judge whether a product can be operated sustainably.
 
@@ -290,6 +314,8 @@ The opportunity for consumer AI glasses lies at the intersection of existing opt
 
 **Third, software use value and device sales should translate into sustainable economics for the same customer cohort.** In the author's base case, before-fixed contribution of $91.76 per initial order corresponds to a static break-even threshold of about 1,090 orders for $100,000 in project fixed expenditure. Higher activity without corresponding revenues can increase cloud expense; more activity accompanied by appropriate paid services can improve contribution. Companies should therefore assess device prices, real user tasks, ongoing service expense and optical delivery using consistent cohort measures and incorporate privacy and user control over capture and voice services into product design.
 
+In the base case, the paid-month thresholds for the whole project and for incremental activity are 34.48% and 42.86%, respectively. Preventing one percentage point of returns supports roughly $2,215 in incremental fitting expense. Evaluate usage initiatives and channel investment separately against their own incremental contributions.
+
 ### Outlook
 
 **Near term (approximately the next year): product differentiation and validation of real consumer needs.** Audio, capture and near-eye display products now offer distinct choices. Companies can use intended customers' fitting experiences, successful repeat tasks and reasons for returns to identify the right feature combinations. Eligible smart glasses purchases in China may also receive public consumer subsidies. As sales expand, companies should track non-promotional purchases, fitting and support expenses to understand whether adoption persists when incentives end.
@@ -300,7 +326,7 @@ The opportunity for consumer AI glasses lies at the intersection of existing opt
 
 ### Decision and monitoring indicators
 
-**Exhibit 20    What evidence would change the commercial plan?｜Author monitoring framework**
+**Exhibit 20    What evidence would change the commercial plan?**
 
 | Question | Measures to update | Action |
 | --- | --- | --- |
@@ -308,6 +334,8 @@ The opportunity for consumer AI glasses lies at the intersection of existing opt
 | Can the optical channel deliver successfully? | Prescription suitability, trial conversion, delivery lead time and returns | Replicate channels with demonstrated service capabilities |
 | Does continued use support operations? | Effective active user-months for the same cohort, paid share and unit cloud cost | Tie feature development and service investment to customer value and delivery costs |
 | Are conditions in a new region met? | Supported products and functions, site rules, optical support and data-processing arrangements | Verify requirements and roll out and test region by region |
+
+Source: Author’s commercial monitoring framework.
 
 Long-term commercialization begins with genuine daily consumer tasks, relies on dependable optical fitting and retail delivery to complete the purchase, and improves through continued useful activity and manageable service expense. Companies that connect these stages have a stronger basis for converting device sales into sustained customer and service value.
 

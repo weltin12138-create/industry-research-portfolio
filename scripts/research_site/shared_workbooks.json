@@ -66,5 +66,18 @@
     "studies": {
       "foldable-smartphones": "Decision supplement"
     }
+  },
+  {
+    "filename": "Batch5-R2-decision-calculations.xlsx",
+    "title": [
+      "消费电子：眼镜、穿戴与耳机补充情景测算",
+      "Consumer electronics: glasses, wearables and earbuds supplemental scenarios"
+    ],
+    "industry": "consumer",
+    "studies": {
+      "ai-smart-glasses": "G1 and G2 眼镜",
+      "smart-wearables-health-services": "W1 穿戴出货; W2 穿戴订阅",
+      "wireless-earbuds-brand-premium": "E2 耳机联动"
+    }
   }
 ]

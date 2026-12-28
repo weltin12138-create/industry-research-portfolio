@@ -4,9 +4,11 @@ By Weltin Shao　｜　Data as of December 2026
 
 Keywords: Personal audio, True wireless stereo, Open wearable stereo, Active noise cancellation, Audio chips, Brand premium
 
+[中文](README.md) · [Download PDF](output/wireless-earbuds-brand-premium-report-en.pdf) · [Main model Excel](output/wireless_earbuds_brand_premium_evidence.xlsx) · [Supplemental calculations (sheet “E2 耳机联动”): discounts and own-model substitution](../../output/Batch5-R2-decision-calculations.xlsx) · [Source log](source_log.csv)
+
 ## 01　Market Structure and Replacement Demand
 
-Demand in the global personal audio market is shifting across product forms. As true wireless earbuds have become widely available, purchase decisions increasingly include replacement, wearing comfort, noise reduction during commuting, and specific applications such as exercise. Omdia reported that worldwide smart personal audio shipments fell 3.5% year over year in the third quarter of 2026, while wireless headphone shipments grew 17.1% and true wireless stereo (TWS) shipments decreased 5.3%. Growth and contraction coexist within the market, making form factors, practical features and price tiers important indicators of demand.
+The shipment mix in global personal audio is changing. For a brand launching upgraded earbuds, the key distinction is whether an order comes from a new buyer, a replacement purchase or someone who would otherwise have bought another model from the same brand. Omdia reported that worldwide smart personal audio shipments fell 3.5% year over year in the third quarter of 2026, while wireless headphone shipments grew 17.1% and true wireless stereo (TWS) shipments decreased 5.3%. Growth and contraction coexist within the market, making form factors, practical features and price tiers important indicators of demand.
 
 **Exhibit 01    Global smart personal audio and TWS shipment growth｜Year over year in Q3 2026; Unit: %**
 
@@ -14,7 +16,7 @@ Demand in the global personal audio market is shifting across product forms. As 
 
 Sources: [\[1\]](#user-content-ref-1) Omdia, December 9, 2026. TWS subcategories and price tiers can overlap; growth rates refer to each designated category.
 
-Global smart personal audio shipments reached 118 million units in Q3 2026, including 18.8 million wireless headphones. Within TWS, entry-level products below $50 were under pressure, while shipments in the $100–149 range rose 23.2%, adding approximately 2.4 million units; the $50–99 price tier grew 1.3%. Open wearable stereo and semi-in-ear shipments increased 16.9% and 8.5%, respectively. Growth in the quarter was concentrated in certain price bands and wearing forms, pointing to the importance of clear functional reasons for existing users to upgrade.
+Global smart personal audio shipments reached 118 million units in Q3 2026, including 18.8 million wireless headphones. Within TWS, entry-level products below $50 were under pressure, while shipments in the $100–149 range rose 23.2%, adding approximately 2.4 million units; the $50–99 price tier grew 1.3%. Open wearable stereo and semi-in-ear shipments increased 16.9% and 8.5%, respectively. Price band and wearing form are separate dimensions: one product can appear in both. To identify replacement demand, collect new-versus-replacement status, previous model and realized discount at retail checkout, then compare the features chosen by each group.
 
 Open wearable stereo (OWS) is a TWS subcategory in Omdia's statistics, including designs worn as clips or ear hooks that leave the ear canal open. Semi-in-ear products are usually supported by the outer ear, while in-ear products mainly use tips to create a seal at the ear canal. The market analysis follows the research provider's category definitions and examines the actual product wearing designs separately.
 
@@ -56,6 +58,8 @@ Sources: [\[3\]](#user-content-ref-3)[\[4\]](#user-content-ref-4)[\[5\]](#user-c
 
 Apple announced AirPods 5 on September 9, 2026, with in-store availability beginning September 18. Both the $129 model and the $149 model with a wireless charging case include ANC. Their $20 price difference mainly reflects battery life, charging methods and volume control improvements. AirPods Pro 3 launched at $249, uses an in-ear design with multiple sizes of tips, and incorporates workout heart-rate sensing and hearing functions under specific regional conditions. A brand can therefore broaden demand by extending basic features to more affordable products, while maintaining price differentiation through more advanced experiences.
 
+This $20 is a launch-price difference between two feature bundles from the same brand, not a measure of brand value or a difference in realized net transaction prices.
+
 Shokz OpenFit 2+ uses an open-ear hook design, wireless charging, directional sound and connections to two devices to address sport and everyday use. In the context of Omdia's OWS shipment mix, growth opportunities for ear-hook and clip-on products originate in different wearing requirements and usage occasions. During product definition, brands should identify priorities relating to comfort, perception of surrounding sound, sound leakage and call quality, and assess their value through fit trials and practical tasks.
 
 **Exhibit 04    Published battery-life examples under different feature conditions｜Manufacturer test conditions, single charge / with case; Unit: hours**
@@ -80,7 +84,7 @@ Battery comparisons should consequently distinguish playback, calls, exercise, v
 
 Wireless earbuds combine acoustic design, sensors, chips and assembly. Drivers convert electrical signals into sound, while miniature microphones convert user speech and environmental noise into electrical signals, the digital signal processing unit in the main chip performs encoding, equalization and noise reduction, and batteries and cases determine continuous operation and replenishment. As designs become more open and features proliferate, coordination among these components becomes more demanding.
 
-**Exhibit 05    Product development validation by wearing form and customer task｜Author's product analysis framework**
+**Exhibit 05    Product development validation by wearing form and customer task**
 
 | Target use | Core experience | Proposed verification indicators |
 | --- | --- | --- |
@@ -89,6 +93,8 @@ Wireless earbuds combine acoustic design, sensors, chips and assembly. Drivers c
 | Exercise | Secure fit and convenient controls | Detachment during defined movements, accidental touch, function after sweat and contamination |
 | Open offices or walking | Awareness of surroundings, sound containment | Leakage at standardized positions, task completion in different noise backgrounds |
 | Multi-device use | Pairing, calls and switching | Initial pairing success, switching time, reconnection, audio-video latency |
+
+Source: Author’s product-validation framework by wearing form and user task.
 
 Fit variation affects low frequencies, noise reduction and leakage for both in-ear and semi-in-ear products. Open-ear devices must also balance sound pressure, directivity, size and distance from the ear. Independent testers can undertake practical tasks in predefined environments and ear-shape groups at matched volumes. Their assessments should be combined with repeatable acoustic measurements, longer-term wear experience, return reasons and warranty records.
 
@@ -139,7 +145,7 @@ Bestechnic's disclosures show that some additional audio functions have advanced
 
 ## 05　Brand Economics and Gross Profit Structure
 
-A brand premium represents the additional price consumers pay for verified performance, reliability, design and lasting service. Public company disclosures of category revenue, cost of sales and gross profit provide a basis for observing operating performance. Edifier, which offers multiple forms of headphones and speaker products, provides an example of revenue, costs and working capital during a slowdown in demand.
+Price differences can reflect features, quality, design, warranty, distribution and brand. Only the residual price difference between comparable products is a starting point for investigating a brand premium. Public company disclosures of category revenue, cost of sales and gross profit provide a basis for observing operating performance. Edifier, which offers multiple forms of headphones and speaker products, provides an example of revenue, costs and working capital during a slowdown in demand.
 
 **Exhibit 09    Edifier product and consolidated gross profit｜H1 2025 and H1 2026; Unit: RMB million**
 
@@ -198,7 +204,7 @@ At June 30, 2026, the carrying amount of consolidated accounts receivable was RM
 
 Sources: [\[17\]](#user-content-ref-17)[\[14\]](#user-content-ref-14) Apple FY2026 10-K pp26, 39 and Edifier FY2025 annual report PDF p16. Apple's FY2026 ended September 26; company scope and currencies are shown separately.
 
-Apple's broad category generated $35.577 billion in net sales in FY2026, relatively flat against $35.686 billion in FY2025. It includes earbuds, smartwatches, home products and accessories; the category table does not provide model-specific revenue and gross profit. Edifier's FY2025 consolidated direct-sales gross margin of 45.63% exceeded its distributor margin of 37.26%. Actual operating contribution also depends on promotion, fulfillment, returns and service responsibilities. A brand's price premium should consequently be evaluated from actual transaction prices, cost of sales, and promotion and service costs by model and channel, tracking the earnings retained through each distribution route.
+Apple's broad category generated $35.577 billion in net sales in FY2026, relatively flat against $35.686 billion in FY2025. It includes earbuds, smartwatches, home products and accessories; the category table does not provide model-specific revenue and gross profit. Edifier's FY2025 consolidated direct-sales gross margin of 45.63% exceeded its distributor margin of 37.26%. Actual operating contribution also depends on promotion, fulfillment, returns and service responsibilities. Category and consolidated channel gross margins are not realized gross profit per pair. To investigate brand-related price differences, match realized net transaction prices for competing products in the same market and period, with similar wearing form, features, warranty, distribution and promotional conditions. Unobserved quality may still account for the residual gap, so it is not a measured brand value. Model- and channel-specific net prices and costs instead establish the realized contribution.
 
 ## 06　Service, Health Features and User Experience
 
@@ -223,7 +229,7 @@ Businesses developing health and intelligent voice features should establish cle
 
 A higher-priced earbud launch usually generates two types of orders: customers who would otherwise not purchase the brand, and customers who would have ordered one of its existing products. The former adds brand-wide orders and the latter changes the internal sales mix. This author scenario uses a generic brand in a single market to evaluate pricing, costs and substitution between its own products. All orders are assumed ultimately settled, with recovery from returned devices realized later and expected warranty expenses included for retained orders.
 
-**Exhibit 14    Legacy and upgraded earbud inputs｜Author scenario, same market, per initial order; Unit: USD/order, %**
+**Exhibit 14    Legacy and upgraded earbud inputs｜same market, per initial order; Unit: USD/order, %**
 
 | Item | Legacy model | Upgraded model (base) |
 | --- | ---: | ---: |
@@ -238,6 +244,8 @@ A higher-priced earbud launch usually generates two types of orders: customers w
 | Expected warranty probability on retained order | 3% | 4% |
 | Net cost per warranty case | 15 | 35 |
 
+Source: Author’s scenario inputs for legacy and upgraded models in one market.
+
 All parameters are author assumptions. Price, costs, returns and warranty levels are independent inputs; although the $129 price coincides with a publicly launched model, no actual brand-level sales or costs are used. New fixed spending of $1.2 million comprises additional design, engineering validation and launch activities attributable to the upgraded product. Legacy model spending already incurred and common fixed operations that remain unchanged are excluded from incremental spending. The model excludes settlement timing, inventory turnover, taxes and the cost of capital.
 
 On an initial order basis, let P be the list price, d the discount, f the channel deduction, r the return rate, C manufacturing cost, L fulfillment, G returned-device recovery proceeds, H handling cost, w the warranty probability for retained orders and K the net cost per warranty case. Then:
@@ -246,7 +254,7 @@ Contribution per order = (1−r)×P×(1−d)×(1−f)+r×(G−H)−C−L−(1−
 
 Assume that the percentage channel charge is refunded in full on a refunded transaction, and returned-device recovery is eventually realized from compliant disposal or resale after associated costs. Every initial order incurs manufacturing and fulfillment. Expected warranty costs apply only to retained orders. These rules provide a consistent expected-contribution calculation for both products.
 
-**Exhibit 15    Base upgrade unit contribution and incremental orders｜Author scenario; Unit: USD/initial order, orders, USD**
+**Exhibit 15    Base upgrade unit contribution and incremental orders｜Unit: USD/initial order, orders, USD**
 
 | Indicator | Legacy model | Upgraded model |
 | --- | ---: | ---: |
@@ -260,17 +268,21 @@ Assume that the percentage channel charge is refunded in full on a refunded tran
 | Displaced brand legacy-model initial orders | — | 36,000 |
 | Net additional brand initial orders | — | 24,000 |
 
+Source: Author’s calculations using the price, cost and substitution inputs in Exhibit 14.
+
 In the base case, expected contribution per initial order is $35.33372 for the upgraded product and $21.45228 for the legacy model. With 60,000 initial upgrade orders, assuming 60% displace counterfactual orders for the brand's own legacy product, the brand gains 24,000 net initial orders. The upgraded model generates approximately $2.1200 million of contribution and displaces approximately $772,300 of legacy contribution. Incremental portfolio contribution per initial upgrade order is 35.33372−60%×21.45228, approximately $22.46. After $1.2 million of additional fixed spending, incremental contribution is $147,741.12.
 
 Break-even for the upgrade therefore uses incremental portfolio contribution per upgrade order as the denominator. Under the base parameters, at least 53,423 initial upgrade orders are needed (rounded up), or approximately 89.04% of the planned 60,000. Incremental portfolio contribution accounts for earnings displaced from the legacy product, making it the relevant denominator for the new product’s break-even volume.
 
-**Exhibit 16    Incremental contribution of upgraded earbuds under sales and cost scenarios｜Author scenario after USD 1.2 million additional fixed spending; Unit: USD 10,000**
+**Exhibit 16    Incremental contribution of upgraded earbuds under sales and cost scenarios｜After USD 1.2 million additional fixed spending; Unit: USD 10,000**
 
 ![Incremental portfolio contribution across upgrade scenarios](assets/premium-scenarios.en.svg)
 
+Source: Author’s scenarios varying volume, discount, substitution and cost from Exhibits 14–15, after incremental fixed expenditure.
+
 The chart compares portfolio contribution after fixed spending. Deeper discounts, higher return and warranty pressure, greater substitution for the brand's legacy model and lower demand each produce negative incremental contribution under the specified inputs. The improved-execution case combines improvements in price realization, quality, cost and independently acquired demand.
 
-**Exhibit 17    Sensitivity of key assumptions and break-even initial upgrade orders｜Author scenario; Unit: %, USD/order, orders, USD 10,000**
+**Exhibit 17    Sensitivity of key assumptions and break-even initial upgrade orders｜Unit: %, USD/order, orders, USD 10,000**
 
 | Scenario | Upgrade orders | Discount / returns | Own-model substitution | Upgraded contribution/order | Break-even orders | Incremental contribution |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -281,11 +293,15 @@ The chart compares portfolio contribution after fixed spending. Deeper discounts
 | Improved execution | 60,000 | 10% / 6% | 45% | 46.25 | 32,790 | +99.58 |
 | Lower demand | 40,000 | 15% / 9% | 60% | 35.33 | 53,423 | −30.15 |
 
+Source: Author’s break-even order calculations using the inputs in Exhibits 14–16.
+
 Return and warranty stress also increases assumed warranty probability among retained units from 4% to 7%; improved execution assumes manufacturing and packaging cost of $46 per unit and a 3% warranty probability. Other parameters remain at base values. Contributions are calculated using unrounded inputs.
 
 If discounts deepen from 15% to 25%, the same 60,000 initial orders generate approximately $25.00 of upgraded-product contribution per order. Portfolio break-even requires 98,912 orders and incremental contribution falls to negative $472,100. At an 18% return rate and 7% warranty probability, incremental contribution falls to negative $309,400. Even with an unchanged $35.33 contribution per upgraded order, 85% substitution for legacy orders results in negative $174,000 of incremental contribution. Conversely, stronger price realization, lower production cost, quality and additional independent demand can jointly improve the return on a new product.
 
 At the planned 60,000 initial upgrade orders, with other base inputs held constant, break-even allows a maximum own-model substitution rate of approximately 71.48% or average discount of approximately 17.38%, calculated separately holding the other parameter fixed. Product teams should establish targets for realized price, returns and warranty before launch, and estimate independent demand through matched customer groups, stores, or phased marketing tests. Actual portfolio contribution and inventory funding should then guide production and advertising investment.
+
+**Joint discount and substitution threshold.** The separate limits of 17.38% discount and 71.48% own-model substitution cannot both be treated as acceptable targets. With a 17% discount and 70% substitution, both independently below their respective limits, each upgrade order contributes $33.267656. Across 60,000 orders, after subtracting displaced legacy contribution and $1.2 million fixed spending, incremental contribution is −$104,936.40. At the 17% discount, break-even requires substitution of no more than about 61.85%. Pilot sales should establish realized discounts and customers’ counterfactual purchase choices rather than treating all buyers as new customers. The joint condition is upgrade contribution per order ≥ $20 + substitution rate × $21.45228.
 
 ## 08　Conclusions and Outlook
 
@@ -295,7 +311,9 @@ From a supply-chain and operating perspective, Bestechnic's smart Bluetooth cate
 
 The author scenario further illustrates how brand-wide demand and price realization shape the return. At 60,000 initial upgrade orders and 60% substitution for existing own-brand products, incremental portfolio contribution is approximately $22.46 per order, or $147,700 after additional fixed spending, with break-even at 53,423 orders. At a 25% transaction discount, incremental contribution drops to negative $472,100; at 85% own-model substitution, it falls to negative $174,000. A higher price therefore needs actual independent demand, realized selling prices, quality and sustainable service costs to create economic value.
 
-**Exhibit 18    Commercial verification from product approval through scaled production｜Author recommendations**
+The hypothetical list-price gap between $69 and $129 belongs to two configurations of the same brand: $60 is an input to feature-upgrade and portfolio economics, not an estimate of brand premium. Recalculate break-even jointly if discount and substitution change.
+
+**Exhibit 18    Commercial verification from product approval through scaled production**
 
 | Phase | Verification focus | Decision basis |
 | --- | --- | --- |
@@ -304,6 +322,8 @@ The author scenario further illustrates how brand-wide demand and price realizat
 | Small-batch sales | Realized transactions, refunds and warranty | Net receipts per order, return reasons, expected warranty cost |
 | Scale production | Channel sell-through and subsequent replenishment | SKU contribution, incremental portfolio gross profit and inventory |
 | Generational upgrades | Compatibility, spare parts and ongoing service | Repeat purchase, legacy product substitution and cash collection |
+
+Source: Author’s proposed development and commercial checks.
 
 In the near term (approximately one year), businesses should prioritize concrete consumer needs, using semi-in-ear ANC, open-ear exercise and extended office use as validation cases. As ANC reaches more wearing forms, actual comfort, calling and endurance become important factors in replacement decisions. Marketing materials should align with test conditions, and device compatibility and regional feature availability should be verified before launch.
 
