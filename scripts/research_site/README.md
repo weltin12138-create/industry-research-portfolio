@@ -69,3 +69,11 @@ The home hero uses an owner-supplied background artwork subsequently edited with
 - 共享阅读量与喜欢次数：发布真实服务后在 `assets/engagement-config.js` 配置同源前缀（例如 `/api/v1`），并只在服务器保管密钥与持久数据库。未配置时数字显示“—”，不计零、不伪造互动。当前服务契约：GET /reports 读取匿名访问者的累计数据；POST /reports/:slug/view 以 event_id（UUIDv4）上报实际阅读；PUT /reports/:slug/like 设置想要的点赞状态。浏览器仅以服务器响应更新数字，支持撤销。
 
 阅读含主动展开并看到简介、停留至悬浮简介完整显示，或进入可见正文；只展示卡片不计；同一浏览器主动关闭后重看、再次访问或刷新正文均可新增阅读。连续看同一份简介/同一页的技术重复上报不会计多次。下载量指在站点点击本篇中文或英文 PDF，不是传输完成；重复真实点击允许重新计数，网络重发按同一 event_id 幂等，直接从GitHub或复制直链下载不计。POST /reports/:slug/download 的 JSON 参数为 language（zh 或 en）及 event_id（UUIDv4），返回值与列表另含 downloads。
+
+### Crawlability and citations
+
+- Public article URLs stay language-specific and reciprocal. Each includes its full title, author, evidence cutoff month and self-canonical URL in selectable plain text; the Copy button needs no external service. The cutoff is *not* a publication date.
+- Set a catalog entry’s `updated_on` after a meaningful editorial update. Only explicit values are used for sitemap `lastmod` and Article `dateModified`; never use the build date. New entries without evidence need no invented date.
+- Only the eight individually documented standardized CSVs receive Dataset markup. They point to actual input tables and same-origin downloadable files. No license is asserted for third-party source material.
+- The public verifier meta belongs to the exact registered homepage only. The existing robots policy is unchanged; no separate training-bot policy is implied.
+- For metadata-only releases, `WELTIN_REUSE_VERIFIED_ARTICLES=1 WELTIN_KEEP_EXISTING_SOCIAL=1 python scripts/build_research_site.py` preserves the already-rendered article bodies when their Markdown digests match. Rebuild changed report content with the usual Pandoc path. Run `python scripts/research_site/verify.py` and `python scripts/research_site/check_discovery.py`; add `--compare-base <commit>` to the latter for an exact article-body equivalence check.

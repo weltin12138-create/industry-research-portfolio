@@ -2,6 +2,7 @@
 not inferred from search metadata. Section references must resolve in each language.
 Data inventory is bounded to the approved catalog and known public file types."""
 import re
+from discovery import DATA_DESCRIPTIONS
 import json
 from pathlib import Path
 from html import escape,unescape
@@ -88,7 +89,7 @@ def featured(catalog,lang,root,doc):
 
 def about(lang,repo):
     i=int(lang=='en');text=lambda z,a:(z,a)[i]
-    return f'''<section class="about-research" id="about" aria-labelledby="about-head"><h2 id="about-head">{text('关于作品集','About the portfolio')}</h2><div class="about-grid"><div><h3>Weltin Shao</h3><p>{text('对不同行业如何运营、企业如何赚钱有浓厚兴趣。独立制作行业和公司研究，并公开报告及其依据，方便读者沿着数字回到原始披露。','Focused on how industries operate and how businesses generate returns. Independent industry and company studies are published alongside their underlying evidence so readers can trace the numbers back to original disclosures.')}</p></div><div><h3>{text('研究方法','Research method')}</h3><p>{text('先定义市场、时期和比较对象，再核对公司披露与公开统计。报告将披露值、据此复算的指标和假设情景分开；工作簿保留输入与公式。','Each study defines the market, period and comparison group before checking disclosures and official statistics. Reports distinguish reported figures, derived metrics and illustrative assumptions, while workbooks retain the inputs and formulas.')}</p></div><div><h3>{text('联系与勘误','Contact and corrections')}</h3><p>{text('发现数字、链接或口径有误？可通过公开的问题页提供报告名称、对应位置及来源，或从作者主页了解其他公开项目。','Found an incorrect figure, definition or link? Use the public issue tracker with the report title, location and source, or visit the author profile for other public projects.')}</p><a href="{repo}/issues">{text('公开反馈','Public feedback')}</a> · <a href="https://github.com/weltin12138-create">{text('GitHub 主页','GitHub profile')}</a></div></div></section>'''
+    return f'''<section class="about-research" id="about" aria-labelledby="about-head"><h2 id="about-head">{text('关于作品集','About the portfolio')}</h2><div class="about-grid"><div><h3 id="author">Weltin Shao</h3><p>{text('对不同行业如何运营、企业如何赚钱有浓厚兴趣。独立制作行业和公司研究，并公开报告及其依据，方便读者沿着数字回到原始披露。','Focused on how industries operate and how businesses generate returns. Independent industry and company studies are published alongside their underlying evidence so readers can trace the numbers back to original disclosures.')}</p></div><div><h3>{text('研究方法','Research method')}</h3><p>{text('先定义市场、时期和比较对象，再核对公司披露与公开统计。报告将披露值、据此复算的指标和假设情景分开；工作簿保留输入与公式。','Each study defines the market, period and comparison group before checking disclosures and official statistics. Reports distinguish reported figures, derived metrics and illustrative assumptions, while workbooks retain the inputs and formulas.')}</p></div><div><h3>{text('联系与勘误','Contact and corrections')}</h3><p>{text('发现数字、链接或口径有误？可通过公开的问题页提供报告名称、对应位置及来源，或从作者主页了解其他公开项目。','Found an incorrect figure, definition or link? Use the public issue tracker with the report title, location and source, or visit the author profile for other public projects.')}</p><a href="{repo}/issues">{text('公开反馈','Public feedback')}</a> · <a href="https://github.com/weltin12138-create">{text('GitHub 主页','GitHub profile')}</a></div></div></section>'''
 
 STD={
 'semiconductor-companies':('semi','advanced-packaging-materials china-ai-chips','半导体公司财务','Semiconductor company financials'),
@@ -112,8 +113,10 @@ def data_catalog(lang,root,base,out,catalog,inds,doc,source_log,public_file):
             assert sha256(target.read_bytes()).digest()==sha256(download_bytes(base,path)).digest()
             href=root+'assets/data-files/'+quote(rel.as_posix())
         else: href=public_file(rel)
-        association=' · '.join(by[s]['short'][i] for s in slugs.split())
-        rows.append(f'<tr data-asset data-sector="{esc(sector)}" data-topics="{esc(slugs)}" data-kind="{kind}"><th scope="row"><span>{esc(label)}</span><small>{esc(path.name)}</small></th><td>{esc(association)}</td><td>{esc(KIND[kind][i])}</td><td><a download="{esc(path.name)}" href="{esc(href)}" aria-label="{esc(text("下载：","Download: ")+label+" · "+path.name)}">{text("下载","Download")}</a></td></tr>')
+        association=' · '.join(f'<a href="{esc(root+doc(lang,s))}">{esc(by[s]["short"][i])}</a>' for s in slugs.split())
+        anchor=f' id="dataset-{esc(path.stem)}"' if kind=='standard' else ''
+        desc=f'<small>{esc(DATA_DESCRIPTIONS[path.stem][i])}</small>' if kind=='standard' else ''
+        rows.append(f'<tr{anchor} data-asset data-sector="{esc(sector)}" data-topics="{esc(slugs)}" data-kind="{kind}"><th scope="row"><span>{esc(label)}</span><small>{esc(path.name)}</small>{desc}</th><td>{association}</td><td>{esc(KIND[kind][i])}</td><td><a download="{esc(path.name)}" href="{esc(href)}" aria-label="{esc(text("下载：","Download: ")+label+" · "+path.name)}">{text("下载","Download")}</a></td></tr>')
     for key,(sect,slugs,z,en) in STD.items():add('standard',sect,slugs,base/'datasets'/(key+'.csv'),text(z,en))
     for r in catalog:
         slug=r['slug'];sect=r['industry'];src=(base/source_log(slug)).resolve()

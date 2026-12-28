@@ -57,7 +57,7 @@ def verify(skip_companions=False):
                 doc_text=unescape(' '.join(re.sub('<[^>]+>',' ',f.read_text(encoding='utf8')).split()))
                 for value in set(re.findall(r'(?:US|NT|S)?\$\s*\d[\d,.]*',md)):
                     assert ''.join(value.split()) in ''.join(doc_text.split()),(slug,lang,'currency literal missing',value)
-            assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-3,(slug,lang,'chapter count')
+            assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-4,(slug,lang,'chapter count')
             table_count=len(re.findall(r'^\s*\|\s*:?-{3,}',md,re.M))
             assert table_count==h.count['table'],(slug,lang,'table count',table_count,h.count['table'])
             refs=set(re.findall(r'<a name="(user-content-ref-\d+)"></a>',md))
@@ -224,7 +224,7 @@ def verify(skip_companions=False):
         doc=OUT/language/'index.html'
         assert sum(t=='nav' and 'data-report-pagination' in a for t,a in pages[doc].tags)==1
         assert any(t=='noscript' for t,a in pages[doc].tags)
-    approved.update(OUT/'assets'/name for name in ['portfolio.css','dataset-directory.js'])
+    approved.update(OUT/'assets'/name for name in ['portfolio.css','dataset-directory.js','citation.js'])
     import sys
     sys.path.insert(0,str(ROOT/'scripts/research_site'))
     from portfolio_editorial import STD,download_bytes

@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Offline checks for crawlable, cited, source-backed public pages."""
+import argparse, csv, hashlib, json, re, subprocess
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree as ET
+from html import unescape
+from site_url import site_url
+from discovery import VERIFIED_HOME, GSC_META
+ROOT=Path(__file__).resolve().parents[2]; DOCS=ROOT/'docs'; CANON=site_url()
+DATA=json.loads((ROOT/'scripts/research_site/catalog.json').read_text('utf8'))
+def schema(raw):
+    return json.loads(re.search(r'<script type="application/ld\+json">(.+?)</script>',raw,re.S)[1])
+def text(raw):return unescape(re.sub('<[^>]*>','',raw))
+def paths(la,s):return ('en/' if la=='en' else '')+'reports/'+s+'/'
+def verify(base=None):
+    sm=ET.parse(DOCS/'sitemap.xml').getroot(); ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    ledger={u.findtext('s:loc',namespaces=ns):u.findtext('s:lastmod',namespaces=ns) for u in sm}
+    rawrobots=(DOCS/'robots.txt').read_text()
+    assert 'User-agent: *\nAllow: /' in rawrobots and 'Disallow:' not in rawrobots
+    assert set(p.relative_to(DOCS).as_posix() for p in DOCS.rglob('*.html') if GSC_META in p.read_text('utf8'))==({'index.html'} if CANON==VERIFIED_HOME else set())
+    for lang in ('zh','en'):
+        rootpath='en/' if lang=='en' else ''; home=(DOCS/rootpath/'index.html').read_text('utf8')
+        assert 'id="author"' in home
+        for row in DATA:
+            slug=row['slug'];route=paths(lang,slug);url=CANON+route;fp=DOCS/route/'index.html';raw=fp.read_text('utf8')
+            assert re.search(r'<a\b[^>]*href="[^"#?]*reports/'+re.escape(slug)+r'/"',home),slug
+            d=schema(raw); assert d['@type']=='Article' and d['@id']==url+'#article' and 'id="article"' in raw
+            assert d['mainEntityOfPage']==url and d['author']['@id']==CANON+'#author' and d['author']['url']==CANON+rootpath+'#author'
+            heading=text(re.search(r'<h1>(.*?)</h1>',raw,re.S)[1]); cite=text(re.search(r'<p id="citation-text"[^>]*>(.*?)</p>',raw,re.S)[1])
+            assert d['headline']==heading and heading in cite and cite.endswith(url) and 'Weltin Shao' in cite
+            assert ('Data as of ' if lang=='en' else '数据截至 ') in cite
+            assert re.search(r'<meta name="citation_fulltext_html_url" content="'+re.escape(url)+r'">',raw)
+            assert 'datePublished' not in d and d.get('dateModified')==ledger[url]==row.get('updated_on')
+            if base:
+                prior=subprocess.check_output(['git','show',base+':'+fp.relative_to(ROOT).as_posix()],cwd=ROOT).decode()
+                pat=r'<article class="prose"[^>]*>(.*?)</article>'
+                assert re.search(pat,prior,re.S)[1]==re.search(pat,raw,re.S)[1],('article changed',route)
+        dataraw=(DOCS/rootpath/'data/index.html').read_text('utf8'); entries=schema(dataraw)['mainEntity']['dataset']
+        assert len(entries)==8
+        for obj in entries:
+            anchor=obj['url'].split('#')[1]; assert f'id="{anchor}"' in dataraw and obj['description'] in unescape(dataraw)
+            rel=obj['distribution']['contentUrl'].removeprefix(CANON); path=DOCS/rel; rawfile=path.read_bytes()
+            original=ROOT/'datasets'/path.name
+            assert rawfile==subprocess.check_output(['git','show',':'+original.relative_to(ROOT).as_posix()],cwd=ROOT)
+            rows=list(csv.DictReader(rawfile.decode('utf-8-sig').splitlines()))
+            assert {unquote(urlsplit(link).path.split('/blob/main/')[1]) for link in obj['isBasedOn']}=={r['input_file'] for r in rows}
+            assert not {'license','datePublished','dateModified'} & obj.keys()
+    assert all(not date for url,date in ledger.items() if '/reports/' not in url)
+    print(f'{len(DATA)*2} report citations & author anchors, {len(ledger)} sitemap URLs ({sum(bool(x) for x in ledger.values())} explicit lastmod), 8 unique byte-verified CSVs in two languages; root-only verification proof. '+('Article inner HTML byte-identical to '+base if base else ''))
+if __name__=='__main__':
+    ap=argparse.ArgumentParser();ap.add_argument('--compare-base');verify(ap.parse_args().compare_base)
