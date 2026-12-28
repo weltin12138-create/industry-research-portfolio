@@ -4,9 +4,12 @@ import argparse, collections, hashlib, json, re, struct
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, urljoin, unquote
+from site_url import site_url, DEFAULT_SITE_URL, LEGACY_SITE_URL
 from xml.etree.ElementTree import parse
 ROOT=Path(__file__).resolve().parents[2]; OUT=ROOT/'docs'
-SITE='https://weltin12138-create.github.io/industry-research-portfolio/'
+SITE=site_url()
+SITE_HOST=urlparse(SITE).hostname
+SITE_PREFIX=urlparse(SITE).path
 GH='https://github.com/weltin12138-create/industry-research-portfolio/'
 RAW='https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/'
 class Read(HTMLParser):
@@ -35,7 +38,7 @@ def verify(skip_companions=False):
             if is_gh:
                 rels=set((a.get('rel') or '').split())
                 assert a.get('target')=='_blank' and {'noopener','noreferrer'}<=rels,('GitHub link missing _blank/noopener/noreferrer',f,href,a)
-            elif not host or host=='weltin12138-create.github.io':
+            elif not host or host in {SITE_HOST, urlparse(LEGACY_SITE_URL).hostname}:
                 assert a.get('target')!='_blank',('Same-origin link should not open blank tab',f,href,a)
         assert h.count['h1']==1 and h.count['main']==1,(f,h.count)
         assert len(set(h.ids))==len(h.ids),(f,[k for k,n in collections.Counter(h.ids).items() if n>1])
@@ -63,6 +66,23 @@ def verify(skip_companions=False):
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.svg\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
     assert len(pages)==2*(3+len(catalog)),len(pages)
+    # Verify SEO origin and precise route, not just metadata counts.
+    for f,h in pages.items():
+        rel=f.relative_to(OUT).parent.as_posix()
+        route='' if rel=='.' else rel+'/'
+        expected_url=SITE+route
+        expected_img=SITE+'assets/social/'+(f.parent.name if 'reports' in f.relative_to(OUT).parts else 'library')+'.png'
+        zh_route=route.removeprefix('en/')
+        alts={'zh-CN':SITE+zh_route,'en':SITE+'en/'+zh_route,'x-default':SITE+zh_route}
+        assert [a['href'] for tag,a in h.tags if tag=='link' and a.get('rel')=='canonical']==[expected_url],('Canonical URL',f)
+        assert {a['hreflang']:a['href'] for tag,a in h.tags if tag=='link' and a.get('rel')=='alternate'}==alts,('Alternate URLs',f)
+        for prop,val in [('og:url',expected_url),('og:image',expected_img)]:
+            assert [a['content'] for tag,a in h.tags if tag=='meta' and a.get('property')==prop]==[val],(prop,f)
+        assert [a['content'] for tag,a in h.tags if tag=='meta' and a.get('name')=='twitter:image']==[expected_img],('Twitter preview',f)
+        match=re.search(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(encoding='utf8'),re.S)
+        assert match,('Structured data',f)
+        schema=json.loads(match.group(1))
+        assert (schema['url'],schema['image'],schema['isPartOf']['url'])==(expected_url,expected_img,SITE),('Structured data URLs',f)
     # Both languages contain all three data panels and the same public source data.
     import csv
     def rows(path):
@@ -100,11 +120,13 @@ def verify(skip_companions=False):
         assert all(any(x.endswith(rel) for x in h.links) for rel in ['chart_ifr_installations.csv','technical_decode.csv','make-buy-scenario.csv']),('Data source links',f)
     url_count=collections.Counter()
     for f,h in pages.items():
-        base=SITE+f.relative_to(OUT).parent.as_posix().strip('.')+'/'
+        route=f.relative_to(OUT).parent.as_posix()
+        base=SITE+('' if route=='.' else route+'/')
         for raw in h.links+h.images+[urlparse(a['href']).path for t,a in h.tags if t=='link' and a.get('rel') in ('stylesheet','icon')]+[urlparse(a['src']).path for t,a in h.tags if t=='script' and 'src' in a]:
             full=urljoin(base,raw); p=urlparse(full)
             if full.startswith(SITE):
-                rel=unquote(p.path).removeprefix('/industry-research-portfolio/').lstrip('/');target=OUT/rel
+                assert p.path.startswith(SITE_PREFIX),(f,raw,'outside configured site prefix')
+                rel=unquote(p.path[len(SITE_PREFIX):]);target=OUT/rel
                 if p.path.endswith('/'):target/='index.html'
                 assert target.is_file(),(f,raw,'local path')
                 if p.fragment and target.suffix=='.html':
@@ -217,9 +239,17 @@ def verify(skip_companions=False):
             guide=pages[OUT/la/'reports'/r['slug']/'index.html']
             assert 'guide-head' in guide.ids
             assert sum(t=='a' and a.get('aria-label','').startswith(('Read evidence:','查看依据：')) for t,a in guide.tags)==3
+    cname=OUT/'CNAME'
+    if cname.exists():
+        assert cname.read_text(encoding='utf-8').strip()==urlparse(DEFAULT_SITE_URL).hostname,('Unexpected GitHub Pages domain',cname)
+        approved.add(cname)
     unexpected={f for f in OUT.rglob('*') if f.is_file()}-approved
     assert not unexpected,('Unapproved file in publishing directory',unexpected)
-    assert len(list(parse(OUT/'sitemap.xml').getroot()))==len(pages)
+    sitemap=parse(OUT/'sitemap.xml').getroot()
+    actual_urls=[n.text for n in sitemap.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+    expected_urls={SITE+('' if f.relative_to(OUT).parent.as_posix()=='.' else f.relative_to(OUT).parent.as_posix()+'/') for f in pages}
+    assert len(actual_urls)==len(pages) and set(actual_urls)==expected_urls,('Sitemap origin/routes',actual_urls)
+    assert ('Sitemap: '+SITE+'sitemap.xml') in (OUT/'robots.txt').read_text(encoding='utf-8').splitlines(),('robots sitemap URL',SITE)
     print(f'{len(pages)} pages validated: {url_count["internal"]} local links/assets/fragments; {url_count["repository"]} GitHub file links. {len(catalog)+1} 1200×630 PNG previews; licensed cover SHA-256 and attribution verified.')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--before-integration',action='store_true',help='Permit only the three separately built data toolkit indexes to be missing.')

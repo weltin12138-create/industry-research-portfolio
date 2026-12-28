@@ -6,7 +6,7 @@ from urllib.parse import unquote
 from urllib.parse import urlsplit
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-DEFAULT='https://weltin12138-create.github.io/industry-research-portfolio/'
+from research_site.site_url import DEFAULT_SITE_URL, LEGACY_SITE_URL
 def main():
     p=argparse.ArgumentParser();p.add_argument('--site-url',required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
     u=urlsplit(a.site_url); dest=a.out.resolve();source=ROOT/'docs'
@@ -16,10 +16,10 @@ def main():
     raw='https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/'
     copied=set()
     for f in source.rglob('*'):
-        if not f.is_file():continue
+        if not f.is_file() or f==source/'CNAME':continue
         t=dest/f.relative_to(source);t.parent.mkdir(parents=True,exist_ok=True)
         if f.suffix in ('.html','.xml','.txt'):
-            text=f.read_text('utf-8').replace(DEFAULT,url)
+            text=f.read_text('utf-8').replace(DEFAULT_SITE_URL,url).replace(LEGACY_SITE_URL,url)
             if f.suffix=='.html':
                 def asset(m):
                     source_url=m[1];relative=unquote(source_url[len(raw):]);item=(ROOT/relative).resolve()

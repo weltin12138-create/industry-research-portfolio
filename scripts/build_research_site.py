@@ -18,8 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC, OUT = ROOT/'scripts/research_site', ROOT/'docs'
 REPO = 'https://github.com/weltin12138-create/industry-research-portfolio'
 RAW = 'https://raw.githubusercontent.com/weltin12138-create/industry-research-portfolio/main/'
-CANON = os.environ.get('WELTIN_SITE_URL','https://weltin12138-create.github.io/industry-research-portfolio/').rstrip('/')+'/'
 sys.path.insert(0,str(SRC))
+from site_url import site_url
+CANON = site_url()
 from metrics_ui import row as metric_row
 import portfolio_editorial as editorial
 GUIDES=editorial.guides(SRC)

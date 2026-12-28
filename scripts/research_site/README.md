@@ -1,6 +1,6 @@
 # 静态阅读站 / Public reading site
 
-**入口：** [中文](https://weltin12138-create.github.io/industry-research-portfolio/) · [English](https://weltin12138-create.github.io/industry-research-portfolio/en/)
+**入口：** [中文](https://weltinresearch.cn/) · [English](https://weltinresearch.cn/en/)
 
 此目录维护展示逻辑，不是报告正文。正文与数据仍以各报告的 Markdown、SVG、CSV 和工作簿为准。网站只读取 `catalog.json` 明确列出且获准公开的专题，不会自动收录其他草稿或扫描用户目录。页面没有第三方分析工具、远程网页字体、CDN 脚本或访客计数；搜索仅在读者的浏览器内进行。分享带查询参数的目录链接时，地址中会包含主动输入的查询词。
 

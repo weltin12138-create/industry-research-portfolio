@@ -1,6 +1,6 @@
 # Weltin Research · 行业研究作品集
 
-**中文** | [English](README.en.md) | [在线阅读网站](https://weltin12138-create.github.io/industry-research-portfolio/)
+**中文** | [English](README.en.md) | [在线阅读网站](https://weltinresearch.cn/)
 
 **独立行业研究 · 产业数据 · 可复算财务模型**
 
@@ -12,16 +12,16 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
-[行业研究月度版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [公司研究专题版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [全部下载文件 SHA-256](output/SHA256SUMS.txt) · [站内可筛选数据目录](https://weltin12138-create.github.io/industry-research-portfolio/data/)
+[行业研究月度版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/weltin-research-2026-12-monthly) · [公司研究专题版](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [全部下载文件 SHA-256](output/SHA256SUMS.txt) · [站内可筛选数据目录](https://weltinresearch.cn/data/)
 
 ## 最新专题
 
 | 研究主题 | 在线阅读 | 免费下载 |
 |---|---|---|
-| [比亚迪新能源汽车：产销、盈利与海外拓展](reports/byd-new-energy-vehicles/README.md) | [在线阅读](https://weltin12138-create.github.io/industry-research-portfolio/reports/byd-new-energy-vehicles/) | [PDF 中文](output/byd-new-energy-vehicles-report-zh.pdf) · [PDF English](output/byd-new-energy-vehicles-report-en.pdf) · [Excel](output/byd-new-energy-vehicles-model.xlsx) |
-| [台积电晶圆代工：先进制程、资本开支与经营表现](reports/tsmc-foundry-economics/README.md) | [在线阅读](https://weltin12138-create.github.io/industry-research-portfolio/reports/tsmc-foundry-economics/) | [PDF 中文](output/tsmc-foundry-economics-report-zh.pdf) · [PDF English](output/tsmc-foundry-economics-report-en.pdf) · [Excel](output/tsmc-foundry-economics-model.xlsx) |
-| [微软云与 AI：收入增长、算力投入与现金回收](reports/microsoft-cloud-ai/README.md) | [在线阅读](https://weltin12138-create.github.io/industry-research-portfolio/reports/microsoft-cloud-ai/) | [PDF 中文](output/microsoft-cloud-ai-report-zh.pdf) · [PDF English](output/microsoft-cloud-ai-report-en.pdf) · [Excel](output/microsoft-cloud-ai-model.xlsx) |
-| [美团本地生活：配送、到店与单位经济性](reports/meituan-local-commerce/README.md) | [在线阅读](https://weltin12138-create.github.io/industry-research-portfolio/reports/meituan-local-commerce/) | [PDF 中文](output/meituan-local-commerce-report-zh.pdf) · [PDF English](output/meituan-local-commerce-report-en.pdf) · [Excel](output/meituan-local-commerce-model.xlsx) |
+| [比亚迪新能源汽车：产销、盈利与海外拓展](reports/byd-new-energy-vehicles/README.md) | [在线阅读](https://weltinresearch.cn/reports/byd-new-energy-vehicles/) | [PDF 中文](output/byd-new-energy-vehicles-report-zh.pdf) · [PDF English](output/byd-new-energy-vehicles-report-en.pdf) · [Excel](output/byd-new-energy-vehicles-model.xlsx) |
+| [台积电晶圆代工：先进制程、资本开支与经营表现](reports/tsmc-foundry-economics/README.md) | [在线阅读](https://weltinresearch.cn/reports/tsmc-foundry-economics/) | [PDF 中文](output/tsmc-foundry-economics-report-zh.pdf) · [PDF English](output/tsmc-foundry-economics-report-en.pdf) · [Excel](output/tsmc-foundry-economics-model.xlsx) |
+| [微软云与 AI：收入增长、算力投入与现金回收](reports/microsoft-cloud-ai/README.md) | [在线阅读](https://weltinresearch.cn/reports/microsoft-cloud-ai/) | [PDF 中文](output/microsoft-cloud-ai-report-zh.pdf) · [PDF English](output/microsoft-cloud-ai-report-en.pdf) · [Excel](output/microsoft-cloud-ai-model.xlsx) |
+| [美团本地生活：配送、到店与单位经济性](reports/meituan-local-commerce/README.md) | [在线阅读](https://weltinresearch.cn/reports/meituan-local-commerce/) | [PDF 中文](output/meituan-local-commerce-report-zh.pdf) · [PDF English](output/meituan-local-commerce-report-en.pdf) · [Excel](output/meituan-local-commerce-model.xlsx) |
 
 ## 精选研究
 
@@ -235,19 +235,19 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 | 研究主题 | 在线阅读 | 免费下载 |
 |---|---|---|
-| [字节跳动企业服务：中国大陆与海外客户的采购选择](reports/bytedance-enterprise/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
-| [字节跳动C端：内容消费与交易](reports/bytedance-consumer/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/bytedance-consumer/) | [PDF 中文](output/bytedance-consumer-report-zh.pdf) · [PDF English](output/bytedance-consumer-report-en.pdf) · [Excel](output/bytedance-consumer-model.xlsx) |
-| [华为企业市场：网络、云与迁移](reports/huawei-enterprise/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/huawei-enterprise/) | [PDF 中文](output/huawei-enterprise-report-zh.pdf) · [PDF English](output/huawei-enterprise-report-en.pdf) · [Excel](output/huawei-enterprise-model.xlsx) |
-| [华为终端：国内竞争与新加坡零售](reports/huawei-consumer/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/huawei-consumer/) | [PDF 中文](output/huawei-consumer-report-zh.pdf) · [PDF English](output/huawei-consumer-report-en.pdf) · [Excel](output/huawei-consumer-model.xlsx) |
-| [新加坡航空：双品牌客运](reports/sia/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/sia/) | [PDF 中文](output/sia-report-zh.pdf) · [PDF English](output/sia-report-en.pdf) · [Excel](output/sia-model.xlsx) |
-| [昇菘：社区超市覆盖与回收](reports/shengsiong/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/shengsiong/) | [PDF 中文](output/shengsiong-report-zh.pdf) · [PDF English](output/shengsiong-report-en.pdf) · [Excel](output/shengsiong-model.xlsx) |
-| [Shopee：平台收入与履约经济性](reports/shopee/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/shopee/) | [PDF 中文](output/shopee-report-zh.pdf) · [PDF English](output/shopee-report-en.pdf) · [Excel](output/shopee-model.xlsx) |
-| [华住中国：酒店网络与单房收益](reports/hworld/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/hworld/) | [PDF 中文](output/hworld-report-zh.pdf) · [PDF English](output/hworld-report-en.pdf) · [Excel](output/hworld-model.xlsx) |
-| [泡泡玛特：角色组合与库存回收](reports/popmart/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/popmart/) | [PDF 中文](output/popmart-report-zh.pdf) · [PDF English](output/popmart-report-en.pdf) · [Excel](output/popmart-model.xlsx) |
-| [多邻国：学习习惯与订阅价值](reports/duolingo/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/duolingo/) | [PDF 中文](output/duolingo-report-zh.pdf) · [PDF English](output/duolingo-report-en.pdf) · [Excel](output/duolingo-model.xlsx) |
-| [Grab东南亚配送与出行](reports/grab/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/grab/) | [PDF 中文](output/grab-report-zh.pdf) · [PDF English](output/grab-report-en.pdf) · [Excel](output/grab-model.xlsx) |
-| [瑞幸咖啡：新加坡本地经营](reports/luckin-singapore/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/luckin-singapore/) | [PDF 中文](output/luckin-singapore-report-zh.pdf) · [PDF English](output/luckin-singapore-report-en.pdf) · [Excel](output/luckin-singapore-model.xlsx) |
-| [瑞幸咖啡：大陆市场扩店与盈利](reports/luckin-mainland/README.md) | [阅读全文](https://weltin12138-create.github.io/industry-research-portfolio/reports/luckin-mainland/) | [PDF 中文](output/luckin-mainland-report-zh.pdf) · [PDF English](output/luckin-mainland-report-en.pdf) · [Excel](output/luckin-mainland-model.xlsx) |
+| [字节跳动企业服务：中国大陆与海外客户的采购选择](reports/bytedance-enterprise/README.md) | [阅读全文](https://weltinresearch.cn/reports/bytedance-enterprise/) | [PDF 中文](output/bytedance-enterprise-report-zh.pdf) · [PDF English](output/bytedance-enterprise-report-en.pdf) · [Excel](output/bytedance-enterprise-model.xlsx) |
+| [字节跳动C端：内容消费与交易](reports/bytedance-consumer/README.md) | [阅读全文](https://weltinresearch.cn/reports/bytedance-consumer/) | [PDF 中文](output/bytedance-consumer-report-zh.pdf) · [PDF English](output/bytedance-consumer-report-en.pdf) · [Excel](output/bytedance-consumer-model.xlsx) |
+| [华为企业市场：网络、云与迁移](reports/huawei-enterprise/README.md) | [阅读全文](https://weltinresearch.cn/reports/huawei-enterprise/) | [PDF 中文](output/huawei-enterprise-report-zh.pdf) · [PDF English](output/huawei-enterprise-report-en.pdf) · [Excel](output/huawei-enterprise-model.xlsx) |
+| [华为终端：国内竞争与新加坡零售](reports/huawei-consumer/README.md) | [阅读全文](https://weltinresearch.cn/reports/huawei-consumer/) | [PDF 中文](output/huawei-consumer-report-zh.pdf) · [PDF English](output/huawei-consumer-report-en.pdf) · [Excel](output/huawei-consumer-model.xlsx) |
+| [新加坡航空：双品牌客运](reports/sia/README.md) | [阅读全文](https://weltinresearch.cn/reports/sia/) | [PDF 中文](output/sia-report-zh.pdf) · [PDF English](output/sia-report-en.pdf) · [Excel](output/sia-model.xlsx) |
+| [昇菘：社区超市覆盖与回收](reports/shengsiong/README.md) | [阅读全文](https://weltinresearch.cn/reports/shengsiong/) | [PDF 中文](output/shengsiong-report-zh.pdf) · [PDF English](output/shengsiong-report-en.pdf) · [Excel](output/shengsiong-model.xlsx) |
+| [Shopee：平台收入与履约经济性](reports/shopee/README.md) | [阅读全文](https://weltinresearch.cn/reports/shopee/) | [PDF 中文](output/shopee-report-zh.pdf) · [PDF English](output/shopee-report-en.pdf) · [Excel](output/shopee-model.xlsx) |
+| [华住中国：酒店网络与单房收益](reports/hworld/README.md) | [阅读全文](https://weltinresearch.cn/reports/hworld/) | [PDF 中文](output/hworld-report-zh.pdf) · [PDF English](output/hworld-report-en.pdf) · [Excel](output/hworld-model.xlsx) |
+| [泡泡玛特：角色组合与库存回收](reports/popmart/README.md) | [阅读全文](https://weltinresearch.cn/reports/popmart/) | [PDF 中文](output/popmart-report-zh.pdf) · [PDF English](output/popmart-report-en.pdf) · [Excel](output/popmart-model.xlsx) |
+| [多邻国：学习习惯与订阅价值](reports/duolingo/README.md) | [阅读全文](https://weltinresearch.cn/reports/duolingo/) | [PDF 中文](output/duolingo-report-zh.pdf) · [PDF English](output/duolingo-report-en.pdf) · [Excel](output/duolingo-model.xlsx) |
+| [Grab东南亚配送与出行](reports/grab/README.md) | [阅读全文](https://weltinresearch.cn/reports/grab/) | [PDF 中文](output/grab-report-zh.pdf) · [PDF English](output/grab-report-en.pdf) · [Excel](output/grab-model.xlsx) |
+| [瑞幸咖啡：新加坡本地经营](reports/luckin-singapore/README.md) | [阅读全文](https://weltinresearch.cn/reports/luckin-singapore/) | [PDF 中文](output/luckin-singapore-report-zh.pdf) · [PDF English](output/luckin-singapore-report-en.pdf) · [Excel](output/luckin-singapore-model.xlsx) |
+| [瑞幸咖啡：大陆市场扩店与盈利](reports/luckin-mainland/README.md) | [阅读全文](https://weltinresearch.cn/reports/luckin-mainland/) | [PDF 中文](output/luckin-mainland-report-zh.pdf) · [PDF English](output/luckin-mainland-report-en.pdf) · [Excel](output/luckin-mainland-model.xlsx) |
 
 ## 封面照片及授权
 
