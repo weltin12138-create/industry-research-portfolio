@@ -2,3 +2,8 @@
 *.xlsx binary
 # Preserve the exact published source CSV bytes (including original line endings).
 docs/assets/data-files/** -text whitespace=cr-at-eol
+
+# Keep the exact original medical research CSV exports, including line endings.
+reports/intuitive-da-vinci-us/data/*.csv -text whitespace=cr-at-eol
+# Treat the accepted source edition as a byte-preserved upstream snapshot.
+reports/intuitive-da-vinci-us/source/** -text -whitespace

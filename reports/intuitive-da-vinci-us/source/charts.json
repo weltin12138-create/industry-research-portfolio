@@ -1,0 +1,371 @@
+[
+  {
+    "id": "C01",
+    "section": 1,
+    "title": {
+      "zh": "美国达芬奇手术量的同期变化",
+      "en": "US da Vinci procedures over comparable periods"
+    },
+    "unit": {
+      "zh": "千例，各年前三季度累计",
+      "en": "Thousands of procedures, first nine months of each year"
+    },
+    "source": {
+      "zh": "[3] 季度运营数据，第 6–7 页，按各年前三季度加总。",
+      "en": "[3] Quarterly operating data, pp. 6–7; sums of Q1–Q3 in each year."
+    },
+    "categories": {
+      "zh": [
+        "2024年",
+        "2025年",
+        "2026年"
+      ],
+      "en": [
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "values": [
+      [
+        1283
+      ],
+      [
+        1467
+      ],
+      [
+        1639
+      ]
+    ],
+    "series": [
+      {
+        "zh": "手术量",
+        "en": "Procedures"
+      }
+    ],
+    "maximum": 1800,
+    "ticks": [
+      0,
+      600,
+      1200,
+      1800
+    ],
+    "precision": 0,
+    "kind": "bar",
+    "height": 170,
+    "provenance": "operations_us.csv: each year Q1+Q2+Q3; procedures_thousand"
+  },
+  {
+    "id": "C02",
+    "section": 2,
+    "title": {
+      "zh": "美国新投放与装机净增的构成",
+      "en": "US placements: net additions and removals"
+    },
+    "unit": {
+      "zh": "台，各年前三季度累计；新投放 = 净增装机 + 退出统计",
+      "en": "Systems, first nine months of each year; placements = net additions + removals"
+    },
+    "source": {
+      "zh": "[3] 季度运营数据，第 7 页，按各年前三季度加总。",
+      "en": "[3] Quarterly operating data, p. 7; sums of Q1–Q3 in each year."
+    },
+    "categories": {
+      "zh": [
+        "2024年",
+        "2025年",
+        "2026年"
+      ],
+      "en": [
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "values": [
+      [
+        471,
+        45
+      ],
+      [
+        416,
+        267
+      ],
+      [
+        443,
+        385
+      ]
+    ],
+    "series": [
+      {
+        "zh": "净增装机",
+        "en": "Net additions"
+      },
+      {
+        "zh": "退出统计",
+        "en": "Removals"
+      }
+    ],
+    "maximum": 900,
+    "ticks": [
+      0,
+      300,
+      600,
+      900
+    ],
+    "precision": 0,
+    "kind": "stack",
+    "height": 170,
+    "provenance": "operations_us.csv: each year Q1+Q2+Q3; placements; outpool_tradein_lease_upgrade_retirement; net=placements-removals"
+  },
+  {
+    "id": "C03",
+    "section": 3,
+    "title": {
+      "zh": "经营租赁占美国新投放量的比重",
+      "en": "Operating leases as a share of US placements"
+    },
+    "unit": {
+      "zh": "%，各年前三季度累计；固定金额与按使用量付费租赁之和",
+      "en": "%, first nine months of each year; fixed-payment and usage-based leases combined"
+    },
+    "source": {
+      "zh": "[3] 季度运营数据，第 7 页，按各年前三季度加总。",
+      "en": "[3] Quarterly operating data, p. 7; sums of Q1–Q3 in each year."
+    },
+    "categories": {
+      "zh": [
+        "2024年",
+        "2025年",
+        "2026年"
+      ],
+      "en": [
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "values": [
+      [
+        76.35658914728683
+      ],
+      [
+        69.98535871156662
+      ],
+      [
+        69.68599033816425
+      ]
+    ],
+    "series": [
+      {
+        "zh": "经营租赁占比",
+        "en": "Operating lease share"
+      }
+    ],
+    "maximum": 100,
+    "ticks": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "precision": 1,
+    "kind": "bar",
+    "height": 170,
+    "provenance": {
+      "method": "100*(fixed+usage)/placements, nine months per year",
+      "fixed": [
+        88,
+        173,
+        217
+      ],
+      "usage": [
+        306,
+        305,
+        360
+      ],
+      "placements": [
+        516,
+        683,
+        828
+      ]
+    }
+  },
+  {
+    "id": "C04",
+    "section": 4,
+    "title": {
+      "zh": "美国各收入类别的同比增量",
+      "en": "US revenue growth by category"
+    },
+    "unit": {
+      "zh": "百万美元，2026 年前三季度较 2025 年同期；美国全部产品",
+      "en": "US$ million, first nine months of 2026 vs. 2025; all US products"
+    },
+    "source": {
+      "zh": "[3] 季度财务数据，第 5 页；两期累计差额。",
+      "en": "[3] Quarterly financial data, p. 5; difference between comparable nine-month totals."
+    },
+    "categories": {
+      "zh": [
+        "器械和附件",
+        "系统",
+        "服务"
+      ],
+      "en": [
+        "Instruments and accessories",
+        "Systems",
+        "Service"
+      ]
+    },
+    "values": [
+      [
+        507.0
+      ],
+      [
+        240.0
+      ],
+      [
+        147.3
+      ]
+    ],
+    "series": [
+      {
+        "zh": "同比增量",
+        "en": "YoY increase"
+      }
+    ],
+    "maximum": 600,
+    "ticks": [
+      0,
+      200,
+      400,
+      600
+    ],
+    "precision": 1,
+    "kind": "bar",
+    "height": 170,
+    "provenance": "financials.csv, 9M2026 minus 9M2025, each US revenue category"
+  },
+  {
+    "id": "C05",
+    "section": "analysis",
+    "title": {
+      "zh": "两类机构可服务需求的新增与更新构成",
+      "en": "Serviceable demand: additions and replacements"
+    },
+    "unit": {
+      "zh": "台/年，四年扩容情景；按模型结果保留一位小数",
+      "en": "Systems/year, four-year capacity expansion scenarios; model outputs rounded to one decimal"
+    },
+    "source": {
+      "zh": "[3][4][5] 装机及机构数量；新增与更新均为研究测算，详见工作簿。",
+      "en": "[3][4][5] Installed fleet and facility counts; additions and replacements are modeled in the workbook."
+    },
+    "categories": {
+      "zh": [
+        "低位（净增 0）",
+        "基准",
+        "高位"
+      ],
+      "en": [
+        "Low (0 net additions)",
+        "Base",
+        "High"
+      ]
+    },
+    "values": [
+      [
+        0.0,
+        353.0386363636364
+      ],
+      [
+        808.8978740409204,
+        499.4266304347826
+      ],
+      [
+        1861.5990126050413,
+        576.5929411764706
+      ]
+    ],
+    "series": [
+      {
+        "zh": "净增设备",
+        "en": "Net additions"
+      },
+      {
+        "zh": "更新设备",
+        "en": "Replacements"
+      }
+    ],
+    "maximum": 2700,
+    "ticks": [
+      0,
+      900,
+      1800,
+      2700
+    ],
+    "precision": 1,
+    "kind": "stack",
+    "height": 245,
+    "provenance": "scenario_outputs.csv SAM_annual_net_adds, SAM_annual_renewal; their sum = SAM_annual_gross"
+  },
+  {
+    "id": "C06",
+    "section": "analysis",
+    "title": {
+      "zh": "单台使用量与全国设备投放需求",
+      "en": "System utilization and national placement demand"
+    },
+    "unit": {
+      "zh": "台，2026 年第四季度至 2027 年第三季度；其余基准假设不变",
+      "en": "Systems, Q4 2026–Q3 2027; all other base-case assumptions unchanged"
+    },
+    "source": {
+      "zh": "[3] 截至 2026 年 9 月的手术量与装机；单台年手术量情景测算。",
+      "en": "[3] Procedures and installed base through September 2026; utilization sensitivity scenario."
+    },
+    "categories": {
+      "zh": [
+        "330例/台·年",
+        "340例/台·年",
+        "350例/台·年"
+      ],
+      "en": [
+        "330 cases/system/year",
+        "340 cases/system/year",
+        "350 cases/system/year"
+      ]
+    },
+    "values": [
+      [
+        1871
+      ],
+      [
+        1397
+      ],
+      [
+        950
+      ]
+    ],
+    "series": [
+      {
+        "zh": "全国年度投放",
+        "en": "National annual placements"
+      }
+    ],
+    "maximum": 2000,
+    "ticks": [
+      0,
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "precision": 0,
+    "kind": "bar",
+    "height": 245,
+    "provenance": "report.json s7 sensitivity table; matching frozen workbook/CSV values"
+  }
+]

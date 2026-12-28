@@ -1,5 +1,23 @@
 [
   {
+    "slug": "intuitive-da-vinci-us",
+    "industry": "medtech",
+    "number": "38",
+    "date": "2026-12-28",
+    "updated_on": "2026-12-28",
+    "short": [
+      "直观医疗达芬奇手术机器人：美国手术需求与设备采购",
+      "Intuitive Surgical’s da Vinci Systems: US Procedure Demand and Equipment Procurement"
+    ],
+    "desc": [
+      "从美国各专科手术量与设备更新出发，分析医院采购达芬奇系统的条件，并按医院和门诊手术中心分别测算设备需求。",
+      "Traces US procedures and system replacements, compares hospitals’ procurement options, and models equipment demand at community hospitals and ambulatory surgery centers."
+    ],
+    "search": "直观医疗 Intuitive Surgical ISRG da Vinci 达芬奇 美国 医疗科技 手术机器人 医院采购 门诊手术中心 手术量 租赁 装机 更新 medical technology surgical robotics procedures procurement ASC utilization",
+    "excel": "intuitive-da-vinci-us-model.xlsx",
+    "table_style": "fine-grid"
+  },
+  {
     "slug": "meituan-local-commerce",
     "industry": "company",
     "number": "37",

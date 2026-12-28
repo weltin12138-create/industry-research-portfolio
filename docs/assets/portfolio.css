@@ -179,3 +179,7 @@ html[data-theme="dark"] .album-spotlight {
 @media (forced-colors: active) {
   .card mark { border: 1px solid Highlight; }
 }
+/* The data tables in this edition are plain numerical grids. Charts remain separate. */
+.prose[data-table-style="fine-grid"] .table-wrap { border-radius: 0; }
+.prose[data-table-style="fine-grid"] table { border-collapse: collapse; border-radius: 0; }
+.prose[data-table-style="fine-grid"] :is(th,td) { border: 1px solid currentColor; border-color: color-mix(in srgb, var(--text) 32%, var(--surface)); }

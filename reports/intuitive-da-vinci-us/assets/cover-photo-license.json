@@ -1,0 +1,19 @@
+{
+  "title": "New Da Vinci Xi.jpg",
+  "creator": "Alvarogarciamd",
+  "author": "Alvarogarciamd",
+  "date": "2018-09-29",
+  "source_url": "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/New_Da_Vinci_Xi.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "changes": "Proportional resize and JPEG compression; no crop. The image retains CC BY-SA 4.0.",
+  "cropped_dimensions": [
+    1600,
+    1200
+  ],
+  "cropped_sha256": "efd1819f16766a0dc4b5c7201a97dcd2fd241de68402dab7174899f781a2ef4a",
+  "context_zh": "达芬奇 Xi 手术系统",
+  "context_en": "A da Vinci Xi surgical system",
+  "asset": "assets/cover-photo.jpg"
+}

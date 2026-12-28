@@ -97,3 +97,7 @@ To regenerate the eight views after reviewing changes to the underlying **publis
 - **台积电晶圆代工：先进制程、资本开支与经营表现 / TSMC’s Foundry Business: Advanced Nodes, Capital Spending and Operating Performance**：[exhibits.csv](../reports/tsmc-foundry-economics/data/exhibits.csv) · [来源 / Sources](../reports/tsmc-foundry-economics/source_log.csv) · [Excel](../output/tsmc-foundry-economics-model.xlsx) · [正文 / Report](../reports/tsmc-foundry-economics/README.md)
 - **微软云与 AI：收入增长、算力投入与现金回收 / Microsoft Cloud and AI: Revenue Growth, Capacity Investment and Cash Flow**：[data.csv](../reports/microsoft-cloud-ai/data/data.csv) · [来源 / Sources](../reports/microsoft-cloud-ai/source_log.csv) · [Excel](../output/microsoft-cloud-ai-model.xlsx) · [正文 / Report](../reports/microsoft-cloud-ai/README.md)
 - **美团本地生活：配送、到店与单位经济性 / Meituan Local Commerce: Delivery, In-Store Services and Unit Economics**：[data.csv](../reports/meituan-local-commerce/data/data.csv) · [来源 / Sources](../reports/meituan-local-commerce/source_log.csv) · [Excel](../output/meituan-local-commerce-model.xlsx) · [正文 / Report](../reports/meituan-local-commerce/README.md)
+
+## 医疗科技 / Medical technology
+
+- **直观医疗达芬奇手术机器人：美国手术需求与设备采购 / Intuitive Surgical’s da Vinci Systems: US Procedure Demand and Equipment Procurement**: [CSV](../reports/intuitive-da-vinci-us/data) · [来源 / Sources](../reports/intuitive-da-vinci-us/data/source_log.csv) · [Excel](../output/intuitive-da-vinci-us-model.xlsx) · [正文 / Report](../reports/intuitive-da-vinci-us/README.md)

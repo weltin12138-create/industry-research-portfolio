@@ -1,0 +1,72 @@
+@page{size:A4;margin:18mm 19mm 17mm;@top-left{content:"__HEADER__";font:8.4pt Arial,"Microsoft YaHei",sans-serif;color:#000}@bottom-right{content:counter(page);font:8.4pt Arial,sans-serif;color:#000}}
+@page:first{@top-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{font:10.6pt/1.62 "Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html:lang(en){font:10.8pt/1.55 Arial,sans-serif}
+body{margin:0} a{color:#000;text-decoration:none}
+h1,h2{font-family:"Noto Serif CJK SC",SimSun,"Source Han Serif SC",Georgia,serif;letter-spacing:0}
+html:lang(en) h1,html:lang(en) h2{font-family:Georgia,serif}
+h1{font-size:30pt;line-height:1.22;margin:15mm 0 5mm;text-wrap:balance;max-width:100%}
+h2{font-size:20pt;line-height:1.28;margin:0 0 6mm;break-after:avoid;text-wrap:balance}
+h3{font-size:11.4pt;line-height:1.45;margin:0 0 1.1mm;break-after:avoid}
+p{margin:0 0 4mm;widows:2;orphans:2;word-break:normal;line-break:strict}
+.cover{height:252mm;position:relative;break-after:page}
+.coverhead{font-size:9pt;letter-spacing:.045em;padding-bottom:3mm}
+.author,.keywords,.cutoff{font-size:9.5pt;line-height:1.5}
+.keywords{margin-top:2mm}.key{white-space:nowrap}
+.photo{position:absolute;bottom:16mm;width:100%;height:126mm;display:block;object-fit:contain;object-position:left center}
+.cutoff{position:absolute;bottom:0;margin:0;line-height:1.4;width:100%}
+.paper{break-before:page}
+.paper.flow{break-before:auto;padding-top:5mm}
+.chno{margin-right:.57em;font-variant-numeric:tabular-nums;white-space:nowrap}
+figure{margin:4mm 0 5mm;break-inside:avoid}
+.unit,.source,.legend{font-size:9pt;line-height:1.45}
+.unit{margin-bottom:2mm}.source{margin-top:2mm}
+table{border-collapse:collapse;width:100%;font-size:9.6pt;line-height:1.36}
+th,td{padding:2mm 1.5mm;text-align:left;vertical-align:top}
+th{font-weight:700;border-top:.75pt solid #555;border-bottom:.6pt solid #777;vertical-align:bottom}
+td{border-bottom:.35pt solid #aaa}
+tbody tr:last-child td{border-bottom:.7pt solid #555}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td.numeric,th.numeric{text-align:right;font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+tbody tr{break-inside:avoid}thead{display:table-header-group}
+.chart{display:block;width:100%;height:auto}.chart text{fill:#000;font-family:Arial,"Microsoft YaHei",sans-serif}
+.src{font-size:9.2pt;line-height:1.5;margin:0 0 2.2mm;padding-left:8mm;position:relative;overflow-wrap:anywhere;break-inside:avoid}
+.refid{position:absolute;left:0;font-variant-numeric:tabular-nums}
+.scope h2:not(:first-child),.sources h2:not(:first-child){margin-top:5mm}
+.credit{font-size:9.2pt;line-height:1.5}
+@media screen{html{background:#eee}body{background:#fff;max-width:210mm;padding:18mm 19mm 17mm;margin:12px auto;box-shadow:0 1px 7px #aaa}.paper{margin-top:12mm}}
+@media print{.noprint{display:none}}
+th.numeric,td.numeric{white-space:nowrap}
+@media print{
+html:lang(en) #chapter-8 p,html:lang(en) #chapter-9 p{line-height:1.49;margin-bottom:3.1mm}
+html:lang(en) #chapter-8 h2,html:lang(en) #chapter-9 h2{margin-bottom:4mm}
+html:lang(en) #chapter-9.flow{padding-top:3.5mm}
+/* V4.2: actual bold faces, not emulation. The CJK serif file is built from the installed OFL 700-weight font. */
+@font-face{font-family:"Weltin Report Serif";src:url("assets/serif-heading-bold-local.ttf") format("truetype");font-style:normal;font-weight:700;font-display:block}
+h1,h2,h3{font-weight:700;font-synthesis:none}
+html:lang(zh-CN) h1,html:lang(zh-CN) h2{font-family:"Weltin Report Serif","Noto Serif SC","Microsoft YaHei",serif}
+html:lang(zh-CN) h3{font-family:"Microsoft YaHei","Noto Sans SC",sans-serif}
+html:lang(en) h1,html:lang(en) h2{font-family:Georgia,serif}
+html:lang(en) h3{font-family:Arial,sans-serif}
+.scope .src b,th{font-weight:700;font-synthesis:none}
+table{border:.6pt solid #737373}
+table th,table td{border-left:.42pt solid #8b8b8b;border-right:.42pt solid #8b8b8b;padding:2mm 1.7mm}
+table td:first-child,table th:first-child{padding-left:1.7mm}
+table td:last-child,table th:last-child{padding-right:1.7mm}
+table th{border-top:.6pt solid #737373;border-bottom:.6pt solid #737373}
+table td{border-bottom:.42pt solid #a1a1a1}
+tbody tr:last-child td{border-bottom:.6pt solid #737373}
+/* Keep the last two English sections together, with the original body point size. */
+@media print{
+html:lang(en) #chapter-8 p,html:lang(en) #chapter-9 p{line-height:1.44;margin-bottom:2.55mm}
+html:lang(en) #chapter-8 h2,html:lang(en) #chapter-9 h2{margin-bottom:3.5mm}
+html:lang(en) #chapter-9.flow{padding-top:3mm}
+}
+.researchchart{display:block;width:100%;height:auto;overflow:hidden}.researchchart text{fill:#000;font-family:Arial,"Microsoft YaHei",sans-serif}
+figure.standalone-chart{margin:3mm 0 0;break-inside:avoid}
+figure.standalone-chart h3{margin-bottom:.4mm}
+figure.standalone-chart .unit{margin-bottom:1mm}
+figure.standalone-chart .source{margin-top:1.5mm}
+.analysis-page figure.standalone-chart{margin:0 0 7mm}

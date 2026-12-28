@@ -8,7 +8,7 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 持续发布中英文行业及公司研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
-**研究分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md) · [公司研究](industries/company-research/README.md)
+**研究分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md) · [公司研究](industries/company-research/README.md) · [医疗科技](industries/medical-technology/README.md)
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 

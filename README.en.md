@@ -8,7 +8,7 @@ A personal research portfolio by Weltin Shao. The work examines industry develop
 
 The portfolio brings together a growing collection of industry and company research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
-**Research categories:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md) · [Company Research](industries/company-research/README.en.md)
+**Research categories:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md) · [Company Research](industries/company-research/README.en.md) · [Medical technology](industries/medical-technology/README.en.md)
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 

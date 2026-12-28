@@ -61,7 +61,10 @@ def report_guide(r,lang,heads,records):
     for n,zh,en in d['take']:
         anc,lab=indexes[n]
         items.append(f'<li><span>{escape(text(zh,en))}</span> <a href="#{escape(anc)}" aria-label="{escape(text("查看依据：","Read evidence: ")+lab)}">{text("见第","§ ")}{n:02d}{text("节","")}</a></li>')
-    return f'<section class="read-guide" aria-labelledby="guide-head"><h2 id="guide-head">{text("三条结论","Three findings")}</h2><ul>{"".join(items)}</ul><p class="guide-method"><strong>{text("研究方法","Method")}</strong> {escape(d["method"][i])}</p><p class="guide-updated">{text("本页更新：","Page updated: ")}<time datetime="2026-12-25">{text("2026年12月25日","25 December 2026")}</time></p></section>'
+    from datetime import date
+    updated=date.fromisoformat(r.get('updated_on','2026-12-25'))
+    updated_label=(f'{updated.year}年{updated.month}月{updated.day}日' if not i else f'{updated.day} {updated:%B %Y}')
+    return f'<section class="read-guide" aria-labelledby="guide-head"><h2 id="guide-head">{text("三条结论","Three findings")}</h2><ul>{"".join(items)}</ul><p class="guide-method"><strong>{text("研究方法","Method")}</strong> {escape(d["method"][i])}</p><p class="guide-updated">{text("本页更新：","Page updated: ")}<time datetime="{updated.isoformat()}">{updated_label}</time></p></section>'
 
 FEATURED_HOOKS={
     'luckin-singapore':('新加坡的第100家店开业后，怎样判断下一家是否值得开？','After Luckin’s 100th Singapore store, what would justify another opening?'),

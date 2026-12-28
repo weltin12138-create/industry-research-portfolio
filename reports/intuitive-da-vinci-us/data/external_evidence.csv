@@ -1,0 +1,14 @@
+﻿source,region,period,metric,value,unit,note
+S04,US,FY2024,community hospitals,5121,sites,not eligible surgery facilities
+S05,US,CY2024,Medicare institutional ambulatory surgery centers,6410,providers,not deduplicated physical locations
+S12,US,CY2024,Medicare FFS ASC beneficiaries,3400000,people approx,not visits or procedures; not all payer
+S07,US,CY2024,in-scope hospital-owned ambulatory surgery encounters,13500000,encounters approx,"all in-scope procedures, not robot-eligible"
+S06,US,CY2019,Cholecystectomy and common duct exploration,606900,encounters,within category; may overlap across categories; hospital-owned outpatient only
+S06,US,CY2019,Inguinal and femoral hernia repair,456600,encounters,within category; may overlap across categories; hospital-owned outpatient only
+S06,US,CY2019,Other hernia repair,434200,encounters,within category; may overlap across categories; hospital-owned outpatient only
+S06,US,CY2019,Abdominal/vaginal hysterectomy,399800,encounters,within category; may overlap across categories; hospital-owned outpatient only
+S06,US,CY2019,Appendectomy,278400,encounters,within category; may overlap across categories; hospital-owned outpatient only
+S12,US; 50 states and DC,CY2024,ASCs with paid Original Medicare FFS claims,5803,facilities,different denominator from CMS all certified providers
+S12,US; 50 states and DC,CY2024,single-specialty-dominant ASCs with paid FFS claims,3955,facilities,68% of 5803; MedPAC classification >67% FFS claims in one specialty; not exclusive practice
+S12,US; 50 states and DC,CY2024,GI single-specialty-dominant ASC,1208,facilities,FFS-claims subset
+S12,US; 50 states and DC,CY2024,ophthalmology single-specialty-dominant ASC,1162,facilities,FFS-claims subset
