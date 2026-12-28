@@ -6,7 +6,7 @@ Weltin Shao | Data as of December 2026
 
 Keywords: Semiconductors; Advanced packaging; Packaging materials; Material qualification; Capacity investment; Equity investment
 
-[Chinese PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) · [Source log](source_log.csv) · [Company comparison](company_comparison.csv) · [Financial data CSV](data/company_financials.csv) · [Case data](data/case_evidence_2026.csv) · [Scenario model](data/scenario_model.csv)
+[Chinese PDF](output/advanced-packaging-materials-report-zh.pdf) · [English PDF](output/advanced-packaging-materials-report-en.pdf) · [Excel](output/company_comparison.xlsx) · [Source log](source_log.csv) · [Company comparison](company_comparison.csv) · [Financial data CSV](data/company_financials.csv) · [Case data](data/case_evidence_2026.csv) · [Scenario model](data/scenario_model.csv) · [Supplemental calculations: supplier switching and expansion cash flow](../../output/advanced-packaging-materials-decision-supplement.xlsx)
 
 <a name="section-2"></a><a name="user-content-section-2"></a>
 
@@ -26,9 +26,9 @@ Commercialization among packaging materials suppliers is tied closely to custome
 | Repeat procurement | At least two independent replenishment cycles on the same customer line, accepted and paid | Temporary substitute purchases; installments on the initial order |
 | Deployment across lines | A second independent line is qualified, lot consistency demonstrated and added technical service costs measurable | Number of test samples; purchasing share not yet implemented |
 
-In investment analysis, these indicators distinguish technical qualification, sustained customer consumption and the supplier's ability to replicate supply. The same material may require separate qualification for different equipment, packaging structures or process conditions. The analysis first examines customer procurement economics, then uses disclosed gross margins, cash flows and acquisition results to link capacity expansion with investment returns.
-
 Sources: [\[8\]](#user-content-ref-8)[\[2\]](#user-content-ref-2)[\[1\]](#user-content-ref-1)[\[21\]](#user-content-ref-21).
+
+In investment analysis, these indicators distinguish technical qualification, sustained customer consumption and the supplier's ability to replicate supply. The same material may require separate qualification for different equipment, packaging structures or process conditions. The analysis first examines customer procurement economics, then uses disclosed gross margins, cash flows and acquisition results to link capacity expansion with investment returns.
 
 <a name="section-3"></a><a name="user-content-section-3"></a>
 <a name="section-4"></a><a name="user-content-section-4"></a>
@@ -54,7 +54,7 @@ For process chemicals purchased on the basis of wafer output, start with actual 
 
 ### Total cost of use and the switching threshold
 
-Purchasing mature materials commonly involves equipment adaptation, line downtime during testing, yield and failure risk. Consider a line processing 25,000 wafers per month. Assume that both compared materials have passed qualification for the process and apply to 80% of its wafer inputs, at net consumption of 4 grams per wafer, producing annual demand of 960 kilograms. Both alternatives are assumed to achieve 98% yield, with the 240,000 applicable wafer inputs producing 235,200 good wafers per year. The following comparison models switching the full applicable volume, excluding other manufacturing expenses common to both options.
+Consider a customer line processing 25,000 wafers per month. The target process accounts for 80% of inputs and consumes 4 grams per wafer, giving annual applicable demand of 960 kilograms. Once qualified for the same process, both materials are assumed to yield 235,200 good wafers from 240,000 applicable inputs, a 98% yield. Exhibit 03 takes the decision before qualification spending is committed. It first compares keeping the incumbent with switching all 960 kilograms, excluding costs common to both choices.
 
 **Exhibit 03    Lower material prices versus the cost of switching in year one｜Illustrative assumptions; Unit: RMB/kg, RMB10,000, RMB/good wafer**
 
@@ -67,9 +67,11 @@ Purchasing mature materials commonly involves equipment adaptation, line downtim
 | Relevant first-year total cost (RMB10,000) | 211.20 | 212.00 |
 | Relevant first-year cost per good wafer (RMB) | 8.98 | 9.01 |
 
-At the same consumption volume and yield, the candidate material saves RMB192,000 in annual procurement expenditure but entails RMB200,000 in initial qualification and switching costs. To reach first-year cost parity, its maximum net price per kilogram is (RMB2.112 million − RMB0.20 million) ÷ 960, or approximately RMB1,991.67. At the assumed price of RMB2,000 per kilogram, qualification and switching expenses need to stay at or below RMB192,000. If operating conditions remain stable and these one-off expenses do not recur, savings in subsequent years can support the customer's switching decision.
+Source: Author’s calculations using the assumptions stated in this scenario.
 
-The scenario compares costs associated with switching, assuming first-year qualification finishes before the customer's required supply date. A procurement decision should also account for expected losses from yield variation, reliability testing, existing material inventory and line disruptions, alongside the value the customer places on having a second supplier. For the supplier, net material prices, contract allocation and on-site service costs all influence contribution from each production line.
+At full allocation, the price falls from RMB2,200 to RMB2,000 per kilogram, saving RMB192,000 a year. Initial qualification and testing cost RMB120,000; downtime and switching cost another RMB80,000. To recover the RMB200,000 in year one, the new price must not exceed RMB1,991.67 per kilogram. At the RMB2,000 quote, even purchasing through the year and no repeat switching expense give a simple payback of 12.5 months.
+
+If the customer assigns half its demand to a second source and keeps the incumbent for the rest, only 480 kilograms are switched. At a saving of RMB200 per kilogram, annual savings fall to RMB96,000. If all RMB200,000 of upfront costs still lie ahead, the first-year parity price is RMB2,200 − RMB200,000 ÷ 480 = RMB1,783.33 per kilogram. At RMB2,000, simple payback takes 25 months. Both paybacks are undiscounted. After a non-recoverable qualification fee has been paid, it does not enter the allocation decision again: only avoidable changeover costs and reliability risks matter. If only RMB80,000 of switching expense remains, even half the volume covers it in the first year. Qualification establishes eligibility to supply, not an order. The buyer should also check yield, inventory, reliability and the value of supply continuity.
 
 <a name="section-7"></a><a name="user-content-section-7"></a>
 
@@ -233,9 +235,13 @@ This section uses the wafer-process consumables from Section 02 and estimates a 
 | Annual supplier volume (kg) | 120 | 480 | 864 |
 | Corresponding annual revenue (RMB10,000) | 21.60 | 96.00 | 172.80 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 In the base case, the line processes 25,000 wafers a month, 80% of which meet the relevant process qualification. Net consumption is 4 grams per wafer, yielding 80 kilograms of monthly demand for that application. A supplier receiving 50% of the allocation supplies 40 kilograms a month; at the net price of RMB2,000 per kilogram, annual revenue from a base production line is RMB960,000. Under the two alternative demand assumptions, annual line revenue is RMB216,000 and RMB1.728 million, respectively. For a prospective investment, estimated annual demand should be tied to specific customer manufacturing lines, qualified wafer inputs and actual purchasing share.
 
 A business plan targeting annual sales of RMB30 million requires at least 32 equivalent base lines. With only ten base-equivalent lines, forecast revenue is RMB9.60 million. The remaining volume needs to come from new customers, other products or a verified increase in purchasing allocation.
+
+An equivalent line measures customer consumption: one unit represents the 480 kilograms allocated annually to a second source. The 235 equivalents discussed later are neither 235 separate customers nor 235 manufacturing lines that the supplier must build.
 
 ### Effect of pricing and costs on the required number of lines
 
@@ -249,7 +255,11 @@ A business plan targeting annual sales of RMB30 million requires at least 32 equ
 | Annual fixed cash expenditure (RMB10,000) | 600 | 600 | 600 |
 | Break-even equivalent lines | 16 | 21 | 27 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 With demand unchanged, each base line requires 480 kilograms of annual supply. At a net price of RMB2,000 per kilogram and direct variable cost of RMB1,200, annual contribution is RMB384,000 per equivalent line. Covering RMB6 million of annual fixed cash expenditure therefore requires at least 16 lines. If the selling price declines by 10%, annual line contribution falls to RMB288,000 and the break-even line count rises to 21; if direct variable cost also increases to RMB1,320 per kilogram, 27 lines are required. These thresholds measure the contribution of sold materials available for fixed expenditure; working capital, initial equipment investment and additional taxes are assessed separately.
+
+Capital recovery is a separate decision. Compare expansion with the no-expansion alternative over a specified holding period. In a simple three-year comparison excluding tax, discounting, working-capital changes and terminal proceeds, the maximum upfront equipment outlay is the sum of the differences in operating contribution after each alternative’s fixed cash costs. Suppose existing capacity can serve 16 equivalents and expansion can immediately serve 20, each with RMB6 million in annual fixed cash costs. The annual balances are RMB144,000 and RMB1.68 million respectively. The increment is RMB1.536 million a year, or RMB4.608 million over three years. A slower ramp, additional working capital or maintenance expenditure lowers that ceiling. Any cash recovered on disposal must be accounted for when received. Without an equipment quotation, actual payback cannot be determined.
 
 ### Monthly cash requirements and the impact of longer payment terms
 
@@ -274,6 +284,8 @@ To construct a monthly cash budget, assume 20 equivalent lines sell and complete
 | Month 10 | 100.80 | 50 | −98.24 | −418.24 |
 | Month 11 | 100.80 | 50 | −89.04 | −409.04 |
 | Month 12 | 70.56 | 50 | −49.60 | −369.60 |
+
+Source: Author’s calculations using the assumptions stated in this scenario.
 
 In the base case, month-end financing needs peak at RMB1.8104 million in month one, and receipts of RMB1.6 million per month begin in month two. In the extended case, receipts begin in month four, increasing peak month-end financing needs to RMB4.8264 million in month three. If payments precede receipts, the base case requires RMB3.3184 million within month two, while the extended case needs RMB6.3344 million within month four. This peak financing requirement depends on the order of payments and receipts, making actual payment dates an important consideration in planning expansion.
 
@@ -300,7 +312,9 @@ Enterprise value of 5x or 3x annual revenue provides two independent valuation s
 | 20% realization discount | 14.0625 | 5x | 2.8125 | 293 |
 | 20% realization discount | 14.0625 | 3x | 4.6875 | 489 |
 
-At base demand conditions, a 5x revenue valuation with no realization discount requires approximately RMB225 million in annual revenue, equivalent to at least 235 production lines, approximately 11.8 times the 20-line scenario in Section 06. If the exit revenue multiple is 3x and consideration is realized at a 20% discount, the requirement increases to 489 base-equivalent lines. Expanded operations depend on actual customer qualification, supply share and material consumption. Suppliers may also grow revenue through a broader product offering or higher value per unit, with related capital investment assessed separately.
+Source: Author’s calculations using the assumptions stated in this scenario.
+
+At base demand conditions, a 5x revenue valuation with no realization discount requires approximately RMB225 million in annual revenue, equivalent to annual customer purchases from at least 235 base-equivalent lines, approximately 11.8 times the 20-line scenario in Section 06. If the exit revenue multiple is 3x and consideration is realized at a 20% discount, the requirement increases to 489 base-equivalent lines. Expanded operations depend on actual customer qualification, supply share and material consumption. Suppliers may also grow revenue through a broader product offering or higher value per unit, with related capital investment assessed separately.
 
 ### Cash requirements and a separate financing sensitivity
 
@@ -319,6 +333,8 @@ Continuing the monthly budget for 20 base-equivalent lines, suppose RMB2 million
 | Equity value for threefold gross return (no discount; RMB100 million) | 9.180 |
 | Equity value for threefold gross return (20% discount; RMB100 million) | 11.475 |
 | Required equivalent lines at 5x revenue valuation under discount scenario | 240 |
+
+Source: Author’s calculations using the assumptions stated in this scenario.
 
 Under these assumptions, the original fund's holding is 10% × 2.5 ÷ 2.55 ≈ 9.804%, separate from the earlier sensitivity that assumes dilution by 20% to an 8% stake. The RMB5 million round is intended to cover the project's current cash gap; the actual amount and dilution depend on fundraising valuations, further production financing and equipment plans. If all of the initial investment remained available for the project, existing funds could cover the 20-line project's modeled requirements. Additional financing therefore needs to be assessed in light of the company's full use of funds.
 
@@ -339,6 +355,8 @@ In growth-stage materials projects, customer qualification and procurement recor
 | Milestone-based investment | Samples passed required tests; customer-line qualification schedule established | Stage spending on qualification, trial production and failure analysis; link expansion to purchase records |
 | Continue monitoring | Orders reflect temporary replenishment; future purchasing share remains to be established | Track procurement and settlement when other suppliers resume deliveries |
 | Pause | Limited evidence of customer volume-production status, supply capability or funding arrangements | Obtain qualification evidence, revise payment contracts or adjust valuation and investment amount |
+
+Source: Author’s suggested investment criteria.
 
 Early-stage dielectric and bonding materials projects may have an attractive path forward where customers commit to jointly developing new packaging structures and share qualification expenses. For established consumables suppliers with repeat customers, attention should also turn to whether incremental contribution after changes in procurement prices covers fixed expenditure and working capital. Funding for the two types of projects can be structured according to the available customer evidence, with future operating scale, follow-on financing prices and exit terms applied to the same return framework.
 
@@ -376,9 +394,9 @@ All eight domestic peers achieved revenue growth in 2025; seven reported positiv
 | Sumitomo Bakelite | 2026-03 | 5.0% | 31.3% | 10.9% |
 | Resonac Holdings | 2025-12 | -3.2% | 24.0% | 9.7% |
 
-Gross margin is revenue less cost of revenue, divided by revenue; operating cash-flow margin is consolidated net operating cash flow divided by revenue. Resonac's group revenue fell 3.2% in 2025, whereas Semiconductor and Electronic Materials segment sales increased 13.7% to JPY506.336 billion. Sumitomo Bakelite's semiconductor-materials revenue increased 16.5% to JPY106.396 billion in the fiscal year ended March 2026. Group and relevant segment revenues can move differently, so product valuation should use relevant segment profitability and cash requirements.
-
 Sources: [\[9\]](#user-content-ref-9)[\[10\]](#user-content-ref-10)[\[11\]](#user-content-ref-11)[\[12\]](#user-content-ref-12) Company periodic reports; [Financial data table](data/company_financials.csv), [Source log](source_log.csv) (matched by source_id). Sumitomo Bakelite: fiscal year ended March 2026; other groups: fiscal year ended December 2025.
+
+Gross margin is revenue less cost of revenue, divided by revenue; operating cash-flow margin is consolidated net operating cash flow divided by revenue. Resonac's group revenue fell 3.2% in 2025, whereas Semiconductor and Electronic Materials segment sales increased 13.7% to JPY506.336 billion. Sumitomo Bakelite's semiconductor-materials revenue increased 16.5% to JPY106.396 billion in the fiscal year ended March 2026. Group and relevant segment revenues can move differently, so product valuation should use relevant segment profitability and cash requirements.
 
 ## Appendix II　Material processes and customer validation records
 
@@ -421,6 +439,8 @@ Annual line revenue = actual monthly wafer inputs × qualification coverage × n
 | 10.0% | 1.44x | 2.16x | 2.70x | 2.88x | 3.60x |
 | 20.0% | 1.28x | 1.92x | 2.40x | 2.56x | 3.20x |
 | 30.0% | 1.12x | 1.68x | 2.10x | 2.24x | 2.80x |
+
+Source: Author’s calculations using the assumptions stated in this scenario.
 
 In the separate scenario with initial investment of RMB30 million, ownership of 8% after dilution and no additional capital from the fund, a nominal exit equity value of RMB1.20 billion corresponds to RMB96 million in proceeds before any discount. If the aggregate consideration is realized at a discount of 20%, receipts fall to RMB76.8 million, a gross return of 2.56x. The same nominal equity value can therefore produce different realized proceeds. The model uses actual consideration distributable to shareholders and values installment payments or securities separately by realizable amounts and timing.
 

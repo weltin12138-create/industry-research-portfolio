@@ -1,0 +1,8 @@
+{
+  "findings": [
+    "Cambricon’s inventory, prepayments, notes payable and accounts payable all rose. Operating cash flow and contractual payment dates help explain how inventory was funded.",
+    "Biren’s largest customer in 2024, Customer F, fell below the 10% single-customer revenue disclosure threshold in 2025. Repeat purchases and collections help establish whether orders are recurring. Falling below the threshold does not establish a customer loss.",
+    "Horizon’s licensing and services margin exceeds that of automotive product solutions, so sales mix changes the gross profit from the same revenue."
+  ],
+  "method": "Method Trace disclosures from customer purchase through delivery and collection, separating group operations, business gross margins and financing scenarios."
+}

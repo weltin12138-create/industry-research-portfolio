@@ -6,7 +6,7 @@ Weltin Shao | Data as of December 2026
 
 Keywords: Semiconductors; Chinese AI chips; AI accelerators; Model inference; Chip commercialization; Equity investment
 
-[Chinese PDF](output/china-ai-chips-report-zh.pdf) · [English PDF](output/china-ai-chips-report-en.pdf) · [Excel](output/china_ai_chips_company_comparison.xlsx) · [Source log](source_log.csv) · [Company comparison](company_comparison.csv) · [Financial data CSV](data/company_financials.csv)
+[Chinese PDF](output/china-ai-chips-report-zh.pdf) · [English PDF](output/china-ai-chips-report-en.pdf) · [Excel](output/china_ai_chips_company_comparison.xlsx) · [Source log](source_log.csv) · [Company comparison](company_comparison.csv) · [Financial data CSV](data/company_financials.csv) · [Supplemental calculations: purchase cost, price thresholds and within-month funding gap](../../output/china-ai-chips-decision-supplement.xlsx)
 
 <a name="section-2"></a><a name="user-content-section-2"></a>
 
@@ -28,11 +28,11 @@ This report focuses on growth-stage companies with products that can be tested a
 | Repeat purchases by the same customer | A separate follow-on order from the same end user, delivered, accepted and paid | Installments on the first order, renewal intentions or channel stockholding |
 | Cross-customer reuse | Lower adaptation hours and direct deployment cost per unit when the same release is deployed at a second independent customer | Substantial operator rewrites for each new customer; benchmark results alone |
 
+Sources: [\[1\]](#user-content-ref-1)[\[19\]](#user-content-ref-19)[\[11\]](#user-content-ref-11)[\[20\]](#user-content-ref-20)[\[21\]](#user-content-ref-21). Cambricon Q3 2026 report, PDF pp. 6–7; Biren 2025 annual report customer disclosures and note 5; Horizon Robotics 2025 results announcement, pp. 7–8.
+
 These indicators can be applied across different technical approaches. A growing distributor network, for instance, is best assessed in relation to the underlying end users; separate, paid follow-on purchases reveal continuing demand from the same user. A training platform that has secured two independently ordered, paid expansions from one end customer and can reuse software at other customers may be further along commercially than an inference supplier that has to rewrite operators for each deployment. Project comparisons should therefore consider customer adoption costs together with supplier contribution, working capital and the investment entry price.
 
 The following analysis starts with the economics of customer procurement, then uses Cambricon, Biren and Horizon's public disclosures to examine delivery, repeat purchases, cash flow and sources of profit. An illustrative accelerator-card project connects accepted delivery volumes with financing requirements and investor exit returns, establishing a reproducible basis for assessing growth-stage investments.
-
-Sources: [\[1\]](#user-content-ref-1)[\[19\]](#user-content-ref-19)[\[11\]](#user-content-ref-11)[\[20\]](#user-content-ref-20)[\[21\]](#user-content-ref-21). Cambricon Q3 2026 report, PDF pp. 6–7; Biren 2025 annual report customer disclosures and note 5; Horizon Robotics 2025 results announcement, pp. 7–8.
 
 <a name="section-4"></a><a name="user-content-section-4"></a>
 
@@ -59,17 +59,21 @@ Peak compute performance describes one dimension of hardware capability, whereas
 | Total first-year cost | 310 | 340 | 380 |
 | Cost per million qualifying output tokens (RMB) | 25.83 | 28.33 | 31.67 |
 
-The example compares three alternatives producing 120 billion output tokens per year that meet the service requirements. The incumbent and domestic platforms each use 120 accelerator cards, with equipment renewal expenditure of RMB6.0 million and RMB4.8 million, respectively. Both are depreciated straight-line over three years with zero residual value and are assumed to meet identical performance and service requirements. Cloud capacity is rented to deliver the same output and service. Renewal decisions use the annual attributable cost; for equipment still within its useful life, the relevant comparison is the avoidable cost and disposal value of continuing to use it. Incremental migration, parallel-operation and disruption costs are accounted for separately on a consistent basis. Dividing first-year costs of RMB3.10 million, RMB3.40 million and RMB3.80 million by the same annual output (120,000 million tokens) yields costs of RMB25.83, RMB28.33 and RMB31.67 per million qualifying output tokens. Under the base assumptions, the domestic alternative's unit cost is approximately 9.7% higher than that of the incumbent, showing how first-year migration expenditure influences procurement.
+Source: Author’s calculations using the assumptions stated in this scenario.
+
+The example compares three alternatives producing 120 billion output tokens per year that meet the service requirements. The incumbent and domestic platforms each use 120 accelerator cards, with equipment renewal expenditure of RMB6.0 million and RMB4.8 million, respectively. Both are depreciated straight-line over three years with zero residual value and are assumed to meet identical performance and service requirements. Cloud capacity is rented to deliver the same output and service. The table compares first-year attributable cost for equipment renewal; for equipment still within its useful life, the relevant comparison is the avoidable cost and disposal value of continuing to use it. Incremental migration, parallel-operation and disruption costs are accounted for separately on a consistent basis. Dividing first-year costs of RMB3.10 million, RMB3.40 million and RMB3.80 million by the same annual output (120,000 million tokens) yields costs of RMB25.83, RMB28.33 and RMB31.67 per million qualifying output tokens. Under the base assumptions, the domestic alternative's unit cost is approximately 9.7% higher than that of the incumbent, showing how first-year migration expenditure influences procurement.
 
 ### Procurement price and the switching threshold
 
-Before migration and parallel running, the domestic alternative's annual operating cost is RMB2.70 million, RMB0.40 million below the incumbent. It incurs a further RMB0.70 million of migration and parallel-operation costs in the first year, however. At the base purchase price, the domestic alternative thus costs RMB0.30 million more in year one. Reducing switching expenditure is a major opportunity to improve its economics.
+Annual attributable cost is RMB2.70 million for the domestic option. Migration and parallel running add RMB0.70 million in year one, bringing its first-year total to RMB3.40 million versus RMB3.10 million for renewal. If qualifying output stays equal, each option’s power, maintenance and expected disruption losses remain at its own Exhibit 02 levels, and switching costs do not recur, three-year cost is RMB3.40m + RMB2.70m + RMB2.70m = RMB8.80 million for the domestic cards, versus RMB3.10m × 3 = RMB9.30 million for renewal. The domestic option saves RMB0.50 million undiscounted even at the original price. These attributable costs include depreciation; the first-year cash budget instead needs equipment purchase payments, their timing and maintenance and retirement obligations. For equipment already in use, compare avoidable future spending and realizable disposal proceeds.
 
-If the customer requires first-year expenditure to stay at or below RMB3.10 million, combined migration and parallel-operation costs must fall to RMB0.40 million or less, or equivalent savings must be achieved elsewhere. With other assumptions unchanged, reducing equipment purchase expenditure from RMB4.80 million to RMB3.90 million would save RMB0.30 million annually (through lower depreciation). For 120 cards, the corresponding maximum average price is RMB32,500 per card, 18.75% below the original assumption of RMB40,000.
+If the customer requires first-year attributable cost to stay at or below RMB3.10 million, combined migration and parallel-operation costs must fall to RMB0.40 million or less, or equivalent savings must be achieved elsewhere. With other assumptions unchanged, reducing equipment purchase expenditure from RMB4.80 million to RMB3.90 million would save RMB0.30 million annually (through lower depreciation). For 120 cards, the corresponding maximum average price is RMB32,500 per card, 18.75% below the original assumption of RMB40,000.
+
+RMB32,500 is a first-year parity threshold, not a price reduction required for savings over three years.
 
 If the customer is willing to pay a first-year premium of up to 10% for independently verifiable supply assurances or similar benefits, the ceiling rises to RMB3.41 million, equivalent to a maximum average card price of RMB40,250. Requests for quotations and actual procurement records can establish how much the purchaser is willing to pay for reliable supply.
 
-For the supplier, assume manufacturing and direct adaptation and support cost RMB24,000 and RMB4,000 per card, respectively. At a price of RMB40,000, contribution per card is RMB12,000, or 30% of revenue; reducing the selling price to RMB32,500 lowers contribution to RMB4,500, approximately 13.8% of revenue. In this simplified scenario, if those two costs are classified as cost of revenue and encompass all such costs, the contribution margin equals the gross margin. Applying the RMB60 million annual fixed cash expenditure in Section 06 and the same direct-cost assumptions, the lower price increases the break-even number of accepted cards from 5,000 to 13,334. A lower purchase price can facilitate adoption, but it also increases the supplier's volume requirement for covering fixed expenditure.
+For the supplier, manufacturing costs RMB24,000 per card and direct adaptation and support RMB4,000. Cutting the net price from RMB40,000 to the customer’s first-year parity price of RMB32,500 lowers unit contribution from RMB12,000 to RMB4,500, or from 30% to about 13.8% of revenue. This is a gross margin only when the stated direct costs constitute the entire cost of revenue. With the RMB60 million of annual fixed cash costs in Section 06, accepted units required for breakeven rise from 5,000 to 13,334.
 
 International general-purpose platforms also provide reference points for software compatibility and the allocation of contractual costs. NVIDIA and AMD illustrate the value of running widely used models directly and maintaining compatibility through system upgrades. Broadcom and Marvell's custom-chip businesses provide useful examples for assessing who bears development and retape-out expenses. Arm and Synopsys illustrate revenue structures based on licensing technology and maintaining software tools. The appendix presents a broader comparison of business models and consolidated financial performance; accelerator investments should be assessed against relevant segment-level disclosures and project-specific economics.
 
@@ -119,6 +123,8 @@ The exhibit presents amounts in RMB millions. The discussion follows the cumulat
 Sources: [\[19\]](#user-content-ref-19) [Cambricon Q3 2026 report, PDF pp. 6–7](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF#page=6). Quarterly report unaudited; amounts rounded from reported figures.
 
 On the asset side, by September 2026 inventory had risen RMB6.721 billion and prepayments RMB2.300 billion against the previous year-end, for a combined increase of RMB9.021 billion; inventory was the leading contributor. Meanwhile, notes payable increased RMB4.615 billion and accounts payable RMB1.062 billion, for a combined increase of RMB5.677 billion. Net operating cash flow during January–September 2026 was positive RMB228 million compared with negative RMB29 million in the corresponding period. Changes in asset and liability balances describe stockholding and payment obligations at the reporting date; the cash-flow statement measures actual cash movements over the period. Inventory turnover and which parties finance production are assessed through contracts, inventory records and payment arrangements. As operating cash flow turned positive, matching expanded stockholding to supplier payment arrangements became a significant consideration for the next stage of operations.
+
+Higher payables do not establish that suppliers extended payment terms. That conclusion would require contractual credit periods, a maturity schedule, or comparable payable-turnover data calculated on a consistent purchasing basis.
 
 Stocking arrangements can therefore be examined through order commitments, customer acceptance, subsequent receipts and supplier payment cycles. Where inventory is backed by orders that cannot readily be cancelled, assessment should focus on the acceptance schedule and timing of payment. For inventory awaiting matching orders, resale value, product obsolescence and repackaging costs should be considered. Distinguishing stock reserved for committed orders from inventory carrying disposal risk provides a more useful estimate of production funding requirements.
 
@@ -173,7 +179,7 @@ In 2025, Horizon's automotive product solutions and licensing and services gener
 
 ![Contribution to incremental revenue and gross profit in Horizon's automotive solutions](assets/horizon-growth-contribution.en.svg)
 
-Sources: [\[21\]](#user-content-ref-21) [Horizon Robotics 2025 results announcement, pp. 7–8](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900928_c.pdf#page=7).
+Sources: [\[21\]](#user-content-ref-21) [Horizon Robotics 2025 results announcement, pp. 7–8](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900928_c.pdf#page=7); calculated from changes in revenue and gross profit for the two automotive businesses.
 
 In 2025, automotive solutions revenue increased approximately RMB1.245 billion from 2024. Automotive product solutions contributed RMB958 million of incremental revenue, or 76.9%, while licensing and services added RMB287 million, or 23.1%. Meanwhile, automotive gross profit rose approximately RMB565 million: product solutions added approximately RMB252 million (44.6%), and licensing and services approximately RMB313 million (55.4%). Licensing and services also generated 76.6% of the year's total automotive gross profit (RMB1,829.4 million divided by the sum of RMB559.9 million product gross profit and its own gross profit). Product solutions therefore drove revenue growth, while licensing and services provided both the established profit base and a major source of additional profit, making the mix significant to future profit forecasts.
 
@@ -229,9 +235,13 @@ This section uses an illustrative annual accelerator-card project, with the same
 | Net selling price (RMB10,000/card) | 3.6 | 4.0 | 4.0 |
 | Annual revenue | 7,560 | 19,200 | 32,400 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 Annual accepted units equal the minimum of valid orders, supply capacity and installation capacity, multiplied by the in-year acceptance rate and rounded down. For example, installation capacity is 3,500 cards in the conservative case and 9,000 in the expansion case; at acceptance rates of 60% and 90%, respectively, accepted quantities are 2,100 and 8,100, yielding revenue of RMB75.6 million and RMB324 million. The model assumes control transfers upon customer acceptance and uses selling prices excluding VAT. Separate performance obligations are allocated consideration under contract terms, with revenue recognized at the relevant transfer-of-control point or over the period of service performance. Biren's disclosed approach to acceptance provides a practical reference for this type of transaction.
 
 In the base case, valid orders and available supply are 8,000 and 7,000 cards, respectively, while on-site installation capacity is 6,000. With an 80% acceptance rate, 4,800 cards qualify for revenue recognition during the year. At a net price of RMB40,000, subtracting manufacturing costs of RMB24,000 and direct adaptation and support of RMB4,000 yields a contribution of RMB12,000 per card. The accepted units generate annual revenue of RMB192 million and contribution of RMB57.6 million. Against RMB60 million in fixed annual cash expenditure, there is a RMB2.4 million contribution-coverage shortfall. Increased installation and acceptance capacity or lower costs represent alternative paths to covering fixed expenditure.
+
+At the first-year parity price of RMB32,500, none of the three volume cases covers fixed costs. Even at 8,100 expansion-case acceptances, RMB4,500 × 8,100 − RMB60 million leaves a shortfall of RMB23.55 million. Breakeven requires 13,334 acceptances, more than the expansion case’s 12,000 orders, 10,000 cards available for supply or 9,000 installation slots. Orders alone cannot close the gap. Lower direct costs, contract changes such as customer-funded adaptation, or documented increases in supply, installation and acceptance capacity could change the outcome.
 
 ### Three independent paths to break-even
 
@@ -242,6 +252,8 @@ In the base case, valid orders and available supply are 8,000 and 7,000 cards, r
 | Installation capacity (cards) | 6,000 | At least 6,250 cards |
 | In-year acceptance rate (6,000 installations) | 80% | At least 83⅓% |
 | Direct adaptation and support (RMB/card) | 4,000 | RMB3,500 or less |
+
+Source: Author’s calculations using the assumptions stated in this scenario.
 
 At RMB12,000 contribution per accepted card, 5,000 cards are necessary to cover annual fixed cash expenditure. At an acceptance rate of 80%, this requires at least 6,250 installations; with installation capacity unchanged, the acceptance rate must instead reach 5,000 ÷ 6,000, or 83⅓%; alternatively, with 4,800 accepted cards, contribution per card must rise to RMB12,500, requiring direct adaptation and support costs of no more than RMB3,500 per card. These are distinct operating levers: installation capacity, acceptance efficiency and the cost of repeated deployment.
 
@@ -271,6 +283,8 @@ Keeping base-year installation and acceptance at 6,000 and 4,800 cards, assume 5
 | Month 11 | 1,600 | 1,200 | 660 | −4,820 |
 | Month 12 | 1,600 | 840 | 660 | −4,720 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 The RMB3.6 million in month 0 is the manufacturing prepayment for the first 500 cards. In month 1, the company pays the manufacturing balance and advance for the following month, alongside RMB6.6 million in adaptation and fixed expenditure; cash from that month's accepted cards arrives in month 2. In months 2–11, monthly receipts of RMB16 million are below combined manufacturing and other costs of RMB18.6 million, reducing cumulative cash by RMB2.6 million per month to negative RMB48.2 million at the end of month 11. Month 12 payments are limited to installation in the current year, reducing manufacturing payments to RMB8.4 million and improving the closing balance to negative RMB47.2 million. This balance comprises the RMB2.4 million annual contribution shortfall, RMB28.8 million of hardware costs tied up in unaccepted cards and RMB16.0 million of receivables arising from December acceptances. With RMB50 million of initial funding, minimum available month-end cash is only RMB1.8 million; if the month's payments precede receipts, the peak intramonth requirement may reach RMB64.2 million in month 11. Hardware awaiting acceptance and receivables absorb a further RMB44.8 million at year-end in this scenario, highlighting the importance of the procurement, acceptance and collection schedule to monthly cash budgeting.
 
 Capacity expenditure and the acceptance schedule determine revenue, while supplier-payment and customer-collection cycles determine the amount of cash advanced by the company. Firm customer commitments, staged acceptance, improved supplier credit terms or customer advances can ease working capital, with the monthly budget then updated against signed orders.
@@ -295,6 +309,8 @@ Using enterprise-value-to-annual-revenue ratios of 5x and 3x as separate valuati
 | Multiple of 4,800-card base volume | 2.44x | 4.07x |
 | Multiple of 8,100-card expansion volume | 1.45x | 2.41x |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 Moving from 4,800 accepted cards in the base year to 8,100 under the expansion scenario represents substantial sales growth. Working backwards from the RMB2.34375 billion target equity value, the 5x case requires annual revenue of RMB468.75 million, equivalent at RMB40,000 per card to 11,719 acceptances, or 2.44 times the base volume of 4,800. The 3x case requires RMB781.25 million in revenue, or 19,532 acceptances, 4.07 times the base level. At a 90% acceptance rate, the 5x case requires annual orders, supply and installation capacity of at least 13,022 cards. A sustainable selling price, viable contribution per card and expanding deliveries together underpin the achievable exit equity value.
 
 ### Linking annual deliveries to financing rounds
@@ -313,9 +329,13 @@ The multi-year expansion scenario connects financing with monthly procurement, i
 | Lowest month-end cash (including injections) | 180 | 70 | 20.72 |
 | Year-end balance (including advance for next year) | 1,040 | 1,258.08 | 20.72 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 Under this plan, annual accepted units rise from 4,800 to 8,100 and 11,724, and the corresponding annual revenue from RMB192 million to RMB324 million and RMB468.96 million. Monthly cash continues to be calculated on a rolling basis: opening available cash plus receipts from prior-month acceptances and current financing, less the 70% manufacturing balance for current installations, the 30% advance for next month's installations, direct service expenses for current acceptances and fixed expenditure. The annual gaps between installations and acceptances are 1,200, 900 and 1,308 cards respectively, corresponding to hardware costs still tied up awaiting acceptance. Thus, even with RMB20.688 million of annual accepted-unit contribution remaining after fixed expenditure in year three, financing for expansion must still be assessed through the monthly schedule.
 
 In this scenario, the end of year one requires an RMB5.4 million prepayment for first-month procurement in year two. With initial funding alone, cash would fall RMB12.3 million short in the first month of year two, so the model schedules a RMB13 million equity injection in December of year one. With fixed monthly expenditure rising to RMB10 million in year three and before the second injection, month 35 shows a cash shortfall of RMB9.3112 million. Providing the RMB7.4088 million advance at the end of month 36 for year four's first month increases the month-end shortfall to RMB9.7928 million. The second equity injection of RMB10 million is therefore scheduled at the beginning of year three. The injections are sized to the assumed month-end shortfalls; an actual financing budget also requires a buffer for intramonth timing differences and capital expenditure.
+
+The RMB13 million due in month 12 cannot fund a payment already due in month 11. In the rolling model month 11 opens with RMB4.40 million. If RMB12 million of manufacturing costs and RMB6.60 million of support and fixed costs are paid first, the balance falls to negative RMB14.20 million; only the later RMB16 million customer receipt brings month-end cash back to positive RMB1.80 million. This is one intramonth ordering scenario, not the peak funding need for the three-year horizon. The one-year model stops prepaying for the next year in month 12; the rolling growth model continues. A positive month-end balance does not guarantee the ability to pay on each due date. Check funding settlement dates, committed short-term credit or an agreed change in payment sequence.
 
 After year three reaches the delivery scale required for some exit sensitivities, further production still depends on available operating cash. Maintaining the year-three schedule of 1,086 installations and 977 acceptances a month gives monthly operating cash outflow of RMB892,000. If a payment of RMB7.8192 million is made in month 36 for the next month's production at the same scale, the original funding plan would end the year RMB203,200 short. Improving acceptance efficiency and cash turnover thus becomes important to sustaining production.
 
@@ -340,6 +360,8 @@ Commercialization creates records of customer orders, product delivery, acceptan
 | Proceed to investment diligence | Independent customers have paid; same customer places a separate follow-on order; cross-customer deployment costs fall | Verify customer switching cost, funding budget and entry return threshold |
 | Proceed in stages | Preliminary technical acceptance; limited evidence of paid repeat orders or reuse | Link follow-on funding to verifiable acceptance, cash receipts and engineering-hour targets |
 | Pause | Unclear funding, unverified end-user demand, missing supply commitments or entry price above return threshold | Obtain independent evidence or revise contracts, credit terms, delivery milestones and funding terms before reassessing |
+
+Source: Author’s suggested investment criteria.
 
 Projects meeting conditions for independent paying customers, continued repeat purchases and declining deployment cost across accounts can progress to investment diligence after customer switching costs, budgets and the entry price are checked. For projects still validating deployment and only reaching preliminary technical milestones, further funding can be linked to actual acceptance, cash receipt and engineering-hour targets. Firm customer procurement commitments, staged delivery and payments, and supplier credit terms can also help control risk.
 
@@ -435,6 +457,8 @@ Wafer delivery commitments, yields and production allocations in fabrication and
 | Contribution per card | 8,000 | 12,000 | 14,000 |
 | Break-even acceptances (cards) | 7,500 | 5,000 | 4,286 |
 
+Source: Author’s calculations using the assumptions stated in this scenario.
+
 With the same net selling price and manufacturing cost, direct adaptation and support costs fall from RMB8,000 per card in the high-customization case to RMB4,000 in the base case and RMB2,000 in the improved-reuse case. Contribution per card rises correspondingly from RMB8,000 to RMB12,000 and RMB14,000. At the same annual fixed expenditure, break-even accepted volume falls from 7,500 cards to 5,000 and 4,286. Improved reuse reduces the required volume by 714 cards relative to the base case, illustrating the effect of engineering savings on operating scale.
 
 **Exhibit 22    Sensitivity of gross investment returns to exit equity value and ownership｜Illustrative assumptions; Unit: RMB million, %, multiples**
@@ -445,6 +469,8 @@ With the same net selling price and manufacturing cost, direct adaptation and su
 | 6.4% | 1.54x | 2.30x | 2.56x | 3.20x | 3.84x |
 | 8.0% | 1.92x | 2.88x | 3.20x | 4.00x | 4.80x |
 | 10.0% | 2.40x | 3.60x | 4.00x | 5.00x | 6.00x |
+
+Source: Author’s calculations using the assumptions stated in this scenario.
 
 After two financing rounds each diluting existing holdings by 20%, an exit equity value of RMB2 billion produces a 2.56x gross return for a 6.4% stake. In comparison, a final 8.0% stake at the same equity value would generate a 3.20x return. Financing dilution therefore directly affects the original fund's returns. At a 3x gross-return target, the former 6.4% case implies an entry post-money valuation ceiling of approximately RMB427 million, calculated as RMB2 billion × 64% ÷ 3. Financing and exit prices should be assessed on an equity-value basis, with enterprise value adjusted for net debt and non-operating assets before distributing proceeds according to shareholder rights.
 

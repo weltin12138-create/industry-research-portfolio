@@ -672,7 +672,10 @@
       "Cambricon, Biren and Horizon Robotics offer three views of commercialization: repeat orders, product margins and the cash tied up in delivery."
     ],
     "search": "国产 AI 芯片 加速器 半导体 算力 寒武纪 壁仞 地平线 海光 英伟达 AMD Cambricon Biren Horizon Robotics Hygon NVIDIA gross margin accelerator working capital",
-    "excel": "china_ai_chips_company_comparison.xlsx"
+    "excel": "china_ai_chips_company_comparison.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   },
   {
     "slug": "advanced-packaging-materials",
@@ -688,6 +691,9 @@
       "Aisen, Darbond and Hua Hai Cheng Ke illustrate different routes to expansion. Customer line qualification, product margins and acquisition terms show what each route requires."
     ],
     "search": "半导体 先进封装材料 艾森股份 德邦科技 华海诚科 艾森 光刻胶 电镀 认证 塑封料 产能投资 扩产 收购 Aisen Darbond Hua Hai Cheng Ke photoresist electroplating packaging materials qualification M&A",
-    "excel": "company_comparison.xlsx"
+    "excel": "company_comparison.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "literal_dollars": true
   }
 ]

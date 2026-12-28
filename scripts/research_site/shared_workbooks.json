@@ -11,5 +11,27 @@
       "california-grid-battery-economics": "California",
       "china-public-fast-charging-economics": "China"
     }
+  },
+  {
+    "filename": "advanced-packaging-materials-decision-supplement.xlsx",
+    "title": [
+      "补充测算工作簿：二供切换与扩产增量现金",
+      "Supplemental calculations: supplier switching and expansion cash flow"
+    ],
+    "industry": "semi",
+    "studies": {
+      "advanced-packaging-materials": "Decision supplement"
+    }
+  },
+  {
+    "filename": "china-ai-chips-decision-supplement.xlsx",
+    "title": [
+      "补充测算工作簿：采购成本、降价门槛与月内资金缺口",
+      "Supplemental calculations: purchase cost, price thresholds and within-month funding gap"
+    ],
+    "industry": "semi",
+    "studies": {
+      "china-ai-chips": "Decision supplement"
+    }
   }
 ]

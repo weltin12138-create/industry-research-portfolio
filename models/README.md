@@ -99,3 +99,9 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [加州电网侧储能：装机增长与项目收益](../reports/california-grid-battery-economics/README.md) · [california-battery-economics.xlsx](../output/california-battery-economics.xlsx)
 - [中国公共快充站：运营模式与盈亏平衡](../reports/china-public-fast-charging-economics/README.md) · [china-public-fast-charging.xlsx](../output/china-public-fast-charging.xlsx)
 - [三个市场的补充情景 / Supplemental scenarios](../output/energy-infrastructure-scenario-supplement.xlsx) · Singapore（新元）、California（美元）、China（人民币）。
+
+
+## 补充决策模型 / Supplemental decision models
+
+- [补充测算工作簿：二供切换与扩产增量现金 / Supplemental calculations: supplier switching and expansion cash flow](../output/advanced-packaging-materials-decision-supplement.xlsx)
+- [补充测算工作簿：采购成本、降价门槛与月内资金缺口 / Supplemental calculations: purchase cost, price thresholds and within-month funding gap](../output/china-ai-chips-decision-supplement.xlsx)
