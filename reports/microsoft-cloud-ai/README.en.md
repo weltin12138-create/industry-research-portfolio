@@ -10,7 +10,7 @@ Keywords: Public cloud · Azure · Enterprise software · Artificial intelligenc
 
 ## 01 Where the growth came from
 
-In the quarter ended September 2026, Microsoft’s global revenue rose from US$77.673 billion to US$92.279 billion. Azure accounted for US$10.781 billion of the US$14.606 billion increase, or 73.8%. That identifies the product behind much of the growth. Its financial significance also depends on the cost of serving customers and the equipment needed to bring new capacity online. [1][4]
+In the quarter ended September 2026, Microsoft’s global revenue rose from US$77.673 billion to US$92.279 billion. Azure accounted for US$10.781 billion of the US$14.606 billion increase, or 73.8%. This is the contribution from Azure as a whole. Management reported that revenue from Foundry, its AI development and agent platform, was more than three times the year-earlier level; improved monetization of general-purpose CPU capacity also drove Azure growth. Track AI product commercialization separately from overall cloud platform performance. [1][3][4]
 
 Microsoft changed its reporting segments in fiscal 2027 and recast prior-year figures. Azure is a product revenue line; Microsoft Cloud is a metric spanning cloud products; Agents and Infra is a reportable segment with additional activities. Azure measures platform sales, Microsoft Cloud captures the wider cloud portfolio, and segment operating income reflects a still broader set of activities and costs. [1][2][4]
 
@@ -43,27 +43,21 @@ Unit: US$ billion; reported year-on-year growth
 | Commercial bookings growth | 112% | −12% |
 | M365 commercial cloud revenue growth | 18% | 17% |
 
-Source: Microsoft quarterly metrics [2]. Commercial bookings and RPO extend beyond Azure.
+Source: Microsoft quarterly metrics [2]; earnings call [3] confirms year-on-year RPO growth and a sequential decline.
 
-Commercial remaining performance obligations (RPO) reached US$677 billion at quarter end. Management expected about 30%, roughly US$203 billion, to be recognized over the next 12 months. The remainder has a longer delivery schedule. Commercial bookings fell 12% year on year, partly because large Azure commitments lifted the previous year’s base. A larger contract balance can therefore coexist with volatile new bookings: the balance gives visibility, while the growth rate is sensitive to when large contracts are signed. [2][3]
+Commercial remaining performance obligations (RPO) stood at US$677 billion, up 73% year on year but lower than the preceding quarter. Management expected about 30% of the balance, roughly US$203 billion, to become revenue over the next 12 months. Commercial bookings fell 12% year on year, partly reflecting large Azure commitments in the year-earlier quarter. Bookings track contract activity; RPO tracks contracted revenue outstanding at period end. Read the two measures separately for signing momentum and revenue visibility. [2][3]
 
 A buyer can track committed capacity, actual monthly usage and the share it would renew in the same schedule. For an analyst, Azure and commercial cloud revenue show whether services are translating into sales. Registered agents, active users and paid seats describe different stages of adoption and should be tracked separately.
 
 ## 03 Cloud margins and equipment investment
 
-Microsoft Cloud revenue increased from US$49.1 billion to US$63.9 billion between the September quarters of 2025 and 2026, while gross margin fell from 68% to 66%. Multiplying the rounded disclosures puts gross profit at roughly US$33.4 billion and US$42.2 billion. Each US$100 of revenue retained about US$2 less gross profit, yet the larger revenue base produced more gross profit overall. These estimates pertain to the full cloud portfolio. [2]
+Microsoft Cloud revenue increased from US$49.1 billion to US$63.9 billion between the September quarters of 2025 and 2026, while gross margin fell from 68% to 66%. Multiplying the rounded disclosures puts gross profit at roughly US$33.4 billion and US$42.2 billion. Each US$100 of revenue retained about US$2 less gross profit, yet the larger revenue base produced more gross profit overall. This increase in estimated gross profit is for the full Microsoft Cloud portfolio. [2]
 
 ### Microsoft Cloud revenue by quarter
 
 Unit: US$ billion
 
-| Metric | Value |
-| --- | --- |
-| Sep 2025 | 49.1 |
-| Dec 2025 | 51.5 |
-| Mar 2026 | 54.5 |
-| Jun 2026 | 59.3 |
-| Sep 2026 | 63.9 |
+![Microsoft Cloud revenue by quarter](assets/chart-01.en.svg)
 
 Source: Microsoft quarterly metrics: Agents and Infra, Microsoft Cloud [2].
 
@@ -104,7 +98,7 @@ Source: Author calculations using [1] as the base; changes are assumptions.
 
 ## 05 What to watch next
 
-There are two distinct growth paths: Azure converts workload consumption into platform revenue, while commercial software expands sales through seat volume, product mix and usage charges. Azure contributed nearly three quarters of the latest increase in group revenue. Estimated cloud gross profit still rose, but consolidated cash remaining after equipment payments narrowed. Whether expansion creates value depends on how revenue, margins and cash move together over subsequent quarters. [1][2]
+Azure consumption and commercial software seats and usage underpin cloud growth. Azure contributed nearly three quarters of the latest group revenue increase; Foundry’s year-on-year growth shows the expanding sales base of an AI development platform. Estimated cloud gross profit increased, while consolidated cash remaining after equipment payments narrowed. Analyze overall cloud scale, margins and cash recovery alongside separate AI commercialization measures such as Foundry revenue growth and actual Copilot usage. [1][2][3]
 
 When new capacity arrives, first track whether Azure sustains revenue growth, then assess both the level and rate of cloud gross profit. If sales slow while equipment payments remain high, depreciation, contracted usage and collections deserve closer scrutiny. If revenue and gross profit rise together while equipment payments take a smaller share of operating cash, the evidence for cash recovery strengthens.
 
@@ -112,7 +106,7 @@ For enterprise customers, a pilot can focus on one workflow. Measure the cost pe
 
 ## Scope and methodology
 
-This study uses consolidated global disclosures in US dollars. Microsoft’s fiscal year ends in June. Comparisons use the company’s recast figures. Cloud gross profit is an approximation; cash sensitivities use adjustable assumptions.
+This study uses consolidated global disclosures in US dollars. Microsoft’s fiscal year ends in June. Comparisons use the company’s recast figures. Cloud gross profit is an approximation; cash sensitivities use adjustable assumptions. Foundry uses management’s disclosed relative growth. Absolute AI product contributions and individual profits are not separately disclosed; profit analysis therefore remains at the cloud-portfolio level.
 
 ## Sources
 

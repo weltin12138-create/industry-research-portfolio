@@ -1,0 +1,252 @@
+[
+  {
+    "section": 1,
+    "kind": "table",
+    "title": "新增容量从暂定分配到实际开业|Capacity awards and facility openings",
+    "unit": "兆瓦（MW）|MW",
+    "source": "[3][7][10][11] EDB / IMDA、Singtel、Keppel。|[3][7][10][11] EDB / IMDA, Singtel and Keppel.",
+    "file": "disclosed_metrics.csv",
+    "headers": [
+      "项目|Project",
+      "容量|Capacity",
+      "阶段|Stage"
+    ],
+    "rows": [
+      [
+        "第二轮全部项目|Second allocation round",
+        "200",
+        "四家运营商获暂定分配|Provisional awards to four operators"
+      ],
+      [
+        "吉宝裕廊岛 11 号|Keppel DC SGP 11",
+        "50",
+        "属于上行分配总量|Included in the round total above"
+      ],
+      [
+        "大士数据中心|DC Tuas",
+        "58",
+        "已于 2026 年 2 月开业|Opened in February 2026"
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "kind": "table",
+    "title": "满载 PUE 的三种含义|Three interpretations of full-load PUE",
+    "unit": "全站用电量 ÷ IT 用电量|Facility energy ÷ IT energy",
+    "source": "[1][2][8] IMDA、EDB 和 Nxera。|[1][2][8] IMDA, EDB and Nxera.",
+    "file": "disclosed_metrics.csv",
+    "headers": [
+      "对象|Scope",
+      "满载 PUE|Full-load PUE",
+      "性质|Interpretation"
+    ],
+    "rows": [
+      [
+        "全国路线图|National roadmap",
+        "≤ 1.30",
+        "十年行业目标|Ten-year industry objective"
+      ],
+      [
+        "第二轮新增项目|New capacity in round two",
+        "≤ 1.25",
+        "项目准入上限|Eligibility ceiling"
+      ],
+      [
+        "大士项目|DC Tuas",
+        "1.25",
+        "运营商公布的设计值|Operator’s design specification"
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "kind": "stack",
+    "title": "IT 负载相同，辅助用电随 PUE 下降|Lower PUE cuts overhead at a fixed IT load",
+    "unit": "吉瓦时/年（GWh）|GWh per year",
+    "source": "[2] PUE 定义；Weltin Research 情景模型，Model 工作表。|[2] PUE definition; Weltin Research scenario, Model sheet.",
+    "file": "annual_model.csv",
+    "labels": [
+      "PUE 1.45",
+      "PUE 1.30",
+      "PUE 1.25"
+    ],
+    "vals": [
+      [
+        61.32,
+        27.594
+      ],
+      [
+        61.32,
+        18.396
+      ],
+      [
+        61.32,
+        15.33
+      ]
+    ],
+    "leg": [
+      "IT 用电|IT energy",
+      "辅助用电|Facility overhead"
+    ],
+    "axis": 100,
+    "step": 20,
+    "digits": 2
+  },
+  {
+    "section": 4,
+    "kind": "line",
+    "title": "新加坡月均批发电价，2025 年 1 月至 2026 年 11 月|Monthly wholesale electricity prices, January 2025 to November 2026",
+    "unit": "新元/兆瓦时|SGD per MWh",
+    "source": "[5][9] EMA / EMC；月均统一电价。|[5][9] EMA / EMC; monthly average USEP.",
+    "file": "monthly_wholesale.csv",
+    "labels": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "vals": [
+      101.5,
+      108.9,
+      107.2,
+      115.7,
+      166.4,
+      130.9,
+      121.6,
+      103.6,
+      106.5,
+      102.0,
+      139.7,
+      95.1,
+      118.6,
+      132.9,
+      160.4,
+      194.5,
+      181.1,
+      205.6,
+      245.2,
+      332.5,
+      411.7,
+      357.4,
+      255.3
+    ],
+    "axis": 500,
+    "step": 100,
+    "digits": 1
+  },
+  {
+    "section": 4,
+    "kind": "table",
+    "title": "固定合同容量下的年度账单|Annual bill components at fixed contracted capacity",
+    "unit": "百万新元/年|SGD million per year",
+    "source": "[6] SP PowerAssets 费率；Weltin Research，Model 工作表。|[6] SP PowerAssets tariff; Weltin Research, Model sheet.",
+    "file": "annual_model.csv",
+    "headers": [
+      "收费项目|Bill component",
+      "PUE 1.45",
+      "PUE 1.30",
+      "PUE 1.25"
+    ],
+    "rows": [
+      [
+        "能源采购|Energy purchases",
+        "17.783",
+        "15.943",
+        "15.330"
+      ],
+      [
+        "按量输电|Volumetric network charge",
+        "0.462",
+        "0.415",
+        "0.399"
+      ],
+      [
+        "合同容量|Contracted capacity",
+        "2.558",
+        "2.558",
+        "2.558"
+      ],
+      [
+        "合计|Total",
+        "20.803",
+        "18.916",
+        "18.286"
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "kind": "table",
+    "title": "电力负载和采购价格对年节省额的影响|Annual savings by IT load and energy price",
+    "unit": "百万新元/年；列为采购单价（新元/千瓦时）|SGD million per year; columns are energy prices in SGD/kWh",
+    "source": "[2] PUE 定义；Weltin Research，Sensitivity 工作表。|[2] PUE definition; Weltin Research, Sensitivity sheet.",
+    "file": "sensitivity.csv",
+    "headers": [
+      "平均 IT 负载率|Mean IT load",
+      "0.15",
+      "0.20",
+      "0.30"
+    ],
+    "rows": [
+      [
+        "40%",
+        "1.051",
+        "1.402",
+        "2.102"
+      ],
+      [
+        "70%",
+        "1.840",
+        "2.453",
+        "3.679"
+      ],
+      [
+        "90%",
+        "2.365",
+        "3.154",
+        "4.730"
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "kind": "bars",
+    "title": "不同固定 IT 负载下的简单回收期|Simple payback at different constant IT loads",
+    "unit": "年；采购价 0.20 新元/千瓦时，投资方留存全部节省额|Years; S$0.20/kWh, investor retains all savings",
+    "source": "[2] PUE 定义；Weltin Research，Sensitivity 工作表。|[2] PUE definition; Weltin Research, Sensitivity sheet.",
+    "file": "sensitivity.csv",
+    "labels": [
+      "40% IT 负载|40% IT load",
+      "70% IT 负载|70% IT load",
+      "90% IT 负载|90% IT load"
+    ],
+    "vals": [
+      4.9933422,
+      2.6633523,
+      2.0314193
+    ],
+    "axis": 6,
+    "step": 1,
+    "digits": 2
+  }
+]

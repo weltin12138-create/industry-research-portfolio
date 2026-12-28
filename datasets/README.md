@@ -101,3 +101,9 @@ To regenerate the eight views after reviewing changes to the underlying **publis
 ## 医疗科技 / Medical technology
 
 - **直观医疗达芬奇手术机器人：美国手术需求与设备采购 / Intuitive Surgical’s da Vinci Systems: US Procedure Demand and Equipment Procurement**: [CSV](../reports/intuitive-da-vinci-us/data) · [来源 / Sources](../reports/intuitive-da-vinci-us/data/source_log.csv) · [Excel](../output/intuitive-da-vinci-us-model.xlsx) · [正文 / Report](../reports/intuitive-da-vinci-us/README.md)
+
+## 能源基础设施 / Energy infrastructure
+
+- [新加坡数据中心供电：能效与用电成本](../reports/singapore-data-centre-power/README.md) · [CSV 底表 / Data](../reports/singapore-data-centre-power/data/) · [来源日志 / Source register](../reports/singapore-data-centre-power/source_log.csv)
+- [加州电网侧储能：装机增长与项目收益](../reports/california-grid-battery-economics/README.md) · [CSV 底表 / Data](../reports/california-grid-battery-economics/data/) · [来源日志 / Source register](../reports/california-grid-battery-economics/source_log.csv)
+- [中国公共快充站：运营模式与盈亏平衡](../reports/china-public-fast-charging-economics/README.md) · [CSV 底表 / Data](../reports/china-public-fast-charging-economics/data/) · [来源日志 / Source register](../reports/china-public-fast-charging-economics/source_log.csv)

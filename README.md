@@ -8,7 +8,7 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 持续发布中英文行业及公司研究报告，配套 PDF、可编辑 Excel 工作簿及独立 CSV 数据集，正文、图表、数据和编号来源均可核查。
 
-**研究分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md) · [公司研究](industries/company-research/README.md) · [医疗科技](industries/medical-technology/README.md)
+**研究分类：** [半导体](industries/semiconductors/README.md) · [具身智能](industries/embodied-intelligence/README.md) · [消费电子](industries/consumer-electronics/README.md) · [公司研究](industries/company-research/README.md) · [医疗科技](industries/medical-technology/README.md) · [能源基础设施](industries/energy-infrastructure/README.md)
 
 **研究工具：** [研究数据](datasets/README.md) · [复算模型](models/README.md) · [尽调模板](templates/research-toolkit.md) · [正式版本与下载](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
@@ -18,6 +18,9 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 
 | 研究主题 | 在线阅读 | 免费下载 |
 |---|---|---|
+| [新加坡数据中心供电：能效与用电成本](reports/singapore-data-centre-power/README.md) | [HTML](https://weltinresearch.cn/reports/singapore-data-centre-power/) | [PDF](output/singapore-data-centre-power-report-zh.pdf) · [Excel](output/sg-datacentre-power-model.xlsx) |
+| [加州电网侧储能：装机增长与项目收益](reports/california-grid-battery-economics/README.md) | [HTML](https://weltinresearch.cn/reports/california-grid-battery-economics/) | [PDF](output/california-grid-battery-economics-report-zh.pdf) · [Excel](output/california-battery-economics.xlsx) |
+| [中国公共快充站：运营模式与盈亏平衡](reports/china-public-fast-charging-economics/README.md) | [HTML](https://weltinresearch.cn/reports/china-public-fast-charging-economics/) | [PDF](output/china-public-fast-charging-economics-report-zh.pdf) · [Excel](output/china-public-fast-charging.xlsx) |
 | [比亚迪新能源汽车：产销、盈利与海外拓展](reports/byd-new-energy-vehicles/README.md) | [在线阅读](https://weltinresearch.cn/reports/byd-new-energy-vehicles/) | [PDF 中文](output/byd-new-energy-vehicles-report-zh.pdf) · [PDF English](output/byd-new-energy-vehicles-report-en.pdf) · [Excel](output/byd-new-energy-vehicles-model.xlsx) |
 | [台积电晶圆代工：先进制程、资本开支与经营表现](reports/tsmc-foundry-economics/README.md) | [在线阅读](https://weltinresearch.cn/reports/tsmc-foundry-economics/) | [PDF 中文](output/tsmc-foundry-economics-report-zh.pdf) · [PDF English](output/tsmc-foundry-economics-report-en.pdf) · [Excel](output/tsmc-foundry-economics-model.xlsx) |
 | [微软云与 AI：收入增长、算力投入与现金回收](reports/microsoft-cloud-ai/README.md) | [在线阅读](https://weltinresearch.cn/reports/microsoft-cloud-ai/) | [PDF 中文](output/microsoft-cloud-ai-report-zh.pdf) · [PDF English](output/microsoft-cloud-ai-report-en.pdf) · [Excel](output/microsoft-cloud-ai-model.xlsx) |

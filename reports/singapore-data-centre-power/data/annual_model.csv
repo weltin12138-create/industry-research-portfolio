@@ -1,0 +1,20 @@
+﻿metric,unit,base,mid,upgraded,definition
+Annual PUE / 全年PUE,ratio,1.45,1.3,1.25,"Scenario inputs, not observed performance / 假定的全年表现"
+IT energy / IT用电,kWh,61320000.0,61320000.0,61320000.0,Rated IT kW × electrical load factor × hours
+Total site energy / 全站用电,kWh,88914000.0,79716000.0,76650000.0,IT energy × annual PUE
+Facility overhead energy / 辅助用电,kWh,27594000.0,18396000.0,15330000.0,Site less IT
+Energy procurement / 能源采购,SGD/year,17782800.0,15943200.0,15330000.0,Flat energy-only assumption; excludes network
+Weighted network rate / 加权按量输电费,SGD/kWh,0.0052,0.0052,0.0052,"Flat daily power: 16/24 peak, 8/24 off-peak; cents converted to dollars; [6]"
+Variable network charge / 按量输电费,SGD/year,462352.8,414523.2,398580.0,"Based on site energy, not IT energy"
+Contracted capacity charge / 容量费,SGD/year,2557800.0,2557800.0,2557800.0,Reserved kW × tariff × 12 months; fixed across scenarios; [6]
+Modelled subtotal / 已计费项小计,SGD/year,20802952.8,18915523.2,18286380.0,Energy + volumetric network + contracted capacity; ex GST and other charges
+Site electricity avoided / 节电量,GWh/year,0.0,9.198,12.264,Compared with base; unchanged IT load
+Procurement avoided / 采购节省,SGD/year,0.0,1839600.0,2452800.0,Energy component only vs base
+Selected network charges avoided / 输电费节省,SGD/year,0.0,47829.5999999996,63772.7999999998,Contract unchanged; avoided energy-related network charges
+Subtotal reduction / 小计节省,SGD/year,0.0,1887429.6000000015,2516572.8000000007,Equals procurement saving + avoided network charges
+Site energy reduction / 全站节电比例,fraction,0.0,0.1034482759,0.1379310345,Compared with baseline site kWh
+Overhead share of total / 辅助用电占比,fraction,0.3103448276,0.2307692308,0.2,Denominator is facility consumption including IT
+Annual energy price exposure / 采购单价敏感度,SGD per +S$0.01/kWh,889140.0,797160.0,766500.0,Incremental cost at fixed annual activity
+Possible capacity saving / 少预订容量价值,SGD/year,170520.0,170520.0,170520.0,Separate pre-contract or eligible renegotiation scenario. Not added to subtotal.
+Hurdle annual gross energy saving / 所需年采购节省,SGD/year,1400000.0,1400000.0,1400000.0,Capital outlay / target years + incremental annual maintenance
+Required load for payback target / 最低年平均IT负载率,fraction,,0.5327245053,0.399543379,Blank if no PUE improvement; >1 indicates the target is unattainable

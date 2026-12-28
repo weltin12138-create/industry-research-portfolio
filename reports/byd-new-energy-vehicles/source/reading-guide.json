@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "conclusions": [
+      "前十一个月，纯电动乘用车增加19.22万辆，但插混乘用车减少26.81万辆；新能源车总销量仍下降1.44%。",
+      "上半年汽车相关毛利率从20.35%升至22.33%，基本抵消毛利额的收入影响；管理层调整后的分部利润总额从128.05亿元降至111.61亿元。",
+      "上半年境外汽车相关合同收入增量抵消了中国（含港澳台）同期减少额的62.9%；按同一合同口径，境外毛利率为28.40%。"
+    ],
+    "method": "研究方法 用月度产销公告追踪车型变化；以财报的产品×地区表重建收入和毛利率，结合分部利润、集团现金流和巴西工厂的累计产量作交叉核对。"
+  },
+  "en": {
+    "conclusions": [
+      "In January–November, battery electric car sales rose by 192,218 units, but plug-in hybrids lost 268,101 and total NEV sales fell 1.44%.",
+      "Automotive gross margin rose from 20.35% to 22.33% in H1, almost offsetting lower revenue at gross-profit level; adjusted segment pretax profit declined from RMB12.80bn to RMB11.16bn.",
+      "Overseas automotive contract revenue offset 62.9% of the H1 decline in China including Hong Kong, Macao and Taiwan; the overseas contract gross margin was 28.40%."
+    ],
+    "method": "Method Uses monthly vehicle filings, reconstructs automotive contract revenue and margins from product-by-geography tables, and compares segment earnings, group cash flow and Brazilian plant milestones."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "conclusions": [
+      "第三季度2纳米与3纳米合计占晶圆收入41%，较第二季度上升8个百分点。",
+      "第三季度自由现金流为4,765.6亿新台币，经营现金增加贡献了约72%的环比增量。",
+      "按管理层指引汇率计算，要达到第四季度收入指引中点，12月营收需为5,461.43亿新台币。"
+    ],
+    "method": "研究方法 分别核对晶圆收入与集团净营收的分母，以经营现金流减资本开支重建自由现金流，并将季度美元指引按当时假设汇率换算后与月报对账。"
+  },
+  "en": {
+    "conclusions": [
+      "2nm and 3nm reached 41% of wafer revenue in Q3, eight percentage points above Q2.",
+      "Q3 free cash flow reached NT$476.56 billion; higher operating cash generated about 72% of its sequential increase.",
+      "At the guidance FX rate, December revenue of NT$546.143 billion would put Q4 at the centre of the revenue range."
+    ],
+    "method": "Method Separate wafer-revenue and consolidated-revenue denominators; reconcile free cash flow to operating cash less capex; translate quarterly guidance at its stated rate and reconcile it to monthly sales."
+  }
+}

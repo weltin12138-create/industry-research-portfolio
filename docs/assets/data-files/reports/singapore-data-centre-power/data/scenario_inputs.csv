@@ -1,0 +1,17 @@
+﻿id,中文参数,English input,value,unit,interpretation
+IT_KW,IT额定功率,Rated IT power,10000,kW,illustrative; fixed IT equipment rating
+LF,平均IT电力负载率,Mean IT electrical load factor,0.7,fraction,Average metered IT kW / rated IT kW; not processor utilisation
+HRS,年度小时数,Annual hours,8760,h/year,Normalised 365-day year
+PUE_BASE,改造前年化PUE,Baseline annual effective PUE,1.45,ratio,Assumed annual total site kWh / total IT kWh
+PUE_MID,中间阶段年化PUE,Intermediate annual effective PUE,1.3,ratio,Assumption; not a full-load certificate
+PUE_NEW,改造后年化PUE,Upgraded annual effective PUE,1.25,ratio,Assumption; not an operator observation or full-load certificate
+PRICE,能源采购价,Purchased energy component only,0.2,SGD/kWh,"Assumed flat price, excludes all network fees and tax"
+CONTRACT,固定合同容量,Contracted grid capacity,15000,kW,Illustrative single 22kV HT-Large intake with 3 or 4 services; unchanged after upgrade
+CAPEX,改造投入,Retrofit capital cost,6000000,SGD,Illustrative; paid upfront
+OPEX,增量年维护费,Additional annual maintenance,200000,SGD/year,Illustrative
+TARGET,目标简单回收年限,Target simple payback,5,years,"Constant load & price, no discounting"
+CAP_STEP,假设少签容量,Illustrative avoided reservation,1000,kW,Only if feasible/permitted before agreement or subsequent eligible change
+LOW_LOAD,低负载情景,Low IT load,0.4,fraction,Independent scenario
+HIGH_LOAD,高负载情景,High IT load,0.9,fraction,Independent scenario
+LOW_PRICE,低能源采购价,Low energy price,0.15,SGD/kWh,Independent scenario
+HIGH_PRICE,高能源采购价,High energy price,0.3,SGD/kWh,Independent scenario

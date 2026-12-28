@@ -1,0 +1,29 @@
+{
+  "title": "PLPPowerPlant.jpg",
+  "author": "PLP2016",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "date": "2015-01 (Wikimedia Commons page)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PLPPowerPlant.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/PLPPowerPlant.jpg",
+  "original_sha256": "bab6aefd011f59ea7f7b6e7ac856afb725646dbdf9cdd3d280f44933483cb7b4",
+  "cover_sha256": "2c6029d9e51bf080d6e968b4b8b7e179fc867cb494a2f20b51f19e17c2e3d4fc",
+  "modifications": "Proportionally resized and compressed, without cropping.",
+  "accessed_date": "2026-12-28",
+  "creator": "PLP2016",
+  "rights_holder": "PLP2016",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/PLPPowerPlant.jpg",
+  "verified_date": "2026-12-28",
+  "cropped_sha256": "2c6029d9e51bf080d6e968b4b8b7e179fc867cb494a2f20b51f19e17c2e3d4fc",
+  "cropped_dimensions": [
+    1500,
+    1000
+  ],
+  "changes": "Proportionally resized and compressed; no crop.",
+  "changes_zh": "按原比例缩小并压缩，未裁切。",
+  "changes_en": "Proportionally resized and compressed, without cropping.",
+  "asset": "assets/cover-photo.jpg",
+  "context_zh": "示意图展示新加坡裕廊岛发电设施，并非数据中心，亦不代表为任一具体数据中心供电。",
+  "context_en": "Shows a power generation facility on Jurong Island, Singapore — not a data centre or a dedicated supplier to any specific project.",
+  "license_conditions": "CC BY-SA 4.0 attribution, source link, license link, and modification notice; excluded from Apache-2.0 scope."
+}

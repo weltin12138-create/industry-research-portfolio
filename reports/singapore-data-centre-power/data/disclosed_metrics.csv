@@ -1,0 +1,20 @@
+﻿metric_id,中文指标,English metric,value,unit,period,status_scope,source_id
+industry_full_pue,全国满载 PUE 目标,National full-load PUE objective,1.3,ratio,2024 roadmap / over 10 years,target upper bound,1
+cfa2_full_pue,第二轮满载 PUE 门槛,DC-CFA2 full-load PUE ceiling,1.25,ratio,2025-12-01,required ceiling,2
+cfa2_green,第二轮合资格绿能比例下限,Minimum eligible green-energy share,0.5,fraction,2025-12-01,minimum requirement,2
+cfa2_mw,第二轮暂定容量,DC-CFA2 provisional capacity,200,MW,2026-08-21,"allocation, four operators total",3
+cfa2_n,获暂定分配的运营商,Operators receiving provisional allocations,4,operators,2026-08-21,count,3
+grid_now,新加坡全国峰值需求,Singapore peak demand,8.6,GW,as at 2026-08,observed; all sectors,4
+grid_lo,全国2031年峰值预测下界,Lower bound: national peak demand in 2031,9.9,GW,2031 projection issued 2026-10-26,forecast low; all sectors,4
+grid_hi,全国2031年峰值预测上界,Upper bound: national peak demand in 2031,13,GW,2031 projection issued 2026-10-26,forecast high; all sectors,4
+tuas_mw,大士项目披露容量,DC Tuas capacity,58,MW,FY2026,reported project capacity; not actual demand,10
+tuas_pue,大士满载设计 PUE,DC Tuas design PUE at full load,1.25,ratio,operator specification,site design,8
+cooling_lo,升温1°C制冷侧节能潜力下界,Low cooling-energy saving per 1°C increase,0.02,fraction,2024 roadmap,"cooling only, indicative",1
+cooling_hi,升温1°C制冷侧节能潜力上界,High cooling-energy saving per 1°C increase,0.05,fraction,2024 roadmap,"cooling only, indicative",1
+cap_charge,高压大用户合同容量费,HT-Large capacity charge,14.21,SGD/kW/month,effective 2026-07-01,ex GST,6
+peak_uos,峰时按量输电费,HT-Large peak energy UOS,0.74,SG cents/kWh,effective 2026-07-01,ex GST,6
+offpeak_uos,谷时按量输电费,HT-Large off-peak energy UOS,0.08,SG cents/kWh,effective 2026-07-01,ex GST,6
+peak_hours,每日峰段时长,Daily peak period length,16,hours/day,effective 2026-07-01,07:00–23:00,6
+binding,新接入初始约束期,Initial binding period for new supply,5,years,effective 2026-07-01,see §3.1.2 for start and provisions,6
+keppel_mw,吉宝11号暂定容量,Keppel DC SGP 11 provisional allocation,50,MW,2026-08-21,part of 200 MW; do not add to round total,11
+keppel_inv,吉宝11号整体投资预期下限,Keppel DC SGP 11 expected project investment threshold,1000000000,SGD,2026-08-21,strictly greater than; expected entire-project outlay,11

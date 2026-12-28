@@ -26,8 +26,8 @@
     "Capital expenditure",
     "Operating cash flow"
   ],
-  "scope_zh": "本报告根据微软全球合并披露撰写，金额以美元计。财年于6月结束；历史同期采用公司重列口径。云毛利额为近似推算，现金压力测试使用可修改假设。",
-  "scope_en": "This study uses consolidated global disclosures in US dollars. Microsoft’s fiscal year ends in June. Comparisons use the company’s recast figures. Cloud gross profit is an approximation; cash sensitivities use adjustable assumptions.",
+  "scope_zh": "本报告根据微软全球合并披露撰写，金额以美元计。财年于6月结束；历史同期采用公司重列口径。云毛利额为近似推算，现金压力测试使用可修改假设。 Foundry使用管理层披露的相对增速，AI产品的绝对收入归因和单项盈利数据未单独披露，故保留在云业务组合层面分析盈利。",
+  "scope_en": "This study uses consolidated global disclosures in US dollars. Microsoft’s fiscal year ends in June. Comparisons use the company’s recast figures. Cloud gross profit is an approximation; cash sensitivities use adjustable assumptions. Foundry uses management’s disclosed relative growth. Absolute AI product contributions and individual profits are not separately disclosed; profit analysis therefore remains at the cloud-portfolio level.",
   "sources": [
     {
       "id": 1,
@@ -77,8 +77,8 @@
       "blocks": [
         {
           "type": "p",
-          "zh": "截至2026年9月的季度，微软全球收入从上年同期的776.73亿美元增至922.79亿美元。其中，Azure收入从223.84亿美元增至331.65亿美元，增加107.81亿美元，约占集团同期新增收入的73.8%。这个比例反映增长来自哪项产品；判断新增收入能留下多少利润，还需结合云毛利率以及为交付服务投入的设备和现金。[1][4]",
-          "en": "In the quarter ended September 2026, Microsoft’s global revenue rose from US$77.673 billion to US$92.279 billion. Azure accounted for US$10.781 billion of the US$14.606 billion increase, or 73.8%. That identifies the product behind much of the growth. Its financial significance also depends on the cost of serving customers and the equipment needed to bring new capacity online. [1][4]"
+          "zh": "截至2026年9月的季度，微软全球收入从2025年同期的776.73亿美元增至922.79亿美元。其中Azure收入从223.84亿美元增至331.65亿美元，增加107.81亿美元，约占集团同期新增收入的73.8%。这一比例衡量Azure整体的收入增长贡献。管理层披露，AI开发与智能体平台Foundry收入达到2025年同期的三倍以上，通用CPU资源的变现效率改善也推动了Azure增长。应将AI产品的商业化进展与整个云平台的经营表现分别观察。[1][3][4]",
+          "en": "In the quarter ended September 2026, Microsoft’s global revenue rose from US$77.673 billion to US$92.279 billion. Azure accounted for US$10.781 billion of the US$14.606 billion increase, or 73.8%. This is the contribution from Azure as a whole. Management reported that revenue from Foundry, its AI development and agent platform, was more than three times the year-earlier level; improved monetization of general-purpose CPU capacity also drove Azure growth. Track AI product commercialization separately from overall cloud platform performance. [1][3][4]"
         },
         {
           "type": "p",
@@ -214,13 +214,13 @@
               "17%"
             ]
           ],
-          "source_zh": "微软季度指标 [2]；商业预订额和履约义务覆盖商业业务，而非仅Azure。",
-          "source_en": "Microsoft quarterly metrics [2]. Commercial bookings and RPO extend beyond Azure."
+          "source_zh": "微软季度指标 [2]；[3] 业绩会确认剩余履约义务同比增长、本季环比下降。",
+          "source_en": "Microsoft quarterly metrics [2]; earnings call [3] confirms year-on-year RPO growth and a sequential decline."
         },
         {
           "type": "p",
-          "zh": "期末6770亿美元商业剩余履约义务指已经签约、仍待确认的收入。管理层预计其中约30%会在未来12个月确认，对应约2031亿美元；其余合同履行时间更长。同期商业预订额同比下降12%，部分原因是上年有大额Azure承诺。合同存量持续增加与新签增速波动可以同时出现：前者提供需求能见度，后者容易受签约时间影响。[2][3]",
-          "en": "Commercial remaining performance obligations (RPO) reached US$677 billion at quarter end. Management expected about 30%, roughly US$203 billion, to be recognized over the next 12 months. The remainder has a longer delivery schedule. Commercial bookings fell 12% year on year, partly because large Azure commitments lifted the previous year’s base. A larger contract balance can therefore coexist with volatile new bookings: the balance gives visibility, while the growth rate is sensitive to when large contracts are signed. [2][3]"
+          "zh": "期末6770亿美元商业剩余履约义务指已签约、仍待确认的收入，较2025年同期增长73%，但本季较上一季度有所下降。管理层预计期末余额中约30%会在未来12个月确认，对应约2031亿美元。商业预订额同比下降12%，部分原因是2025年同期签下大额Azure承诺。预订额反映合同活动，剩余履约义务则是期末待确认的余额；以这两项分别观察签约节奏和未来收入。[2][3]",
+          "en": "Commercial remaining performance obligations (RPO) stood at US$677 billion, up 73% year on year but lower than the preceding quarter. Management expected about 30% of the balance, roughly US$203 billion, to become revenue over the next 12 months. Commercial bookings fell 12% year on year, partly reflecting large Azure commitments in the year-earlier quarter. Bookings track contract activity; RPO tracks contracted revenue outstanding at period end. Read the two measures separately for signing momentum and revenue visibility. [2][3]"
         },
         {
           "type": "p",
@@ -235,8 +235,8 @@
       "blocks": [
         {
           "type": "p",
-          "zh": "Microsoft Cloud收入从2025年9月季的491亿美元升至2026年9月季的639亿美元，毛利率则从68%降至66%。用公开的取整数据相乘，云毛利额约从334亿美元升至422亿美元。即使每100美元云收入留下的毛利少了约2美元，收入基数扩大仍使云业务创造的毛利额增加。这一估算覆盖整个云业务，不能分解出单项AI服务的利润。[2]",
-          "en": "Microsoft Cloud revenue increased from US$49.1 billion to US$63.9 billion between the September quarters of 2025 and 2026, while gross margin fell from 68% to 66%. Multiplying the rounded disclosures puts gross profit at roughly US$33.4 billion and US$42.2 billion. Each US$100 of revenue retained about US$2 less gross profit, yet the larger revenue base produced more gross profit overall. These estimates pertain to the full cloud portfolio. [2]"
+          "zh": "Microsoft Cloud收入从2025年9月季的491亿美元升至2026年9月季的639亿美元，毛利率则从68%降至66%。用公开的取整数据相乘，云毛利额约从334亿美元升至422亿美元。即使每100美元云收入留下的毛利少了约2美元，收入基数扩大仍使云业务创造的毛利额增加。这部分新增毛利来自整个 Microsoft Cloud 业务组合。[2]",
+          "en": "Microsoft Cloud revenue increased from US$49.1 billion to US$63.9 billion between the September quarters of 2025 and 2026, while gross margin fell from 68% to 66%. Multiplying the rounded disclosures puts gross profit at roughly US$33.4 billion and US$42.2 billion. Each US$100 of revenue retained about US$2 less gross profit, yet the larger revenue base produced more gross profit overall. This increase in estimated gross profit is for the full Microsoft Cloud portfolio. [2]"
         },
         {
           "type": "bars",
@@ -426,8 +426,8 @@
       "blocks": [
         {
           "type": "p",
-          "zh": "微软云已经形成两条可分别追踪的增长线：Azure把客户算力使用转化为平台收入，商业软件则通过席位、产品组合和按量收费扩大销售。最新季度内，Azure贡献了集团新增收入的近四分之三；云业务毛利额仍增加，而集团现金余量却收窄。增长、毛利和现金分处三个环节，扩张是否创造价值，取决于它们能否在后续几个季度重新衔接。[1][2]",
-          "en": "There are two distinct growth paths: Azure converts workload consumption into platform revenue, while commercial software expands sales through seat volume, product mix and usage charges. Azure contributed nearly three quarters of the latest increase in group revenue. Estimated cloud gross profit still rose, but consolidated cash remaining after equipment payments narrowed. Whether expansion creates value depends on how revenue, margins and cash move together over subsequent quarters. [1][2]"
+          "zh": "微软云的增长由客户使用Azure计算服务以及商业软件的席位和按量收费共同推动。最新季度Azure贡献了集团新增收入的近四分之三；Foundry的同比收入增长说明AI开发平台的销售规模正在扩大。与此同时，云业务毛利额增加，而集团现金余量收窄。分析回报时，宜结合云业务规模、整体毛利和现金回收，并以Foundry收入增速、Copilot实际消耗等指标追踪AI商业化。[1][2][3]",
+          "en": "Azure consumption and commercial software seats and usage underpin cloud growth. Azure contributed nearly three quarters of the latest group revenue increase; Foundry’s year-on-year growth shows the expanding sales base of an AI development platform. Estimated cloud gross profit increased, while consolidated cash remaining after equipment payments narrowed. Analyze overall cloud scale, margins and cash recovery alongside separate AI commercialization measures such as Foundry revenue growth and actual Copilot usage. [1][2][3]"
         },
         {
           "type": "p",

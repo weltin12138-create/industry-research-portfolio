@@ -37,7 +37,7 @@ FEATURED_ALBUM_SLUGS = (
     'luckin-singapore',
     'robot-vacuum-globalization',
 )
-INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology')}
+INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure')}
 LANGS = ('zh', 'en')
 SKIP = {'zh':'跳至正文','en':'Skip to content'}
 def e(x): return escape(str(x), quote=True)
@@ -410,7 +410,8 @@ def report(r,lang):
         heads=re.findall(r'<h2 id="([^"]+)">(.+?)</h2>',body)
         credit_headers=[anchor for anchor,label in heads if re.search(r'图片来源|image credit|photo credit',label,re.I)]
         if len(credit_headers)!=1:raise ValueError(f'Expected one photo attribution section in {mdpath}, got {credit_headers}')
-        body=body.replace(f'<h2 id="{credit_headers[0]}">',f'<a id="photo-credit"></a><h2 id="{credit_headers[0]}">',1)
+        if credit_headers[0]!='photo-credit':
+            body=body.replace(f'<h2 id="{credit_headers[0]}">',f'<a id="photo-credit"></a><h2 id="{credit_headers[0]}">',1)
     else:
         existing=OUT/doc(lang,slug)/'index.html'
         if not existing.is_file():

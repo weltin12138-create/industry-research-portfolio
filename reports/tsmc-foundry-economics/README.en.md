@@ -8,7 +8,7 @@ Data as of December 2026
 
 ## 01 From wafer shipments to operating profit
 
-TSMC manufactures chips designed by its customers. It shipped 4.476 million 12-inch-equivalent wafers in the third quarter of 2026, up 9.6% year on year. Consolidated revenue grew 50.9% to NT$1.494 trillion. To understand why sales rose so much faster than the number of wafers shipped, it helps to look at what TSMC manufactured, who bought it and what it cost to bring new capacity into production. [1][8]
+TSMC manufactures chips designed by its customers. In Q3 2026, it shipped 4.476 million 12-inch-equivalent wafers, up 9.6% year on year. Consolidated revenue grew 50.9% to NT$1.494 trillion. In US dollars, revenue grew 41.2%; the reported average exchange rate moved from NT$29.91 to NT$31.98 per US dollar. Currency translation thus lifted growth expressed in Taiwan dollars. Process and application revenue mix helps explain the operating side of the shipment–revenue comparison. [1][8]
 
 ### Shipments, revenue and operating profit
 
@@ -31,7 +31,7 @@ The analysis follows three questions: which technologies and applications genera
 
 ## 02 How the technology mix changed
 
-TSMC defines advanced processes as 7nm and below. They accounted for 79% of wafer revenue in Q3 2026, two percentage points more than in Q2. Within that total, the combined share of 2nm and 3nm jumped from 33% to 41%, while 5nm and 7nm together fell from 44% to 38%. The shift between generations was considerably larger than the change in the advanced-node total. [1]
+TSMC groups 7nm and smaller nodes as advanced processes. They represented 79% of wafer revenue in Q3 2026, up two percentage points sequentially. Within the total, the combined revenue share of 2nm and 3nm rose from 33% to 41%, while 5nm and 7nm fell from 44% to 38%. This measures the shift in the revenue mix toward newer nodes. Procurement teams evaluating supply should separately verify physical output, qualification and accepted deliveries at the required node. [1]
 
 ### 2nm and 3nm together reached two-fifths of wafer revenue
 
@@ -48,7 +48,7 @@ Unit: Share of quarterly wafer revenue (%)
 
 Source: [1] p. 2; subtotals and the residual are calculated from reported shares.
 
-TSMC attributed most of the sequential gross-margin decline to the initial 2nm ramp. Equipment installation and process qualification begin before a new line reaches its target output. Two readings will therefore matter in the next quarter: 2nm’s wafer-revenue share shows the shift in customer purchases, while consolidated gross margin captures the economics of the whole production mix. Measuring yield or margin for an individual node would require separate disclosure. [1][2]
+TSMC attributed most of the sequential gross-margin decline to the initial 2nm ramp. Tool installation and process qualification precede the gradual rise in output, so costs and sales follow different timetables. Track the 2nm share of wafer revenue and consolidated gross margin as distinct measures of revenue mix and overall profitability, then assess the ramp against node-level yield and accepted shipment disclosures when available. [1][2]
 
 By end-use platform, high-performance computing accounted for 68% of consolidated net revenue and smartphones for 21%. Smartphone revenue still grew 10% sequentially even though its share fell by one point; high-performance computing grew 22%. A platform can lose share while expanding in absolute terms. Platforms describe end uses, whereas nodes describe manufacturing processes, so the same business appears in both classifications. [1]
 
@@ -76,17 +76,13 @@ Capital spending as reported in US dollars was $11.10 billion, $15.70 billion an
 
 Unit: US$ billion; three-quarter total 40.64
 
-| Metric | Value |
-| --- | --- |
-| Q1 2026 | 11.1 |
-| Q2 2026 | 15.7 |
-| Q3 2026 | 13.84 |
+![Reported quarterly capital expenditure](assets/chart-01.en.svg)
 
 Source: [1] p. 5, capex table in company-reported US dollars.
 
 ## 04 Overseas expansion in stages
 
-Customers based in North America accounted for 79% of consolidated net revenue in Q3. Customer geography describes the buyer, whereas a fab location describes where manufacturing takes place. In assessing the US build-out, construction, equipment installation and production milestones are more relevant than allocating wafer output according to the location of customers. [1][6][7]
+Customers based in North America accounted for 79% of consolidated net revenue in Q3. That share measures demand from customers in North America. Progress at US fabs is visible in construction, equipment installation and the start of production. [1][6][7]
 
 ### Three capital disclosures answer different questions
 
@@ -133,11 +129,7 @@ Three observations frame the December assessment. Q3 wafer shipments grew 9.6% y
 
 Unit: Q3 2026, share of wafer revenue (%)
 
-| Metric | Value |
-| --- | --- |
-| 2nm and 3nm | 41% |
-| 5nm and 7nm | 38% |
-| Other processes | 21% |
+![The composition of wafer revenue](assets/chart-02.en.svg)
 
 Source: [1] p. 2; sums by process group.
 

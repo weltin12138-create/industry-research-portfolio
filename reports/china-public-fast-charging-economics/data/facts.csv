@@ -1,0 +1,32 @@
+﻿metric,period,value,unit,source,scope
+national_total,2025-11,19.322,million connectors,[1],Public plus private; end month
+national_public,2025-11,4.625,million connectors,[1],Public AC and DC; stock
+national_private,2025-11,14.697,million connectors,[1],Private; stock
+national_public_power,2025-11,210,GW,[1],"Public rated power, rounded"
+national_public_mean,2025-11,45.34,kW/connector,[1],"Published mean, not metered load"
+national_total,2026-11,26.066,million connectors,[2],Public plus private; end month
+national_public,2026-11,5.341,million connectors,[2],Public AC and DC; stock
+national_private,2026-11,20.725,million connectors,[2],Private; stock
+national_public_power,2026-11,281,GW,[2],"Public rated power, rounded"
+national_public_mean,2026-11,52.64,kW/connector,[2],"Published mean, not metered load"
+teld_public,2025-12,0.9,million terminals,[3],"Approximate, operated public network; ownership not specified"
+teld_dc,2025-12,0.542,million terminals,[3],DC subset of public terminals
+teld_network_volume,FY2025,19.6,billion kWh,[3],"Approximate; full year, not DC-only or owned-only"
+teld_public,2026-06,0.96,million terminals,[4],"Approximate, operated public network"
+teld_dc,2026-06,0.58,million terminals (strictly more than),[4],Lower bound; DC subset
+teld_network_volume,H1 2026,12.6,billion kWh,[4],"Approximate; half year, no site-level projection"
+teld_network_volume_yoy,H1 2026,0.47,fraction,[4],Approximate year-on-year growth on H1 volume
+charging_network_revenue,H1 2026,1.826,CNY billion,[4],"Business line, includes more than site service fees"
+charging_network_parent_net_profit,H1 2026,0.03,CNY billion,[4],Charging network business attributable to listed company shareholders
+city_avg_electricity,Shanghai 2024,0.68,CNY/kWh,[5],Citywide public chargepoints; observed historical average billed component
+city_avg_service,Shanghai 2024,0.42,CNY/kWh,[5],Citywide public chargepoints; observed historical average billed component
+qingliu_fee_sports,2026-09-29,0.3,CNY/kWh,[6],"Beishan Smart Sports Park; posted service component, all listed equipment"
+qingliu_fee_songkou,2026-09-29,0.35,CNY/kWh,[6],Songkou Town parking; posted service component
+qingliu_sports_dc_cabs,2026-09-29,3,120 kW dual-connector cabinets,[6],Also two 7kW slow chargers; exclude AC from DC cabinet comparison
+qingliu_songkou_dc_cabs,2026-09-29,2,120 kW dual-connector cabinets,[6],Also three 7kW slow chargers
+teld_public,2026-09,1.02,million terminals,[8],"Approximate, operated public network"
+teld_dc,2026-09,0.62,million terminals,[8],"Approximate, DC subset of public network"
+teld_network_volume,9M 2026,20.0,billion kWh,[8],"Approximate; January–September, not sites owned or DC-only"
+teld_network_volume_yoy,9M 2026,0.45,fraction (strictly more than),[8],"Lower bound, growth compared with January–September 2025"
+heavy_truck_stations,2026-09,6200,stations (strictly more than),[8],Cumulative investment/construction and operation; truck-specific
+heavy_truck_terminals,2026-09,91000,terminals (strictly more than),[8],Truck-specific; not additive to public figures

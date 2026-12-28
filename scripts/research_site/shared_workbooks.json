@@ -1,0 +1,15 @@
+[
+  {
+    "filename": "energy-infrastructure-scenario-supplement.xlsx",
+    "title": [
+      "能源基础设施补充情景测算",
+      "Energy infrastructure: supplemental scenario calculations"
+    ],
+    "industry": "energy",
+    "studies": {
+      "singapore-data-centre-power": "Singapore",
+      "california-grid-battery-economics": "California",
+      "china-public-fast-charging-economics": "China"
+    }
+  }
+]

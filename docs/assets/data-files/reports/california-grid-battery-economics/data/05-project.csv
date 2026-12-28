@@ -1,0 +1,18 @@
+﻿exhibit_line,value,unit,origin,excel_cell
+额定功率 / Rated capacity,100000.0,kW,illustrative scenario,Project!B2
+可交付电量 / Usable AC energy,400000.0,kWh,illustrative scenario,Project!B3
+初始投资 / Upfront capex,120000000.0,USD,illustrative scenario,Project!B4
+资本回收系数 / Capital recovery factor,0.0943929257,per year,illustrative scenario,Project!B5
+年化投资 / Annualized capital,11327151.08919068,USD/yr,illustrative scenario,Project!B6
+年度固定及维持支出 / Fixed and sustaining expense,2000000.0,USD/yr,illustrative scenario,Project!B7
+年度收入门槛 / Annual requirement,13327151.08919068,USD/yr,illustrative scenario,Project!B8
+保留的市场净收入 / Retained net market revenue,4500000.0,USD/yr,illustrative scenario,Project!B9
+市场净收入减维持支出 / Market contribution after expense,2500000.0,USD/yr,illustrative scenario,Project!B10
+尚需合同覆盖 / Required contract proceeds,8827151.08919068,USD/yr,illustrative scenario,Project!B11
+计费容量 / Paid capacity,90000.0,kW,illustrative scenario,Project!B12
+容量合同门槛 / RA-only break-even rate,8.1732880455,USD/kW-month,illustrative scenario,Project!B13
+完整转移经营收益权门槛 / Full-toll fee floor,12.3399547122,USD/kW-month,illustrative scenario,Project!B14
+低档报价容量收入 / Lower quote receipts,6480000.0,USD/yr,illustrative scenario,Project!B15
+低档报价年化余缺 / Lower quote surplus or deficit,-2347151.0891906805,USD/yr,illustrative scenario,Project!B16
+高档报价容量收入 / Higher quote receipts,9720000.0,USD/yr,illustrative scenario,Project!B17
+高档报价年化余缺 / Higher quote surplus or deficit,892848.9108093195,USD/yr,illustrative scenario,Project!B18

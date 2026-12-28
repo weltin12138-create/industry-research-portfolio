@@ -1,0 +1,8 @@
+﻿id,scope,period,measure,value,unit,precision,source_locator,interpretation
+peak24,ISO market footprint,2024,Evening maximum of average five-minute schedule profile,5.7,GW,rounded,1 p16; 2 printed p82–83,not annual instantaneous peak
+peak25,ISO market footprint,2025,Evening maximum of average five-minute schedule profile,9.1,GW,rounded,1 p16; 2 printed p82–83,publications disagree on peak hour; use evening not exact single hour
+ca_eve,Four California balancing areas,2025,HE18–22 battery supply as share of load,15,%,rounded,"1 pp3,9,16",CAISO/BANC/LADWP/TIDC
+charge,ISO market footprint,2025,HE10–13 charging as share of load,10,%,rounded,1 p3,different scope from CA evening share
+reg,CAISO balancing area,2025,Share of up and down regulation requirements from batteries,85,%,rounded,1 p3,not share of battery revenue
+flex_up,WEIM pass-group,2026 Q3,Battery share of upward flexible capacity,70,%,about,5 p154,separate from regulation/energy
+flex_down,WEIM pass-group,2026 Q3,Battery share of downward flexible capacity,29,%,about,5 p154,separate product direction

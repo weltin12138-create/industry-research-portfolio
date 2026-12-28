@@ -27,8 +27,8 @@
   "cover": "assets/cover-photo.jpg",
   "cover_credit_zh": "封面：Rutger van der Maar，2023 BYD Seal front（荷兰赞德沃特 EV Experience，2023）；CC BY 2.0，https://creativecommons.org/licenses/by/2.0/。图像等比缩放并适配画框。原图：https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg。",
   "cover_credit_en": "Cover: Rutger van der Maar, 2023 BYD Seal front (EV Experience, Zandvoort, 2023). CC BY 2.0: https://creativecommons.org/licenses/by/2.0/. Resized and fitted to the cover frame. Source: https://commons.wikimedia.org/wiki/File:2023_BYD_Seal_front.jpg.",
-  "scope_zh": "本文依据公开资料撰写。车型按比亚迪月报分类；汽车相关业务指公司披露的“汽车、汽车相关产品及其他产品”。地区按客户所在地和原披露边界，财务金额沿用同一报表人民币，无跨币折算。敏感性分析为作者测算。",
-  "scope_en": "This report draws on public disclosures. Vehicle categories follow BYD’s monthly filings; the automotive business refers to automobiles and related products, and other products. Geographic figures use the reporting boundaries and customer locations disclosed by BYD. Financial measures retain the issuer’s reporting currency, RMB; no currency translation is used. Sensitivities are the author’s calculations.",
+  "scope_zh": "本文依据公开资料撰写。车型按比亚迪月报分类；汽车相关业务指公司披露的“汽车、汽车相关产品及其他产品”。地区按客户所在地和原披露边界，财务金额沿用同一报表人民币，无跨币折算。敏感性分析为作者测算。 巴西项目投入和增量现金流尚无本报告可核验的单独披露，故此处只分析当地需求消化与集团资金承受能力。",
+  "scope_en": "This report draws on public disclosures. Vehicle categories follow BYD’s monthly filings; the automotive business refers to automobiles and related products, and other products. Geographic figures use the reporting boundaries and customer locations disclosed by BYD. Financial measures retain the issuer’s reporting currency, RMB; no currency translation is used. Sensitivities are the author’s calculations. Separately verifiable Brazilian project investment and incremental cash flows are unavailable in the evidence used here. The analysis covers local demand absorption and the group’s funding capacity.",
   "sources": [
     {
       "id": 1,
@@ -57,7 +57,7 @@
       "published_date": "2026-08-29",
       "accessed_date": "2026-12-25",
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
-      "page_or_section": "PDF pp. 26, 150–151, 193–194",
+      "page_or_section": "PDF pp. 26, 150–151, 192–194",
       "notes": "Product revenue/cost incl. leases; customer-contract matrix separately excludes leases; segment profit before tax; geographic attribution to customer."
     },
     {
@@ -243,7 +243,7 @@
               "22.33%"
             ],
             [
-              "分部利润总额",
+              "分部利润总额（管理层口径）",
               "128.05",
               "111.61"
             ]
@@ -270,23 +270,23 @@
               "22.33%"
             ],
             [
-              "Segment profit before tax",
+              "Adjusted segment pretax profit",
               "12.80",
               "11.16"
             ]
           ],
-          "source_zh": "[3][4] 半年报，毛利额为收入减成本；分部利润总额见[3]第193页。",
-          "source_en": "[3][4] Interim reports. Gross profit is revenue less operating cost; segment profit before tax: [3], p. 193."
+          "source_zh": "[3][4] 半年报；毛利额为收入减成本；[3]第192–193页说明管理层分部口径。",
+          "source_en": "[3][4] Interim reports; gross profit is revenue less cost. [3] pp. 192–193 defines the adjusted segment measure."
         },
         {
           "type": "p",
-          "zh": "2026年上半年，汽车相关业务收入同比下降8.98%，成本下降11.24%。若毛利率停留在上年同期水平，收入缩减会使毛利减少55.28亿元；实际毛利率上升后，按当期收入计算又增加54.42亿元，几乎填平这一差额。同期分部利润总额却从128.05亿元降至111.61亿元，说明保住毛利规模只是盈利链条的第一步。[3][4]",
-          "en": "Automotive revenue fell 8.98% year on year in the first half of 2026, while operating cost fell 11.24%. At the previous year’s gross margin, the lower revenue would have reduced gross profit by RMB5.53 billion. The higher margin on current revenue added back RMB5.44 billion, almost offsetting that effect. Segment profit before tax nevertheless fell from RMB12.80 billion to RMB11.16 billion. Preserving gross profit did not preserve the profit left after downstream costs.[3][4]"
+          "zh": "2026年上半年，汽车相关业务收入同比下降8.98%，成本下降11.24%。按2025年同期毛利率计算，收入减少使毛利减少55.28亿元；按当期收入计算，毛利率上升又带来54.42亿元毛利，基本弥补了这一降幅。同期管理层口径的分部利润总额由128.05亿元降至111.61亿元。后者是用于评价分部业绩的调整指标，涉及分部间交易、权益法投资收益等项目，并剔除总部管理费用等项目。因此，宜分别观察汽车相关产品的对外毛利与分部经营表现。[3][4]",
+          "en": "Automotive-category revenue fell 8.98% year on year in H1 2026 and operating cost declined 11.24%. At the H1 2025 margin, lower revenue reduced gross profit by RMB5.53 billion; the margin improvement on current revenue added RMB5.44 billion, almost offsetting the decline. Adjusted segment pretax profit fell from RMB12.80 billion to RMB11.16 billion. The management measure incorporates intersegment transactions and equity-accounted investments and excludes items such as head-office expenses. External gross profit and adjusted segment profit therefore provide distinct views of performance.[3][4]"
         },
         {
           "type": "p",
-          "zh": "把时间延长到前三季度，集团收入为5,663.04亿元，同比基本持平；归母净利润为223.45亿元，同比下降4.24%。但第三季度单季归母净利润达到100.20亿元，同比增长28.08%。判断改善是否持续，应同时跟踪下一期汽车相关业务毛利额和分部税前利润，而非以一个季度的集团增长替代汽车业务的趋势。[5]",
-          "en": "For the first nine months, group revenue was essentially flat at RMB566.30 billion. Profit attributable to owners fell 4.24% to RMB22.34 billion, even though third-quarter profit alone rose 28.08% to RMB10.02 billion. The next segment disclosure will show whether the improvement extended from group quarterly earnings to automotive gross profit and segment pretax earnings.[5]"
+          "zh": "把时间延长到前三季度，集团收入为5,663.04亿元，同比基本持平；归母净利润为223.45亿元，同比下降4.24%。但第三季度单季归母净利润达到100.20亿元，同比增长28.08%。判断改善是否持续，应同时跟踪下一期汽车相关业务毛利额、管理层调整后的分部利润总额，以及集团盈利。[5]",
+          "en": "For the first nine months, group revenue was essentially flat at RMB566.30 billion. Profit attributable to owners fell 4.24% to RMB22.34 billion, even though third-quarter profit alone rose 28.08% to RMB10.02 billion. The next segment disclosure will show whether the improvement extended from group quarterly earnings to automotive gross profit and adjusted segment pretax earnings.[5]"
         }
       ]
     },
@@ -370,7 +370,7 @@
           "title_zh": "境外汽车相关合同收入的毛利率较高",
           "title_en": "Overseas automotive contracts carried a higher gross margin",
           "unit_zh": "%；2026年上半年；按地区汽车相关合同收入和成本计算",
-          "unit_en": "percent; H1 2026; automotive contract revenue less related cost",
+          "unit_en": "% of automotive contract revenue; H1 2026",
           "labels_zh": [
             "中国（含港澳台）",
             "境外"
@@ -477,8 +477,8 @@
         },
         {
           "type": "p",
-          "zh": "随着生产转移到当地，经营重点也从跨境发运延伸到供应商交期、厂内良率、配件库存与保修。运输时间缩短可能减少在途资金，但如果经销商售出速度慢于工厂出货，资金仍会留在当地渠道。巴西工厂的进度要用巴西产销与现金数据检验，不能据此推算整个境外市场的利润。",
-          "en": "Local manufacturing shifts attention from shipping schedules to supplier lead times, factory yields, parts availability and warranty service. Shorter journeys can release cash tied up in transit, but not if dealers receive vehicles faster than they sell them. The commercial test for Camaçari is the relationship between Brazilian output, local demand and cash collection."
+          "zh": "随着生产转移到当地，经营重点从跨境发运延伸到供应商交期、厂内良率、配件库存与保修。运输时间缩短可能减少在途资金，但若经销商售出速度慢于工厂出货，资金仍会留在当地渠道。判断卡马萨里工厂的商业化进展，应在同一期间核对当地的产量、实际零售销量和回款。",
+          "en": "Local manufacturing shifts attention from shipping to supplier lead times, factory yields, parts and warranty service. Shorter journeys can release cash in transit, but slow dealer sell-through can keep that cash tied up in local channels. To evaluate Camaçari’s commercial progress, compare local output, actual retail sales and collections over the same period."
         }
       ]
     },
@@ -640,8 +640,8 @@
         },
         {
           "type": "p",
-          "zh": "接下来有三项披露最能检验经营走向。第一，按车型看纯电动新增销量能否弥补插混缺口，并结合产销差调整排产。第二，把下一期同口径的境内外汽车相关合同收入与分部税前利润并列，观察境外增量是否仍能支撑整体盈利。第三，把巴西等市场的本地产量与当地售出、应收回款和集团长期资产支出对照，判断扩厂后资金回收需要多久。",
-          "en": "Three disclosures can change the outlook. First, compare gains in battery electric cars with losses in plug-in hybrids before committing production by model. Second, place the next geographic split for automotive contracts beside segment pretax profit to see how profitability holds up as overseas revenue grows. Third, compare local output in markets such as Brazil with retail sales, collections and group spending on long-lived assets to gauge how quickly expansion returns cash."
+          "zh": "接下来有三项值得跟踪。第一，比较纯电动新增销量与插混缺口，并结合产销差调整排产。第二，把境内外汽车相关合同收入与管理层调整后的分部利润总额并列，分别观察区域业务扩张和分部盈利。第三，按相同期间将巴西的产量、实际零售销量和回款配对，判断当地需求能否消化扩产。计算巴西项目回收期需要该项目的资金投入和增量现金流；集团经营现金流与长期资产支出衡量的是集团继续扩张的资金承受能力。",
+          "en": "Three measures are worth tracking. First, compare battery electric gains with plug-in hybrid losses and align production with sales. Second, monitor regional automotive contract revenue and adjusted segment pretax profit as distinct measures of market expansion and segment profitability. Third, match Brazilian production with local retail sales and collections over the same period to see whether demand absorbs new capacity. A Brazilian project payback calculation requires its own investment and incremental cash flows. Group operating cash and long-lived asset spending show the group’s capacity to fund expansion."
         },
         {
           "type": "p",

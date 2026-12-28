@@ -92,3 +92,10 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 ## 医疗科技 / Medical technology
 
 - **直观医疗达芬奇手术机器人：美国手术需求与设备采购 / Intuitive Surgical’s da Vinci Systems: US Procedure Demand and Equipment Procurement**: [CSV](../reports/intuitive-da-vinci-us/data) · [来源 / Sources](../reports/intuitive-da-vinci-us/data/source_log.csv) · [Excel](../output/intuitive-da-vinci-us-model.xlsx) · [正文 / Report](../reports/intuitive-da-vinci-us/README.md)
+
+## 能源基础设施 / Energy infrastructure
+
+- [新加坡数据中心供电：能效与用电成本](../reports/singapore-data-centre-power/README.md) · [sg-datacentre-power-model.xlsx](../output/sg-datacentre-power-model.xlsx)
+- [加州电网侧储能：装机增长与项目收益](../reports/california-grid-battery-economics/README.md) · [california-battery-economics.xlsx](../output/california-battery-economics.xlsx)
+- [中国公共快充站：运营模式与盈亏平衡](../reports/china-public-fast-charging-economics/README.md) · [china-public-fast-charging.xlsx](../output/china-public-fast-charging.xlsx)
+- [三个市场的补充情景 / Supplemental scenarios](../output/energy-infrastructure-scenario-supplement.xlsx) · Singapore（新元）、California（美元）、China（人民币）。

@@ -1,0 +1,26 @@
+﻿id,scope,period,measure,value,unit,precision,source_locator,interpretation
+foot_all,ISO market footprint,2025-12,Active battery power,25.7,GW,rounded,1 p7,CAISO balancing area plus remainder of WEIM
+foot_added,ISO market footprint,2025 vs 2024,Additional participating power,7.6,GW,rounded,1 p7,year-over-year addition
+caiso_added,CAISO balancing area,2025 vs 2024,Additional participating power,4.1,GW,rounded,1 p7,subset of 7.6
+caiso_end,CAISO balancing area,2025 end,Installed capacity lower bound,17,GW,strictly greater than,2 printed p23,not a point estimate or statewide total
+stand,ISO market footprint,2025-12,Stand-alone,11.9,GW,rounded,1 p7,active battery power
+colo,ISO market footprint,2025-12,Co-located,11.5,GW,rounded,1 p7,active battery power
+hybrid,ISO market footprint,2025-12,Storage components of hybrids and co-located hybrids,2.3,GW,rounded,1 p7,active battery power
+energy,ISO market footprint,2025 end,Maximum aggregate stored energy,93,GWh,nearly,2 printed p82,max state of charge; not actual dispatched energy
+peak24,ISO market footprint,2024,Evening maximum of average five-minute schedule profile,5.7,GW,rounded,1 p16; 2 printed p82–83,not annual instantaneous peak
+peak25,ISO market footprint,2025,Evening maximum of average five-minute schedule profile,9.1,GW,rounded,1 p16; 2 printed p82–83,publications disagree on peak hour; use evening not exact single hour
+ca_eve,Four California balancing areas,2025,HE18–22 battery supply as share of load,15,%,rounded,"1 pp3,9,16",CAISO/BANC/LADWP/TIDC
+charge,ISO market footprint,2025,HE10–13 charging as share of load,10,%,rounded,1 p3,different scope from CA evening share
+reg,CAISO balancing area,2025,Share of up and down regulation requirements from batteries,85,%,rounded,1 p3,not share of battery revenue
+net23,CAISO balancing area full-calendar-year cohort,2023,Annual weighted average net market revenue,78,USD/kW-yr,rounded,1 pp29–30 Fig2.24,"market settlement, not all-in project revenue"
+net24,CAISO balancing area full-calendar-year cohort,2024,Annual weighted average net market revenue,53,USD/kW-yr,rounded,1 pp29–30 Fig2.24,full-year cohorts may vary each year
+net25,CAISO balancing area full-calendar-year cohort,2025,Annual weighted average net market revenue,45,USD/kW-yr,rounded,1 pp29–30 Fig2.24,"includes energy, regulation and other settlements"
+gross_growth,CAISO balancing area fleet,2025 vs 2024,Growth in aggregate net market revenues,2,%,approximate,1 p29,"all fleet, not normalized cohort"
+actual_e,CAISO balancing area full-year actuals,2025,Net energy revenue,35,USD/kW-yr,nearly,2 printed pp119–120,part of total; not fully optimized model output
+actual_r,CAISO balancing area full-year actuals,2025,Regulation revenue,9,USD/kW-yr,rounded,2 printed pp119–120,rounded; no exact residual inferred
+ra25_price,CPUC system RA sample,contracts 2024; delivery 2025–26,Weighted system RA price,25.19,USD/kW-month,table,3 Table 1,"PCIA survey, not battery-only"
+ra25_vol,CPUC system RA sample,contracts 2024; delivery 2025–26,Reported contracted amount,34529,MW-month,table,3 Table 1,"contract volume in MW-month, not MW"
+ra26_price,CPUC system RA sample,contracts 2025; delivery 2026–27,Weighted system RA price,9.19,USD/kW-month,table,4 Table 1,different contracts and delivery windows
+ra26_vol,CPUC system RA sample,contracts 2025; delivery 2026–27,Reported contracted amount,28236,MW-month,table,4 Table 1,"contract volume in MW-month, not MW"
+flex_up,WEIM pass-group,2026 Q3,Battery share of upward flexible capacity,70,%,about,5 p154,separate from regulation/energy
+flex_down,WEIM pass-group,2026 Q3,Battery share of downward flexible capacity,29,%,about,5 p154,separate product direction

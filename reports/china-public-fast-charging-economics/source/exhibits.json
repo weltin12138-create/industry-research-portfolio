@@ -1,0 +1,179 @@
+[
+  {
+    "section": 1,
+    "kind": "table",
+    "title": "公共充电枪数量与额定功率|Public connector count and rated power",
+    "unit": "分项单位见首列；包含交流和直流设备|Units by row; AC and DC equipment combined",
+    "source": "[1][2] 国家能源局，全国充电设施月度统计。|[1][2] National Energy Administration, monthly infrastructure statistics.",
+    "file": "facts.csv",
+    "headers": [
+      "指标|Measure",
+      "2025.11",
+      "2026.11"
+    ],
+    "rows": [
+      [
+        "公共枪数（百万把）|Public connectors (million)",
+        "4.625",
+        "5.341"
+      ],
+      [
+        "总额定功率（GW）|Combined rated capacity (GW)",
+        "210",
+        "281"
+      ],
+      [
+        "枪均额定功率（kW）|Rated kW per connector",
+        "45.34",
+        "52.64"
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "kind": "table",
+    "title": "特来电网络：终端数与同期累计电量|TELD: public terminals and reported energy volumes",
+    "unit": "终端：百万台；电量：十亿千瓦时|Terminals: million; energy: billion kWh",
+    "source": "[3][4][8] 特锐德年报摘要第 13 页、半年报第 21、29 页、三季报第 7 页。|[3][4][8] TGOOD annual summary p. 13, interim report pp. 21, 29 and Q3 report p. 7.",
+    "file": "facts.csv",
+    "headers": [
+      "期末|Period end",
+      "公共终端（约）|Public (approx.)",
+      "直流终端|DC terminals",
+      "期内电量（约）|Energy in period (approx.)"
+    ],
+    "rows": [
+      [
+        "2025.12",
+        "0.90",
+        "≈ 0.542",
+        "19.6 （全年）|19.6 (12 months)"
+      ],
+      [
+        "2026.06",
+        "0.96",
+        "> 0.580",
+        "12.6 （上半年）|12.6 (6 months)"
+      ],
+      [
+        "2026.09",
+        "1.02",
+        "≈ 0.620",
+        "20.0 （前三季度）|20.0 (9 months)"
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "kind": "table",
+    "title": "同一项服务费的三种公开价格|Three published service-fee observations",
+    "unit": "人民币元/千瓦时|CNY per kWh",
+    "source": "[5][6] 上海市发展改革委、清流县津源集团。|[5][6] Shanghai DRC and Qingliu Jinyuan Group.",
+    "file": "facts.csv",
+    "headers": [
+      "地点|Location",
+      "时期与口径|Period and basis",
+      "服务费|Service fee"
+    ],
+    "rows": [
+      [
+        "上海|Shanghai",
+        "2024 年公共设施均价|Citywide public average, 2024",
+        "0.42"
+      ],
+      [
+        "北山智慧体育公园|Beishan Sports Park",
+        "2026.09.29 挂牌|Posted 29 Sep 2026",
+        "0.30"
+      ],
+      [
+        "嵩口镇停车场|Songkou Town car park",
+        "2026.09.29 挂牌|Posted 29 Sep 2026",
+        "0.35"
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "kind": "table",
+    "title": "八枪站的年度经营收支|Annual operating account of the eight-connector station",
+    "unit": "人民币万元/年|CNY 10,000 per year",
+    "source": "[5][6][7] 价格与政策背景；Weltin Research 场站模型。|[5][6][7] Price and policy context; Weltin Research station model.",
+    "file": "model_outputs.csv",
+    "headers": [
+      "项目|Item",
+      "金额|Amount"
+    ],
+    "rows": [
+      [
+        "客户支付电费|Electricity receipts",
+        "63.072"
+      ],
+      [
+        "服务费收入|Service-fee receipts",
+        "36.792"
+      ],
+      [
+        "购电支出|Electricity purchase cost",
+        "65.700"
+      ],
+      [
+        "其他按量支出|Other variable costs",
+        "6.132"
+      ],
+      [
+        "固定开支|Fixed cash costs",
+        "24.000"
+      ],
+      [
+        "经营盈余|Operating surplus",
+        "4.032"
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "kind": "bars",
+    "title": "零新增基本电费情景下的日交付目标|Daily site-level targets with no additional demand or capacity charge",
+    "unit": "千瓦时/枪·日，向上取整；示例八年无新增基本电费|kWh per connector per day, rounded up; no additional demand charge in eight-year example",
+    "source": "[5][6] 费率背景；Weltin Research 场站模型。|[5][6] Pricing context; Weltin Research station model.",
+    "file": "model_outputs.csv",
+    "labels": [
+      "维持运营（0.42 元）|Cover operating costs (0.42)",
+      "八年回本（0.42 元）|Recover capex in 8 years (0.42)",
+      "保住盈余（0.35 元）|Preserve surplus after cut (0.35)"
+    ],
+    "vals": [
+      257,
+      378,
+      384
+    ],
+    "axis": 500,
+    "step": 100,
+    "digits": 0
+  },
+  {
+    "section": 6,
+    "kind": "bars",
+    "title": "按每枪日交付 300 度测算，不同服务费对应的年盈余|At 300 kWh per connector per day, the service fee determines annual surplus",
+    "unit": "人民币万元/年；标签为每度服务费|CNY 10,000 per year; labels show service fee per kWh",
+    "source": "[5][6] 费率参照；Weltin Research，服务费敏感性测算。|[5][6] Price references; Weltin Research fee sensitivity.",
+    "file": "fee_sensitivity.csv",
+    "labels": [
+      "¥0.30",
+      "¥0.35",
+      "¥0.42",
+      "¥0.50"
+    ],
+    "vals": [
+      -6.480000000000003,
+      -2.1000000000000028,
+      4.031999999999994,
+      11.04
+    ],
+    "axis": 12,
+    "lower": -8,
+    "step": 4,
+    "digits": 2
+  }
+]

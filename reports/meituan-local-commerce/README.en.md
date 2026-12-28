@@ -32,15 +32,11 @@ Gross profit contributed about 56% of the improvement, while lower operating exp
 
 Unit: %
 
-| Metric | Value |
-| --- | --- |
-| Q3 2025 | -21 |
-| Q2 2026 | 7.9 |
-| Q3 2026 | 7.3 |
+![Operating margin of Core Local Commerce](assets/chart-01.en.svg)
 
 Source: HKEX results, pp. 11 and 15 [1].
 
-The previous year sets a demanding context. Core Local Commerce moved from RMB52.4 billion of operating profit in 2024 to an operating loss of about RMB6.9 billion in 2025. Following performance through both strong and weak seasons will show how much of the latest recovery persists. [2]
+Core Local Commerce moved from RMB52.4 billion in operating profit in 2024 to a loss of about RMB6.9 billion in 2025. Following performance through strong and weak seasons will show how much of the latest recovery persists. [2]
 
 ## 02 How delivery revenue grew
 
@@ -65,7 +61,7 @@ Management described a falling mix of low-priced food orders, a year-on-year rec
 
 Delivery orders culminate in fulfilment. An in-store service often runs from search to purchase or booking, then to a visit and voucher redemption. Meituan reported continued growth in in-store, hotel and travel services and highlighted booking, queue management and membership integration. It reported more than 40 million higher-tier members and joint membership programs with over 2,000 brands. Those counts describe reach. A merchant still needs redemptions and repeat visits to assess whether the platform brought incremental customers. [1][4]
 
-Consider a merchant that spends RMB20,000 on a campaign and records 2,000 valid redemptions. Each genuinely incremental redeemed order contributes RMB36 after product, service and other variable costs. To cover promotion spending, at least 556 redemptions must be incremental, or about 27.8% of the redeemed total. A comparable holdout group, matched on previous visits, can help estimate how many visits would have happened anyway.
+Consider a merchant that spends RMB20,000 on a campaign and records 2,000 valid redemptions. Each incremental redeemed order contributes RMB36 after variable costs and merchant-funded discounts on that order. If customers who would have visited anyway receive no extra merchant discount, or that cost is included in the RMB20,000, at least 556 incremental orders are needed to break even, 27.8% of redemptions. Deduct any extra merchant-funded discounts on existing demand outside the campaign budget from net contribution.
 
 ### Merchant campaign: the same redemptions, different incremental shares
 
@@ -77,9 +73,9 @@ Unit: Orders and RMB; illustrative assumptions
 | 30% | 600 | 1,600 |
 | 40% | 800 | 8,800 |
 
-Source: Author scenario. Net contribution = incremental orders × contribution per order less campaign spend.
+Source: Author scenario. At baseline, net contribution = incremental orders × RMB36 − RMB20,000; treat extra merchant discounts as described above.
 
-A merchant that can distinguish paid orders, redemptions and first-time visits can separate new business from purchases that merely shifted channels. For a store seeking longer-term returns, repeat visits without subsidies are more informative than the face value of vouchers sold.
+Paid orders, redemptions and first-time visits help describe customer journeys. To assess campaign impact, use randomized treatment and holdout groups, or comparable untreated customers matched on prior visit behavior. Over the same period, compare visits and net contribution across all channels. The groups’ changes relative to baseline help establish incremental effects; first-time status describes the customer. Also track later visits without extra subsidies.
 
 ## 04 What one delivery order can contribute
 
@@ -107,7 +103,7 @@ Before the user promotion, the modeled order leaves RMB1.60 after direct costs. 
 
 Both revenue growth and lower expenses supported the Q3 return to profitability. Delivery services supplied about half of incremental segment revenue. In-store services connect online discovery to offline visits through booking, ordering and redemption. The activities share users and merchants but depend on different things: delivery requires local fulfilment density, while in-store promotion must produce genuinely incremental visits. Segment margin captures the combined outcome, but capital allocation needs separate operating measures. [1][3]
 
-A delivery operator can compare net receipts, courier cost, on-time delivery and repeat use by neighborhood and time slot. The key test is which orders retain positive contribution after incentives step down. A store can estimate its incremental redemption share before expanding a campaign, then compare it with its own break-even threshold. Growth is more likely to translate into operating profit where existing delivery density coincides with sustained incremental demand.
+A delivery operator can compare net receipts, courier cost, on-time delivery and repeat use by neighborhood and time slot to identify contribution-positive orders after incentives step down. A store should first estimate incremental orders across all channels with a comparison group, then calculate net campaign contribution. The 556-order threshold assumes the baseline cost and contribution; account for additional merchant discounts on existing orders if not already included, and recalculate the threshold. Growth is more likely to translate into operating profit where delivery density supports sustained incremental demand.
 
 In the next quarters, track any increase in user and courier incentives alongside order mix. If membership and brand partnerships expand, test whether a redeemed visit leads to repeat business. Segment disclosures can establish the direction of travel; local order cohorts and controlled campaigns can establish whether the next unit of marketing or delivery investment pays off.
 

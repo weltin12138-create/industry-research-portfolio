@@ -1,0 +1,29 @@
+﻿metric,base_value,unit,excel_formula
+全站枪数 / Connectors,8,connectors,Formula: Inputs!B2*Inputs!B4
+额定可用合计 / Installed DC power,480,kW,Formula: Inputs!B2*Inputs!B3
+年度交付电量 / Annual vehicle energy,876000,kWh/year,Formula: B2*Inputs!B5*Inputs!B6
+年度购电量 / Annual grid purchases,912500.0,kWh/year,Formula: B4/Inputs!B9
+单位损耗与购售差 / Electricity shortfall per delivered kWh,0.030000000000000027,CNY/kWh delivered,Formula: Inputs!B8/Inputs!B9-Inputs!B7
+每度电贡献 / Contribution per kWh,0.31999999999999995,CNY/kWh delivered,Formula: Inputs!B10-Inputs!B11-Inputs!B12-B6
+固定现金成本 / Fixed cash cost,240000,CNY/year,Formula: SUM(Inputs!B13:B16)
+客户支付电费 / Customer electricity component,630720.0,CNY/year,Formula: B4*Inputs!B7
+服务费收款 / Service component,367920.0,CNY/year,Formula: B4*Inputs!B10
+购电支出 / Purchased electricity,657000.0,CNY/year,Formula: B5*Inputs!B8
+其他按量支出 / Other variable outflows,61320.00000000001,CNY/year,Formula: B4*(Inputs!B11+Inputs!B12)
+扣固定支出前贡献 / Contribution before fixed costs,280320.0,CNY/year,Formula: B9+B10-B11-B12
+经营现金盈余 / Operating surplus,40320.0,CNY/year,Formula: B13-B8
+经营平衡交付量 / Break-even energy,750000.0,kWh/year,"Formula: IF(B7>0,B8/B7,NA())"
+经营平衡枪日电量 / Operating break-even per connector,256.8493150684931,kWh/connector/day,Formula: B15/B2/Inputs!B5
+经营平衡功率利用率 / Break-even power utilization,0.1783675799086758,fraction,Formula: B15/(B3*24*Inputs!B5)
+实际情景功率利用率 / Scenario power utilization,0.20833333333333334,fraction,Formula: B4/(B3*24*Inputs!B5)
+年度回收资本目标 / Annual capex recovery target,112500.0,CNY/year,Formula: Inputs!B17/Inputs!B18
+含资本回收枪日电量 / Capex recovery threshold,377.2474315068493,kWh/connector/day,"Formula: IF(B7>0,(B8+B19)/B7/B2/Inputs!B5,NA())"
+期限后未收回金额 / Unrecovered capex at term,577440.0,CNY,"Formula: MAX(0,Inputs!B17-B14*Inputs!B18)"
+经营平衡所需交易 / Break-even sessions per connector,8.561643835616438,sessions/connector/day,Formula: B16/Inputs!B19
+降价后每度贡献 / Discounted contribution,0.25,CNY/kWh delivered,Formula: Inputs!B20-Inputs!B11-Inputs!B12-B6
+降价后20%放量 / Discount scenario annual volume,1051200.0,kWh/year,Formula: B4*(1+Inputs!B21)
+降价后经营盈余 / Discount scenario surplus,22800.0,CNY/year,Formula: B24*B23-B8
+保住原盈余所需电量增幅 / Incremental sales to preserve surplus,0.28,fraction,"Formula: IF(B23>0,B7/B23-1,NA())"
+保住原盈余的枪日电量 / Required daily volume after discount,384.0,kWh/connector/day,Formula: Inputs!B6*(1+B26)
+经营平衡最低服务费 / Break-even fee at base throughput,0.373972602739726,CNY/kWh,Formula: B8/B4+Inputs!B11+Inputs!B12+B6
+含资本回收最低服务费 / Fee incl. capital recovery at base throughput,0.5023972602739726,CNY/kWh,Formula: (B8+B19)/B4+Inputs!B11+Inputs!B12+B6

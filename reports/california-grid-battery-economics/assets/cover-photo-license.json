@@ -1,0 +1,29 @@
+{
+  "title": "Stanton Battery Energy Storage (SBES) 10-8-2024.jpg",
+  "author": "Sig. Chiocciola",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "date": "2024-10-08",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Stanton_Battery_Energy_Storage_%28SBES%29_10-8-2024.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Stanton_Battery_Energy_Storage_%28SBES%29_10-8-2024.jpg",
+  "original_sha256": "c83bd491cff86f6e329ea8dda3173dedaaa0a05fb95833204bedfd82551dd534",
+  "cover_sha256": "c2fce72bb831e7b1aaf980073f84e3046df1ae4a2ea1dbfd711581a86542d5a2",
+  "modifications": "Proportionally resized and compressed, without cropping.",
+  "accessed_date": "2026-12-28",
+  "creator": "Sig. Chiocciola",
+  "rights_holder": "Sig. Chiocciola",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Stanton_Battery_Energy_Storage_%28SBES%29_10-8-2024.jpg",
+  "verified_date": "2026-12-28",
+  "cropped_sha256": "c2fce72bb831e7b1aaf980073f84e3046df1ae4a2ea1dbfd711581a86542d5a2",
+  "cropped_dimensions": [
+    538,
+    672
+  ],
+  "changes": "Proportionally resized and compressed; no crop.",
+  "changes_zh": "按原比例缩小并压缩，未裁切。",
+  "changes_en": "Proportionally resized and compressed, without cropping.",
+  "asset": "assets/cover-photo.jpg",
+  "context_zh": "加州斯坦顿电池储能设施实景，并非本文测算的 100 MW 示例项目，不代表具体项目收益。",
+  "context_en": "Actual Stanton facility in California; illustrative only and not the modelled 100 MW project or its financial results.",
+  "license_conditions": "CC0 1.0 Public Domain Dedication; source credited voluntarily for provenance."
+}

@@ -8,7 +8,7 @@ A personal research portfolio by Weltin Shao. The work examines industry develop
 
 The portfolio brings together a growing collection of industry and company research in Chinese and English, with PDFs, editable Excel workbooks and standalone CSV datasets. Report text, charts, data and numbered sources are available for verification.
 
-**Research categories:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md) · [Company Research](industries/company-research/README.en.md) · [Medical technology](industries/medical-technology/README.en.md)
+**Research categories:** [Semiconductors](industries/semiconductors/README.en.md) · [Embodied intelligence](industries/embodied-intelligence/README.en.md) · [Consumer electronics](industries/consumer-electronics/README.en.md) · [Company Research](industries/company-research/README.en.md) · [Medical technology](industries/medical-technology/README.en.md) · [Energy infrastructure](industries/energy-infrastructure/README.en.md)
 
 **Research tools:** [Datasets](datasets/README.md) · [Financial models](models/README.md) · [Due-diligence toolkit](templates/research-toolkit.md) · [Versioned downloads](https://github.com/weltin12138-create/industry-research-portfolio/releases)
 
@@ -18,6 +18,9 @@ The portfolio brings together a growing collection of industry and company resea
 
 | Study | Read online | Free downloads |
 |---|---|---|
+| [Powering Singapore’s data centres: efficiency and electricity costs](reports/singapore-data-centre-power/README.en.md) | [HTML](https://weltinresearch.cn/en/reports/singapore-data-centre-power/) | [PDF](output/singapore-data-centre-power-report-en.pdf) · [Excel](output/sg-datacentre-power-model.xlsx) |
+| [California grid batteries: capacity growth and project revenue](reports/california-grid-battery-economics/README.en.md) | [HTML](https://weltinresearch.cn/en/reports/california-grid-battery-economics/) | [PDF](output/california-grid-battery-economics-report-en.pdf) · [Excel](output/california-battery-economics.xlsx) |
+| [Public fast charging in China: operating models and site break-even](reports/china-public-fast-charging-economics/README.en.md) | [HTML](https://weltinresearch.cn/en/reports/china-public-fast-charging-economics/) | [PDF](output/china-public-fast-charging-economics-report-en.pdf) · [Excel](output/china-public-fast-charging.xlsx) |
 | [BYD’s New Energy Vehicles: Sales, Profitability and Overseas Expansion](reports/byd-new-energy-vehicles/README.en.md) | [Read online](https://weltinresearch.cn/en/reports/byd-new-energy-vehicles/) | [PDF 中文](output/byd-new-energy-vehicles-report-zh.pdf) · [PDF English](output/byd-new-energy-vehicles-report-en.pdf) · [Excel](output/byd-new-energy-vehicles-model.xlsx) |
 | [TSMC’s Foundry Business: Advanced Nodes, Capital Spending and Operating Performance](reports/tsmc-foundry-economics/README.en.md) | [Read online](https://weltinresearch.cn/en/reports/tsmc-foundry-economics/) | [PDF 中文](output/tsmc-foundry-economics-report-zh.pdf) · [PDF English](output/tsmc-foundry-economics-report-en.pdf) · [Excel](output/tsmc-foundry-economics-model.xlsx) |
 | [Microsoft Cloud and AI: Revenue Growth, Capacity Investment and Cash Flow](reports/microsoft-cloud-ai/README.en.md) | [Read online](https://weltinresearch.cn/en/reports/microsoft-cloud-ai/) | [PDF 中文](output/microsoft-cloud-ai-report-zh.pdf) · [PDF English](output/microsoft-cloud-ai-report-en.pdf) · [Excel](output/microsoft-cloud-ai-model.xlsx) |

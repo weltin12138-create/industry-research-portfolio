@@ -1,0 +1,10 @@
+﻿exhibit_line,value,unit,origin,excel_cell
+单次交付电量 / Delivered,400,MWh,illustrative scenario,Cycle!B2
+所需购电量 / Purchased,470.5882352941,MWh,illustrative scenario,Cycle!B3
+购电支出 / Purchase cost,14117.6470588235,USD/cycle,illustrative scenario,Cycle!B4
+高价售电收入 / Sales at high price,32000,USD/cycle,illustrative scenario,Cycle!B5
+高价电量贡献 / Energy contribution at high price,17882.3529411765,USD/cycle,illustrative scenario,Cycle!B6
+耗损成本 / Incremental wear,2000,USD/cycle,illustrative scenario,Cycle!B7
+"含耗损后的贡献 / Contribution after wear, high",15882.3529411765,USD/cycle,illustrative scenario,Cycle!B8
+含耗损的售电平衡价 / Sale-price threshold,40.2941176471,USD/MWh delivered,illustrative scenario,Cycle!B9
+"较低售电价下含耗损贡献 / Contribution after wear, low",3882.3529411765,USD/cycle,illustrative scenario,Cycle!B10

@@ -7,3 +7,12 @@ docs/assets/data-files/** -text whitespace=cr-at-eol
 reports/intuitive-da-vinci-us/data/*.csv -text whitespace=cr-at-eol
 # Treat the accepted source edition as a byte-preserved upstream snapshot.
 reports/intuitive-da-vinci-us/source/** -text -whitespace
+reports/singapore-data-centre-power/data/*.csv -text whitespace=cr-at-eol
+reports/singapore-data-centre-power/source_log.csv -text whitespace=cr-at-eol
+reports/singapore-data-centre-power/source/** -text -whitespace
+reports/california-grid-battery-economics/data/*.csv -text whitespace=cr-at-eol
+reports/california-grid-battery-economics/source_log.csv -text whitespace=cr-at-eol
+reports/california-grid-battery-economics/source/** -text -whitespace
+reports/china-public-fast-charging-economics/data/*.csv -text whitespace=cr-at-eol
+reports/china-public-fast-charging-economics/source_log.csv -text whitespace=cr-at-eol
+reports/china-public-fast-charging-economics/source/** -text -whitespace

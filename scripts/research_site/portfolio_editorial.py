@@ -2,6 +2,7 @@
 not inferred from search metadata. Section references must resolve in each language.
 Data inventory is bounded to the approved catalog and known public file types."""
 import re
+import json
 from pathlib import Path
 from html import escape,unescape
 from urllib.parse import quote
@@ -123,6 +124,9 @@ def data_catalog(lang,root,base,out,catalog,inds,doc,source_log,public_file):
             name=p.stem.replace('-',' ').replace('_',' ').strip()
             if p.name in ('data.csv','evidence.csv'):name=text('披露与研究底表','Underlying research data')
             add('data',sect,slug,p,name)
+    for item in json.loads((base/'scripts/research_site/shared_workbooks.json').read_text(encoding='utf-8')):
+        assert all(s in by and by[s]['industry']==item['industry'] for s in item['studies'])
+        add('xlsx',item['industry'],' '.join(item['studies']),base/'output'/item['filename'],item['title'][i])
     def options(items):return '<option value="">'+text('全部','All')+'</option>'+''.join(f'<option value="{esc(str(k))}">{esc(v)}</option>' for k,v in items)
     sectors=options([(k,v[i]) for k,v in inds.items()]);topics=options([(r['slug'],r['short'][i]) for r in catalog]);types=options([(k,v[i]) for k,v in KIND.items()])
     return f'''<main id="main" class="wrap dataset-page"><nav class="bread" aria-label="{text('导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{text('首页','Home')}</a> / {text('数据目录','Data catalogue')}</nav><header><h1>{text('数据目录','Data catalogue')}</h1><p>{text('按行业、报告或文件类型查找底表。CSV 可直接下载，Excel 保留计算公式；每篇报告的来源编号在该篇内使用。','Find the tables behind a report by industry, topic or file type. Download CSVs directly or open the workbooks with formulas. Source numbers are local to each report.')}</p></header><div class="dataset-tools" hidden><label>{text('行业','Industry')}<select id="ds-industry">{sectors}</select></label><label>{text('报告主题','Report topic')}<select id="ds-topic">{topics}</select></label><label>{text('文件类型','File type')}<select id="ds-kind">{types}</select></label><label>{text('文件检索','Find a file')}<input id="ds-q" type="search" maxlength="100"></label></div><p role="status" id="ds-count"></p><div class="dataset-table-container"><table class="dataset-table"><thead><tr><th scope="col">{text('文件','File')}</th><th scope="col">{text('关联研究','Study')}</th><th scope="col">{text('类型','Type')}</th><th scope="col">{text('下载','Download')}</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div><p id="ds-empty" hidden>{text('没有匹配文件。请调整筛选条件。','No files match. Change or clear the filters.')}</p><div class="dataset-actions" hidden><button type="button" id="ds-prev">{text('上一页','Previous')}</button><button type="button" id="ds-next">{text('下一页','Next')}</button><button type="button" id="ds-clear">{text('清除筛选','Clear filters')}</button></div></main>'''

@@ -1,5 +1,62 @@
 [
   {
+    "slug": "singapore-data-centre-power",
+    "industry": "energy",
+    "number": "41",
+    "date": "2026-12-28",
+    "short": [
+      "新加坡数据中心供电：能效与用电成本",
+      "Powering Singapore’s data centres: efficiency and electricity costs"
+    ],
+    "desc": [
+      "一座数据中心的电费由什么决定？从新加坡的供电安排出发，比较租户上架进度、制冷效率和合同容量对电费及改造回收期的影响。",
+      "How do tenant ramp-up, cooling efficiency and reserved grid capacity shape a Singapore data centre’s electricity bill and retrofit payback?"
+    ],
+    "search": "新加坡 Singapore 数据中心 data centre power 供电 PUE 能效 制冷 cooling USEP 批发电价 SP PowerAssets 输电容量 Keppel 吉宝 Nxera DC Tuas 能源基础设施 energy infrastructure",
+    "excel": "sg-datacentre-power-model.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "supplement_sheet": "Singapore"
+  },
+  {
+    "slug": "california-grid-battery-economics",
+    "industry": "energy",
+    "number": "40",
+    "date": "2026-12-28",
+    "short": [
+      "加州电网侧储能：装机增长与项目收益",
+      "California grid batteries: capacity growth and project revenue"
+    ],
+    "desc": [
+      "电池在晚间送出更多电量，每千瓦的市场净收入却有所回落。两种容量合同的对比说明，谁保留电量交易收入，会怎样改变项目所需的报价。",
+      "Batteries deliver more power in the evening even as net market revenue per kW falls. Two contract structures show how retaining wholesale proceeds changes a project’s required fee."
+    ],
+    "search": "加州 California CAISO WEIM 电网侧储能 battery storage BESS 电力现货市场 调频 regulation 资源充足性 RA 容量合同 CPUC Stanton 能源基础设施 energy infrastructure",
+    "excel": "california-battery-economics.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "supplement_sheet": "California"
+  },
+  {
+    "slug": "china-public-fast-charging-economics",
+    "industry": "energy",
+    "number": "39",
+    "date": "2026-12-28",
+    "short": [
+      "中国公共快充站：运营模式与盈亏平衡",
+      "Public fast charging in China: operating models and site break-even"
+    ],
+    "desc": [
+      "从客户支付的电费和服务费入手，算清一座八枪快充站每天需交付多少电才能维持运营、收回投资，以及降价后要多卖多少电。",
+      "An eight-connector fast-charging station illustrates how electricity sales, service fees and traffic determine operating break-even, investment recovery and the volume needed after a price cut."
+    ],
+    "search": "中国 China 公共快充 fast charging 充电桩 充电服务费 特锐德 特来电 TGOOD TELD 上海 清流 盈亏平衡 投资回收 能源基础设施 energy infrastructure",
+    "excel": "china-public-fast-charging.xlsx",
+    "updated_on": "2026-12-28",
+    "table_style": "fine-grid",
+    "supplement_sheet": "China"
+  },
+  {
     "slug": "intuitive-da-vinci-us",
     "industry": "medtech",
     "number": "38",
@@ -31,7 +88,9 @@
       "Explains the segment’s profit recovery and separately models platform delivery contribution and a merchant’s break-even incremental redemptions."
     ],
     "search": "美团 Meituan 本地生活 到店 配送 到家 商户 外卖 单均贡献 核销 核心本地商业 运营效率",
-    "excel": "meituan-local-commerce-model.xlsx"
+    "excel": "meituan-local-commerce-model.xlsx",
+    "table_style": "fine-grid",
+    "updated_on": "2026-12-28"
   },
   {
     "slug": "microsoft-cloud-ai",
@@ -47,7 +106,9 @@
       "Separates Azure demand, cloud gross profit and infrastructure payments, combining Copilot usage evidence with two cash sensitivities."
     ],
     "search": "Microsoft 微软 Azure 云 AI Copilot Agents and Infra 财报 资本开支 RPO 租赁 现金流",
-    "excel": "microsoft-cloud-ai-model.xlsx"
+    "excel": "microsoft-cloud-ai-model.xlsx",
+    "table_style": "fine-grid",
+    "updated_on": "2026-12-28"
   },
   {
     "slug": "tsmc-foundry-economics",
@@ -63,7 +124,9 @@
       "Reconciles TSMC’s advanced-node revenue mix, operating cash and capital spending, then compares quarterly guidance with reported monthly sales."
     ],
     "search": "半导体 公司 晶圆代工 台积电 台積電 TSMC 2nm foundry advanced nodes capital spending gross margin free cash flow Taiwan N2 HPC",
-    "excel": "tsmc-foundry-economics-model.xlsx"
+    "excel": "tsmc-foundry-economics-model.xlsx",
+    "table_style": "fine-grid",
+    "updated_on": "2026-12-28"
   },
   {
     "slug": "byd-new-energy-vehicles",
@@ -79,7 +142,9 @@
       "Tracks BYD’s shift from plug-in hybrids to battery electric cars, reconciles automotive revenue and margins by customer geography, and examines Brazilian production and group cash flow."
     ],
     "search": "比亚迪 BYD 新能源汽车 纯电动 插电混动 电动车 电动汽车 毛利率 新能源车 巴西 海外出口 分部盈利 Camaçari Brazil battery electric plug-in hybrids gross margin exports automotive 002594 1211",
-    "excel": "byd-new-energy-vehicles-model.xlsx"
+    "excel": "byd-new-energy-vehicles-model.xlsx",
+    "table_style": "fine-grid",
+    "updated_on": "2026-12-28"
   },
   {
     "slug": "bytedance-enterprise",

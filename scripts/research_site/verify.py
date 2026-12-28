@@ -106,7 +106,7 @@ def verify(skip_companions=False):
 
         assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
         assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
-        labels={'semi':('半导体','Semiconductors'),'embodied':('具身智能','Embodied AI'),'consumer':('消费电子','Consumer electronics'),'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology')}
+        labels={'semi':('半导体','Semiconductors'),'embodied':('具身智能','Embodied AI'),'consumer':('消费电子','Consumer electronics'),'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure')}
         langidx=int(f.parent.name=='en')
         assert {unquote(v) for v in re.findall(r'<span class="card-sector">([^<]+)</span>',raw)}=={labels[r['industry']][langidx] for r in catalog},('Category-only labels',f)
         assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)
@@ -229,7 +229,7 @@ def verify(skip_companions=False):
         approved.add(published)
     for la in ['','en/']:
         d=OUT/la/'data/index.html'; h=pages[d]
-        assert sum('data-asset' in a for _,a in h.tags)==len(expected)+len(catalog),(d,'data rows')
+        assert sum('data-asset' in a for _,a in h.tags)==len(expected)+len(catalog)+len(json.loads((ROOT/'scripts/research_site/shared_workbooks.json').read_text(encoding='utf8'))),(d,'data rows')
         assert {x for x in ['ds-topic','ds-kind','ds-industry','ds-q'] if x in h.ids}=={'ds-topic','ds-kind','ds-industry','ds-q'}
         privacy=pages[OUT/la/'privacy/index.html']
         assert not any('data-report-metrics' in a for _,a in privacy.tags)

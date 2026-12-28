@@ -196,8 +196,8 @@
         },
         {
           "type": "p",
-          "zh": "上年比较基数也值得注意。2025年全年，核心本地商业经营结果从2024年的524亿元利润转为约69亿元亏损。当前季度的利润修复应与后续淡旺季数据连续观察，而不是把一次同比扭亏直接视为稳定水平。[2]",
-          "en": "The previous year sets a demanding context. Core Local Commerce moved from RMB52.4 billion of operating profit in 2024 to an operating loss of about RMB6.9 billion in 2025. Following performance through both strong and weak seasons will show how much of the latest recovery persists. [2]"
+          "zh": "从全年表现看，核心本地商业在2024年实现经营利润524亿元，2025年则亏损约69亿元。接下来几个季度的分部利润率，将显示这轮盈利改善能否延续到不同的消费旺季和淡季。[2]",
+          "en": "Core Local Commerce moved from RMB52.4 billion in operating profit in 2024 to a loss of about RMB6.9 billion in 2025. Following performance through strong and weak seasons will show how much of the latest recovery persists. [2]"
         }
       ]
     },
@@ -301,8 +301,8 @@
         },
         {
           "type": "p",
-          "zh": "设一家门店为活动投入2万元，获得2000次有效核销，每个真正新增的核销订单在扣除商品、服务及其他变动成本后贡献36元。若没有活动也会来店的顾客不计入新增贡献，则需要至少556笔新增订单才能覆盖推广费，约占核销量的27.8%。商户可以按历史到店习惯分组，留出可比较的未投放组，再估计活动带来的净增量。",
-          "en": "Consider a merchant that spends RMB20,000 on a campaign and records 2,000 valid redemptions. Each genuinely incremental redeemed order contributes RMB36 after product, service and other variable costs. To cover promotion spending, at least 556 redemptions must be incremental, or about 27.8% of the redeemed total. A comparable holdout group, matched on previous visits, can help estimate how many visits would have happened anyway."
+          "zh": "设一家门店为活动投入2万元，获得2000次有效核销，每笔真正新增的核销订单在扣除变动成本及本笔订单由店方承担的优惠后贡献36元。若原本会来店的顾客未享受额外店方优惠，或该让利已计入2万元推广费，则需至少556笔新增订单才能保本，占核销量的27.8%。若向原有顾客额外让利、且费用尚未计入推广费，活动净贡献还应扣除这部分支出。",
+          "en": "Consider a merchant that spends RMB20,000 on a campaign and records 2,000 valid redemptions. Each incremental redeemed order contributes RMB36 after variable costs and merchant-funded discounts on that order. If customers who would have visited anyway receive no extra merchant discount, or that cost is included in the RMB20,000, at least 556 incremental orders are needed to break even, 27.8% of redemptions. Deduct any extra merchant-funded discounts on existing demand outside the campaign budget from net contribution."
         },
         {
           "type": "table",
@@ -354,13 +354,13 @@
               "8,800"
             ]
           ],
-          "source_zh": "作者情景模型；净贡献＝新增订单×每单变动成本后贡献−推广费。",
-          "source_en": "Author scenario. Net contribution = incremental orders × contribution per order less campaign spend."
+          "source_zh": "作者情景模型；基准含推广费，额外店方让利按上文条件另计。净贡献＝新增订单×36元−2万元。",
+          "source_en": "Author scenario. At baseline, net contribution = incremental orders × RMB36 − RMB20,000; treat extra merchant discounts as described above."
         },
         {
           "type": "p",
-          "zh": "平台若能让门店同时看到已支付、已核销和首次到店的消费者数量，商户就能区分新增消费与原有消费转移渠道。对关注长期回报的门店，第一次核销之后的无补贴复购比成交金额本身更有解释力。",
-          "en": "A merchant that can distinguish paid orders, redemptions and first-time visits can separate new business from purchases that merely shifted channels. For a store seeking longer-term returns, repeat visits without subsidies are more informative than the face value of vouchers sold."
+          "zh": "已支付、已核销和首次到店的人数可以帮助门店分析顾客路径。评估促销带来的增量时，可随机划分投放组和未投放组，或选择活动前到店行为相近的未投放顾客，在同一期间比较所有渠道的到店次数与净贡献。两组相对基准的差额更能识别活动效果，首次到店只是顾客特征。长期价值还要结合核销后无额外补贴的复购。",
+          "en": "Paid orders, redemptions and first-time visits help describe customer journeys. To assess campaign impact, use randomized treatment and holdout groups, or comparable untreated customers matched on prior visit behavior. Over the same period, compare visits and net contribution across all channels. The groups’ changes relative to baseline help establish incremental effects; first-time status describes the customer. Also track later visits without extra subsidies."
         }
       ]
     },
@@ -484,8 +484,8 @@
         },
         {
           "type": "p",
-          "zh": "对配送团队，下一轮扩量可以先按街区和时段比较每单净收费、骑手成本、准时送达和后续复购，观察补贴退出后哪些订单仍能留下正贡献。对门店，扩大促销前应先估计新增核销比例，比较实际门槛与模型中的盈亏平衡点。平台若能把促销预算更多投向已有履约密度、同时能带来持续新增消费的场景，交易增长才更容易转化为经营利润。",
-          "en": "A delivery operator can compare net receipts, courier cost, on-time delivery and repeat use by neighborhood and time slot. The key test is which orders retain positive contribution after incentives step down. A store can estimate its incremental redemption share before expanding a campaign, then compare it with its own break-even threshold. Growth is more likely to translate into operating profit where existing delivery density coincides with sustained incremental demand."
+          "zh": "对配送团队，下一轮扩量可按街区和时段比较每单净收费、骑手成本、准时送达与后续复购，找到补贴退出后仍有正贡献的订单。对门店，应先通过对照组测量全渠道新增订单，再核算活动净贡献；556笔适用于本报告设定的基准费用和每单贡献，若原有订单另获店方优惠，则应将尚未入账的让利计入成本、重新测算门槛。平台把预算投向履约密度较高、能产生持续新增消费的场景，更有利于把交易增长转化为经营利润。",
+          "en": "A delivery operator can compare net receipts, courier cost, on-time delivery and repeat use by neighborhood and time slot to identify contribution-positive orders after incentives step down. A store should first estimate incremental orders across all channels with a comparison group, then calculate net campaign contribution. The 556-order threshold assumes the baseline cost and contribution; account for additional merchant discounts on existing orders if not already included, and recalculate the threshold. Growth is more likely to translate into operating profit where delivery density supports sustained incremental demand."
         },
         {
           "type": "p",

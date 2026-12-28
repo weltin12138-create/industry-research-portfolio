@@ -1,0 +1,21 @@
+﻿assumption,value,unit,scope
+柜数 / DC cabinets,4,台 / cabinets,"示例站；与清流实站不同 / illustrative site, not a named site"
+单柜功率 / rated output per cabinet,120,kW,参照[6]真实机型，每柜双枪共享 / shared output
+每柜枪数 / connectors per cabinet,2,枪 / connectors,参照[6]双枪机型
+营业天数 / days per year,365,天 / days,模型统一年度 / normalized year
+每枪日电量 / daily energy per connector,300,kWh,假设净交付电量，以全年摊平 / metered to vehicles
+收费中的电费 / electricity billed,0.72,CNY/kWh delivered,情景；以用户端交付电量为分母 / assumption
+购电单价 / grid purchase rate,0.72,CNY/kWh bought,情景；与交付电价同数，亏损来自电量损耗 / assumption
+电量效率 / grid-to-vehicle efficiency,0.96,比例 / fraction,假设，车辆交付量除以电表购电量 / metered ratio
+服务费 / service fee billed,0.42,CNY/kWh delivered,示例；数值参考上海2024公用均值[5]，非具体站报价
+折扣、平台渠道 / promotions & platform charges,0.05,CNY/kWh delivered,假设由站方承担，不重复扣减 / assumed operator-funded
+其他按量支出 / other variable expense,0.02,CNY/kWh delivered,假设 / assumption
+场地年租 / annual lease,120000,CNY/year,示例，非实报 / assumption
+固定运维 / fixed maintenance,72000,CNY/year,示例，非实报 / assumption
+人员、保险等 / staffing & insurance,48000,CNY/year,示例，非实报 / assumption
+另付基本电费 / additional demand or capacity charge,0,CNY/year,假设符合免收条件[7]；其他场址按账单修改
+初始资本支出 / upfront capex,900000,CNY,"敏感性示例，不含补贴 / illustration, no subsidy"
+剩余期限 / operating horizon,8,年 / years,"假设期限、无残值 / assumed, no residual proceeds"
+每笔交付 / energy per session,30,kWh/session,用于还原所需交易笔数 / assumed
+降价后服务费 / discounted fee,0.35,CNY/kWh delivered,示例；可比公开挂牌值见[6]，非预测
+降价后增量 / assumed volume growth,0.2,比例 / fraction,反事实情景 / sensitivity assumption

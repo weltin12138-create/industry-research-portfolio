@@ -43,13 +43,13 @@ Unit: RMB billion; six months ended June; gross margin in percent
 | Operating cost | 240.94 | 213.86 |
 | Gross profit | 61.56 | 61.48 |
 | Gross margin | 20.35% | 22.33% |
-| Segment profit before tax | 12.80 | 11.16 |
+| Adjusted segment pretax profit | 12.80 | 11.16 |
 
-Source: [3][4] Interim reports. Gross profit is revenue less operating cost; segment profit before tax: [3], p. 193.
+Source: [3][4] Interim reports; gross profit is revenue less cost. [3] pp. 192–193 defines the adjusted segment measure.
 
-Automotive revenue fell 8.98% year on year in the first half of 2026, while operating cost fell 11.24%. At the previous year’s gross margin, the lower revenue would have reduced gross profit by RMB5.53 billion. The higher margin on current revenue added back RMB5.44 billion, almost offsetting that effect. Segment profit before tax nevertheless fell from RMB12.80 billion to RMB11.16 billion. Preserving gross profit did not preserve the profit left after downstream costs.[3][4]
+Automotive-category revenue fell 8.98% year on year in H1 2026 and operating cost declined 11.24%. At the H1 2025 margin, lower revenue reduced gross profit by RMB5.53 billion; the margin improvement on current revenue added RMB5.44 billion, almost offsetting the decline. Adjusted segment pretax profit fell from RMB12.80 billion to RMB11.16 billion. The management measure incorporates intersegment transactions and equity-accounted investments and excludes items such as head-office expenses. External gross profit and adjusted segment profit therefore provide distinct views of performance.[3][4]
 
-For the first nine months, group revenue was essentially flat at RMB566.30 billion. Profit attributable to owners fell 4.24% to RMB22.34 billion, even though third-quarter profit alone rose 28.08% to RMB10.02 billion. The next segment disclosure will show whether the improvement extended from group quarterly earnings to automotive gross profit and segment pretax earnings.[5]
+For the first nine months, group revenue was essentially flat at RMB566.30 billion. Profit attributable to owners fell 4.24% to RMB22.34 billion, even though third-quarter profit alone rose 28.08% to RMB10.02 billion. The next segment disclosure will show whether the improvement extended from group quarterly earnings to automotive gross profit and adjusted segment pretax earnings.[5]
 
 ## 03 Where overseas revenue offset domestic weakness
 
@@ -71,12 +71,9 @@ Overseas customers’ share of automotive contract revenue rose from 27.5% to 47
 
 ### Overseas automotive contracts carried a higher gross margin
 
-Unit: percent; H1 2026; automotive contract revenue less related cost
+Unit: % of automotive contract revenue; H1 2026
 
-| Category | Gross margin (%) |
-| --- | --- |
-| China incl. HK, Macao, Taiwan | 17 |
-| Overseas | 28.4 |
+![Overseas automotive contracts carried a higher gross margin](assets/chart-01.en.svg)
 
 Source: [3] Interim report, pp. 150–151; margins derived from the product-by-geography tables.
 
@@ -103,7 +100,7 @@ Source: [7] BYD Brazil, 2 December event, published 3 December 2026.
 
 BYD said the plant was operating three shifts and outlined a phased expansion. The 160,000 cumulative units cover more than one calendar year; the 150,000 figure is an annual design rate. A useful utilisation test would match completed units to available shifts over the same quarter, then compare output with orders and dealer collections to see where the incremental production went.[7]
 
-Local manufacturing shifts attention from shipping schedules to supplier lead times, factory yields, parts availability and warranty service. Shorter journeys can release cash tied up in transit, but not if dealers receive vehicles faster than they sell them. The commercial test for Camaçari is the relationship between Brazilian output, local demand and cash collection.
+Local manufacturing shifts attention from shipping to supplier lead times, factory yields, parts and warranty service. Shorter journeys can release cash in transit, but slow dealer sell-through can keep that cash tied up in local channels. To evaluate Camaçari’s commercial progress, compare local output, actual retail sales and collections over the same period.
 
 ## 05 Cash conversion during expansion
 
@@ -143,13 +140,13 @@ Unit: RMB billion and percent; H1 2026 revenue held constant; illustrative sensi
 
 Source: [3] Base margin uses unrounded revenue and cost; margin shifts are illustrative.
 
-Three disclosures can change the outlook. First, compare gains in battery electric cars with losses in plug-in hybrids before committing production by model. Second, place the next geographic split for automotive contracts beside segment pretax profit to see how profitability holds up as overseas revenue grows. Third, compare local output in markets such as Brazil with retail sales, collections and group spending on long-lived assets to gauge how quickly expansion returns cash.
+Three measures are worth tracking. First, compare battery electric gains with plug-in hybrid losses and align production with sales. Second, monitor regional automotive contract revenue and adjusted segment pretax profit as distinct measures of market expansion and segment profitability. Third, match Brazilian production with local retail sales and collections over the same period to see whether demand absorbs new capacity. A Brazilian project payback calculation requires its own investment and incremental cash flows. Group operating cash and long-lived asset spending show the group’s capacity to fund expansion.
 
 If overseas sales and collections rise together, increasing output at existing plants is easier to evaluate than building the next stage ahead of demand. If shipments rise while retail sales or collections slow, model launches, dealer stocking and new capacity need separate decisions. The key question is whether growth reflects paying customers or more inventory moving into the supply chain.
 
 ## Scope and methodology
 
-This report draws on public disclosures. Vehicle categories follow BYD’s monthly filings; the automotive business refers to automobiles and related products, and other products. Geographic figures use the reporting boundaries and customer locations disclosed by BYD. Financial measures retain the issuer’s reporting currency, RMB; no currency translation is used. Sensitivities are the author’s calculations.
+This report draws on public disclosures. Vehicle categories follow BYD’s monthly filings; the automotive business refers to automobiles and related products, and other products. Geographic figures use the reporting boundaries and customer locations disclosed by BYD. Financial measures retain the issuer’s reporting currency, RMB; no currency translation is used. Sensitivities are the author’s calculations. Separately verifiable Brazilian project investment and incremental cash flows are unavailable in the evidence used here. The analysis covers local demand absorption and the group’s funding capacity.
 
 ## Sources
 
@@ -157,7 +154,7 @@ This report draws on public disclosures. Vehicle categories follow BYD’s month
 
 [2] [BYD Company Limited: 2025 Annual Report (A-share edition)](https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF). 2026-03-28. PDF pp. 29–30.
 
-[3] [BYD Company Limited: 2026 Interim Report (A-share edition)](https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF). 2026-08-29. PDF pp. 26, 150–151, 193–194.
+[3] [BYD Company Limited: 2026 Interim Report (A-share edition)](https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF). 2026-08-29. PDF pp. 26, 150–151, 192–194.
 
 [4] [BYD Company Limited: 2025 Interim Report (A-share edition)](https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF). 2025-08-30. PDF pp. 20–21.
 

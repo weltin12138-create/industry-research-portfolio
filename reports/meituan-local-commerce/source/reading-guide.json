@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "conclusions": [
+      "核心本地商业经营利润同比改善197.75亿元，毛利增加与费用下降分别贡献约56%和44%。",
+      "核心本地商业配送服务收入增加58.36亿元，约占分部收入增量的51.8%。",
+      "门店推广基准情景：2万元推广费、每笔新增核销贡献36元、无未计入费用的既有客额外让利时，至少需556笔真正新增订单。"
+    ],
+    "method": "研究方法 按同口径对比美团公开季度分部报表，以人民币建立相互独立的配送和门店核销模型；单笔假设并非实际披露。"
+  },
+  "en": {
+    "conclusions": [
+      "Gross profit and lower expenses contributed about 56% and 44% of the segment’s RMB19.78bn operating improvement.",
+      "Delivery services contributed RMB5.84bn, about 51.8% of the increase in segment sales.",
+      "Merchant baseline: RMB20,000 campaign cost and RMB36 per incremental order require 556 incremental orders, provided extra discounts for existing demand are already covered or zero."
+    ],
+    "method": "Method Compares published segment results on a consistent basis and models delivery and merchant redemptions separately in RMB; unit inputs are illustrative."
+  }
+}
