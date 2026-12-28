@@ -50,6 +50,13 @@ def verify(skip_companions=False):
             md_path=ROOT/'reports'/slug/('README.en.md' if lang=='en' else 'README.md')
             md=md_path.read_text(encoding='utf8')
             assert any(t=='meta' and a.get('name')=='research-source-sha256' and a.get('content')==hashlib.sha256(md_path.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for t,a in h.tags),('Markdown edition mismatch',slug,lang)
+            if any(r.get('literal_dollars') and r['slug']==slug for r in catalog):
+                # Monetary analysis treats dollar signs as currency, never as math delimiters.
+                assert not any('math' in a.get('class','').split() for _,a in h.tags),(slug,lang,'currency parsed as math')
+                from html import unescape
+                doc_text=unescape(' '.join(re.sub('<[^>]+>',' ',f.read_text(encoding='utf8')).split()))
+                for value in set(re.findall(r'(?:US|NT|S)?\$\s*\d[\d,.]*',md)):
+                    assert ''.join(value.split()) in ''.join(doc_text.split()),(slug,lang,'currency literal missing',value)
             assert len(re.findall(r'^## ',md,re.M))==h.count['h2']-3,(slug,lang,'chapter count')
             table_count=len(re.findall(r'^\s*\|\s*:?-{3,}',md,re.M))
             assert table_count==h.count['table'],(slug,lang,'table count',table_count,h.count['table'])

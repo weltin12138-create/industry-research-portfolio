@@ -16,7 +16,8 @@
     "excel": "sg-datacentre-power-model.xlsx",
     "updated_on": "2026-12-28",
     "table_style": "fine-grid",
-    "supplement_sheet": "Singapore"
+    "supplement_sheet": "Singapore",
+    "literal_dollars": true
   },
   {
     "slug": "california-grid-battery-economics",
@@ -35,7 +36,8 @@
     "excel": "california-battery-economics.xlsx",
     "updated_on": "2026-12-28",
     "table_style": "fine-grid",
-    "supplement_sheet": "California"
+    "supplement_sheet": "California",
+    "literal_dollars": true
   },
   {
     "slug": "china-public-fast-charging-economics",
@@ -54,7 +56,8 @@
     "excel": "china-public-fast-charging.xlsx",
     "updated_on": "2026-12-28",
     "table_style": "fine-grid",
-    "supplement_sheet": "China"
+    "supplement_sheet": "China",
+    "literal_dollars": true
   },
   {
     "slug": "intuitive-da-vinci-us",
@@ -90,7 +93,8 @@
     "search": "美团 Meituan 本地生活 到店 配送 到家 商户 外卖 单均贡献 核销 核心本地商业 运营效率",
     "excel": "meituan-local-commerce-model.xlsx",
     "table_style": "fine-grid",
-    "updated_on": "2026-12-28"
+    "updated_on": "2026-12-28",
+    "literal_dollars": true
   },
   {
     "slug": "microsoft-cloud-ai",
@@ -108,7 +112,8 @@
     "search": "Microsoft 微软 Azure 云 AI Copilot Agents and Infra 财报 资本开支 RPO 租赁 现金流",
     "excel": "microsoft-cloud-ai-model.xlsx",
     "table_style": "fine-grid",
-    "updated_on": "2026-12-28"
+    "updated_on": "2026-12-28",
+    "literal_dollars": true
   },
   {
     "slug": "tsmc-foundry-economics",
@@ -126,7 +131,8 @@
     "search": "半导体 公司 晶圆代工 台积电 台積電 TSMC 2nm foundry advanced nodes capital spending gross margin free cash flow Taiwan N2 HPC",
     "excel": "tsmc-foundry-economics-model.xlsx",
     "table_style": "fine-grid",
-    "updated_on": "2026-12-28"
+    "updated_on": "2026-12-28",
+    "literal_dollars": true
   },
   {
     "slug": "byd-new-energy-vehicles",
@@ -144,7 +150,8 @@
     "search": "比亚迪 BYD 新能源汽车 纯电动 插电混动 电动车 电动汽车 毛利率 新能源车 巴西 海外出口 分部盈利 Camaçari Brazil battery electric plug-in hybrids gross margin exports automotive 002594 1211",
     "excel": "byd-new-energy-vehicles-model.xlsx",
     "table_style": "fine-grid",
-    "updated_on": "2026-12-28"
+    "updated_on": "2026-12-28",
+    "literal_dollars": true
   },
   {
     "slug": "bytedance-enterprise",

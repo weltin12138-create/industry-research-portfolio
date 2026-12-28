@@ -381,7 +381,8 @@ def report(r,lang):
         rendered_md=re.sub(r'(?m)(?<=\S)\n(?=\[\d+\]\s)', '\n\n', md)
         for photo_url in (r['_credit']['license_url'],r['_credit']['source_url']):
             rendered_md=re.sub(r'(?<![<(])'+re.escape(photo_url)+r'(?=[。，；]|$)',lambda m: '<'+m[0]+'>',rendered_md,flags=re.M)
-        converted=subprocess.run([pandoc_bin,'--from=gfm','--to=html5','--wrap=none'],input=rendered_md,encoding='utf-8',capture_output=True,check=True).stdout
+        reader='gfm-tex_math_dollars' if r.get('literal_dollars') else 'gfm'
+        converted=subprocess.run([pandoc_bin,'--from='+reader,'--to=html5','--wrap=none'],input=rendered_md,encoding='utf-8',capture_output=True,check=True).stdout
         if re.search(r'<(?:script|iframe|object|embed|style)\b|\son\w+=',converted,re.I): raise ValueError(f'Active content in {mdpath}')
         # Use original h2/h3 and individual source anchors. Header/byline/resource links are presented in the reading header.
         start=re.search(r'(?:<p>(?:<a name="(?:user-content-)?section-\d+"></a>)+</p>\s*)*<h2\b',converted)
