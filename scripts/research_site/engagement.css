@@ -275,3 +275,7 @@ html[data-theme=dark] .report-metrics{
     animation:none;
   }
 }
+
+/* An intentionally quiet zero state; unknown stays distinct from a known zero. */
+.report-metrics [hidden]{display:none!important}
+.report-views-empty{color:var(--muted,var(--ink,currentColor))}

@@ -131,7 +131,7 @@ def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False):
         md=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
         source_meta=f'<meta name="research-source-sha256" content="{hashlib.sha256(md.read_bytes().replace(bytes((13,10)),bytes((10,)))).hexdigest()}">'
     js = f'<script defer src="{root}assets/nav.js"></script>'
-    if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4"><script defer src="{root}assets/engagement-config.js?v=metrics4"></script><script defer src="{root}assets/engagement.js?v=metrics4"></script>'
+    if not credits: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4-sync"><script defer src="{root}assets/engagement-config.js?v=metrics4-sync"></script><script defer src="{root}assets/engagement.js?v=metrics4-sync"></script>'
     if slug: source_meta+=f'<meta name="research-slug" content="{e(slug)}">'
     if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
     if not slug and not credits and not datasets: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'

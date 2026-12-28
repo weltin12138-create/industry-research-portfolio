@@ -60,6 +60,7 @@ def row(slug, lang):
     views_label = '阅读量：' if zh else 'Reads:'
     views_sep = '' if zh else ' '
     views_aria = '阅读量' if zh else 'Reads'
+    new_label = '新上线' if zh else 'New'
     like_label = '喜欢' if zh else 'Like'
     like_aria = '喜欢' if zh else 'Likes'
     fill_id, sheen_id = _heart_ids(slug, 'zh' if zh else 'en')
@@ -68,7 +69,7 @@ def row(slug, lang):
     return (
         f'<span class="report-metrics" data-report-metrics="{slug_attr}">'
         f'<span class="report-views" data-metric-views title="{na}" aria-label="{views_aria}: {na}">'
-        f'<span class="report-views-label">{views_label}</span>{views_sep}<span data-count>—</span>'
+        f'<span class="report-views-label">{views_label}</span>{views_sep}<span data-count>—</span><span class="report-views-empty" hidden>{new_label}</span>'
         '</span>'
         f'<button class="report-like" type="button" data-metric-like disabled aria-pressed="false" '
         f'title="{na}" aria-label="{like_aria}: {na}">'
