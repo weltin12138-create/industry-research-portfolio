@@ -1,0 +1,13 @@
+﻿Exhibit,Metric,Value,Unit,Locator
+Mobility Trip and bookings growth,Completed Mobility Trips,16,"%; Q3 2026 YoY, three stated measures",[1][3] First two are reported rounded growth rates; reported-dollar growth is calculated from bookings.
+Mobility Trip and bookings growth,Constant-currency bookings,17,"%; Q3 2026 YoY, three stated measures",[1][3] First two are reported rounded growth rates; reported-dollar growth is calculated from bookings.
+Mobility Trip and bookings growth,Reported USD bookings,17.53,"%; Q3 2026 YoY, three stated measures",[1][3] First two are reported rounded growth rates; reported-dollar growth is calculated from bookings.
+Mobility segment income per $100 of bookings,Q3 2025,7.42,USD; not profit per ride or commission,[1] Mobility segment operating income divided by Mobility bookings × 100.
+Mobility segment income per $100 of bookings,Q3 2026,8.0,USD; not profit per ride or commission,[1] Mobility segment operating income divided by Mobility bookings × 100.
+Genuinely new bookings needed for breakeven,4% contribution,125,USD m; author scenario,Author scenario: $5m fixed expense divided by direct contribution rate.
+Genuinely new bookings needed for breakeven,6% contribution,83.33,USD m; author scenario,Author scenario: $5m fixed expense divided by direct contribution rate.
+Genuinely new bookings needed for breakeven,8% contribution,62.5,USD m; author scenario,Author scenario: $5m fixed expense divided by direct contribution rate.
+Direct contribution before fixed program expense,75% incremental,4.5,USD m; 6% direct contribution; fixed cost 5,Author scenario; compare each with $5m incremental fixed expense.
+Direct contribution before fixed program expense,83.33% incremental,5,USD m; 6% direct contribution; fixed cost 5,Author scenario; compare each with $5m incremental fixed expense.
+Direct contribution before fixed program expense,90% incremental,5.4,USD m; 6% direct contribution; fixed cost 5,Author scenario; compare each with $5m incremental fixed expense.
+Direct contribution before fixed program expense,100% incremental,6,USD m; 6% direct contribution; fixed cost 5,Author scenario; compare each with $5m incremental fixed expense.

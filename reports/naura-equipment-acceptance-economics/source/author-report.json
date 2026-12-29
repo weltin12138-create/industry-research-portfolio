@@ -1,0 +1,646 @@
+{
+  "slug": "naura-equipment-acceptance-economics",
+  "author": "Weltin Shao",
+  "title_zh": "北方华创：半导体设备交付、验收与收款",
+  "title_en": "NAURA: semiconductor equipment delivery, acceptance and collection",
+  "cutoff_zh": "2026 年 12 月",
+  "cutoff_en": "December 2026",
+  "industry_zh": "半导体",
+  "industry_en": "Semiconductors",
+  "keywords_zh": [
+    "半导体设备",
+    "设备交付",
+    "客户验收",
+    "研发资本化",
+    "经营现金流"
+  ],
+  "keywords_en": [
+    "Semiconductor equipment",
+    "delivery",
+    "acceptance",
+    "capitalized R&D",
+    "operating cash flow"
+  ],
+  "takeaways_zh": [
+    "电子工艺装备类别上半年收入同比增长 25.86%，毛利率 39.75%，下降 1.95 个百分点。该类别还含真空新能源装备；披露不足以衡量半导体设备台数或单机利润。",
+    "前三季度销售商品、提供劳务收到的现金增加约 104 亿元，经营现金流由负转正。与此同时，9 月末存货比年初增加约 53 亿元，应收账款也上升。",
+    "研发转化应分别看资本化、转入无形资产与商业交付。2026 年上半年资本化研发支出 14.29 亿元，转为无形资产的仅 0.56 亿元；这两个数都不是新产品销售收入。"
+  ],
+  "takeaways_en": [
+    "Process equipment sales grew 25.86% in H1, with gross margin down 1.95 points to 39.75%. The category includes vacuum and new-energy equipment; it cannot establish semiconductor tool volumes or per-tool profits.",
+    "Cash received from goods and services rose about CNY10.4bn in the first nine months and operating cash turned positive. September inventory was nevertheless about CNY5.3bn above year-end, with trade receivables also higher.",
+    "Track capitalization, transfers to intangible assets and commercial deliveries separately. In H1 2026, CNY1.43bn of R&D was capitalized and CNY56m transferred to intangible assets. Neither number is product revenue."
+  ],
+  "method_zh": "对照产品收入、研发与现金流附注，再用独立设备批次示例测试验收和收款时间。",
+  "method_en": "Reconcile product sales, R&D and cash disclosures, then isolate acceptance and collections in a hypothetical equipment cohort.",
+  "sections": [
+    {
+      "heading_zh": "半导体设备业务在集团披露中的位置",
+      "heading_en": "Locating semiconductor equipment in group disclosures",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "半导体设备是北方华创电子工艺装备类别的重要业务；该类别还包含真空新能源装备。2026 年上半年电子工艺装备收入为 192.05 亿元，同比增加 25.86%；同期成本为 115.71 亿元，同比增 30.07%，毛利率为 39.75%，下降 1.95 个百分点。2025 年公司收购并并表芯源微，集团收入增幅不是原有设备组合的有机增长率。[1][2]",
+          "en": "Semiconductor tools are a major activity within NAURA’s electronic process equipment category, which also includes vacuum and new-energy equipment. H1 2026 category sales rose 25.86% to CNY19.20bn; costs rose 30.07% to CNY11.57bn. Gross margin fell 1.95 points to 39.75%. Kingsemi entered consolidation in 2025, so the reported group growth is not an organic measure for the original portfolio. [1][2]"
+        },
+        {
+          "type": "table",
+          "title_zh": "电子工艺装备类别收入与毛利",
+          "title_en": "Process equipment category sales and gross margin",
+          "source_zh": "[2] 第 21 页；2025 上半年毛利率由已披露变化倒算；上期成本未直接列示于该表。",
+          "source_en": "[2] p.21; prior gross margin derived from disclosed margin change; comparative cost not directly shown in this table.",
+          "unit_zh": "见指标、列名",
+          "headers_zh": [
+            "指标",
+            "上半年2025",
+            "上半年2026"
+          ],
+          "rows_zh": [
+            [
+              "装备类别收入（十亿元）",
+              "15.26",
+              "19.20"
+            ],
+            [
+              "类别成本（十亿元）",
+              "—",
+              "11.57"
+            ],
+            [
+              "毛利率（%）",
+              "41.70",
+              "39.75"
+            ],
+            [
+              "占合并收入（%）",
+              "94.53",
+              "95.25"
+            ]
+          ],
+          "unit_en": "As labeled",
+          "headers_en": [
+            "Metric",
+            "H1 2025",
+            "H1 2026"
+          ],
+          "rows_en": [
+            [
+              "Category sales (CNY bn)",
+              "15.26",
+              "19.20"
+            ],
+            [
+              "Category cost (CNY bn)",
+              "—",
+              "11.57"
+            ],
+            [
+              "Category margin (%)",
+              "41.70",
+              "39.75"
+            ],
+            [
+              "Share of group sales (%)",
+              "94.53",
+              "95.25"
+            ]
+          ]
+        },
+        {
+          "type": "bars",
+          "title_zh": "装备类别毛利率的同期变化",
+          "title_en": "Like-period category gross margins",
+          "source_zh": "[2] 第 21 页；非半导体设备独立毛利率。",
+          "source_en": "[2] p.21; not semiconductor-tools-only margins.",
+          "unit_zh": "%",
+          "labels_zh": [
+            "2025 上半年",
+            "2026 上半年"
+          ],
+          "values": [
+            41.7,
+            39.75
+          ],
+          "unit_en": "%",
+          "labels_en": [
+            "H1 2025",
+            "H1 2026"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "更贴近本篇业务的法人证据：主营半导体设备的北京北方华创微电子装备有限公司上半年收入 173.48 亿元、营业利润 37.99 亿元（[2] 第 28 页）。这是法人分项，不是集团对外收入或单一机型利润；不得与其他法人相加。公司披露若干新机型的规模供货及批量出货，但没有对应台数、验收金额与单机利润。[2]",
+          "en": "A closer operating-entity indicator is Beijing NAURA Microelectronics Equipment Co., Ltd., whose disclosed main business is semiconductor tools: H1 sales of CNY17.35bn and operating profit of CNY3.80bn ([2] p.28). These are legal-entity figures, not external consolidated sales or model-level profits; do not add them to other subsidiaries. Volume supply and batch shipments were described, but matching counts, accepted sales and per-tool margins were not reported. [2]"
+        },
+        {
+          "type": "p",
+          "zh": "10 月，公司公告完成混合键合设备企业诺合键维全部股权收购的工商变更，对价约 4.05 亿元；不能计入截至 9 月的设备营业收入。[4][5]",
+          "en": "In October the company reported completion of the ownership-registration change for hybrid-bonding tool developer Nuohe Jianwei, for CNY405m. This consideration is not equipment sales in the nine months through September. [4][5]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "集团利润仅作交付成本背景",
+      "heading_en": "Group performance as context for delivery costs",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026 年前三季度集团营收增加 41.66 亿元，毛利只增加约 11.07 亿元。若新增收入按去年同期毛利率贡献，可增加约 17.25 亿元毛利；当期毛利率下降抵消约 6.18 亿元。这个分解从两期收入和成本直接计算，不需要猜测某台设备的售价。[3] 下文仅为前三季度集团背景，不与上半年装备类别毛利率拼成趋势。",
+          "en": "In the first nine months of 2026, revenue rose CNY4.17bn and gross profit CNY1.11bn. Growth at the prior-period gross margin would have added CNY1.72bn; the lower current margin offset about CNY0.62bn. This arithmetic bridge uses group revenue and costs and needs no assumed tool price. [3] These nine-month group figures are context, not a time series with the H1 equipment-category margin."
+        },
+        {
+          "type": "table",
+          "title_zh": "集团利润与销售支持费用",
+          "title_en": "Group earnings and sales support costs",
+          "source_zh": "[3] 第 3、7 页。",
+          "source_en": "[3] pp.3, 7.",
+          "unit_zh": "见指标、列名",
+          "headers_zh": [
+            "人民币十亿元，另有注明除外",
+            "2025 前三季度",
+            "2026 前三季度"
+          ],
+          "rows_zh": [
+            [
+              "营业收入",
+              "27.30",
+              "31.47"
+            ],
+            [
+              "营业成本",
+              "16.00",
+              "19.06"
+            ],
+            [
+              "披露毛利率（%）",
+              "41.41",
+              "39.44"
+            ],
+            [
+              "销售费用",
+              "0.85",
+              "1.21"
+            ],
+            [
+              "研发费用",
+              "3.29",
+              "3.85"
+            ]
+          ],
+          "unit_en": "As labeled",
+          "headers_en": [
+            "CNY bn unless stated",
+            "9M 2025",
+            "9M 2026"
+          ],
+          "rows_en": [
+            [
+              "Revenue",
+              "27.30",
+              "31.47"
+            ],
+            [
+              "Cost of sales",
+              "16.00",
+              "19.06"
+            ],
+            [
+              "Reported margin (%)",
+              "41.41",
+              "39.44"
+            ],
+            [
+              "Selling expense",
+              "0.85",
+              "1.21"
+            ],
+            [
+              "R&D expense",
+              "3.29",
+              "3.85"
+            ]
+          ]
+        },
+        {
+          "type": "bars",
+          "title_zh": "同比毛利变化的两项贡献",
+          "title_en": "Two components of the year-on-year gross profit change",
+          "source_zh": "[3] 第 7 页；新旧收入差 × 旧毛利率，加新收入 × 毛利率差。",
+          "source_en": "[3] p.7; change in revenue × prior margin, plus current revenue × change in margin.",
+          "unit_zh": "人民币十亿元",
+          "labels_zh": [
+            "新增收入效应",
+            "毛利率变化效应",
+            "毛利净增"
+          ],
+          "values": [
+            1.7248935568973747,
+            -0.6176561105373747,
+            1.107237446360001
+          ],
+          "unit_en": "CNY bn",
+          "labels_en": [
+            "Sales growth",
+            "Margin change",
+            "Net change"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "公司解释，新品导入时零部件迭代增加成本，批量客户获得商业优惠；交付增长又带来销售及客户服务团队扩充。上述原因是管理层说明，未按产品量化。两种情况值得区分：试产成本能否随重复交付下降，以及大客户折扣是否在放量后仍持续存在。[3]",
+          "en": "Management attributes pressure to component changes during new-product qualification and discounts for high-volume buyers; selling and customer-service teams also grew. The company does not quantify each effect by product. Temporary validation costs could ease with repeats, whereas volume discounts might remain after the ramp. [3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "验收、开票和回款是不同环节",
+      "heading_en": "Acceptance, billing and collections are different events",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设备从备料、发运到确认收入，有几个不能互换的时间点。普通商品销售按控制权转移确认；根据产品和合同，依据可能是签收单，也可能是验收单。对少数满足特定条件的研发业务，客户在履约过程中控制设备，公司按投入法随进度确认。不能假设所有设备都得等最终验收，也不能按签约金额直接确认收入。[1][2]",
+          "en": "A tool passes through procurement, shipment, revenue recognition and cash collection on different dates. Goods are recognized on transfer of control, supported by delivery or acceptance documentation depending on the contract. Certain development arrangements in which the customer controls the equipment as it is created are recognized over time using an input measure. One acceptance rule does not fit all contracts. [1][2]"
+        },
+        {
+          "type": "p",
+          "zh": "2026 年 9 月末存货、应收账款、合同负债均高于上年末。存货含原料、在产品及其他类别，不等同于已发未验货；合同负债反映预收等履约义务，不是全部订单。采购批次与付款节奏必须按合同核对，三个科目的变化也不能简单相减当作经营现金流。[3]",
+          "en": "Inventory, receivables and contract liabilities all rose from year-end. Inventory includes materials and work in progress, not just pending acceptance. Contract liabilities reflect obligations on amounts received, not total backlog. Align purchase, delivery and payment dates by contract rather than treating changes in the three balances as a cash-flow bridge. [3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "周转项目余额",
+          "title_en": "Working capital balances",
+          "source_zh": "[3] 第 5–6 页；变动为期末减期初。",
+          "source_en": "[3] pp.5–6; closing less opening balance.",
+          "unit_zh": "见指标、列名",
+          "headers_zh": [
+            "人民币十亿元",
+            "2025.12.31",
+            "2026.09.30",
+            "变动"
+          ],
+          "rows_zh": [
+            [
+              "存货",
+              "28.63",
+              "33.90",
+              "5.27"
+            ],
+            [
+              "应收账款",
+              "8.22",
+              "9.04",
+              "0.82"
+            ],
+            [
+              "合同负债",
+              "4.29",
+              "5.30",
+              "1.01"
+            ]
+          ],
+          "unit_en": "As labeled",
+          "headers_en": [
+            "CNY bn",
+            "2025.12.31",
+            "2026.09.30",
+            "Change"
+          ],
+          "rows_en": [
+            [
+              "Inventory",
+              "28.63",
+              "33.90",
+              "5.27"
+            ],
+            [
+              "Trade receivables",
+              "8.22",
+              "9.04",
+              "0.82"
+            ],
+            [
+              "Contract liabilities",
+              "4.29",
+              "5.30",
+              "1.01"
+            ]
+          ]
+        },
+        {
+          "type": "bars",
+          "title_zh": "经营现金流由净流出转为净流入",
+          "title_en": "Operating cash flow moved from outflow to inflow",
+          "source_zh": "[3] 第 9 页；当期流量，不是期末余额。",
+          "source_en": "[3] p.9; period flows, not closing balances.",
+          "unit_zh": "人民币十亿元",
+          "labels_zh": [
+            "2025 前三季度",
+            "2026 前三季度"
+          ],
+          "values": [
+            -2.56643487921,
+            5.5908390238
+          ],
+          "unit_en": "CNY bn",
+          "labels_en": [
+            "9M 2025",
+            "9M 2026"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "同期销售商品、提供劳务收到的现金从 245.49 亿元增加到 349.13 亿元，经营活动现金净额从负 25.66 亿元升至正 55.91 亿元。收款可以来自以前确认的收入或以后交付的预收款。公司同时指出个别物料供应紧张影响部分订单交期；经营现金改善并不意味着所有订单已交付。[3]",
+          "en": "Cash collected from goods and services rose from CNY24.55bn to CNY34.91bn. Net operating cash moved from negative CNY2.57bn to positive CNY5.59bn. Receipts can settle earlier sales or fund future deliveries. Management also identified delays on some orders owing to shortages in particular materials; stronger cash is not evidence that all orders shipped. [3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "研发投入在哪一步形成资产，又在哪一步形成收入",
+      "heading_en": "When development spending becomes an asset rather than a sale",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025 年研发投入 72.77 亿元，其中 25.11 亿元资本化。资本化占比从 2024 年的 42.25% 降至 34.50%，并不说明研发项目成功率下降；它衡量的是符合会计确认条件的支出比例。利润表中的研发费用、当期研发总投入、开发支出的期末余额是三个不同数字。[1]",
+          "en": "NAURA spent CNY7.28bn on R&D in 2025 and capitalized CNY2.51bn. The capitalized share fell from 42.25% in 2024 to 34.50%. This is the share of spending meeting accounting criteria, not a success rate for research projects. Period R&D expenses, total investment and the closing development asset measure different things. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "研发支出的费用化与资本化",
+          "title_en": "Accounting for R&D spending",
+          "source_zh": "[2] 第 136 页；资本化率由未取整原始值计算。",
+          "source_en": "[2] p.136; share calculated before rounding.",
+          "unit_zh": "见指标、列名",
+          "headers_zh": [
+            "人民币十亿元，另有注明除外",
+            "2025 上半年",
+            "2026 上半年"
+          ],
+          "rows_zh": [
+            [
+              "研发投入",
+              "3.22",
+              "4.11"
+            ],
+            [
+              "费用化支出",
+              "2.08",
+              "2.68"
+            ],
+            [
+              "资本化支出",
+              "1.14",
+              "1.43"
+            ],
+            [
+              "资本化率（%）",
+              "35.45",
+              "34.81"
+            ]
+          ],
+          "unit_en": "As labeled",
+          "headers_en": [
+            "CNY bn unless stated",
+            "H1 2025",
+            "H1 2026"
+          ],
+          "rows_en": [
+            [
+              "Total R&D spending",
+              "3.22",
+              "4.11"
+            ],
+            [
+              "Expensed expenditure",
+              "2.08",
+              "2.68"
+            ],
+            [
+              "Capitalized expenditure",
+              "1.14",
+              "1.43"
+            ],
+            [
+              "Capitalized share (%)",
+              "35.45",
+              "34.81"
+            ]
+          ]
+        },
+        {
+          "type": "bars",
+          "title_zh": "上半年资本化支出与转入无形资产额",
+          "title_en": "Additions to development assets versus transfers out in H1 2026",
+          "source_zh": "[2] 第 136 页；当期流量，不代表同一批项目。",
+          "source_en": "[2] p.136; period flows that need not relate to the same projects.",
+          "unit_zh": "人民币十亿元",
+          "labels_zh": [
+            "资本化支出",
+            "转入无形资产"
+          ],
+          "values": [
+            1.4292707793,
+            0.05560713074
+          ],
+          "unit_en": "CNY bn",
+          "labels_en": [
+            "Additions",
+            "Transfers out"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "2026 年上半年期初开发支出 67.16 亿元，加本期资本化约 14.29 亿元，减转入无形资产约 0.56 亿元，得期末 80.89 亿元。9 月末开发支出升至 88.29 亿元。转入无形资产反映开发项目达到可使用状态，不表示设备已由客户验收或已复购。判断研发转化应进一步观察已披露的客户验证、规模供货、重复采购和相应利润。[2][3]",
+          "en": "Development assets began H1 2026 at CNY6.72bn. CNY1.43bn of additions less CNY56m transferred to intangible assets brought the balance to CNY8.09bn, rising to CNY8.83bn in September. A transfer means a development asset is ready for use; it does not establish customer acceptance or repeat purchases. Commercial conversion needs separate evidence on qualification, volume orders, repeats and profit. [2][3]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "同样的验收量，收款延迟如何影响现金",
+      "heading_en": "Same acceptances, different timing of cash",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "假设十台设备订单，每台不含税价格 1,000 万元。本期签约并收到 20% 预付款，发出八台，每台已付制造交付成本 600 万元，另付固定支持费 400 万元。此批合同验收时控制权转移，验收款 70% 到期，剩余 10% 延后支付；假定验收后的两段货款均为无条件收款权（仅等待时间），没有附加履约条件。区分验收台数与实际收款台数，均不得超过已发货量。",
+          "en": "Assume ten VAT-exclusive orders priced at CNY10m per tool. A 20% deposit is received at signing. Eight tools ship, with CNY6m cash production/delivery cost per tool and CNY4m fixed support costs paid this period. Control transfers on acceptance; 70% then becomes due and the last 10% is payable later. Assume both post-acceptance installments are unconditional rights to payment (only passage of time remains). Accepted and paid units are separate and cannot exceed shipments."
+        },
+        {
+          "type": "table",
+          "title_zh": "假设合同：验收与收款分开",
+          "title_en": "Illustration: acceptance and collections are separate",
+          "source_zh": "Weltin Shao 假设算例，非公司合同；现金减已付成本及支持费。",
+          "source_en": "Weltin Shao illustrative contracts, not company terms; cash collections less paid costs and support.",
+          "unit_zh": "见指标、列名",
+          "headers_zh": [
+            "人民币百万元",
+            "4 验 / 4 收",
+            "6 验 / 6 收",
+            "6 验 / 0 收"
+          ],
+          "rows_zh": [
+            [
+              "确认收入",
+              "40",
+              "60",
+              "60"
+            ],
+            [
+              "毛利",
+              "16",
+              "24",
+              "24"
+            ],
+            [
+              "现金流入",
+              "48",
+              "62",
+              "20"
+            ],
+            [
+              "本期净现金",
+              "−4",
+              "10",
+              "−32"
+            ],
+            [
+              "无条件应收余额",
+              "4",
+              "6",
+              "48"
+            ]
+          ],
+          "unit_en": "As labeled",
+          "headers_en": [
+            "CNY million",
+            "4 acc. / 4 paid",
+            "6 acc. / 6 paid",
+            "6 acc. / 0 paid"
+          ],
+          "rows_en": [
+            [
+              "Revenue",
+              "40",
+              "60",
+              "60"
+            ],
+            [
+              "Gross profit",
+              "16",
+              "24",
+              "24"
+            ],
+            [
+              "Collections",
+              "48",
+              "62",
+              "20"
+            ],
+            [
+              "Net cohort cash",
+              "−4",
+              "10",
+              "−32"
+            ],
+            [
+              "Unconditional receivables",
+              "4",
+              "6",
+              "48"
+            ]
+          ]
+        },
+        {
+          "type": "bars",
+          "title_zh": "同样验收六台，验收款未到账的差额",
+          "title_en": "Same six acceptances; installment timing changes cash",
+          "source_zh": "同表；仅验收款的实际到账台数变化。",
+          "source_en": "Same table; varies only the count of installments collected.",
+          "unit_zh": "人民币百万元",
+          "labels_zh": [
+            "6 验 / 6 收",
+            "6 验 / 0 收"
+          ],
+          "values": [
+            10.0,
+            -32.0
+          ],
+          "unit_en": "CNY million",
+          "labels_en": [
+            "6 accepted / 6 paid",
+            "6 accepted / 0 paid"
+          ]
+        },
+        {
+          "type": "p",
+          "zh": "六台验收时收入与毛利仍为 6,000 万元与 2,400 万元；若验收款由六台全收延至次期全收，本期净现金由正 1,000 万元变为负 3,200 万元，后续到账 4,200 万元（不计其他现金流）。本期至少收齐五台验收款才可平衡，模型按整台取整。若当前验收不足五台，收齐当期所有验收款也不能达到平衡。",
+          "en": "Six acceptances preserve CNY60m sales and CNY24m gross profit. If all six acceptance installments move to the following period, current net cash shifts from +CNY10m to −CNY32m, with CNY42m received later if fully settled, excluding other cash flows. Five fully paid acceptances are needed to cover current cash costs; the workbook rounds up to whole tools. With fewer acceptances, collecting all those installments cannot suffice."
+        },
+        {
+          "type": "p",
+          "zh": "在上述假设中，预收款形成单独合同义务；六台已验收但均未收验收款时，无条件应收余额 4,800 万元。实际分析应核验签收或验收单、付款期限、有无其他履约条件及到账单据。",
+          "en": "Deposits represent distinct contract obligations. With six accepted and zero installments collected, the modeled unconditional receivable is CNY48m. Review control-transfer documents, payment terms, remaining performance obligations and bank receipts in actual contracts."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "organization": "NAURA Technology Group",
+      "title": "NAURA 2025 Annual Report",
+      "title_zh": "北方华创 2025 年年度报告",
+      "published_date": "2026-04-18",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-18/d8a49b00-73bb-4a8f-b8dd-102e428f1bbe.PDF",
+      "page_or_section": "PDF pp. 10–11, 31–36, 142",
+      "primary_or_secondary": "Primary"
+    },
+    {
+      "id": 2,
+      "organization": "NAURA Technology Group",
+      "title": "NAURA 2026 Interim Report",
+      "title_zh": "北方华创 2026 年半年度报告",
+      "published_date": "2026-08-26",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-26/5b947dae-f3ad-4009-8874-248e9abff0fd.PDF",
+      "page_or_section": "PDF pp. 10, 19–21, 28, 78–79, 136",
+      "primary_or_secondary": "Primary"
+    },
+    {
+      "id": 3,
+      "organization": "NAURA Technology Group",
+      "title": "NAURA Third Quarter Report 2026",
+      "title_zh": "北方华创 2026 年第三季度报告",
+      "published_date": "2026-10-30",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-30/9c7b26ce-8152-48ac-ace6-9b7d4e7ad0b9.PDF",
+      "page_or_section": "PDF pp. 1–3, 5–9",
+      "primary_or_secondary": "Primary"
+    },
+    {
+      "id": 4,
+      "organization": "NAURA Technology Group",
+      "title": "NAURA related-party acquisition of Beijing Nuohe Jianwei Equipment: terms",
+      "title_zh": "北方华创关于收购北京诺合键维设备有限公司 100% 股权暨关联交易的公告",
+      "published_date": "2026-10-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF",
+      "page_or_section": "PDF pp. 1, 3",
+      "primary_or_secondary": "Primary"
+    },
+    {
+      "id": 5,
+      "organization": "NAURA Technology Group",
+      "title": "NAURA notice of completed change in registration for the acquisition",
+      "title_zh": "北方华创关于上述收购完成工商变更登记的公告",
+      "published_date": "2026-10-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641392.PDF",
+      "page_or_section": "PDF pp. 1",
+      "primary_or_secondary": "Primary"
+    }
+  ],
+  "cutoff_date": "2026-12",
+  "cover": "assets/cover-photo.jpg",
+  "color": "#496A79",
+  "pale": "#F4F6F6",
+  "cover_credit_zh": "Kristian Mølhave · CC BY 2.5",
+  "cover_credit_en": "Kristian Mølhave · CC BY 2.5",
+  "scope_zh": "对照产品收入、研发与现金流附注，再用独立设备批次示例测试验收和收款时间。",
+  "scope_en": "Reconcile product sales, R&D and cash disclosures, then isolate acceptance and collections in a hypothetical equipment cohort."
+}

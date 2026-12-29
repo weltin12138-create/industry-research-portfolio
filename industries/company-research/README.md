@@ -24,3 +24,18 @@
 | [瑞幸咖啡：大陆市场扩店与盈利](../../reports/luckin-mainland/README.md) | [中文](../../reports/luckin-mainland/README.md) · [English](../../reports/luckin-mainland/README.en.md) | [PDF 中文](../../output/luckin-mainland-report-zh.pdf) · [PDF English](../../output/luckin-mainland-report-en.pdf) · [Excel](../../output/luckin-mainland-model.xlsx) |
 
 [公司研究专题版下载](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [本批 SHA-256](../../output/COMPANY-SHA256SUMS.txt) · [地域和币种](regions.tsv).
+
+
+## 新增研究（2026年12月）
+
+### 43　开市客会员经济学：续费、升级与会员价值
+
+2026 财年全球高级会员占付费账户的 50.3%，贡献约 75.2% 的全球商品净销售额；较高消费家庭更可能自行选择升级，不能将差额直接归因于升级。
+
+[在线阅读](https://weltinresearch.cn/reports/costco-membership-warehouse-economics/) · [中文 PDF](../../output/costco-membership-warehouse-economics-report-zh.pdf) · [English PDF](../../output/costco-membership-warehouse-economics-report-en.pdf) · [Excel](../../output/costco-membership-warehouse-economics-model.xlsx) · [数据来源](../../reports/costco-membership-warehouse-economics/source_log.csv)
+
+### 48　优步网约车业务：司机供给与新增订单的盈利门槛
+
+2026 年第三季度，网约车出行笔数同比增长 16%，交易总额按不变汇率增长 17%，按报表美元增长约 18%。优步认为部分海外市场受司机供给制约，正在增加有针对性的供给投入。
+
+[在线阅读](https://weltinresearch.cn/reports/uber-platform-order-economics/) · [中文 PDF](../../output/uber-platform-order-economics-report-zh.pdf) · [English PDF](../../output/uber-platform-order-economics-report-en.pdf) · [Excel](../../output/uber-platform-order-economics-model.xlsx) · [数据来源](../../reports/uber-platform-order-economics/source_log.csv)

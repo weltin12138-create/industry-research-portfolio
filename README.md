@@ -296,3 +296,54 @@ Weltin Shao的个人研究作品集。以公司披露、监管文件和其他公
 - [Grab东南亚配送与出行](reports/grab/PHOTO-CREDIT.md)
 - [瑞幸咖啡：新加坡本地经营](reports/luckin-singapore/PHOTO-CREDIT.md)
 - [瑞幸咖啡：大陆市场扩店与盈利](reports/luckin-mainland/PHOTO-CREDIT.md)
+
+
+## 新增研究（2026年12月）
+
+### 42　阿斯麦在役设备服务与升级业务：需求、毛利与交付
+
+2025 年服务与现场选件收入 81.93 亿欧元，毛利 41.68 亿；服务毛利率从 48.2% 升至 50.9%，贡献了集团当年新增销售额的 38.6%。
+
+[在线阅读](https://weltinresearch.cn/reports/asml-lithography-installed-base/) · [中文 PDF](output/asml-lithography-installed-base-report-zh.pdf) · [English PDF](output/asml-lithography-installed-base-report-en.pdf) · [Excel](output/asml-lithography-installed-base-model.xlsx) · [数据来源](reports/asml-lithography-installed-base/source_log.csv)
+
+### 43　开市客会员经济学：续费、升级与会员价值
+
+2026 财年全球高级会员占付费账户的 50.3%，贡献约 75.2% 的全球商品净销售额；较高消费家庭更可能自行选择升级，不能将差额直接归因于升级。
+
+[在线阅读](https://weltinresearch.cn/reports/costco-membership-warehouse-economics/) · [中文 PDF](output/costco-membership-warehouse-economics-report-zh.pdf) · [English PDF](output/costco-membership-warehouse-economics-report-en.pdf) · [Excel](output/costco-membership-warehouse-economics-model.xlsx) · [数据来源](reports/costco-membership-warehouse-economics/source_log.csv)
+
+### 44　新加坡工商屋顶光伏：可开发容量、项目回报与安装商订单
+
+2026 年第三季度，新加坡私人部门并网光伏容量为 1,540.8 MWp。这是已装容量，包含不同类型场地，不是尚待开发的工商屋顶。
+
+[在线阅读](https://weltinresearch.cn/reports/singapore-commercial-rooftop-solar/) · [中文 PDF](output/singapore-commercial-rooftop-solar-report-zh.pdf) · [English PDF](output/singapore-commercial-rooftop-solar-report-en.pdf) · [Excel](output/singapore-commercial-rooftop-solar-model.xlsx) · [数据来源](reports/singapore-commercial-rooftop-solar/source_log.csv)
+
+### 45　新加坡公寓共享充电：设备需求、利用率与投资回收
+
+2026 年 11 月底，新加坡有 80,323 辆纯电动汽车，占同类汽车存量约 12.4%。新注册汽车中的电动车占比更高，但不能拿新增占比来推算某座公寓夜间会有多少车充电。
+
+[在线阅读](https://weltinresearch.cn/reports/singapore-condominium-ev-charging/) · [中文 PDF](output/singapore-condominium-ev-charging-report-zh.pdf) · [English PDF](output/singapore-condominium-ev-charging-report-en.pdf) · [Excel](output/singapore-condominium-ev-charging-model.xlsx) · [数据来源](reports/singapore-condominium-ev-charging/source_log.csv)
+
+### 46　中芯国际：晶圆产能、产品组合与扩产回报
+
+2026 年三季度，月末产能较二季度末增长约 1.8%，晶圆销量增长 5.7%。开工率回升与产品组合变化共同推高毛利率。
+
+[在线阅读](https://weltinresearch.cn/reports/smic-foundry-capacity-returns/) · [中文 PDF](output/smic-foundry-capacity-returns-report-zh.pdf) · [English PDF](output/smic-foundry-capacity-returns-report-en.pdf) · [Excel](output/smic-foundry-capacity-returns-model.xlsx) · [数据来源](reports/smic-foundry-capacity-returns/source_log.csv)
+
+### 47　北方华创：半导体设备交付、验收与收款
+
+电子工艺装备类别上半年收入同比增长 25.86%，毛利率 39.75%，下降 1.95 个百分点。该类别还含真空新能源装备；披露不足以衡量半导体设备台数或单机利润。
+
+[在线阅读](https://weltinresearch.cn/reports/naura-equipment-acceptance-economics/) · [中文 PDF](output/naura-equipment-acceptance-economics-report-zh.pdf) · [English PDF](output/naura-equipment-acceptance-economics-report-en.pdf) · [Excel](output/naura-equipment-acceptance-economics-model.xlsx) · [数据来源](reports/naura-equipment-acceptance-economics/source_log.csv)
+
+### 48　优步网约车业务：司机供给与新增订单的盈利门槛
+
+2026 年第三季度，网约车出行笔数同比增长 16%，交易总额按不变汇率增长 17%，按报表美元增长约 18%。优步认为部分海外市场受司机供给制约，正在增加有针对性的供给投入。
+
+[在线阅读](https://weltinresearch.cn/reports/uber-platform-order-economics/) · [中文 PDF](output/uber-platform-order-economics-report-zh.pdf) · [English PDF](output/uber-platform-order-economics-report-en.pdf) · [Excel](output/uber-platform-order-economics-model.xlsx) · [数据来源](reports/uber-platform-order-economics/source_log.csv)
+
+### 49　美国家庭安防订阅：有多少住户会为专业监控付费
+
+2026 年第三季度，美国约有 1.340 亿套有人居住的住宅。购买摄像头、安装报警设备与订阅专业监控是三件事，住宅总数不能当作付费用户数。
+
+[在线阅读](https://weltinresearch.cn/reports/us-home-security-subscriptions/) · [中文 PDF](output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](output/us-home-security-subscriptions-report-en.pdf) · [Excel](output/us-home-security-subscriptions-model.xlsx) · [数据来源](reports/us-home-security-subscriptions/source_log.csv)

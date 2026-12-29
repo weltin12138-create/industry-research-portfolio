@@ -1,0 +1,44 @@
+﻿id,metric,period,value,unit,source_or_formula
+WREVY,Approximate wafer revenue / 晶圆收入近似值,As per referenced inputs,2267.494544,USD million,REVY*WSY/100
+WASPY,Implied weighted wafer revenue per equivalent / 晶圆加权单片收入,As per referenced inputs,907.1919566787293,USD/wafer eq,WREVY*1000000/VOLY
+DUNITY,Cost-of-sales D&A per shipped wafer equivalent / 成本折旧摊销强度,As per referenced inputs,321.83127189218493,USD/wafer eq,DCY*1000000/VOLY
+AUTOREVY,Approx. industrial/automotive wafer revenue / 推算工业汽车收入,As per referenced inputs,269.83185073600004,USD million,WREVY*AUTOY/100
+WREVP,Approximate wafer revenue / 晶圆收入近似值,As per referenced inputs,2843.286248,USD million,REVP*WSP/100
+WASPP,Implied weighted wafer revenue per equivalent / 晶圆加权单片收入,As per referenced inputs,990.8664235344547,USD/wafer eq,WREVP*1000000/VOLP
+DUNITP,Cost-of-sales D&A per shipped wafer equivalent / 成本折旧摊销强度,As per referenced inputs,322.28528016253733,USD/wafer eq,DCP*1000000/VOLP
+AUTOREVP,Approx. industrial/automotive wafer revenue / 推算工业汽车收入,As per referenced inputs,469.14223092,USD million,WREVP*AUTOP/100
+WREVN,Approximate wafer revenue / 晶圆收入近似值,As per referenced inputs,3059.2464420000006,USD million,REVN*WSN/100
+WASPN,Implied weighted wafer revenue per equivalent / 晶圆加权单片收入,As per referenced inputs,1008.4265369849126,USD/wafer eq,WREVN*1000000/VOLN
+DUNITN,Cost-of-sales D&A per shipped wafer equivalent / 成本折旧摊销强度,As per referenced inputs,311.75274410675075,USD/wafer eq,DCN*1000000/VOLN
+AUTOREVN,Approx. industrial/automotive wafer revenue / 推算工业汽车收入,As per referenced inputs,590.4345633060001,USD million,WREVN*AUTON/100
+DREV,DREV sequential bridge,As per referenced inputs,184.44999999999982,USD million,REVN-REVP
+DDC,DDC sequential bridge,As per referenced inputs,20.962999999999965,USD million,DCN-DCP
+DOC,DOC sequential bridge,As per referenced inputs,-29.063000000000102,USD million,OCN-OCP
+DGP,DGP sequential bridge,As per referenced inputs,192.54999999999995,USD million,DREV-DDC-DOC
+UTILPP,UTILPP sequential bridge,As per referenced inputs,3.5999999999999943,pp,UTILN-UTILP
+CASHGAPA,Operating cash less long-lived asset purchases / 经营现金减长期资产购建,As per referenced inputs,-39869.604,CNY million,CFOA-CASHCAPA
+CASHGAPH,Operating cash less long-lived asset purchases / 经营现金减长期资产购建,As per referenced inputs,1034.8559999999998,CNY million,CFOH-CASHCAPH
+CASHGAPM,Operating cash less long-lived asset purchases / 经营现金减长期资产购建,As per referenced inputs,-516.2669999999998,CNY million,CFOM-CASHCAPM
+QLOW,Incremental shipments / 年销售片数,As per referenced inputs,13500.0,wafer eq/year,NAME*ULOW
+CASHLOW,Annual pre-tax project cash / 税前年项目现金,As per referenced inputs,4.35,USD million/year,QLOW*(PRICE-VC)/1000000-FIX-MAINT
+EBITLOW,Operating profit / 直线折旧后营业利润,As per referenced inputs,-1.25,USD million/year,QLOW*(PRICE-VC)/1000000-FIX-INIT/LIFE
+PVFA,Annuity factor / 年金现值系数,As per referenced inputs,6.710081398941448,factor,LIFE if DISC == 0 else (1-(1+DISC)**(-LIFE))/DISC
+NPVLOW,Project net present value / 净现值,As per referenced inputs,-30.811145914604705,USD million,CASHLOW*PVFA-INIT
+QMID,Incremental shipments / 年销售片数,As per referenced inputs,16200.0,wafer eq/year,NAME*UMID
+CASHMID,Annual pre-tax project cash / 税前年项目现金,As per referenced inputs,5.699999999999999,USD million/year,QMID*(PRICE-VC)/1000000-FIX-MAINT
+EBITMID,Operating profit / 直线折旧后营业利润,As per referenced inputs,0.09999999999999964,USD million/year,QMID*(PRICE-VC)/1000000-FIX-INIT/LIFE
+NPVMID,Project net present value / 净现值,As per referenced inputs,-21.752536026033752,USD million,CASHMID*PVFA-INIT
+QHIGH,Incremental shipments / 年销售片数,As per referenced inputs,17640.0,wafer eq/year,NAME*UHIGH
+CASHHIGH,Annual pre-tax project cash / 税前年项目现金,As per referenced inputs,6.42,USD million/year,QHIGH*(PRICE-VC)/1000000-FIX-MAINT
+EBITHIGH,Operating profit / 直线折旧后营业利润,As per referenced inputs,0.8200000000000003,USD million/year,QHIGH*(PRICE-VC)/1000000-FIX-INIT/LIFE
+NPVHIGH,Project net present value / 净现值,As per referenced inputs,-16.92127741879591,USD million,CASHHIGH*PVFA-INIT
+UNEED,Break-even NPV utilization / 现值盈亏平衡利用率,As per referenced inputs,1.2601965913138358,ratio,(INIT/PVFA+FIX+MAINT)*1000000/(NAME*(PRICE-VC))
+PMID,Break-even selling price at mid utilization / 中性开工下保本单价 (N/A without output / 无出货时不适用),As per referenced inputs,1200.1092173965753,USD/wafer eq,'N/A' if QMID == 0 else (VC+(INIT/PVFA+FIX+MAINT)*1000000/QMID)
+MAXCAP,Maximum upfront cost for zero NPV at 90% utilization / 中性开工可承受最高初始投资,As per referenced inputs,38.24746397396625,USD million,CASHMID*PVFA
+CASHGAPMY,9M25 coverage / 同期现金差额,As per referenced inputs,-29911.788999999997,CNY million,CFOMY-CASHCAPMY
+CFOBR,CFO improvement / 经营现金增加,As per referenced inputs,16337.943,CNY million,CFOM-CFOMY
+CAPBR,Lower cash asset purchases / 购建支出减少,As per referenced inputs,13057.578999999998,CNY million,CASHCAPMY-CASHCAPM
+GAPBR,Coverage improvement / 差额改善,As per referenced inputs,29395.521999999997,CNY million,CFOBR+CAPBR
+Q3GAP,Standalone Q3 coverage / 单三季度差额,As per referenced inputs,-1551.1229999999996,CNY million,CASHGAPM-CASHGAPH
+NPV0MID,0% rate at middle loading (comparison) / 中性负载零贴现率比较,As per referenced inputs,-3.000000000000007,USD million,CASHMID*LIFE-INIT
+BREAKEVENFEAS,Does loading alone suffice? 1=yes; 0=no / 单靠负载是否可行,As per referenced inputs,0,flag,(UNEED<=1)*1

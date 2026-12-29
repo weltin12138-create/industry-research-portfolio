@@ -1,0 +1,16 @@
+{
+  "creator": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+  "name": "LyftUberCar.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:LyftUberCar.jpg",
+  "src": "uber.jpg",
+  "context": {
+    "zh": "同时显示 Lyft 和 Uber 标识的网约车，2020 年拍摄。",
+    "en": "Rideshare car displaying both Lyft and Uber marks, photographed in 2020."
+  },
+  "original_sha256": "b8c14829d8c7fcac65db8515473b102dd4d1f41575f9812a733d77fb3c40c265",
+  "used_sha256": "e46a65a9a9942b9cd4e41e4573d7bb71cfc3ff19e34fbb39e7563a0062794fdc",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

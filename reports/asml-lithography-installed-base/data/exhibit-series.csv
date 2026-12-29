@@ -1,0 +1,14 @@
+﻿figure,title_zh,title_en,label_zh,label_en,value_as_displayed,unit_en,underlying_formula_value,source
+1,服务及升级占销售额的比重,Service and options share of sales,2024 全年,FY2024,23.0,%; compare years and nine-month periods separately,22.97782605465115,"[1][2] Annual results and interim statements, p. 2; line revenue divided by group sales."
+1,服务及升级占销售额的比重,Service and options share of sales,2025 全年,FY2025,25.1,%; compare years and nine-month periods separately,25.08012599755719,"[1][2] Annual results and interim statements, p. 2; line revenue divided by group sales."
+1,服务及升级占销售额的比重,Service and options share of sales,2025 前九个月,9M 2025,26.4,%; compare years and nine-month periods separately,26.40135603855472,"[1][2] Annual results and interim statements, p. 2; line revenue divided by group sales."
+1,服务及升级占销售额的比重,Service and options share of sales,2026 前九个月,9M 2026,28.7,%; compare years and nine-month periods separately,28.69428742345927,"[1][2] Annual results and interim statements, p. 2; line revenue divided by group sales."
+2,年度新增销售额来自哪里,Sources of incremental annual sales,系统,Systems,2705.6,€m; FY2025 less FY2024,2705.5999999999985,"[1] Annual report, p. 54; each line is the year-on-year difference."
+2,年度新增销售额来自哪里,Sources of incremental annual sales,服务与升级,Services and options,1698.8,€m; FY2025 less FY2024,1698.8000000000002,"[1] Annual report, p. 54; each line is the year-on-year difference."
+3,同口径自由现金流,Free cash flow on a consistent basis,2024 全年,FY2024,9083.1,€m; annual and nine-month comparisons are separate,9083.1,[1][2] Operating cash flow less PPE and intangible purchases.
+3,同口径自由现金流,Free cash flow on a consistent basis,2025 全年,FY2025,11027.3,€m; annual and nine-month comparisons are separate,11027.3,[1][2] Operating cash flow less PPE and intangible purchases.
+3,同口径自由现金流,Free cash flow on a consistent basis,2025 前九个月,9M 2025,87.4,€m; annual and nine-month comparisons are separate,87.4,[1][2] Operating cash flow less PPE and intangible purchases.
+3,同口径自由现金流,Free cash flow on a consistent basis,2026 前九个月,9M 2026,10059.5,€m; annual and nine-month comparisons are separate,10059.5,[1][2] Operating cash flow less PPE and intangible purchases.
+4,服务与现场选件收入递延情景下的毛利减少额,Gross profit deferred under service-and-options scenarios,5% 延期,5% deferred,208.4,"€m; sensitivity, not company guidance",208.385,[1] Author sensitivity: whole FY2025 service-and-options gross profit times assumed share deferred.
+4,服务与现场选件收入递延情景下的毛利减少额,Gross profit deferred under service-and-options scenarios,10% 延期,10% deferred,416.8,"€m; sensitivity, not company guidance",416.77,[1] Author sensitivity: whole FY2025 service-and-options gross profit times assumed share deferred.
+4,服务与现场选件收入递延情景下的毛利减少额,Gross profit deferred under service-and-options scenarios,15% 延期,15% deferred,625.2,"€m; sensitivity, not company guidance",625.155,[1] Author sensitivity: whole FY2025 service-and-options gross profit times assumed share deferred.

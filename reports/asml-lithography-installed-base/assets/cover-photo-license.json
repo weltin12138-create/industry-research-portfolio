@@ -1,0 +1,31 @@
+{
+  "creator": "A ansems",
+  "name": "ASML headquarters Veldhoven",
+  "license": "Public domain (author release)",
+  "url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+  "license_url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg#Licensing",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/archive/a/ae/20230210230359%21ASML_headquarters_Veldhoven.jpg",
+  "src": "asml-cover.jpg",
+  "date": "2008-05-22",
+  "context": {
+    "zh": "荷兰费尔德霍芬的阿斯麦总部",
+    "en": "ASML headquarters, Veldhoven, Netherlands"
+  },
+  "original_sha256": "5558304dbdf489675ba869b94fd2a35515d09a07c9b11deff7c7d92743270764",
+  "used_sha256": "5b69134123239b18374e5ce6b851fabaf9485e621228a501fc21a5ab53d19580",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "ASML headquarters Veldhoven",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+  "author": "A ansems",
+  "cropped_sha256": "5b69134123239b18374e5ce6b851fabaf9485e621228a501fc21a5ab53d19580",
+  "cover_sha256": "5b69134123239b18374e5ce6b851fabaf9485e621228a501fc21a5ab53d19580",
+  "cropped_dimensions": [
+    1440,
+    1080
+  ],
+  "context_zh": "荷兰费尔德霍芬的阿斯麦总部",
+  "context_en": "ASML headquarters, Veldhoven, Netherlands",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

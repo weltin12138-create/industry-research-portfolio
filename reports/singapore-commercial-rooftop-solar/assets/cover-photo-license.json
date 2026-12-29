@@ -1,0 +1,30 @@
+{
+  "src": "pv.jpg",
+  "name": "Solar Panels on Punggol HDB flats.jpg",
+  "creator": "Deoma12",
+  "date": "2019-06-23",
+  "context": {
+    "zh": "榜鹅组屋屋顶光伏，作为本地设备实景，不属于工商市场样本。",
+    "en": "Punggol public-housing solar array, shown for local context; not a commercial sample."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:Solar_Panels_on_Punggol_HDB_flats.jpg",
+  "original_sha256": "60d189a36ed76e8d21222847dd8ee081f42fc50e3e0b9affda4ffbe4aa38dec3",
+  "used_sha256": "e7d4745a08c2cdef63e42d8b08b3589595c850ba885ac5ce594d5441bb82e6b2",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "Solar Panels on Punggol HDB flats.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Solar_Panels_on_Punggol_HDB_flats.jpg",
+  "author": "Deoma12",
+  "cropped_sha256": "e7d4745a08c2cdef63e42d8b08b3589595c850ba885ac5ce594d5441bb82e6b2",
+  "cover_sha256": "e7d4745a08c2cdef63e42d8b08b3589595c850ba885ac5ce594d5441bb82e6b2",
+  "cropped_dimensions": [
+    1000,
+    750
+  ],
+  "context_zh": "榜鹅组屋屋顶光伏，作为本地设备实景，不属于工商市场样本。",
+  "context_en": "Punggol public-housing solar array, shown for local context; not a commercial sample.",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

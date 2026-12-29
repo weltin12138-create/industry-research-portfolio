@@ -1,0 +1,12 @@
+﻿Exhibit,Metric,Value,Unit,Locator
+Occupied base available for household segmentation,Owner-occupied,87.75,million units; Q3 2026,[1] Table 3; reported thousands converted to millions.
+Occupied base available for household segmentation,Renter-occupied,46.25,million units; Q3 2026,[1] Table 3; reported thousands converted to millions.
+One percentage point of fit has different effects,Owners +1 percentage point,877.49,thousand households; all other inputs fixed,"[1] Tenure base × 1%; a sensitivity, not observed net additions."
+One percentage point of fit has different effects,Renters +1 percentage point,462.51,thousand households; all other inputs fixed,"[1] Tenure base × 1%; a sensitivity, not observed net additions."
+Sales opportunities compared with installation capacity,Potential wins,1368,"first-year accounts; all-on-site scenario, before churn",Author scenario; the lesser of these constraints caps first-year gross activations.
+Sales opportunities compared with installation capacity,Installation capacity,1260,"first-year accounts; all-on-site scenario, before churn",Author scenario; the lesser of these constraints caps first-year gross activations.
+Higher churn reduces two-year net cash contribution,0.5% monthly churn,153.16,USD per initial activation; 24 months,"Author scenario; monthly surviving share × contribution, less upfront acquisition and installation cash."
+Higher churn reduces two-year net cash contribution,1% monthly churn,128.43,USD per initial activation; 24 months,"Author scenario; monthly surviving share × contribution, less upfront acquisition and installation cash."
+Higher churn reduces two-year net cash contribution,2% monthly churn,84.03,USD per initial activation; 24 months,"Author scenario; monthly surviving share × contribution, less upfront acquisition and installation cash."
+Acquisition ceiling for a 24-month payback,Standard,34.11,USD / initial activation; same scenario inputs,Author cohort cash model with month-end churn; not actual provider acquisition spend.
+Acquisition ceiling for a 24-month payback,Core,248.43,USD / initial activation; same scenario inputs,Author cohort cash model with month-end churn; not actual provider acquisition spend.

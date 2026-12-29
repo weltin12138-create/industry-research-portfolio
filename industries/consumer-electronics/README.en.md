@@ -14,3 +14,12 @@
 | [A Study of Robot Vacuum Globalization: Overseas Channels, Cleaning Performance and Operating Returns](../../reports/robot-vacuum-globalization/README.en.md) | [中文](../../reports/robot-vacuum-globalization/README.md) · [English](../../reports/robot-vacuum-globalization/README.en.md) | [Chinese PDF](../../output/robot-vacuum-globalization-report-zh.pdf) · [English PDF](../../output/robot-vacuum-globalization-report-en.pdf) · [Excel](../../output/robot_vacuum_globalization_evidence.xlsx) |
 | [A Study of Game Consoles and Handhelds: Hardware Sales, Content Ecosystems and Platform Economics](../../reports/gaming-consoles-platform-economics/README.en.md) | [中文](../../reports/gaming-consoles-platform-economics/README.md) · [English](../../reports/gaming-consoles-platform-economics/README.en.md) | [Chinese PDF](../../output/gaming-consoles-platform-economics-report-zh.pdf) · [English PDF](../../output/gaming-consoles-platform-economics-report-en.pdf) · [Excel](../../output/gaming_consoles_platform_economics_evidence.xlsx) |
 | [Precision Manufacturing and Bargaining Power in Consumer Electronics](../../reports/consumer-electronics-supply-chain/README.en.md) | [中文](../../reports/consumer-electronics-supply-chain/README.md) · [English](../../reports/consumer-electronics-supply-chain/README.en.md) | [Chinese PDF](../../output/consumer-electronics-supply-chain-report-zh.pdf) · [English PDF](../../output/consumer-electronics-supply-chain-report-en.pdf) · [Excel](../../output/consumer_electronics_supply_chain_evidence.xlsx) |
+
+
+## Additional research (December 2026)
+
+### 49　US home security subscriptions: sizing the market for professional monitoring
+
+The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions.
+
+[Read online](https://weltinresearch.cn/en/reports/us-home-security-subscriptions/) · [Chinese PDF](../../output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](../../output/us-home-security-subscriptions-report-en.pdf) · [Excel](../../output/us-home-security-subscriptions-model.xlsx) · [Sources](../../reports/us-home-security-subscriptions/source_log.csv)

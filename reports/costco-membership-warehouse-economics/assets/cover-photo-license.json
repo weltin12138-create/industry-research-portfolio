@@ -1,0 +1,31 @@
+{
+  "creator": "Chris Light",
+  "name": "Costco 9821",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Costco_9821.jpg",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Costco_9821.jpg",
+  "src": "costco-cover.jpg",
+  "date": "2025-09-11",
+  "context": {
+    "zh": "美国华盛顿州费德勒尔韦的开市客",
+    "en": "Costco, Federal Way, Washington, United States"
+  },
+  "original_sha256": "bd898d4b7777f2f36e55e431b6c03376b43ae83fc28372d66a1e08b7f1e9b639",
+  "used_sha256": "55cca42825076004fe90fbe1ace9a02c5fc8a4f4c5691b6bba8dffb8abd97e79",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "Costco 9821",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Costco_9821.jpg",
+  "author": "Chris Light",
+  "cropped_sha256": "55cca42825076004fe90fbe1ace9a02c5fc8a4f4c5691b6bba8dffb8abd97e79",
+  "cover_sha256": "55cca42825076004fe90fbe1ace9a02c5fc8a4f4c5691b6bba8dffb8abd97e79",
+  "cropped_dimensions": [
+    1500,
+    1000
+  ],
+  "context_zh": "美国华盛顿州费德勒尔韦的开市客",
+  "context_en": "Costco, Federal Way, Washington, United States",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

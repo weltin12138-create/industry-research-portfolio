@@ -1,0 +1,52 @@
+﻿id,metric,period,value,unit,source_or_formula
+DELREV,Revenue change / 收入增量,As per referenced inputs,4.165712722640002,CNY bn,REVN-REVY
+DELGP,Gross profit change / 毛利增量,As per referenced inputs,1.107237446360001,CNY bn,(REVN-COSTN)-(REVY-COSTY)
+MIXCT,Growth at prior gross margin / 原毛利率收入增量,As per referenced inputs,1.7248935568973747,CNY bn,(REVN-REVY)*(1-COSTY/REVY)
+MGRCT,Gross margin effect / 毛利率变化影响,As per referenced inputs,-0.6176561105373747,CNY bn,REVN*((1-COSTN/REVN)-(1-COSTY/REVY))
+CFOCH,Operating cash improvement / 经营现金增量,As per referenced inputs,8.157273903010001,CNY bn,CFON-CFOY
+INVCH,Inventory change / 存货变化,As per referenced inputs,5.2720523828199966,CNY bn,INVN-INVA
+ARCH,Receivables change / 应收变化,As per referenced inputs,0.8243872359999997,CNY bn,ARN-ARA
+CLCH,Contract liabilities change / 合同负债变化,As per referenced inputs,1.0102816189899997,CNY bn,CLN-CLA
+DEVCHK,Reconstructed half-year development balance / 开发支出重建,As per referenced inputs,8.089399219519999,CNY bn,DEVA+CARDHN-XFER
+EXCHECK,H1 total R&D from expenses and capitalization / 重建研发投入,As per referenced inputs,4.10646972123,CNY bn,EXRDHN+CARDHN
+RATEB,Share of R&D capitalized / 研发资本化率,As per referenced inputs,42.24705952644879,%,CARDB/INRDB*100
+EQSHB,Process equipment revenue share / 装备收入占比,As per referenced inputs,92.12562396936862,%,EQB/TOTB*100
+RATEA,Share of R&D capitalized / 研发资本化率,As per referenced inputs,34.50489303133089,%,CARDA/INRDA*100
+EQSHA,Process equipment revenue share / 装备收入占比,As per referenced inputs,93.33752181275462,%,EQA/TOTA*100
+RATEHP,Share of R&D capitalized / 研发资本化率,As per referenced inputs,35.44838291893021,%,CARDHP/INRDHP*100
+EQSHHP,Process equipment revenue share / 装备收入占比,As per referenced inputs,94.52733399842991,%,EQHP/TOTHP*100
+RATEHN,Share of R&D capitalized / 研发资本化率,As per referenced inputs,34.80534075073843,%,CARDHN/INRDHN*100
+EQSHHN,Process equipment revenue share / 装备收入占比,As per referenced inputs,95.25465116884735,%,EQHN/TOTHN*100
+SALELOW,Recognized revenue / 确认收入,As per referenced inputs,40,CNY million,ACCLOW*PRICE
+GROSSLOW,Gross profit / 毛利,As per referenced inputs,16,CNY million,ACCLOW*(PRICE-COST)
+CASHINLOW,Collections / 收款,As per referenced inputs,48.0,CNY million,ORD*PRICE*DEPOSIT+PAYLOW*PRICE*ACCPAY
+NETLOW,Cohort net cash / 本批净现金,As per referenced inputs,-4.0,CNY million,CASHINLOW-SHIP*COST-CASHFIX
+INVLOW,Delivered unaccepted inventory / 已发未验存货,As per referenced inputs,24,CNY million,(SHIP-ACCLOW)*COST
+LIABLOW,Unreleased customer deposits / 未释放预收款,As per referenced inputs,12.0,CNY million,(ORD-ACCLOW)*PRICE*DEPOSIT
+RECVLOW,Unconditional acceptance and final invoice receivables / 已验收无条件收款权余额,As per referenced inputs,4.0000000000000036,CNY million,ACCLOW*PRICE*(1-DEPOSIT-ACCPAY)+(ACCLOW-PAYLOW)*PRICE*ACCPAY
+SALEMID,Recognized revenue / 确认收入,As per referenced inputs,60,CNY million,ACCMID*PRICE
+GROSSMID,Gross profit / 毛利,As per referenced inputs,24,CNY million,ACCMID*(PRICE-COST)
+CASHINMID,Collections / 收款,As per referenced inputs,62.0,CNY million,ORD*PRICE*DEPOSIT+PAYMID*PRICE*ACCPAY
+NETMID,Cohort net cash / 本批净现金,As per referenced inputs,10.0,CNY million,CASHINMID-SHIP*COST-CASHFIX
+INVMID,Delivered unaccepted inventory / 已发未验存货,As per referenced inputs,12,CNY million,(SHIP-ACCMID)*COST
+LIABMID,Unreleased customer deposits / 未释放预收款,As per referenced inputs,8.0,CNY million,(ORD-ACCMID)*PRICE*DEPOSIT
+RECVMID,Unconditional acceptance and final invoice receivables / 已验收无条件收款权余额,As per referenced inputs,6.000000000000005,CNY million,ACCMID*PRICE*(1-DEPOSIT-ACCPAY)+(ACCMID-PAYMID)*PRICE*ACCPAY
+SALEHIGH,Recognized revenue / 确认收入,As per referenced inputs,80,CNY million,ACCHIGH*PRICE
+GROSSHIGH,Gross profit / 毛利,As per referenced inputs,32,CNY million,ACCHIGH*(PRICE-COST)
+CASHINHIGH,Collections / 收款,As per referenced inputs,76.0,CNY million,ORD*PRICE*DEPOSIT+PAYHIGH*PRICE*ACCPAY
+NETHIGH,Cohort net cash / 本批净现金,As per referenced inputs,24.0,CNY million,CASHINHIGH-SHIP*COST-CASHFIX
+INVHIGH,Delivered unaccepted inventory / 已发未验存货,As per referenced inputs,0,CNY million,(SHIP-ACCHIGH)*COST
+LIABHIGH,Unreleased customer deposits / 未释放预收款,As per referenced inputs,4.0,CNY million,(ORD-ACCHIGH)*PRICE*DEPOSIT
+RECVHIGH,Unconditional acceptance and final invoice receivables / 已验收无条件收款权余额,As per referenced inputs,8.000000000000007,CNY million,ACCHIGH*PRICE*(1-DEPOSIT-ACCPAY)+(ACCHIGH-PAYHIGH)*PRICE*ACCPAY
+ACCBE,Cash break-even accepted tools / 现金平衡验收台数,As per referenced inputs,4.571428571428571,tools,(SHIP*COST+CASHFIX-ORD*PRICE*DEPOSIT)/(PRICE*ACCPAY)
+EQGMHP,Prior period margin from rounded disclosed change / 由披露差额复原上期毛利率,As per referenced inputs,41.7,% (rounded basis),EQGMHN-EQGMDROP
+EQGPHN,Current category gross profit / 本期装备类别毛利,As per referenced inputs,7.633827656599999,CNY bn,EQHN-EQCOSTHN
+SALEDEF,Deferred receipts: recognized sales / 递延收款时收入,As per referenced inputs,60,CNY million,SALEMID
+GROSSDEF,Deferred receipts: gross profit / 递延收款时毛利,As per referenced inputs,24,CNY million,GROSSMID
+CASHINDEF,Deferred receipts: this-period collections / 延迟收款本期收现,As per referenced inputs,20.0,CNY million,ORD*PRICE*DEPOSIT+PAYDEF*PRICE*ACCPAY
+NETDEF,Deferred receipts: cohort net cash / 延迟收款批次净现金,As per referenced inputs,-32.0,CNY million,CASHINDEF-SHIP*COST-CASHFIX
+RECVDEF,Deferred receipts: unconditional receivables / 已验收无条件收款权余额,As per referenced inputs,48.00000000000001,CNY million,RECVMID+(PAYMID-PAYDEF)*PRICE*ACCPAY
+POSTPERIOD,Uncollected acceptance installments collected later / 次期收回验收尾款（若付清）,As per referenced inputs,42.0,CNY million,(ACCMID-PAYDEF)*PRICE*ACCPAY
+ACCBEWHOLE,Minimum fully paid whole units / 至少实收验收款的整台数,As per referenced inputs,5.0,tools,"ROUNDUP(MAX(0,ACCBE),0)"
+PAIDFEAS,Threshold feasible given accepted tools: 1=yes / 当前验收量能否满足收支平衡,As per referenced inputs,1,flag,(ACCBEWHOLE<=ACCMID)*1
+VALIDN,Consistency flag: 1=valid; 0=fix assumptions / 输入边界,As per referenced inputs,1,flag,(SHIP<=ORD)*(ACCLOW<=SHIP)*(ACCMID<=SHIP)*(ACCHIGH<=SHIP)*(PAYLOW<=ACCLOW)*(PAYMID<=ACCMID)*(PAYHIGH<=ACCHIGH)*(PAYDEF<=ACCMID)*((DEPOSIT+ACCPAY)<=1)

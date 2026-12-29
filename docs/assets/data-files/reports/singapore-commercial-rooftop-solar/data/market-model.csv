@@ -1,0 +1,36 @@
+﻿id,measure,unit,status,Conservative,Reference,Upside,model_rule
+area,Industrial + commercial net roof area,m²,Source-linked,9712000,9712000,9712000,=Evidence!C15+Evidence!C16
+density,Capacity per net usable square metre,kWp/m²,Illustrative input,0.17,0.19,0.21,"[0.17, 0.19, 0.21]"
+tam,Technical capacity reference incl. installed,MWp,Calculated,1651.0400000000002,1845.28,2039.52,=area*density/1000
+open,Open net kWp share: neither installed nor committed,fraction,Illustrative input,0.12,0.22,0.32,"[0.12, 0.22, 0.32]"
+fit,Commercial fit share of open net kWp,fraction,Illustrative input,0.45,0.6,0.75,"[0.45, 0.6, 0.75]"
+ready,Procurement-ready share of fit net kWp in 1 year,fraction,Illustrative input,0.1,0.16,0.22,"[0.1, 0.16, 0.22]"
+sam,Illustrative annual addressable capacity,MWp/year,Calculated,8.915616000000002,38.9723136,107.68665599999999,=tam*open*fit*ready
+leads,Unique prospect roofs reached per year,roofs/year,Illustrative input,30,60,90,"[30, 60, 90]"
+qualified,Quote-ready share of own leads,fraction,Illustrative input,0.3,0.45,0.55,"[0.3, 0.45, 0.55]"
+win,Win rate among qualified prospects,fraction,Illustrative input,0.2,0.3,0.4,"[0.2, 0.3, 0.4]"
+project,Average contracted size,MWp/roof,Illustrative input,0.2,0.35,0.5,"[0.2, 0.35, 0.5]"
+crew,Installation delivery capacity,MWp/year,Illustrative input,0.8,2,5,"[0.8, 2, 5]"
+som,Expected deliverable annual capacity,MWp/year,Calculated,0.36000000000000004,2,5,"=MIN(sam,leads*qualified*win*project,crew)"
+kw,Project DC rating,kWp,Illustrative input,350,350,350,"[350, 350, 350]"
+yieldh,First-year yield at delivered meter,kWh/kWp/year,Illustrative input,1100,1200,1300,"[1100, 1200, 1300]"
+selfc,Share used simultaneously on site,fraction,Illustrative input,0.55,0.75,0.9,"[0.55, 0.75, 0.9]"
+retail,Avoided energy-only purchase price,SGD/kWh,Illustrative input,0.19,0.23,0.27,"[0.19, 0.23, 0.27]"
+exportp,Volume-weighted export realization,SGD/kWh,Illustrative input,0.06,0.1,0.13,"[0.06, 0.1, 0.13]"
+epc,All-in installation cost,SGD/kWp,Illustrative input,1150,950,800,"[1150, 950, 800]"
+opex,Annual operating cost,SGD/kWp/year,Illustrative input,20,15,12,"[20, 15, 12]"
+inv,One major replacement cost in year 8,SGD,Illustrative input,30000,25000,20000,"[30000, 25000, 20000]"
+deg,Annual output degradation,fraction,Illustrative input,0.005,0.005,0.005,"[0.005, 0.005, 0.005]"
+discount,"Real discount rate, constant SGD",fraction,Illustrative input,0.06,0.06,0.06,"[0.06, 0.06, 0.06]"
+energy,First-year generated energy,kWh/year,Calculated,385000,420000,455000,=kw*yieldh
+capex,Upfront cash outlay,SGD,Calculated,402500,332500,280000,=kw*epc
+benefit,Annual energy benefit in year 1,SGD/year,Calculated,50627.5,82950.0,116480.0,=energy*(selfc*retail+(1-selfc)*exportp)
+cash,First-year operating cash surplus,SGD/year,Calculated,43627.5,77700.0,112280.0,=benefit-kw*opex
+pb,Simple payback at year-one cash,years,Calculated,9.22583233052547,4.2792792792792795,2.493765586034913,"=IF(cash<=0,""No positive cash"",capex/cash)"
+npv,15-year real unlevered NPV,SGD,Calculated,-11884.653087417057,383053.93692994874,765080.8240028454,=-capex+(benefit*(1-deg)^0-kw*opex)/(1+discount)^1+(benefit*(1-deg)^1-kw*opex)/(1+discount)^2+(benefit*(1-deg)^2-kw*opex)/(1+discount)^3+(benefit*(1-deg)^3-kw*opex)/(1+discount)^4+(benefit*(1-deg)^4-kw*opex)/(1+discount)^5+(benefit*(1-deg)^5-kw*opex)/(1+discount)^6+(benefit*(1-deg)^6-kw*opex)/(1+discount)^7+(benefit*(1-deg)^7-kw*opex-inv)/(1+discount)^8+(benefit*(1-deg)^8-kw*opex)/(1+discount)^9+(benefit*(1-deg)^9-kw*opex)/(1+discount)^10+(benefit*(1-deg)^10-kw*opex)/(1+discount)^11+(benefit*(1-deg)^11-kw*opex)/(1+discount)^12+(benefit*(1-deg)^12-kw*opex)/(1+discount)^13+(benefit*(1-deg)^13-kw*opex)/(1+discount)^14+(benefit*(1-deg)^14-kw*opex)/(1+discount)^15
+self5,Self-use needed for 5-year simple payback; read status,fraction or status,Calculated,Unattainable,0.5448717948717948,0.016483516483516543,"=IF(energy<=0,""No generation"",IF(retail<exportp,""Reverse spread: test Sensitivity"",IF(energy*exportp>=capex/5+kw*opex,""No extra self-use required"",IF(energy*retail<capex/5+kw*opex,""Unattainable"",IF(retail=exportp,""Unattainable"",((capex/5+kw*opex)/energy-exportp)/(retail-exportp))))))"
+sale,Indicative EPC turnover at installed price,SGD/year,Calculated,414000.00000000006,1900000,4000000,=som*1000*epc
+remaining,Legally usable whole years (1–15),years,Illustrative input,15,15,15,"[15, 15, 15]"
+exitcost,Additional removal/reinstatement cost at expiry,SGD,Illustrative input,0,0,0,"[0, 0, 0]"
+npvfive,"Five-year NPV, no exit cost or salvage",SGD,Calculated,-220723.9095717808,-8474.260363390691,188365.49048545095,=-capex+(benefit*(1-deg)^0-kw*opex)/(1+discount)^1+(benefit*(1-deg)^1-kw*opex)/(1+discount)^2+(benefit*(1-deg)^2-kw*opex)/(1+discount)^3+(benefit*(1-deg)^3-kw*opex)/(1+discount)^4+(benefit*(1-deg)^4-kw*opex)/(1+discount)^5
+tenurenpv,NPV to contract expiry incl. selected exit cost,SGD,Calculated,-11884.653087417057,383053.93692994874,765080.8240028454,"=IF(OR(remaining<1,remaining>15,remaining<>INT(remaining)),""Use whole years 1–15"",-capex-exitcost/(1+discount)^remaining+IF(remaining>=1,(benefit*(1-deg)^0-kw*opex)/(1+discount)^1,0)+IF(remaining>=2,(benefit*(1-deg)^1-kw*opex)/(1+discount)^2,0)+IF(remaining>=3,(benefit*(1-deg)^2-kw*opex)/(1+discount)^3,0)+IF(remaining>=4,(benefit*(1-deg)^3-kw*opex)/(1+discount)^4,0)+IF(remaining>=5,(benefit*(1-deg)^4-kw*opex)/(1+discount)^5,0)+IF(remaining>=6,(benefit*(1-deg)^5-kw*opex)/(1+discount)^6,0)+IF(remaining>=7,(benefit*(1-deg)^6-kw*opex)/(1+discount)^7,0)+IF(remaining>=8,(benefit*(1-deg)^7-kw*opex-inv)/(1+discount)^8,0)+IF(remaining>=9,(benefit*(1-deg)^8-kw*opex)/(1+discount)^9,0)+IF(remaining>=10,(benefit*(1-deg)^9-kw*opex)/(1+discount)^10,0)+IF(remaining>=11,(benefit*(1-deg)^10-kw*opex)/(1+discount)^11,0)+IF(remaining>=12,(benefit*(1-deg)^11-kw*opex)/(1+discount)^12,0)+IF(remaining>=13,(benefit*(1-deg)^12-kw*opex)/(1+discount)^13,0)+IF(remaining>=14,(benefit*(1-deg)^13-kw*opex)/(1+discount)^14,0)+IF(remaining>=15,(benefit*(1-deg)^14-kw*opex)/(1+discount)^15,0))"

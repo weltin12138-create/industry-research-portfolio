@@ -1,5 +1,165 @@
 [
   {
+    "slug": "us-home-security-subscriptions",
+    "industry": "consumer",
+    "number": "49",
+    "date": "2026-12-29",
+    "short": [
+      "美国家庭安防订阅：有多少住户会为专业监控付费",
+      "US home security subscriptions: sizing the market for professional monitoring"
+    ],
+    "desc": [
+      "2026 年第三季度，美国约有 1.340 亿套有人居住的住宅。购买摄像头、安装报警设备与订阅专业监控是三件事，住宅总数不能当作付费用户数。",
+      "The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions."
+    ],
+    "search": "us-home-security-subscriptions 专业监控 住宅存量 订阅服务 渠道覆盖 获客成本 现金回收 Professional monitoring Housing stock Subscriptions Channel reach Acquisition cost Cash payback",
+    "excel": "us-home-security-subscriptions-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "uber-platform-order-economics",
+    "industry": "company",
+    "number": "48",
+    "date": "2026-12-29",
+    "short": [
+      "优步网约车业务：司机供给与新增订单的盈利门槛",
+      "Uber Mobility: driver supply and the economics of incremental rides"
+    ],
+    "desc": [
+      "2026 年第三季度，网约车出行笔数同比增长 16%，交易总额按不变汇率增长 17%，按报表美元增长约 18%。优步认为部分海外市场受司机供给制约，正在增加有针对性的供给投入。",
+      "Mobility Trips rose 16% year over year in Q3 2026; bookings increased 17% at constant currency and about 18% in reported dollars. Uber attributed softness in some overseas markets to driver supply and increased targeted investment."
+    ],
+    "search": "uber-platform-order-economics 网约车 司机供给 出行订单 交易总额 经营利润 补贴回报 Ride-hailing Driver supply Trips Gross bookings Operating income Incentive returns",
+    "excel": "uber-platform-order-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "naura-equipment-acceptance-economics",
+    "industry": "semi",
+    "number": "47",
+    "date": "2026-12-29",
+    "short": [
+      "北方华创：半导体设备交付、验收与收款",
+      "NAURA: semiconductor equipment delivery, acceptance and collection"
+    ],
+    "desc": [
+      "电子工艺装备类别上半年收入同比增长 25.86%，毛利率 39.75%，下降 1.95 个百分点。该类别还含真空新能源装备；披露不足以衡量半导体设备台数或单机利润。",
+      "Process equipment sales grew 25.86% in H1, with gross margin down 1.95 points to 39.75%. The category includes vacuum and new-energy equipment; it cannot establish semiconductor tool volumes or per-tool profits."
+    ],
+    "search": "naura-equipment-acceptance-economics 半导体设备 设备交付 客户验收 研发资本化 经营现金流 Semiconductor equipment delivery acceptance capitalized R&D operating cash flow",
+    "excel": "naura-equipment-acceptance-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "smic-foundry-capacity-returns",
+    "industry": "semi",
+    "number": "46",
+    "date": "2026-12-29",
+    "short": [
+      "中芯国际：晶圆产能、产品组合与扩产回报",
+      "SMIC: wafer capacity, sales mix and the return on expansion"
+    ],
+    "desc": [
+      "2026 年三季度，月末产能较二季度末增长约 1.8%，晶圆销量增长 5.7%。开工率回升与产品组合变化共同推高毛利率。",
+      "Quarter-end monthly capacity rose about 1.8% in Q3 2026, while wafer shipments rose 5.7%. Utilization and sales mix both supported gross margin."
+    ],
+    "search": "smic-foundry-capacity-returns 晶圆代工 产能利用率 产品组合 折旧 资本开支 Foundry utilization wafer mix depreciation capital spending",
+    "excel": "smic-foundry-capacity-returns-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "singapore-condominium-ev-charging",
+    "industry": "energy",
+    "number": "45",
+    "date": "2026-12-29",
+    "short": [
+      "新加坡公寓共享充电：设备需求、利用率与投资回收",
+      "Shared EV charging in Singapore condominiums: equipment demand, utilization and payback"
+    ],
+    "desc": [
+      "2026 年 11 月底，新加坡有 80,323 辆纯电动汽车，占同类汽车存量约 12.4%。新注册汽车中的电动车占比更高，但不能拿新增占比来推算某座公寓夜间会有多少车充电。",
+      "At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4% of the car fleet. The much higher share among newly registered cars cannot predict overnight demand at a particular condo."
+    ],
+    "search": "singapore-condominium-ev-charging 私宅公寓 共享充电 交流充电桩 管理委员会 利用率 设备采购 Condominiums Shared charging AC charge points Strata management Utilization Equipment procurement",
+    "excel": "singapore-condominium-ev-charging-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "singapore-commercial-rooftop-solar",
+    "industry": "energy",
+    "number": "44",
+    "date": "2026-12-29",
+    "short": [
+      "新加坡工商屋顶光伏：可开发容量、项目回报与安装商订单",
+      "Singapore’s commercial and industrial rooftop solar market: capacity, returns and the installer’s order book"
+    ],
+    "desc": [
+      "2026 年第三季度，新加坡私人部门并网光伏容量为 1,540.8 MWp。这是已装容量，包含不同类型场地，不是尚待开发的工商屋顶。",
+      "Private-sector grid-connected solar reached 1,540.8 MWp in Q3 2026. This is installed capacity across siting types, not unbuilt commercial roofs."
+    ],
+    "search": "singapore-commercial-rooftop-solar 工商屋顶 分布式光伏 现场自用 余电结算 项目现金流 安装商 Commercial rooftops Industrial rooftops Solar PV Self-consumption Export settlement Installation contractors",
+    "excel": "singapore-commercial-rooftop-solar-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "costco-membership-warehouse-economics",
+    "industry": "company",
+    "number": "43",
+    "date": "2026-12-29",
+    "short": [
+      "开市客会员经济学：续费、升级与会员价值",
+      "Costco membership economics: retention, upgrades and member value"
+    ],
+    "desc": [
+      "2026 财年全球高级会员占付费账户的 50.3%，贡献约 75.2% 的全球商品净销售额；较高消费家庭更可能自行选择升级，不能将差额直接归因于升级。",
+      "Executive accounts were 50.3% of global paid memberships and generated about 75.2% of worldwide net merchandise sales in FY2026; heavier shoppers self-select into the tier."
+    ],
+    "search": "costco-membership-warehouse-economics 会员经济学 续费率 高级会员 会费确认 购物奖励 会员贡献 Membership economics Renewal Executive tier Fee recognition Rewards Member contribution",
+    "excel": "costco-membership-warehouse-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "asml-lithography-installed-base",
+    "industry": "semi",
+    "number": "42",
+    "date": "2026-12-29",
+    "short": [
+      "阿斯麦在役设备服务与升级业务：需求、毛利与交付",
+      "ASML installed-base services and upgrades: demand, margin and delivery"
+    ],
+    "desc": [
+      "2025 年服务与现场选件收入 81.93 亿欧元，毛利 41.68 亿；服务毛利率从 48.2% 升至 50.9%，贡献了集团当年新增销售额的 38.6%。",
+      "FY2025 service and field option sales were €8.193bn, with €4.168bn gross profit. The line’s margin rose from 48.2% to 50.9%, and its sales growth accounted for 38.6% of the group’s incremental sales."
+    ],
+    "search": "asml-lithography-installed-base 在役设备 现场选件 设备维保 生产率升级 毛利率 交付排期 Installed base Field options Maintenance Productivity upgrades Gross margin Delivery timing",
+    "excel": "asml-lithography-installed-base-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "singapore-data-centre-power",
     "industry": "energy",
     "number": "41",

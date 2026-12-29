@@ -1,0 +1,25 @@
+﻿measure,stat_period,value,unit,source_id,scope
+Resident households,2025,1487100,households,5,Resident-household survey; excludes nonresident-only households
+Condo or other apartments,2025,17.9,%,5,"Share of resident households, not parking bays"
+HDB housing,2025,77.2,%,5,Share of resident households
+Electric cars,2024-12-31,26225,cars,1,Battery electric; excludes taxis and PHEVs
+Electric cars,2025-12-31,49110,cars,1,Stock
+Electric cars,2026-06-30,66005,cars,1,Stock
+Electric cars,2026-11-30,80323,cars,1,Stock
+All cars,2026-11-30,648481,cars,1,Same vehicle class
+New cars registered: electric,2025,45,%,3,Approximate share of flow
+New cars registered: electric,2026H1,63,%,3,Approximate share of flow
+Total charging points,2026-03,30500,points,2,Rounded
+Publicly accessible,2026-03,12100,points,2,Access-based
+Private,2026-03,18400,points,2,"Includes landed homes, fleet premises and condos"
+Total charging points,2026-04,31400,points,2,Rounded
+Publicly accessible,2026-04,12300,points,2,Access-based
+Private,2026-04,19100,points,2,"Includes landed homes, fleet premises and condos"
+Total charging points,2026-08,34700,points,2,Rounded
+Publicly accessible,2026-08,12600,points,2,Access-based
+Private,2026-08,22100,points,2,"Includes landed homes, fleet premises and condos"
+"2030 target, all points",2030,60000,points,4,Policy target by premises
+"2030 target, public carparks",2030,40000,points,4,"Location-based, not same as publicly accessible"
+"2030 target, private premises",2030,20000,points,4,Includes more than condos
+ECCG ceiling,through 2026-12-31 or exhaustion,3500,chargers,6,"Programme limit, not commitments outstanding"
+ECCG parking-space limit,scheme terms,1,%,6,"Grant eligibility only, rounded up per site"

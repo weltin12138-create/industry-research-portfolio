@@ -1,0 +1,57 @@
+﻿id,metric,period,value,unit,source_or_formula
+REVY,Revenue / 营业收入,9M 2025,27.30137965681,CNY bn,[3] p.7
+REVN,Revenue / 营业收入,9M 2026,31.46709237945,CNY bn,[3] p.7
+COSTY,Operating cost / 营业成本,9M 2025,15.99671776582,CNY bn,[3] p.7
+COSTN,Operating cost / 营业成本,9M 2026,19.0551930421,CNY bn,[3] p.7
+SLSY,Selling expense / 销售费用,9M 2025,0.85319574051,CNY bn,[3] p.7
+SLSN,Selling expense / 销售费用,9M 2026,1.20623932854,CNY bn,[3] p.7
+RDEXY,R&D expense / 研发费用,9M 2025,3.28527827971,CNY bn,[3] p.7
+RDEXN,R&D expense / 研发费用,9M 2026,3.85054746459,CNY bn,[3] p.7
+CFOY,Net operating cash / 经营现金净额,9M 2025,-2.56643487921,CNY bn,[3] p.9
+CFON,Net operating cash / 经营现金净额,9M 2026,5.5908390238,CNY bn,[3] p.9
+RCPTY,Receipts from goods/services / 销售商品提供劳务收现,9M 2025,24.54890976401,CNY bn,[3] p.9
+RCPTN,Receipts from goods/services / 销售商品提供劳务收现,9M 2026,34.91302198967,CNY bn,[3] p.9
+GMY,Reported gross margin / 毛利率,9M 2025,41.41,%,[3] p.3
+GMN,Reported gross margin / 毛利率,9M 2026,39.44,%,[3] p.3
+RDIN,Total R&D input / 研发投入总额,9M 2026,5.427,CNY bn,[3] p.2
+PARENTN,Attributable profit / 归母净利,9M 2026,5.39195380741,CNY bn,[3] p.1
+INVA,Inventory / 存货,2025-12-31,28.6270371391,CNY bn,[3] p.5
+INVN,Inventory / 存货,2026-09-30,33.89908952192,CNY bn,[3] p.5
+ARA,Trade receivables / 应收账款,2025-12-31,8.21696669136,CNY bn,[3] p.5
+ARN,Trade receivables / 应收账款,2026-09-30,9.04135392736,CNY bn,[3] p.5
+CLA,Contract liabilities / 合同负债,2025-12-31,4.29095931495,CNY bn,[3] p.6
+CLN,Contract liabilities / 合同负债,2026-09-30,5.30124093394,CNY bn,[3] p.6
+DEVA,Development expenditure balance / 开发支出余额,2025-12-31,6.71573557096,CNY bn,[3] p.5
+DEVN,Development expenditure balance / 开发支出余额,2026-09-30,8.82947832103,CNY bn,[3] p.5
+EQHP,Electronic process equipment sales / 电子工艺装备,H1 2025,15.25817327456,CNY bn,[2] p.21
+EQHN,Electronic process equipment sales / 电子工艺装备,H1 2026,19.2046873298,CNY bn,[2] p.21
+CMPHP,Electronic component sales / 电子元器件,H1 2025,0.86755484805,CNY bn,[2] p.21
+CMPHN,Electronic component sales / 电子元器件,H1 2026,0.91515761319,CNY bn,[2] p.21
+TOTHP,Consolidated sales / 总营收,H1 2025,16.14154618474,CNY bn,[2] p.21
+TOTHN,Consolidated sales / 总营收,H1 2026,20.16141689056,CNY bn,[2] p.21
+INRDHP,R&D input / 研发投入,H1 2025,3.21825863013,CNY bn,[2] p.136
+INRDHN,R&D input / 研发投入,H1 2026,4.10646972123,CNY bn,[2] p.136
+CARDHP,Capitalized R&D expenditure / 资本化研发支出,H1 2025,1.14082064253,CNY bn,[2] p.136
+CARDHN,Capitalized R&D expenditure / 资本化研发支出,H1 2026,1.4292707793,CNY bn,[2] p.136
+EXRDHP,Expensed R&D expenditure / 费用化研发支出,H1 2025,2.0774379876,CNY bn,[2] p.136
+EXRDHN,Expensed R&D expenditure / 费用化研发支出,H1 2026,2.67719894193,CNY bn,[2] p.136
+INRDB,R&D spending / 研发投入,FY2024 adjusted,5.40104916552,CNY bn,[1] p.36
+INRDA,R&D spending / 研发投入,FY2025,7.27714961281,CNY bn,[1] p.36
+CARDB,Capitalized R&D / 研发资本化,FY2024 adjusted,2.28178445601,CNY bn,[1] p.36
+CARDA,Capitalized R&D / 研发资本化,FY2025,2.51097268963,CNY bn,[1] p.36
+EQB,Equipment sales / 装备收入,FY2024 adjusted,27.70665258482,CNY bn,[1] p.31
+EQA,Equipment sales / 装备收入,FY2025,36.73121988881,CNY bn,[1] p.31
+CMPB,Component sales / 元器件收入,FY2024 adjusted,2.3248119683,CNY bn,[1] p.31
+CMPA,Component sales / 元器件收入,FY2025,2.57927789107,CNY bn,[1] p.31
+TOTB,Consolidated sales / 总收入,FY2024 adjusted,30.07486016489,CNY bn,[1] p.31
+TOTA,Consolidated sales / 总收入,FY2025,39.35311241978,CNY bn,[1] p.31
+XFER,Development cost moved to intangible assets / 转入无形资产,H1 2026,0.05560713074,CNY bn,[2] p.136
+DEVH,Development expenditure balance / 开发支出期末余额,2026-06-30,8.08939921952,CNY bn,[2] p.136
+ACQ,Consideration for entire equity interest / 收购全部股权对价,October 2026 after Q3 close,404.5607,CNY million,[5] p.1
+EQCOSTHN,Electronic process equipment cost / 电子工艺装备成本,H1 2026,11.5708596732,CNY bn,[2] p.21
+EQGMHN,Electronic process equipment reported GP margin / 电子工艺装备毛利率,H1 2026,39.75,%,[2] p.21
+EQGMDROP,Equipment GP margin change / 装备毛利率同比变化,H1 2026,-1.95,pp,[2] p.21
+EQGROWTH,Equipment sales growth / 装备收入同比,H1 2026,25.86,%,[2] p.21
+EQCGROWTH,Equipment cost growth / 装备成本同比,H1 2026,30.07,%,[2] p.21
+SUBREV,Beijing NAURA Microelectronics Equipment Ltd. revenue / 北京北方华创微电子装备有限公司营收,H1 2026,17.34776581524,CNY bn,[2] p.28
+SUBOP,Same entity operating profit / 上述法人营业利润,H1 2026,3.79891323874,CNY bn,[2] p.28

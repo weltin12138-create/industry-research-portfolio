@@ -24,3 +24,18 @@ The reports provide company business analysis with explicit geography, original 
 | [Luckin Coffee: Mainland China Expansion and Profitability](../../reports/luckin-mainland/README.en.md) | [中文](../../reports/luckin-mainland/README.md) · [English](../../reports/luckin-mainland/README.en.md) | [PDF 中文](../../output/luckin-mainland-report-zh.pdf) · [PDF English](../../output/luckin-mainland-report-en.pdf) · [Excel](../../output/luckin-mainland-model.xlsx) |
 
 [Company Research release](https://github.com/weltin12138-create/industry-research-portfolio/releases/tag/company-research-2026-12-25) · [Checksums](../../output/COMPANY-SHA256SUMS.txt) · [Scope and currencies](regions.tsv).
+
+
+## Additional research (December 2026)
+
+### 43　Costco membership economics: retention, upgrades and member value
+
+Executive accounts were 50.3% of global paid memberships and generated about 75.2% of worldwide net merchandise sales in FY2026; heavier shoppers self-select into the tier.
+
+[Read online](https://weltinresearch.cn/en/reports/costco-membership-warehouse-economics/) · [Chinese PDF](../../output/costco-membership-warehouse-economics-report-zh.pdf) · [English PDF](../../output/costco-membership-warehouse-economics-report-en.pdf) · [Excel](../../output/costco-membership-warehouse-economics-model.xlsx) · [Sources](../../reports/costco-membership-warehouse-economics/source_log.csv)
+
+### 48　Uber Mobility: driver supply and the economics of incremental rides
+
+Mobility Trips rose 16% year over year in Q3 2026; bookings increased 17% at constant currency and about 18% in reported dollars. Uber attributed softness in some overseas markets to driver supply and increased targeted investment.
+
+[Read online](https://weltinresearch.cn/en/reports/uber-platform-order-economics/) · [Chinese PDF](../../output/uber-platform-order-economics-report-zh.pdf) · [English PDF](../../output/uber-platform-order-economics-report-en.pdf) · [Excel](../../output/uber-platform-order-economics-model.xlsx) · [Sources](../../reports/uber-platform-order-economics/source_log.csv)

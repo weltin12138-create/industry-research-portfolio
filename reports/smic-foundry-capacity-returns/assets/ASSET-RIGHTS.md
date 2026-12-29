@@ -1,0 +1,1 @@
+Cover: Lhzss8 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source: https://commons.wikimedia.org/wiki/File:SMIC%EF%BC%8CShenzhen_Factory.jpg. Cover image scaled proportionally and re-encoded; original image license continues to apply. SMIC’s Pingshan site in Shenzhen, January 2022.

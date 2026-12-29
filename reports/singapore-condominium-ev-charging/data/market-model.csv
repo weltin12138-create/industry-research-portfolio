@@ -1,0 +1,48 @@
+﻿id,measure,unit,status,Conservative,Reference,Upside,model_rule
+hh,Resident households in condos/other apartments,households,Source-linked,266190.89999999997,266190.89999999997,266190.89999999997,=Evidence!C2*Evidence!C3/100
+bev,Share with a battery car (one per adopting household),fraction,Illustrative input,0.04,0.08,0.12,"[0.04, 0.08, 0.12]"
+onsite,Share primarily charging on site,fraction,Illustrative input,0.45,0.65,0.8,"[0.45, 0.65, 0.8]"
+demand,On-site delivered energy per active car,kWh/day,Illustrative input,5,6,7,"[5, 6, 7]"
+ppe,Design throughput per shared point (assumption),kWh/day,Illustrative input,30,34,40,"[30, 34, 40]"
+tam,Gross point equivalents for resident proxy,points,Calculated,798.5726999999999,2442.6929647058823,4472.00712,=hh*bev*onsite*demand/ppe
+gap,Demand not already served by local supply,fraction,Illustrative input,0.3,0.5,0.65,"[0.3, 0.5, 0.65]"
+ready,One-year governance and electrical readiness,fraction,Illustrative input,0.2,0.35,0.5,"[0.2, 0.35, 0.5]"
+sam,Incremental serviceable retrofit demand in one year,points/year,Calculated,47.914362,427.4712688235294,1453.4023140000002,=tam*gap*ready
+leads,MCST prospects contacted in one year,estates/year,Illustrative input,25,50,80,"[25, 50, 80]"
+qual,Quote-ready share of distinct prospects,fraction,Illustrative input,0.25,0.4,0.55,"[0.25, 0.4, 0.55]"
+win,Win rate of quotes,fraction,Illustrative input,0.2,0.3,0.4,"[0.2, 0.3, 0.4]"
+points,Mean points per won site,points,Illustrative input,2,4,6,"[2, 4, 6]"
+crew,Delivery ceiling in one year,points/year,Illustrative input,12,32,70,"[12, 32, 70]"
+som,Expected installed points in one year,points/year,Calculated,2.5,24.0,70,"=MIN(sam,leads*qual*win*points,crew)"
+equip,Equipment-only price per point,SGD/point,Illustrative input,1500,2000,2500,"[1500, 2000, 2500]"
+sales,One-year equipment-only sales,SGD/year,Calculated,3750.0,48000.0,175000,=som*equip
+ports,Illustrative project: number of installed ports,ports,Illustrative input,4,4,4,"[4, 4, 4]"
+kw,AC rating per port,kW,Illustrative input,7.4,7.4,7.4,"[7.4, 7.4, 7.4]"
+sitekw,Shared power available at delivery side,kW/site,Illustrative input,14.8,14.8,14.8,"[14.8, 14.8, 14.8]"
+util,Metered energy / available site-capacity hours,fraction,Illustrative input,0.12,0.24,0.4,"[0.12, 0.24, 0.4]"
+retail,"Charging price to residents, net of GST",SGD/kWh,Illustrative input,0.42,0.45,0.48,"[0.42, 0.45, 0.48]"
+input,"Grid purchase price, excluding recoverable GST",SGD/kWh,Illustrative input,0.26,0.24,0.22,"[0.26, 0.24, 0.22]"
+eff,Delivered energy / grid purchases,fraction,Illustrative input,0.93,0.93,0.93,"[0.93, 0.93, 0.93]"
+trans,Variable billing costs,SGD/kWh,Illustrative input,0.02,0.02,0.02,"[0.02, 0.02, 0.02]"
+fixed,Fixed annual service and upkeep,SGD/year,Illustrative input,2400,2000,1800,"[2400, 2000, 1800]"
+capital,"Full four-port upfront cost, before any grant",SGD/site,Illustrative input,25000,20000,16000,"[25000, 20000, 16000]"
+life,Target simple payback,years,Illustrative input,8,8,8,"[8, 8, 8]"
+margin,Contribution per delivered kWh,SGD/kWh,Calculated,0.12043010752688173,0.17193548387096777,0.22344086021505377,"=IF(OR(eff<=0,eff>1),""Invalid efficiency"",retail-input/eff-trans)"
+capacity,Effective installed service power,kW,Calculated,14.8,14.8,14.8,"=MIN(ports*kw,sitekw)"
+energy,Delivered and billed annual energy,kWh/year,Calculated,15557.76,31115.52,51859.200000000004,=capacity*8760*util
+cash,Operating cash after fixed upkeep,SGD/year,Calculated,-526.3772903225806,3349.861987096775,9787.464258064518,"=IF(ISNUMBER(margin),energy*margin-fixed,margin)"
+breakev,Operating breakeven utilization,fraction or status,Calculated,0.15371291056222564,0.08972194070757383,0.06213611399050507,"=IF(NOT(ISNUMBER(margin)),margin,IF(capacity<=0,""No site capacity"",IF(margin<=0.000000001,""No positive contribution"",IF(fixed/(capacity*8760*margin)>1,""Unattainable (>100%)"",fixed/(capacity*8760*margin)))))"
+targetu,Utilization needed for target simple payback,fraction or status,Calculated,0.3538599295234569,0.20187436659204114,0.1311762406466218,"=IF(NOT(ISNUMBER(margin)),margin,IF(OR(life<=0,capacity<=0),""Invalid capacity or target"",IF(margin<=0.000000001,""No positive contribution"",IF((fixed+capital/life)/(capacity*8760*margin)>1,""Unattainable (>100%)"",(fixed+capital/life)/(capacity*8760*margin)))))"
+targetk,Daily billed kWh needed for target payback,kWh/site/day,Calculated,125.6910469667319,71.70577501349301,46.593800677680065,"=IF(ISNUMBER(targetu),targetu*capacity*24,targetu)"
+yearsp,Simple payback if positive cash,years or status,Calculated,No positive cash,5.970395221366537,1.6347441562115108,"=IF(NOT(ISNUMBER(cash)),cash,IF(cash>0,capital/cash,""No positive cash""))"
+sessions,Equivalent 20 kWh sessions at target,sessions/site/day,Calculated,6.284552348336595,3.5852887506746507,2.3296900338840034,"=IF(ISNUMBER(targetk),targetk/20,targetk)"
+demandk,Modelled daily delivery demanded by households,kWh/day,Calculated,23957.180999999997,83051.56079999999,178880.2848,=hh*bev*onsite*demand
+realppe,Reference site average daily energy per installed port,kWh/point/day,Calculated,10.656,21.312,35.52,"=IF(ports<=0,""No ports"",energy/365/ports)"
+planutil,Utilization implied by design throughput at this site,fraction or status,Calculated,0.3378378378378378,0.38288288288288286,0.4504504504504504,"=IF(capacity<=0,""No site capacity"",IF(ppe*ports/(capacity*24)>1,""Unattainable (>100%)"",ppe*ports/(capacity*24)))"
+grossalt,Gross equivalents if actual site throughput used,points,Calculated,2248.2339527027025,3896.938851351351,5036.044054054053,"=IF(NOT(ISNUMBER(realppe)),realppe,IF(realppe<=0,""No billed throughput"",demandk/realppe))"
+annualalt,Annual equivalents using actual site throughput,points/year,Calculated,134.89403716216214,681.9642989864864,1636.7143175675674,"=IF(ISNUMBER(grossalt),grossalt*gap*ready,grossalt)"
+addcapital,Hypothetical additional common works cost,SGD/site,Illustrative input,10000,10000,10000,"[10000, 10000, 10000]"
+newcapital,All-in capital incl. additional common works,SGD/site,Calculated,35000,30000,26000,=capital+addcapital
+addtargetu,Target utilization including additional common works,fraction or status,Calculated,0.4339187371079494,0.25795057953427475,0.17432631980669477,"=IF(NOT(ISNUMBER(margin)),margin,IF(OR(life<=0,capacity<=0),""Invalid capacity or target"",IF(margin<=0.000000001,""No positive contribution"",IF((fixed+newcapital/life)/(capacity*8760*margin)>1,""Unattainable (>100%)"",(fixed+newcapital/life)/(capacity*8760*margin)))))"
+addtargetk,Target daily site energy with additional common works,kWh/site/day,Calculated,154.12793542074365,91.62404585057439,61.92070879533799,"=IF(ISNUMBER(addtargetu),addtargetu*capacity*24,addtargetu)"
+addpb,Simple payback with additional common works,years or status,Calculated,No positive cash,8.955592832049806,2.656459253843705,"=IF(NOT(ISNUMBER(cash)),cash,IF(cash>0,newcapital/cash,""No positive cash""))"

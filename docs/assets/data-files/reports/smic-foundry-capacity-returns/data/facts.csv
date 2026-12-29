@@ -1,0 +1,71 @@
+﻿id,metric,period,value,unit,source_or_formula
+REVY,Revenue / 营业收入,2025Q3,2381.822,USD million,[4] p.4
+REVP,Revenue / 营业收入,2026Q2,3005.588,USD million,[4] p.4
+REVN,Revenue / 营业收入,2026Q3,3190.038,USD million,[4] p.4
+GPY,Gross profit / 毛利,2025Q3,522.811,USD million,[4] p.4
+GPP,Gross profit / 毛利,2026Q2,760.64,USD million,[4] p.4
+GPN,Gross profit / 毛利,2026Q3,953.19,USD million,[4] p.4
+DCY,D&A in cost of sales / 销售成本内折旧摊销,2025Q3,804.406,USD million,[4] p.6
+DCP,D&A in cost of sales / 销售成本内折旧摊销,2026Q2,924.796,USD million,[4] p.6
+DCN,D&A in cost of sales / 销售成本内折旧摊销,2026Q3,945.759,USD million,[4] p.6
+OCY,Other manufacturing cost / 其他制造成本,2025Q3,1054.605,USD million,[4] p.6
+OCP,Other manufacturing cost / 其他制造成本,2026Q2,1320.152,USD million,[4] p.6
+OCN,Other manufacturing cost / 其他制造成本,2026Q3,1291.089,USD million,[4] p.6
+DAGY,Group D&A / 集团折旧摊销,2025Q3,995.857,USD million,[4] p.6
+DAGP,Group D&A / 集团折旧摊销,2026Q2,1211.721,USD million,[4] p.6
+DAGN,Group D&A / 集团折旧摊销,2026Q3,1270.42,USD million,[4] p.6
+GMY,Reported gross margin / 毛利率,2025Q3,22,%,[4] p.4
+GMP,Reported gross margin / 毛利率,2026Q2,25.3,%,[4] p.4
+GMN,Reported gross margin / 毛利率,2026Q3,29.9,%,[4] p.4
+VOLY,Wafer shipments / 销售晶圆,2025Q3,2499465,8-inch equivalents,[4] p.5
+VOLP,Wafer shipments / 销售晶圆,2026Q2,2869495,8-inch equivalents,[4] p.5
+VOLN,Wafer shipments / 销售晶圆,2026Q3,3033683,8-inch equivalents,[4] p.5
+CAPY,Period-end monthly capacity / 期末月产能,2025Q3,1022750,8-inch equivalents/month,[3] p.5
+CAPP,Period-end monthly capacity / 期末月产能,2026Q2,1096500,8-inch equivalents/month,[3] p.5
+CAPN,Period-end monthly capacity / 期末月产能,2026Q3,1116750,8-inch equivalents/month,[3] p.5
+UTILY,Capacity utilization / 产能利用率,2025Q3,95.8,%,[4] p.5
+UTILP,Capacity utilization / 产能利用率,2026Q2,93.7,%,[4] p.5
+UTILN,Capacity utilization / 产能利用率,2026Q3,97.3,%,[4] p.5
+WSY,Wafer share of revenue / 晶圆收入占比,2025Q3,95.2,%,[4] p.5
+WSP,Wafer share of revenue / 晶圆收入占比,2026Q2,94.6,%,[4] p.5
+WSN,Wafer share of revenue / 晶圆收入占比,2026Q3,95.9,%,[4] p.5
+MOBY,Smartphone share of wafer sales / 智能手机,2025Q3,21.5,%,[4] p.5
+MOBP,Smartphone share of wafer sales / 智能手机,2026Q2,16.9,%,[4] p.5
+MOBN,Smartphone share of wafer sales / 智能手机,2026Q3,14.3,%,[4] p.5
+PCY,Computers and tablets / 电脑与平板,2025Q3,15.2,% of wafer revenue,[4] p.5
+PCP,Computers and tablets / 电脑与平板,2026Q2,15.6,% of wafer revenue,[4] p.5
+PCN,Computers and tablets / 电脑与平板,2026Q3,18.3,% of wafer revenue,[4] p.5
+CEY,Consumer electronics / 消费电子,2025Q3,43.4,% of wafer revenue,[4] p.5
+CEP,Consumer electronics / 消费电子,2026Q2,44.2,% of wafer revenue,[4] p.5
+CEN,Consumer electronics / 消费电子,2026Q3,40.6,% of wafer revenue,[4] p.5
+WEY,Connectivity and wearable / 互联与可穿戴,2025Q3,8,% of wafer revenue,[4] p.5
+WEP,Connectivity and wearable / 互联与可穿戴,2026Q2,6.8,% of wafer revenue,[4] p.5
+WEN,Connectivity and wearable / 互联与可穿戴,2026Q3,7.5,% of wafer revenue,[4] p.5
+AUTOY,Industrial and automotive / 工业与汽车,2025Q3,11.9,% of wafer revenue,[4] p.5
+AUTOP,Industrial and automotive / 工业与汽车,2026Q2,16.5,% of wafer revenue,[4] p.5
+AUTON,Industrial and automotive / 工业与汽车,2026Q3,19.3,% of wafer revenue,[4] p.5
+TWY,12-inch share / 12英寸收入占比,2025Q3,77,% of wafer revenue,[4] p.5
+TWP,12-inch share / 12英寸收入占比,2026Q2,78.2,% of wafer revenue,[4] p.5
+TWN,12-inch share / 12英寸收入占比,2026Q3,78.9,% of wafer revenue,[4] p.5
+SPENDP,Quarterly capex / 资本开支,2026Q2,1835.7,USD million,[4] p.5
+SPENDN,Quarterly capex / 资本开支,2026Q3,1094.3,USD million,[4] p.5
+CNYREVA,Revenue / 营业收入,FY2025,67323.192,CNY million,"[1] pp.25,129"
+CFOA,Operating cash flow / 经营活动现金净额,FY2025,20080.979,CNY million,"[1] pp.25,129"
+CASHCAPA,Cash purchases of long-lived assets / 购建长期资产现金支出,FY2025,59950.583,CNY million,"[1] pp.25,129"
+CNYREVH,Revenue / 营业收入,H1 2026,38635.115,CNY million,"[2] pp.22,73"
+CFOH,Operating cash flow / 经营活动现金净额,H1 2026,20759.511,CNY million,"[2] pp.22,73"
+CASHCAPH,Cash purchases of long-lived assets / 购建长期资产现金支出,H1 2026,19724.655,CNY million,"[2] pp.22,73"
+CNYREVM,Revenue / 营业收入,9M 2026,60618.05,CNY million,"[3] pp.3,16"
+CFOM,Operating cash flow / 经营活动现金净额,9M 2026,28625.494,CNY million,[3] p.15
+CASHCAPM,Cash purchases of long-lived assets / 购建长期资产现金支出,9M 2026,29141.761,CNY million,[3] p.16
+ASPHP,Disclosed wafer ASP / 披露晶圆均价,H1 2025,6482,CNY/8-inch equivalent,[2] p.22
+ASPHN,Disclosed wafer ASP / 披露晶圆均价,H1 2026,6667,CNY/8-inch equivalent,[2] p.22
+ASPA,Disclosed wafer ASP / 披露晶圆均价,FY2025,6476,CNY/8-inch equivalent,[1] p.25
+ASPB,Disclosed wafer ASP / 披露晶圆均价,FY2024,6639,CNY/8-inch equivalent,[1] p.25
+GROWLO,GROW guidance; not an actual,2026Q4 guidance,4,%,[4] p.2
+GROWHI,GROW guidance; not an actual,2026Q4 guidance,6,%,[4] p.2
+MARGINLO,MARGIN guidance; not an actual,2026Q4 guidance,26,%,[4] p.2
+MARGINHI,MARGIN guidance; not an actual,2026Q4 guidance,28,%,[4] p.2
+CNYQN,"Consolidated revenue, China ASBE / A股按企业会计准则的季度营收",2026Q3,21982.935,CNY million,[3] p.3
+CFOMY,Operating cash flow / 经营活动现金净额,9M 2025,12287.551,CNY million,[3] pp.15–16
+CASHCAPMY,Cash purchases of long-lived assets / 购建长期资产现金支出,9M 2025,42199.34,CNY million,[3] pp.15–16

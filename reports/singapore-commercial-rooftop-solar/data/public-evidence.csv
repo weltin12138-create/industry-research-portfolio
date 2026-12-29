@@ -1,0 +1,21 @@
+﻿measure,stat_period,value,unit,source_id,scope
+Grid-connected capacity,2024Q4,1589,MWp,2,Rounded national stock
+Grid-connected capacity,2025Q4,2124,MWp,2,Rounded national stock
+Grid-connected capacity,2026Q1,2251,MWp,2,Rounded national stock
+Grid-connected capacity,2026Q2,2341,MWp,2,Rounded national stock
+Grid-connected capacity,2026Q3,2442,MWp,1,Rounded national stock
+Grid-connected installs,2025Q4,14736,installations,2,National
+Grid-connected installs,2026Q3,18033,installations,2,National
+Private-sector capacity,2026Q3,1540.8,MWp,1,"User type, all mounting types"
+Town councils / HDB common services,2026Q3,583.5,MWp,1,User type
+Public service agencies,2026Q3,164.7,MWp,1,User type
+Residential capacity,2026Q3,153.3,MWp,1,User type
+Private-sector capacity share,2026Q3,63.1,%,1,Official rounded share
+Private-sector installations,2026Q3,2681,installations,8,User type
+Net industrial rooftop area,2014 stock; 2020 study,8056000,m²,3,"Modelled area, includes installed roofs"
+Net commercial rooftop area,2014 stock; 2020 study,1656000,m²,3,"Modelled area, includes installed roofs"
+SolarRoof Phase 4 workshops,FY2024,100,approximate workshops,4,"Actual, approximate"
+SolarRoof Phase 4 capacity,FY2024,17,approximate MWp,4,"Actual, approximate"
+SolarRoof Phase 5 capacity,tender 2025-03,11,MWp projected,4,"Projection, not installed"
+Solar target,2030,3000,MWp,6,"All locations, policy target"
+Solar target,2035,4000,MWp,6,"All locations, policy target"

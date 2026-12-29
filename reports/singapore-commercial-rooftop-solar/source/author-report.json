@@ -1,0 +1,583 @@
+{
+  "slug": "singapore-commercial-rooftop-solar",
+  "title": {
+    "zh": "新加坡工商屋顶光伏：可开发容量、项目回报与安装商订单",
+    "en": "Singapore’s commercial and industrial rooftop solar market: capacity, returns and the installer’s order book"
+  },
+  "keywords": {
+    "zh": [
+      "工商屋顶",
+      "分布式光伏",
+      "现场自用",
+      "余电结算",
+      "项目现金流",
+      "安装商"
+    ],
+    "en": [
+      "Commercial rooftops",
+      "Industrial rooftops",
+      "Solar PV",
+      "Self-consumption",
+      "Export settlement",
+      "Installation contractors"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026 年第三季度，新加坡私人部门并网光伏容量为 1,540.8 MWp。这是已装容量，包含不同类型场地，不是尚待开发的工商屋顶。",
+      "在 350 kWp 的假设项目中，设备投资 33.25 万新元、75% 电量现场自用，首年净现金收益为 7.77 万新元。若其他条件不变，自用率低于 54.5%，简单回收期便超过五年。",
+      "参考情景下，60 个屋顶线索支持约 2.84 MWp 的预期签约容量，但一年最多交付 2 MWp。增加线索前，先确认队伍能否按期完工。"
+    ],
+    "en": [
+      "Private-sector grid-connected solar reached 1,540.8 MWp in Q3 2026. This is installed capacity across siting types, not unbuilt commercial roofs.",
+      "For an illustrative 350 kWp project costing S$332,500, using 75% of generation on site yields S$77,700 in first-year operating cash. A five-year simple payback requires 54.5% self-use at the same prices.",
+      "In the reference case, 60 qualified-or-not roof leads support 2.84 MWp of expected awards, but the team can deliver only 2 MWp that year. More leads need not mean more installations."
+    ]
+  },
+  "scope": {
+    "zh": "研究对象是新加坡已建工商业屋顶上的并网项目，包括厂房、仓库和商业楼宇。组屋、住宅、地面、水面和建筑立面不进入机会模型。MWp 和 kWp 表示直流铭牌峰值，kWh 表示电量。技术容量包含已有设施，可签项目则分别扣除已安装、承诺、商业不可行与未进入采购窗口的部分。所有金额为不含商品与服务税的新元；三组情景展示联合变动，不代表概率区间。",
+    "en": "Existing grid-connected industrial and commercial rooftops in Singapore, including factories, warehouses and commercial buildings. Excludes housing, ground, water and façades. MWp and kWp denote DC peak nameplate capacity; kWh is delivered energy. The geometric stock includes existing installations. Scenario filters remove installed, committed, unsuitable and not-yet-ready sites. Monetary assumptions are in SGD excluding GST. Cases are joint scenarios, not statistical confidence intervals."
+  },
+  "method": {
+    "zh": "分别核对已装容量、屋顶面积与投标项目；把首年节省电费、余电收入及此后十五年的现金流放入可编辑底表。",
+    "en": "Reconcile installed stock, roof geometry and one-year tenders, then model avoided purchases, export receipts and fifteen years of project cash flows in constant Singapore dollars."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "私人部门的已装容量，不能当作新订单",
+        "en": "Installed private capacity is not an order pipeline"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026 年第三季度末，新加坡并网光伏约 2,442 MWp，其中 1,540.8 MWp 属于私人部门，占 63.1%。能源市场管理局（EMA）按用电主体分类，不按组件装在屋顶、地面还是水面分类。同为工业园区项目，厂房屋顶和空地电站对安装商所需的勘察、业主授权与投标资格并不相同。[1][2]",
+          "en": "At the end of Q3 2026, Singapore had approximately 2,442 MWp of grid-connected PV, including 1,540.8 MWp attributed to private-sector users (63.1%). The Energy Market Authority (EMA) groups installations by user, not by roof, ground or water. A factory roof and an open-land project on the same estate may require different site access, owner approvals and procurement routes.[1][2]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "新加坡并网光伏按用电主体分类",
+            "en": "Grid-connected PV by type of user"
+          },
+          "unit": {
+            "zh": "MWp；2026 年第三季度末",
+            "en": "MWp; end of Q3 2026"
+          },
+          "headers": {
+            "zh": [
+              "主体",
+              "装机容量"
+            ],
+            "en": [
+              "User group",
+              "Installed MWp"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "私人部门",
+                "en": "Private sector"
+              },
+              "1,540.8"
+            ],
+            [
+              {
+                "zh": "市镇理事会及组屋公共设施",
+                "en": "Town councils and HDB common services"
+              },
+              "583.5"
+            ],
+            [
+              {
+                "zh": "公共服务机构",
+                "en": "Public service agencies"
+              },
+              "164.7"
+            ],
+            [
+              {
+                "zh": "住宅",
+                "en": "Residential"
+              },
+              "153.3"
+            ]
+          ],
+          "source": {
+            "zh": "[1] EMA 分主体数据；分项比全国取整值更精细。",
+            "en": "[1] EMA capacity by user; component precision exceeds the rounded national headline."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "并网容量持续增长，但并未区分场地",
+            "en": "The national series tracks all mounting types"
+          },
+          "unit": {
+            "zh": "MWp；期末装机",
+            "en": "MWp; end-period capacity"
+          },
+          "labels": [
+            {
+              "zh": "2024 年末",
+              "en": "End-2024"
+            },
+            {
+              "zh": "2025 年末",
+              "en": "End-2025"
+            },
+            {
+              "zh": "2026 年三季度",
+              "en": "Q3 2026"
+            }
+          ],
+          "values": [
+            1589,
+            2124,
+            2442
+          ],
+          "axis": [
+            0,
+            3000,
+            1000
+          ],
+          "source": {
+            "zh": "[2] EMA 季报，第 2 页；取整值。",
+            "en": "[2] EMA quarterly report, p. 2; reported rounded values."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "裕廊集团（JTC）的 SolarRoof 第四期为约 100 座联排工业厂房安装约 17 MWp。第五期在 2025 年 3 月招标，预计 11 MWp，不能算作第四期实绩。另一个裕廊岛项目同时使用空地和五处建筑，更说明“在工业区安装”不等于“工商屋顶采购”。安装商宜先找有共同业主的厂区，再核实是否已被打包招标。[4]",
+          "en": "JTC reports around 17 MWp installed across approximately 100 terrace workshops in SolarRoof Phase 4. Phase 5 went to tender in March 2025 for a projected 11 MWp. Its projection is not a Phase 4 delivery. A separate Jurong Island deployment spans open land and five buildings. An installer sourcing multi-roof estates should check whether a landlord has already awarded a portfolio tender before counting any of those roofs.[4]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "从可利用面积到一年内能动工的屋顶",
+        "en": "From usable area to a one-year procurement window"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "新加坡国立大学太阳能研究所（SERIS）基于 2014 年建筑存量制作三维评估，2020 年公布的路线图列出工业屋顶净可利用面积 805.6 万平方米、商业屋顶 165.6 万平方米。“净”已经扣过当时评估的遮挡及其他占用，不能再乘一遍屋顶利用率。这也不是 2026 年尚未安装的空间：既有面板、房屋拆建和后续改造都要按地址重新核实。[3]",
+          "en": "SERIS mapped the 2014 building stock in three dimensions. Its 2020 roadmap identified 8.056m m² of net usable industrial roof and 1.656m m² of commercial roof. These net areas already reflect physical usability; applying the original roof-use percentage again would double-discount them. Nor are they vacant space in 2026. Existing arrays, demolition and alterations all require an address-level update.[3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "从历史面积推导采购窗口：三个假设组合",
+            "en": "A historical roof inventory filtered into three procurement cases"
+          },
+          "unit": {
+            "zh": "密度为 kWp/平方米；其余为百分比或 MWp",
+            "en": "density in kWp/m²; other units shown"
+          },
+          "headers": {
+            "zh": [
+              "输入或结果",
+              "审慎",
+              "参考",
+              "较高"
+            ],
+            "en": [
+              "Input or result",
+              "Conservative",
+              "Reference",
+              "Upside"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "净面积容量密度",
+                "en": "Density per net m²"
+              },
+              "0.17",
+              "0.19",
+              "0.21"
+            ],
+            [
+              {
+                "zh": "技术容量（含已装，MWp）",
+                "en": "Technical stock incl. installed (MWp)"
+              },
+              "1,651",
+              "1,845",
+              "2,040"
+            ],
+            [
+              {
+                "zh": "未装且未承诺（%）",
+                "en": "Uninstalled and uncommitted (%)"
+              },
+              "12",
+              "22",
+              "32"
+            ],
+            [
+              {
+                "zh": "其中商业可行（%）",
+                "en": "Commercial fit among open (%)"
+              },
+              "45",
+              "60",
+              "75"
+            ],
+            [
+              {
+                "zh": "其中一年内采购（%）",
+                "en": "Procurement-ready within year (%)"
+              },
+              "10",
+              "16",
+              "22"
+            ],
+            [
+              {
+                "zh": "可服务容量（MWp/年）",
+                "en": "Serviceable annual flow (MWp)"
+              },
+              "8.9",
+              "39.0",
+              "107.7"
+            ]
+          ],
+          "source": {
+            "zh": "[3] 表 5.3；密度与三级筛选比例均为研究情景，见底表 Model。",
+            "en": "[3] Table 5.3 for area. Density and all three filters are assumptions in Model."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "例如，971.2 万平方米乘 0.19 kWp/平方米，得到 1,845 MWp 的历史屋面技术容量。按顺序乘 22%、60%、16%，一年内进入采购窗口的容量约 39 MWp。若现场核实的未装未签约比例从 22% 降至 11%，其余不变，结果便从 39 降至约 19.5 MWp。这个参数比增加一位装机总量小数更值得调查。",
+          "en": "At 0.19 kWp/m², the 9.712m m² reference area supports approximately 1,845 MWp technically. Applying 22%, then 60%, then 16% yields about 39 MWp that could enter procurement in one year. If fieldwork halves the uninstalled, uncommitted fraction to 11%, with the other filters unchanged, the result falls to about 19.5 MWp. Resolving that fraction matters more than refining the national stock figure."
+        },
+        {
+          "type": "p",
+          "zh": "现场抽样应将厂房、仓库与商业楼宇分层。每层分别记录样本净可用容量、未安装且未承诺容量、其中商业可行容量及一年内可采购容量（均为 kWp）。三级比率的分母依次为净可用、未装未承诺、商业可行容量，不能按屋顶个数计算。各层按其总体净容量外推、再汇总；已签未并网从开放容量剔除，多屋面一份招标也要去重。没有当前全岛分层清单之前，39 MWp 只用于初筛和安排尽调。",
+          "en": "Sample industrial sheds, warehouses and commercial buildings separately. For each stratum, record net usable kWp, uninstalled and uncommitted kWp, commercially fit kWp and kWp ready for procurement within a year. Divide each stage by the preceding eligible capacity, not the roof count. Extrapolate each stratum using its independently dated net-capacity total, then aggregate. Remove committed but not commissioned capacity and deduplicate multi-roof tenders. Without a current islandwide roster, 39 MWp is a screening figure for due diligence, not a sales quota."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "业主的回报取决于电在何时被用掉",
+        "en": "The owner’s return depends on when power is used"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "同样一度电，现场消耗时替代的是用电合同中可以避免的电量费用；送上网时得到的是适用结算机制下的出口收入。EMA 说明，增强中央中介计划按半小时批发电价结算；符合简化抵扣机制的用户适用受监管电价减电网费。厂房的固定需量费不能因为装了面板就一并视为节省。[5]",
+          "en": "A kilowatt-hour used on site displaces the marginal energy charge under the supply contract. A kilowatt-hour exported earns the applicable export settlement. EMA’s Enhanced Central Intermediary Scheme uses half-hourly wholesale prices; eligible Simplified Credit Treatment customers receive the regulated tariff less grid charges. Fixed capacity or demand charges do not automatically disappear when panels are installed.[5]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "同一座 350 kWp 屋顶的三种结果",
+            "en": "Three outcomes for the same 350 kWp roof"
+          },
+          "unit": {
+            "zh": "新元；价格不含税；年一现金为收入及节省减运营支出",
+            "en": "SGD excluding GST; year-one cash after operating costs"
+          },
+          "headers": {
+            "zh": [
+              "指标",
+              "审慎",
+              "参考",
+              "较高"
+            ],
+            "en": [
+              "Metric",
+              "Conservative",
+              "Reference",
+              "Upside"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "自用率（%）",
+                "en": "Self-consumption (%)"
+              },
+              "55",
+              "75",
+              "90"
+            ],
+            [
+              {
+                "zh": "首年发电量（千 kWh）",
+                "en": "Year-one energy (thousand kWh)"
+              },
+              "385",
+              "420",
+              "455"
+            ],
+            [
+              {
+                "zh": "购电 / 售电价（新元/kWh）",
+                "en": "Avoided / export price (S$/kWh)"
+              },
+              "0.19 / 0.06",
+              "0.23 / 0.10",
+              "0.27 / 0.13"
+            ],
+            [
+              {
+                "zh": "期初投资（新元）",
+                "en": "Initial investment (S$)"
+              },
+              "402,500",
+              "332,500",
+              "280,000"
+            ],
+            [
+              {
+                "zh": "首年净现金（新元）",
+                "en": "Year-one operating cash (S$)"
+              },
+              "43,628",
+              "77,700",
+              "112,280"
+            ],
+            [
+              {
+                "zh": "简单回收期（年）",
+                "en": "Simple payback (years)"
+              },
+              "9.23",
+              "4.28",
+              "2.49"
+            ],
+            [
+              {
+                "zh": "5 年净现值（新元）",
+                "en": "5-year net present value (S$)"
+              },
+              "-220,724",
+              "-8,474",
+              "188,365"
+            ],
+            [
+              {
+                "zh": "15 年净现值（新元）",
+                "en": "15-year net present value (S$)"
+              },
+              "-11,885",
+              "383,054",
+              "765,081"
+            ]
+          ],
+          "source": {
+            "zh": "[5] 提供结算机制；金额及产量为 Model 的假设与计算，并非成交价。",
+            "en": "[5] Settlement structure. Prices, output and results are Model assumptions or calculations, not price observations."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "参考项目首年发电 42 万 kWh，其中 31.5 万 kWh 自用、10.5 万 kWh 出售，分别贡献 72,450 和 10,500 新元；再扣 5,250 新元运维费用，净额 77,700 新元。这里算的是业主自投。若改为第三方投资，业主只得到合同折扣或屋顶租金，而不能同时确认项目净现金。[4][5]",
+          "en": "The reference project generates 420,000 kWh in year one. On-site use of 315,000 kWh saves S$72,450; 105,000 kWh of exports earn S$10,500. Subtract S$5,250 of operating costs and the owner keeps S$77,700. This is an owner-funded case. A third-party-financed contract leaves the owner with its agreed discount or roof rent, not both that payment and the generator’s project cash.[4][5]"
+        },
+        {
+          "type": "p",
+          "zh": "简单回收期按首年现金不变估算；净现值另计年均 0.5% 发电衰减、第八年大修、6% 实际折现率。参考项目若可运行十五年，净现值为 383,054 新元；若只有五年合法使用期且无续租、补偿、残值及拆除费用，尽管简单回收期为 4.28 年，五年净现值仍为负 8,474 新元。审慎情景即使运行十五年也为负 11,885 新元。",
+          "en": "Simple payback holds year-one cash constant. NPV instead uses 0.5% annual degradation, a year-eight replacement and a 6% real discount rate. The reference project has a fifteen-year NPV of S$383,054. With only five legally usable years and no renewal, compensation, salvage or removal charge, the same case has an NPV of −S$8,474 despite a 4.28-year simple payback. The conservative case also has a negative fifteen-year NPV of S$11,885."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "安装商的约束是订单和交付能力的较小值",
+        "en": "Installer sales stop at the smaller of orders and delivery capacity"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "参考销售团队一年触达 60 个不同屋顶，其中 45% 能报价，30% 报价能中标，平均每单 0.35 MWp。按概率加权得到 8.1 单、2.835 MWp，不代表能实际承接小数个项目。团队安装上限若为 2 MWp，可交付容量就是 2 MWp；按每 kWp 950 新元估算，合同额约 190 万新元，包含设备和安装，不是毛利。",
+          "en": "Suppose a team reaches 60 distinct roofs, can quote on 45%, wins 30% of quotes and averages 0.35 MWp per win. This yields 8.1 expected awards, or 2.835 MWp; actual jobs come in whole sites. With a 2 MWp delivery ceiling, 2 MWp is feasible. At S$950/kWp, that represents S$1.90m of equipment-and-installation turnover, not gross profit."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "一家安装商未来一年的可交付量",
+            "en": "One installer’s deliverable capacity over one year"
+          },
+          "unit": {
+            "zh": "情景；均非公司指引",
+            "en": "illustrative; not company guidance"
+          },
+          "headers": {
+            "zh": [
+              "经营变量",
+              "审慎",
+              "参考",
+              "较高"
+            ],
+            "en": [
+              "Commercial input",
+              "Conservative",
+              "Reference",
+              "Upside"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "可触达屋顶数",
+                "en": "Distinct roof leads"
+              },
+              "30",
+              "60",
+              "90"
+            ],
+            [
+              {
+                "zh": "可报价率 / 中标率",
+                "en": "Quote-ready / win rate"
+              },
+              "30% / 20%",
+              "45% / 30%",
+              "55% / 40%"
+            ],
+            [
+              {
+                "zh": "团队交付上限（MWp）",
+                "en": "Delivery ceiling (MWp)"
+              },
+              "0.80",
+              "2.00",
+              "5.00"
+            ],
+            [
+              {
+                "zh": "实际可承接（MWp）",
+                "en": "Expected deliverable (MWp)"
+              },
+              "0.36",
+              "2.00",
+              "5.00"
+            ]
+          ],
+          "source": {
+            "zh": "研究情景；工作簿 Model 的 leads 至 som。",
+            "en": "Scenario model, rows leads through som."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "只改变自用率，五年回收线在哪里",
+            "en": "Five-year payback depends on on-site consumption"
+          },
+          "unit": {
+            "zh": "年；其他条件固定为参考情景",
+            "en": "years; all other reference assumptions fixed"
+          },
+          "labels": [
+            {
+              "zh": "自用 45%",
+              "en": "45% self-use"
+            },
+            {
+              "zh": "自用 55%",
+              "en": "55% self-use"
+            },
+            {
+              "zh": "自用 75%",
+              "en": "75% self-use"
+            },
+            {
+              "zh": "自用 95%",
+              "en": "95% self-use"
+            }
+          ],
+          "values": [
+            5.42,
+            4.98,
+            4.28,
+            3.75
+          ],
+          "axis": [
+            0,
+            6,
+            2
+          ],
+          "source": {
+            "zh": "工作簿 Sensitivity；首年净现金法。虚线为五年目标。",
+            "en": "Sensitivity sheet; simple year-one cash payback. Dashed line marks five years."
+          },
+          "target": 5
+        },
+        {
+          "type": "p",
+          "zh": "优先核查两个会改变报价的事实：其一，用半小时用电曲线叠加发电曲线，遇到周末停工或换租户时重算；其二，确认屋顶的法律与合同使用期限。以工作簿 remaining（合法可使用年数）和 exitcost（期末拆除复原费）重算合同期净现值；合同须明确节省电费归谁、退出责任由谁承担。自投项目只有在可用年限内达到回报要求后，才进入正式报价。到 2030 年 3 GWp、2035 年 4 GWp 是全岛目标；EMA 已启动屋顶等表面潜力研究更新。若新增量更多来自立面、公共屋顶或水面，工商屋顶承包商并不会按比例受益。[6][7]",
+          "en": "Test two price-changing facts first. Overlay half-hourly load and generation, including weekend shutdowns and a possible tenant change. Then establish the enforceable roof term. Enter remaining (legally usable years) and exitcost (removal and reinstatement costs) in the workbook to test NPV at expiry. Confirm who receives electricity savings and who bears exit costs. Obtain a binding quote only if the owner-funded investment meets the return hurdle within that term. The 3 GWp and 4 GWp targets for 2030 and 2035 cover all siting types; EMA has commissioned a roadmap refresh. If new capacity shifts to façades, public roofs or water, industrial-roof contractors will not share that growth proportionately.[6][7]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "EMA · Grid-connected solar capacity by user type",
+      "published_date": "updated 2026-12-17",
+      "page_or_section": "Q3 2026, summary and linked capacity spreadsheet",
+      "url": "https://www.ema.gov.sg/resources/statistics/installed-capacity-of-grid-connected-solar-photovoltaic-systems"
+    },
+    {
+      "id": 2,
+      "title": "EMA · Singapore Solar Photovoltaic Report",
+      "published_date": "Q3 2026; linked 2026-12-17",
+      "page_or_section": "PDF pp. 2–3, total MWp and installation counts",
+      "url": "https://www.ema.gov.sg/content/dam/corporate/resources/statistics/files/pdf/EMA-Statistics-Solar-PV-Report-Q32026.pdf.coredownload.pdf"
+    },
+    {
+      "id": 3,
+      "title": "SERIS, National University of Singapore · Update of the Solar PV Roadmap for Singapore",
+      "published_date": "2020-03",
+      "page_or_section": "Table 5.3, PDF p. 29; 2014 building-stock 3D model",
+      "url": "https://www.seris.nus.edu.sg/wp-content/uploads/2023/07/Update-of-the-Solar-Roadmap-for-Singapore-March-2020.pdf"
+    },
+    {
+      "id": 4,
+      "title": "JTC · Sustainability Report FY2024",
+      "published_date": "FY2024 report",
+      "page_or_section": "printed p. 26, SolarRoof Phases 4 and 5",
+      "url": "https://www.jtc.gov.sg/-/media/project/jtc-cx/corpweb/assets/about-jtc/resources/documents/jtc-sustainability-report-fy2024.pdf"
+    },
+    {
+      "id": 5,
+      "title": "EMA · Payment Schemes",
+      "published_date": "checked 2026-12-28",
+      "page_or_section": "Simplified Credit Treatment and Enhanced Central Intermediary Scheme",
+      "url": "https://www.ema.gov.sg/consumer-information/solar/payment-schemes"
+    },
+    {
+      "id": 6,
+      "title": "EMA · Five-Year Energy Infrastructure Plan",
+      "published_date": "2026-10-26",
+      "page_or_section": "Solar deployment targets for 2030 and 2035",
+      "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/five-year-infrastructure-plan-to-meet-unpredecented-future-demand"
+    },
+    {
+      "id": 7,
+      "title": "EMA · New Initiatives to Boost Solar Deployment",
+      "published_date": "2026-10-27",
+      "page_or_section": "paras. 2–4, refreshed SERIS roadmap and grid study",
+      "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/ema-launches-new-initiatives-to-boost-solar-deployment-in-singapore"
+    },
+    {
+      "id": 8,
+      "title": "EMA · Number of grid-connected installations by user type",
+      "published_date": "Q3 2026; checked 2026-12-28",
+      "page_or_section": "Installations by user type; count, not a cadastral rooftop inventory",
+      "url": "https://www.ema.gov.sg/resources/statistics/number-of-grid-connected-solar-photovoltaic-installations"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

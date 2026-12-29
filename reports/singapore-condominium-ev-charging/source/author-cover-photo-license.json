@@ -1,0 +1,17 @@
+{
+  "src": "ev.jpg",
+  "name": "EV Charging Stations in Singapore 20240929 143136.jpg",
+  "creator": "ZKang123",
+  "date": "2024-09-29",
+  "context": {
+    "zh": "新加坡充电设施实景；不代表本报告中的私宅情景项目。",
+    "en": "Singapore charging facilities; not a photograph of the modelled condominium."
+  },
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:EV_Charging_Stations_in_Singapore_20240929_143136.jpg",
+  "original_sha256": "08aea5ecd0e80df1253a6d2615b2c2a42b41c322366ef6f14f12f3368bfd966c",
+  "used_sha256": "566a145f32d38ca39eb111bfac175cfa20943802942e59233144750fff1f841a",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

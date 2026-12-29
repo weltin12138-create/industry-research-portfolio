@@ -1,0 +1,95 @@
+﻿key,Metric and period,Unit,Value,Basis,Source / formula scope,Excel formula (references Model column D)
+hha,Occupied units Q3 2025 revised,thousand units,133151,Reported,"[1] Table 3, p.4",
+hhb,Occupied units Q3 2026,thousand units,133999,Reported,"[1] Table 3, p.4",
+ownera,Owner-occupied Q3 2025 revised,thousand units,86970,Reported,"[1] Table 3, p.4",
+ownerb,Owner-occupied Q3 2026,thousand units,87749,Reported,"[1] Table 3, p.4",
+rentera,Renter-occupied Q3 2025 revised,thousand units,46181,Reported,"[1] Table 3, p.4",
+renterb,Renter-occupied Q3 2026,thousand units,46251,Reported,"[1] Table 3, p.4",
+stocka,All housing units Q3 2025 revised,thousand units,148380,Reported,"[1] Table 3, p.4",
+stockb,All housing units Q3 2026,thousand units,149812,Reported,"[1] Table 3, p.4",
+vaca,Vacant units Q3 2025 revised,thousand units,15229,Reported,"[1] Table 3, p.4",
+vacb,Vacant units Q3 2026,thousand units,15812,Reported,"[1] Table 3, p.4",
+servicea,Monitoring and related services revenue Q3 2025,USD m,1097.561,Reported,"[2] p.35, converted from USD thousand",
+serviceb,Monitoring and related services revenue Q3 2026,USD m,1083.797,Reported,"[2] p.35, converted from USD thousand",
+hardwarea,"Installation, product and other revenue Q3 2025",USD m,200.393,Reported,"[2] p.35, converted from USD thousand",
+hardwareb,"Installation, product and other revenue Q3 2026",USD m,265.182,Reported,"[2] p.35, converted from USD thousand",
+rmra,End-of-period recurring monthly revenue Q3 2025,USD m / month,362,Reported,"[3] slide 9, rounded",
+rmrb,End-of-period recurring monthly revenue Q3 2026,USD m / month,360,Reported,"[3] slide 9, rounded",
+attra,"Gross customer revenue attrition, trailing 12 months Q3 2025",%,13,Reported,"[3] slides 6,9",
+attrb,"Gross customer revenue attrition, trailing 12 months Q3 2026",%,13.1,Reported,"[3] slides 6,9",
+pba,"Revenue payback, trailing 12 months Q3 2025",years,2.3,Reported,[3] slide 9,
+pbb,"Revenue payback, trailing 12 months Q3 2026",years,2.3,Reported,[3] slide 9,
+cashsaca,"Quarterly cash subscriber acquisition cost, net Q3 2025",USD m,355,Reported,"[3] slides 10–11, rounded",
+cashsacb,"Quarterly cash subscriber acquisition cost, net Q3 2026",USD m,355,Reported,"[3] slides 10–11, rounded",
+sub,"ADT security monitoring subscribers, Sep 30 2026, approx.",million accounts,6,Reported,"[2] MD&A, Subscribers",
+core,SimpliSafe Core listed monthly price,USD per month,32.99,Reported,[4] Core; observed Dec 28 2026,
+stan,SimpliSafe Standard listed monthly price,USD per month,22.99,Reported,[4] Standard,
+selfp,"Recording only, no professional monitoring",USD per month,9.99,Reported,[4] Self-Monitoring w/Camera Recordings,
+ownlo,own lifetime addressable at the stated price: lo,factor,0.1,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+rentlo,rent lifetime addressable at the stated price: lo,factor,0.03,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+natlo,Potential national accounts: lo,million accounts,10.16243,Scenario,"[1]; household fit scenario, one paid account per occupied unit",=(D5*D28+D7*D29)/1000
+arrlo,Potential annual fees at sustained full take-up: lo,USD bn / year,4.0231027884,Scenario,[1][4]; pool × 12 months at sticker price; installed plus prospective; not actual sales,=D30*D25*12/1000
+ownbase,own lifetime addressable at the stated price: base,factor,0.2,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+rentbase,rent lifetime addressable at the stated price: base,factor,0.08,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+natbase,Potential national accounts: base,million accounts,21.249879999999997,Scenario,"[1]; household fit scenario, one paid account per occupied unit",=(D5*D32+D7*D33)/1000
+arrbase,Potential annual fees at sustained full take-up: base,USD bn / year,8.4124024944,Scenario,[1][4]; pool × 12 months at sticker price; installed plus prospective; not actual sales,=D34*D25*12/1000
+ownhi,own lifetime addressable at the stated price: hi,factor,0.3,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+renthi,rent lifetime addressable at the stated price: hi,factor,0.13,Assumption,"Hypothetical willingness and fit at offer price, includes existing buyers. Not measured adoption.",
+nathi,Potential national accounts: hi,million accounts,32.33733,Scenario,"[1]; household fit scenario, one paid account per occupied unit",=(D5*D36+D7*D37)/1000
+arrhi,Potential annual fees at sustained full take-up: hi,USD bn / year,12.801702200400003,Scenario,[1][4]; pool × 12 months at sticker price; installed plus prospective; not actual sales,=D38*D25*12/1000
+area,"Pilot footprint, all occupied",households,75000,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+ownmix,Owner share in pilot territory,factor,0.6,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+reach,Reachable and contestable within trial window among qualified pool,factor,0.4,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+win,Conversion among reachable qualified prospects,factor,0.3,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+tech,Installation technicians,people,3,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+jobs,Installations per technician per working day,installations,2,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+days,"Available site days, one year",days,210,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+equip,Equipment cash outlay,USD / acquired,160,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+labor,Installation labor,USD / acquired,90,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+cac,Marketing and sales cost,USD / acquired,120,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+up,Upfront customer payment collected,USD / acquired,70,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+serve,Variable monthly service cash outlay,USD / active month,13,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+hlow,Monthly subscriber churn | low,factor,0.005,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+hbase,Monthly subscriber churn | base,factor,0.01,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+hhigh,Monthly subscriber churn | high,factor,0.02,Assumption,Illustrative new local entrant. Not an ADT estimate or national survey.,
+pool,Qualified household pool in pilot,households,11400.0,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D40*(D41*D32+(1-D41)*D33)
+ready,Reachable qualified stock within initial trial window,households,4560.0,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D55*D42
+demand,Gross contract opportunities at local conversion,new accounts,1368.0,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D56*D43
+slots,First-year on-site installation capacity (all on-site assumption),installations,1260,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D44*D45*D46
+add,"First-year gross activations, assuming all require on-site install",new accounts,1260,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,"=MIN(D57,D58)"
+unserved,Qualified converted accounts not installed,accounts,108.0,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,"=MAX(D57-D58,0)"
+entry,Net upfront cash invested,USD / acquired,300,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D47+D48+D49-D50
+cm,Monthly contribution per surviving account,USD / active month,19.990000000000002,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D25-D51
+invest,Net upfront cash if all 1260 installs occur,USD,378000,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,=D59*D61
+slotgain,Max incremental annual activations if capacity uncapped,accounts,108.0,Scenario,Author assumptions and [1][4]; no hardware sales included in professional subscription value,"=MAX(D57-D59,0)"
+surhlow,One-year survival factor: hlow,factor / status,0.9416228069143757,Scenario,"Monthly churn at end of each paid month; valid 0–1 inclusive, otherwise Invalid churn.","=IF(OR(D52<0,D52>1),""Invalid churn"",(1-D52)^12)"
+balhlow12,"Cumulative cash net of initial outlay, month 12: hlow / cm",USD / initial activation,-66.6079820436741,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D52=0,D62*12,D62*(1-(1-D52)^12)/D52)-D61)"
+balhlow16,"Cumulative cash net of initial outlay, month 16: hlow / cm",USD / initial activation,8.121366351003871,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D52=0,D62*16,D62*(1-(1-D52)^16)/D52)-D61)"
+balhlow17,"Cumulative cash net of initial outlay, month 17: hlow / cm",USD / initial activation,26.57075951924884,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D52=0,D62*17,D62*(1-(1-D52)^17)/D52)-D61)"
+balhlow18,"Cumulative cash net of initial outlay, month 18: hlow / cm",USD / initial activation,44.927905721652564,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D52=0,D62*18,D62*(1-(1-D52)^18)/D52)-D61)"
+balhlow24,"Cumulative cash net of initial outlay, month 24: hlow / cm",USD / initial activation,153.15926501577138,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D52=0,D62*24,D62*(1-(1-D52)^24)/D52)-D61)"
+payhlow,First whole month covering initial outlay: hlow / cm,months / status,16,Scenario,"Numeric zero means no initial outlay; no finite payback is explicit text. Months are paid at beginning, churn at end.","=IF(OR(D52<0,D52>1),""Invalid churn"",IF(D61<=0,0,IF(D62<=0,""No finite payback"",IF(D52=0,ROUNDUP(D61/D62,0),IF(D52=1,IF(D62>=D61,1,""No finite payback""),IF(D62/D52<=D61,""No finite payback"",ROUNDUP(LN(1-D61*D52/D62)/LN(1-D52),0)))))))"
+surhbase,One-year survival factor: hbase,factor / status,0.8863848717161292,Scenario,"Monthly churn at end of each paid month; valid 0–1 inclusive, otherwise Invalid churn.","=IF(OR(D53<0,D53>1),""Invalid churn"",(1-D53)^12)"
+balhbase12,"Cumulative cash net of initial outlay, month 12: hbase / cm",USD / initial activation,-72.88335856054232,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D62*12,D62*(1-(1-D53)^12)/D53)-D61)"
+balhbase16,"Cumulative cash net of initial outlay, month 16: hbase / cm",USD / initial activation,-3.0640844186561367,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D62*16,D62*(1-(1-D53)^16)/D53)-D61)"
+balhbase17,"Cumulative cash net of initial outlay, month 17: hbase / cm",USD / initial activation,13.956556425530437,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D62*17,D62*(1-(1-D53)^17)/D53)-D61)"
+balhbase18,"Cumulative cash net of initial outlay, month 18: hbase / cm",USD / initial activation,30.806990861275153,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D62*18,D62*(1-(1-D53)^18)/D53)-D61)"
+balhbase24,"Cumulative cash net of initial outlay, month 24: hbase / cm",USD / initial activation,128.42939652636971,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D62*24,D62*(1-(1-D53)^24)/D53)-D61)"
+payhbase,First whole month covering initial outlay: hbase / cm,months / status,17,Scenario,"Numeric zero means no initial outlay; no finite payback is explicit text. Months are paid at beginning, churn at end.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D61<=0,0,IF(D62<=0,""No finite payback"",IF(D53=0,ROUNDUP(D61/D62,0),IF(D53=1,IF(D62>=D61,1,""No finite payback""),IF(D62/D53<=D61,""No finite payback"",ROUNDUP(LN(1-D61*D53/D62)/LN(1-D53),0)))))))"
+surhhigh,One-year survival factor: hhigh,factor / status,0.7847167237347998,Scenario,"Monthly churn at end of each paid month; valid 0–1 inclusive, otherwise Invalid churn.","=IF(OR(D54<0,D54>1),""Invalid churn"",(1-D54)^12)"
+balhhigh12,"Cumulative cash net of initial outlay, month 12: hhigh / cm",USD / initial activation,-84.82436537293242,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D54=0,D62*12,D62*(1-(1-D54)^12)/D54)-D61)"
+balhhigh16,"Cumulative cash net of initial outlay, month 16: hhigh / cm",USD / initial activation,-23.935821732199315,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D54=0,D62*16,D62*(1-(1-D54)^16)/D54)-D61)"
+balhhigh17,"Cumulative cash net of initial outlay, month 17: hhigh / cm",USD / initial activation,-9.46710529755535,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D54=0,D62*17,D62*(1-(1-D54)^17)/D54)-D61)"
+balhhigh18,"Cumulative cash net of initial outlay, month 18: hhigh / cm",USD / initial activation,4.712236808395801,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D54=0,D62*18,D62*(1-(1-D54)^18)/D54)-D61)"
+balhhigh24,"Cumulative cash net of initial outlay, month 24: hhigh / cm",USD / initial activation,84.0275536591763,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D54=0,D62*24,D62*(1-(1-D54)^24)/D54)-D61)"
+payhhigh,First whole month covering initial outlay: hhigh / cm,months / status,18,Scenario,"Numeric zero means no initial outlay; no finite payback is explicit text. Months are paid at beginning, churn at end.","=IF(OR(D54<0,D54>1),""Invalid churn"",IF(D61<=0,0,IF(D62<=0,""No finite payback"",IF(D54=0,ROUNDUP(D61/D62,0),IF(D54=1,IF(D62>=D61,1,""No finite payback""),IF(D62/D54<=D61,""No finite payback"",ROUNDUP(LN(1-D61*D54/D62)/LN(1-D54),0)))))))"
+cmstan,Standard price less same illustrative service cost,USD / active month,9.989999999999998,Scenario,[4] Sticker price; same illustrative cost as Core; not actual plan margin.,=D26-D51
+stan24,"Cumulative cash net of initial outlay, month 24: hbase / cmstan",USD / initial activation,-85.89246266641157,Scenario,"Month-end churn; not annual attrition; before overhead, tax and financing.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D53=0,D86*24,D86*(1-(1-D53)^24)/D53)-D61)"
+stanpay,First whole month covering initial outlay: hbase / cmstan,months / status,36,Scenario,"Numeric zero means no initial outlay; no finite payback is explicit text. Months are paid at beginning, churn at end.","=IF(OR(D53<0,D53>1),""Invalid churn"",IF(D61<=0,0,IF(D86<=0,""No finite payback"",IF(D53=0,ROUNDUP(D61/D86,0),IF(D53=1,IF(D86>=D61,1,""No finite payback""),IF(D86/D53<=D61,""No finite payback"",ROUNDUP(LN(1-D61*D53/D86)/LN(1-D53),0)))))))"
+cacmaxstandard,Maximum sales CAC for 24-month cash payback: standard,USD / activation,34.107537333588425,Scenario,Same cost and churn assumptions; other net upfront cash equip + labor - payment = 180 USD. Negative would imply no nonnegative affordable CAC.,"=IF(OR(D53<0,D53>1),""Invalid churn"",D87+D49)"
+cacmaxcore,Maximum sales CAC for 24-month cash payback: core,USD / activation,248.42939652636971,Scenario,Same cost and churn assumptions; other net upfront cash equip + labor - payment = 180 USD. Negative would imply no nonnegative affordable CAC.,"=IF(OR(D53<0,D53>1),""Invalid churn"",D77+D49)"
+adopt,US internet households with professionally monitored systems,%,19,Reported,"[5] Reported 2025-10-28, exact field dates not provided; internet households only",
+other,US internet households paying for nonprofessional services,%,7,Reported,"[5] Reported 2025-10-28, exact field dates not provided; internet households only",
+ownpt,"Owner fit +1pp, incremental homes",thousand households,877.49,Scenario,[1] National model; fitted product at single sticker price,=D5*.01
+rentpt,"Renter fit +1pp, incremental homes",thousand households,462.51,Scenario,[1] National model; fitted product at single sticker price,=D7*.01
+natweight,Base modeled offer-specific share of occupied homes,%,15.858237748042896,Scenario,[1] National model; fitted product at single sticker price,=100*D34*1000/D3

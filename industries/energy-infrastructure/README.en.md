@@ -9,3 +9,18 @@
 | [Public fast charging in China: operating models and site break-even](../../reports/china-public-fast-charging-economics/README.en.md) | [HTML](https://weltinresearch.cn/en/reports/china-public-fast-charging-economics/) | [PDF](../../output/china-public-fast-charging-economics-report-en.pdf) · [Excel](../../output/china-public-fast-charging.xlsx) |
 
 [Energy infrastructure: supplemental scenario calculations](../../output/energy-infrastructure-scenario-supplement.xlsx) · Singapore / California / China
+
+
+## Additional research (December 2026)
+
+### 44　Singapore’s commercial and industrial rooftop solar market: capacity, returns and the installer’s order book
+
+Private-sector grid-connected solar reached 1,540.8 MWp in Q3 2026. This is installed capacity across siting types, not unbuilt commercial roofs.
+
+[Read online](https://weltinresearch.cn/en/reports/singapore-commercial-rooftop-solar/) · [Chinese PDF](../../output/singapore-commercial-rooftop-solar-report-zh.pdf) · [English PDF](../../output/singapore-commercial-rooftop-solar-report-en.pdf) · [Excel](../../output/singapore-commercial-rooftop-solar-model.xlsx) · [Sources](../../reports/singapore-commercial-rooftop-solar/source_log.csv)
+
+### 45　Shared EV charging in Singapore condominiums: equipment demand, utilization and payback
+
+At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4% of the car fleet. The much higher share among newly registered cars cannot predict overnight demand at a particular condo.
+
+[Read online](https://weltinresearch.cn/en/reports/singapore-condominium-ev-charging/) · [Chinese PDF](../../output/singapore-condominium-ev-charging-report-zh.pdf) · [English PDF](../../output/singapore-condominium-ev-charging-report-en.pdf) · [Excel](../../output/singapore-condominium-ev-charging-model.xlsx) · [Sources](../../reports/singapore-condominium-ev-charging/source_log.csv)

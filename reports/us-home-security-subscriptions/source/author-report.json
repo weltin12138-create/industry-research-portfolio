@@ -1,0 +1,785 @@
+{
+  "slug": "us-home-security-subscriptions",
+  "title": {
+    "zh": "美国家庭安防订阅：有多少住户会为专业监控付费",
+    "en": "US home security subscriptions: sizing the market for professional monitoring"
+  },
+  "keywords": {
+    "zh": [
+      "专业监控",
+      "住宅存量",
+      "订阅服务",
+      "渠道覆盖",
+      "获客成本",
+      "现金回收"
+    ],
+    "en": [
+      "Professional monitoring",
+      "Housing stock",
+      "Subscriptions",
+      "Channel reach",
+      "Acquisition cost",
+      "Cash payback"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026 年第三季度，美国约有 1.340 亿套有人居住的住宅。购买摄像头、安装报警设备与订阅专业监控是三件事，住宅总数不能当作付费用户数。",
+      "按业主自住家庭 20%、租户 8% 愿意且适合购买计算，潜在付费家庭约 2,125 万户。这个算例包含已有客户，不是未开发市场或实测渗透率。",
+      "在覆盖 7.5 万户的区域试点中，示例渠道可赢得 1,368 个订单，若全部需要上门安装，首年毛激活上限为 1,260 户。按月流失 1% 估算，单户净投入约在第 17 个月收回。"
+    ],
+    "en": [
+      "The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions.",
+      "If 20% of owner households and 8% of renters are willing and eligible, the pool is about 21.25m. It includes existing customers and is not measured adoption or greenfield demand.",
+      "An illustrative territory of 75,000 households yields 1,368 potential wins but, if all require a site visit, first-year gross activations are capped at 1,260. At 1% monthly account churn, upfront cash is recovered in month 17."
+    ]
+  },
+  "scope": {
+    "zh": "仅研究美国住户直接付费的专业安防监控服务，币种为美元。住宅调查属于抽样估计；情景覆盖率、订阅接受率、渠道与成本并非调查结果；全国池包含自行安装但购买专业监控的家庭。年费为假设充分服务一年的收入空间；试点渠道触达户为初始窗口存量，首年激活上限为全部上门的毛流量，回本分析则从单户激活月份起算。",
+    "en": "US household-paid professional security monitoring, in USD. Survey estimates supply housing stock, not adoption or reach. The national pool includes self-installed equipment with paid professional monitoring. Annual fee potential assumes a full year of service; contestable prospects are initial-window stock and the activation ceiling is a first-year gross flow for an all-site-visit channel and cash payback starts with an individual cohort’s activation."
+  },
+  "method": {
+    "zh": "以美国住宅空置调查拆分自住和租住家庭，再用公开套餐价格与 ADT 披露检验口径；按渠道覆盖、施工能力和分月留存测算试点。",
+    "en": "Segment US occupied housing by tenure, check product definitions against published tariffs and ADT disclosures, then model local sales, capacity and cohort cash."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "住房数量是起点，付费合同才是产品",
+        "en": "Start with occupied homes; count a paid service"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "同一套住宅可能装有多只摄像头，也可能由住户自行查看提醒而不购买响应服务。这里的购买单位是一套有人居住的住宅，购买对象是一份持续付费的专业监控合同；无论由技术员上门还是住户自行安装，只要仍由服务商提供付费专业监控都计入；租户单独签约同样计入。只购买硬件、录像储存、试用，或由房东在整栋楼统一采购的合同不计入家庭直接订阅。",
+          "en": "One home may contain several cameras, and its occupants may handle alerts without buying a response service. The purchase unit is one occupied residence, with one paid professional-monitoring subscription selected by the resident. Both professionally fitted and self-installed systems count when the resident pays for professional monitoring. Renter-bought plans count. Hardware, recording-only subscriptions, free trials and building-wide landlord contracts do not."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "美国住宅存量按居住状态划分",
+            "en": "US housing stock by occupancy"
+          },
+          "unit": {
+            "zh": "千套；2025 年同期数已修订",
+            "en": "thousand units; 2025 comparator revised"
+          },
+          "headers": {
+            "zh": [
+              "住宅类型",
+              "2025 年第三季度",
+              "2026 年第三季度"
+            ],
+            "en": [
+              "Tenure / status",
+              "Q3 2025",
+              "Q3 2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "全部住宅",
+                "en": "All units"
+              },
+              "148,380",
+              "149,812"
+            ],
+            [
+              {
+                "zh": "有人居住",
+                "en": "Occupied"
+              },
+              "133,151",
+              "133,999"
+            ],
+            [
+              {
+                "zh": "其中：业主自住",
+                "en": "Owner-occupied"
+              },
+              "86,970",
+              "87,749"
+            ],
+            [
+              {
+                "zh": "其中：租户居住",
+                "en": "Renter-occupied"
+              },
+              "46,181",
+              "46,251"
+            ],
+            [
+              {
+                "zh": "空置",
+                "en": "Vacant"
+              },
+              "15,229",
+              "15,812"
+            ]
+          ],
+          "source": {
+            "zh": "[1] 美国人口普查局，第 4 页表 3。各项分别四舍五入，分项合计与总量可差 1 千套。",
+            "en": "[1] Census Bureau, p.4, Table 3. Independent rounding can leave a 1,000-unit residual."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "两类家庭面对的决策不同。业主自行选择设备、安装方式和居住期限；租户可能受物业安装许可、迁居和拆装成本约束。已有设备也不等于已有合同。公开的套餐清楚展示了差异：SimpliSafe 的录像自助方案标价每月 9.99 美元，不含专业监控；Standard 为 22.99 美元，Core 为 32.99 美元，后两者都包含专业监控。[4]",
+          "en": "Owners control installation and often the length of use. Renters may face landlord permission, moves and removal costs. Existing equipment is not a current monitoring contract. SimpliSafe lists a $9.99 monthly recording/self-monitoring plan without professional monitoring, alongside Standard at $22.99 and Core at $32.99 with professional monitoring.[4]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "可按户进行分层的住宅基数",
+            "en": "Occupied base available for household segmentation"
+          },
+          "unit": {
+            "zh": "百万套；2026 年第三季度",
+            "en": "million units; Q3 2026"
+          },
+          "labels": [
+            {
+              "zh": "业主自住",
+              "en": "Owner-occupied"
+            },
+            {
+              "zh": "租户居住",
+              "en": "Renter-occupied"
+            }
+          ],
+          "values": [
+            87.75,
+            46.25
+          ],
+          "axis": [
+            0,
+            100,
+            25
+          ],
+          "source": {
+            "zh": "[1] 表 3；原值为千套，图中换算为百万套。",
+            "en": "[1] Table 3; reported thousands converted to millions."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "潜在订阅池对购买意愿有多敏感",
+        "en": "How willingness affects the addressable pool"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "住宅调查并不调查安防订阅。为把产品经理能核验的变量拆开，分别为自住家庭与租户设定“具备合适条件（含自行安装）、又愿按给定价格订阅”的比例。一个家庭若已有同类合同，也在这一潜在池内；能否争取到它要到渠道测算时另行判断。三个情景改变的是这两个比例，不是人口普查结果。[1]",
+          "en": "The housing survey does not ask about alarm subscriptions. Separate owner and renter assumptions describe households that can use a suitable installation channel (including DIY) and would purchase at the evaluated price. Existing subscribers remain in that pool. Winning one from an incumbent is a separate channel question. The scenarios vary these two assumptions, not the Census estimates.[1]"
+        },
+        {
+          "type": "p",
+          "zh": "作为量级参照，Parks Associates 在 2025 年 10 月发布的调查中报告，美国联网家庭中有 19% 已使用专业监控系统，另有 7% 为非专业服务付费。前者涵盖不同供应商、价格与套餐；分母又仅为联网家庭。下表的基准占全部有人居住住宅约 15.9%，回答的是一档月费为 32.99 美元的特定产品能服务谁，不能解读为行业渗透率下降。[5]",
+          "en": "As an external check, Parks Associates reported in October 2025 that 19% of US internet households had professionally monitored systems and 7% paid for nonprofessional services. The 19% covers different vendors, bundles and prices and excludes offline households. The base case below is 15.9% of all occupied homes at a specific $32.99 offer. The difference does not imply declining category penetration.[5]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "不同接受比例下的潜在订阅池",
+            "en": "Household-fit scenarios at the same price"
+          },
+          "unit": {
+            "zh": "户数为百万；年费空间为十亿美元",
+            "en": "million households; annual fees in USD bn"
+          },
+          "headers": {
+            "zh": [
+              "情景",
+              "业主 / 租户",
+              "潜在户数",
+              "潜在年费"
+            ],
+            "en": [
+              "Scenario",
+              "Owner / renter",
+              "Households",
+              "Annual fees"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "较低",
+                "en": "Low"
+              },
+              "10% / 3%",
+              "10.16",
+              "4.02"
+            ],
+            [
+              {
+                "zh": "基准",
+                "en": "Base"
+              },
+              "20% / 8%",
+              "21.25",
+              "8.41"
+            ],
+            [
+              {
+                "zh": "较高",
+                "en": "High"
+              },
+              "30% / 13%",
+              "32.34",
+              "12.80"
+            ]
+          ],
+          "source": {
+            "zh": "[1][4] 作者情景。潜在户数 × 32.99 美元/月 × 12；全年足额付费，不包含设备费。",
+            "en": "[1][4] Author scenario. Accounts × $32.99 × 12 at full-year billing; hardware excluded."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "基准情景的 2,125 万户，来自 1,755 万户自住家庭和 370 万户租户。按同一价格折算的年费空间约 84.1 亿美元，只描述若这些家庭都持续付费一年的金额。美国并没有披露一个与本报告定义完全一致、覆盖全部厂商的实际户数；这个数不能作为 2026 年行业收入。若降价，则目标人群的接受比例也可能变化，不能把价格与需求当作两个互不关联的既定事实。",
+          "en": "The base pool consists of 17.55m owner households and 3.70m renters. At the modeled price the pool represents $8.41bn of fees only if every household pays for a full year. No all-vendor US subscriber count matching this definition is supplied by these sources. The figure is not 2026 industry revenue. A lower price could change acceptance; price and fit should ultimately be estimated together."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "同一个百分点，在两类家庭中意味着不同体量",
+            "en": "One percentage point of fit has different effects"
+          },
+          "unit": {
+            "zh": "千户；其余条件和价格不变",
+            "en": "thousand households; all other inputs fixed"
+          },
+          "labels": [
+            {
+              "zh": "业主接受率 +1 个百分点",
+              "en": "Owners +1 percentage point"
+            },
+            {
+              "zh": "租户接受率 +1 个百分点",
+              "en": "Renters +1 percentage point"
+            }
+          ],
+          "values": [
+            877.49,
+            462.51
+          ],
+          "axis": [
+            0,
+            1000,
+            250
+          ],
+          "source": {
+            "zh": "[1] 各组住宅户数 × 1%；为边际变化，不是实际新增。",
+            "en": "[1] Tenure base × 1%; a sensitivity, not observed net additions."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "用 ADT 的披露检验市场口径",
+        "en": "What an operator can and cannot validate"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "截至 2026 年 9 月末，ADT 约有 600 万个安防监控订阅客户。公司同时服务美国家庭和小企业，亦有不同渠道和设备归属方式。合同数不能作为全美居民订阅总数，不能直接除以住宅总量来计算家庭渗透率，更不能用其补齐竞争对手的数据。[2]",
+          "en": "ADT served approximately 6.0m security-monitoring subscribers at September 30, 2026. Its US business covers both residential and small business customers, multiple channels and different equipment ownership models. Its accounts do not measure all US households with a subscription. Dividing them by occupied homes would give neither category penetration nor an adequate competitor count.[2]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "服务商的收入、留存与获客指标",
+            "en": "A provider’s service, retention and acquisition metrics"
+          },
+          "unit": {
+            "zh": "金额为百万美元，其他单位按行；截至 9 月 30 日",
+            "en": "USD m unless otherwise labeled; Sep 30 periods"
+          },
+          "headers": {
+            "zh": [
+              "ADT 指标",
+              "2025 年第三季度",
+              "2026 年第三季度"
+            ],
+            "en": [
+              "ADT metric",
+              "Q3 2025",
+              "Q3 2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "监控及相关服务收入",
+                "en": "Monitoring and related service revenue"
+              },
+              "1,097.6",
+              "1,083.8"
+            ],
+            [
+              {
+                "zh": "安装、产品及其他收入",
+                "en": "Installation, product and other revenue"
+              },
+              "200.4",
+              "265.2"
+            ],
+            [
+              {
+                "zh": "期末合同月度经常收入",
+                "en": "End-of-period monthly recurring revenue"
+              },
+              362,
+              360
+            ],
+            [
+              {
+                "zh": "净现金获客支出",
+                "en": "Net cash subscriber acquisition cost"
+              },
+              355,
+              355
+            ],
+            [
+              {
+                "zh": "过去 12 个月收入流失率",
+                "en": "Trailing 12-month revenue attrition"
+              },
+              "13.0%",
+              "13.1%"
+            ],
+            [
+              {
+                "zh": "收入回收期（年）",
+                "en": "Trailing revenue payback (years)"
+              },
+              "2.3",
+              "2.3"
+            ]
+          ],
+          "source": {
+            "zh": "[2][3] 季报第 35 页；业绩演示第 6、9–11 页；2025 年同期含后续出售的多户住宅业务。",
+            "en": "[2][3] 10-Q, p.35; presentation, pp.6, 9–11. Prior-year measures include the subsequently divested multifamily business where applicable."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "ADT 的季度安装和产品收入增加约 6,479 万美元，监控和相关服务收入却减少约 1,376 万美元。公司将前者的增长与更多专业安装采取设备直接销售模式联系起来；后一项受到多户住宅业务出售等因素影响。一次硬件成交，可以改变当期收入，但不自动产生更多持续付费的家庭。[2]",
+          "en": "Installation/product revenue rose about $64.79m while monitoring and related service revenue declined $13.76m. More professionally installed equipment was sold outright, affecting recognition; divestiture of the multifamily business affected the service comparison. A hardware sale can change current recognized revenue without increasing the home subscription base.[2]"
+        },
+        {
+          "type": "p",
+          "zh": "13.1% 是收入加权的流失指标，剔除了部分代监合同及自助安装客户，并非按户统计的一年退订率。2.3 年是以合同月费回收净获客成本所需的收入回收期，未扣除持续服务成本。用这两项指标直接填写另一家企业的现金回收模型，会同时错用分子和分母。[2][3]",
+          "en": "Revenue attrition of 13.1% is revenue-weighted, excluding contracts monitored but not owned and DIY customers; it is not annual subscriber-count churn. The 2.3-year revenue payback uses contractual recurring fees to recover net subscriber acquisition cost, without deducting ongoing service costs. Neither measure can be transferred directly into a different operator’s household cash-payback model.[2][3]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "一个服务区域实际能争取多少客户",
+        "en": "What one territory can actually serve"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以覆盖 7.5 万户的假想区域测试渠道约束。先按当地 60% 自住、40% 租住的假设拆分，再套用基准情景 20% 和 8% 的比例，得到 11,400 户具备条件且有意愿的家庭，其中包括已有合同的家庭。渠道仅测试初始目标区域，40% 是当前试点窗口能触达且有竞争机会的比例；不能假定以后每年有同样多的可触达户。这个区域并非人口普查局的一座指定城市；真实投放时，应换成服务邮区自己的住宅结构。",
+          "en": "Consider a hypothetical service area of 75,000 occupied households. At a local mix of 60% owners and 40% renters and the base-case fit rates of 20% and 8%, 11,400 households qualify, including incumbents. The 40% reach assumption describes a stock of contestable prospects in the initial trial window, not a renewable 4,560 prospects every year. This is not a particular Census locality. Replace it with actual tenure in covered ZIP codes before assigning a sales budget."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "从有意愿的家庭到首年激活合同",
+            "en": "From qualified households to first-year activations"
+          },
+          "unit": {
+            "zh": "按行区分户数存量、首年激活流量；假想全上门渠道",
+            "en": "row units distinguish household stock and first-year flows; all on-site pilot"
+          },
+          "headers": {
+            "zh": [
+              "步骤",
+              "计算依据",
+              "结果"
+            ],
+            "en": [
+              "Stage",
+              "Basis",
+              "Result"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "适合且有意愿（存量户）",
+                "en": "Qualified stock (households)"
+              },
+              "45,000 × 20% + 30,000 × 8%",
+              "11,400"
+            ],
+            [
+              {
+                "zh": "窗口内可触达可竞争（存量户）",
+                "en": "Contestable stock in window (homes)"
+              },
+              "11,400 × 40%",
+              "4,560"
+            ],
+            [
+              {
+                "zh": "潜在签约（首年户数）",
+                "en": "Potential first-year wins (homes)"
+              },
+              "4,560 × 30%",
+              "1,368"
+            ],
+            [
+              {
+                "zh": "可上门安装（首年次）",
+                "en": "Site installations (first-year slots)"
+              },
+              "3 × 2 × 210",
+              "1,260"
+            ],
+            [
+              {
+                "zh": "全上门毛激活上限（首年户数）",
+                "en": "All on-site gross activation cap (homes)"
+              },
+              "min(1,368; 1,260)",
+              "1,260"
+            ]
+          ],
+          "source": {
+            "zh": "作者情景。40% 剔除无法触达、仍被合同锁定等家庭；30% 为初始窗口可竞争家庭首年签约率；假设全部合约需要上门。",
+            "en": "Author assumptions: 40% excludes unreachable/locked-in homes; 30% is first-year wins among initial contestable prospects. All contracts require a site visit in this example."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "在全部上门的渠道假设下，若 3 名技术员各有 210 个可用工作日、每天各完成 2 单，首年最多完成 1,260 单，少于潜在签约 108 单。单纯增加预约并不会提高能力；须核验每日实际完成的安装数。若通过更有效排班或增员增加有效安装能力，新增的首年毛激活才可能达到 108 户的上限。若有自行安装渠道，则须另测其签约、激活及后续留存。这不是全国可取得市场份额，也不能直接延续到下一年。",
+          "en": "For an all-on-site channel, three technicians with 210 working days each and two completed jobs per day cap first-year activations at 1,260. Demand could support 108 more. Extra appointments alone cannot increase capacity; only additional completed installations, through better realized scheduling or more technician capacity, could close that 108-account gap. DIY channels need their own conversion, activation and retention data. The figure is neither national obtainable market share nor a renewable annual flow."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "销售机会与履约能力的差额",
+            "en": "Sales opportunities compared with installation capacity"
+          },
+          "unit": {
+            "zh": "首年户数；全上门情景，尚未扣除流失",
+            "en": "first-year accounts; all-on-site scenario, before churn"
+          },
+          "labels": [
+            {
+              "zh": "可签约",
+              "en": "Potential wins"
+            },
+            {
+              "zh": "可安装",
+              "en": "Installation capacity"
+            }
+          ],
+          "values": [
+            1368,
+            1260
+          ],
+          "axis": [
+            0,
+            1500,
+            500
+          ],
+          "source": {
+            "zh": "作者情景；取两个约束中较低者作为首年毛激活上限。",
+            "en": "Author scenario; the lesser of these constraints caps first-year gross activations."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "回本取决于留存和每月能留下的钱",
+        "en": "Cash payback depends on retention and contribution"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "假定每个新户耗用 160 美元设备、90 美元安装人工和 120 美元销售获客费用，向客户收取 70 美元首付款，净投入即为 300 美元。以每月 32.99 美元订阅费减去 13 美元变动服务成本，每个仍在付费的账户每月贡献 19.99 美元。获客费用仅是初始投入的一部分，不能单独作为回本分子。[4]",
+          "en": "Suppose equipment costs $160 per activation, installation labor $90 and sales/marketing acquisition $120. Collecting $70 upfront leaves $300 of net cash invested. A $32.99 subscription less $13 of variable service cost yields $19.99 per active account-month. The $120 acquisition expense is only one component of the initial cash requirement.[4]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "同一批新户在不同流失率下的现金结果",
+            "en": "Cohort cash under different account churn rates"
+          },
+          "unit": {
+            "zh": "金额为每个初始激活户美元；未计固定管理费、税和资金成本",
+            "en": "USD per initial activation; before fixed overhead, tax and financing"
+          },
+          "headers": {
+            "zh": [
+              "月度户数流失率",
+              "回本月份",
+              "24 个月累计净贡献"
+            ],
+            "en": [
+              "Monthly account churn",
+              "Payback month",
+              "24-month net cash"
+            ]
+          },
+          "rows": [
+            [
+              "0.5%",
+              16,
+              "153.16"
+            ],
+            [
+              "1.0%",
+              17,
+              "128.43"
+            ],
+            [
+              "2.0%",
+              18,
+              "84.03"
+            ]
+          ],
+          "source": {
+            "zh": "作者情景；首月全额贡献，月末发生流失。净贡献为留存加权现金贡献减初始 300 美元。",
+            "en": "Author scenario. All accounts pay in month one; churn occurs at month end. Deduct the $300 upfront outlay from survival-weighted contribution."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "在基准情景下，第 1 个月每个初始户贡献 19.99 美元；第 2 个月期望贡献为 19.99 × 99%，以后依此递减。累计贡献在第 17 个月首次覆盖 300 美元。若全上门渠道首年 1,260 户全部激活，累计初始投入为 37.8 万美元；但客户全年分批安装，不能假定这些现金在同一天支出，或直接将 1,260 份全年订阅费确认为首年收入。",
+          "en": "Under 1% monthly churn, each initial activation contributes $19.99 in month one and an expected $19.99 × 99% in month two, declining thereafter. Cumulative expected contribution first recovers $300 in month 17. At 1,260 first-year activations in the all-on-site channel, gross upfront investment net of deposits totals $378,000 across cohorts. Staggered installations mean it is neither day-one cash spend nor 1,260 full years of first-year subscription revenue."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "流失率上升压缩两年净现金贡献",
+            "en": "Higher churn reduces two-year net cash contribution"
+          },
+          "unit": {
+            "zh": "美元 / 初始激活户；24 个月",
+            "en": "USD per initial activation; 24 months"
+          },
+          "labels": [
+            {
+              "zh": "月流失 0.5%",
+              "en": "0.5% monthly churn"
+            },
+            {
+              "zh": "月流失 1%",
+              "en": "1% monthly churn"
+            },
+            {
+              "zh": "月流失 2%",
+              "en": "2% monthly churn"
+            }
+          ],
+          "values": [
+            153.16,
+            128.43,
+            84.03
+          ],
+          "axis": [
+            0,
+            200,
+            50
+          ],
+          "source": {
+            "zh": "作者情景；每月按存续户数计算，扣除净获客和安装的现金支出。",
+            "en": "Author scenario; monthly surviving share × contribution, less upfront acquisition and installation cash."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "投放前先核实三份记录：业主和租户分别有多少人按报价实际签约；预约安装能否转为首月付费；同批客户在第 3、6、12 个月还留下多少、服务成本是多少。若签约率不足，应先调整套餐或渠道。若签约充分而安装不足，再扩施工。若首月好卖但第 12 个月留存过低，应先修复合同经济性，而不是扩大覆盖户数。",
+          "en": "Before rollout, verify three records: paid conversion by tenure at the actual offered price, installed appointments that become paying activations, and retention plus service cost at months 3, 6 and 12 by acquisition cohort. Low conversion calls for a product or channel change; a backlog of paid wins calls for capacity. If early sales are healthy but retained contribution is weak, repair cohort economics before expanding the footprint."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "两档套餐如何设定获客预算",
+        "en": "Set acquisition budgets for two price points"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "同一住宅服务可从不同价格切入。公开报价中，Standard 每月 22.99 美元，Core 每月 32.99 美元，两者均含专业监控。[4] 为分离价格的影响，暂将变动服务成本同设每月 13 美元、每户净初始支出 300 美元（其中销售获客费用 120 美元）、月末户数流失率 1%。实际套餐成本、接受率和流失率可能不同。",
+          "en": "Standard and Core list professional monitoring at $22.99 and $32.99 per month.[4] To isolate price, assume both incur $13 monthly variable service cost, require $300 net upfront cash including $120 sales acquisition expense, and lose 1% of active accounts at each month end. Actual tier costs, acceptance and churn may differ."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "相同成本和留存下的套餐决策",
+            "en": "Price-tier decisions with identical costs and retention"
+          },
+          "unit": {
+            "zh": "美元 / 初始激活户；回本按整月",
+            "en": "USD / initial activation; payback in whole months"
+          },
+          "headers": {
+            "zh": [
+              "情景指标",
+              "Standard",
+              "Core"
+            ],
+            "en": [
+              "Scenario metric",
+              "Standard",
+              "Core"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "月费",
+                "en": "Monthly fee"
+              },
+              "22.99",
+              "32.99"
+            ],
+            [
+              {
+                "zh": "每付费户月贡献",
+                "en": "Contribution per active month"
+              },
+              "9.99",
+              "19.99"
+            ],
+            [
+              {
+                "zh": "首次回本月份",
+                "en": "First cash-payback month"
+              },
+              "36",
+              "17"
+            ],
+            [
+              {
+                "zh": "第 24 个月净现金贡献",
+                "en": "24-month net cash"
+              },
+              "−85.89",
+              "128.43"
+            ],
+            [
+              {
+                "zh": "目标 24 个月回本的销售获客费用上限",
+                "en": "Maximum sales CAC for 24-month payback"
+              },
+              "34.11",
+              "248.43"
+            ]
+          ],
+          "source": {
+            "zh": "[4] 月费取公开标价；其余全为作者情景。上限 = 累计 24 个月留存贡献 − 其余净初始投入 180 美元。",
+            "en": "[4] Posted monthly fees; all remaining inputs are author scenarios. CAC ceiling = 24-month surviving contribution less $180 other net upfront outlay."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "两档套餐在 24 个月回本目标下的获客预算",
+            "en": "Acquisition ceiling for a 24-month payback"
+          },
+          "unit": {
+            "zh": "美元 / 初始激活户；其余情景参数相同",
+            "en": "USD / initial activation; same scenario inputs"
+          },
+          "labels": [
+            {
+              "zh": "Standard",
+              "en": "Standard"
+            },
+            {
+              "zh": "Core",
+              "en": "Core"
+            }
+          ],
+          "values": [
+            34.11,
+            248.43
+          ],
+          "axis": [
+            0,
+            300,
+            100
+          ],
+          "source": {
+            "zh": "作者基于月末流失的现金模型；不是供应商实际获客成本。",
+            "en": "Author cohort cash model with month-end churn; not actual provider acquisition spend."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "若团队希望在 24 个月内回本，则在上述成本条件下，Standard 的每获客预算必须低至约 34.11 美元，而 Core 约为 248.43 美元。前者未必不具商业价值；如果较低价格大幅提高成交转化、缩短安装链路或降低服务成本，仍可能形成更优方案。应分别验证实际获客成本、服务成本、价格成交率与真实账户流失，再为两类渠道及套餐设定投放预算。",
+          "en": "A 24-month objective permits about $34.11 in sales CAC for Standard versus $248.43 for Core under the chosen common costs. This does not rule out Standard: stronger paid conversion, a shorter installation path or lower service costs could make it preferable. Verify actual sales CAC, service costs, conversion at offered prices and account churn separately, then tailor budgets by tier and channel."
+        },
+        {
+          "type": "p",
+          "zh": "模型可重算零流失和极端流失。月末户数流失率必须在 0% 至 100% 之间，否则留存、现金及回本结果统一显示 Invalid churn。初始支出为正而留存累计贡献始终达不到投入时，工作簿明确显示无法有限回本，不用 0 个月代替。",
+          "en": "The workbook also handles zero and extreme churn. Monthly account churn outside 0–100% is invalid and flagged consistently in survival, cohort cash and payback. If positive initial outlay cannot be recovered by surviving contribution in any finite month, it explicitly reports no finite payback rather than zero months."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "US Census Bureau | Quarterly Residential Vacancies and Homeownership, Q3 2026",
+      "published_date": "2026-10-28",
+      "page_or_section": "Table 3, printed p.4 and footnotes: total housing inventory, occupied, owner and renter units; estimates in thousands; Q3 2025 revised.",
+      "url": "https://www.census.gov/housing/hvs/files/qtr326/Q326press.pdf",
+      "used_for": "US occupied housing and tenure; sampling and published rounding.",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "ADT Inc. | Form 10-Q, Sep 30, 2026",
+      "published_date": "2026-11-03",
+      "page_or_section": "MD&A pp. 31–35, Our Business, Key Performance Indicators, Subscribers, Results of Operations. Note 2, Revenue and Receivables.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305626000116/adt-20260930.htm",
+      "used_for": "US consumer and small-business subscriber scope, revenue attrition definition and service vs hardware revenue.",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "ADT Inc. | Third Quarter 2026 Earnings Presentation",
+      "published_date": "2026-11-03",
+      "page_or_section": "Slides 6, 9–11; Additional key metrics, Financial & Operating Measures, Net Subscriber Acquisition Cost Calculation. Q3 and trailing twelve months to Sep 30.",
+      "url": "https://s201.q4cdn.com/833622905/files/content_files/ADT-Third-Quarter-2026-Earnings-Presentation.pdf",
+      "used_for": "Net subscriber acquisition cash spend, RMR, revenue payback, gross revenue attrition.",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "SimpliSafe | Residential monitoring plans (US)",
+      "published_date": "Observed 2026-12-28",
+      "page_or_section": "Residential plans: Core, Standard, Self-Monitoring w/Camera Recordings and Unmonitored; product support page, no dated price notice.",
+      "url": "https://support.simplisafe.com/articles/alarm-event-monitoring/what-are-the-service-plan-options?lang=en_US",
+      "used_for": "Comparable US posted prices; used only as scenario price anchor, not market ARPU.",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "Parks Associates | Residential Security Dashboard release",
+      "published_date": "2025-10-28",
+      "page_or_section": "Survey publisher’s disclosure, opening findings: US internet households. Field dates and owner/renter cross-tabs not supplied in this release.",
+      "url": "https://www.parksassociates.com/blogs/energy-pr/nineteen-percent-of-us-internet-households-have-professionally-monitored-systems-while-7-pay-for-non-professional-services-like-alerts-and-video-storage",
+      "used_for": "Historical, denominator-specific adoption cross-check. Do not apply to all Census households or to a specific offer.",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

@@ -296,3 +296,54 @@ Company-study cover credits and independent licenses:
 - [Grab: Southeast Asian Delivery and Mobility](reports/grab/PHOTO-CREDIT.md)
 - [Luckin Coffee: Singapore Store Economics](reports/luckin-singapore/PHOTO-CREDIT.md)
 - [Luckin Coffee: Mainland China Expansion and Profitability](reports/luckin-mainland/PHOTO-CREDIT.md)
+
+
+## Additional research (December 2026)
+
+### 42　ASML installed-base services and upgrades: demand, margin and delivery
+
+FY2025 service and field option sales were €8.193bn, with €4.168bn gross profit. The line’s margin rose from 48.2% to 50.9%, and its sales growth accounted for 38.6% of the group’s incremental sales.
+
+[Read online](https://weltinresearch.cn/en/reports/asml-lithography-installed-base/) · [Chinese PDF](output/asml-lithography-installed-base-report-zh.pdf) · [English PDF](output/asml-lithography-installed-base-report-en.pdf) · [Excel](output/asml-lithography-installed-base-model.xlsx) · [Sources](reports/asml-lithography-installed-base/source_log.csv)
+
+### 43　Costco membership economics: retention, upgrades and member value
+
+Executive accounts were 50.3% of global paid memberships and generated about 75.2% of worldwide net merchandise sales in FY2026; heavier shoppers self-select into the tier.
+
+[Read online](https://weltinresearch.cn/en/reports/costco-membership-warehouse-economics/) · [Chinese PDF](output/costco-membership-warehouse-economics-report-zh.pdf) · [English PDF](output/costco-membership-warehouse-economics-report-en.pdf) · [Excel](output/costco-membership-warehouse-economics-model.xlsx) · [Sources](reports/costco-membership-warehouse-economics/source_log.csv)
+
+### 44　Singapore’s commercial and industrial rooftop solar market: capacity, returns and the installer’s order book
+
+Private-sector grid-connected solar reached 1,540.8 MWp in Q3 2026. This is installed capacity across siting types, not unbuilt commercial roofs.
+
+[Read online](https://weltinresearch.cn/en/reports/singapore-commercial-rooftop-solar/) · [Chinese PDF](output/singapore-commercial-rooftop-solar-report-zh.pdf) · [English PDF](output/singapore-commercial-rooftop-solar-report-en.pdf) · [Excel](output/singapore-commercial-rooftop-solar-model.xlsx) · [Sources](reports/singapore-commercial-rooftop-solar/source_log.csv)
+
+### 45　Shared EV charging in Singapore condominiums: equipment demand, utilization and payback
+
+At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4% of the car fleet. The much higher share among newly registered cars cannot predict overnight demand at a particular condo.
+
+[Read online](https://weltinresearch.cn/en/reports/singapore-condominium-ev-charging/) · [Chinese PDF](output/singapore-condominium-ev-charging-report-zh.pdf) · [English PDF](output/singapore-condominium-ev-charging-report-en.pdf) · [Excel](output/singapore-condominium-ev-charging-model.xlsx) · [Sources](reports/singapore-condominium-ev-charging/source_log.csv)
+
+### 46　SMIC: wafer capacity, sales mix and the return on expansion
+
+Quarter-end monthly capacity rose about 1.8% in Q3 2026, while wafer shipments rose 5.7%. Utilization and sales mix both supported gross margin.
+
+[Read online](https://weltinresearch.cn/en/reports/smic-foundry-capacity-returns/) · [Chinese PDF](output/smic-foundry-capacity-returns-report-zh.pdf) · [English PDF](output/smic-foundry-capacity-returns-report-en.pdf) · [Excel](output/smic-foundry-capacity-returns-model.xlsx) · [Sources](reports/smic-foundry-capacity-returns/source_log.csv)
+
+### 47　NAURA: semiconductor equipment delivery, acceptance and collection
+
+Process equipment sales grew 25.86% in H1, with gross margin down 1.95 points to 39.75%. The category includes vacuum and new-energy equipment; it cannot establish semiconductor tool volumes or per-tool profits.
+
+[Read online](https://weltinresearch.cn/en/reports/naura-equipment-acceptance-economics/) · [Chinese PDF](output/naura-equipment-acceptance-economics-report-zh.pdf) · [English PDF](output/naura-equipment-acceptance-economics-report-en.pdf) · [Excel](output/naura-equipment-acceptance-economics-model.xlsx) · [Sources](reports/naura-equipment-acceptance-economics/source_log.csv)
+
+### 48　Uber Mobility: driver supply and the economics of incremental rides
+
+Mobility Trips rose 16% year over year in Q3 2026; bookings increased 17% at constant currency and about 18% in reported dollars. Uber attributed softness in some overseas markets to driver supply and increased targeted investment.
+
+[Read online](https://weltinresearch.cn/en/reports/uber-platform-order-economics/) · [Chinese PDF](output/uber-platform-order-economics-report-zh.pdf) · [English PDF](output/uber-platform-order-economics-report-en.pdf) · [Excel](output/uber-platform-order-economics-model.xlsx) · [Sources](reports/uber-platform-order-economics/source_log.csv)
+
+### 49　US home security subscriptions: sizing the market for professional monitoring
+
+The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions.
+
+[Read online](https://weltinresearch.cn/en/reports/us-home-security-subscriptions/) · [Chinese PDF](output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](output/us-home-security-subscriptions-report-en.pdf) · [Excel](output/us-home-security-subscriptions-model.xlsx) · [Sources](reports/us-home-security-subscriptions/source_log.csv)

@@ -1,0 +1,542 @@
+{
+  "slug": "singapore-condominium-ev-charging",
+  "title": {
+    "zh": "新加坡公寓共享充电：设备需求、利用率与投资回收",
+    "en": "Shared EV charging in Singapore condominiums: equipment demand, utilization and payback"
+  },
+  "keywords": {
+    "zh": [
+      "私宅公寓",
+      "共享充电",
+      "交流充电桩",
+      "管理委员会",
+      "利用率",
+      "设备采购"
+    ],
+    "en": [
+      "Condominiums",
+      "Shared charging",
+      "AC charge points",
+      "Strata management",
+      "Utilization",
+      "Equipment procurement"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026 年 11 月底，新加坡有 80,323 辆纯电动汽车，占同类汽车存量约 12.4%。新注册汽车中的电动车占比更高，但不能拿新增占比来推算某座公寓夜间会有多少车充电。",
+      "以约 26.6 万个公寓及其他私人公寓型住宅居民家庭为起点，参考情景得到约 2,443 个共享充电点的总需求当量。扣除已有供给、场地和当年审批限制，一年可服务约 427 个，并非已下订单。",
+      "在四个接口共用 14.8 kW 的示例中，八年回本要求全场平均每天售电约 72 kWh。满车位不等于满功率：预约、占位和电表数据要一起看。"
+    ],
+    "en": [
+      "At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4% of the car fleet. The much higher share among newly registered cars cannot predict overnight demand at a particular condo.",
+      "A reference model starting from roughly 266,000 resident households in condos and other apartments yields 2,443 gross point equivalents. After existing service and annual site readiness, about 427 points are serviceable in a year; these are not orders.",
+      "For four sockets sharing 14.8 kW, recovering capital in eight years requires roughly 72 kWh sold per site per day. Occupied parking bays do not establish utilization: reservations, idle time and metered energy answer different questions."
+    ]
+  },
+  "scope": {
+    "zh": "聚焦新加坡既有非有地私人住宅的共享交流充电改造，以分层地契物业管理机构（MCST）或其运营商为采购方。组屋公共停车场、商业快充、车队、独立有地住宅和新楼法定预留不纳入销售测算。一个点指一台可同时为一辆车交付电量的接口；功率受场站合同和调度约束。居民家庭为统计代理，不能覆盖所有非居民租户。所有价格均为不含商品与服务税的新元假设；不计补贴、融资及残值。",
+    "en": "Existing shared AC retrofits at non-landed private residences in Singapore, procured by a management corporation (MCST) or charging operator. Excludes HDB public carparks, commercial fast charging, fleets, landed home chargers and statutory provision in new buildings. A point serves one vehicle at a time; site power can be lower than the sum of port ratings. Resident households are a proxy and exclude nonresident-only renters. All price assumptions are in SGD excluding GST, grant, financing and terminal value."
+  },
+  "method": {
+    "zh": "用陆路交通管理局的汽车存量和充电点统计校验市场边界，再从住户用电量推算充电点需求，以共用功率和售电毛贡献测算场站收支。",
+    "en": "Use LTA vehicle stocks and point classifications to bound a household-demand model; test site cash flow using shared capacity, delivered energy and unit contribution."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "新车增长很快，公寓车位要看存量",
+        "en": "New registrations grow faster than the condo’s relevant fleet"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026 年上半年，新加坡约 63% 的新注册汽车是电动车，2025 年约为 45%。这描述当期购车选择。到 2026 年 11 月底，陆路交通管理局（LTA）统计的 648,481 辆汽车中，纯电动汽车有 80,323 辆，占 12.4%；同一表中的插电混动、出租车和商用车分别统计。对公寓管理委员会而言，已入住的车主会在哪充电，比全国新增车辆比例更能判断购桩时机。[1][3]",
+          "en": "About 63% of new cars registered in the first half of 2026 were electric, versus about 45% in 2025. These shares describe purchase decisions. The Land Transport Authority (LTA) instead counted 80,323 battery-electric cars among 648,481 cars at end-November 2026, or 12.4%. Plug-in hybrids, taxis and commercial vehicles are distinct. A condo committee needs the charging habits of resident drivers, not the national new-registration mix.[1][3]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "纯电动汽车保有量",
+            "en": "Battery-electric car population"
+          },
+          "unit": {
+            "zh": "辆；不含插电混动、出租车及免税车辆",
+            "en": "cars; excludes plug-in hybrids, taxis and tax-exempt vehicles"
+          },
+          "labels": [
+            {
+              "zh": "2024 年末",
+              "en": "Dec 2024"
+            },
+            {
+              "zh": "2025 年末",
+              "en": "Dec 2025"
+            },
+            {
+              "zh": "2026 年 6 月",
+              "en": "Jun 2026"
+            },
+            {
+              "zh": "2026 年 11 月",
+              "en": "Nov 2026"
+            }
+          ],
+          "values": [
+            26225,
+            49110,
+            66005,
+            80323
+          ],
+          "axis": [
+            0,
+            100000,
+            25000
+          ],
+          "source": {
+            "zh": "[1] LTA M09，第 1 页，Cars / Electric。",
+            "en": "[1] LTA M09, p. 1, Cars / Electric."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "充电点总量与公众可使用数量",
+            "en": "Installed points and public accessibility"
+          },
+          "unit": {
+            "zh": "充电点；发布值有取整",
+            "en": "points; figures as reported, rounded"
+          },
+          "headers": {
+            "zh": [
+              "日期",
+              "全岛",
+              "公众可使用",
+              "私人使用"
+            ],
+            "en": [
+              "Date",
+              "All points",
+              "Public access",
+              "Private"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2026 年 3 月",
+                "en": "Mar 2026"
+              },
+              "30,500",
+              "12,100",
+              "18,400"
+            ],
+            [
+              {
+                "zh": "2026 年 4 月",
+                "en": "Apr 2026"
+              },
+              "31,400",
+              "12,300",
+              "19,100"
+            ],
+            [
+              {
+                "zh": "2026 年 8 月",
+                "en": "Aug 2026"
+              },
+              "34,700",
+              "12,600",
+              "22,100"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 截至 2026 年 8 月 31 日的仪表板，第 2 页。私人使用包括公寓、车队场站及有地住宅。",
+            "en": "[2] Dashboard as of 31 August 2026, p. 2. Private use includes condos, fleet premises and landed homes."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "政府到 2030 年部署 6 万个点的目标，按场所分成公共停车场 4 万和私人场所 2 万。表中是按谁可使用来划分：例如商业商场的公共充电点可以位于私人物业。同样，8 月的 22,100 个私人使用点也不能用来判断私人场所是否已达到 2 万个点的目标，更不能据此估算公寓还有多少订单。组屋住户有另一套公共停车场网络，也不属于私宅管理委员会的采购范围。[2][4][7]",
+          "en": "The 2030 goal is 60,000 points: 40,000 in public carparks and 20,000 on private premises. That partition is by location. The table classifies access: a publicly accessible mall charger can sit on private property. The 22,100 private-use points in August therefore tell us neither whether the private-premises target has been met nor how many condo orders remain. HDB residents also use a separately procured public-carpark network.[2][4][7]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "从住户售电需求换算设备采购量",
+        "en": "Translate household charging demand into equipment units"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "统计局记录 2025 年居民家庭 148.71 万户，其中 17.9% 住在公寓及其他公寓型住宅，77.2% 住在组屋。两项已取整的统计相乘，前者约 26.6 万户，不是车位数、物业数或私宅充电用户数。我们先估算其中以本地充电为主的纯电动车数，再用每天售电量与单点可承担的服务量换算需配置的接口数。[5]",
+          "en": "SingStat counted 1.4871m resident households in 2025. Some 17.9% lived in condominiums and other apartments, versus 77.2% in HDB housing. Multiplying the rounded figures suggests 266,000 resident households in the first group; that is neither parking lots, developments nor enrolled EV customers. Estimate cars mainly charging on site, convert these into daily kWh, then divide by daily throughput per point.[5]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "住户需求到一年可服务设备量",
+            "en": "From household energy to annual serviceable points"
+          },
+          "unit": {
+            "zh": "百分比、kWh/日及充电点当量；三列皆为假设情景",
+            "en": "percent, kWh/day and point equivalents; all columns are scenarios"
+          },
+          "headers": {
+            "zh": [
+              "条件或结果",
+              "审慎",
+              "参考",
+              "较高"
+            ],
+            "en": [
+              "Input or result",
+              "Conservative",
+              "Reference",
+              "Upside"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "有纯电动车住户占比（%）",
+                "en": "Households with a BEV (%)"
+              },
+              "4",
+              "8",
+              "12"
+            ],
+            [
+              {
+                "zh": "其中以物业充电为主（%）",
+                "en": "Primarily using on-site charging (%)"
+              },
+              "45",
+              "65",
+              "80"
+            ],
+            [
+              {
+                "zh": "每车每日在场用量（kWh）",
+                "en": "Daily site energy per active car (kWh)"
+              },
+              "5",
+              "6",
+              "7"
+            ],
+            [
+              {
+                "zh": "每个点设计日供电量（kWh）",
+                "en": "Planning energy per point per day"
+              },
+              "30",
+              "34",
+              "40"
+            ],
+            [
+              {
+                "zh": "总点数当量（含既有供给）",
+                "en": "Gross point equivalents"
+              },
+              "799",
+              "2,443",
+              "4,472"
+            ],
+            [
+              {
+                "zh": "未获满足 / 当年可实施",
+                "en": "Unserved / ready within year"
+              },
+              "30% / 20%",
+              "50% / 35%",
+              "65% / 50%"
+            ],
+            [
+              {
+                "zh": "一年可服务点数当量",
+                "en": "Annual serviceable point equivalents"
+              },
+              "48",
+              "427",
+              "1,453"
+            ]
+          ],
+          "source": {
+            "zh": "[5] 家庭分母；其他比例与单点供电均为 Model 假设，不是行业实测。",
+            "en": "[5] Household denominator. Other shares and design throughput are Model assumptions, not field measurements."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "参考情景中，约 21,295 户各有一辆纯电动汽车，65% 主要在物业充电；每辆车每天在家充 6 kWh，合计约 8.31 万 kWh。每点日供 34 kWh，得到约 2,443 个总点数当量。若当中一半需求已有供给、其余需求 35% 能在一年内落实审批、场地及供电条件，增量约为 427 个。住宅有多辆车、租户没有参与调查，都会改变结论。",
+          "en": "The reference case assumes about 21,295 households with one BEV each, 65% relying mainly on the estate and 6 kWh delivered on site per active car per day. Roughly 83,050 daily kWh divided by 34 kWh per point yields 2,443 gross equivalents. If half of demand is already served and 35% of the remainder clears governance and site constraints within a year, the incremental flow is 427 points. Multi-car homes and nonresponding tenants alter this calculation."
+        },
+        {
+          "type": "p",
+          "zh": "34 kWh/点/日是规划服务能力假设，不是实测销量。后文四接口站点在 24% 利用率下，平均每点每天仅售电 21.312 kWh；要达到 34 kWh，利用率须约为 38.3%。若采用 21.312 作换算分母，同一日需求对应约 3,897 个总当量和 682 个年度可服务当量，而不是另外产生了消费者。须结合晚间同时充电、预约失败和等候时间决定配置量。",
+          "en": "34 kWh per point per day is design throughput, not actual sales. The four-port site below at 24% utilization sells just 21.312 kWh per port per day on average; 34 kWh would require about 38.3% utilization there. Substituting 21.312 as the divisor gives 3,897 gross and 682 annual serviceable equivalents for the same energy demand, not new paying customers. Decide actual port counts using evening coincidence, refused bookings and waiting time."
+        },
+        {
+          "type": "p",
+          "zh": "设备商不能直接拿走这 427 个点。若一年接触 50 个不同物业，40% 进入有效报价，30% 中标、每单 4 个点，则约 24 个点；低于团队上限 32 个。以每点设备价 2,000 新元测算，年设备收入 4.8 万新元，不包括布线、平台收入或后续电费。不同物业的续签和分期扩建须逐项去重。",
+          "en": "A supplier does not sell the entire 427. Contacting 50 distinct estates, quoting on 40%, winning 30% of quotes and fitting four points per win gives 24 points, below a delivery ceiling of 32. At an assumed S$2,000 per point, equipment-only turnover is S$48,000, excluding installation, platform fees and electricity sales. Deduplicate renewals and phased additions at the same address."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "站点有四个接口，不代表每刻都能供四份功率",
+        "en": "Four sockets do not provide four independent power allocations"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以一个已有停车场为例，假设四个 7.4 kW 接口共用 14.8 kW 的站点容量。全年理论可交付电量为 14.8 × 8,760，即 129,648 kWh，而不是按四个满功率接口算出的两倍。利用率定义为全站实际售电量除以这个上限，并非占位的车数、插枪时长或接口名牌功率的利用率。",
+          "en": "Take an existing carpark with four 7.4 kW sockets sharing a 14.8 kW site allocation. Annual capacity is 14.8 × 8,760, or 129,648 kWh, not twice that amount from summing all socket ratings. Utilization here is billed energy divided by that site capacity. Occupied bays, plugged-in hours and individual socket ratings measure other things."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "四接口站点的营业现金流与回收期",
+            "en": "Site economics for four shared AC sockets"
+          },
+          "unit": {
+            "zh": "不含税新元；站点不计补贴",
+            "en": "SGD excluding GST; no grant assumed"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "审慎",
+              "参考",
+              "较高"
+            ],
+            "en": [
+              "Measure",
+              "Conservative",
+              "Reference",
+              "Upside"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "售电 / 购电价（新元/kWh）",
+                "en": "Retail / grid price (S$/kWh)"
+              },
+              "0.42 / 0.26",
+              "0.45 / 0.24",
+              "0.48 / 0.22"
+            ],
+            [
+              {
+                "zh": "初始安装总额（新元）",
+                "en": "Upfront all-in cost (S$)"
+              },
+              "25,000",
+              "20,000",
+              "16,000"
+            ],
+            [
+              {
+                "zh": "全站利用率（%）",
+                "en": "Utilization of shared capacity (%)"
+              },
+              "12",
+              "24",
+              "40"
+            ],
+            [
+              {
+                "zh": "全年售电（kWh）",
+                "en": "Billed energy per year (kWh)"
+              },
+              "15,558",
+              "31,116",
+              "51,859"
+            ],
+            [
+              {
+                "zh": "运营现金（新元/年）",
+                "en": "Operating cash per year (S$)"
+              },
+              "-526",
+              "3,350",
+              "9,787"
+            ],
+            [
+              {
+                "zh": "简单回收期（年）",
+                "en": "Simple payback (years)"
+              },
+              {
+                "zh": "无法回收",
+                "en": "No payback"
+              },
+              "5.97",
+              "1.63"
+            ],
+            [
+              {
+                "zh": "八年回收所需利用率（%）",
+                "en": "Utilization for 8-year payback (%)"
+              },
+              "35.4",
+              "20.2",
+              "13.1"
+            ]
+          ],
+          "source": {
+            "zh": "工作簿 Model。价格、功率分配、成本及利用率均为项目假设。",
+            "en": "Model sheet. Prices, power allocation, costs and utilization are project assumptions."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "参考情景每售 1 kWh 收 0.45 新元；以 93% 交付效率购入的电费为 0.24 ÷ 0.93，再扣 0.02 交易费用，每度电贡献约 0.172 新元。售电约 31,116 kWh，扣 2,000 新元固定运维后，全年运营现金约 3,350 新元。初始全场投入 2 万新元，简单回收约 5.97 年。这里是运营商的全站账，不能再加上设备商的 4.8 万新元订单收入。",
+          "en": "The reference case collects S$0.45 per delivered kWh. Paying S$0.24/0.93 for grid energy after losses and S$0.02 for transaction costs leaves S$0.172 in contribution per kWh. On approximately 31,116 billed kWh, annual fixed upkeep of S$2,000 leaves S$3,350 in operating cash. S$20,000 all-in capex recovers in 5.97 years. This is a site operator’s ledger, not an amount to add to the equipment supplier’s S$48,000 order scenario."
+        },
+        {
+          "type": "p",
+          "zh": "按上述价格，只要达到约 9.0% 利用率即可覆盖运营费用，但要八年收回资本，需要 20.2%，相当于全站每天约 71.7 kWh，或平均 3.59 次、每次 20 kWh 的充电。两个阈值之间，运营不亏，投资回收仍过慢。",
+          "en": "At those prices, roughly 9.0% utilization covers operating costs. An eight-year payback needs 20.2%, equivalent to about 71.7 kWh per site per day or 3.59 sessions of 20 kWh. Between those thresholds the site can meet running costs without earning back capital fast enough."
+        },
+        {
+          "type": "p",
+          "zh": "若物业改造另需 1 万新元公共工程费用（假设），全场投资由 2 万升至 3 万新元，其他参数不变，八年回收门槛升至日均 91.6 kWh、25.8% 利用率。同样 24% 利用率下，回收期从 5.97 延长至 8.96 年，不再达到目标。报价须分清原有安装费用、额外配电及其他公共工程，并按实际合同确定 MCST 和运营商分别承担什么；增加接口本身并不能提高共享功率上限。",
+          "en": "Suppose a retrofit needs an extra S$10,000 of common works. This is a quote scenario, not a market price. All-in capex rises from S$20,000 to S$30,000; the eight-year hurdle rises to 91.6 kWh/day, or 25.8% utilization. At the same 24% utilization, payback rises from 5.97 to 8.96 years and misses the target. Separate the initial installation bid from additional distribution/common works, and assign costs to the MCST or operator under the actual agreement; extra sockets alone do not lift the shared power cap."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "什么时候加桩，什么时候先调整使用规则",
+        "en": "When to add hardware and when to change operating rules"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "假设一座公寓的充电位晚间排队，但整月日均售电只有 50 kWh。若主要问题是充满后整晚占位，多装四个接口可能只是多四个被占用的车位。先统计排队时段、已充满占位分钟数、每次交付电量和被拒绝的预约，再比较限时预约、移车规则或扩容。平均用量偏低，也不排除个别时段容量不足。",
+          "en": "An estate might see evening queues while selling only 50 kWh per day on average. If fully charged cars occupy bays all night, installing four more sockets may simply create four more blocked bays. Record queue windows, idle minutes after charging, energy per session and refused reservations. Compare booking rules and moving finished cars against expansion. Low average energy also does not rule out a genuine peak bottleneck."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "同一费率下，回收期随利用率改变",
+            "en": "Payback at unchanged tariffs and different utilization"
+          },
+          "unit": {
+            "zh": "年；2 万新元期初投资、每年 2,000 新元固定开支",
+            "en": "years; S$20,000 capex and S$2,000 annual fixed costs"
+          },
+          "labels": [
+            {
+              "zh": "15% 利用率",
+              "en": "15% utilization"
+            },
+            {
+              "zh": "20% 利用率",
+              "en": "20% utilization"
+            },
+            {
+              "zh": "24% 利用率",
+              "en": "24% utilization"
+            },
+            {
+              "zh": "30% 利用率",
+              "en": "30% utilization"
+            }
+          ],
+          "values": [
+            14.88,
+            8.14,
+            5.97,
+            4.27
+          ],
+          "axis": [
+            0,
+            16,
+            4
+          ],
+          "source": {
+            "zh": "工作簿 Sensitivity；购售电价、效率固定。虚线为八年目标。",
+            "en": "Sensitivity sheet; prices and efficiency held fixed. Dashed line marks eight years."
+          },
+          "target": 8
+        },
+        {
+          "type": "p",
+          "zh": "旅客临时补电看重速度，固定住户更在意第二天早上能用车。管理委员会可先收一个完整计费周期的夜间曲线，与居民承诺使用频次对账；在 71.7 kWh 的参考门槛附近，分别重算收费折扣、购电合同到期及额外公共工程（底表 addcapital）；若用量集中在两三晚，还需按时间窗口检查可交付功率。地下停车场还要先确认移动网络能否支持支付及远程运维，实地核实而非采用全楼平均覆盖。[8]",
+          "en": "A passing driver buys speed; a resident typically needs a charged car by morning. Collect a complete billing cycle of overnight data and reconcile it with residents’ stated use. Near the 71.7 kWh threshold, retest tariff discounts, a new supply contract and extra common works (addcapital in Model). If demand concentrates on a few nights, assess deliverable capacity by time window. Confirm basement connectivity for payment and remote service rather than inferring it from building-wide coverage.[8]"
+        },
+        {
+          "type": "p",
+          "zh": "陆路交通管理局的共用充电桩补助只适用于符合条件的私宅公共区域；按住宅车位数 1% 向上取整计算补助点数上限。计划至 2026 年 12 月 31 日或累计支持 3,500 个桩止，以较早者为准。以 140 个住宅车位为例，上限为 2 个，并非四个接口都能获批。没有批准函就先按零补助谈合同。跟踪下一次业主表决、使用数据和实际扩容报价，比把 2030 年全国目标拆给单个物业更有用。[6][7]",
+          "en": "LTA’s common charger grant applies to eligible shared areas in private non-landed residences. The site limit is 1% of residential parking lots, rounded up, through 31 December 2026 or support for 3,500 chargers, whichever occurs first. A 140-lot condo therefore has a ceiling of two grant-eligible chargers; eligibility is not approval for all four sockets. Price the contract with no grant until an offer is confirmed. The next owners’ vote, usage log and firm capacity-upgrade quotation matter more to a site decision than the national 2030 target.[6][7]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "LTA · Motor vehicle population by type of fuel used",
+      "published_date": "snapshot to 2026-11-30",
+      "page_or_section": "M09 p. 1, Cars: Electric and total; excludes tax-exempt and RU plates",
+      "url": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/statistics/pdf/M09-Vehs_by_Fuel_Type.pdf"
+    },
+    {
+      "id": 2,
+      "title": "LTA · Electric vehicle dashboard",
+      "published_date": "data as of 2026-08-31",
+      "page_or_section": "p. 2, No. of EV Charging Points, March–August 2026; categories by accessibility; chart labels rounded",
+      "url": "https://file.go.gov.sg/evdashboard.pdf"
+    },
+    {
+      "id": 3,
+      "title": "Singapore Public Sector Outcomes Review · Transport",
+      "published_date": "updated 2026-12-22",
+      "page_or_section": "Meeting Singapore’s climate goals; August points and 1H26 new registrations",
+      "url": "https://www.spor.gov.sg/transport/"
+    },
+    {
+      "id": 4,
+      "title": "Ministry of Transport · Deployment of EV Charging Infrastructure in New Towns",
+      "published_date": "2026-05-06; March count",
+      "page_or_section": "ministerial reply, para. 1; 2030 targets by premises",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/deployment-of-ev-charging-infrastructure-in-new-towns/"
+    },
+    {
+      "id": 5,
+      "title": "SingStat · Resident households, latest data",
+      "published_date": "2025 survey, checked 2026-12-28",
+      "page_or_section": "Number of resident households and distribution by dwelling type",
+      "url": "https://www.singstat.gov.sg/find-data/explore-data-themes/households/resident-households/latest-news-data"
+    },
+    {
+      "id": 6,
+      "title": "LTA · Charger Grants",
+      "published_date": "scheme terms checked 2026-12-28",
+      "page_or_section": "ECCG eligibility, co-funded components and application procedure",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/industry_innovations/technologies/electric_vehicles/charger_grants.html"
+    },
+    {
+      "id": 7,
+      "title": "Ministry of Transport · Electric vehicles",
+      "published_date": "checked 2026-12-28",
+      "page_or_section": "EVCA safeguards; condo voting; HDB carpark coverage",
+      "url": "https://www.mot.gov.sg/what-we-do/green-transport/electric-vehicles/"
+    },
+    {
+      "id": 8,
+      "title": "MOT · Telecom coverage gaps in private estates",
+      "published_date": "2026-10-07",
+      "page_or_section": "EV operator deployment considerations and in-building coverage",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/addressing-telecommunications-coverage-gaps-in-private-estates-limiting-electric-vehicle-charger-deployment-and-measures-to-address-connectivity-gaps/"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

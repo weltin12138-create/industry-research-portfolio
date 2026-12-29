@@ -14,3 +14,12 @@
 | [扫地机器人全球化研究：海外渠道、清洁能力与经营收益](../../reports/robot-vacuum-globalization/README.md) | [中文](../../reports/robot-vacuum-globalization/README.md) · [English](../../reports/robot-vacuum-globalization/README.en.md) | [中文 PDF](../../output/robot-vacuum-globalization-report-zh.pdf) · [英文 PDF](../../output/robot-vacuum-globalization-report-en.pdf) · [Excel](../../output/robot_vacuum_globalization_evidence.xlsx) |
 | [游戏主机与掌机研究：硬件销售、内容生态与平台经营](../../reports/gaming-consoles-platform-economics/README.md) | [中文](../../reports/gaming-consoles-platform-economics/README.md) · [English](../../reports/gaming-consoles-platform-economics/README.en.md) | [中文 PDF](../../output/gaming-consoles-platform-economics-report-zh.pdf) · [英文 PDF](../../output/gaming-consoles-platform-economics-report-en.pdf) · [Excel](../../output/gaming_consoles_platform_economics_evidence.xlsx) |
 | [消费电子精密制造与品牌供应链议价能力研究](../../reports/consumer-electronics-supply-chain/README.md) | [中文](../../reports/consumer-electronics-supply-chain/README.md) · [English](../../reports/consumer-electronics-supply-chain/README.en.md) | [中文 PDF](../../output/consumer-electronics-supply-chain-report-zh.pdf) · [英文 PDF](../../output/consumer-electronics-supply-chain-report-en.pdf) · [Excel](../../output/consumer_electronics_supply_chain_evidence.xlsx) |
+
+
+## 新增研究（2026年12月）
+
+### 49　美国家庭安防订阅：有多少住户会为专业监控付费
+
+2026 年第三季度，美国约有 1.340 亿套有人居住的住宅。购买摄像头、安装报警设备与订阅专业监控是三件事，住宅总数不能当作付费用户数。
+
+[在线阅读](https://weltinresearch.cn/reports/us-home-security-subscriptions/) · [中文 PDF](../../output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](../../output/us-home-security-subscriptions-report-en.pdf) · [Excel](../../output/us-home-security-subscriptions-model.xlsx) · [数据来源](../../reports/us-home-security-subscriptions/source_log.csv)

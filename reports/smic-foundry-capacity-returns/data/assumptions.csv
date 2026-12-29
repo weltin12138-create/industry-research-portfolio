@@ -1,0 +1,12 @@
+﻿id,metric,period,value,unit,source_or_formula
+INIT,Initial increment / 初始投入,illustrative assumption,60,USD million,"Weltin Shao: scenario, not company data"
+NAME,Annual saleable capacity / 年可售当量,illustrative assumption,18000,wafer eq/year,"Weltin Shao: scenario, not company data"
+PRICE,Average revenue per wafer / 单片收入,illustrative assumption,1000,USD/wafer eq,"Weltin Shao: scenario, not company data"
+VC,Variable cash cost / 单片变动成本,illustrative assumption,500,USD/wafer eq,"Weltin Shao: scenario, not company data"
+FIX,Annual fixed operating cash cost / 年固定现金成本,illustrative assumption,2,USD million/year,"Weltin Shao: scenario, not company data"
+MAINT,Maintenance spend / 年维持性资本开支,illustrative assumption,0.4,USD million/year,"Weltin Shao: scenario, not company data"
+LIFE,Useful & model life / 折旧及模型年限,illustrative assumption,10,years,"Weltin Shao: scenario, not company data"
+DISC,Discount rate / 贴现率,illustrative assumption,0.08,ratio,"Weltin Shao: scenario, not company data"
+ULOW,Utilization / 产出及售出比例,illustrative assumption,0.75,ratio,"Weltin Shao: scenario, not company data"
+UMID,Utilization / 产出及售出比例,illustrative assumption,0.9,ratio,"Weltin Shao: scenario, not company data"
+UHIGH,Utilization / 产出及售出比例,illustrative assumption,0.98,ratio,"Weltin Shao: scenario, not company data"

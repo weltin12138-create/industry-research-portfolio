@@ -1,0 +1,691 @@
+{
+  "slug": "asml-lithography-installed-base",
+  "title": {
+    "zh": "阿斯麦在役设备服务与升级业务：需求、毛利与交付",
+    "en": "ASML installed-base services and upgrades: demand, margin and delivery"
+  },
+  "keywords": {
+    "zh": [
+      "在役设备",
+      "现场选件",
+      "设备维保",
+      "生产率升级",
+      "毛利率",
+      "交付排期"
+    ],
+    "en": [
+      "Installed base",
+      "Field options",
+      "Maintenance",
+      "Productivity upgrades",
+      "Gross margin",
+      "Delivery timing"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2025 年服务与现场选件收入 81.93 亿欧元，毛利 41.68 亿；服务毛利率从 48.2% 升至 50.9%，贡献了集团当年新增销售额的 38.6%。",
+      "在役业务包含维保与现场升级两类收入。2026 年前九个月两者合计占集团销售额的 28.7%，去年同期为 26.4%；维保合同和升级收入并未分别披露。",
+      "在整项在役收入 10% 推迟确认的情景下，当期少计收入 8.193 亿、毛利约 4.168 亿欧元。升级交付排期、客户停机窗口与设备可用性是判断收入节奏的重要证据。"
+    ],
+    "en": [
+      "FY2025 service and field option sales were €8.193bn, with €4.168bn gross profit. The line’s margin rose from 48.2% to 50.9%, and its sales growth accounted for 38.6% of the group’s incremental sales.",
+      "Maintenance and field upgrades are different transactions. Their combined share of group sales was 28.7% in 9M2026 versus 26.4% a year earlier; separate maintenance contracts and upgrade revenues are not disclosed.",
+      "In a scenario with 10% of the entire installed-base line deferred, current sales would be €819.3m lower and gross profit about €416.8m lower. Upgrade schedules, customer maintenance windows and service availability matter."
+    ]
+  },
+  "scope": {
+    "zh": "以阿斯麦集团民用光刻设备的已售设备服务及现场选件为主要研究对象；集团系统销售、订单和现金为相关背景，未披露服务单项现金流。年度截至 12 月 31 日；2025 和 2026 年前三季分别截至 9 月 28 日和 9 月 27 日。除专门对照表外采用美国会计准则、欧元；行业美元数据保持原币，不相除也不换汇。集团披露并不等于客户逐台安装、稼动率或未披露的升级报价。",
+    "en": "The principal subject is ASML’s commercial installed-base service and field option revenue. System sales, bookings and consolidated cash are operating context; standalone service cash flow is not disclosed. Years end December 31; nine-month periods end September 28, 2025 and September 27, 2026. US GAAP and euros unless stated. SEMI’s industry figure stays in dollars and is not combined with ASML sales. Recognized unit sales do not measure customer installations, uptime or upgrade prices."
+  },
+  "method": {
+    "zh": "从在役设备服务及现场选件分项复算收入、毛利与确认时点；新增系统、订单和集团现金仅用于解释服务基数与履约环境。",
+    "en": "Reconstruct service and field option revenue, margin and recognition timing. System sales, orders and group cash are supporting evidence for the service base and delivery environment."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "在役服务与升级是怎样的业务",
+        "en": "How the installed-base business earns revenue"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025 年，阿斯麦在役设备服务与现场选件收入达到 81.93 亿欧元，较上年增长 26.2%。集团新增销售额中，接近四成来自这项业务。要判断其持续增长能力，需要知道哪些收入来自客户持续使用的设备，哪些来自需要停机、安装和验收的升级项目。[1]",
+          "en": "ASML generated €8.193bn in installed-base service and field option sales in 2025, up 26.2%. The line supplied nearly two-fifths of the group’s incremental sales. Assessing its durability requires distinguishing recurring demand for equipment support from projects involving downtime, installation and acceptance.[1]"
+        },
+        {
+          "type": "p",
+          "zh": "已安装设备继续运行时可产生维护及服务需求，也可通过更换部件和软件进行生产率升级。后者需要客户评估新增有效产出的价值并安排作业窗口。2025 年年报将业务增长归于在役设备基数增加、部分客户使用强度增加和更多现场升级；没有分别公布维保和升级收入或毛利，不能以合并收入推算续约率或升级单价。[1][3]",
+          "en": "A tool in use can require maintenance and service; parts and software can also be upgraded to improve productivity. Upgrades depend on the incremental output value and scheduling. ASML attributes FY2025 growth to the growing installed base, more intensive use at some customers and more field upgrades; it does not separate maintenance or upgrade revenue and margin, so the line cannot provide a renewal rate or upgrade price.[1][3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "在役业务的收入和毛利（与系统业务对照）",
+            "en": "Installed-base sales and gross profit versus system sales"
+          },
+          "unit": {
+            "zh": "百万欧元；毛利为销售额减对应营业成本",
+            "en": "€m; gross profit equals sales less the corresponding cost"
+          },
+          "headers": {
+            "zh": [
+              "美国会计准则",
+              "2024 年",
+              "2025 年"
+            ],
+            "en": [
+              "US GAAP",
+              "2024",
+              "2025"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "系统收入",
+                "en": "System sales"
+              },
+              "21,768.7",
+              "24,474.3"
+            ],
+            [
+              {
+                "zh": "系统毛利",
+                "en": "System gross profit"
+              },
+              "11,361.8",
+              "13,090.3"
+            ],
+            [
+              {
+                "zh": "服务与现场选件收入",
+                "en": "Service and field option sales"
+              },
+              "6,494.2",
+              "8,193.0"
+            ],
+            [
+              {
+                "zh": "服务与现场选件毛利",
+                "en": "Service and options gross profit"
+              },
+              "3,130.2",
+              "4,167.7"
+            ]
+          ],
+          "source": {
+            "zh": "[1] 年报第 54 页；两项毛利合计与集团毛利一致。",
+            "en": "[1] Annual report, p. 54; gross profits reconcile to the consolidated total."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "2025 年服务与选件毛利同比增加 10.38 亿欧元，毛利率从 48.2% 升至 50.9%；系统毛利率也从 52.2% 升至 53.5%。集团毛利率改善并非把销售简单转向毛利率更高的服务。两项业务自身的盈利改善，才解释了组合变化之后集团毛利率仍然上升。[1]",
+          "en": "Service and options gross profit rose €1.04bn in 2025, with margin up from 48.2% to 50.9%. System margin also rose, from 52.2% to 53.5%. The improvement was not a simple rotation toward a higher-margin service line: both lines improved internally, while services still had the lower margin.[1]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "服务及升级占销售额的比重",
+            "en": "Service and options share of sales"
+          },
+          "unit": {
+            "zh": "%；年度与九个月分别比较",
+            "en": "%; compare years and nine-month periods separately"
+          },
+          "labels": [
+            {
+              "zh": "2024 全年",
+              "en": "FY2024"
+            },
+            {
+              "zh": "2025 全年",
+              "en": "FY2025"
+            },
+            {
+              "zh": "2025 前九个月",
+              "en": "9M 2025"
+            },
+            {
+              "zh": "2026 前九个月",
+              "en": "9M 2026"
+            }
+          ],
+          "values": [
+            23.0,
+            25.1,
+            26.4,
+            28.7
+          ],
+          "axis": [
+            0,
+            30,
+            10
+          ],
+          "source": {
+            "zh": "[1][2] 年度经营结果与季度财报第 2 页；分项收入除以集团销售额。",
+            "en": "[1][2] Annual results and interim statements, p. 2; line revenue divided by group sales."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "2026 年第三季度，公司售出 113 台新光刻机和 8 台二手机，服务及现场选件收入达 32.89 亿欧元。管理层称生产率升级需求高于预期。这个季度说明客户会同时购买新机和改造旧机，但不能由此推断两者能按固定比例互相替代。[2][3] 这也是服务规划中需要跟进的指标：实际设备运行量、维护及升级需求、客户作业窗口，而不仅是新机销售。",
+          "en": "In Q3 2026 ASML sold 113 new and eight used lithography tools and recorded €3.29bn in service and field option sales. Management identified stronger-than-expected productivity upgrades. Customers were both buying new tools and upgrading installed ones; these observations do not imply a fixed substitution ratio.[2][3] Service planning accordingly needs evidence of installed-tool use, maintenance and upgrade demand, and customer windows, rather than system sales alone."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "新增系统如何补充未来服务基数",
+        "en": "New system sales supply future service opportunities"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025 年，阿斯麦确认销售 327 台光刻系统，2024 年是 418 台；同一期间，系统收入却由 217.69 亿增至 244.74 亿欧元。台数和销售额方向相反，首先要辨认少卖了哪些设备，而不能据此判断晶圆厂削减了所有光刻投资。[1] 对在役业务而言，新增系统确认后可能补充长期服务基数，但收入确认的台数并非实际在各晶圆厂运行的设备总数。",
+          "en": "ASML recognized 327 lithography systems in 2025, down from 418 in 2024. System revenue, however, rose from €21.77bn to €24.47bn. A unit decline across the product range is not evidence that customers cut investment in every lithography technology.[1] For service demand, recognized system sales may expand the future base, but units recognized are not the population of tools operating at customer sites."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "已确认销售的光刻设备",
+            "en": "Lithography systems recognized in sales"
+          },
+          "unit": {
+            "zh": "台；两年均为自然年",
+            "en": "systems; calendar years"
+          },
+          "headers": {
+            "zh": [
+              "类别",
+              "2024 年",
+              "2025 年",
+              "增减"
+            ],
+            "en": [
+              "Category",
+              "2024",
+              "2025",
+              "Change"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "极紫外（EUV）",
+                "en": "EUV"
+              },
+              44,
+              48,
+              "+4"
+            ],
+            [
+              {
+                "zh": "深紫外（DUV）",
+                "en": "DUV"
+              },
+              374,
+              279,
+              "−95"
+            ],
+            [
+              {
+                "zh": "合计",
+                "en": "Total"
+              },
+              418,
+              327,
+              "−91"
+            ]
+          ],
+          "source": {
+            "zh": "[1] 年报第 53–55 页；计量与检测系统不在台数内。",
+            "en": "[1] Annual report, pp. 53–55; unit counts exclude metrology and inspection."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "极紫外设备用于制造更精细的图形。阿斯麦确认了 4 台新一代 EXE 和 44 台 NXE，2024 年分别为 2 台和 42 台。台数减少集中在深紫外设备；公司同时指出，客户对浸没式系统的需求增强，而部分干式产品销量下降。因此，同属深紫外的设备也不能按一台等值处理。系统收入的统计范围又比光刻机台数更宽，两者相除不会得到某款光刻机的成交价。[1]",
+          "en": "EUV tools print fine features. Four EXE and 44 NXE machines were recognized in 2025, against two and 42 in 2024. The aggregate unit decline came from DUV. Within DUV, the company cites stronger immersion demand alongside lower volumes for several dry products. A DUV unit is therefore not a uniform economic unit. The system-revenue numerator also covers more than the lithography unit count; dividing the two does not yield a product selling price.[1]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "年度新增销售额来自哪里",
+            "en": "Sources of incremental annual sales"
+          },
+          "unit": {
+            "zh": "百万欧元；2025 年相对 2024 年",
+            "en": "€m; FY2025 less FY2024"
+          },
+          "labels": [
+            {
+              "zh": "系统",
+              "en": "Systems"
+            },
+            {
+              "zh": "服务与升级",
+              "en": "Services and options"
+            }
+          ],
+          "values": [
+            2705.6,
+            1698.8
+          ],
+          "axis": [
+            0,
+            3000,
+            1000
+          ],
+          "source": {
+            "zh": "[1] 年报第 54 页；分项本年减去年。",
+            "en": "[1] Annual report, p. 54; each line is the year-on-year difference."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "行业背景也有明确边界。SEMI 的全球半导体设备账单额在 2026 年第三季度达到 488.4 亿美元，同比增长 45%。它涵盖多种前后道设备，不是光刻机市场；不能拿阿斯麦以欧元确认的系统收入除以这个数，充当市场份额。[5]",
+          "en": "SEMI recorded $48.84bn of worldwide semiconductor equipment billings in Q3 2026, up 45% year on year. That series covers multiple front- and back-end categories. It is neither a lithography-market denominator nor a direct match for ASML’s euro-denominated recognized revenue.[5]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "系统订单是服务需求的上游线索",
+        "en": "System bookings as upstream context for service"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025 年，阿斯麦披露的全年净订单为 280.35 亿欧元，年末在手订单余额为 387.97 亿欧元，而当年确认的系统收入为 244.743 亿欧元。前两项均涉及已取得书面授权的系统订单及通胀相关调整。净订单是当年流量，在手订单是尚未确认为收入的累计余额。订单增加与当年系统收入上升并非同一件事。[1][6]",
+          "en": "ASML reported FY2025 net system bookings of €28.035bn, closing backlog of €38.797bn and recognized system revenue of €24.4743bn. The first two include accepted written authorizations for systems orders and inflation-related adjustments. Bookings are an annual flow; backlog is the accumulated unrecognized balance. Growing orders do not automatically mean equivalent recognized revenue in that period.[1][6]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "三项不同口径的系统销售指标",
+            "en": "Three different measures of system activity"
+          },
+          "unit": {
+            "zh": "百万欧元；订单为全年发生额，在手订单为年末余额",
+            "en": "€m; bookings are annual flows, backlog is a year-end balance"
+          },
+          "headers": {
+            "zh": [
+              "指标",
+              "2024 年",
+              "2025 年"
+            ],
+            "en": [
+              "Metric",
+              "2024",
+              "2025"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "全年净订单",
+                "en": "Net bookings"
+              },
+              "18,899",
+              "28,035"
+            ],
+            [
+              {
+                "zh": "在手订单余额",
+                "en": "Closing backlog"
+              },
+              "35,938",
+              "38,797"
+            ],
+            [
+              {
+                "zh": "确认系统收入",
+                "en": "Recognized system sales"
+              },
+              "21,768.7",
+              "24,474.3"
+            ]
+          ],
+          "source": {
+            "zh": "[1][6] 年报第 54 页；2025 年业绩公告表格及脚注 2–4。",
+            "en": "[1][6] Annual report, p. 54; FY2025 results summary, notes 2–4."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "仅把 2024 年末余额与 2025 年净订单相加，再减去系统确认收入，会得到 394.987 亿欧元，比实报期末余额多 7.017 亿。披露没有把这段差异逐项调节；不能把差额直接当作取消订单，也不能假设某笔订单必在下一年转化。评估履约应取得机型、合同交付窗口、客户验收、供应商排期及回款条款，再将订单余额与实际开票及收款核对。[1][6]",
+          "en": "Simply adding FY2025 bookings to opening backlog and subtracting recognized system sales yields €39.4987bn, €701.7m above reported closing backlog. The disclosures do not reconcile that difference line by line. It should not be labeled cancellations, nor used to infer a fixed one-year conversion rate. Match each machine’s delivery window, acceptance status, supplier schedule and payment terms against invoicing and receipts.[1][6]"
+        },
+        {
+          "type": "p",
+          "zh": "2026 年第三季度公告提到客户对 2029 和 2030 年订单的兴趣，同时认为计划中的 2027、2028 年供给可能不足以满足需求。这是管理层描述的需求与产能前景，不等于已签署的远期订单。该公告未提供可与 2025 年全年净订单直接比较的第三季度订单金额。客户到货、投产节拍与供应产能，仍是不同环节。[3] 这些系统数据只能为未来可能进入服务范围的设备提供线索，不是服务合同余额或维保续签率。",
+          "en": "In Q3 2026 management described customer interest in 2029 and 2030 orders and possible shortages against planned 2027–28 supply. These are forward-looking demand and capacity views, not signed long-dated orders. That release supplies no comparable quantified quarterly bookings amount. Delivery, start-up and supplier capacity remain distinct steps.[3] These measures indicate tools that might later enter the serviceable base; they are neither a service-contract backlog nor a renewal rate."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "集团现金流提供履约环境，而非服务回款",
+        "en": "Consolidated cash is delivery context, not service collections"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "对于已建立工厂验收记录的成熟产品，公司通常在交付、控制权转移时确认系统收入；新产品若须完成现场安装和客户验收，确认便会后移。出货意向、发运、确认收入和到账因此各有各的时点。比较季度时，应先看财务确认，再查应收款和现金变动。[1] 集团系统通常是大额一次交易；在役维保、升级的现金安排未单列。因此下面的现金表只能衡量集团，不足以推出在役业务单独产生了多少现金。",
+          "en": "Established systems with a demonstrated factory-acceptance record generally qualify for recognition on delivery and transfer of control. New introductions that require successful on-site installation and customer acceptance are recognized later. Customer intentions, physical shipment, accounting recognition and cash collection are separate events.[1] Systems are generally large individual transactions. Service and upgrade collections are not separately disclosed; the cash table below concerns the group, not cash generated by the installed-base line."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "前九个月的经营现金流",
+            "en": "Operating cash flow in the first nine months"
+          },
+          "unit": {
+            "zh": "百万欧元；净现金影响按符号列示，购置支出用正数表示并扣除",
+            "en": "€m; cash impacts signed; purchase outlays shown as positive amounts to subtract"
+          },
+          "headers": {
+            "zh": [
+              "集团项目",
+              "2025 年",
+              "2026 年"
+            ],
+            "en": [
+              "Group metric",
+              "2025",
+              "2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "净利润",
+                "en": "Net income"
+              },
+              "6,769.8",
+              "10,634.7"
+            ],
+            [
+              {
+                "zh": "经营性资产及负债变动",
+                "en": "Changes in assets and liabilities"
+              },
+              "−6,614.2",
+              "236.2"
+            ],
+            [
+              {
+                "zh": "经营现金流",
+                "en": "Operating cash flow"
+              },
+              "1,248.2",
+              "11,315.0"
+            ],
+            [
+              {
+                "zh": "购置固定资产",
+                "en": "PPE purchases"
+              },
+              "1,125.7",
+              "1,115.1"
+            ],
+            [
+              {
+                "zh": "购置无形资产",
+                "en": "Intangible purchases"
+              },
+              "35.1",
+              "140.4"
+            ],
+            [
+              {
+                "zh": "自由现金流",
+                "en": "Free cash flow"
+              },
+              "87.4",
+              "10,059.5"
+            ]
+          ],
+          "source": {
+            "zh": "[1][2] 年报第 53 页定义；季度财报第 5 页现金流量表。",
+            "en": "[1][2] Annual definition, p. 53; interim cash-flow statement, p. 5."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "两年同期经营现金流相差 100.67 亿欧元。把这项差额拆开，净利润改善 38.65 亿，经营性资产与负债的净现金影响改善 68.50 亿，其余调整合计抵消约 6.49 亿。截面余额也在变动：截至 2026 年 9 月，净应收账款比 2025 年末增加 62.30 亿欧元，非流动合同负债增加 59.34 亿。后者只是一项非流动余额，不能当作全部预收款，也不能与应收款逐笔冲抵。[2]",
+          "en": "The €10.07bn year-on-year increase in nine-month operating cash flow comprises €3.86bn more net income, a €6.85bn improvement in working assets and liabilities, and about €0.65bn of offsetting remaining adjustments. From December 2025 to September 2026, trade receivables increased €6.23bn and noncurrent contract liabilities €5.93bn. The latter is only the noncurrent balance, not total customer advances; the two balances cannot be matched invoice by invoice.[2]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "同口径自由现金流",
+            "en": "Free cash flow on a consistent basis"
+          },
+          "unit": {
+            "zh": "百万欧元；年度与前九个月分别比较",
+            "en": "€m; annual and nine-month comparisons are separate"
+          },
+          "labels": [
+            {
+              "zh": "2024 全年",
+              "en": "FY2024"
+            },
+            {
+              "zh": "2025 全年",
+              "en": "FY2025"
+            },
+            {
+              "zh": "2025 前九个月",
+              "en": "9M 2025"
+            },
+            {
+              "zh": "2026 前九个月",
+              "en": "9M 2026"
+            }
+          ],
+          "values": [
+            9083.1,
+            11027.3,
+            87.4,
+            10059.5
+          ],
+          "axis": [
+            0,
+            12000,
+            4000
+          ],
+          "source": {
+            "zh": "[1][2] 经营现金流减固定资产及无形资产购置支出。",
+            "en": "[1][2] Operating cash flow less PPE and intangible purchases."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "升级排期对在役业务毛利的影响",
+        "en": "How upgrade timing can affect installed-base margin"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025 年，按美国会计准则列示的研发费用为 46.99 亿欧元，占销售额 14.4%；在欧盟采纳的国际财务报告准则下，同一年的研发费用为 36.20 亿欧元。两组财报的销售额相同，但开发支出的资本化及其后续摊销等项目改变了成本和费用的时点。经营利润的差额又不同于研发费用的差额，不能仅用一项调整在两套口径间换算。[1][4] 同年按现金流定义，固定资产购置支出为 15.736 亿欧元、无形资产购置支出为 0.576 亿；这是与已费用化研发不同的支出位置。费用化研发对利润与经营现金流的影响已在报表中反映，不能从经营现金流再次扣减，也不能把两种准则的费用差额当作节省的现金。[1][4]",
+          "en": "FY2025 R&D expense was €4.70bn, or 14.4% of sales, under US GAAP, versus €3.62bn under EU-IFRS. Revenue is the same, but development capitalization and subsequent amortization, among other items, change when costs are recognized. The difference in operating income does not equal the R&D expense difference. A single adjustment cannot convert the full accounts.[1][4] FY2025 cash purchases of PPE were €1.5736bn and of intangible assets €57.6m; those uses are different from expensed R&D. R&D already affects profit and operating cash flow. It should not be deducted again from operating cash flow, nor should the difference between accounting bases be viewed as cash saved.[1][4]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "同一年度的两种报表口径",
+            "en": "Two reporting bases for the same financial year"
+          },
+          "unit": {
+            "zh": "百万欧元；2025 年",
+            "en": "€m; FY2025"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "美国准则",
+              "欧盟 IFRS"
+            ],
+            "en": [
+              "Metric",
+              "US GAAP",
+              "EU-IFRS"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "销售额",
+                "en": "Net sales"
+              },
+              "32,667.3",
+              "32,667.3"
+            ],
+            [
+              {
+                "zh": "毛利",
+                "en": "Gross profit"
+              },
+              "17,258.0",
+              "16,931.4"
+            ],
+            [
+              {
+                "zh": "研发费用",
+                "en": "R&D expense"
+              },
+              "4,698.8",
+              "3,619.6"
+            ],
+            [
+              {
+                "zh": "经营利润",
+                "en": "Operating income"
+              },
+              "11,301.4",
+              "12,054.0"
+            ]
+          ],
+          "source": {
+            "zh": "[1][4] 同一集团同期报表；全文其他趋势采用美国会计准则。",
+            "en": "[1][4] Same group and year; other trends in this report use US GAAP."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "以确认时点为例：假设 2025 年全部服务与现场选件收入的 10% 推迟至下一期确认，其他交易与成本率不变，当期收入少计 8.193 亿欧元，按整项业务的平均毛利率（50.9%）估算当期毛利少 4.168 亿。这是假设全部分项收入的比例，不是升级项目数量或升级收入的 10%；后者占比和项目毛利并未披露。若只是推迟履约且合同不改，名义合同金额可能不变，但资金时间价值、资源配置与履约成本仍会变化。[1]",
+          "en": "For a timing sensitivity, assume 10% of all FY2025 service and field option revenue is recognized in a later period, other transactions and cost rates unchanged. Current revenue falls €819.3m and gross profit about €416.8m at the whole line’s average margin (50.9%). The denominator is all service and option sales, not 10% of upgrade projects or upgrade-only revenue; their share and margin are not disclosed. A reschedule without a contract change may leave the nominal contract amount intact, while financing, resource allocation and fulfillment costs can still change.[1]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "服务与现场选件收入递延情景下的毛利减少额",
+            "en": "Gross profit deferred under service-and-options scenarios"
+          },
+          "unit": {
+            "zh": "百万欧元；情景值，不是公司指引",
+            "en": "€m; sensitivity, not company guidance"
+          },
+          "labels": [
+            {
+              "zh": "5% 延期",
+              "en": "5% deferred"
+            },
+            {
+              "zh": "10% 延期",
+              "en": "10% deferred"
+            },
+            {
+              "zh": "15% 延期",
+              "en": "15% deferred"
+            }
+          ],
+          "values": [
+            208.4,
+            416.8,
+            625.2
+          ],
+          "axis": [
+            0,
+            750,
+            250
+          ],
+          "source": {
+            "zh": "[1] 作者情景：2025 年整项服务与现场选件毛利乘以假设递延比例。",
+            "en": "[1] Author sensitivity: whole FY2025 service-and-options gross profit times assumed share deferred."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "下一次披露应将机型与确认状态、服务及现场选件收入、经营现金流并列。如果新机确认偏慢而升级仍强，应先核对验收、零件供给和客户安装排期；若二者同时放缓，也可能是供应能力或停机窗口限制。只有客户实际书面订单、资本开支计划等证据同步走弱，才更支持需求下降的判断。第四季度收入区间仍为管理层预期，不补入全年实际数。[2][3] 若希望评价这一业务的持续性，下一步应重点获取按服务类型划分的合同覆盖、实际续约、升级验收和工具运行数据；集团订单与现金只是辅助。",
+          "en": "Read the next release across recognized system mix, service-and-options revenue and operating cash flow. Slower system recognition alongside firm upgrades calls for checking acceptance, part supply and customer installation schedules. Weakness in both can also reflect supply capacity or maintenance windows. Actual written orders and customers’ capex plans would need to corroborate a demand-driven interpretation. Q4 guidance remains guidance, not a FY2026 actual.[2][3] To assess the service line’s durability, next obtain contract coverage, actual renewals, upgrade acceptance and installed-tool use by service type. Group orders and cash remain supporting context."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "ASML Annual Report 2025 · US GAAP",
+      "published_date": "2026-02-25",
+      "page_or_section": "Financial performance pp. 53–55; Note 2, Revenue recognition",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-us-gaap.pdf",
+      "used_for": "System units, segment costs, R&D and free cash flow definition",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "ASML Q3 2026 · US GAAP consolidated financial statements",
+      "published_date": "2026-10-14",
+      "page_or_section": "Printed pp. 2–5, three and nine months to September 27",
+      "url": "https://ml-eu.globenewswire.com/Resource/Download/5bcb0f5c-1729-4046-baad-849ca7feb9a3",
+      "used_for": "Interim income, units, balances and cash flows",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "ASML Third-quarter 2026 results and management outlook",
+      "published_date": "2026-10-14",
+      "page_or_section": "Results summary, CEO statement and footnote 1",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+      "used_for": "New/used system counts, management explanation of upgrade demand; guidance separately identified",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "ASML Annual Report 2025 · EU-IFRS",
+      "published_date": "2026-02-25",
+      "page_or_section": "Financial performance: Operating results of 2025 compared to 2024; accounting policies for development costs",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm",
+      "used_for": "EU-IFRS comparison only; no mixed-basis trends",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "SEMI · Global semiconductor equipment billings, Q3 2026",
+      "published_date": "2026-12-03",
+      "page_or_section": "Worldwide Semiconductor Equipment Market Statistics; figures in USD billions",
+      "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+      "used_for": "Wider equipment industry benchmark; not the addressable lithography market",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 6,
+      "title": "ASML Full-year 2025 results",
+      "published_date": "2026-01-28",
+      "page_or_section": "Summary table and footnotes 2–4",
+      "url": "https://investor.asml.com/news-releases/news-release-details/q4-2025-financial-results",
+      "used_for": "Net system bookings (annual flow) and outstanding unrecognized backlog (year-end balance), including accepted inflation adjustments",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

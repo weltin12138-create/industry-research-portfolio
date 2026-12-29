@@ -175,7 +175,7 @@ def credit(r,lang,root,compact=False,thumbnail=False):
     if c.get('creator_url'):creator=f'<a href="{e(c["creator_url"])}">{creator}</a>'
     lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
     note=t(lang,'仅等比缩放；原图未裁切。','Proportionally resized; uncropped.') if uncropped(c) else t(lang,'经等比裁切、缩放；原图色彩保留。','Proportionally cropped and resized; original colors retained.')
-    if r['industry']=='company' and c.get('changes_'+lang):note=e(c['changes_'+lang])
+    if (r['industry']=='company' or r.get('exact_photo_changes')) and c.get('changes_'+lang):note=e(c['changes_'+lang])
     label=t(lang,'封面照片 · ','Cover photo · ')
     if thumbnail:
         return f'<p class="photo-credit">{label}{creator} · {lic} · {(t(lang,"仅等比缩放","Resized; uncropped") if uncropped(c) else t(lang,"裁切与缩放","Cropped/resized"))} · <a href="{root}{doc(lang,r["slug"])}#photo-credit">{t(lang,"原作与署名","Work & attribution")}</a></p>'
@@ -227,8 +227,8 @@ def photo_credits(lang):
         prov=public_file(Path('reports')/slug/'assets/cover-photo-license.json')
         source=f'<a href="{e(c["source_url"])}">{e(c["title"])}</a>'
         lic=f'<a href="{e(c["license_url"])}">{e(c.get("license_display_"+lang) or c["license"])}</a>'
-        exact_changes = '<dt>'+t(lang,'许可与修改说明','License and changes')+'</dt><dd>'+e(c.get('changes_'+lang,c.get('changes','')) )+'</dd>' if r['industry']=='company' else ''
-        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.'))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')}</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')}</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')}</a></p></article>""")
+        exact_changes = '<dt>'+t(lang,'许可与修改说明','License and changes')+'</dt><dd>'+e(c.get('changes_'+lang,c.get('changes','')) )+'</dd>' if (r['industry']=='company' or r.get('exact_photo_changes')) else ''
+        pieces.append(f"""<article class="credit-item" id="{slug}"><h2>{e(r['short'][i])}</h2><dl><dt>{t(lang,'原作','Original work')}</dt><dd>{source}</dd><dt>{t(lang,'作者','Creator')}</dt><dd>{creator}</dd><dt>{t(lang,'许可','License')}</dt><dd>{lic}</dd><dt>{t(lang,'修改','Changes')}</dt><dd>{(e(c['changes_'+lang]) if r.get('exact_photo_changes') else (t(lang,'素材仅等比缩放，未裁切。网页预览按画框显示，相册缩放并调整透明度。','Image proportionally resized without cropping. Website display frames may crop the view; the album applies CSS scaling and opacity.') if uncropped(c) else t(lang,'等比裁切与缩放；原图色彩保留。网页预览按画框显示裁切，相册缩放并调整透明度。','Proportionately cropped and resized; original colors retained. Website previews may crop to fit the display frame; the album also applies CSS scaling and opacity.')))}</dd>{exact_changes}<dt>{t(lang,'图片说明','Context')}</dt><dd>{e(c['context_'+lang])}</dd></dl><p class="resource-links"><a href="{dl}">{t(lang,'完整授权记录','Full attribution record')}</a><a href="{prov}">{t(lang,'来源元数据','Provenance metadata')}</a><a href="{root+doc(lang,slug)}">{t(lang,'阅读全文','Read report')}</a></p></article>""")
     desc=t(lang,'列示各研究封面照片的原作品、作者、许可与编辑范围。','Original work, creators, licenses and changes for each research photograph.')
     body=f"""<main tabindex="-1" class="wrap rights-main" id="main"><nav class="bread" aria-label="{t(lang,'导航路径','Breadcrumb')}"><a href="{root+doc(lang)}">{t(lang,'首页','Home')}</a><span aria-hidden="true">/</span><span>{title}</span></nav><div class="rights-head"><h1>{title}</h1><p>{desc} {t(lang,'照片仅用于主题示意，不作为报告案例或数据的证据。照片各自适用原作者公布的许可条件，不随网站代码许可而变更。','Photos illustrate the topics and are not evidence for the report cases or datasets. Each photograph retains its own license, independently of the website code license.')} {t(lang,'网站装饰素材包含经豆包等 AI 图像工具辅助编辑的图片，仅用于视觉示意。','Site decorative imagery includes images edited with Doubao and other AI-assisted tools, for illustration only.')}</p></div><div class="credit-list">{''.join(pieces)}</div></main>"""
     return page(lang,credits_path(lang),title,desc,body,credits=True)
@@ -353,7 +353,8 @@ def scoped_link(slug,lang,url):
 def html_citations(body,md,lang):
     if re.search(r'<a name="(?:user-content-)?ref-\d+"></a>',md):
         return body
-    expected=re.findall(r'^\[(\d+)\]\s',md,re.M)
+    bibliography=re.search(r'^## (?:资料来源|Sources|References)\s*$',md,re.M)
+    expected=re.findall(r'^\[(\d+)\]\s',md[bibliography.end():] if bibliography else md,re.M)
     if not expected or len(set(expected))!=len(expected):
         raise ValueError('Numbered bibliography missing or ambiguous')
     heading=re.search(r'<h2\b[^>]*>(?:资料来源|Sources|References)</h2>',body)
@@ -405,7 +406,7 @@ def report(r,lang):
             tag=match.group(0); src=re.search(r'src="([^"]+)"',tag)
             if not src: raise ValueError(tag)
             given=src.group(1); p=Path(given)
-            if p.parent.as_posix()!='assets' or p.suffix.lower()!='.svg': raise ValueError(given)
+            if p.parent.as_posix()!='assets' or p.suffix.lower() not in ('.svg','.png'): raise ValueError(given)
             local=root+'assets/'+slug+'/'+p.name
             srcfile=ROOT/'reports'/slug/p
             if not srcfile.is_file(): raise FileNotFoundError(srcfile)
@@ -436,9 +437,9 @@ def report(r,lang):
         sec_match=re.search(r'^## ',md,re.M)
         preamble=md[:sec_match.start()] if sec_match else ''
         extras=[(unescape(label),scoped_link(slug,lang,url)) for label,url in re.findall(r'\[([^\]]+)\]\(([^)]+)\)',preamble) if not url.startswith(('README.md','README.en.md'))]
-        for svg_rel in re.findall(r'!\[.+?\]\((assets/[^)]+?\.svg)\)',md):
+        for svg_rel in re.findall(r'!\[.+?\]\((assets/[^)]+?\.(?:svg|png))\)',md):
             p=Path(svg_rel)
-            if p.parent.as_posix()!='assets' or p.suffix.lower()!='.svg': raise ValueError(svg_rel)
+            if p.parent.as_posix()!='assets' or p.suffix.lower() not in ('.svg','.png'): raise ValueError(svg_rel)
             srcfile=ROOT/'reports'/slug/p
             if not srcfile.is_file(): raise FileNotFoundError(srcfile)
             shutil.copyfile(srcfile,OUT/'assets'/slug/p.name)

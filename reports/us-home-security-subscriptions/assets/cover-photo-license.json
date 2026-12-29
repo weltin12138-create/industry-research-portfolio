@@ -1,0 +1,29 @@
+{
+  "creator": "Nyttend",
+  "name": "McMansions on Charleston Square",
+  "license": "Public domain (author release)",
+  "license_url": "https://commons.wikimedia.org/wiki/File:McMansions_on_Charleston_Square.jpg#Summary",
+  "url": "https://commons.wikimedia.org/wiki/File:McMansions_on_Charleston_Square.jpg",
+  "src": "home.jpg",
+  "context": {
+    "zh": "美国宾夕法尼亚州贝尔埃克斯的住宅；图片仅示居住场景。",
+    "en": "Homes in Bell Acres, Pennsylvania; residential context only."
+  },
+  "original_sha256": "b94c22bf879cc8b20324f66e1a3427c66e52dd0793d41884076ff206dd16e954",
+  "used_sha256": "3caaa97519555e8e8b4702694d5f9f76b2c3e302ff25a9d2e8717ae060df3496",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "McMansions on Charleston Square",
+  "source_url": "https://commons.wikimedia.org/wiki/File:McMansions_on_Charleston_Square.jpg",
+  "author": "Nyttend",
+  "cropped_sha256": "3caaa97519555e8e8b4702694d5f9f76b2c3e302ff25a9d2e8717ae060df3496",
+  "cover_sha256": "3caaa97519555e8e8b4702694d5f9f76b2c3e302ff25a9d2e8717ae060df3496",
+  "cropped_dimensions": [
+    1000,
+    665
+  ],
+  "context_zh": "美国宾夕法尼亚州贝尔埃克斯的住宅；图片仅示居住场景。",
+  "context_en": "Homes in Bell Acres, Pennsylvania; residential context only.",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

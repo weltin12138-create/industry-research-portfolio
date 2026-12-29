@@ -1,0 +1,1 @@
+Cover: Kristian Mølhave · CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/). Source: https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg. Cover image scaled proportionally and re-encoded; original image license continues to apply. A wet etch bench at a Danish Technical University microfabrication facility; not a NAURA product.
