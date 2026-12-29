@@ -235,6 +235,8 @@ def verify(skip_companions=False):
     approved.update(OUT/'assets'/name for name in ['portfolio.css','dataset-directory.js','citation.js'])
     import sys
     sys.path.insert(0,str(ROOT/'scripts/research_site'))
+    from discovery import CSV_LICENSE_PATH
+    approved.add(OUT/CSV_LICENSE_PATH)
     from portfolio_editorial import STD,download_bytes
     expected={ROOT/'datasets'/(name+'.csv') for name in STD}
     for r in catalog:

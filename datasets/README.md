@@ -29,6 +29,8 @@
 
 **两种查法。** 在财务表按证券代码筛选 `688256.SH` 看寒武纪集团财务；在商业化表改按 `company=Cambricon`，选 `Net cash from operating activities` 和所需期间，看同一企业的年度与前九个月数据。若要比较芯片性能，另开推理表，按同一个请求数筛两行，不把集团财务并到性能指标中。
 
+仅八张标准化 CSV 中 Weltin Shao 的原创编排和注释按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权；第三方数据和其余文件不在该授权范围内。[适用文件及中英文授权声明 / Covered files and bilingual license notice](standardized-csv-license-v1.txt)。
+
 ### Reuse and verify
 
 Start with the CSV that matches your question, then filter by period, entity, units and scope. All amounts in the company table are billions **of the reporting currency**; blank does not mean zero. In the commercial tracker, filter `evidence_type` to separate filings from calculations, and retain the comparison sign when using bounds. Benchmark observations are approximate offline chart readings for one checkpoint. Legislative records are a dated snapshot and the robotics table distinguishes planned sites from actual use. The inputs and original source locator are retained for every row.

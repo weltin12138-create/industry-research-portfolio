@@ -6,7 +6,7 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 from html import unescape
 from site_url import site_url
-from discovery import VERIFIED_HOME, GSC_META, BING_META
+from discovery import VERIFIED_HOME, GSC_META, BING_META, CSV_LICENSE_PATH, CSV_LICENSE_KEYS_V1, CC_BY_40
 ROOT=Path(__file__).resolve().parents[2]; DOCS=ROOT/'docs'; CANON=site_url()
 DATA=json.loads((ROOT/'scripts/research_site/catalog.json').read_text('utf8'))
 def schema(raw):
@@ -23,6 +23,10 @@ def verify(base=None):
         assert {p:n for p,n in proof_pages.items() if n}==({'index.html':1} if CANON==VERIFIED_HOME else {})
         if CANON==VERIFIED_HOME:
             assert proof in (DOCS/'index.html').read_text('utf8').split('</head>',1)[0]
+    license_text=(DOCS/CSV_LICENSE_PATH).read_text('utf8')
+    assert license_text==(ROOT/'datasets'/Path(CSV_LICENSE_PATH).name).read_text('utf8')
+    assert set(re.findall(r'^datasets/([a-z0-9-]+)\.csv$',license_text,re.M))==CSV_LICENSE_KEYS_V1
+    assert 'Weltin Shao' in license_text and CC_BY_40 in license_text
     for lang in ('zh','en'):
         rootpath='en/' if lang=='en' else ''; home=(DOCS/rootpath/'index.html').read_text('utf8')
         assert 'id="author"' in home
@@ -42,14 +46,20 @@ def verify(base=None):
                 assert re.search(pat,prior,re.S)[1]==re.search(pat,raw,re.S)[1],('article changed',route)
         dataraw=(DOCS/rootpath/'data/index.html').read_text('utf8'); entries=schema(dataraw)['mainEntity']['dataset']
         assert len(entries)==8
+        assert f'href="{CC_BY_40}"' in dataraw and '../'+CSV_LICENSE_PATH+'"' in dataraw
+        assert {obj['url'].split('#dataset-')[-1] for obj in entries}==CSV_LICENSE_KEYS_V1
         for obj in entries:
-            anchor=obj['url'].split('#')[1]; assert f'id="{anchor}"' in dataraw and obj['description'] in unescape(dataraw)
+            anchor=obj['url'].split('#')[1]
+            row=re.search(r'<tr\s+id="'+re.escape(anchor)+r'"[^>]*>(.*?)</tr>',dataraw,re.S)
+            desc=obj['description']
+            assert isinstance(desc,str) and desc==desc.strip() and 50<=len(desc)<=5000, (lang,anchor,'invalid Dataset description length')
+            assert row and desc in [text(v) for v in re.findall(r'<small>(.*?)</small>',row[1],re.S)], (lang,anchor,'missing visible Dataset description')
             rel=obj['distribution']['contentUrl'].removeprefix(CANON); path=DOCS/rel; rawfile=path.read_bytes()
             original=ROOT/'datasets'/path.name
             assert rawfile==subprocess.check_output(['git','show',':'+original.relative_to(ROOT).as_posix()],cwd=ROOT)
             rows=list(csv.DictReader(rawfile.decode('utf-8-sig').splitlines()))
             assert {unquote(urlsplit(link).path.split('/blob/main/')[1]) for link in obj['isBasedOn']}=={r['input_file'] for r in rows}
-            assert not {'license','datePublished','dateModified'} & obj.keys()
+            assert obj.get('license')==CANON+CSV_LICENSE_PATH and not {'datePublished','dateModified'} & obj.keys()
     assert all(not date for url,date in ledger.items() if '/reports/' not in url)
     print(f'{len(DATA)*2} report citations & author anchors, {len(ledger)} sitemap URLs ({sum(bool(x) for x in ledger.values())} explicit lastmod), 8 unique byte-verified CSVs in two languages; root-only verification proof. '+('Article inner HTML byte-identical to '+base if base else ''))
 if __name__=='__main__':

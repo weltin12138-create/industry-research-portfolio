@@ -1,0 +1,23 @@
+Weltin Research | 标准化 CSV 数据授权说明 / Standardized CSV license notice
+版本 / Version: 1
+
+仅下列八个 CSV 中由 Weltin Shao 创作的数据编排与注释，按知识共享署名 4.0 国际许可协议（CC BY 4.0）提供。可在该许可下分享或改编这些原创部分，包括用于商业用途；请署名 Weltin Shao，附许可链接，并标明改动（如有）。
+第三方原始资料和数据仍适用各自原有的权利及条款，本声明不替第三方授权。其余 CSV、报告正文、PDF、Excel 工作簿、图片及软件不在本声明的授权范围内。
+
+Only Weltin Shao’s original arrangement and annotations in the eight CSV files listed below are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You may share or adapt those original contributions under that license, including commercially. Credit Weltin Shao, link to the license and indicate changes, if any.
+Third-party source material and data remain subject to their original rights and terms; no license to such material is granted by this notice. It does not license other CSV files, report text, PDFs, Excel workbooks, images or software.
+
+适用文件 / Covered files:
+datasets/semiconductor-companies.csv
+datasets/ai-chip-commercialization.csv
+datasets/ai-inference-benchmarks.csv
+datasets/export-control-timeline.csv
+datasets/robotics-evidence.csv
+datasets/humanoid-components.csv
+datasets/embodied-ai-software-evidence.csv
+datasets/embodied-ai-model-benchmarks.csv
+
+许可 / License: https://creativecommons.org/licenses/by/4.0/
+完整条款 / Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+数据目录 / Data catalog: https://weltinresearch.cn/data/ | https://weltinresearch.cn/en/data/

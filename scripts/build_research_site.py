@@ -522,6 +522,7 @@ def build():
     assert {r['slug'] for r in CAT} == set(GUIDES), 'Every public report must have an evidence-linked reading guide'
     for r in CAT:
         for lang in LANGS: write(doc(lang,r['slug'])+'index.html',report(r,lang))
+    write(discovery.CSV_LICENSE_PATH,(ROOT/'datasets'/Path(discovery.CSV_LICENSE_PATH).name).read_text(encoding='utf-8'))
     for lang in LANGS:
         html=home(lang)
         html=html.replace('<section id="resources"',spotlight(lang)+'<section id="resources"',1)
