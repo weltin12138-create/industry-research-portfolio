@@ -9,6 +9,9 @@ VERIFIED_HOME = 'https://weltinresearch.cn/'
 GSC_META = '<meta name="google-site-verification" content="cGERce8mzO8wPPqtjk65rD4iZ38mKpR9FGKCya9cx1Q">'
 # Public HTML-tag proof for the same Bing Webmaster Tools property.
 BING_META = '<meta name="msvalidate.01" content="B125BC3DCD3BDEB3291EA76E27ECFCB5">'
+# Public Baidu Search Resource Platform HTML-tag proof for this exact user-owned domain.
+BAIDU_META = '<meta name="baidu-site-verification" content="codeva-0gpnHAKeif">'
+
 # This is the complete licensed set, not a default for later files or reports.
 CSV_LICENSE_KEYS_V1 = frozenset({
     'semiconductor-companies',

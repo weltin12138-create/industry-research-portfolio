@@ -135,7 +135,7 @@ def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False,privac
         if discovery.modified(record): structured['dateModified']=record['updated_on']
     if datasets: structured['mainEntity']=discovery.dataset_catalog(lang,CANON,ROOT,REPO,editorial.STD)
     alternates=''.join(f'<link rel="alternate" hreflang="{code}" href="{CANON}{route_for(la)}">' for la,code in [('zh','zh-CN'),('en','en'),('zh','x-default')])
-    source_meta=(discovery.GSC_META+discovery.BING_META) if target==discovery.VERIFIED_HOME else ''
+    source_meta=(discovery.GSC_META+discovery.BING_META+discovery.BAIDU_META) if target==discovery.VERIFIED_HOME else ''
     if slug:
         md=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
         source_meta=f'<meta name="research-source-sha256" content="{hashlib.sha256(md.read_bytes().replace(bytes((13,10)),bytes((10,)))).hexdigest()}">'

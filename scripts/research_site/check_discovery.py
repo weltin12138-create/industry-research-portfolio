@@ -6,7 +6,7 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 from html import unescape
 from site_url import site_url
-from discovery import VERIFIED_HOME, GSC_META, BING_META, CSV_LICENSE_PATH, CSV_LICENSE_KEYS_V1, CC_BY_40
+from discovery import VERIFIED_HOME, GSC_META, BING_META, BAIDU_META, CSV_LICENSE_PATH, CSV_LICENSE_KEYS_V1, CC_BY_40
 ROOT=Path(__file__).resolve().parents[2]; DOCS=ROOT/'docs'; CANON=site_url()
 DATA=json.loads((ROOT/'scripts/research_site/catalog.json').read_text('utf8'))
 def schema(raw):
@@ -18,7 +18,7 @@ def verify(base=None):
     ledger={u.findtext('s:loc',namespaces=ns):u.findtext('s:lastmod',namespaces=ns) for u in sm}
     rawrobots=(DOCS/'robots.txt').read_text()
     assert 'User-agent: *\nAllow: /' in rawrobots and 'Disallow:' not in rawrobots
-    for proof in (GSC_META, BING_META):
+    for proof in (GSC_META, BING_META, BAIDU_META):
         proof_pages={p.relative_to(DOCS).as_posix():p.read_text('utf8').count(proof) for p in DOCS.rglob('*.html')}
         assert {p:n for p,n in proof_pages.items() if n}==({'index.html':1} if CANON==VERIFIED_HOME else {})
         if CANON==VERIFIED_HOME:
