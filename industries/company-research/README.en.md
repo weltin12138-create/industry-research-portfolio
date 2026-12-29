@@ -39,3 +39,12 @@ Executive accounts were 50.3% of global paid memberships and generated about 75.
 Mobility Trips rose 16% year over year in Q3 2026; bookings increased 17% at constant currency and about 18% in reported dollars. Uber attributed softness in some overseas markets to driver supply and increased targeted investment.
 
 [Read online](https://weltinresearch.cn/en/reports/uber-platform-order-economics/) · [Chinese PDF](../../output/uber-platform-order-economics-report-zh.pdf) · [English PDF](../../output/uber-platform-order-economics-report-en.pdf) · [Excel](../../output/uber-platform-order-economics-model.xlsx) · [Sources](../../reports/uber-platform-order-economics/source_log.csv)
+
+
+## Additional research (December 2026)
+
+### 55　Xiaomi’s mainland China NEV business: deliveries, model mix and revenue per vehicle
+
+Xiaomi reported 100,975 deliveries and RMB22.7bn vehicle revenue in Q3 2026 (issuer-wide, not separately reported mainland financials). Deliveries fell 7.2% year on year; the issuer reported a 19.9% fall in vehicle revenue.
+
+[Read online](https://weltinresearch.cn/en/reports/xiaomi-mainland-nev-deliveries-and-mix/) · [中文 PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-zh.pdf) · [English PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-en.pdf) · [Excel](../../output/xiaomi-mainland-nev-deliveries-and-mix-model.xlsx) · [Sources](../../reports/xiaomi-mainland-nev-deliveries-and-mix/source_log.csv)

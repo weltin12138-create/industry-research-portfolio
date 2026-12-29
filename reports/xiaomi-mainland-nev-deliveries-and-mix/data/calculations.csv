@@ -1,0 +1,33 @@
+﻿Variable,Unit,Value,Formula with named variables,Definition,Method
+PQ325,RMB/vehicle,260119.8573476966,RQ325*1000000000/NQ325,Blended recognized vehicle revenue per delivery,Using rounded vehicle-only revenue and issuer unit count
+EQ325,RMB bn,0.0,(TQ325-OQ325)-RQ325,Rounded segment revenue bridge residual,Combined less other less vehicle
+PQ226,RMB/vehicle,229368.80392326222,RQ226*1000000000/NQ226,Blended recognized vehicle revenue per delivery,Using rounded vehicle-only revenue and issuer unit count
+EQ226,RMB bn,0.0,(TQ226-OQ226)-RQ226,Rounded segment revenue bridge residual,Combined less other less vehicle
+PQ326,RMB/vehicle,224808.12082198565,RQ326*1000000000/NQ326,Blended recognized vehicle revenue per delivery,Using rounded vehicle-only revenue and issuer unit count
+EQ326,RMB bn,0.0,(TQ326-OQ326)-RQ326,Rounded segment revenue bridge residual,Combined less other less vehicle
+volbridge,RMB bn,-1.8963108586325423,(NQ326-NQ325)*(PQ326+PQ325)/2/1000000000,Volume contribution to change in revenue,Derived; scenario variables are not company estimates
+mixbridge,RMB bn,-3.7036891413674575,(PQ326-PQ325)*(NQ326+NQ325)/2/1000000000,Contribution from blended unit revenue,Derived; scenario variables are not company estimates
+deltar,RMB bn,-5.600000000000001,RQ326-RQ325,Change in rounded vehicle revenue,Derived; scenario variables are not company estimates
+bridgecheck,RMB bn,1.7763568394002505e-15,volbridge+mixbridge-deltar,Reconciliation residual,Derived; scenario variables are not company estimates
+yoyqty,%,-7.188683407478214,100*(NQ326/NQ325-1),Change in deliveries year on year,Derived; scenario variables are not company estimates
+yoyunit,%,-13.575179106188163,100*(PQ326/PQ325-1),Change in blended unit revenue,Derived; scenario variables are not company estimates
+rnd25,RMB/vehicle,459.57571969557705,HALFRND*1000000000/NQ325,Half-rounding uncertainty Q325,Derived; scenario variables are not company estimates
+rnd26,RMB/vehicle,495.1720722951226,HALFRND*1000000000/NQ326,Half-rounding uncertainty Q326,Derived; scenario variables are not company estimates
+upper,RMB/vehicle,225303.29289428078,PQ326+rnd26,Upper bound from source revenue precision,Derived; scenario variables are not company estimates
+lower,RMB/vehicle,224312.94874969052,PQ326-rnd26,Lower bound from source revenue precision,Derived; scenario variables are not company estimates
+aspdiff,RMB/vehicle,66.85734769661212,PQ325-ASP25,Rounding residual to published prior ASP,Derived; scenario variables are not company estimates
+mixfloor,%,9.903441445902452,100*SKMIN/NQ326,SkyNomad threshold as share of quarterly deliveries,Derived; scenario variables are not company estimates
+othcap,vehicles,90975,NQ326-SKMIN,Strict upper bound on all other model deliveries,Derived; scenario variables are not company estimates
+retailmix,%,66.99629171817058,100*cpNew/cpAll,September mainland NEV retail share of passenger cars,Derived; scenario variables are not company estimates
+miShare,%,3.691420664206642,100*cpMi/cpNew,September Xiaomi share of mainland NEV passenger retail,Derived; scenario variables are not company estimates
+yoyrev,%,-19.787985865724387,100*(RQ326/RQ325-1),"Year-on-year using rounded vehicle revenue, not issuer exact change",Derived; scenario variables are not company estimates
+xasp,RMB/vehicle,3000.0,"IF(OR(shift<0,shift>1,gap<0),NA(),shift*gap)",Weighted unit uplift,Derived; scenario variables are not company estimates
+xrev,RMB bn,0.302925,NQ326*xasp/1000000000,"Illustrative absolute revenue effect, constant volumes",Derived; scenario variables are not company estimates
+holdvolRaw,vehicles,106289.47368421053,"IF(OR(down<0,down>=1,NQ326<0),NA(),IF(1-down>0,NQ326/(1-down),NA()))",Continuous count needed to offset unit-revenue cut,Derived; scenario variables are not company estimates
+holdvol,whole vehicles,106290,"CEILING(holdvolRaw,1)",Minimum integer deliveries to offset unit-revenue cut,Derived; scenario variables are not company estimates
+volup,whole vehicles,5315,holdvol-NQ326,"Extra deliveries required, rounded up",Derived; scenario variables are not company estimates
+mixHoldRaw,vehicles,99645.26250465972,"IF(OR(PQ326<=0,PQ326+xasp<=0,RQ326<0,NQ326<0),NA(),RQ326*1000000000/(PQ326+xasp))",Continuous quantity to keep baseline revenue after uplift,Derived; scenario variables are not company estimates
+mixHold,whole vehicles,99646,"CEILING(mixHoldRaw,1)",Minimum integer deliveries after illustrative positive mix,Derived; scenario variables are not company estimates
+mixLossPct,%,1.3168977423523407,100*(NQ326-mixHoldRaw)/NQ326,Maximum continuous delivery drop retaining base revenue,Derived; scenario variables are not company estimates
+mixLossUnits,whole vehicles,1329,NQ326-mixHold,Maximum integer delivery loss at unchanged revenue,Derived; scenario variables are not company estimates
+revdown,RMB bn,1.135,"IF(OR(down<0,down>1,RQ326<0),NA(),RQ326*down)",Revenue lost at unchanged volumes,Derived; scenario variables are not company estimates

@@ -23,3 +23,12 @@
 2026 年第三季度，美国约有 1.340 亿套有人居住的住宅。购买摄像头、安装报警设备与订阅专业监控是三件事，住宅总数不能当作付费用户数。
 
 [在线阅读](https://weltinresearch.cn/reports/us-home-security-subscriptions/) · [中文 PDF](../../output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](../../output/us-home-security-subscriptions-report-en.pdf) · [Excel](../../output/us-home-security-subscriptions-model.xlsx) · [数据来源](../../reports/us-home-security-subscriptions/source_log.csv)
+
+
+## 新增研究（2026年12月）
+
+### 56　佳明运动健身业务：可穿戴产品增长如何转化为经营利润
+
+2026 年前 39 周，运动健身分部收入增长 25.6%，经营利润增长 41.9%。佳明将第三季度增长主要归因于可穿戴产品，但没有披露手表单品的利润。
+
+[在线阅读](https://weltinresearch.cn/reports/garmin-fitness-segment/) · [中文 PDF](../../output/garmin-fitness-segment-report-zh.pdf) · [English PDF](../../output/garmin-fitness-segment-report-en.pdf) · [Excel](../../output/garmin-fitness-segment-model.xlsx) · [数据来源](../../reports/garmin-fitness-segment/source_log.csv)

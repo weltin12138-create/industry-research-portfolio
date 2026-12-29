@@ -1,0 +1,46 @@
+﻿Variable,Unit,Value,Formula with named variables,Definition,Method
+PFY24,RMB/unit,1568.5919621610692,RFY24/(QFY24*1000000),Blended revenue per unit,Derived; aggregated product mix
+UFY24,RMB/unit,1025.1091035962988,CFY24/(QFY24*1000000),Blended unit cost,Derived; aggregated product mix
+GFY24,RMB/unit,543.4828585647704,PFY24-UFY24,Unit gross profit,Derived; aggregated product mix
+MFY24,%,34.64781610993385,100*(1-CFY24/RFY24),Product gross margin,Derived; aggregated product mix
+LFY24,%,73.56321839080461,100*NFY24/KFY24,Output / in-period capacity,Derived; aggregated product mix
+PFY25,RMB/unit,1776.0321833048838,RFY25/(QFY25*1000000),Blended revenue per unit,Derived; aggregated product mix
+UFY25,RMB/unit,1019.3277546282599,CFY25/(QFY25*1000000),Blended unit cost,Derived; aggregated product mix
+GFY25,RMB/unit,756.7044286766239,PFY25-UFY25,Unit gross profit,Derived; aggregated product mix
+MFY25,%,42.60645926294703,100*(1-CFY25/RFY25),Product gross margin,Derived; aggregated product mix
+LFY25,%,84.67569493941554,100*NFY25/KFY25,Output / in-period capacity,Derived; aggregated product mix
+PH125,RMB/unit,1594.6675585337016,RH125/(QH125*1000000),Blended revenue per unit,Derived; aggregated product mix
+UH125,RMB/unit,957.4636611425415,CH125/(QH125*1000000),Blended unit cost,Derived; aggregated product mix
+GH125,RMB/unit,637.2038973911601,PH125-UH125,Unit gross profit,Derived; aggregated product mix
+MH125,%,39.95841603356312,100*(1-CH125/RH125),Product gross margin,Derived; aggregated product mix
+LH125,%,80.96468561584841,100*NH125/KH125,Output / in-period capacity,Derived; aggregated product mix
+PH126,RMB/unit,2177.736291840969,RH126/(QH126*1000000),Blended revenue per unit,Derived; aggregated product mix
+UH126,RMB/unit,1163.1782718288573,CH126/(QH126*1000000),Blended unit cost,Derived; aggregated product mix
+GH126,RMB/unit,1014.5580200121117,PH126-UH126,Unit gross profit,Derived; aggregated product mix
+MH126,%,46.58773533844385,100*(1-CH126/RH126),Product gross margin,Derived; aggregated product mix
+LH126,%,85.14672686230249,100*NH126/KH126,Output / in-period capacity,Derived; aggregated product mix
+stockdiff,million units,8.881784197001252e-16,O24+NFY25-QFY25-O25,Closing inventory bridge residual,Model calculation; not a company forecast
+volbridge,RMB bn,18.74884713636211,(QH126-QH125)*(PH126+PH125)/2/1000,Symmetric volume effect,Model calculation; not a company forecast
+mixbridge,RMB bn,8.174623640967889,(PH126-PH125)*(QH126+QH125)/2/1000,Symmetric unit revenue effect,Model calculation; not a company forecast
+delta,RMB bn,26.92347077733,(RH126-RH125)/1000000000,Reported revenue change,Model calculation; not a company forecast
+bridgecheck,RMB bn,-3.552713678800501e-15,volbridge+mixbridge-delta,Bridge residual,Model calculation; not a company forecast
+xavg25,RMB/unit,1761.2811826179309,XR25/XQ25/1000000,Overseas unit revenue H125,Model calculation; not a company forecast
+xavg26,RMB/unit,2350.0708555774477,XR26/XQ26/1000000,Overseas unit revenue H126,Model calculation; not a company forecast
+davg25,RMB/unit,923.5849059722218,(RH125-XR25)/(QH125-XQ25)/1000000,Residual unit revenue H125,Model calculation; not a company forecast
+davg26,RMB/unit,820.8029278411199,(RH126-XR26)/(QH126-XQ26)/1000000,Residual unit revenue H126,Model calculation; not a company forecast
+GM5,%,43.77656351415141,"IF(OR(PRICECUT<0,PRICECUT>=1),NA(),100*(1-UH126/(PH126*(1-PRICECUT))))","Stressed gross margin, unchanged unit cost",Model calculation; not a company forecast
+GM10,%,40.653039264937604,"IF(OR(PRICECUT2<0,PRICECUT2>=1),NA(),100*(1-UH126/(PH126*(1-PRICECUT2))))","Alternative gross margin, unchanged unit cost",Model calculation; not a company forecast
+Cost5,RMB/unit,1105.0193582374143,"IF(OR(PRICECUT<0,PRICECUT>=1),NA(),UH126*(1-PRICECUT))",Highest cost that preserves original margin,Model calculation; not a company forecast
+Cost10,RMB/unit,1046.8604446459717,"IF(OR(PRICECUT2<0,PRICECUT2>=1),NA(),UH126*(1-PRICECUT2))",Highest cost that preserves original margin,Model calculation; not a company forecast
+units5,million units,19.989473684210527,"IF(OR(PRICECUT<0,PRICECUT>=1),NA(),QH126/(1-PRICECUT))",Units needed to keep revenue,Model calculation; not a company forecast
+units10,million units,21.099999999999998,"IF(OR(PRICECUT2<0,PRICECUT2>=1),NA(),QH126/(1-PRICECUT2))",Units needed to keep revenue,Model calculation; not a company forecast
+share25,fraction,0.8011049723756906,XQ25/QH125,"Overseas share of disclosed units, H125",Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+share26,fraction,0.8873091100579253,XQ26/QH126,"Overseas share of disclosed units, H126",Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+geoMix,RMB/unit,102.0210540817352,(share26-share25)*((xavg25-davg25)+(xavg26-davg26))/2,Symmetric between-destination mix effect,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+withinX,RMB/unit,497.06038770816565,(share25+share26)/2*(xavg26-xavg25),Overseas within-destination unit revenue effect,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+withinD,RMB/unit,-16.012708482633716,(1-(share25+share26)/2)*(davg26-davg25),Residual within-destination effect,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+geocheck,RMB/unit,-2.2737367544323206e-13,geoMix+withinX+withinD-(PH126-PH125),Destination decomposition reconciliation,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+gpUnits5,million units,21.273125042209934,"IF(OR(PRICECUT<0,PRICECUT>=1),NA(),IF(PH126*(1-PRICECUT)-UH126>0,QH126*GH126/(PH126*(1-PRICECUT)-UH126),NA()))",Keep absolute gross profit: −5%,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+gpUnits10,million units,24.180263847800006,"IF(OR(PRICECUT2<0,PRICECUT2>=1),NA(),IF(PH126*(1-PRICECUT2)-UH126>0,QH126*GH126/(PH126*(1-PRICECUT2)-UH126),NA()))",Keep absolute gross profit: −10%,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+gpCapGap5,million units,0.876874957790065,KH126-gpUnits5,Same-period output-capacity headroom: −5%; negative = shortfall,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast
+gpCapGap10,million units,-2.0302638478000077,KH126-gpUnits10,Same-period output-capacity headroom: −10%; negative = shortfall,Illustrative symmetric decomposition or fixed-cost sensitivity; not forecast

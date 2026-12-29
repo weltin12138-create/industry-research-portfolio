@@ -1,0 +1,29 @@
+﻿Variable,Unit,Value,Definition,Evidence
+RFY24,RMB,22885756727.93,Product revenue / FY24,"[1] pp.13,24–25"
+CFY24,RMB,14956341821.47,Product cost of revenue / FY24,"[1] pp.13,24–25"
+QFY24,million units,14.59,Unit sales / FY24,"[1] pp.13,24–25"
+NFY24,million units,15.36,Units produced / FY24,"[1] pp.13,24–25"
+KFY24,million units,20.88,Capacity during period / FY24,"[1] pp.13,24–25"
+RFY25,RMB,37456518745.9,Product revenue / FY25,"[1] pp.13,24–25"
+CFY25,RMB,21497622345.11,Product cost of revenue / FY25,"[1] pp.13,24–25"
+QFY25,million units,21.09,Unit sales / FY25,"[1] pp.13,24–25"
+NFY25,million units,23.76,Units produced / FY25,"[1] pp.13,24–25"
+KFY25,million units,28.06,Capacity during period / FY25,"[1] pp.13,24–25"
+RH125,RMB,14431741404.73,Product revenue / H125,[2] p.21 and [3] pp.24–26
+CH125,RMB,8665046133.34,Product cost of revenue / H125,[2] p.21 and [3] pp.24–26
+QH125,million units,9.05,Unit sales / H125,[2] p.21 and [3] pp.24–26
+NH125,million units,9.4,Units produced / H125,[2] p.21 and [3] pp.24–26
+KH125,million units,11.61,Capacity during period / H125,[2] p.21 and [3] pp.24–26
+RH126,RMB,41355212182.06,Product revenue / H126,"[2] pp.21,26–27"
+CH126,RMB,22088755382.03,Product cost of revenue / H126,"[2] pp.21,26–27"
+QH126,million units,18.99,Unit sales / H126,"[2] pp.21,26–27"
+NH126,million units,18.86,Units produced / H126,"[2] pp.21,26–27"
+KH126,million units,22.15,Capacity during period / H126,"[2] pp.21,26–27"
+O24,million units,2.54,Closing stock FY24,[1] p.25
+O25,million units,5.21,Closing stock FY25,[1] p.25
+XQ25,million units,7.25,Overseas units H125,[3] pp.24–25
+XQ26,million units,16.85,Overseas units H126,[2] p.26
+XR25,RMB,12769288573.98,Overseas product revenue H125,[3] pp.24–25
+XR26,RMB,39598693916.48,Overseas product revenue H126,[2] p.26
+PRICECUT,fraction,0.05,Illustrative blended unit revenue compression,"Scenario, not guidance"
+PRICECUT2,fraction,0.1,Alternative compression,"Scenario, not guidance"

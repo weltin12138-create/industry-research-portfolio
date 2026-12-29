@@ -1,0 +1,476 @@
+{
+  "slug": "jcet-packaging-capital-recovery",
+  "title": {
+    "zh": "长电科技：江阴高性能计算先进封装项目的投资回收",
+    "en": "JCET: capital recovery of the Jiangyin HPC advanced-packaging project"
+  },
+  "keywords": {
+    "zh": [
+      "高性能计算",
+      "先进封装",
+      "江阴扩产",
+      "客户认证",
+      "现金回收"
+    ],
+    "en": [
+      "HPC",
+      "Advanced packaging",
+      "Jiangyin",
+      "Customer qualification",
+      "Cash recovery"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "江阴高性能计算先进封装平台计划投资 23.51 亿元，拟投入募集资金 15 亿元购置设备；其余 8.51 亿元是未由该拟募资额覆盖的预算，并非已发生的欠款。",
+      "以 10% 折现率计算，若全部预算一次投入、第三年末起连续十年收到等额净现金，项目净现值持平需要每年约 4.63 亿元增量税后净现金；延期与超支均抬高门槛。",
+      "集团客户集中度与毛利率只能提供经营背景。项目新增合格销量、净售价、现金成本及营运资金未完整披露，不能用集团毛利率直接推算项目回报。"
+    ],
+    "en": [
+      "The Jiangyin HPC platform budgets CNY 2.351bn, with CNY 1.50bn proposed placement funding for equipment. The remaining CNY 851m is budget beyond that proposed allocation, not amounts already due.",
+      "At a 10% discount rate, paying the budget up front and receiving ten equal annual cash flows from end-year three requires about CNY 463m after-tax incremental annual cash for zero NPV. Delays and overruns raise the hurdle.",
+      "Group customer concentration and margins are background. Project-specific qualified volumes, net prices, cash costs and working capital are not fully disclosed; group margins cannot stand in for project returns."
+    ]
+  },
+  "scope": {
+    "zh": "研究范围为长电微电子（江阴）有限公司的高性能计算高端先进封装平台扩产项目，原币人民币。集团财务和同集团其他扩产均为背景，不分配给该项目。独立情景是税后、不考虑融资的项目增量净现金，未披露实际输入留空；不计算证券估值。",
+    "en": "The project is the HPC advanced-packaging platform expansion implemented by Changdian Microelectronics (Jiangyin) Co., Ltd. Amounts remain in CNY. Group figures and other expansions are context only. The independent model uses incremental, unlevered, after-tax cash; undisclosed actual inputs stay blank. No equity valuation is made."
+  },
+  "method": {
+    "zh": "以江阴具体募投项目为边界，核对预算、资金取得与建设资格，将公司自身项目回报测算和作者独立折现资金门槛分开，再构建销量与增量净现金的桥接模型。",
+    "en": "Define the Jiangyin placement project boundary; reconcile budget, financing and project clearances; distinguish issuer forecasts from an independent discounted cash hurdle and bridge accepted volumes to incremental cash."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "先确定具体投资项目",
+        "en": "Define the investable project first"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "长电科技 12 月 8 日披露的募集说明书申报稿包含四项生产类工程。本报告只研究其中高性能计算高端先进封装平台扩产项目，其实施主体是长电微电子（江阴）有限公司，位于江阴现有土地和厂房内。项目针对高性能计算以及服务器网通设备芯片的先进封装测试需求，计划建设期 20 个月。[3]",
+          "en": "The December 8 placement application contains four production projects. This report focuses on the high-performance computing advanced-packaging platform expansion, implemented by Changdian Microelectronics (Jiangyin) Co., Ltd. at an existing Jiangyin site. It addresses advanced assembly and test demand for HPC and server/network chips, with a planned twenty-month construction period. [3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "项目预算与资金来源",
+            "en": "Project budget and proposed funding"
+          },
+          "unit": {
+            "zh": "人民币亿元",
+            "en": "CNY 100m"
+          },
+          "headers": {
+            "zh": [
+              "高性能计算项目",
+              "金额"
+            ],
+            "en": [
+              "HPC expansion project",
+              "Amount"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "计划总投资",
+                "en": "Planned investment"
+              },
+              "23.505722"
+            ],
+            [
+              {
+                "zh": "拟募资设备投入",
+                "en": "Proposed placement equipment allocation"
+              },
+              "15.000000"
+            ],
+            [
+              {
+                "zh": "其余计划预算",
+                "en": "Budget beyond proposed allocation"
+              },
+              "8.505722"
+            ]
+          ],
+          "source": {
+            "zh": "[3] PDF第74、76页。",
+            "en": "[3] PDF pp. 74 and 76."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "15 亿元拟募集资金占该项目计划总投资约 63.81%，用于设备购置，8.51 亿元差额是未由该笔拟募资覆盖的其他预算。根据申报稿，公司可先以自筹资金或其他融资推进，再按规定置换；若未足额募集，差额由公司自筹。因此，计划预算、已签设备合同、已付款和实际到账是四个不同口径。[3]",
+          "en": "The CNY 1.50bn proposed equipment allocation covers around 63.81% of planned investment. The other CNY 851m is the uncovered part of the planned budget. The draft permits initial self-financing and eligible later replacement; any proceeds shortfall is to be financed by the company. Planned budgets, signed equipment contracts, payments and actual proceeds are four distinct quantities. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "项目已取得备案文件和披露所列环境影响、节能审查批复。股票发行方案此前已通过董事会、股东会审议并获国务院国资委批复；12 月 7 日收到上交所受理通知，12 月 8 日公开披露。受理不是上交所审核通过，更不是证监会注册或募集款到账。[3][5]",
+          "en": "The draft records project filing and the listed environmental and energy approvals. The equity plan had board, shareholder and state shareholder regulator approvals; exchange acceptance was received December 7 and disclosed December 8. Acceptance is not completed exchange review, CSRC registration or receipt of proceeds. [3][5]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "集团数据提供背景，不是项目数据",
+        "en": "Group financials give context, not project cash flows"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026 年前三季度，长电合并收入 309.52 亿元，运算电子占 30.9%，同比增长 54%。运算电子是终端用途口径，而江阴项目是单独的实施主体和预算。集团毛利率由 13.74% 升至 16.01%，不能视为新的高性能计算生产线已实现的毛利率。[2]",
+          "en": "Consolidated nine-month sales reached CNY 30.952bn; computing applications accounted for 30.9% and grew 54%. Computing is an end-use category, while Jiangyin is a specific project with its own entity and budget. Group gross margin improved from 13.74% to 16.01%; it is not the realized margin of the new HPC line. [2]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "毛利改善，购建支出增幅更大",
+            "en": "Stronger margin alongside heavier capital spending"
+          },
+          "unit": {
+            "zh": "人民币亿元；毛利率为%",
+            "en": "CNY 100m except margin (%)"
+          },
+          "headers": {
+            "zh": [
+              "集团指标",
+              "2025年前三季",
+              "2026年前三季"
+            ],
+            "en": [
+              "Group measure",
+              "9M25",
+              "9M26"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "营业收入",
+                "en": "Revenue"
+              },
+              "286.69",
+              "309.52"
+            ],
+            [
+              {
+                "zh": "毛利率",
+                "en": "Gross margin"
+              },
+              "13.74%",
+              "16.01%"
+            ],
+            [
+              {
+                "zh": "经营现金流",
+                "en": "Operating cash flow"
+              },
+              "36.93",
+              "43.00"
+            ],
+            [
+              {
+                "zh": "购建长期资产支付现金",
+                "en": "Long-lived asset cash purchases"
+              },
+              "43.57",
+              "88.91"
+            ],
+            [
+              {
+                "zh": "经营现金扣购建支出",
+                "en": "Operating cash less purchases"
+              },
+              "−6.64",
+              "−45.91"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 第8–12页；购建项含固定资产、无形资产和其他长期资产。",
+            "en": "[2] pp. 8–12; purchases include fixed assets, intangibles and other long-lived assets."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "集团同期经营现金流扣除购建长期资产付款为负 45.91 亿元。四个募投项目计划总投资 76.70 亿元、拟使用募集资金 46 亿元；另外的临港项目计划投资 78 亿元。前述金额在集团、不同地区及未来项目之间没有可直接相加的同一统计基础，不将任何部分分配给江阴这一项目。[2][3]",
+          "en": "Group operating cash flow after long-lived asset purchases was negative CNY 4.591bn. The four production projects budget CNY 7.670bn with CNY 4.60bn proposed placement funding; Lingang is a separate CNY 7.8bn plan. These amounts differ by period, group and project scope and are not added or assigned to the Jiangyin expansion. [2][3]"
+        },
+        {
+          "type": "p",
+          "zh": "集团前五大客户销售占比 2025 年为 48.80%、2026 年上半年为 44.27%；客户按同一控制人合并。这只说明集团对主要客户集团的收入依赖，不能将这些客户的集团采购份额直接等同于江阴项目的客户结构或新增订单。[1][3]",
+          "en": "Group top-five account concentration was 48.80% in FY25 and 44.27% in H1 26, grouping accounts under common control. This measures group reliance on major customers, not the new project’s customer mix or incremental orders. [1][3]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "量产进展如何成为项目现金证据",
+        "en": "How production milestones become cash evidence"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "申报稿披露 XDFOI 平台同时覆盖已量产、验证和研制中的不同代际。量产平台可以支持新项目，但一款封装产品已投产并不等于新生产线已通过目标客户认证。评估应沿设备安装调试、客户产品认证、正式订单、合格交付、确认收入和收款的顺序推进，将计划能力与新增合格销售量保持区分。[3]",
+          "en": "The draft describes different generations of the XDFOI platform across production, validation and development. Existing production supports a new project but cannot qualify every target product on the new line. Track equipment installation and commissioning, customer qualification, formal orders, accepted output, revenue recognition and collections. Planned capacity must remain distinct from incremental accepted sales volume. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "历史项目可作为区别时间窗口的例证。前次通信用高密度封装项目原定 2023 年末建成，因订单需求放缓及扩产进度调整，延至 2025 年 12 月。该项目承诺的 8.40 亿元募集资金截至 2025 年末已使用完毕。[3]",
+          "en": "An earlier communications packaging line illustrates why time windows matter. Initially scheduled for completion at end-2023, it was extended to December 2025 amid slower customer orders and an adjusted expansion schedule. Committed placement funding of CNY 840m had been fully used by end-2025. [3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "旧通信项目：已投入与收益的不同窗口",
+            "en": "Earlier line: funding and benefit over different periods"
+          },
+          "unit": {
+            "zh": "人民币亿元；末项为亿元／年",
+            "en": "CNY 100m; last row per year"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "金额",
+              "期间"
+            ],
+            "en": [
+              "Measure",
+              "Amount",
+              "Window"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "已使用募集资金",
+                "en": "Placement funds used"
+              },
+              "8.40",
+              {
+                "zh": "至2025年末",
+                "en": "Through end-2025"
+              }
+            ],
+            [
+              {
+                "zh": "累计实现效益",
+                "en": "Cumulative realized benefit"
+              },
+              "1.07077",
+              {
+                "zh": "至2025年末",
+                "en": "Through end-2025"
+              }
+            ],
+            [
+              {
+                "zh": "预计年均利润总额",
+                "en": "Target average pretax profit"
+              },
+              "2.1811",
+              {
+                "zh": "完全达产后每年",
+                "en": "Annual at full ramp"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "[3] PDF第100、106页。",
+            "en": "[3] PDF pp.100 and 106."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "旧项目达可使用状态后运行不足完整会计年度，发行人报告是否达到预计效益不适用。不能拿累计已实现效益与达产年均利润直接相除得到达产比例或年回报率。这段历史说明为什么江阴新线的 20 个月建设计划和预计 5.65 年税后回收期还需要认证与订单证据。[3]",
+          "en": "The earlier line had operated for less than a full accounting year after becoming available, so the issuer reports expected-benefit attainment as not applicable. Dividing a cumulative realized benefit by projected annual full-ramp profit is not a utilization or annual return measure. The history illustrates why the new Jiangyin schedule of twenty months and issuer payback of 5.65 years require evidence of qualification and orders. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "另有 12 月 24 日发生的火情，长电于 12 月 26 日披露：事发主体是江阴长电先进封装有限公司 B2 厂房，而高性能计算扩产项目的实施主体是长电微电子（江阴）有限公司，两者不是同一法人。公告称主要生产区域未直接波及、部分洁净室环境受影响、其他子公司生产正常；对 2026 年集团收入和净利润影响初步判断较小，尚未量化。没有依据将该事件归入本项目的延期或损失。[3][4]",
+          "en": "Separately, the December 24 roof fire was disclosed December 26 at the B2 building of Jiangyin JCET Advanced Packaging Co., Ltd., a different legal entity from the HPC project implementer. The announcement states main production areas were not directly affected, some cleanroom conditions were affected, and other subsidiaries were operating normally; the preliminary FY26 group effect was expected to be small but remained unquantified. No delay or loss at the specific HPC project is inferred. [3][4]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "现金回收的独立门槛",
+        "en": "An independent discounted cash hurdle"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "发行人申报稿对该项目给出的税后内部收益率为 18.86%，投资回收期为 5.65 年。它依赖发行人对价格、销量、成本和税费的预测。由于未披露完整逐年项目现金流，不能独立还原这一内部收益率。本文另作等额现金门槛，比较同一个项目预算的回收时间与超支风险。[3]",
+          "en": "The issuer’s draft estimates an after-tax IRR of 18.86% and payback of 5.65 years. These depend on issuer price, volume, cost and tax projections. Without complete annual project cash flows this IRR cannot be reproduced independently. The separate level-cash-flow model compares the cost of timing and overruns against the same project budget. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "模型将 23.505722 亿元视为期初一次投入；首笔税后、不考虑融资的增量净现金发生在第三年末，持续十年；折现率为 10%，残值为 0。后两项均为假设。两年等待是独立模型的简化时点，不是实际项目的 20 个月工期。十笔现金的现值系数约 5.07815，所以年净现金门槛为 23.505722 ÷ 5.07815＝4.62879 亿元。达到该水平恰好令净现值为零，不是简单投资回收期。",
+          "en": "Pay the CNY 2.3505722bn budget at time zero. Ten incremental unlevered after-tax net cash receipts begin at end-year three; assume a 10% discount rate and no residual. The two-year wait is an independent simplification, not the planned twenty-month construction period. The present value factor is about 5.07815, giving CNY 462.879m of annual cash for zero NPV. This is not a simple payback period."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "达到净现值持平的年净现金",
+            "en": "Required annual net cash for zero NPV"
+          },
+          "unit": {
+            "zh": "人民币亿元／年",
+            "en": "CNY 100m per year"
+          },
+          "labels": [
+            {
+              "zh": "基准",
+              "en": "Baseline"
+            },
+            {
+              "zh": "晚一年",
+              "en": "One-year delay"
+            },
+            {
+              "zh": "晚一年且超支10%",
+              "en": "Delay + 10% overrun"
+            }
+          ],
+          "values": [
+            4.63,
+            5.09,
+            5.6
+          ],
+          "axis": [
+            0,
+            6,
+            1
+          ],
+          "source": {
+            "zh": "作者独立情景，预算采用[3] PDF第76页。延期不归因于火情。",
+            "en": "Author scenarios; budget [3] PDF p.76. Delay is not attributed to the fire."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "若首笔现金延至第四年末而收款次数仍为十次，门槛变为每年 5.09167 亿元，增加约 0.46288 亿元。若期开支再增加 10%，门槛进一步增至 5.60084 亿元；这些数值不改变发行人的 IRR，只是比较作者情景的资金回报门槛。",
+          "en": "If the first receipt moves to end-year four but there are still ten receipts, the hurdle rises to CNY 509.167m, an annual increment of around CNY 46.288m. A simultaneous 10% initial spending overrun increases it to CNY 560.084m. These are not revisions to issuer IRR; they compare the independent model’s required cash."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "从合格销量到增量项目净现金",
+        "en": "Bridge incremental accepted sales to project net cash"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设 Q 为正常年度新增、已交付验收并确认销售的合格封装数量，P 为扣折让的不含税净售价，V 为与售出单位对应的现金型变动成本，F 为新增固定现金型营运费用，T 为增量实际现金税，M 为维持性资本开支，ΔW 为新增非税经营营运资金。税后不考虑融资增量项目净现金 = Q×(P−V)−F−T−M−ΔW。V 和 F 按发生口径进行归属，不减实际付款后又重复减营运资金；不加入折旧等非现金费用，也不计债务现金流。",
+          "en": "Let Q be incremental accepted sales units in a normal year, P net realized selling price excluding VAT, V cash-type variable costs attributed to sold units, F incremental cash-type fixed operating expense, T incremental cash taxes, M maintenance capex, and ΔW additional non-tax operating net working capital. Unlevered after-tax incremental project cash = Q×(P−V)−F−T−M−ΔW. V and F are incurred cash-type costs before settlement-timing adjustments; do not subtract both actual payments and the same working-capital change. Exclude depreciation and financing flows."
+        },
+        {
+          "type": "p",
+          "zh": "如果单位净贡献 P−V 为正，年度所需新增合格销售数量 = (4.62879 亿元＋F＋T＋M＋ΔW)÷(P−V)。申报稿没有公布上述一整套实际输入，工作簿的项目实际输入表保留为空；需要核对订单兑现、售价、费用、现金税及营运资金后才能测出实际盈亏门槛。",
+          "en": "For positive P−V, required annual incremental accepted sales = (CNY 462.879m + F + T + M + ΔW)/(P−V). The draft does not disclose all actual inputs. The project actual-input worksheet intentionally leaves them blank; confirmed orders, pricing, costs, cash taxes and working capital are needed before estimating actual break-even volume."
+        },
+        {
+          "type": "p",
+          "zh": "以下只演示方法：假定 F、T、M、ΔW 每年分别为 0.7、0.3、0.5、0.4 亿元，合计 1.9 亿元。若每个合格交付件的净贡献分别为 20、30、40 元，则新增销量门槛为 3,264.4 万、2,176.3 万、1,632.2 万件／年。这些数值均是纯情景参数，不代表长电报价、项目真实单位利润或设计产能。",
+          "en": "For method demonstration only, assume annual F, T, M and ΔW of CNY 70m, 30m, 50m and 40m, totaling CNY 190m. Contributions of CNY 20, 30 and 40 per accepted unit produce required annual incremental volumes of 32.644m, 21.763m and 16.322m. All are illustrative inputs, not JCET prices, actual unit contribution or design capacity."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "同一净现金门槛下的销量情景",
+            "en": "Volume sensitivity for the same cash hurdle"
+          },
+          "unit": {
+            "zh": "百万件／年",
+            "en": "million units per year"
+          },
+          "labels": [
+            {
+              "zh": "每件净贡献20元",
+              "en": "CNY20 contribution"
+            },
+            {
+              "zh": "每件净贡献30元",
+              "en": "CNY30 contribution"
+            },
+            {
+              "zh": "每件净贡献40元",
+              "en": "CNY40 contribution"
+            }
+          ],
+          "values": [
+            32.64,
+            21.76,
+            16.32
+          ],
+          "axis": [
+            0,
+            40,
+            10
+          ],
+          "source": {
+            "zh": "作者情景；固定费用、税、维护开支与新增营运资金合计假设为1.9亿元／年。",
+            "en": "Author scenarios; assumed F, T, M and ΔW total CNY 190m/year."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "因此批次拨款应先检查项目设备付款与认证里程碑，再将已承诺订单按实际合格交付并确认收入的可能性转换为数量，最后结合售价和成本、营运资金形成现金测算。即使客户承诺量非常大，只要单件净贡献不足或现金结算延后，仍未必覆盖投资门槛。实际新增现金连续超过依据新预算和真实时间更新的门槛，才为后续资本释放提供证据。",
+          "en": "Release later equipment payments after checking project expenditure and qualification milestones. Convert committed orders into realistic expected accepted sales, then apply net selling prices, costs and working-capital timing. A large committed volume need not cover the cash hurdle if unit contributions are low or collection is delayed. Further capital release should depend on project cash supporting an updated hurdle for actual costs and timing."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "JCET · 2025 Annual Report / 2025 年年度报告",
+      "published_date": "2026-04-10",
+      "page_or_section": "PDF pp. 15–17; year ended 2025-12-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091498.PDF",
+      "used_for": "Customer concentration and aggregation under common control",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "JCET · 2026 Q3 Report / 2026 年第三季度报告",
+      "published_date": "2026-10-23",
+      "page_or_section": "PDF pp. 1–5, 6, 8–9, 11–12; nine months ended 2026-09-30; unaudited",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF",
+      "used_for": "Group results, applications, Lingang plan, cash and capital outlay",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "JCET · Placement prospectus, application draft / 向特定对象发行股票募集说明书（申报稿）",
+      "published_date": "2026-12-08",
+      "page_or_section": "PDF pp. 3,14,74–76,85–87,100,106,110; December 8 application draft",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712862.PDF",
+      "used_for": "Project costs, funding, construction, economics and utilization caveats",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "JCET · Subsidiary announcement / 关于全资子公司相关事项的公告",
+      "published_date": "2026-12-26",
+      "page_or_section": "PDF pp. 1–2; announcement 2026-069",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747188.PDF",
+      "used_for": "Operational disruption; no quantified loss or return-to-service date",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "JCET · 上交所受理发行申请公告 / Exchange acceptance of placement application",
+      "published_date": "2026-12-08",
+      "page_or_section": "PDF p.1; acceptance notice received 7 Dec",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712870.PDF",
+      "used_for": "Application acceptance, not exchange approval or registration",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

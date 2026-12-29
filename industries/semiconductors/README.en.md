@@ -31,3 +31,36 @@ Quarter-end monthly capacity rose about 1.8% in Q3 2026, while wafer shipments r
 Process equipment sales grew 25.86% in H1, with gross margin down 1.95 points to 39.75%. The category includes vacuum and new-energy equipment; it cannot establish semiconductor tool volumes or per-tool profits.
 
 [Read online](https://weltinresearch.cn/en/reports/naura-equipment-acceptance-economics/) · [Chinese PDF](../../output/naura-equipment-acceptance-economics-report-zh.pdf) · [English PDF](../../output/naura-equipment-acceptance-economics-report-en.pdf) · [Excel](../../output/naura-equipment-acceptance-economics-model.xlsx) · [Sources](../../reports/naura-equipment-acceptance-economics/source_log.csv)
+
+
+## Additional research (December 2026)
+
+### 50　AMEC: etch equipment sales growth, production qualification and group cash returns
+
+Etch sales rose from CNY 7.277bn to CNY 9.832bn in FY25, providing about 77% of group sales growth, not necessarily the same share of profit.
+
+[Read online](https://weltinresearch.cn/en/reports/amec-etch-deposition-economics/) · [中文 PDF](../../output/amec-etch-deposition-economics-report-zh.pdf) · [English PDF](../../output/amec-etch-deposition-economics-report-en.pdf) · [Excel](../../output/amec-etch-deposition-economics-model.xlsx) · [Sources](../../reports/amec-etch-deposition-economics/source_log.csv)
+
+### 51　Montage Technology: sizing DDR5 server memory-interface chips
+
+Q3 interconnect sales were approximately CNY 2.047bn, about 98% of group sales, broader than DDR5 server interface chips.
+
+[Read online](https://weltinresearch.cn/en/reports/montage-server-interconnect-market/) · [中文 PDF](../../output/montage-server-interconnect-market-report-zh.pdf) · [English PDF](../../output/montage-server-interconnect-market-report-en.pdf) · [Excel](../../output/montage-server-interconnect-market-model.xlsx) · [Sources](../../reports/montage-server-interconnect-market/source_log.csv)
+
+### 52　JCET: capital recovery of the Jiangyin HPC advanced-packaging project
+
+The Jiangyin HPC platform budgets CNY 2.351bn, with CNY 1.50bn proposed placement funding for equipment. The remaining CNY 851m is budget beyond that proposed allocation, not amounts already due.
+
+[Read online](https://weltinresearch.cn/en/reports/jcet-packaging-capital-recovery/) · [中文 PDF](../../output/jcet-packaging-capital-recovery-report-zh.pdf) · [English PDF](../../output/jcet-packaging-capital-recovery-report-en.pdf) · [Excel](../../output/jcet-packaging-capital-recovery-model.xlsx) · [Sources](../../reports/jcet-packaging-capital-recovery/source_log.csv)
+
+### 53　Zhongji Innolight optical transceivers: volume, mix and unit gross profit
+
+First-half 2026 module revenue rose by RMB26.92bn year on year. Both unit growth and higher blended revenue per unit contributed.
+
+[Read online](https://weltinresearch.cn/en/reports/innolight-optical-transceiver-unit-economics/) · [中文 PDF](../../output/innolight-optical-transceiver-unit-economics-report-zh.pdf) · [English PDF](../../output/innolight-optical-transceiver-unit-economics-report-en.pdf) · [Excel](../../output/innolight-optical-transceiver-unit-economics-model.xlsx) · [Sources](../../reports/innolight-optical-transceiver-unit-economics/source_log.csv)
+
+### 57　AMD Instinct in the cloud: Commercial evidence and procurement capacity at one site
+
+AMD disclosed more than USD 5bn in FY2024 Instinct accelerator sales. Q3 2026 revenue of USD 8.546bn was for the entire Data Center segment, including EPYC. These numbers do not form an Instinct growth series.
+
+[Read online](https://weltinresearch.cn/en/reports/amd-instinct-cloud-economics/) · [中文 PDF](../../output/amd-instinct-cloud-economics-report-zh.pdf) · [English PDF](../../output/amd-instinct-cloud-economics-report-en.pdf) · [Excel](../../output/amd-instinct-cloud-economics-model.xlsx) · [Sources](../../reports/amd-instinct-cloud-economics/source_log.csv)

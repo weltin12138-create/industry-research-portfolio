@@ -1,0 +1,471 @@
+{
+  "slug": "xiaomi-mainland-nev-deliveries-and-mix",
+  "title": {
+    "zh": "小米在中国大陆的新能源汽车：交付、车型组合与单车收入",
+    "en": "Xiaomi’s mainland China NEV business: deliveries, model mix and revenue per vehicle"
+  },
+  "keywords": {
+    "zh": [
+      "新能源汽车",
+      "整车交付",
+      "车型组合",
+      "单车收入",
+      "中国大陆"
+    ],
+    "en": [
+      "New energy vehicles",
+      "Deliveries",
+      "Model mix",
+      "Revenue per vehicle",
+      "Mainland China"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026年三季度，小米披露总交付100,975辆、整车收入227亿元（公司口径，非单独披露的大陆财务）。与去年同期相比，交付量下降7.2%，整车收入按公告下降19.9%。",
+      "按整车确认收入折算，平均每辆约22.48万元；不能用包含AI、售后服务的239亿元分部收入做分子。",
+      "澎程系列三季度交付超过1万辆，但首销月锁单跨越两个季度。公开数据足以判断系列占比下限，不足以还原每个配置的毛利。"
+    ],
+    "en": [
+      "Xiaomi reported 100,975 deliveries and RMB22.7bn vehicle revenue in Q3 2026 (issuer-wide, not separately reported mainland financials). Deliveries fell 7.2% year on year; the issuer reported a 19.9% fall in vehicle revenue.",
+      "Recognized vehicle revenue was approximately RMB224,808 per delivery. Using the RMB23.9bn combined segment would improperly count other businesses.",
+      "SkyNomad deliveries exceeded 10,000 during the quarter. The first-month order count spans two quarters; neither it nor the disclosed lower bound identifies trim-level margins."
+    ]
+  },
+  "scope": {
+    "zh": "中国大陆市场是经营讨论边界；财务数字是公司披露的整车收入与总交付，不把它们标作按地域拆分的大陆收入。整车收入不含列入其他相关业务的售后及AI收入。本文所称单车收入为同季整车收入除以交付量，不等于某一辆车的成交价；公司收入以人民币列报。",
+    "en": "The market discussion concerns mainland China. Financials and deliveries are issuer-level vehicle figures, not a separately disclosed mainland geographic segment. Vehicle revenue excludes after-sales and AI revenue classified in other businesses. Unit revenue is a same-quarter ratio, not a transaction price. Currency: RMB."
+  },
+  "method": {
+    "zh": "用车型交付总量和整车确认收入还原单车收入，核对去年披露的平均售价，再将同比收入变化分解为交付量和平均收入贡献。",
+    "en": "Reconcile delivery counts against automotive revenue and the prior-year reported ASP, then bridge the year-on-year change in revenue."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "从分部收入中分出汽车",
+        "en": "Isolating the vehicle business"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "先统一收入与交付的口径",
+            "en": "Reconcile reported business lines and deliveries"
+          },
+          "unit": {
+            "zh": "十亿元人民币；辆；人民币元/辆",
+            "en": "RMB bn; vehicles; RMB/vehicle"
+          },
+          "headers": {
+            "zh": [
+              "期间",
+              "整车收入",
+              "其他收入",
+              "分部合计",
+              "交付量",
+              "单车收入"
+            ],
+            "en": [
+              "Period",
+              "Vehicle",
+              "Other",
+              "Segment total",
+              "Deliveries",
+              "Revenue per vehicle"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2025年三季度",
+                "en": "Q3 2025"
+              },
+              "28.3",
+              "0.7",
+              "29.0",
+              "108,796",
+              "260,120"
+            ],
+            [
+              {
+                "zh": "2026年二季度",
+                "en": "Q2 2026"
+              },
+              "23.9",
+              "1.0",
+              "24.9",
+              "104,199",
+              "229,369"
+            ],
+            [
+              {
+                "zh": "2026年三季度",
+                "en": "Q3 2026"
+              },
+              "22.7",
+              "1.2",
+              "23.9",
+              "100,975",
+              "224,808"
+            ]
+          ],
+          "source": {
+            "zh": "小米公告与交付数据[1][3][4]；收入取披露的约数。",
+            "en": "Xiaomi filings and delivery data [1][3][4]; revenue figures rounded as disclosed."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "2025年三季度，公司另行披露整车平均售价为260,053元。按约数283亿元和108,796辆反算，差额为67元，在收入披露精度范围内。2026年三季度的折算值也应读作约数：仅考虑227亿元分子按亿元取整，结果可上下浮动约495元。同比按两期披露约数反算为-19.79%，与公告的-19.9%存在取整差异。",
+          "en": "For Q3 2025 the company separately reported ASP of RMB260,053. The difference from rounded revenue divided by deliveries is RMB67, within source precision. Rounding Q3 2026 vehicle revenue to RMB0.1bn alone introduces approximately ±RMB495 per delivery. Rounded revenue gives a -19.79% year-on-year change rather than the issuer’s −19.9%; the difference reflects rounding."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "各季度整车收入折合每辆的金额",
+            "en": "Blended vehicle revenue per delivery"
+          },
+          "unit": {
+            "zh": "万元人民币/辆",
+            "en": "RMB ten thousand per vehicle"
+          },
+          "labels": [
+            {
+              "zh": "2025年三季度",
+              "en": "Q3 2025"
+            },
+            {
+              "zh": "2026年二季度",
+              "en": "Q2 2026"
+            },
+            {
+              "zh": "2026年三季度",
+              "en": "Q3 2026"
+            }
+          ],
+          "values": [
+            26.01,
+            22.94,
+            22.48
+          ],
+          "axis": [
+            0,
+            30,
+            5
+          ],
+          "source": {
+            "zh": "小米公告与交付数据[1][3][4]；收入取披露的约数。",
+            "en": "Xiaomi filings and delivery data [1][3][4]; revenue figures rounded as disclosed."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "三季度19.2%的毛利率和34亿元经营亏损均覆盖新能源汽车、AI及其他创新业务。把这两项除以车辆交付量，不能得出单车毛利或单车亏损。",
+          "en": "The Q3 margin of 19.2% and operating loss of RMB3.4bn both include AI and other initiatives. Dividing either combined measure by vehicles does not give vehicle unit profit or loss. [1]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "新车型上市后，交付结构能确认到哪一步",
+        "en": "What the new model disclosures establish"
+      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": {
+            "zh": "公司披露的季度交付轨迹",
+            "en": "Quarterly vehicle deliveries"
+          },
+          "unit": {
+            "zh": "万辆",
+            "en": "10,000 vehicles"
+          },
+          "labels": [
+            {
+              "zh": "2025年三季度",
+              "en": "Q3 2025"
+            },
+            {
+              "zh": "2025年四季度",
+              "en": "Q4 2025"
+            },
+            {
+              "zh": "2026年一季度",
+              "en": "Q1 2026"
+            },
+            {
+              "zh": "2026年二季度",
+              "en": "Q2 2026"
+            },
+            {
+              "zh": "2026年三季度",
+              "en": "Q3 2026"
+            }
+          ],
+          "values": [
+            10.88,
+            14.51,
+            8.09,
+            10.42,
+            10.1
+          ],
+          "axis": [
+            0,
+            16,
+            4
+          ],
+          "source": {
+            "zh": "小米业绩演示[3]第23页。",
+            "en": "Xiaomi results presentation [3], p.23."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "澎程系列于2026年9月推出，四种配置起售价为20.99万至29.99万元。三季度交付中该系列超过1万辆，占比严格高于9.903%，但尚不能确认达到10%；其余车型合计少于90,975辆。没有分配置交付数，不能从这四个起售价反推出成交均价。[1][2][3]",
+          "en": "SkyNomad launched in September 2026 at starting prices of RMB209,900 to RMB299,900 across four trims. More than 10,000 deliveries represent strictly more than 9.903% of the quarter, without establishing that 10% was reached, leaving fewer than 90,975 for the other models combined. List prices cannot establish realized ASP without a unit mix. [1][2][3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "三个容易混用的观察值",
+            "en": "Three observations that answer different questions"
+          },
+          "unit": {
+            "zh": "辆；日期见说明",
+            "en": "Vehicles; periods shown"
+          },
+          "headers": {
+            "zh": [
+              "观察对象",
+              "数量",
+              "统计窗口"
+            ],
+            "en": [
+              "Measure",
+              "Quantity",
+              "Observation window"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "小米所有车型交付",
+                "en": "All Xiaomi model deliveries"
+              },
+              "100,975",
+              {
+                "zh": "7月1日至9月30日",
+                "en": "Jul 1–Sep 30"
+              }
+            ],
+            [
+              {
+                "zh": "澎程系列交付",
+                "en": "SkyNomad deliveries"
+              },
+              ">10,000",
+              {
+                "zh": "三季度内",
+                "en": "Within Q3"
+              }
+            ],
+            [
+              {
+                "zh": "澎程系列锁单",
+                "en": "SkyNomad locked orders"
+              },
+              ">70,000",
+              {
+                "zh": "9月7日至10月7日",
+                "en": "Sep 7–Oct 7"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "小米[1][2][3]。锁单非交付。",
+            "en": "Xiaomi [1][2][3]. Locked orders are not deliveries."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "乘联分会10月12日发布的9月正式分析显示：国内新能源乘用车零售108.4万辆，其中小米零售40,015辆，约占3.69%。9月新能源车占国内乘用车零售比重约67.0%。这项单月国内零售份额可独立观察新车型上市时的市场表现，不是小米三季度全公司交付份额，也不可用其反推大陆财务。[5]",
+          "en": "The association’s final September analysis, released October 12, reports 1.084m mainland NEV passenger-car retail sales and 40,015 Xiaomi vehicles in its domestic retail list. Xiaomi’s share was about 3.69%; NEVs represented around 67.0% of domestic passenger-car retail. That single-month retail observation is neither issuer-wide Q3 delivery share nor a financial allocation by geography. [5]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "少交车与组合变化分别影响多少",
+        "en": "Separating fewer deliveries from lower unit revenue"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "按披露约数，2025年三季度至2026年三季度整车收入减少56亿元。两期单位收入取平均值来衡量销量作用，平均销量乘单位收入变化来衡量组合等作用，二者分别约为19.0亿元、37.0亿元的减收。公司指出SU7 Ultra交付贡献下降，但没有披露它对第二项的单独金额。[1]",
+          "en": "Rounded vehicle revenue fell RMB5.6bn year on year. The symmetric bridge values the change in deliveries at the average unit revenue, and the change in unit revenue at the average volume. These imply reductions of RMB1.90bn and RMB3.70bn. Xiaomi cites a smaller SU7 Ultra contribution but does not quantify it separately. [1]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "整车收入同比减少的两项贡献（减少额）",
+            "en": "Two contributions to the year-on-year decline (magnitudes)"
+          },
+          "unit": {
+            "zh": "十亿元人民币",
+            "en": "RMB bn"
+          },
+          "labels": [
+            {
+              "zh": "交付减少",
+              "en": "Fewer deliveries"
+            },
+            {
+              "zh": "单位收入降低",
+              "en": "Lower blended unit revenue"
+            }
+          ],
+          "values": [
+            1.9,
+            3.7
+          ],
+          "axis": [
+            0,
+            5,
+            1
+          ],
+          "source": {
+            "zh": "小米公告与交付数据[1][3][4]；收入取披露的约数。",
+            "en": "Xiaomi filings and delivery data [1][3][4]; revenue figures rounded as disclosed."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "产品规划：两个可替换的决策情景",
+            "en": "Two editable product planning sensitivities"
+          },
+          "unit": {
+            "zh": "见各行",
+            "en": "As indicated"
+          },
+          "headers": {
+            "zh": [
+              "假设",
+              "固定条件",
+              "结果"
+            ],
+            "en": [
+              "Assumption",
+              "Held constant",
+              "Result"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "较高收入车型占比升10个百分点",
+                "en": "Higher revenue model gains 10pp"
+              },
+              {
+                "zh": "单车收入差3万元；总交付不变",
+                "en": "RMB30k unit gap; stable total deliveries"
+              },
+              {
+                "zh": "单车增加3,000元；收入约增3.03亿元",
+                "en": "+RMB3,000 per vehicle; +RMB0.303bn"
+              }
+            ],
+            [
+              {
+                "zh": "提档但可能损失订单",
+                "en": "Mix uplift but possible lost deliveries"
+              },
+              {
+                "zh": "单车收入增加3,000元；原整车收入不变",
+                "en": "RMB3,000 uplift; sustain baseline vehicle revenue"
+              },
+              {
+                "zh": "至少99,646辆，最多少1,329辆",
+                "en": "At least 99,646 vehicles; lose at most 1,329"
+              }
+            ],
+            [
+              {
+                "zh": "单位收入下降5%",
+                "en": "Blended unit revenue falls 5%"
+              },
+              {
+                "zh": "目标为保持原整车收入",
+                "en": "Keep vehicle revenue unchanged"
+              },
+              {
+                "zh": "至少106,290辆",
+                "en": "At least 106,290 vehicles"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "基于三季度整车数据，非实际配置差价、交付预测或公司指引。",
+            "en": "Q3-based scenarios; not actual trim economics or guidance."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "按约数计算，若平均单车收入上升3,000元，同时交付减少约1.32%，收入增益即被抵消。表中按整数向上取整给出最低交付量。较高收入车型的单车收入差应为非负、组合变化幅度应在0至100%之间。判断推新车型是否值得增加排产，需要看到新车型替代了哪一档旧车、单车确认收入相差多少，以及原本不买小米的新增客户有多少。现有信息能给出收入变化的门槛，但没有同口径整车成本，无法检验同一个方案能否提高汽车业务利润。",
+          "en": "A 1.32% continuous quantity decline approximately offsets the assumed RMB3,000 uplift; the table rounds minimum deliveries upward to whole vehicles. Higher-model unit-revenue gap must be nonnegative and the share change must be in 0–100%. Production planning depends on which existing models are displaced, differences in recognized revenue and genuinely incremental buyers. Disclosures support a revenue threshold, not an automotive profit conclusion: a matched vehicle-only cost base is missing."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Xiaomi Corporation: results for the nine months ended September 30, 2026",
+      "published_date": "2026-11-24",
+      "page_or_section": "pp. 2, 6, 10–13, 19, 22",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf#page=6",
+      "used_for": "Vehicle revenue, related revenue, blended segment costs/margin and Q3 deliveries",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 2,
+      "title": "小米集团：截至2026年9月30日止三个月及九个月业绩公告",
+      "published_date": "2026-11-24",
+      "page_or_section": "第2、6、10页；第6页附注10 / p.6 footnote 10",
+      "url": "https://ir.mi.com/static-files/3d372aaa-8ff8-4e33-ba01-68c8d7975a0b#page=6",
+      "used_for": "Chinese model names, starting prices and first-month order window",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 3,
+      "title": "Xiaomi Corporation: Q3 2026 results presentation",
+      "published_date": "2026-11-24",
+      "page_or_section": "p. 23, Number of Delivery",
+      "url": "https://ir.mi.com/static-files/c5e93e1b-97ce-4412-947b-6a8b988ce8b1#page=23",
+      "used_for": "Five quarters of company delivery totals and lower bound for SkyNomad",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 4,
+      "title": "Xiaomi Corporation: results for the nine months ended September 30, 2025",
+      "published_date": "2025-11-18",
+      "page_or_section": "p. 11, smart EV revenue and ASP",
+      "url": "https://ir.mi.com/static-files/e4830480-8ce9-45f8-a09d-64e40b2bdfac#page=11",
+      "used_for": "Issuer-reported Q3 2025 vehicle selling price",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 5,
+      "title": "中国汽车流通协会乘用车市场信息联席分会：2026年9月份全国乘用车市场分析",
+      "published_date": "2026-10-12",
+      "page_or_section": "第1节新能源；4）车企中的国内新能源乘用车零售 / section 1, NEV retail and OEM domestic retail",
+      "url": "https://cada.cn/Trends/info_91_10580.html",
+      "used_for": "Same-month mainland NEV retail; total and Xiaomi domestic retail, not wholesale or quarter totals",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

@@ -1,0 +1,42 @@
+﻿metric,period,value,unit,source_id,locator,status
+Revenue,FY23,1344637,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Revenue,FY24,1774487,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Revenue,FY25,2357000,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Revenue,39W25,1591159,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Revenue,39W26,1997974,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Revenue,Q3-25,601013,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Revenue,Q3-26,694328,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Gross profit,FY23,716906,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Gross profit,FY24,1032007,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Gross profit,FY25,1402585,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Gross profit,39W25,947661,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Gross profit,39W26,1253701,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Gross profit,Q3-25,362849,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Gross profit,Q3-26,434456,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Operating income,FY23,232201,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Operating income,FY24,482672,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Operating income,FY25,725881,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Operating income,39W25,468943,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Operating income,39W26,665293,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Operating income,Q3-25,193600,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Operating income,Q3-26,230634,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group revenue,FY23,5228252,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group revenue,FY24,6296903,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group revenue,FY25,7245519,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group revenue,39W25,5120564,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group revenue,39W26,5761658,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group revenue,Q3-25,1770901,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group revenue,Q3-26,1986076,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group operating income,FY23,1092160,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group operating income,FY24,1593994,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group operating income,FY25,1876076,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Group operating income,39W25,1261922,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group operating income,39W26,1658821,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group operating income,Q3-25,456803,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Group operating income,Q3-26,611648,USD thousands,2,"Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",Reported
+Fitness R&D,FY23,163148,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Fitness R&D,FY24,182900,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Fitness R&D,FY25,216956,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Fitness SG&A,FY23,321557,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Fitness SG&A,FY24,366435,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported
+Fitness SG&A,FY25,459748,USD thousands,1,"pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",Reported

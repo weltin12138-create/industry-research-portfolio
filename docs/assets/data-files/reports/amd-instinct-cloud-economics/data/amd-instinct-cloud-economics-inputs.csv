@@ -1,0 +1,14 @@
+﻿metric,period,value,unit,source_id,locator,status
+Data Center revenue,FY24,12579,USD millions,1,"CEO full-year statement; Segment and Category Information, FY2024, USD millions",Reported
+Data Center revenue,FY25,16635,USD millions,3,"Item 7, Results of Operations, Data Center; Item 8, segment reporting, FY ended Dec 27, 2025",Reported
+Data Center revenue,9M25,11255,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center revenue,9M26,21039,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center revenue,Q3-25,4341,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center revenue,Q3-26,8546,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center operating income,FY24,3482,USD millions,1,"CEO full-year statement; Segment and Category Information, FY2024, USD millions",Reported
+Data Center operating income,FY25,3603,USD millions,3,"Item 7, Results of Operations, Data Center; Item 8, segment reporting, FY ended Dec 27, 2025",Reported
+Data Center operating income,9M25,1851,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center operating income,9M26,6584,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center operating income,Q3-25,1074,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Data Center operating income,Q3-26,2882,USD millions,2,"pp. 11–12 (Note 4, segment scope and amounts), 28–29 (MD&A), three/nine months to Sep 26, 2026",Reported
+Instinct revenue strict lower bound; actual greater than bound,FY24,5000,USD millions,1,CEO statement,Lower bound only

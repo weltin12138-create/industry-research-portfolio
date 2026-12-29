@@ -39,3 +39,12 @@
 2026 年第三季度，网约车出行笔数同比增长 16%，交易总额按不变汇率增长 17%，按报表美元增长约 18%。优步认为部分海外市场受司机供给制约，正在增加有针对性的供给投入。
 
 [在线阅读](https://weltinresearch.cn/reports/uber-platform-order-economics/) · [中文 PDF](../../output/uber-platform-order-economics-report-zh.pdf) · [English PDF](../../output/uber-platform-order-economics-report-en.pdf) · [Excel](../../output/uber-platform-order-economics-model.xlsx) · [数据来源](../../reports/uber-platform-order-economics/source_log.csv)
+
+
+## 新增研究（2026年12月）
+
+### 55　小米在中国大陆的新能源汽车：交付、车型组合与单车收入
+
+2026年三季度，小米披露总交付100,975辆、整车收入227亿元（公司口径，非单独披露的大陆财务）。与去年同期相比，交付量下降7.2%，整车收入按公告下降19.9%。
+
+[在线阅读](https://weltinresearch.cn/reports/xiaomi-mainland-nev-deliveries-and-mix/) · [中文 PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-zh.pdf) · [English PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-en.pdf) · [Excel](../../output/xiaomi-mainland-nev-deliveries-and-mix-model.xlsx) · [数据来源](../../reports/xiaomi-mainland-nev-deliveries-and-mix/source_log.csv)

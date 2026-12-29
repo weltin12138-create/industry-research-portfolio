@@ -1,0 +1,63 @@
+﻿ID,项目,Measure,Period / scope,Unit,Status,Value,Evidence / formula logic,ExcelFormula
+R0,收入,Revenue,9M25,CNY,reported,28668972678.71,[2] p8,
+R1,收入,Revenue,9M26,CNY,reported,30952329578.85,[2] p8,
+C0,营业成本,Cost of sales,9M25,CNY,reported,24728911423.0,[2] p9,
+C1,营业成本,Cost of sales,9M26,CNY,reported,25997436727.08,[2] p9,
+GM0,毛利率,Gross margin,9M25,%,calculated,13.7432941872938,Revenue less cost/revenue,=(G2-G4)/G2*100
+GM1,毛利率,Gross margin,9M26,%,calculated,16.00814193693427,Revenue less cost/revenue,=(G3-G5)/G3*100
+OC0,经营现金流,Cash from operations,9M25,CNY,reported,3692679424.03,[2] p11,
+OC1,经营现金流,Cash from operations,9M26,CNY,reported,4299927196.79,[2] p11,
+CA0,购建长期资产付现,Cash paid for long-lived assets,9M25,CNY,reported,4357142425.44,[2] p12,
+CA1,购建长期资产付现,Cash paid for long-lived assets,9M26,CNY,reported,8890899361.11,[2] p12,
+F0,经营现金扣购建,OCF after long-lived asset purchases,9M25,CNY,calculated,-664463001.4099994,Before financing and other investments,=G8-G10
+F1,经营现金扣购建,OCF after long-lived asset purchases,9M26,CNY,calculated,-4590972164.320001,Before financing and other investments,=G9-G11
+TOP23,前五大客户,Top-five customer share,FY23,%,reported,50.68,[3] pp14 and 110,
+TOP24,前五大客户,Top-five customer share,FY24,%,reported,52.32,[3] pp14 and 110,
+TOP25,前五大客户,Top-five customer share,FY25,%,reported,48.8,[1] p17; [3] pp14 and 110,
+TOP26,前五大客户,Top-five customer share,H1 26,%,reported,44.27,[3] pp14 and 110,
+COMP,运算电子收入占比,Computing revenue share,9M26,%,reported,30.9,[2] p5; not a customer group,
+AUTO,汽车电子收入占比,Automotive revenue share,9M26,%,reported,11.3,[2] p5,
+P1,高性能计算项目投资,HPC project cost,Draft,CNY 100m,issuer projection,23.505722,[3] p74,
+P2,电源模组项目投资,Power project cost,Draft,CNY 100m,issuer projection,16.3645,[3] p74,
+P3,晶圆级项目投资,Wafer level project cost,Draft,CNY 100m,issuer projection,18.317374,[3] p74,
+P4,存储项目投资,Memory project cost,Draft,CNY 100m,issuer projection,18.509481,[3] p74,
+FUN,四项拟投入募集资金,Placement proceeds for production,Draft,CNY 100m,issuer projection,46.0,[3] p74: 15+10+11+10,
+WC,补流还贷,Working capital and debt,Draft,CNY 100m,issuer projection,19.0,[3] p74,
+BUD,生产项目投资合计,Total production budgets,Draft,CNY 100m,calculated,76.69707700000001,Same four projects,=G20+G21+G22+G23
+UF,拟以其他来源填补,Remaining funding,Draft,CNY 100m,calculated,30.697077000000007,Not a group cash shortfall,=G26-G24
+I1,高性能计算项目IRR,HPC after-tax IRR,Draft,%,issuer projection,18.86,[3] p87,
+I2,电源项目IRR,Power after-tax IRR,Draft,%,issuer projection,18.16,[3] p87,
+I3,晶圆级项目IRR,Wafer-level after-tax IRR,Draft,%,issuer projection,9.05,[3] p87,
+I4,存储项目IRR,Memory after-tax IRR,Draft,%,issuer projection,8.45,[3] p87,
+PB1,高性能计算回收期,HPC payback,Draft,years,issuer projection,5.65,[3] p87,
+PB2,电源回收期,Power payback,Draft,years,issuer projection,5.53,[3] p87,
+PB3,晶圆级回收期,Wafer-level payback,Draft,years,issuer projection,7.48,[3] p87,
+PB4,存储回收期,Memory payback,Draft,years,issuer projection,8.25,[3] p87,
+DIS,折现率,Discount rate,stress model,fraction,assumption,0.1,Nominal CNY project cash flows,
+YR,年末等额净现金年数,Years of equal cash flows,stress model,years,assumption,10.0,"No residual, acquisition or financing flows",
+WAIT,首笔回收前整年,Full years before cash stream,stress model,years,assumption,2.0,"Year 3 first receipt, not 20-month construction schedule",
+FAC,延期年金现值因子,Deferred annuity present value factor,stress model,factor,scenario,5.0781546328137885,"Annual end-period receipts; guarded inputs, see Guide","=IF(OR(NOT(ISNUMBER(G36)),NOT(ISNUMBER(G37)),NOT(ISNUMBER(G38))),""N/A: invalid input"",IF(OR(G36<0,G37<=0,G37<>INT(G37),G38<0,G38<>INT(G38)),""N/A: invalid term or rate"",IF(G36=0,G37,(1-(1+G36)^(-G37))/G36/(1+G36)^G38)))"
+REQ,所需年度净现金,Required annual project cash flow,base,CNY 100m/year,scenario,4.628792090755133,"Initial outlay at time zero; guarded inputs, see Guide","=IF(ISNUMBER(G39),IF(AND(ISNUMBER(G20),G20>=0,G39>0),G20/G39,""N/A: invalid cash inputs""),""N/A: no finite solution"")"
+ONE,延后一年所需现金,Annual cash with 1-year delay,stress,CNY 100m/year,scenario,5.091671299830646,"Same 10 receipts; guarded inputs, see Guide","=IF(ISNUMBER(G40),G40*(1+G36),""N/A: invalid base"")"
+OVER,成本超支率,Cost overrun,stress,fraction,assumption,0.1,All paid initially,
+BOTH,延期且超支所需现金,Annual cash with delay and overrun,stress,CNY 100m/year,scenario,5.600838429813711,"No residual or terminal value; guarded inputs, see Guide","=IF(ISNUMBER(G41),IF(AND(ISNUMBER(G42),G42>=0),G41*(1+G42),""N/A: invalid overrun""),""N/A: invalid base"")"
+HPCFUN,高性能计算拟募集资金,Proposed HPC placement funding,application draft,CNY 100m,issuer plan,15.0,[3] PDF p76; equipment only,
+HPCLFT,该项目其余预算,HPC budget beyond proposed allocation,draft,CNY 100m,calculated,8.505721999999999,Not payment due or project deficit,=G20-G44
+HPCSH,拟募集资金占项目预算,Proposed allocation / total budget,draft,%,calculated,63.81424914325117,Not received funds,=G44/G20*100
+HBUILD,HPC项目计划建设期,HPC planned construction months,draft,months,issuer plan,20.0,[3] PDF p76,
+OLD_BUD,旧通用通信项目总投资,Earlier communications project budget,prior program,CNY 100m,reported,22.147,[3] PDF p106,
+OLD_FUN,旧项目募集资金投入,Earlier committed placement funding,prior program,CNY 100m,reported,8.4,[3] PDF p106,
+OLD_BEN,旧项目累计实现效益,Earlier cumulative realized benefit,to 2025-12-31,CNY 100m,reported,1.07077,[3] PDF p106; not full year,
+OLD_TAR,旧项目达产年均利润总额,Earlier target full-ramp annual pretax profit,prior model,CNY 100m/year,issuer plan,2.1811,[3] PDF p106; different window,
+FEXP,固定现金型营运费用假设,Cash-type fixed operating expense assumption,annual illustration,CNY 100m/year,assumption,0.7,Incurred not including depreciation; before working-capital adjustments,
+TAX,年度现金税假设,Annual cash taxes assumption,annual illustration,CNY 100m/year,assumption,0.3,Unlevered cash taxes; exclude tax payables from working capital,
+MAINT,年度维持性资本开支假设,Annual maintenance capex assumption,annual illustration,CNY 100m/year,assumption,0.5,Excludes modeled initial investment and financing,
+NWC,年度新增经营营运资金假设,Annual non-tax operating NWC increase,annual illustration,CNY 100m/year,assumption,0.4,Receivables + inventory less operating payables; non-tax; not double counted,
+NEED,单位贡献需覆盖的总额,Required aggregate unit contribution,annual illustrative base,CNY 100m/year,scenario,6.528792090755133,"Need after fixed expenses, cash tax, maintenance, non-tax operating NWC; guarded inputs, see Guide","=IF(ISNUMBER(G40),IF(AND(ISNUMBER(G52),ISNUMBER(G53),ISNUMBER(G54),ISNUMBER(G55),G52>=0,G53>=0,G54>=0),G40+G52+G53+G54+G55,""N/A: invalid costs""),""N/A: invalid base"")"
+CONT20,每个合格交付件净贡献,Net unit contribution assumption,low contribution,CNY/unit,assumption,20.0,Net selling price less incremental cash-type variable cost; not actual price/margin,
+CONT30,每个合格交付件净贡献,Net unit contribution assumption,middle contribution,CNY/unit,assumption,30.0,Not a market quote,
+CONT40,每个合格交付件净贡献,Net unit contribution assumption,high contribution,CNY/unit,assumption,40.0,Not a market quote,
+UNITS20,需要增量合格销量,Required incremental accepted sales,low contribution,million units/year,scenario,32.64396045377567,"Not design capacity or customer commitment; guarded inputs, see Guide","=IF(ISNUMBER(G56),IF(AND(ISNUMBER(G57),G57>0),MAX(0,G56)*100/G57,""N/A: no finite solution""),""N/A: invalid base"")"
+UNITS30,需要增量合格销量,Required incremental accepted sales,middle contribution,million units/year,scenario,21.762640302517113,"Not actual shipment volume; guarded inputs, see Guide","=IF(ISNUMBER(G56),IF(AND(ISNUMBER(G58),G58>0),MAX(0,G56)*100/G58,""N/A: no finite solution""),""N/A: invalid base"")"
+UNITS40,需要增量合格销量,Required incremental accepted sales,high contribution,million units/year,scenario,16.321980226887835,"Not actual shipment volume; guarded inputs, see Guide","=IF(ISNUMBER(G56),IF(AND(ISNUMBER(G59),G59>0),MAX(0,G56)*100/G59,""N/A: no finite solution""),""N/A: invalid base"")"
+CF30,中间情景复核现金,Net cash at middle required volume,annual check,CNY 100m/year,scenario,4.628792090755133,"Equals zero-NPV annual hurdle; guarded inputs, see Guide","=IF(ISNUMBER(G61),G61*G58/100-G52-G53-G54-G55,""N/A: no finite solution"")"

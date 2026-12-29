@@ -1,0 +1,40 @@
+amec-etch-deposition-economics
+01|2025 年刻蚀销售从 72.77 亿元增至 98.32 亿元；约 77% 的集团销售增量来自刻蚀。它是销售的主要来源，不代表同等比例的集团利润。|Etch sales rose from CNY 7.277bn to CNY 9.832bn in FY25, providing about 77% of group sales growth, not necessarily the same share of profit.
+02|2025 年电容耦合刻蚀设备付运超过 1,000 个反应台；电感耦合刻蚀设备累计安装达到 1,800 个反应台。不同产品的量产、验证与复购阶段存在差异。|In FY25 CCP etch shipments exceeded 1,000 reaction stations; cumulative ICP installation reached 1,800. Production, qualification and repeat purchases vary by product.
+04|2026 年前三季度集团扣非归母净利润为 16.23 亿元，经营现金净流出 1.05 亿元。刻蚀的利润与收款没有单独拆分披露，应结合产品验收及集团现金流进行判断。|The group reported CNY 1.623bn in 9M26 attributable profit excluding non-recurring items, alongside negative CNY 105m operating cash flow. Etch-specific profits and collections were not separately disclosed.
+M|拆分刻蚀销售对集团增长的贡献，将客户订单、验证、量产和确认收入逐项对照，再用合并现金流检验整体经营回报。|Measure etch’s contribution to group growth; distinguish orders, qualification, production and revenue recognition, and use consolidated cash flow to test overall cash economics.
+montage-server-interconnect-market
+01|2026 年第三季度公司互连产品线收入约 20.47 亿元，约占集团营收 98%；该产品线不等同于 DDR5 服务器接口芯片。|Q3 interconnect sales were approximately CNY 2.047bn, about 98% of group sales, broader than DDR5 server interface chips.
+02|以全球季度 550 万台服务器为起点，基准配置假设对应 2,970 万根目标 DDR5 模组。仅 RCD、MRCD、MDB 三类接口芯片的示例空间为 3.65 亿美元。|Starting from 5.5m worldwide quarterly systems, the baseline implies 29.7m eligible DDR5 modules. The illustrative RCD, MRCD and MDB market is USD 365m.
+03|实装模组和高带宽模组占比减少，市场情景降至 2.11 亿美元。按同一配置采用三组假定芯片价格，范围为 2.44 亿至 4.87 亿美元。系统级 Retimer 不计入以上市场。|Lower module population and mix reduce the opportunity to USD 211m. At unchanged baseline configuration, three assumed price sets span USD 244m–487m. System retimers are excluded.
+M|从全球服务器出货量、目标适配比例、实装插槽与模组数量逐层测算，对两类模组的芯片组合和芯片价格分别验证，再考虑供应商获配比例。|Use global server volume, configuration eligibility, populated sockets and installed DIMMs; derive chip counts by module architecture and stress pricing separately from supplier allocation.
+jcet-packaging-capital-recovery
+01|江阴高性能计算先进封装平台计划投资 23.51 亿元，拟投入募集资金 15 亿元购置设备；其余 8.51 亿元是未由该拟募资额覆盖的预算，并非已发生的欠款。|The Jiangyin HPC platform budgets CNY 2.351bn, with CNY 1.50bn proposed placement funding for equipment. The remaining CNY 851m is budget beyond that proposed allocation, not amounts already due.
+04|以 10% 折现率计算，若全部预算一次投入、第三年末起连续十年收到等额净现金，项目净现值持平需要每年约 4.63 亿元增量税后净现金；延期与超支均抬高门槛。|At a 10% discount rate, paying the budget up front and receiving ten equal annual cash flows from end-year three requires about CNY 463m after-tax incremental annual cash for zero NPV. Delays and overruns raise the hurdle.
+05|集团客户集中度与毛利率只能提供经营背景。项目新增合格销量、净售价、现金成本及营运资金未完整披露，不能用集团毛利率直接推算项目回报。|Group customer concentration and margins are background. Project-specific qualified volumes, net prices, cash costs and working capital are not fully disclosed; group margins cannot stand in for project returns.
+M|以江阴具体募投项目为边界，核对预算、资金取得与建设资格，将公司自身项目回报测算和作者独立折现资金门槛分开，再构建销量与增量净现金的桥接模型。|Define the Jiangyin placement project boundary; reconcile budget, financing and project clearances; distinguish issuer forecasts from an independent discounted cash hurdle and bridge accepted volumes to incremental cash.
+innolight-optical-transceiver-unit-economics
+02|2026年上半年光模块收入同比增加269.23亿元。销量增加与每只模块确认收入上升共同推动增长。|First-half 2026 module revenue rose by RMB26.92bn year on year. Both unit growth and higher blended revenue per unit contributed.
+02|同期平均每只模块收入由1,595元升至2,178元。它反映整组产品的销售结果，不等于800G或1.6T型号提价。|Blended revenue per unit rose from RMB1,595 to RMB2,178. It is not the price of either an 800G or a 1.6T module.
+03|若每只平均收入回落5%而成本不变，产品毛利率将由46.59%降至43.8%。这是评估降本要求的情景，不是预测。|A 5% fall in blended unit revenue at constant unit cost would cut gross margin from 46.59% to 43.8% in the sensitivity case.
+M|按同期产品销量、收入、成本还原单位经济性，用年末存货勾稽实物量，再将收入增量对称拆分为销量和单位收入两部分。|Reconcile physical flows, derive blended unit economics from product disclosures and decompose revenue growth symmetrically.
+catl-storage-battery-systems
+01|2026年上半年储能电池系统收入同比增长87.54%至532.61亿元，毛利率由25.52%降至23.96%；毛利额仍然增加。|H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased.
+02|中国新型储能年末至9月末的投运容量约增加84GWh。这是全国装机存量之差，不是宁德时代销量。|China’s operational new-storage energy capacity rose by approximately 84GWh between December 2025 and September 2026. It was a national stock change, not CATL shipments.
+04|按项目筛选后再估需求：实际招标有400MWh直流框架，也有不能套用直流报价的含变流器整包。以9.45GWh为独立目标，按2小时、100MW及25%预期中标率，需要189个等效投标机会。|A documented 400MWh DC framework contrasts with AC-inclusive tenders. A fixed 9.45GWh goal would need 189 equivalent two-hour 100MW bids at a 25% expected award rate.
+M|以全球产品线收入与成本还原毛利；另以中国新增投运存量作规模锚点，并以两项实际采购核对设备边界，再用项目功率×时长反推投标需求。|Rebuild worldwide product gross profit; use actual tenders to test scope comparability, then infer equivalent bidding needs for a fixed target.
+xiaomi-mainland-nev-deliveries-and-mix
+01|2026年三季度，小米披露总交付100,975辆、整车收入227亿元（公司口径，非单独披露的大陆财务）。与去年同期相比，交付量下降7.2%，整车收入按公告下降19.9%。|Xiaomi reported 100,975 deliveries and RMB22.7bn vehicle revenue in Q3 2026 (issuer-wide, not separately reported mainland financials). Deliveries fell 7.2% year on year; the issuer reported a 19.9% fall in vehicle revenue.
+01|按整车确认收入折算，平均每辆约22.48万元；不能用包含AI、售后服务的239亿元分部收入做分子。|Recognized vehicle revenue was approximately RMB224,808 per delivery. Using the RMB23.9bn combined segment would improperly count other businesses.
+02|澎程系列三季度交付超过1万辆，但首销月锁单跨越两个季度。公开数据足以判断系列占比下限，不足以还原每个配置的毛利。|SkyNomad deliveries exceeded 10,000 during the quarter. The first-month order count spans two quarters; neither it nor the disclosed lower bound identifies trim-level margins.
+M|用车型交付总量和整车确认收入还原单车收入，核对去年披露的平均售价，再将同比收入变化分解为交付量和平均收入贡献。|Reconcile delivery counts against automotive revenue and the prior-year reported ASP, then bridge the year-on-year change in revenue.
+garmin-fitness-segment
+03|2026 年前 39 周，运动健身分部收入增长 25.6%，经营利润增长 41.9%。佳明将第三季度增长主要归因于可穿戴产品，但没有披露手表单品的利润。|In the first 39 weeks of 2026, Fitness revenue grew 25.6% and operating income grew 41.9%. Garmin identified wearables as the main Q3 growth driver; it did not report watch-level margins.
+04|按去年毛利率计算，收入增加带来 2.42 亿美元毛利；毛利率改善再增加 0.64 亿美元，新增经营费用抵消 1.10 亿美元。|At the prior gross margin, sales growth added USD 242m of gross profit. A higher gross margin added USD 64m; additional operating expenses absorbed USD 110m.
+05|在 4,000 万美元预算、新旧品贡献率均 55%、旧品替代率 20% 的假设下，须达到 9,091 万美元新品总销售，等价于 7,273 万美元品类净增销售。|At USD 40m of fixed spending, equal 55% contribution rates and 20% displacement, break-even needs USD 90.91m of total new-product net sales, equivalent to USD 72.73m of net category growth.
+M|先用年报核对分部边界，再用同期 39 周的收入、毛利和费用分解利润变化，最后测算新品预算的回本门槛。|Define the segment from the annual filing, reconcile the profit change across like-for-like 39-week periods and test a launch budget against break-even sales.
+amd-instinct-cloud-economics
+01|AMD 确认 2024 年 Instinct 加速器收入超过 50 亿美元。2026 年第三季度的 85.46 亿美元却是整个数据中心分部收入，既包括 Instinct，也包括 EPYC 等产品。两者不能组成产品收入增长序列。|AMD disclosed more than USD 5bn in FY2024 Instinct accelerator sales. Q3 2026 revenue of USD 8.546bn was for the entire Data Center segment, including EPYC. These numbers do not form an Instinct growth series.
+03|微软列出使用 MI300X 的八卡云实例；甲骨文披露 MI355X 已商用，并另行宣布下一代部署计划。云服务上架、部署计划、交付和实际使用是四种不同证据。|Microsoft lists an eight-GPU MI300X instance. Oracle reported MI355X general availability and a separate plan for the next generation. Listing, planned capacity, delivery and active use are different evidence.
+04|在一年需要 350 万有效 GPU 小时的示例中，60% 利用率对应 84 台八卡节点；若供电预算仅 1 兆瓦、每台占用 12 千瓦 IT 功率，最多容纳 69 台，满足约 83% 的需求。|A site needing 3.5m useful GPU-hours annually at 60% utilization needs 84 eight-GPU nodes. With 1 MW of facility power and 12 kW of IT load per node, only 69 fit, covering about 83% of the workload.
+M|将财报产品收入、分部损益与云厂商部署证据分开核验；以工作负载和可用功率两种口径估算单站采购空间，并测试利用率。|Separate product revenue, segment accounts and operator disclosures. Size a single-site opportunity independently from workload and facility power, then vary utilization.

@@ -1,0 +1,16 @@
+{
+  "src": "amec.jpg",
+  "name": "Oxygen Plasma Cleaning",
+  "url": "https://commons.wikimedia.org/wiki/File:Oxygen_Plasma_Cleaning.JPG",
+  "creator": "Maxfisch",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "context": {
+    "zh": "实验室等离子体设备；非中微公司产品。",
+    "en": "Laboratory plasma equipment; not an AMEC tool."
+  },
+  "original_sha256": "3bcf2ec6654d543f57bfed8442a07453588c13f1a9874bb77b2ca8907fc93ff0",
+  "used_sha256": "ec0812d38f146ad60e011e7d0005bccee9466be59bbec1053c75aea1819c2d08",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

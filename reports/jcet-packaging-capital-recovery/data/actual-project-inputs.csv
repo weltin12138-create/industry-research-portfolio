@@ -1,0 +1,8 @@
+﻿Input,Actual (undisclosed),Unit,Definition
+新增合格交付并确认收入数量 Q / Incremental accepted sales volume Q,,units/year,No published project-level value
+每件实际净售价 P / Realized net selling price P,,CNY/unit,Net of rebates; no VAT
+每件现金型变动成本 V / Cash-type variable cost per unit V,,CNY/unit,Costs incurred on sold units; exclude noncash items
+新增固定现金型营运费用 F / Cash-type fixed operating costs F,,CNY/year,Before working-capital adjustments; exclude depreciation
+增量实际现金税 T / Incremental unlevered cash taxes T,,CNY/year,No financing or tax payable double count
+维持性资本开支 M / Maintenance capex M,,CNY/year,Separate from initial expansion budget
+新增非税经营营运资金 ΔW / Increase in non-tax operating NWC,,CNY/year,Receivables + inventory minus operating payables

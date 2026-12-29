@@ -1,0 +1,397 @@
+{
+  "slug": "montage-server-interconnect-market",
+  "title": {
+    "zh": "澜起科技：DDR5 服务器内存接口芯片的市场空间测算",
+    "en": "Montage Technology: sizing DDR5 server memory-interface chips"
+  },
+  "keywords": {
+    "zh": [
+      "DDR5",
+      "服务器",
+      "内存模组",
+      "接口芯片",
+      "市场空间"
+    ],
+    "en": [
+      "DDR5",
+      "Servers",
+      "DIMMs",
+      "Interface chips",
+      "Market sizing"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026 年第三季度公司互连产品线收入约 20.47 亿元，约占集团营收 98%；该产品线不等同于 DDR5 服务器接口芯片。",
+      "以全球季度 550 万台服务器为起点，基准配置假设对应 2,970 万根目标 DDR5 模组。仅 RCD、MRCD、MDB 三类接口芯片的示例空间为 3.65 亿美元。",
+      "实装模组和高带宽模组占比减少，市场情景降至 2.11 亿美元。按同一配置采用三组假定芯片价格，范围为 2.44 亿至 4.87 亿美元。系统级 Retimer 不计入以上市场。"
+    ],
+    "en": [
+      "Q3 interconnect sales were approximately CNY 2.047bn, about 98% of group sales, broader than DDR5 server interface chips.",
+      "Starting from 5.5m worldwide quarterly systems, the baseline implies 29.7m eligible DDR5 modules. The illustrative RCD, MRCD and MDB market is USD 365m.",
+      "Lower module population and mix reduce the opportunity to USD 211m. At unchanged baseline configuration, three assumed price sets span USD 244m–487m. System retimers are excluded."
+    ]
+  },
+  "scope": {
+    "zh": "公司合并实绩保留人民币。全球跨平台市场空间采用美元假定净价，不做公司实绩换汇。仅研究 DDR5 服务器 RDIMM 与 MRDIMM 的 RCD、MRCD、MDB 三种接口芯片；DDR4、LRDIMM、PC 接口、模组配套芯片及整机互连均不计入。",
+    "en": "Company results retain consolidated CNY; global component scenarios use USD assumed net prices without translating group results. Coverage is limited to RCD, MRCD and MDB on server DDR5 RDIMMs and MRDIMMs; DDR4, LRDIMMs, PC interfaces, module supporting chips and system-level interconnect are excluded."
+  },
+  "method": {
+    "zh": "从全球服务器出货量、目标适配比例、实装插槽与模组数量逐层测算，对两类模组的芯片组合和芯片价格分别验证，再考虑供应商获配比例。",
+    "en": "Use global server volume, configuration eligibility, populated sockets and installed DIMMs; derive chip counts by module architecture and stress pricing separately from supplier allocation."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "DDR5 接口芯片在澜起互连业务中的位置",
+        "en": "DDR5 interfaces within Montage’s interconnect business"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "澜起科技披露 2026 年第三季度互连产品线收入 20.47 亿元，毛利率 68.4%；前三季度收入约 51.58 亿元、毛利率 68.9%。第三至第五子代 DDR5 寄存时钟驱动器的出货占比提高。集团第三季度总收入 20.79 亿元，因此互连业务约占 98.5%；这条业务口径包括多种产品，不能把全部收入视为服务器 DDR5 接口芯片收入。[3]",
+          "en": "Montage reported Q3 interconnect sales of CNY 2.047bn at 68.4% gross margin, or CNY 5.158bn at 68.9% over nine months. The third through fifth DDR5 RCD sub-generations gained shipment mix. Interconnect accounted for about 98.5% of CNY 2.079bn group Q3 revenue, but the reported product line covers more than server DDR5 interface chips. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "服务器内存模组连接处理器与内存。寄存式模组（RDIMM）配置一颗寄存时钟驱动器 RCD；多路复用模组（MRDIMM）配置一颗 MRCD 和十颗数据缓冲芯片 MDB。二者是不同的架构，本模型不把普通 RCD 再加入 MRDIMM。其他模组类型以及电源、温度等配套芯片不在研究范围内。[1][6]",
+          "en": "Server DIMMs connect the processor and memory. A registered DIMM (RDIMM) uses one RCD; a multiplexed-rank DIMM (MRDIMM) uses one MRCD and ten MDB data buffers. These are separate architectures, so no standard RCD is added to an MRDIMM. Other module types and ancillary power or temperature chips are outside scope. [1][6]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "同一根模组的芯片配置",
+            "en": "Chip counts per DDR5 module"
+          },
+          "unit": {
+            "zh": "颗／模组",
+            "en": "chips per module"
+          },
+          "headers": {
+            "zh": [
+              "模组构型",
+              "芯片",
+              "每根（颗）"
+            ],
+            "en": [
+              "Architecture",
+              "Interface chip",
+              "Chips per DIMM"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "寄存式 RDIMM",
+                "en": "Registered DIMM"
+              },
+              "RCD",
+              "1"
+            ],
+            [
+              {
+                "zh": "多路复用 MRDIMM",
+                "en": "Multiplexed-rank DIMM"
+              },
+              "MRCD",
+              "1"
+            ],
+            [
+              {
+                "zh": "多路复用 MRDIMM",
+                "en": "Multiplexed-rank DIMM"
+              },
+              "MDB",
+              "10"
+            ]
+          ],
+          "source": {
+            "zh": "[1] 第20–21、35–36页；[6] PDF第136页。",
+            "en": "[1] pp. 20–21, 35–36; [6] PDF p.136."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "公司 9 月披露第五子代 RCD 已进入量产。对不同代际的 RCD，某一产品已量产并不等于所有平台的芯片均由该供应商提供。这也是不能从产品线销售数据推出三种芯片各自出货额的原因。[3][5]",
+          "en": "In September the company announced mass production of the fifth-generation RCD. Volume production of one generation does not guarantee supplier allocation across every platform, and reported product-line sales cannot establish three separate chip shipment volumes. [3][5]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "先算模组数量，再乘芯片净价",
+        "en": "Count installed modules before applying chip prices"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "IDC 于 12 月 21 日发布的数据估计，2026 年第三季度全球服务器出货为 550 万台；这是全球整机季度数量，并非 DDR5 机型统计或澜起的客户数。作者假设其中 60% 配置目标 DDR5 RDIMM 或 MRDIMM，平均每台有 1.5 个实际装有 CPU 的插槽、每插槽安装 6 根目标模组，故 550 万 × 60% × 1.5 × 6 = 2,970 万根。这三个系数都是可在客户物料清单中实际核对、但当前尚无全市场实测值的参数。物理最大插槽并非实际配置量。[4]",
+          "en": "IDC’s 21 December release estimates 5.5m worldwide Q3 2026 server shipments, not DDR5 systems or Montage customers. Assume 60% use eligible DDR5 RDIMMs or MRDIMMs, with 1.5 populated CPU sockets and six relevant installed modules per socket: 5.5m × 60% × 1.5 × 6 = 29.7m modules. All three coefficients are explicit assumptions verifiable against customer configurations, not observed worldwide counts. Physical slot capacity is not installed population. [4]"
+        },
+        {
+          "type": "p",
+          "zh": "价格方面，1 月 30 日的香港招股书以行业概览描述内存互连各类产品单价大致 0.2 至 16 美元。这是包含配套及接口产品的宽口径范围，既非第三季度某个 SKU 报价，也不是当前价格上限。基准只取 9、12、3 美元作为 RCD、MRCD、MDB 的假定采购净价，均落入该宽口径范围；数值没有通过插值或公司营收反推出实际 ASP。[6]",
+          "en": "The January 30 Hong Kong prospectus describes a broad industry price range of approximately USD 0.2–16 across memory interconnect products, including supporting and interface chips. It is neither a Q3 SKU quote nor a current hard cap. The baseline uses illustrative net prices of USD 9, 12 and 3 for RCD, MRCD and MDB, within that broad range. These are not inferred realized ASPs from the range or company revenue. [6]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "基准情景三类芯片价值",
+            "en": "Baseline three-chip component opportunity"
+          },
+          "unit": {
+            "zh": "各列见表头",
+            "en": "as shown in column headers"
+          },
+          "headers": {
+            "zh": [
+              "芯片",
+              "数量（百万颗）",
+              "假定美元／颗",
+              "价值（百万美元）"
+            ],
+            "en": [
+              "Chip",
+              "Million units",
+              "Assumed USD/unit",
+              "USD million"
+            ]
+          },
+          "rows": [
+            [
+              "RCD",
+              "26.73",
+              "9",
+              "240.57"
+            ],
+            [
+              "MRCD",
+              "2.97",
+              "12",
+              "35.64"
+            ],
+            [
+              "MDB",
+              "29.70",
+              "3",
+              "89.10"
+            ],
+            [
+              {
+                "zh": "合计",
+                "en": "Total"
+              },
+              "—",
+              "—",
+              "365.31"
+            ]
+          ],
+          "source": {
+            "zh": "作者情景：模组配比[1][6]；整机量[4]；90% RDIMM、10% MRDIMM 为假设。",
+            "en": "Author scenario: configuration [1][6], systems [4]. 90% RDIMM, 10% MRDIMM assumed."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "在这一基准结构下，每根普通模组贡献 9 美元接口芯片价值，每根高带宽模组贡献 12＋10×3＝42 美元；按 90% 与 10% 加权，平均每根 12.30 美元。两类模组构型差异比处理器数量更直接地决定芯片用量与价值。",
+          "en": "At baseline prices a standard module carries USD 9 in interface chips, while a high-bandwidth module carries USD 12 + 10 × 3 = USD 42. A 90%/10% mix weights the average to USD 12.30 per module. These configurations directly determine chip quantities and value, independently of processor count."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "拆开实装密度、模组结构与单价变化",
+        "en": "Separate population, architecture mix and prices"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "将每插槽实装模组数从 6 根降至 4 根，其他参数不变：目标模组变成 1,980 万根，接口价值从 3.6531 亿降至 2.4354 亿美元。随后将 MRDIMM 占比从 10% 降到 5%，价值降至 2.1087 亿美元。前一变化带来 1.2177 亿美元减少，后一变化额外减少 0.3267 亿美元；这一分解取决于变化顺序。在基准模组数量下，MRDIMM 占比每增加一个百分点，会增加 980.1 万美元的接口芯片价值。",
+          "en": "Reduce population from six to four modules per socket with other factors fixed: eligible modules become 19.8m and value falls from USD 365.31m to USD 243.54m. Then reduce MRDIMM mix from 10% to 5%; value falls to USD 210.87m. The sequential losses are USD 121.77m and USD 32.67m, conditional on their order. At baseline volume each additional percentage point of MRDIMM mix adds USD 9.801m to interface-chip value."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "实装与结构的顺序分解",
+            "en": "Sequential configuration effects"
+          },
+          "unit": {
+            "zh": "百万美元",
+            "en": "USD million"
+          },
+          "labels": [
+            {
+              "zh": "原基准",
+              "en": "Baseline"
+            },
+            {
+              "zh": "每插槽4根",
+              "en": "4 DIMMs/socket"
+            },
+            {
+              "zh": "再降MRDIMM占比",
+              "en": "Then lower MR mix"
+            }
+          ],
+          "values": [
+            365.31,
+            243.54,
+            210.87
+          ],
+          "axis": [
+            0,
+            400,
+            100
+          ],
+          "source": {
+            "zh": "作者情景；假定芯片价格不变，其余参数见 Excel。",
+            "en": "Author scenario; assumes unchanged chip prices. Inputs in workbook."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "把模组结构固定在基准的 2,970 万根与 10% MRDIMM，再比较三个报价假设：低价组为 6、8、2 美元；基准为 9、12、3 美元；高价组为 12、16、4 美元。依序对应市场价值 2.4354 亿、3.6531 亿、4.8708 亿美元。高价组 16 美元只是情景数值，不代表 MRCD 的实际成交上限。",
+          "en": "Hold the baseline 29.7m modules and 10% MRDIMM mix fixed. Compare low assumed net prices of USD 6/8/2, baseline 9/12/3 and high 12/16/4. The corresponding values are USD 243.54m, 365.31m and 487.08m; USD 16 in the high set is illustrative, not a measured MRCD transaction ceiling."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "配置相同时的净价情景",
+            "en": "Net-price sensitivity at fixed configuration"
+          },
+          "unit": {
+            "zh": "百万美元",
+            "en": "USD million"
+          },
+          "labels": [
+            {
+              "zh": "低价组",
+              "en": "Low price set"
+            },
+            {
+              "zh": "基准组",
+              "en": "Baseline prices"
+            },
+            {
+              "zh": "高价组",
+              "en": "High price set"
+            }
+          ],
+          "values": [
+            243.54,
+            365.31,
+            487.08
+          ],
+          "axis": [
+            0,
+            600,
+            100
+          ],
+          "source": {
+            "zh": "作者情景；非公开产品报价或价格预测。",
+            "en": "Author scenarios, not published product quotes or price forecasts."
+          }
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "从可服务市场到供应商订单",
+        "en": "From the addressable configuration to supplier allocation"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "芯片先需要通过 CPU 平台及内存模组制造商的兼容和稳定性认证，再进入采购分配；在某代芯片上取得资格，并不保证下一代或所有 OEM 客户的订单。[6] 可以在 Excel 中对价值加权的认证覆盖和合格后获配份额分别输入。本例假设 70% 的价值机会通过认证、其中 30% 获配，则基准 3.6531 亿美元对应约 7,671.5 万美元，低配情景约 4,428.3 万美元。它们并非澜起实际份额、已获得订单或收入。",
+          "en": "Qualification involves compatibility and reliability evaluation by CPU platform and memory-module manufacturers before procurement allocation; qualification in one generation does not guarantee every OEM or the next generation. [6] The workbook separates value-weighted qualification coverage and share after qualification. Illustrative values of 70% and 30% imply USD 76.715m allocated at baseline, and USD 44.283m at the lower configuration. Neither is measured Montage share, awarded orders or recognized revenue."
+        },
+        {
+          "type": "p",
+          "zh": "若合格后获配假设改为 10%，基准可获配额只有约 2,557.2 万美元，不改变三类芯片市场总额。订单确认、交货、客户验收和收入确认的期间也可能不同。监测这些实际节点比用营收除以价格估算所谓市场占有率更有效。",
+          "en": "If share after qualification falls to an assumed 10%, the baseline allocation becomes about USD 25.572m without changing the three-chip market. Order confirmation, delivery, acceptance and revenue recognition may fall in different periods. Tracking these stages is more useful than dividing revenue by assumed chip prices to infer a supposed market share."
+        },
+        {
+          "type": "p",
+          "zh": "截至 10 月 26 日，公司预计第四季度交付的互连芯片在手订单为 25.0 亿至 27.9 亿元，涵盖整条互连产品线。其中以美元计价的订单由发行人按 2026 年 10 月 26 日中国人民银行公布的汇率 1 美元兑 6.7162 元人民币折算；本报告未重复换汇。不能与本报告第三季度服务器 DDR5 三类芯片的美元情景作直接比较，也不能据此推回 60% 或任何其他市场构型参数或份额。[3]",
+          "en": "As of October 26 the company reported CNY 2.50bn–2.79bn of interconnect orders expected to ship in Q4, covering the entire line. For only the USD-denominated portion, the issuer used the PBoC rate of CNY 6.7162 per USD on October 26, 2026; this report does not perform another translation. This cannot be compared directly with the Q3 USD illustration of three server DDR5 chips or used to infer the 60% eligibility or supplier allocation assumptions. [3]"
+        },
+        {
+          "type": "p",
+          "zh": "下一步应首先取得按实际部署台数加权的 DDR5 平台物料清单，然后按不同代际和模组供应商的芯片配置缩小区间，最后替换作者的单价假设。新产品量产进展提高了可参与的机会，并不能替代实际获配、交付与收入证据。",
+          "en": "The next step is deployment-weighted DDR5 platform bills of materials, then configuration by generation and module manufacturer, and finally replacement of placeholder prices. Volume-production milestones expand the opportunity to compete but cannot replace actual allocation, shipment or revenue evidence."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "补充：整机互连不计入内存接口",
+        "en": "Appendix: system interconnect remains outside the memory market"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "PCIe Retimer 是整机高速链路的信号恢复器，不是每根内存模组的器件。半年报披露的某类八卡服务器典型配置需要 8–16 颗；若另行假设全球服务器中 5% 属于该类、平均 10 颗、每颗 25 美元（独立假设，并非内存芯片价格区间），单独得到 6,875 万美元机会。本报告任何 DDR5 市场结论及获配情景均未加入该整机价值。[2]",
+          "en": "A PCIe retimer restores system-link signals and is not a DIMM component. The interim report illustrates an eight-card system using 8–16 retimers. A separate assumption of 5% worldwide servers in that topology, ten retimers each and USD 25 per chip (independent illustrative price, outside the memory-chip price reference) implies USD 68.75m. None of the DDR5 market or allocation figures includes this system-level value. [2]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Montage · 2025 Annual Report / 2025 年年度报告",
+      "published_date": "2026-03-31",
+      "page_or_section": "PDF pp. 19–21, 35–36, 47–48; FY25",
+      "url": "https://www.montage-tech.com/uploads/files/202605/688008_2025_Annual_20260331.pdf",
+      "used_for": "Module population and interconnect products",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "Montage · 2026 Interim Report / 2026 年半年度报告",
+      "published_date": "2026-08-29",
+      "page_or_section": "PDF pp. 43–44, 54; 6M ended 2026-06-30",
+      "url": "https://www.montage-tech.com/uploads/files/202608/688008_2026_H1_20260829.pdf",
+      "used_for": "Server retimer counts for a specific topology; commercial evidence",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "Montage · 2026 Q3 Report / 2026 年第三季度报告",
+      "published_date": "2026-10-30",
+      "page_or_section": "PDF pp. 1–3 incl. p.3 footnote 2; Q3 / nine months to 2026-09-30; issuer Oct26 FX used for USD orders",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF",
+      "used_for": "Actual revenue, margins and order snapshot",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "IDC · Worldwide Server Market / Worldwide Quarterly Server Tracker",
+      "published_date": "2026-12-21",
+      "page_or_section": "3Q26, worldwide server market; updated Dec 21, 2026; market units",
+      "url": "https://www.idc.com/tech-market-trends/servers/",
+      "used_for": "Worldwide quarterly unit denominator, not AMD/DDR5 units",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "Montage · DDR5 fifth-generation RCD enters mass production",
+      "published_date": "2026-09-28",
+      "page_or_section": "Issuer product release, 28 September 2026",
+      "url": "https://www.montage-tech.com/cn/Press_Releases/20260928",
+      "used_for": "RCD05 production status",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 6,
+      "title": "Montage · 香港招股书 / Hong Kong prospectus",
+      "published_date": "2026-01-30",
+      "page_or_section": "PDF pp. 136, 199 (printed pp. 126, 189); industry overview and product qualification",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013000007.pdf",
+      "used_for": "Broad product price reference and supplier qualification",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

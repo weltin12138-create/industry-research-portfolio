@@ -1,5 +1,165 @@
 [
   {
+    "slug": "amd-instinct-cloud-economics",
+    "industry": "semi",
+    "number": "57",
+    "date": "2026-12-29",
+    "short": [
+      "AMD Instinct 云端加速器：商业化证据与单站采购空间",
+      "AMD Instinct in the cloud: Commercial evidence and procurement capacity at one site"
+    ],
+    "desc": [
+      "AMD 确认 2024 年 Instinct 加速器收入超过 50 亿美元。2026 年第三季度的 85.46 亿美元却是整个数据中心分部收入，既包括 Instinct，也包括 EPYC 等产品。两者不能组成产品收入增长序列。",
+      "AMD disclosed more than USD 5bn in FY2024 Instinct accelerator sales. Q3 2026 revenue of USD 8.546bn was for the entire Data Center segment, including EPYC. These numbers do not form an Instinct growth series."
+    ],
+    "search": "amd-instinct-cloud-economics AMD Instinct 云计算 数据中心 GPU 采购容量 利用率 AMD Instinct cloud computing data center GPU procurement capacity utilization",
+    "excel": "amd-instinct-cloud-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "garmin-fitness-segment",
+    "industry": "consumer",
+    "number": "56",
+    "date": "2026-12-29",
+    "short": [
+      "佳明运动健身业务：可穿戴产品增长如何转化为经营利润",
+      "Garmin Fitness: How wearable-led growth translates into operating profit"
+    ],
+    "desc": [
+      "2026 年前 39 周，运动健身分部收入增长 25.6%，经营利润增长 41.9%。佳明将第三季度增长主要归因于可穿戴产品，但没有披露手表单品的利润。",
+      "In the first 39 weeks of 2026, Fitness revenue grew 25.6% and operating income grew 41.9%. Garmin identified wearables as the main Q3 growth driver; it did not report watch-level margins."
+    ],
+    "search": "garmin-fitness-segment 佳明 运动健身 可穿戴设备 经营杠杆 产品组合 Garmin Fitness wearables operating leverage product mix",
+    "excel": "garmin-fitness-segment-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "xiaomi-mainland-nev-deliveries-and-mix",
+    "industry": "company",
+    "number": "55",
+    "date": "2026-12-29",
+    "short": [
+      "小米在中国大陆的新能源汽车：交付、车型组合与单车收入",
+      "Xiaomi’s mainland China NEV business: deliveries, model mix and revenue per vehicle"
+    ],
+    "desc": [
+      "2026年三季度，小米披露总交付100,975辆、整车收入227亿元（公司口径，非单独披露的大陆财务）。与去年同期相比，交付量下降7.2%，整车收入按公告下降19.9%。",
+      "Xiaomi reported 100,975 deliveries and RMB22.7bn vehicle revenue in Q3 2026 (issuer-wide, not separately reported mainland financials). Deliveries fell 7.2% year on year; the issuer reported a 19.9% fall in vehicle revenue."
+    ],
+    "search": "xiaomi-mainland-nev-deliveries-and-mix 新能源汽车 整车交付 车型组合 单车收入 中国大陆 New energy vehicles Deliveries Model mix Revenue per vehicle Mainland China",
+    "excel": "xiaomi-mainland-nev-deliveries-and-mix-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "catl-storage-battery-systems",
+    "industry": "energy",
+    "number": "54",
+    "date": "2026-12-29",
+    "short": [
+      "宁德时代储能电池系统：产品毛利与国内设备需求",
+      "CATL storage battery systems: product margins and equipment demand in China"
+    ],
+    "desc": [
+      "2026年上半年储能电池系统收入同比增长87.54%至532.61亿元，毛利率由25.52%降至23.96%；毛利额仍然增加。",
+      "H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased."
+    ],
+    "search": "catl-storage-battery-systems 储能电池系统 产品毛利 装机容量 项目空间 电池时长 Storage battery systems Product margin Installed capacity Project sizing Duration",
+    "excel": "catl-storage-battery-systems-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "innolight-optical-transceiver-unit-economics",
+    "industry": "semi",
+    "number": "53",
+    "date": "2026-12-29",
+    "short": [
+      "中际旭创光模块：销量、产品组合与单位毛利",
+      "Zhongji Innolight optical transceivers: volume, mix and unit gross profit"
+    ],
+    "desc": [
+      "2026年上半年光模块收入同比增加269.23亿元。销量增加与每只模块确认收入上升共同推动增长。",
+      "First-half 2026 module revenue rose by RMB26.92bn year on year. Both unit growth and higher blended revenue per unit contributed."
+    ],
+    "search": "innolight-optical-transceiver-unit-economics 光模块 销量 产品组合 单位毛利 产能利用率 Transceivers Volume Product mix Unit gross profit Capacity",
+    "excel": "innolight-optical-transceiver-unit-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "jcet-packaging-capital-recovery",
+    "industry": "semi",
+    "number": "52",
+    "date": "2026-12-29",
+    "short": [
+      "长电科技：江阴高性能计算先进封装项目的投资回收",
+      "JCET: capital recovery of the Jiangyin HPC advanced-packaging project"
+    ],
+    "desc": [
+      "江阴高性能计算先进封装平台计划投资 23.51 亿元，拟投入募集资金 15 亿元购置设备；其余 8.51 亿元是未由该拟募资额覆盖的预算，并非已发生的欠款。",
+      "The Jiangyin HPC platform budgets CNY 2.351bn, with CNY 1.50bn proposed placement funding for equipment. The remaining CNY 851m is budget beyond that proposed allocation, not amounts already due."
+    ],
+    "search": "jcet-packaging-capital-recovery 高性能计算 先进封装 江阴扩产 客户认证 现金回收 HPC Advanced packaging Jiangyin Customer qualification Cash recovery",
+    "excel": "jcet-packaging-capital-recovery-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "montage-server-interconnect-market",
+    "industry": "semi",
+    "number": "51",
+    "date": "2026-12-29",
+    "short": [
+      "澜起科技：DDR5 服务器内存接口芯片的市场空间测算",
+      "Montage Technology: sizing DDR5 server memory-interface chips"
+    ],
+    "desc": [
+      "2026 年第三季度公司互连产品线收入约 20.47 亿元，约占集团营收 98%；该产品线不等同于 DDR5 服务器接口芯片。",
+      "Q3 interconnect sales were approximately CNY 2.047bn, about 98% of group sales, broader than DDR5 server interface chips."
+    ],
+    "search": "montage-server-interconnect-market DDR5 服务器 内存模组 接口芯片 市场空间 DDR5 Servers DIMMs Interface chips Market sizing",
+    "excel": "montage-server-interconnect-market-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "amec-etch-deposition-economics",
+    "industry": "semi",
+    "number": "50",
+    "date": "2026-12-29",
+    "short": [
+      "中微公司：刻蚀设备的销售增长、量产验证与集团现金回报",
+      "AMEC: etch equipment sales growth, production qualification and group cash returns"
+    ],
+    "desc": [
+      "2025 年刻蚀销售从 72.77 亿元增至 98.32 亿元；约 77% 的集团销售增量来自刻蚀。它是销售的主要来源，不代表同等比例的集团利润。",
+      "Etch sales rose from CNY 7.277bn to CNY 9.832bn in FY25, providing about 77% of group sales growth, not necessarily the same share of profit."
+    ],
+    "search": "amec-etch-deposition-economics 刻蚀设备 客户验证 反应台 销售增长 经营现金流 Etch equipment Customer qualification Reaction stations Sales growth Operating cash flow",
+    "excel": "amec-etch-deposition-economics-model.xlsx",
+    "updated_on": "2026-12-29",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "us-home-security-subscriptions",
     "industry": "consumer",
     "number": "49",

@@ -23,3 +23,12 @@
 The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions.
 
 [Read online](https://weltinresearch.cn/en/reports/us-home-security-subscriptions/) · [Chinese PDF](../../output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](../../output/us-home-security-subscriptions-report-en.pdf) · [Excel](../../output/us-home-security-subscriptions-model.xlsx) · [Sources](../../reports/us-home-security-subscriptions/source_log.csv)
+
+
+## Additional research (December 2026)
+
+### 56　Garmin Fitness: How wearable-led growth translates into operating profit
+
+In the first 39 weeks of 2026, Fitness revenue grew 25.6% and operating income grew 41.9%. Garmin identified wearables as the main Q3 growth driver; it did not report watch-level margins.
+
+[Read online](https://weltinresearch.cn/en/reports/garmin-fitness-segment/) · [中文 PDF](../../output/garmin-fitness-segment-report-zh.pdf) · [English PDF](../../output/garmin-fitness-segment-report-en.pdf) · [Excel](../../output/garmin-fitness-segment-model.xlsx) · [Sources](../../reports/garmin-fitness-segment/source_log.csv)

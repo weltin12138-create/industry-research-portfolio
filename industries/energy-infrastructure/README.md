@@ -24,3 +24,12 @@
 2026 年 11 月底，新加坡有 80,323 辆纯电动汽车，占同类汽车存量约 12.4%。新注册汽车中的电动车占比更高，但不能拿新增占比来推算某座公寓夜间会有多少车充电。
 
 [在线阅读](https://weltinresearch.cn/reports/singapore-condominium-ev-charging/) · [中文 PDF](../../output/singapore-condominium-ev-charging-report-zh.pdf) · [English PDF](../../output/singapore-condominium-ev-charging-report-en.pdf) · [Excel](../../output/singapore-condominium-ev-charging-model.xlsx) · [数据来源](../../reports/singapore-condominium-ev-charging/source_log.csv)
+
+
+## 新增研究（2026年12月）
+
+### 54　宁德时代储能电池系统：产品毛利与国内设备需求
+
+2026年上半年储能电池系统收入同比增长87.54%至532.61亿元，毛利率由25.52%降至23.96%；毛利额仍然增加。
+
+[在线阅读](https://weltinresearch.cn/reports/catl-storage-battery-systems/) · [中文 PDF](../../output/catl-storage-battery-systems-report-zh.pdf) · [English PDF](../../output/catl-storage-battery-systems-report-en.pdf) · [Excel](../../output/catl-storage-battery-systems-model.xlsx) · [数据来源](../../reports/catl-storage-battery-systems/source_log.csv)

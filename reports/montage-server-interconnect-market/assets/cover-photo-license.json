@@ -1,0 +1,29 @@
+{
+  "src": "montage.jpg",
+  "name": "SK Hynix DDR5 form factors",
+  "url": "https://commons.wikimedia.org/wiki/File:SK_Hynix_DDR5_form_factors.jpg",
+  "creator": "4300streetcar",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "context": {
+    "zh": "台北电脑展展示的不同外形 DDR5 模组，并非澜起产品照片。",
+    "en": "DDR5 module formats exhibited at Computex; not a photograph of Montage products."
+  },
+  "original_sha256": "9cea894d7d33bfd070261cbb67d03b83974c0952a15792f504e00ae0c3bbeeea",
+  "used_sha256": "3daa0713486619b68c04f4d4140c4497d52a744a3437f42ba8000b75ae9a0d74",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "SK Hynix DDR5 form factors",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SK_Hynix_DDR5_form_factors.jpg",
+  "author": "4300streetcar",
+  "cropped_sha256": "3daa0713486619b68c04f4d4140c4497d52a744a3437f42ba8000b75ae9a0d74",
+  "cover_sha256": "3daa0713486619b68c04f4d4140c4497d52a744a3437f42ba8000b75ae9a0d74",
+  "cropped_dimensions": [
+    1350,
+    1080
+  ],
+  "context_zh": "台北电脑展展示的不同外形 DDR5 模组，并非澜起产品照片。",
+  "context_en": "DDR5 module formats exhibited at Computex; not a photograph of Montage products.",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

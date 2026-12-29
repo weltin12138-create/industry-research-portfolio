@@ -1,0 +1,223 @@
+﻿sheet,row,column,Excel formula (text),cached result
+Operating_metrics,2,B,'=100*Disclosed!B3/Disclosed!B2,27.681055727800302
+Operating_metrics,3,B,'=Disclosed!B2-Disclosed!B3,9097
+Operating_metrics,2,C,'=100*Disclosed!C3/Disclosed!C2,21.659152389540125
+Operating_metrics,3,C,'=Disclosed!C2-Disclosed!C3,13032
+Operating_metrics,2,D,'=100*Disclosed!D3/Disclosed!D2,16.446023989338073
+Operating_metrics,3,D,'=Disclosed!D2-Disclosed!D3,9404
+Operating_metrics,2,E,'=100*Disclosed!E3/Disclosed!E2,31.294263035315367
+Operating_metrics,3,E,'=Disclosed!E2-Disclosed!E3,14455
+Operating_metrics,2,F,'=100*Disclosed!F3/Disclosed!F2,24.740843123704217
+Operating_metrics,3,F,'=Disclosed!F2-Disclosed!F3,3267
+Operating_metrics,2,G,'=100*Disclosed!G3/Disclosed!G2,33.72337935876433
+Operating_metrics,3,G,'=Disclosed!G2-Disclosed!G3,5664
+Decision,11,B,"'=IF(B24=""Valid"",IF(B2=0,0,IF(B3=0,""Infeasible: zero use"",ROUNDUP(B2/(B3*B4*B5),0))),B24)",125
+Decision,12,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B11),B11*B5,B11),B24)",1000
+Decision,13,B,"'=IF(B24=""Valid"",ROUNDDOWN(B6*1000/(B7*B8),0),B24)",69
+Decision,14,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B11),MIN(B11,B13),B11),B24)",69
+Decision,15,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B14),B14*B5,B14),B24)",552
+Decision,16,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B14),ROUNDDOWN(B14*B9,0)*B5,B14),B24)",272
+Decision,17,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B16),B16*B10,B16),B24)",272000
+Decision,18,B,"'=IF(B24=""Valid"",IF(B2=0,""No demand"",100*B23/B2),B24)",55.263085714285715
+Decision,19,B,"'=IF(B24=""Valid"",B2-B23,B24)",1565792.0
+Decision,20,B,"'=IF(B24=""Valid"",IF(B2=0,0,IF(B13=0,""Infeasible: no node fits"",100*B2/(B13*B5*B4))),B24)",72.38104691946265
+Decision,21,B,"'=IF(B24=""Valid"",IF(ISNUMBER(B11),B11*B7*B8/1000,B11),B24)",1.8
+Decision,22,B,"'=IF(B24=""Valid"",IF(B2=0,""No demand"",IF(B3=0,""Infeasible: zero use"",IF(B13=0,""Infeasible: no node fits"",IF(B19>0.000001,""Shortfall"",""Meets demand"")))),B24)",Shortfall
+Decision,23,B,"'=IF(B24=""Valid"",MIN(B2,B13*B5*B4*B3),B24)",1934208.0
+Decision,24,B,"'=IF(COUNT(B2:B10)<9,""Missing input"",IF(OR(B2<0,B3<0,B3>1,B4<=0,B4>8760,B5<1,B5<>ROUNDDOWN(B5,0),B6<0,B7<1,B8<=0,B9<0,B9>1,B10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,C,"'=IF(C24=""Valid"",IF(C2=0,0,IF(C3=0,""Infeasible: zero use"",ROUNDUP(C2/(C3*C4*C5),0))),C24)",84
+Decision,12,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C11),C11*C5,C11),C24)",672
+Decision,13,C,"'=IF(C24=""Valid"",ROUNDDOWN(C6*1000/(C7*C8),0),C24)",69
+Decision,14,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C11),MIN(C11,C13),C11),C24)",69
+Decision,15,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C14),C14*C5,C14),C24)",552
+Decision,16,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C14),ROUNDDOWN(C14*C9,0)*C5,C14),C24)",272
+Decision,17,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C16),C16*C10,C16),C24)",272000
+Decision,18,C,"'=IF(C24=""Valid"",IF(C2=0,""No demand"",100*C23/C2),C24)",82.89462857142857
+Decision,19,C,"'=IF(C24=""Valid"",C2-C23,C24)",598688.0
+Decision,20,C,"'=IF(C24=""Valid"",IF(C2=0,0,IF(C13=0,""Infeasible: no node fits"",100*C2/(C13*C5*C4))),C24)",72.38104691946265
+Decision,21,C,"'=IF(C24=""Valid"",IF(ISNUMBER(C11),C11*C7*C8/1000,C11),C24)",1.2096
+Decision,22,C,"'=IF(C24=""Valid"",IF(C2=0,""No demand"",IF(C3=0,""Infeasible: zero use"",IF(C13=0,""Infeasible: no node fits"",IF(C19>0.000001,""Shortfall"",""Meets demand"")))),C24)",Shortfall
+Decision,23,C,"'=IF(C24=""Valid"",MIN(C2,C13*C5*C4*C3),C24)",2901312.0
+Decision,24,C,"'=IF(COUNT(C2:C10)<9,""Missing input"",IF(OR(C2<0,C3<0,C3>1,C4<=0,C4>8760,C5<1,C5<>ROUNDDOWN(C5,0),C6<0,C7<1,C8<=0,C9<0,C9>1,C10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,D,"'=IF(D24=""Valid"",IF(D2=0,0,IF(D3=0,""Infeasible: zero use"",ROUNDUP(D2/(D3*D4*D5),0))),D24)",63
+Decision,12,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D11),D11*D5,D11),D24)",504
+Decision,13,D,"'=IF(D24=""Valid"",ROUNDDOWN(D6*1000/(D7*D8),0),D24)",69
+Decision,14,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D11),MIN(D11,D13),D11),D24)",63
+Decision,15,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D14),D14*D5,D14),D24)",504
+Decision,16,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D14),ROUNDDOWN(D14*D9,0)*D5,D14),D24)",248
+Decision,17,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D16),D16*D10,D16),D24)",248000
+Decision,18,D,"'=IF(D24=""Valid"",IF(D2=0,""No demand"",100*D23/D2),D24)",100.0
+Decision,19,D,"'=IF(D24=""Valid"",D2-D23,D24)",0
+Decision,20,D,"'=IF(D24=""Valid"",IF(D2=0,0,IF(D13=0,""Infeasible: no node fits"",100*D2/(D13*D5*D4))),D24)",72.38104691946265
+Decision,21,D,"'=IF(D24=""Valid"",IF(ISNUMBER(D11),D11*D7*D8/1000,D11),D24)",0.9071999999999999
+Decision,22,D,"'=IF(D24=""Valid"",IF(D2=0,""No demand"",IF(D3=0,""Infeasible: zero use"",IF(D13=0,""Infeasible: no node fits"",IF(D19>0.000001,""Shortfall"",""Meets demand"")))),D24)",Meets demand
+Decision,23,D,"'=IF(D24=""Valid"",MIN(D2,D13*D5*D4*D3),D24)",3500000
+Decision,24,D,"'=IF(COUNT(D2:D10)<9,""Missing input"",IF(OR(D2<0,D3<0,D3>1,D4<=0,D4>8760,D5<1,D5<>ROUNDDOWN(D5,0),D6<0,D7<1,D8<=0,D9<0,D9>1,D10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,E,"'=IF(E24=""Valid"",IF(E2=0,0,IF(E3=0,""Infeasible: zero use"",ROUNDUP(E2/(E3*E4*E5),0))),E24)",Infeasible: zero use
+Decision,12,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E11),E11*E5,E11),E24)",Infeasible: zero use
+Decision,13,E,"'=IF(E24=""Valid"",ROUNDDOWN(E6*1000/(E7*E8),0),E24)",69
+Decision,14,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E11),MIN(E11,E13),E11),E24)",Infeasible: zero use
+Decision,15,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E14),E14*E5,E14),E24)",Infeasible: zero use
+Decision,16,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E14),ROUNDDOWN(E14*E9,0)*E5,E14),E24)",Infeasible: zero use
+Decision,17,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E16),E16*E10,E16),E24)",Infeasible: zero use
+Decision,18,E,"'=IF(E24=""Valid"",IF(E2=0,""No demand"",100*E23/E2),E24)",0.0
+Decision,19,E,"'=IF(E24=""Valid"",E2-E23,E24)",3500000
+Decision,20,E,"'=IF(E24=""Valid"",IF(E2=0,0,IF(E13=0,""Infeasible: no node fits"",100*E2/(E13*E5*E4))),E24)",72.38104691946265
+Decision,21,E,"'=IF(E24=""Valid"",IF(ISNUMBER(E11),E11*E7*E8/1000,E11),E24)",Infeasible: zero use
+Decision,22,E,"'=IF(E24=""Valid"",IF(E2=0,""No demand"",IF(E3=0,""Infeasible: zero use"",IF(E13=0,""Infeasible: no node fits"",IF(E19>0.000001,""Shortfall"",""Meets demand"")))),E24)",Infeasible: zero use
+Decision,23,E,"'=IF(E24=""Valid"",MIN(E2,E13*E5*E4*E3),E24)",0
+Decision,24,E,"'=IF(COUNT(E2:E10)<9,""Missing input"",IF(OR(E2<0,E3<0,E3>1,E4<=0,E4>8760,E5<1,E5<>ROUNDDOWN(E5,0),E6<0,E7<1,E8<=0,E9<0,E9>1,E10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,F,"'=IF(F24=""Valid"",IF(F2=0,0,IF(F3=0,""Infeasible: zero use"",ROUNDUP(F2/(F3*F4*F5),0))),F24)",84
+Decision,12,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F11),F11*F5,F11),F24)",672
+Decision,13,F,"'=IF(F24=""Valid"",ROUNDDOWN(F6*1000/(F7*F8),0),F24)",0
+Decision,14,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F11),MIN(F11,F13),F11),F24)",0
+Decision,15,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F14),F14*F5,F14),F24)",0
+Decision,16,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F14),ROUNDDOWN(F14*F9,0)*F5,F14),F24)",0
+Decision,17,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F16),F16*F10,F16),F24)",0
+Decision,18,F,"'=IF(F24=""Valid"",IF(F2=0,""No demand"",100*F23/F2),F24)",0.0
+Decision,19,F,"'=IF(F24=""Valid"",F2-F23,F24)",3500000.0
+Decision,20,F,"'=IF(F24=""Valid"",IF(F2=0,0,IF(F13=0,""Infeasible: no node fits"",100*F2/(F13*F5*F4))),F24)",Infeasible: no node fits
+Decision,21,F,"'=IF(F24=""Valid"",IF(ISNUMBER(F11),F11*F7*F8/1000,F11),F24)",1.2096
+Decision,22,F,"'=IF(F24=""Valid"",IF(F2=0,""No demand"",IF(F3=0,""Infeasible: zero use"",IF(F13=0,""Infeasible: no node fits"",IF(F19>0.000001,""Shortfall"",""Meets demand"")))),F24)",Infeasible: no node fits
+Decision,23,F,"'=IF(F24=""Valid"",MIN(F2,F13*F5*F4*F3),F24)",0.0
+Decision,24,F,"'=IF(COUNT(F2:F10)<9,""Missing input"",IF(OR(F2<0,F3<0,F3>1,F4<=0,F4>8760,F5<1,F5<>ROUNDDOWN(F5,0),F6<0,F7<1,F8<=0,F9<0,F9>1,F10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,G,"'=IF(G24=""Valid"",IF(G2=0,0,IF(G3=0,""Infeasible: zero use"",ROUNDUP(G2/(G3*G4*G5),0))),G24)",0
+Decision,12,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G11),G11*G5,G11),G24)",0
+Decision,13,G,"'=IF(G24=""Valid"",ROUNDDOWN(G6*1000/(G7*G8),0),G24)",69
+Decision,14,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G11),MIN(G11,G13),G11),G24)",0
+Decision,15,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G14),G14*G5,G14),G24)",0
+Decision,16,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G14),ROUNDDOWN(G14*G9,0)*G5,G14),G24)",0
+Decision,17,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G16),G16*G10,G16),G24)",0
+Decision,18,G,"'=IF(G24=""Valid"",IF(G2=0,""No demand"",100*G23/G2),G24)",No demand
+Decision,19,G,"'=IF(G24=""Valid"",G2-G23,G24)",0
+Decision,20,G,"'=IF(G24=""Valid"",IF(G2=0,0,IF(G13=0,""Infeasible: no node fits"",100*G2/(G13*G5*G4))),G24)",0
+Decision,21,G,"'=IF(G24=""Valid"",IF(ISNUMBER(G11),G11*G7*G8/1000,G11),G24)",0.0
+Decision,22,G,"'=IF(G24=""Valid"",IF(G2=0,""No demand"",IF(G3=0,""Infeasible: zero use"",IF(G13=0,""Infeasible: no node fits"",IF(G19>0.000001,""Shortfall"",""Meets demand"")))),G24)",No demand
+Decision,23,G,"'=IF(G24=""Valid"",MIN(G2,G13*G5*G4*G3),G24)",0
+Decision,24,G,"'=IF(COUNT(G2:G10)<9,""Missing input"",IF(OR(G2<0,G3<0,G3>1,G4<=0,G4>8760,G5<1,G5<>ROUNDDOWN(G5,0),G6<0,G7<1,G8<=0,G9<0,G9>1,G10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,H,"'=IF(H24=""Valid"",IF(H2=0,0,IF(H3=0,""Infeasible: zero use"",ROUNDUP(H2/(H3*H4*H5),0))),H24)",84
+Decision,12,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H11),H11*H5,H11),H24)",672
+Decision,13,H,"'=IF(H24=""Valid"",ROUNDDOWN(H6*1000/(H7*H8),0),H24)",138
+Decision,14,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H11),MIN(H11,H13),H11),H24)",84
+Decision,15,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H14),H14*H5,H14),H24)",672
+Decision,16,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H14),ROUNDDOWN(H14*H9,0)*H5,H14),H24)",336
+Decision,17,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H16),H16*H10,H16),H24)",336000
+Decision,18,H,"'=IF(H24=""Valid"",IF(H2=0,""No demand"",100*H23/H2),H24)",100.0
+Decision,19,H,"'=IF(H24=""Valid"",H2-H23,H24)",0
+Decision,20,H,"'=IF(H24=""Valid"",IF(H2=0,0,IF(H13=0,""Infeasible: no node fits"",100*H2/(H13*H5*H4))),H24)",36.190523459731324
+Decision,21,H,"'=IF(H24=""Valid"",IF(ISNUMBER(H11),H11*H7*H8/1000,H11),H24)",1.2096
+Decision,22,H,"'=IF(H24=""Valid"",IF(H2=0,""No demand"",IF(H3=0,""Infeasible: zero use"",IF(H13=0,""Infeasible: no node fits"",IF(H19>0.000001,""Shortfall"",""Meets demand"")))),H24)",Meets demand
+Decision,23,H,"'=IF(H24=""Valid"",MIN(H2,H13*H5*H4*H3),H24)",3500000
+Decision,24,H,"'=IF(COUNT(H2:H10)<9,""Missing input"",IF(OR(H2<0,H3<0,H3>1,H4<=0,H4>8760,H5<1,H5<>ROUNDDOWN(H5,0),H6<0,H7<1,H8<=0,H9<0,H9>1,H10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,I,"'=IF(I24=""Valid"",IF(I2=0,0,IF(I3=0,""Infeasible: zero use"",ROUNDUP(I2/(I3*I4*I5),0))),I24)",84
+Decision,12,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I11),I11*I5,I11),I24)",672
+Decision,13,I,"'=IF(I24=""Valid"",ROUNDDOWN(I6*1000/(I7*I8),0),I24)",34
+Decision,14,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I11),MIN(I11,I13),I11),I24)",34
+Decision,15,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I14),I14*I5,I14),I24)",272
+Decision,16,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I14),ROUNDDOWN(I14*I9,0)*I5,I14),I24)",136
+Decision,17,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I16),I16*I10,I16),I24)",136000
+Decision,18,I,"'=IF(I24=""Valid"",IF(I2=0,""No demand"",100*I23/I2),I24)",40.846628571428575
+Decision,19,I,"'=IF(I24=""Valid"",I2-I23,I24)",2070368.0
+Decision,20,I,"'=IF(I24=""Valid"",IF(I2=0,0,IF(I13=0,""Infeasible: no node fits"",100*I2/(I13*I5*I4))),I24)",146.89094816008594
+Decision,21,I,"'=IF(I24=""Valid"",IF(ISNUMBER(I11),I11*I7*I8/1000,I11),I24)",2.4192
+Decision,22,I,"'=IF(I24=""Valid"",IF(I2=0,""No demand"",IF(I3=0,""Infeasible: zero use"",IF(I13=0,""Infeasible: no node fits"",IF(I19>0.000001,""Shortfall"",""Meets demand"")))),I24)",Shortfall
+Decision,23,I,"'=IF(I24=""Valid"",MIN(I2,I13*I5*I4*I3),I24)",1429632.0
+Decision,24,I,"'=IF(COUNT(I2:I10)<9,""Missing input"",IF(OR(I2<0,I3<0,I3>1,I4<=0,I4>8760,I5<1,I5<>ROUNDDOWN(I5,0),I6<0,I7<1,I8<=0,I9<0,I9>1,I10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,J,"'=IF(J24=""Valid"",IF(J2=0,0,IF(J3=0,""Infeasible: zero use"",ROUNDUP(J2/(J3*J4*J5),0))),J24)",84
+Decision,12,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J11),J11*J5,J11),J24)",672
+Decision,13,J,"'=IF(J24=""Valid"",ROUNDDOWN(J6*1000/(J7*J8),0),J24)",69
+Decision,14,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J11),MIN(J11,J13),J11),J24)",69
+Decision,15,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J14),J14*J5,J14),J24)",552
+Decision,16,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J14),ROUNDDOWN(J14*J9,0)*J5,J14),J24)",0
+Decision,17,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J16),J16*J10,J16),J24)",0
+Decision,18,J,"'=IF(J24=""Valid"",IF(J2=0,""No demand"",100*J23/J2),J24)",82.89462857142857
+Decision,19,J,"'=IF(J24=""Valid"",J2-J23,J24)",598688.0
+Decision,20,J,"'=IF(J24=""Valid"",IF(J2=0,0,IF(J13=0,""Infeasible: no node fits"",100*J2/(J13*J5*J4))),J24)",72.38104691946265
+Decision,21,J,"'=IF(J24=""Valid"",IF(ISNUMBER(J11),J11*J7*J8/1000,J11),J24)",1.2096
+Decision,22,J,"'=IF(J24=""Valid"",IF(J2=0,""No demand"",IF(J3=0,""Infeasible: zero use"",IF(J13=0,""Infeasible: no node fits"",IF(J19>0.000001,""Shortfall"",""Meets demand"")))),J24)",Shortfall
+Decision,23,J,"'=IF(J24=""Valid"",MIN(J2,J13*J5*J4*J3),J24)",2901312.0
+Decision,24,J,"'=IF(COUNT(J2:J10)<9,""Missing input"",IF(OR(J2<0,J3<0,J3>1,J4<=0,J4>8760,J5<1,J5<>ROUNDDOWN(J5,0),J6<0,J7<1,J8<=0,J9<0,J9>1,J10<0),""Invalid input"",""Valid""))",Valid
+Decision,11,K,"'=IF(K24=""Valid"",IF(K2=0,0,IF(K3=0,""Infeasible: zero use"",ROUNDUP(K2/(K3*K4*K5),0))),K24)",Invalid input
+Decision,12,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K11),K11*K5,K11),K24)",Invalid input
+Decision,13,K,"'=IF(K24=""Valid"",ROUNDDOWN(K6*1000/(K7*K8),0),K24)",Invalid input
+Decision,14,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K11),MIN(K11,K13),K11),K24)",Invalid input
+Decision,15,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K14),K14*K5,K14),K24)",Invalid input
+Decision,16,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K14),ROUNDDOWN(K14*K9,0)*K5,K14),K24)",Invalid input
+Decision,17,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K16),K16*K10,K16),K24)",Invalid input
+Decision,18,K,"'=IF(K24=""Valid"",IF(K2=0,""No demand"",100*K23/K2),K24)",Invalid input
+Decision,19,K,"'=IF(K24=""Valid"",K2-K23,K24)",Invalid input
+Decision,20,K,"'=IF(K24=""Valid"",IF(K2=0,0,IF(K13=0,""Infeasible: no node fits"",100*K2/(K13*K5*K4))),K24)",Invalid input
+Decision,21,K,"'=IF(K24=""Valid"",IF(ISNUMBER(K11),K11*K7*K8/1000,K11),K24)",Invalid input
+Decision,22,K,"'=IF(K24=""Valid"",IF(K2=0,""No demand"",IF(K3=0,""Infeasible: zero use"",IF(K13=0,""Infeasible: no node fits"",IF(K19>0.000001,""Shortfall"",""Meets demand"")))),K24)",Invalid input
+Decision,23,K,"'=IF(K24=""Valid"",MIN(K2,K13*K5*K4*K3),K24)",Invalid input
+Decision,24,K,"'=IF(COUNT(K2:K10)<9,""Missing input"",IF(OR(K2<0,K3<0,K3>1,K4<=0,K4>8760,K5<1,K5<>ROUNDDOWN(K5,0),K6<0,K7<1,K8<=0,K9<0,K9>1,K10<0),""Invalid input"",""Valid""))",Invalid input
+Decision,11,L,"'=IF(L24=""Valid"",IF(L2=0,0,IF(L3=0,""Infeasible: zero use"",ROUNDUP(L2/(L3*L4*L5),0))),L24)",Invalid input
+Decision,12,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L11),L11*L5,L11),L24)",Invalid input
+Decision,13,L,"'=IF(L24=""Valid"",ROUNDDOWN(L6*1000/(L7*L8),0),L24)",Invalid input
+Decision,14,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L11),MIN(L11,L13),L11),L24)",Invalid input
+Decision,15,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L14),L14*L5,L14),L24)",Invalid input
+Decision,16,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L14),ROUNDDOWN(L14*L9,0)*L5,L14),L24)",Invalid input
+Decision,17,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L16),L16*L10,L16),L24)",Invalid input
+Decision,18,L,"'=IF(L24=""Valid"",IF(L2=0,""No demand"",100*L23/L2),L24)",Invalid input
+Decision,19,L,"'=IF(L24=""Valid"",L2-L23,L24)",Invalid input
+Decision,20,L,"'=IF(L24=""Valid"",IF(L2=0,0,IF(L13=0,""Infeasible: no node fits"",100*L2/(L13*L5*L4))),L24)",Invalid input
+Decision,21,L,"'=IF(L24=""Valid"",IF(ISNUMBER(L11),L11*L7*L8/1000,L11),L24)",Invalid input
+Decision,22,L,"'=IF(L24=""Valid"",IF(L2=0,""No demand"",IF(L3=0,""Infeasible: zero use"",IF(L13=0,""Infeasible: no node fits"",IF(L19>0.000001,""Shortfall"",""Meets demand"")))),L24)",Invalid input
+Decision,23,L,"'=IF(L24=""Valid"",MIN(L2,L13*L5*L4*L3),L24)",Invalid input
+Decision,24,L,"'=IF(COUNT(L2:L10)<9,""Missing input"",IF(OR(L2<0,L3<0,L3>1,L4<=0,L4>8760,L5<1,L5<>ROUNDDOWN(L5,0),L6<0,L7<1,L8<=0,L9<0,L9>1,L10<0),""Invalid input"",""Valid""))",Invalid input
+Decision,11,M,"'=IF(M24=""Valid"",IF(M2=0,0,IF(M3=0,""Infeasible: zero use"",ROUNDUP(M2/(M3*M4*M5),0))),M24)",Invalid input
+Decision,12,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M11),M11*M5,M11),M24)",Invalid input
+Decision,13,M,"'=IF(M24=""Valid"",ROUNDDOWN(M6*1000/(M7*M8),0),M24)",Invalid input
+Decision,14,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M11),MIN(M11,M13),M11),M24)",Invalid input
+Decision,15,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M14),M14*M5,M14),M24)",Invalid input
+Decision,16,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M14),ROUNDDOWN(M14*M9,0)*M5,M14),M24)",Invalid input
+Decision,17,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M16),M16*M10,M16),M24)",Invalid input
+Decision,18,M,"'=IF(M24=""Valid"",IF(M2=0,""No demand"",100*M23/M2),M24)",Invalid input
+Decision,19,M,"'=IF(M24=""Valid"",M2-M23,M24)",Invalid input
+Decision,20,M,"'=IF(M24=""Valid"",IF(M2=0,0,IF(M13=0,""Infeasible: no node fits"",100*M2/(M13*M5*M4))),M24)",Invalid input
+Decision,21,M,"'=IF(M24=""Valid"",IF(ISNUMBER(M11),M11*M7*M8/1000,M11),M24)",Invalid input
+Decision,22,M,"'=IF(M24=""Valid"",IF(M2=0,""No demand"",IF(M3=0,""Infeasible: zero use"",IF(M13=0,""Infeasible: no node fits"",IF(M19>0.000001,""Shortfall"",""Meets demand"")))),M24)",Invalid input
+Decision,23,M,"'=IF(M24=""Valid"",MIN(M2,M13*M5*M4*M3),M24)",Invalid input
+Decision,24,M,"'=IF(COUNT(M2:M10)<9,""Missing input"",IF(OR(M2<0,M3<0,M3>1,M4<=0,M4>8760,M5<1,M5<>ROUNDDOWN(M5,0),M6<0,M7<1,M8<=0,M9<0,M9>1,M10<0),""Invalid input"",""Valid""))",Invalid input
+Decision,11,N,"'=IF(N24=""Valid"",IF(N2=0,0,IF(N3=0,""Infeasible: zero use"",ROUNDUP(N2/(N3*N4*N5),0))),N24)",Invalid input
+Decision,12,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N11),N11*N5,N11),N24)",Invalid input
+Decision,13,N,"'=IF(N24=""Valid"",ROUNDDOWN(N6*1000/(N7*N8),0),N24)",Invalid input
+Decision,14,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N11),MIN(N11,N13),N11),N24)",Invalid input
+Decision,15,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N14),N14*N5,N14),N24)",Invalid input
+Decision,16,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N14),ROUNDDOWN(N14*N9,0)*N5,N14),N24)",Invalid input
+Decision,17,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N16),N16*N10,N16),N24)",Invalid input
+Decision,18,N,"'=IF(N24=""Valid"",IF(N2=0,""No demand"",100*N23/N2),N24)",Invalid input
+Decision,19,N,"'=IF(N24=""Valid"",N2-N23,N24)",Invalid input
+Decision,20,N,"'=IF(N24=""Valid"",IF(N2=0,0,IF(N13=0,""Infeasible: no node fits"",100*N2/(N13*N5*N4))),N24)",Invalid input
+Decision,21,N,"'=IF(N24=""Valid"",IF(ISNUMBER(N11),N11*N7*N8/1000,N11),N24)",Invalid input
+Decision,22,N,"'=IF(N24=""Valid"",IF(N2=0,""No demand"",IF(N3=0,""Infeasible: zero use"",IF(N13=0,""Infeasible: no node fits"",IF(N19>0.000001,""Shortfall"",""Meets demand"")))),N24)",Invalid input
+Decision,23,N,"'=IF(N24=""Valid"",MIN(N2,N13*N5*N4*N3),N24)",Invalid input
+Decision,24,N,"'=IF(COUNT(N2:N10)<9,""Missing input"",IF(OR(N2<0,N3<0,N3>1,N4<=0,N4>8760,N5<1,N5<>ROUNDDOWN(N5,0),N6<0,N7<1,N8<=0,N9<0,N9>1,N10<0),""Invalid input"",""Valid""))",Invalid input
+Decision,11,O,"'=IF(O24=""Valid"",IF(O2=0,0,IF(O3=0,""Infeasible: zero use"",ROUNDUP(O2/(O3*O4*O5),0))),O24)",Missing input
+Decision,12,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O11),O11*O5,O11),O24)",Missing input
+Decision,13,O,"'=IF(O24=""Valid"",ROUNDDOWN(O6*1000/(O7*O8),0),O24)",Missing input
+Decision,14,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O11),MIN(O11,O13),O11),O24)",Missing input
+Decision,15,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O14),O14*O5,O14),O24)",Missing input
+Decision,16,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O14),ROUNDDOWN(O14*O9,0)*O5,O14),O24)",Missing input
+Decision,17,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O16),O16*O10,O16),O24)",Missing input
+Decision,18,O,"'=IF(O24=""Valid"",IF(O2=0,""No demand"",100*O23/O2),O24)",Missing input
+Decision,19,O,"'=IF(O24=""Valid"",O2-O23,O24)",Missing input
+Decision,20,O,"'=IF(O24=""Valid"",IF(O2=0,0,IF(O13=0,""Infeasible: no node fits"",100*O2/(O13*O5*O4))),O24)",Missing input
+Decision,21,O,"'=IF(O24=""Valid"",IF(ISNUMBER(O11),O11*O7*O8/1000,O11),O24)",Missing input
+Decision,22,O,"'=IF(O24=""Valid"",IF(O2=0,""No demand"",IF(O3=0,""Infeasible: zero use"",IF(O13=0,""Infeasible: no node fits"",IF(O19>0.000001,""Shortfall"",""Meets demand"")))),O24)",Missing input
+Decision,23,O,"'=IF(O24=""Valid"",MIN(O2,O13*O5*O4*O3),O24)",Missing input
+Decision,24,O,"'=IF(COUNT(O2:O10)<9,""Missing input"",IF(OR(O2<0,O3<0,O3>1,O4<=0,O4>8760,O5<1,O5<>ROUNDDOWN(O5,0),O6<0,O7<1,O8<=0,O9<0,O9>1,O10<0),""Invalid input"",""Valid""))",Missing input
+Decision,11,P,"'=IF(P24=""Valid"",IF(P2=0,0,IF(P3=0,""Infeasible: zero use"",ROUNDUP(P2/(P3*P4*P5),0))),P24)",Invalid input
+Decision,12,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P11),P11*P5,P11),P24)",Invalid input
+Decision,13,P,"'=IF(P24=""Valid"",ROUNDDOWN(P6*1000/(P7*P8),0),P24)",Invalid input
+Decision,14,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P11),MIN(P11,P13),P11),P24)",Invalid input
+Decision,15,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P14),P14*P5,P14),P24)",Invalid input
+Decision,16,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P14),ROUNDDOWN(P14*P9,0)*P5,P14),P24)",Invalid input
+Decision,17,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P16),P16*P10,P16),P24)",Invalid input
+Decision,18,P,"'=IF(P24=""Valid"",IF(P2=0,""No demand"",100*P23/P2),P24)",Invalid input
+Decision,19,P,"'=IF(P24=""Valid"",P2-P23,P24)",Invalid input
+Decision,20,P,"'=IF(P24=""Valid"",IF(P2=0,0,IF(P13=0,""Infeasible: no node fits"",100*P2/(P13*P5*P4))),P24)",Invalid input
+Decision,21,P,"'=IF(P24=""Valid"",IF(ISNUMBER(P11),P11*P7*P8/1000,P11),P24)",Invalid input
+Decision,22,P,"'=IF(P24=""Valid"",IF(P2=0,""No demand"",IF(P3=0,""Infeasible: zero use"",IF(P13=0,""Infeasible: no node fits"",IF(P19>0.000001,""Shortfall"",""Meets demand"")))),P24)",Invalid input
+Decision,23,P,"'=IF(P24=""Valid"",MIN(P2,P13*P5*P4*P3),P24)",Invalid input
+Decision,24,P,"'=IF(COUNT(P2:P10)<9,""Missing input"",IF(OR(P2<0,P3<0,P3>1,P4<=0,P4>8760,P5<1,P5<>ROUNDDOWN(P5,0),P6<0,P7<1,P8<=0,P9<0,P9>1,P10<0),""Invalid input"",""Valid""))",Invalid input

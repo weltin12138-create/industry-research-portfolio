@@ -1,0 +1,29 @@
+{
+  "src": "jcet.jpg",
+  "name": "Integrated circuit wire bonding",
+  "url": "https://commons.wikimedia.org/wiki/File:Integrated_circuit_wire_bonding.jpg",
+  "creator": "Mister rf",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "context": {
+    "zh": "集成电路引线键合实拍；非长电厂区或特定项目。",
+    "en": "Wire bonds inside an integrated circuit; not a JCET facility or project."
+  },
+  "original_sha256": "9fc200d0272524bd274d9e561553e8b0db4210640aa35562494cce0fd03d1fb4",
+  "used_sha256": "26f5101e5d9a72de7412a5422486e9c9f8de5b5fd7ddc4a00de186ddada4d891",
+  "verified": "2026-12-28",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied.",
+  "title": "Integrated circuit wire bonding",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_circuit_wire_bonding.jpg",
+  "author": "Mister rf",
+  "cropped_sha256": "26f5101e5d9a72de7412a5422486e9c9f8de5b5fd7ddc4a00de186ddada4d891",
+  "cover_sha256": "26f5101e5d9a72de7412a5422486e9c9f8de5b5fd7ddc4a00de186ddada4d891",
+  "cropped_dimensions": [
+    1252,
+    1080
+  ],
+  "context_zh": "集成电路引线键合实拍；非长电厂区或特定项目。",
+  "context_en": "Wire bonds inside an integrated circuit; not a JCET facility or project.",
+  "changes_zh": "按画面等比缩放，JPEG 重新压缩并移除图像元数据；保留原许可，不暗示背书。",
+  "changes_en": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

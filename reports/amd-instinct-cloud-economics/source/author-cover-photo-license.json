@@ -1,0 +1,16 @@
+{
+  "src": "amd.jpg",
+  "name": "Frontier Supercomputer (1)",
+  "creator": "OLCF at ORNL",
+  "url": "https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(1).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "context": {
+    "zh": "Frontier 超级计算机，配图说明机房场景；不是 MI450 云机柜。",
+    "en": "Frontier supercomputer, illustrative infrastructure; not an MI450 cloud rack."
+  },
+  "original_sha256": "e00934bb8941b0e0fc31a32a6b58f3498a38c176614355f9fcdd52ce75aca2dc",
+  "used_sha256": "30aa6fc234a84d1aeea13e8ab3aab981b0c1eb3dc80e6292d650fc632a897622",
+  "verified": "2026-12-29",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

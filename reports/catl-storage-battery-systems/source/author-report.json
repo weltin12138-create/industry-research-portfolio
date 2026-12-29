@@ -1,0 +1,597 @@
+{
+  "slug": "catl-storage-battery-systems",
+  "title": {
+    "zh": "宁德时代储能电池系统：产品毛利与国内设备需求",
+    "en": "CATL storage battery systems: product margins and equipment demand in China"
+  },
+  "keywords": {
+    "zh": [
+      "储能电池系统",
+      "产品毛利",
+      "装机容量",
+      "项目空间",
+      "电池时长"
+    ],
+    "en": [
+      "Storage battery systems",
+      "Product margin",
+      "Installed capacity",
+      "Project sizing",
+      "Duration"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026年上半年储能电池系统收入同比增长87.54%至532.61亿元，毛利率由25.52%降至23.96%；毛利额仍然增加。",
+      "中国新型储能年末至9月末的投运容量约增加84GWh。这是全国装机存量之差，不是宁德时代销量。",
+      "按项目筛选后再估需求：实际招标有400MWh直流框架，也有不能套用直流报价的含变流器整包。以9.45GWh为独立目标，按2小时、100MW及25%预期中标率，需要189个等效投标机会。"
+    ],
+    "en": [
+      "H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased.",
+      "China’s operational new-storage energy capacity rose by approximately 84GWh between December 2025 and September 2026. It was a national stock change, not CATL shipments.",
+      "A documented 400MWh DC framework contrasts with AC-inclusive tenders. A fixed 9.45GWh goal would need 189 equivalent two-hour 100MW bids at a 25% expected award rate."
+    ]
+  },
+  "scope": {
+    "zh": "财务口径是宁德时代合并报表储能电池系统产品类别，包含电芯、模组、电箱及电池柜等；不研究动力电池，也不把全球收入分配到中国。国内测算为投运存量对应的规模情景，不是建设订单或公司收入预测。人民币计价，财年截止12月。",
+    "en": "Financials cover the global consolidated storage battery systems product category, including cells, modules, battery boxes and cabinets. Power batteries are excluded. The separate mainland China capacity screen is not a sales forecast or a claim about domestic revenue. Currency: RMB."
+  },
+  "method": {
+    "zh": "以全球产品线收入与成本还原毛利；另以中国新增投运存量作规模锚点，并以两项实际采购核对设备边界，再用项目功率×时长反推投标需求。",
+    "en": "Rebuild worldwide product gross profit; use actual tenders to test scope comparability, then infer equivalent bidding needs for a fixed target."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "收入增长与毛利率下降同时发生",
+        "en": "Why gross profit rose while margin fell"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "储能系统收入确认在公司层面，合同的产品边界可能涵盖电芯或电池柜。在同一产品口径内，毛利是收入减销售成本，不包括集团研发、销售、融资及税项；不能当作这项业务的净利润。",
+          "en": "The reporting category ranges from cells to cabinets. Product gross profit deducts cost of sales, not corporate R&D, selling expense, financing or tax. It is not standalone net income."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "全球储能电池系统经营结果",
+            "en": "Worldwide storage battery system results"
+          },
+          "unit": {
+            "zh": "十亿元人民币；%",
+            "en": "RMB bn; %"
+          },
+          "headers": {
+            "zh": [
+              "期间",
+              "收入",
+              "成本",
+              "毛利",
+              "毛利率"
+            ],
+            "en": [
+              "Period",
+              "Revenue",
+              "Cost",
+              "Gross profit",
+              "Gross margin %"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2025全年",
+                "en": "FY2025"
+              },
+              "62.44",
+              "45.76",
+              "16.68",
+              "26.71"
+            ],
+            [
+              {
+                "zh": "2025上半年",
+                "en": "H1 2025"
+              },
+              "28.40",
+              "21.15",
+              "7.25",
+              "25.52"
+            ],
+            [
+              {
+                "zh": "2026上半年",
+                "en": "H1 2026"
+              },
+              "53.26",
+              "40.50",
+              "12.76",
+              "23.96"
+            ]
+          ],
+          "source": {
+            "zh": "宁德时代年报及半年报[1][2][3]。",
+            "en": "CATL annual and interim filings [1][2][3]."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "相同半年期间的产品毛利额",
+            "en": "Product gross profit in comparable half years"
+          },
+          "unit": {
+            "zh": "十亿元人民币",
+            "en": "RMB bn"
+          },
+          "labels": [
+            {
+              "zh": "2025上半年",
+              "en": "H1 2025"
+            },
+            {
+              "zh": "2026上半年",
+              "en": "H1 2026"
+            }
+          ],
+          "values": [
+            7.25,
+            12.76
+          ],
+          "axis": [
+            0,
+            15,
+            3
+          ],
+          "source": {
+            "zh": "宁德时代年报及半年报[1][2][3]。",
+            "en": "CATL annual and interim filings [1][2][3]."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "同期收入增加24.86十亿元，毛利增加5.51十亿元；收入的增长抵消了毛利率下降的影响。如果收入不变，要将毛利率恢复到去年的25.52%，需在当期成本中减少约0.83十亿元。这个门槛不能证明降本已经实现。",
+          "en": "On the same six-month basis, revenue grew RMB24.86bn and gross profit grew RMB5.51bn. Returning to the previous 25.52% margin at unchanged H1 2026 revenue would require about RMB0.83bn of cost savings; it is a target, not a realized efficiency."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "全球销售量与中国装机量不能相除",
+        "en": "Global sales and China installations have different boundaries"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2025年公司全球储能电池销量为121GWh，产品收入为624.40亿元，两数相除约0.516元/Wh。这只是已确认产品收入对销量的平均换算，电芯与电池柜的交付边界和验收时点并不相同。[1]",
+          "en": "CATL reported 121GWh of worldwide storage battery sales and RMB62.44bn of storage product revenue in 2025, an indicative RMB0.516/Wh. It is not a cell price or an installed-system quote: product scope and recognition timing differ. [1]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "中国已投运新型储能规模",
+            "en": "Operational new storage in China"
+          },
+          "unit": {
+            "zh": "GW；GWh；小时",
+            "en": "GW; GWh; hours"
+          },
+          "headers": {
+            "zh": [
+              "时点",
+              "功率",
+              "容量",
+              "容量除以功率"
+            ],
+            "en": [
+              "Date",
+              "Power",
+              "Energy",
+              "Energy divided by power"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2025年末",
+                "en": "Dec 2025"
+              },
+              "136",
+              "351",
+              "2.58"
+            ],
+            [
+              {
+                "zh": "2026年9月末",
+                "en": "Sep 2026"
+              },
+              "167",
+              "435",
+              "2.60"
+            ],
+            [
+              {
+                "zh": "存量差额",
+                "en": "Stock change"
+              },
+              "31",
+              "84",
+              "2.71"
+            ]
+          ],
+          "source": {
+            "zh": "国家能源局资料[4][5]，取已披露的约数相除。",
+            "en": "National Energy Administration sources [4][5]; ratios use rounded stocks."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "运行中的新型储能容量",
+            "en": "Energy capacity in operation"
+          },
+          "unit": {
+            "zh": "GWh",
+            "en": "GWh"
+          },
+          "labels": [
+            {
+              "zh": "2025年末",
+              "en": "Dec 2025"
+            },
+            {
+              "zh": "2026年9月末",
+              "en": "Sep 2026"
+            }
+          ],
+          "values": [
+            351.0,
+            435.0
+          ],
+          "axis": [
+            0,
+            500,
+            100
+          ],
+          "source": {
+            "zh": "同上[4][5]。",
+            "en": "Sources [4][5]."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "能源局公布的9月末平均时长为2.61小时，使用取整后的两项存量计算约2.60小时。2025年末锂电装机占比96.1%[4]。因此90%作为假设参考，而不是2026年净增电量的实际技术占比。净增量含各种新型储能技术，既不是锂电池毛出货，也不是某家供应商可承接的数量。交付通常早于并网；更换电池则可能不增加装机存量。",
+          "en": "The NEA reports average duration of 2.61 hours in September; rounded public stocks give 2.60 hours. The year-end 2025 lithium-ion share of installed capacity was 96.1% [4]. This contextualizes, but does not establish, the 90% assumption for the 2026 net energy change. Net additions span technologies, not gross lithium battery shipments. Delivery can precede commissioning, and replacement can generate sales without increasing installed capacity."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "从84GWh到一个可交付的项目组合",
+        "en": "From 84GWh of national growth to deliverable projects"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "要评估在中国可承接多少电池供货，先筛技术类型，再核对招标期限、交付地域、规格和准入资质，最后才讨论中标率。下表所有筛选比例均为演示参数，可替换为真实招标清单；并非宁德时代市占率。",
+          "en": "Screen technology first, then tender timing, region, specification and eligibility. Apply an award rate only to qualified projects. The following shares illustrate the arithmetic; none is CATL’s actual share."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "投运存量对应规模的筛选示例",
+            "en": "Screen on the net capacity addition"
+          },
+          "unit": {
+            "zh": "GWh；人民币元/Wh；亿元人民币",
+            "en": "GWh; RMB/Wh; RMB bn"
+          },
+          "headers": {
+            "zh": [
+              "筛选步骤",
+              "假设",
+              "结果"
+            ],
+            "en": [
+              "Screen",
+              "Assumption",
+              "Result"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "存量净增量",
+                "en": "Net energy increase"
+              },
+              {
+                "zh": "两时点相减",
+                "en": "Sep less Dec"
+              },
+              "84.00 GWh"
+            ],
+            [
+              {
+                "zh": "技术匹配",
+                "en": "Eligible technology"
+              },
+              "90%",
+              "75.60 GWh"
+            ],
+            [
+              {
+                "zh": "招标与资质匹配",
+                "en": "Qualification match"
+              },
+              "50%",
+              "37.80 GWh"
+            ],
+            [
+              {
+                "zh": "假设中标量",
+                "en": "Illustrative award"
+              },
+              "25%",
+              "9.45 GWh"
+            ],
+            [
+              {
+                "zh": "假设直流设备收入当量",
+                "en": "DC equipment revenue equivalent"
+              },
+              {
+                "zh": "0.45元/Wh，不含税",
+                "en": "RMB0.45/Wh, ex-tax"
+              },
+              {
+                "zh": "42.53亿元",
+                "en": "RMB4.2525bn"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "统计锚点[4][5]；其余为可替换的情景假设。",
+            "en": "Anchor: [4][5]; subsequent factors are editable assumptions."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "同一假设中标量下的收入当量",
+            "en": "Revenue equivalent at the same assumed award volume"
+          },
+          "unit": {
+            "zh": "十亿元人民币",
+            "en": "RMB bn"
+          },
+          "labels": [
+            {
+              "zh": "0.35元/Wh",
+              "en": "RMB0.35/Wh"
+            },
+            {
+              "zh": "0.45元/Wh",
+              "en": "RMB0.45/Wh"
+            },
+            {
+              "zh": "0.55元/Wh",
+              "en": "RMB0.55/Wh"
+            }
+          ],
+          "values": [
+            3.31,
+            4.25,
+            5.2
+          ],
+          "axis": [
+            0,
+            6,
+            1
+          ],
+          "source": {
+            "zh": "据上述不含税直流供货假设测算；不可用于含PCS、变压器的交流侧整包或EPC。",
+            "en": "Illustrative ex-tax DC supply values, not quotations for AC packages or EPC."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "本地公开招标可验证设备边界，但不能验证84GWh对应的供应商空间。需依据招标范围区分直流供货和交流设备整包，且确认框架预计数量是否实际下单。",
+          "en": "Domestic tender notices can validate scope, not the aggregate supplier opportunity implied by the stock change. Check scope and actual call-offs before inferring revenue."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "真实招标样本与独立投标门槛",
+        "en": "Actual tender examples and fixed-target bid requirements"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "中国两例独立公开招标",
+            "en": "Two mainland tender examples"
+          },
+          "unit": {
+            "zh": "MWh",
+            "en": "MWh"
+          },
+          "headers": {
+            "zh": [
+              "招标样本",
+              "公告容量",
+              "模型处理"
+            ],
+            "en": [
+              "Tender",
+              "Announced MWh",
+              "Treatment"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "国能信控直流框架[6]",
+                "en": "Guoneng Xinkong DC framework [6]"
+              },
+              "400",
+              {
+                "zh": "直流锂电舱；纳入边界核对",
+                "en": "DC lithium containers; comparable scope"
+              }
+            ],
+            [
+              {
+                "zh": "新疆龙源设备采购[7]",
+                "en": "Xinjiang Longyuan [7]"
+              },
+              "120 + 100",
+              {
+                "zh": "含PCS、变压器等；排除",
+                "en": "Includes PCS and transformers; exclude"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "国能e招2026年9月24日及7月25日公告；样本非全国市场。",
+            "en": "Tender platform notices dated Sep 24 and Jul 25; not a national census."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "直流框架包括≥6MWh液冷磷酸铁锂舱、电池管理系统、电池、液冷消防等，工厂交货且不含运输；招标人不承诺最低购买数量，实际需求取决于采购订单。新疆龙源两个标段合计220MWh，但采购含变流器、变压器及其他系统设备，不能用本研究直流假设代替整包报价。均未据此认定宁德时代中标。[6][7]",
+          "en": "The DC framework covers liquid-cooled LFP containers of at least 6MWh each plus battery-management, cooling and fire systems; factory delivery excludes transportation. There is no minimum purchase commitment. Xinjiang Longyuan’s two lots total 220MWh but include converters, transformers and other equipment; DC unit-price assumptions cannot price the entire packages. No CATL award is inferred. [6][7]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "固定9.45GWh目标的投标覆盖要求",
+            "en": "Required bid coverage for a fixed 9.45GWh award goal"
+          },
+          "unit": {
+            "zh": "100MW×2小时等效项目个数",
+            "en": "Equivalent 100MW × 2h bids"
+          },
+          "headers": {
+            "zh": [
+              "预期容量中标率",
+              "每项目容量",
+              "预计所需整项目数"
+            ],
+            "en": [
+              "Expected awarded share",
+              "Energy per bid",
+              "Minimum whole bids by expected value"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "25%",
+                "en": "25%"
+              },
+              "0.20 GWh",
+              "189"
+            ],
+            [
+              {
+                "zh": "12.5%",
+                "en": "12.5%"
+              },
+              "0.20 GWh",
+              "378"
+            ],
+            [
+              {
+                "zh": "0%",
+                "en": "0%"
+              },
+              "0.20 GWh",
+              {
+                "zh": "正目标不可达",
+                "en": "Positive target infeasible"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "独立目标9.45GWh为示例，不随中标率变化。目标为零时无需投标，比例必须在0%至100%内。",
+            "en": "The fixed goal is independent of award rate. Zero target requires zero bids; valid percentage inputs are 0–100%."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "投标覆盖数量乘平均中标率只给期望值，未保证任何实际中标量。同一项目也可能分标段。应取得真实招标数据，排除重复项目并检查资质、设备范围、交付条件、期限，再以相同边界评估产能准备。",
+          "en": "Multiplying qualified bid capacity by an assumed award rate yields an expectation, not a guaranteed award. Projects can be split into lots. Obtain dated tenders, deduplicate projects and screen qualification, equipment scope and delivery conditions before planning factory capacity."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "宁德时代：2025年年度报告",
+      "published_date": "2026-03-10",
+      "page_or_section": "pp. 8, 16–17, 22, 24–25",
+      "url": "https://www.catl.com/uploads/1/file/public/202603/20260310105829_c5p2l3q9ll.pdf#page=25",
+      "used_for": "Storage volume, product definitions, costs and revenues",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 2,
+      "title": "宁德时代：2026年半年度报告",
+      "published_date": "2026-07-25",
+      "page_or_section": "pp. 3–4, 13–17",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-25/8e6750da-b178-4be9-a74a-4b1d8fc42c58.PDF#page=16",
+      "used_for": "Global product-level storage financial disclosure",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 3,
+      "title": "宁德时代：2025年半年度报告",
+      "published_date": "2025-07-30",
+      "page_or_section": "主营业务分析 / product revenue and cost, pp. 16–18",
+      "url": "https://www.catl.com/uploads/1/file/public/202507/20250730224404_1re4ofju1s.pdf#page=17",
+      "used_for": "Like-period financial comparatives",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 4,
+      "title": "国家能源局：2026年一季度新闻发布会文字实录",
+      "published_date": "2026-01-30",
+      "page_or_section": "2025年底累计投运规模、技术路线 / year-end power, energy and technology mix",
+      "url": "https://www.nea.gov.cn/20260130/50f657ce87f848e1a9a1861d1fd9aa23/c.html",
+      "used_for": "Official year-end stock and lithium share of installed capacity",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 5,
+      "title": "国家能源局：2026年四季度新闻发布会文字实录",
+      "published_date": "2026-10-30",
+      "page_or_section": "前三季度能源形势：截至9月底 / end-September stock",
+      "url": "https://www.nea.gov.cn/20261030/60b6985fcbf24fa282063c92bd688eb6/c.html",
+      "used_for": "Power and energy capacity; reported duration",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 6,
+      "title": "国能信控直流系统框架招标 CEZB260608284",
+      "published_date": "2026-09-24",
+      "page_or_section": "§2.1.2 and §2.2; product scope and purchase commitment",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002001/20260924/55727669-c508-4703-b4e6-2d4df7fcc305.html",
+      "used_for": "400 MWh DC framework; no minimum quantity commitment",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 7,
+      "title": "新疆龙源风电项目储能设备招标 CEZB260406191",
+      "published_date": "2026-07-25",
+      "page_or_section": "§2.1.2 and §2.1.3; package scope and two lots",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002001/20260725/be4d8fff-96bf-4c7f-90af-b53f84c03a1b.html",
+      "used_for": "120 + 100 MWh packages including PCS and transformers; excluded",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

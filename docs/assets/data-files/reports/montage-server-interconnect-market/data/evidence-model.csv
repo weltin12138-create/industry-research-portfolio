@@ -1,0 +1,54 @@
+﻿ID,项目,Measure,Period / scope,Unit,Status,Value,Evidence / formula logic,ExcelFormula
+REV,季度营收,Group revenue,Q3 2026,CNY,reported,2078918669.66,[3] p1,
+IL,互连产品线收入,Interconnect revenue approx.,Q3 2026,CNY,reported,2047000000.0,[3] p2,
+MIX,产品线占比,Interconnect share,Q3 2026,%,calculated,98.46465039129116,Rounded segment for numerator,=G3/G2*100
+IL9,互连产品线收入,Interconnect revenue approx.,9M26,CNY,reported,5158000000.0,[3] p3,
+MG,互连产品线毛利率,Interconnect gross margin,9M26,%,reported,68.9,[3] p3,
+U,全球服务器出货,Worldwide server shipments,Q3 2026,million servers,observed market estimate,5.5,[4] IDC published 2026-12-21,
+EL,目标配置服务器占比,Eligible conventional/MR subgroup,Q3 scenario,fraction,assumption,0.6,Not measured; excludes other host/module designs,
+SO,每台实装插槽,Populated CPU sockets per eligible server,Q3 scenario,sockets/server,assumption,1.5,Weighted across eligible units,
+D,每插槽目标模组,Populated target modules/socket,Base,modules/socket,assumption,6.0,Not physical socket maximum,
+MR,高带宽模组占比,MRDIMM share of modeled modules,Base,fraction,assumption,0.1,Other modeled modules RDIMM only,
+RCD,每根RDIMM接口芯片,RCD/RDIMM,configuration,chip/module,reported,1.0,[1] pp20 and 36,
+CTRL,每根MRDIMM控制器,MRCD/MRDIMM,configuration,chip/module,reported,1.0,[1] pp21 and 35–36,
+DB,每根MRDIMM缓冲芯片,MDB/MRDIMM,configuration,chip/module,reported,10.0,[1] pp21 and 35–36,
+P1,RCD净价,Assumed RCD net price,scenario,USD/chip,assumption,9.0,"Illustration, not RCD quote; broad [6] context",
+P2,MRCD净价,Assumed MRCD net price,scenario,USD/chip,assumption,12.0,"Illustration, not MRCD quote; calibrated to broad [6] range",
+P3,MDB净价,Assumed MDB net price,scenario,USD/chip,assumption,3.0,"Illustration, not MDB quote; broad [6] context",
+MOD,目标模组,Target module count,Base,million modules,scenario,29.699999999999996,System units to module count,=G7*G8*G9*G10
+NR,RCD数量,RCD quantity,Base,million chips,scenario,26.729999999999997,RDIMM group only,=G18*(1-G11)*G12
+NC,MRCD数量,MRCD quantity,Base,million chips,scenario,2.9699999999999998,MRDIMM only,=G18*G11*G13
+ND,MDB数量,MDB quantity,Base,million chips,scenario,29.699999999999996,MRDIMM only,=G18*G11*G14
+MEM,内存接口价值,Memory-interface value,Base,USD million,scenario,365.30999999999995,Separate chip units and prices,=G19*G15+G20*G16+G21*G17
+RTSH,目标八卡服务器占比,Eight-card target share of all systems,scenario,fraction,assumption,0.05,No generalization to all servers,
+RT,单台芯片用量,Retimers per modeled eight-card server,scenario,chips/server,assumption,10.0,[2] p44 issuer range 8–16; 10 selected,
+RP,Retimer净价,Assumed retimer net price,scenario,USD/chip,assumption,25.0,Illustrative not quoted,
+RTU,Retimer数量,System-level retimer count,scenario,million chips,scenario,2.75,Not multiplied by modules,=G7*G23*G24
+RTV,Retimer价值,System-level retimer value,scenario,USD million,scenario,68.75,Separate system retimer thought experiment; never added to memory market,=G26*G25
+QUAL,设计导入覆盖,Value-weighted qualified proportion,scenario,fraction,assumption,0.7,Not measured company qualification,
+AW,供应份额,Awarded share among qualified value,scenario,fraction,assumption,0.3,Not realized company market share,
+SAM,通过认证的价值,Qualified value,Base,USD million,scenario,255.71699999999996,Only memory interfaces; qualification is a conditional assumption,=G22*G28
+SOM,情景可获订单,Allocated value before fulfilment,Base,USD million,scenario,76.71509999999998,No timing/recognition assumption,=G30*G29
+D2,每插槽目标模组,Populated target modules per socket,Lower-case,modules/socket,assumption,4.0,Lower populated count,
+MR2,高带宽模组占比,MRDIMM share,Lower-case,fraction,assumption,0.05,Lower high-bandwidth mix,
+MO2,目标模组,Target modules,Lower-case,million modules,scenario,19.799999999999997,Lower-case,=G7*G8*G9*G32
+MEM2,内存接口价值,Memory-interface value,Lower-case,USD million,scenario,210.86999999999995,Same per-chip prices,=G34*((1-G33)*G12*G15+G33*(G13*G16+G14*G17))
+SOM2,情景可获订单,Allocated before fulfilment,Lower-case,USD million,scenario,44.282699999999984,Memory interfaces only; no booked revenue,=G35*G28*G29
+REFL,招股书宽口径价格范围下限,Broad industry chip price range approximate low,Jan 2026 prospectus,USD/chip,reported broad category,0.2,[6] PDF p136; neither SKU nor actual ASP,
+REFH,招股书宽口径价格范围上限,Broad industry chip price range approximate high,Jan 2026 prospectus,USD/chip,reported broad category,16.0,[6] PDF p136; not a current hard cap,
+MRVAL,高带宽模组接口芯片价值,MRDIMM interface-chip value,base,USD/module,scenario,42.0,Package count × price,=G13*G16+G14*G17
+RDVAL,普通模组接口芯片价值,RDIMM interface-chip value,base,USD/module,scenario,9.0,No generic supporting chips,=G12*G15
+CONFIG,只减少模组数量,"Four populated modules, unchanged mix",configuration-only sensitivity,USD million,scenario,243.54,Population changed first; order matters,=G34*((1-G11)*G40+G11*G39)
+DELTA1,因实装变化减少,Value loss from population first,sensitivity,USD million,scenario,121.76999999999995,Conditional vs base,=G22-G41
+DELTA2,随后因结构变化减少,Additional value loss from mix shift,sensitivity,USD million,scenario,32.670000000000044,Conditional on lower installed count,=G41-G35
+MIX1,基准组合每提高一个百分点,One percentage-point MRDIMM mix increase,base volume,USD million,scenario,9.801,At unchanged 29.7m module count,=G18*0.01*(G39-G40)
+LPR,低价RCD,Low assumed RCD price,price sensitivity,USD/chip,assumption,6.0,No SKU-specific quote,
+LPC,低价MRCD,Low assumed MRCD price,price sensitivity,USD/chip,assumption,8.0,No SKU-specific quote,
+LPD,低价MDB,Low assumed MDB price,price sensitivity,USD/chip,assumption,2.0,No SKU-specific quote,
+HPR,高价RCD,High assumed RCD price,price sensitivity,USD/chip,assumption,12.0,No SKU-specific quote,
+HPC,高价MRCD,High assumed MRCD price,price sensitivity,USD/chip,assumption,16.0,Illustration; not observed MRCD market cap,
+HPD,高价MDB,High assumed MDB price,price sensitivity,USD/chip,assumption,4.0,No SKU-specific quote,
+LOW,低价情景,Low price set,base volume and mix,USD million,scenario,243.53999999999996,Base volume and mix fixed,=G19*G45+G20*G46+G21*G47
+HIGH,高价情景,High price set,base volume and mix,USD million,scenario,487.0799999999999,Base volume and mix fixed,=G19*G48+G20*G49+G21*G50
+AWLOW,较低获配份额,Low awarded share,allocation sensitivity,fraction,assumption,0.1,No evidence of actual issuer share,
+SOML,低获配比例的情景金额,Allocated base value at lower share,allocation sensitivity,USD million,scenario,25.571699999999996,Conditional no revenue recognition,=G22*G28*G53

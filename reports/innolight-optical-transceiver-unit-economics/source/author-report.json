@@ -1,0 +1,551 @@
+{
+  "slug": "innolight-optical-transceiver-unit-economics",
+  "title": {
+    "zh": "中际旭创光模块：销量、产品组合与单位毛利",
+    "en": "Zhongji Innolight optical transceivers: volume, mix and unit gross profit"
+  },
+  "keywords": {
+    "zh": [
+      "光模块",
+      "销量",
+      "产品组合",
+      "单位毛利",
+      "产能利用率"
+    ],
+    "en": [
+      "Transceivers",
+      "Volume",
+      "Product mix",
+      "Unit gross profit",
+      "Capacity"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026年上半年光模块收入同比增加269.23亿元。销量增加与每只模块确认收入上升共同推动增长。",
+      "同期平均每只模块收入由1,595元升至2,178元。它反映整组产品的销售结果，不等于800G或1.6T型号提价。",
+      "若每只平均收入回落5%而成本不变，产品毛利率将由46.59%降至43.8%。这是评估降本要求的情景，不是预测。"
+    ],
+    "en": [
+      "First-half 2026 module revenue rose by RMB26.92bn year on year. Both unit growth and higher blended revenue per unit contributed.",
+      "Blended revenue per unit rose from RMB1,595 to RMB2,178. It is not the price of either an 800G or a 1.6T module.",
+      "A 5% fall in blended unit revenue at constant unit cost would cut gross margin from 46.59% to 43.8% in the sensitivity case."
+    ]
+  },
+  "scope": {
+    "zh": "研究对象为公司合并口径的光通信收发模块，并非单一速率、地区或制造工厂。财务数据以人民币列报。年度与半年分别比较；境外并不等于美国。半年报销量按万只披露，计算只作近似。",
+    "en": "All figures cover consolidated optical transceivers across destinations, not an individual speed grade, geography or plant. Financials are in RMB. Compare like periods only. Unit counts are rounded to 10,000; overseas is not synonymous with the US."
+  },
+  "method": {
+    "zh": "按同期产品销量、收入、成本还原单位经济性，用年末存货勾稽实物量，再将收入增量对称拆分为销量和单位收入两部分。",
+    "en": "Reconcile physical flows, derive blended unit economics from product disclosures and decompose revenue growth symmetrically."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "销量如何从工厂传递到收入",
+        "en": "From factory output to revenue"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "光模块在设备之间完成光、电信号转换。同样一只模块可能服务于不同传输速率和距离，因此数量能说明出货规模，却不能单独解释收入。产量是工厂当期产出，销量才对应本期产品销售。",
+          "en": "A transceiver converts electrical and optical signals. Units can differ in transmission speed and reach: a shipment count measures scale, not value. Factory output and sales refer to different events."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "光通信收发模块经营数据",
+            "en": "Transceiver operating data"
+          },
+          "unit": {
+            "zh": "百万只；十亿元人民币",
+            "en": "Million units; RMB bn"
+          },
+          "headers": {
+            "zh": [
+              "期间",
+              "产能",
+              "产量",
+              "销量",
+              "收入",
+              "成本"
+            ],
+            "en": [
+              "Period",
+              "Capacity",
+              "Output",
+              "Sold",
+              "Revenue",
+              "Cost"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2024全年",
+                "en": "FY2024"
+              },
+              "20.88",
+              "15.36",
+              "14.59",
+              "22.89",
+              "14.96"
+            ],
+            [
+              {
+                "zh": "2025全年",
+                "en": "FY2025"
+              },
+              "28.06",
+              "23.76",
+              "21.09",
+              "37.46",
+              "21.50"
+            ],
+            [
+              {
+                "zh": "2025上半年",
+                "en": "H1 2025"
+              },
+              "11.61",
+              "9.40",
+              "9.05",
+              "14.43",
+              "8.67"
+            ],
+            [
+              {
+                "zh": "2026上半年",
+                "en": "H1 2026"
+              },
+              "22.15",
+              "18.86",
+              "18.99",
+              "41.36",
+              "22.09"
+            ]
+          ],
+          "source": {
+            "zh": "公司年报及半年报[1][2][3]。",
+            "en": "Company annual and interim reports [1][2][3]."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "2025年可在存货中找到产销差额：年初254万只，加上生产2,376万只，减去销售2,109万只，年末为521万只。2026年上半年销量超过当期产量13万只，不能把这一差额当作额外产能。",
+          "en": "FY2025 opening inventory of 2.54m units plus output of 23.76m less sales of 21.09m reconciles to 5.21m closing. H1 2026 sales exceeded production by 0.13m; the gap is not extra capacity."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "收入增长中，多少来自销量",
+        "en": "Volume versus blended unit revenue"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "两个量同时变化，先算销量还是先算价格会影响归因。这里把交互项平均分给两项：新增销量乘以两期平均单位收入，单位收入差乘以两期平均销量。两项相加等于收入增量。",
+          "en": "When quantity and blended revenue change together, attributing the entire interaction to one factor depends on calculation order. The symmetric bridge uses average prices for the volume effect and average quantities for the unit-revenue effect."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "每只模块的收入、成本及毛利",
+            "en": "Unit economics of the disclosed product portfolio"
+          },
+          "unit": {
+            "zh": "人民币元/只；%",
+            "en": "RMB/unit; %"
+          },
+          "headers": {
+            "zh": [
+              "期间",
+              "单位收入",
+              "单位成本",
+              "单位毛利",
+              "毛利率"
+            ],
+            "en": [
+              "Period",
+              "Unit revenue",
+              "Unit cost",
+              "Unit gross profit",
+              "Gross margin %"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "2024全年",
+                "en": "FY2024"
+              },
+              "1,569",
+              "1,025",
+              "543",
+              "34.65"
+            ],
+            [
+              {
+                "zh": "2025全年",
+                "en": "FY2025"
+              },
+              "1,776",
+              "1,019",
+              "757",
+              "42.61"
+            ],
+            [
+              {
+                "zh": "2025上半年",
+                "en": "H1 2025"
+              },
+              "1,595",
+              "957",
+              "637",
+              "39.96"
+            ],
+            [
+              {
+                "zh": "2026上半年",
+                "en": "H1 2026"
+              },
+              "2,178",
+              "1,163",
+              "1,015",
+              "46.59"
+            ]
+          ],
+          "source": {
+            "zh": "公司年报及半年报[1][2][3]。",
+            "en": "Company annual and interim reports [1][2][3]."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "产能利用与单位毛利并不等同。按同期产量除以名义产能，2026年上半年约为85.15%，较2025年上半年的80.96%提高。观察单位成本时应考虑产品规格组合和实际稼动；不能单凭利用率变化解释毛利率。",
+          "en": "The ratio of output to stated in-period capacity rose from about 80.96% in H1 2025 to 85.15% in H1 2026. Utilization is not unit profitability: mix and actual productive time matter when assessing cost per module."
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "产量占同期产能的比例",
+            "en": "Output as a share of in-period capacity"
+          },
+          "unit": {
+            "zh": "%",
+            "en": "%"
+          },
+          "labels": [
+            {
+              "zh": "2024全年",
+              "en": "FY2024"
+            },
+            {
+              "zh": "2025全年",
+              "en": "FY2025"
+            },
+            {
+              "zh": "2025上半年",
+              "en": "H1 2025"
+            },
+            {
+              "zh": "2026上半年",
+              "en": "H1 2026"
+            }
+          ],
+          "values": [
+            73.56,
+            84.68,
+            80.96,
+            85.15
+          ],
+          "axis": [
+            0,
+            100,
+            20
+          ],
+          "source": {
+            "zh": "公司年报及半年报[1][2][3]。",
+            "en": "Company annual and interim reports [1][2][3]."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "半年产品收入增长的两项来源",
+            "en": "Two contributions to interim revenue growth"
+          },
+          "unit": {
+            "zh": "十亿元人民币",
+            "en": "RMB bn"
+          },
+          "labels": [
+            {
+              "zh": "销量贡献",
+              "en": "Volume effect"
+            },
+            {
+              "zh": "单位收入贡献",
+              "en": "Unit revenue effect"
+            }
+          ],
+          "values": [
+            18.75,
+            8.17
+          ],
+          "axis": [
+            0,
+            20,
+            5
+          ],
+          "source": {
+            "zh": "据[2][3]计算；单位收入含产品组合变化。",
+            "en": "Calculated from [2][3]; unit revenue includes mix changes."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "两项贡献分别为187.5亿元和81.7亿元。10月30日三季报解释前三季度需求，11月6日回购公告披露三季度高速产品交付及结构变化。两者均未给出分速率销量或毛利率，不能据此反推上半年特定型号价格。[4][5]",
+          "en": "The contributions are RMB18.75bn and RMB8.17bn. The October 30 Q3 filing discusses nine-month demand, while the November 6 share-repurchase announcement discusses Q3 high-speed deliveries and mix. Neither discloses speed-specific unit volumes or margins, so these later disclosures cannot identify H1 model prices. [4][5]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "境外销售与价格压力",
+        "en": "Overseas mix and downside sensitivity"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "同一产品的销售去向",
+            "en": "Sales destination within the product line"
+          },
+          "unit": {
+            "zh": "人民币元/只；百万只",
+            "en": "RMB/unit; million units"
+          },
+          "headers": {
+            "zh": [
+              "口径",
+              "2025上半年",
+              "2026上半年"
+            ],
+            "en": [
+              "Measure",
+              "H1 2025",
+              "H1 2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "境外销量",
+                "en": "Overseas units"
+              },
+              "7.25",
+              "16.85"
+            ],
+            [
+              {
+                "zh": "境外单位收入",
+                "en": "Overseas revenue/unit"
+              },
+              "1,761",
+              "2,350"
+            ],
+            [
+              {
+                "zh": "其余销量的单位收入",
+                "en": "Residual revenue/unit"
+              },
+              "924",
+              "821"
+            ]
+          ],
+          "source": {
+            "zh": "境外数量和金额取自[2][3]；其余为总额减境外。",
+            "en": "Overseas amounts are disclosed in [2][3]; residual = total less overseas."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "境外平均单位收入高于其余销量，同一地区内部也会换产品。对两期地区份额和单位收入进行对称拆分：份额变动以两期平均地区差额计量，地区内单位变化以两期平均份额加权。",
+          "en": "Overseas unit revenue exceeded the residual average. To isolate geographic mix symmetrically, multiply the share change by the average revenue gap; weight each within-destination change by its average unit share."
+        },
+        {
+          "type": "p",
+          "zh": "境外销量占比由80.1%升至88.7%。每只模块平均收入增加583元，可拆为境外占比变动约102元、境外组内变化约497元及其余组内变化约-16元。三项按未取整数值正好相加；组内变化仍含速度、型号、交易条件等差异，并非同型号涨价。",
+          "en": "Overseas unit share rose from 80.1% to 88.7%. The roughly RMB583 rise in blended unit revenue comprises RMB102 between-destination effect, RMB497 within overseas and RMB-16 within residual. Unrounded contributions sum exactly; within-group effects are not like-for-like prices."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "不同经营目标对应不同出货门槛",
+        "en": "Different targets require different shipment thresholds"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "单位收入回落后，维持原有经营结果的条件",
+            "en": "Requirements to sustain baseline economics"
+          },
+          "unit": {
+            "zh": "人民币元/只；百万只；%",
+            "en": "RMB/unit; million units; %"
+          },
+          "headers": {
+            "zh": [
+              "单位收入变化",
+              "同成本毛利率",
+              "保毛利率的成本上限",
+              "保收入销量",
+              "保毛利额销量"
+            ],
+            "en": [
+              "Unit revenue change",
+              "Margin at fixed cost",
+              "Cost ceiling for old margin",
+              "Units for same revenue",
+              "Units for same gross profit"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "基准",
+                "en": "Base"
+              },
+              "46.59",
+              "1,163",
+              "18.99",
+              "18.99"
+            ],
+            [
+              {
+                "zh": "下降5%",
+                "en": "−5%"
+              },
+              "43.78",
+              "1,105",
+              "19.99",
+              "21.27"
+            ],
+            [
+              {
+                "zh": "下降10%",
+                "en": "−10%"
+              },
+              "40.65",
+              "1,047",
+              "21.10",
+              "24.18"
+            ]
+          ],
+          "source": {
+            "zh": "以2026年上半年为基准的情景。",
+            "en": "Illustrative sensitivity on H1 2026 base."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "相同单位成本下的毛利率",
+            "en": "Gross margin at unchanged unit cost"
+          },
+          "unit": {
+            "zh": "%",
+            "en": "%"
+          },
+          "labels": [
+            {
+              "zh": "基准",
+              "en": "Base"
+            },
+            {
+              "zh": "单位收入降5%",
+              "en": "Unit revenue −5%"
+            },
+            {
+              "zh": "单位收入降10%",
+              "en": "Unit revenue −10%"
+            }
+          ],
+          "values": [
+            46.59,
+            43.78,
+            40.65
+          ],
+          "axis": [
+            0,
+            50,
+            10
+          ],
+          "source": {
+            "zh": "据[2]计算；非预测。",
+            "en": "Calculated from [2]; not guidance."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "保收入不等于保毛利额：在单位成本不变的假设下，用原毛利额除以降价后每只毛利，分别需约2,127万、2,418万只。若以2026年上半年的名义产能2,215万只固定、假定无库存变动且产销同量，后一种情景超产能约203万只。前者低于名义产能仍需高于实产1,886万只。额外出货也不能修复毛利率，实际还须核对产能可用性与降本。折价幅度可在0至100%间输入；100%时失去正收入，无法保住原经营结果。若降价后的单位毛利为零或负数，增加销量无法保住原来正的毛利额。",
+          "en": "Preserving gross profit requires roughly 21.27m and 24.18m units respectively, more than preserving revenue. If the H1 2026 stated capacity of 22.15m remains fixed, inventory is unchanged and output equals sales, the required volume in the latter case exceeds the stated capacity by 2.03m units. The former still exceeds actual H1 production of 18.86m. Extra shipments do not fix the margin rate; verify accessible capacity and achievable cost reductions. Compression inputs must be between 0% and 100%; at 100% no positive revenue remains. At zero or negative unit gross profit no finite volume can sustain positive original gross profit."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "中际旭创：2025年年度报告",
+      "published_date": "2026-03-31",
+      "page_or_section": "pp. 13, 24–25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225056459.PDF#page=13",
+      "used_for": "Product volume, sales, costs and inventory",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 2,
+      "title": "中际旭创：2026年半年度报告",
+      "published_date": "2026-08-22",
+      "page_or_section": "pp. 21, 26–27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225491753.PDF#page=21",
+      "used_for": "Product sales, volume, production and major export market",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 3,
+      "title": "中际旭创：2025年半年度报告",
+      "published_date": "2025-08-27",
+      "page_or_section": "pp. 24–26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-27/1224585964.PDF#page=25",
+      "used_for": "Prior interim product costs and export sales",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 4,
+      "title": "中际旭创：2026年第三季度报告",
+      "published_date": "2026-10-30",
+      "page_or_section": "p. 4；三季度报合并经营变化",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF#page=4",
+      "used_for": "Consolidated 9M revenue growth and high-speed module demand",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 5,
+      "title": "中际旭创：关于股份回购事项的公告",
+      "published_date": "2026-11-06",
+      "page_or_section": "p. 2；目前经营情况及未来展望",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660601.PDF#page=2",
+      "used_for": "Q3 high-speed module orders and mix commentary; no model-level amounts",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

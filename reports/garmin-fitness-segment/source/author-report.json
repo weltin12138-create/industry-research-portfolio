@@ -1,0 +1,683 @@
+{
+  "slug": "garmin-fitness-segment",
+  "title": {
+    "zh": "佳明运动健身业务：可穿戴产品增长如何转化为经营利润",
+    "en": "Garmin Fitness: How wearable-led growth translates into operating profit"
+  },
+  "keywords": {
+    "zh": [
+      "佳明",
+      "运动健身",
+      "可穿戴设备",
+      "经营杠杆",
+      "产品组合"
+    ],
+    "en": [
+      "Garmin",
+      "Fitness",
+      "wearables",
+      "operating leverage",
+      "product mix"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2026 年前 39 周，运动健身分部收入增长 25.6%，经营利润增长 41.9%。佳明将第三季度增长主要归因于可穿戴产品，但没有披露手表单品的利润。",
+      "按去年毛利率计算，收入增加带来 2.42 亿美元毛利；毛利率改善再增加 0.64 亿美元，新增经营费用抵消 1.10 亿美元。",
+      "在 4,000 万美元预算、新旧品贡献率均 55%、旧品替代率 20% 的假设下，须达到 9,091 万美元新品总销售，等价于 7,273 万美元品类净增销售。"
+    ],
+    "en": [
+      "In the first 39 weeks of 2026, Fitness revenue grew 25.6% and operating income grew 41.9%. Garmin identified wearables as the main Q3 growth driver; it did not report watch-level margins.",
+      "At the prior gross margin, sales growth added USD 242m of gross profit. A higher gross margin added USD 64m; additional operating expenses absorbed USD 110m.",
+      "At USD 40m of fixed spending, equal 55% contribution rates and 20% displacement, break-even needs USD 90.91m of total new-product net sales, equivalent to USD 72.73m of net category growth."
+    ]
+  },
+  "scope": {
+    "zh": "金额均为美元。分部数据是全球口径，不是美国零售市场；销售按公司报表确认。2023、2024、2025 财年各为 52 周；最近可比数据截至 2026 年 9 月 26 日。资料搜集截至 2026 年 12 月，不把前三季度年化。正文金额按百万美元显示，工作簿保留千美元原值。经营费用等于毛利减经营利润，不代表均为固定成本。",
+    "en": "All amounts are US dollars. The worldwide segment measures Garmin-recognized sales, not US retail spending. FY2023–25 each had 52 weeks. The latest comparable period ends September 26, 2026; the evidence cut-off is December 2026. No annualization of the nine months. Exhibits use USD millions; the workbook retains USD thousands. Operating expenses equal gross profit less operating income and are not all fixed."
+  },
+  "method": {
+    "zh": "先用年报核对分部边界，再用同期 39 周的收入、毛利和费用分解利润变化，最后测算新品预算的回本门槛。",
+    "en": "Define the segment from the annual filing, reconcile the profit change across like-for-like 39-week periods and test a launch budget against break-even sales."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "业务边界：不是每块佳明手表都属于运动健身",
+        "en": "What counts as Fitness"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "若佳明给下一款运动可穿戴设备追加研发和渠道预算，新增销售能否覆盖新增投入？回答这个问题，起点不是全球智能手表出货量，而是公司实际把哪些产品、成本和利润计入运动健身分部。",
+          "en": "Should Garmin fund another wearable launch out of the Fitness budget? The starting point is not global smartwatch shipments, but the products and costs in the segment that would have to earn back the investment."
+        },
+        {
+          "type": "p",
+          "zh": "Forerunner 跑表计入运动健身；骑行码表、功率计和室内骑行设备也计入。它既不等于「所有手表」，也不等于「只有手表」。佳明在户外分部介绍 fēnix。若把户外表的价格套用到运动健身收入，再反推出货量，产品和收入会被错配。[1][3]",
+          "en": "Fitness includes Forerunner running watches as well as cycling computers, power meters and indoor cycling equipment. It is neither “all Garmin watches” nor “watches only.” Garmin discusses fēnix under Outdoor. Dividing Fitness sales by an Outdoor watch price would match the wrong price to the wrong products. [1][3]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "三个口径，各回答不同的问题",
+            "en": "Three distinct measurements"
+          },
+          "unit": {
+            "zh": "范围说明",
+            "en": "scope"
+          },
+          "headers": {
+            "zh": [
+              "观察对象",
+              "可以判断",
+              "不能判断"
+            ],
+            "en": [
+              "Measure",
+              "Can establish",
+              "Cannot establish"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "全球运动健身分部",
+                "en": "Worldwide Fitness segment"
+              },
+              {
+                "zh": "收入和经营利润",
+                "en": "Sales and operating income"
+              },
+              {
+                "zh": "单款跑表利润",
+                "en": "Profit per watch model"
+              }
+            ],
+            [
+              {
+                "zh": "Forerunner、Circa 产品",
+                "en": "Forerunner and Circa"
+              },
+              {
+                "zh": "产品定位和适用人群",
+                "en": "Positioning and use case"
+              },
+              {
+                "zh": "销量、售价实现值",
+                "en": "Units and realized prices"
+              }
+            ],
+            [
+              {
+                "zh": "集团地区收入",
+                "en": "Group geographic sales"
+              },
+              {
+                "zh": "集团销售地区分布",
+                "en": "Group sales geography"
+              },
+              {
+                "zh": "美国运动健身收入",
+                "en": "US Fitness revenue"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "[1] 第 5–6、76 页；[3] 第 5–6 页。",
+            "en": "[1] pp. 5–6, 76; [3] pp. 5–6."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "分部 2025 年收入占集团 32.5%，经营利润占 38.7%。这说明该分部贡献的经营利润多于其收入占比；不能据此断定跑表是集团利润率最高的产品。分部按全球销售归集，年报列出的美洲收入则涵盖五个分部。[1]",
+          "en": "Fitness accounted for 32.5% of group sales and 38.7% of operating income in FY2025. Its contribution to operating income exceeded its sales weight; that does not identify the most profitable watch. The Americas geographic total spans all five segments. [1]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "三年利润变化：毛利增长快于经营费用",
+        "en": "Three years of revenue, gross profit and spending"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "运动健身分部损益",
+            "en": "Fitness segment income statement"
+          },
+          "unit": {
+            "zh": "百万美元",
+            "en": "USD millions"
+          },
+          "headers": {
+            "zh": [
+              "指标",
+              "2023 财年",
+              "2024 财年",
+              "2025 财年"
+            ],
+            "en": [
+              "Measure",
+              "FY2023",
+              "FY2024",
+              "FY2025"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "收入",
+                "en": "Sales"
+              },
+              "1,344.6",
+              "1,774.5",
+              "2,357.0"
+            ],
+            [
+              {
+                "zh": "毛利",
+                "en": "Gross profit"
+              },
+              "716.9",
+              "1,032.0",
+              "1,402.6"
+            ],
+            [
+              {
+                "zh": "研发费用",
+                "en": "R&D expense"
+              },
+              "163.1",
+              "182.9",
+              "217.0"
+            ],
+            [
+              {
+                "zh": "销售及管理费用",
+                "en": "SG&A"
+              },
+              "321.6",
+              "366.4",
+              "459.7"
+            ],
+            [
+              {
+                "zh": "经营利润",
+                "en": "Operating income"
+              },
+              "232.2",
+              "482.7",
+              "725.9"
+            ]
+          ],
+          "source": {
+            "zh": "[1] 年报第 76 页，各财年均为 52 周，金额四舍五入。",
+            "en": "[1] Annual filing, p. 76, 52 weeks per fiscal year; rounded."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "每 100 美元销售留下的经营利润",
+            "en": "Operating income retained per USD 100 of sales"
+          },
+          "unit": {
+            "zh": "美元／每 100 美元销售",
+            "en": "USD per USD 100 of sales"
+          },
+          "labels": [
+            {
+              "zh": "2023 财年",
+              "en": "FY2023"
+            },
+            {
+              "zh": "2024 财年",
+              "en": "FY2024"
+            },
+            {
+              "zh": "2025 财年",
+              "en": "FY2025"
+            }
+          ],
+          "values": [
+            17.3,
+            27.2,
+            30.8
+          ],
+          "axis": [
+            0,
+            40,
+            10
+          ],
+          "source": {
+            "zh": "[1] 第 76 页；经营利润除以收入。",
+            "en": "[1] p. 76; operating income divided by sales."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "2024 到 2025 财年，毛利增加 3.71 亿美元，研发与销售管理费用合计增加 1.27 亿美元，经营利润因此增加 2.43 亿美元。年报将运动健身毛利率约 1.3 个百分点的提升主要归因于产品组合；没有给出各款产品的贡献，因此无法把这 1.3 个百分点归到某一款表上。[1]",
+          "en": "Between FY2024 and FY2025, gross profit grew by USD 371m while combined R&D and SG&A rose by USD 127m. Operating income increased by USD 243m. Garmin attributed roughly 1.3 percentage points of Fitness gross-margin expansion primarily to product mix without attributing it to individual devices. [1]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "同期比较：增长还在，但季度与累计表现不同",
+        "en": "Quarterly growth versus the year to date"
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": {
+            "zh": "同期 13 周与 39 周分开比较",
+            "en": "Like-for-like quarterly and 39-week periods"
+          },
+          "unit": {
+            "zh": "百万美元，利润率除外",
+            "en": "USD millions, except margin"
+          },
+          "headers": {
+            "zh": [
+              "指标",
+              "2025 Q3",
+              "2026 Q3",
+              "2025 前 39 周",
+              "2026 前 39 周"
+            ],
+            "en": [
+              "Measure",
+              "Q3 2025",
+              "Q3 2026",
+              "39W 2025",
+              "39W 2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "收入",
+                "en": "Sales"
+              },
+              "601.0",
+              "694.3",
+              "1,591.2",
+              "1,998.0"
+            ],
+            [
+              {
+                "zh": "毛利",
+                "en": "Gross profit"
+              },
+              "362.8",
+              "434.5",
+              "947.7",
+              "1,253.7"
+            ],
+            [
+              {
+                "zh": "经营利润",
+                "en": "Operating income"
+              },
+              "193.6",
+              "230.6",
+              "468.9",
+              "665.3"
+            ],
+            [
+              {
+                "zh": "经营利润率",
+                "en": "Operating margin"
+              },
+              "32.2%",
+              "33.2%",
+              "29.5%",
+              "33.3%"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 分部明细表；季度包含在 39 周数据内，两列不能相加。",
+            "en": "[2] Segment schedules. The quarters are included in the 39 weeks; do not add them."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "运动健身分部的两种利润率",
+            "en": "Two margins for the worldwide Fitness segment"
+          },
+          "unit": {
+            "zh": "百分比",
+            "en": "percent"
+          },
+          "labels": [
+            {
+              "zh": "去年同期毛利率",
+              "en": "39W25 gross margin"
+            },
+            {
+              "zh": "本期毛利率",
+              "en": "39W26 gross margin"
+            },
+            {
+              "zh": "去年同期经营利润率",
+              "en": "39W25 operating margin"
+            },
+            {
+              "zh": "本期经营利润率",
+              "en": "39W26 operating margin"
+            }
+          ],
+          "values": [
+            59.6,
+            62.7,
+            29.5,
+            33.3
+          ],
+          "axis": [
+            0,
+            80,
+            20
+          ],
+          "source": {
+            "zh": "[2] 39 周分部数据计算，保留一位小数。",
+            "en": "[2] Calculated from 39-week segment amounts; rounded to one decimal."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "前三季度收入增长 25.6%，但第三季度单季增长 15.5%，经营利润率仅从 32.2% 升至 33.2%。管理层在季报电话会上说，多类可穿戴设备共同拉动增长，并介绍了不带屏幕的 Circa 手环。新品首发反馈和分部收入增长不能替代售出数量、退货率或渠道库存数据。[2][3]",
+          "en": "The 39-week revenue gain was 25.6%; the quarter alone grew 15.5%, with operating margin moving from 32.2% to 33.2%. Management cited broad wearable demand and introduced the screenless Circa band. Launch feedback and segment growth do not reveal device units, returns or retailer inventories. [2][3]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "新增利润来自哪里",
+        "en": "Where the extra operating profit came from"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "将收入变化按去年同期毛利率计算，再将毛利率变化乘以本期收入，两项之和恰好等于毛利变化。再减经营费用增量，就得到增加的经营利润。这是一种会计拆分，并不把价格、销量或供应链因素解释成已知原因。",
+          "en": "Apply last year’s gross margin to the change in sales and apply the margin change to current sales. The two terms exactly reconcile gross profit growth. Subtract extra operating expenses to obtain the operating-income change. This is an accounting identity, not a causal attribution to prices, unit sales or sourcing."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "从 2025 年前 39 周到 2026 年前 39 周的利润桥",
+            "en": "Bridge from 39W 2025 to 39W 2026"
+          },
+          "unit": {
+            "zh": "百万美元",
+            "en": "USD millions"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "对经营利润的影响"
+            ],
+            "en": [
+              "Component",
+              "Effect on operating income"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "更多收入，按去年毛利率计算",
+                "en": "Sales growth at prior gross margin"
+              },
+              "+242.3"
+            ],
+            [
+              {
+                "zh": "更高毛利率，按本期收入计算",
+                "en": "Higher margin on current sales"
+              },
+              "+63.7"
+            ],
+            [
+              {
+                "zh": "新增经营费用",
+                "en": "Incremental operating expenses"
+              },
+              "−109.7"
+            ],
+            [
+              {
+                "zh": "经营利润增量",
+                "en": "Operating income increase"
+              },
+              "+196.4"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 分部数据；差额按未舍入数计算；Excel：Profit_bridge。",
+            "en": "[2] Segment schedules. Bridge uses unrounded inputs; workbook: Profit_bridge."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "分部每增加 1 美元收入，约 0.48 美元表现为同期经营利润增量（1.9635 亿／4.06815 亿美元）。这是历史两期的平均变化，不是下一款手环的贡献率。新产品若主要吸引现有表主提前换机，新增销售中会有一部分取代原本可以获得的收入。",
+          "en": "For each additional sales dollar, about USD 0.48 appeared as additional operating income across these two observations (USD 196.35m divided by USD 406.815m). That historical ratio is not the next band’s contribution margin. Some sales may simply pull forward upgrades by existing watch owners."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "新品预算：总销售和净增销售的回本门槛",
+        "en": "Total new-product sales versus net category growth"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "示例设定同一评价期间新增固定研发、模具和渠道启动预算 4,000 万美元。贡献率扣除制造、履约和随销量变化的渠道等成本。新品总销售额以公司确认的净销售计量，扣除折扣和预计退货，不含代收销售税。终端门店含税零售价不可直接代入。假定每 1 美元新品净销售替代 0.20 美元旧品净销售。",
+          "en": "Assume incremental fixed development, tooling and channel-launch spending of USD 40m over one evaluation period. Contribution is after variable manufacturing, fulfillment and channel costs. New-product sales are manufacturer-recognized net sales after discounts and expected returns, excluding sales tax; store shelf prices cannot be substituted. Assume each dollar of new-product net sales displaces USD 0.20 of old-product net sales."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "新旧品贡献率相同时的回本门槛",
+            "en": "Break-even sales at equal new and old contribution rates"
+          },
+          "unit": {
+            "zh": "百万美元，作者情景",
+            "en": "USD millions; author scenarios"
+          },
+          "headers": {
+            "zh": [
+              "新旧品贡献率",
+              "新品总销售",
+              "旧品被替代额",
+              "品类净增销售"
+            ],
+            "en": [
+              "Both contribution rates",
+              "Total new-product net sales",
+              "Displaced old sales",
+              "Net category increase"
+            ]
+          },
+          "rows": [
+            [
+              "45%",
+              "111.11",
+              "22.22",
+              "88.89"
+            ],
+            [
+              "55%",
+              "90.91",
+              "18.18",
+              "72.73"
+            ],
+            [
+              "65%",
+              "76.92",
+              "15.38",
+              "61.54"
+            ]
+          ],
+          "source": {
+            "zh": "作者情景，Decision 工作表；按未舍入金额计算。品类净增销售 = 新品总销售 − 被替代的旧品销售。",
+            "en": "Author scenarios, Decision sheet; calculated at full precision. Net category increase = total new-product net sales less displaced old sales."
+          }
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "按贡献率比较新品总销售门槛",
+            "en": "Total new-product sales hurdle by contribution rate"
+          },
+          "unit": {
+            "zh": "百万美元",
+            "en": "USD millions"
+          },
+          "labels": [
+            {
+              "zh": "贡献率 45%",
+              "en": "45% contribution"
+            },
+            {
+              "zh": "贡献率 55%",
+              "en": "55% contribution"
+            },
+            {
+              "zh": "贡献率 65%",
+              "en": "65% contribution"
+            }
+          ],
+          "values": [
+            111.11,
+            90.91,
+            76.92
+          ],
+          "axis": [
+            0,
+            120,
+            30
+          ],
+          "source": {
+            "zh": "作者情景；固定 4,000 万美元预算、20% 替代比例、新旧品贡献率相同。",
+            "en": "Author scenarios: USD 40m fixed budget, 20% displacement and equal contribution rates."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "在中间情景下，90.91 百万美元是新品总销售门槛；净增销售门槛是 72.73 百万美元。若渠道团队已测得相对于对照组的品类净增销售，直接按 55% 计算贡献即可，不能再扣 20%，也不能用 90.91 百万美元去否定已超过净增门槛的方案。",
+          "en": "In the central case, USD 90.91m is the total new-product sales hurdle; USD 72.73m is the net category increase hurdle. If the channel team has measured the category increase against a matched control, apply the 55% contribution rate directly. Do not deduct displacement again or reject a net result above its hurdle by comparing it with USD 90.91m."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "旧品贡献率不同：试销决策如何落地",
+        "en": "Unequal old-product contribution and the launch gate"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "同样的新品收入，如果替代的是利润更高的旧品，新增贡献就更低。将预算除以（新品贡献率 − 替代比例 × 旧品贡献率），得到新品总销售门槛。假设固定支出为正而括号内的净贡献系数为零或负数时，不存在有限的回本门槛。",
+          "en": "At equal new-product sales, replacing more profitable old products leaves less incremental contribution. Divide fixed spending by the new-product contribution rate less the displacement ratio times the old-product contribution rate. If fixed spending is positive and the net coefficient is zero or negative, there is no finite sales hurdle."
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "旧品贡献率变化的影响",
+            "en": "Effect of different old-product contribution rates"
+          },
+          "unit": {
+            "zh": "百万美元，作者情景",
+            "en": "USD millions; author scenarios"
+          },
+          "headers": {
+            "zh": [
+              "旧品贡献率",
+              "每元新品的净贡献",
+              "新品总销售门槛"
+            ],
+            "en": [
+              "Old contribution rate",
+              "Net contribution per USD of launch sales",
+              "Total new-product sales hurdle"
+            ]
+          },
+          "rows": [
+            [
+              "35%",
+              "0.48",
+              "83.33"
+            ],
+            [
+              "55%",
+              "0.44",
+              "90.91"
+            ],
+            [
+              "70%",
+              "0.41",
+              "97.56"
+            ]
+          ],
+          "source": {
+            "zh": "作者情景：新品贡献率 55%、替代率 20%、固定预算 40 百万美元。",
+            "en": "Author scenarios: 55% new-product contribution, 20% displacement, USD 40m fixed budget."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "试销放行算例（非佳明实绩）：同规模、同一评价期，对照组推算未上市时旧品净销售为 200 百万美元，试销组旧品为 180 百万美元、新品为 100 百万美元。品类净增销售为 80 百万美元；按新旧品均 55% 计算，新增贡献 55 − 11 = 44 百万美元，较固定预算多 4 百万美元，可通过此项门槛。若两种贡献率不同，须分别估算，不能给净增销售额统一套一个利润率。",
+          "en": "Illustrative launch gate, not Garmin actuals: for equal scale and period, the adjusted control implies USD 200m old-product net sales without launch. The test records USD 180m old-product and USD 100m new-product net sales. Category growth is USD 80m; equal 55% contribution rates leave USD 55m less USD 11m = USD 44m of incremental contribution, USD 4m above the fixed budget. If contribution rates differ, calculate them separately."
+        },
+        {
+          "type": "p",
+          "zh": "试销与对照应匹配上市前销售趋势、渠道折扣、产品结构和客群，并观察退货与提前换机。Strava 在 2025 年度趋势报告中观察到跑步俱乐部活动显著活跃，可作为选择试销场景的线索；不作为佳明购买人数或销量证据。可先试销验证品类净增贡献，再决定是否扩大铺货。[4]",
+          "en": "Match test and control by pre-launch trends, discounts, prior product mix and customer profile. Monitor returns and pull-forward upgrades. Strava reported strong running-club activity in its 2025 trend report; that suggests where to test, not how many Garmin buyers or devices exist. Validate incremental category contribution before scaling distribution. [4]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Garmin Ltd. FY2025 Form 10-K",
+      "published_date": "2026-02-18",
+      "page_or_section": "pp. 5–6 (product categories), 37–38 (results and product mix), 76 (segment expenses and geographic totals)",
+      "url": "https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Form_10-K.pdf",
+      "used_for": "Segment composition, 52-week accounts and geography",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 2,
+      "title": "Garmin announces third quarter 2026 results",
+      "published_date": "2026-10-28",
+      "page_or_section": "Net Sales, Gross Profit and Operating Income by Segment (Unaudited), 13 and 39 weeks ended Sep 26, 2026 / Sep 27, 2025",
+      "url": "https://investors.garmin.com/news-and-events/news/news-details/2026/Garmin-announces-third-quarter-2026-results/default.aspx",
+      "used_for": "Comparable segment and group results, USD thousands",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 3,
+      "title": "Garmin Third Quarter 2026 Earnings Call",
+      "published_date": "2026-10-28",
+      "page_or_section": "pp. 5–6, management comments on Fitness and Outdoor",
+      "url": "https://s25.q4cdn.com/374139208/files/content_files/2026_Q3_Earnings_Call_Transcript.pdf",
+      "used_for": "Attribution, Circa and distinction from Outdoor",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 4,
+      "title": "Strava 2025 Year in Sport Trend Report: release",
+      "published_date": "2025-12-03 (dateline)",
+      "page_or_section": "Global platform trends; subsection on clubs and community",
+      "url": "https://press.strava.com/ea/articles/strava-releases-12th-annual-year-in-sport-trend-report-2025",
+      "used_for": "External signal about running communities, not Garmin purchases",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

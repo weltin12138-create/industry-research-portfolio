@@ -347,3 +347,54 @@ Mobility Trips rose 16% year over year in Q3 2026; bookings increased 17% at con
 The US had about 134.0m occupied homes in Q3 2026. Owning a camera, installing an alarm and paying for professional monitoring are distinct decisions.
 
 [Read online](https://weltinresearch.cn/en/reports/us-home-security-subscriptions/) · [Chinese PDF](output/us-home-security-subscriptions-report-zh.pdf) · [English PDF](output/us-home-security-subscriptions-report-en.pdf) · [Excel](output/us-home-security-subscriptions-model.xlsx) · [Sources](reports/us-home-security-subscriptions/source_log.csv)
+
+
+## Additional research (December 2026)
+
+### 50　AMEC: etch equipment sales growth, production qualification and group cash returns
+
+Etch sales rose from CNY 7.277bn to CNY 9.832bn in FY25, providing about 77% of group sales growth, not necessarily the same share of profit.
+
+[Read online](https://weltinresearch.cn/en/reports/amec-etch-deposition-economics/) · [中文 PDF](output/amec-etch-deposition-economics-report-zh.pdf) · [English PDF](output/amec-etch-deposition-economics-report-en.pdf) · [Excel](output/amec-etch-deposition-economics-model.xlsx) · [Sources](reports/amec-etch-deposition-economics/source_log.csv)
+
+### 51　Montage Technology: sizing DDR5 server memory-interface chips
+
+Q3 interconnect sales were approximately CNY 2.047bn, about 98% of group sales, broader than DDR5 server interface chips.
+
+[Read online](https://weltinresearch.cn/en/reports/montage-server-interconnect-market/) · [中文 PDF](output/montage-server-interconnect-market-report-zh.pdf) · [English PDF](output/montage-server-interconnect-market-report-en.pdf) · [Excel](output/montage-server-interconnect-market-model.xlsx) · [Sources](reports/montage-server-interconnect-market/source_log.csv)
+
+### 52　JCET: capital recovery of the Jiangyin HPC advanced-packaging project
+
+The Jiangyin HPC platform budgets CNY 2.351bn, with CNY 1.50bn proposed placement funding for equipment. The remaining CNY 851m is budget beyond that proposed allocation, not amounts already due.
+
+[Read online](https://weltinresearch.cn/en/reports/jcet-packaging-capital-recovery/) · [中文 PDF](output/jcet-packaging-capital-recovery-report-zh.pdf) · [English PDF](output/jcet-packaging-capital-recovery-report-en.pdf) · [Excel](output/jcet-packaging-capital-recovery-model.xlsx) · [Sources](reports/jcet-packaging-capital-recovery/source_log.csv)
+
+### 53　Zhongji Innolight optical transceivers: volume, mix and unit gross profit
+
+First-half 2026 module revenue rose by RMB26.92bn year on year. Both unit growth and higher blended revenue per unit contributed.
+
+[Read online](https://weltinresearch.cn/en/reports/innolight-optical-transceiver-unit-economics/) · [中文 PDF](output/innolight-optical-transceiver-unit-economics-report-zh.pdf) · [English PDF](output/innolight-optical-transceiver-unit-economics-report-en.pdf) · [Excel](output/innolight-optical-transceiver-unit-economics-model.xlsx) · [Sources](reports/innolight-optical-transceiver-unit-economics/source_log.csv)
+
+### 54　CATL storage battery systems: product margins and equipment demand in China
+
+H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased.
+
+[Read online](https://weltinresearch.cn/en/reports/catl-storage-battery-systems/) · [中文 PDF](output/catl-storage-battery-systems-report-zh.pdf) · [English PDF](output/catl-storage-battery-systems-report-en.pdf) · [Excel](output/catl-storage-battery-systems-model.xlsx) · [Sources](reports/catl-storage-battery-systems/source_log.csv)
+
+### 55　Xiaomi’s mainland China NEV business: deliveries, model mix and revenue per vehicle
+
+Xiaomi reported 100,975 deliveries and RMB22.7bn vehicle revenue in Q3 2026 (issuer-wide, not separately reported mainland financials). Deliveries fell 7.2% year on year; the issuer reported a 19.9% fall in vehicle revenue.
+
+[Read online](https://weltinresearch.cn/en/reports/xiaomi-mainland-nev-deliveries-and-mix/) · [中文 PDF](output/xiaomi-mainland-nev-deliveries-and-mix-report-zh.pdf) · [English PDF](output/xiaomi-mainland-nev-deliveries-and-mix-report-en.pdf) · [Excel](output/xiaomi-mainland-nev-deliveries-and-mix-model.xlsx) · [Sources](reports/xiaomi-mainland-nev-deliveries-and-mix/source_log.csv)
+
+### 56　Garmin Fitness: How wearable-led growth translates into operating profit
+
+In the first 39 weeks of 2026, Fitness revenue grew 25.6% and operating income grew 41.9%. Garmin identified wearables as the main Q3 growth driver; it did not report watch-level margins.
+
+[Read online](https://weltinresearch.cn/en/reports/garmin-fitness-segment/) · [中文 PDF](output/garmin-fitness-segment-report-zh.pdf) · [English PDF](output/garmin-fitness-segment-report-en.pdf) · [Excel](output/garmin-fitness-segment-model.xlsx) · [Sources](reports/garmin-fitness-segment/source_log.csv)
+
+### 57　AMD Instinct in the cloud: Commercial evidence and procurement capacity at one site
+
+AMD disclosed more than USD 5bn in FY2024 Instinct accelerator sales. Q3 2026 revenue of USD 8.546bn was for the entire Data Center segment, including EPYC. These numbers do not form an Instinct growth series.
+
+[Read online](https://weltinresearch.cn/en/reports/amd-instinct-cloud-economics/) · [中文 PDF](output/amd-instinct-cloud-economics-report-zh.pdf) · [English PDF](output/amd-instinct-cloud-economics-report-en.pdf) · [Excel](output/amd-instinct-cloud-economics-model.xlsx) · [Sources](reports/amd-instinct-cloud-economics/source_log.csv)

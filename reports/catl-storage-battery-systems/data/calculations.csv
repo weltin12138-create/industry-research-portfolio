@@ -1,0 +1,36 @@
+﻿Variable,Unit,Value,Formula with named variables,Definition,Method
+GFY25,RMB thousand,16676131,RFY25-CFY25,"Product gross profit, FY25",Revenue less cost
+MFY25,%,26.707525742386828,100*GFY25/RFY25,"Product gross margin, FY25",Gross profit divided by revenue
+GH125,RMB thousand,7246775,RH125-CH125,"Product gross profit, H125",Revenue less cost
+MH125,%,25.516773847251788,100*GH125/RH125,"Product gross margin, H125",Gross profit divided by revenue
+GH126,RMB thousand,12760114,RH126-CH126,"Product gross profit, H126",Revenue less cost
+MH126,%,23.957721233262625,100*GH126/RH126,"Product gross margin, H126",Gross profit divided by revenue
+Mchange,pp,-1.559052613989163,MH126-MH125,Half-on-half year margin movement,Derived from cited inputs and stated assumptions
+gdelta,RMB bn,5.513339,(GH126-GH125)/1000000,Gross profit year-on-year change,Derived from cited inputs and stated assumptions
+rdelta,RMB bn,24.860923,(RH126-RH125)/1000000,Revenue year-on-year change,Derived from cited inputs and stated assumptions
+growyr,%,8.988163125239357,100*(RFY25/R24-1),Annual revenue growth,Derived from cited inputs and stated assumptions
+growhalf,%,87.5383256448476,100*(RH126/RH125-1),Interim revenue growth,Derived from cited inputs and stated assumptions
+yield25,RMB/Wh,0.5160315702479339,RFY25*1000/(Q25*1000000000),Global product revenue divided by storage battery GWh,Derived from cited inputs and stated assumptions
+powdelta,GW,31,P26-P25,Difference between rounded installed power stocks,Derived from cited inputs and stated assumptions
+enerdelta,GWh,84,E26-E25,Difference between rounded installed energy stocks,Derived from cited inputs and stated assumptions
+dur25,h,2.5808823529411766,E25/P25,Approximate duration of installed stock Dec25,Derived from cited inputs and stated assumptions
+dur26,h,2.604790419161677,E26/P26,Approximate duration of installed stock Sep26,Derived from cited inputs and stated assumptions
+incrdur,h,2.7096774193548385,enerdelta/powdelta,Energy change over power change,Derived from cited inputs and stated assumptions
+techpool,GWh,75.60000000000001,"IF(OR(FTECH<0,FTECH>1,enerdelta<0),NA(),enerdelta*FTECH)",Hypothetical matching-technology net stock equivalent,Derived from cited inputs and stated assumptions
+SAM,GWh,37.800000000000004,"IF(OR(FFIT<0,FFIT>1),NA(),techpool*FFIT)",Potential eligible net-stock equivalent,Derived from cited inputs and stated assumptions
+attributed,GWh,9.450000000000001,"IF(OR(FAWARD<0,FAWARD>1),NA(),SAM*FAWARD)",Illustrative awarded net-stock equivalent,Derived from cited inputs and stated assumptions
+valbase,RMB bn,4.2525,"IF(REFPRICE<0,NA(),attributed*REFPRICE)",Illustrative revenue equivalent: base,Derived from cited inputs and stated assumptions
+vallow,RMB bn,3.3075,"IF(LOWPRICE<0,NA(),attributed*LOWPRICE)",Illustrative revenue equivalent: low,Derived from cited inputs and stated assumptions
+valhigh,RMB bn,5.197500000000001,"IF(HIGHPRICE<0,NA(),attributed*HIGHPRICE)",Illustrative revenue equivalent: high,Derived from cited inputs and stated assumptions
+project,GWh/site,0.2,"IF(OR(WM<0,HRS<0),NA(),WM*HRS/1000)",Energy per hypothetical project,Derived from cited inputs and stated assumptions
+pipeline,GWh,4.0,"IF(SITES<0,NA(),project*SITES)","Bottom-up qualified project book, alternative universe",Derived from cited inputs and stated assumptions
+awardbottom,GWh,1.0,"IF(OR(FAWARD<0,FAWARD>1),NA(),pipeline*FAWARD)",Illustrative realized award volume for project book,Derived from cited inputs and stated assumptions
+bottomval,RMB bn,0.45,"IF(REFPRICE<0,NA(),awardbottom*REFPRICE)",Illustrative project book award value,Derived from cited inputs and stated assumptions
+minsitesRaw,projects,188.99999999999997,"IF(OR(FIXEDTARGET<0,FAWARD<0,FAWARD>1,WM<0,HRS<0),NA(),IF(FIXEDTARGET>0,FIXEDTARGET/(project*FAWARD),0))","Equivalent 100MW × 2h bids needed; expected awards target, unrounded",Derived from cited inputs and stated assumptions
+minsites,whole bids,189,"CEILING(minsitesRaw,1)",Minimum whole equivalent bids to meet expected target,Derived from cited inputs and stated assumptions
+minsitesAlt,whole bids,378,"IF(OR(FIXEDTARGET<0,FALT<0,FALT>1,WM<0,HRS<0),NA(),IF(FIXEDTARGET>0,CEILING(FIXEDTARGET/(project*FALT),1),0))",Equivalent bids at reduced expected win fraction,Derived from cited inputs and stated assumptions
+framework,GWh,0.4,FWMWH/1000,Disclosed DC framework capacity; no committed minimum,Derived from cited inputs and stated assumptions
+exclAC,GWh,0.22,(AC1+AC2)/1000,Excluded AC-inclusive tender lot capacity,Derived from cited inputs and stated assumptions
+frameworkVal,RMB bn,0.18000000000000002,"IF(REFPRICE<0,NA(),framework*REFPRICE)",Illustrative nominal DC-equivalent value if fully called; not tender price,Derived from cited inputs and stated assumptions
+highcost,RMB thousand,39668768.2216,RH126*(1-MARGINBUDGET),Cost ceiling to recover old margin at H126 revenue,Derived from cited inputs and stated assumptions
+csave,RMB bn,0.8320847783999965,(CH126-highcost)/1000000,Cost reduction needed to restore prior interim margin,Derived from cited inputs and stated assumptions

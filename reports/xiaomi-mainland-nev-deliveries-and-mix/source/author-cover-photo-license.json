@@ -1,0 +1,16 @@
+{
+  "name": "Xiaomi SU7 007",
+  "creator": "JustAnotherCarDesigner",
+  "src": "xm-cover.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Xiaomi_SU7_007.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "context": {
+    "zh": "小米SU7实车；早期车型照片，不代表2026年全部在售车型。",
+    "en": "An early Xiaomi SU7, not the complete 2026 model range."
+  },
+  "original_sha256": "58ffa83f6f0e1b0ed96827dee0a3d94ed5840ffd3a3b558a45d5a7a21e6c9353",
+  "used_sha256": "3af3aa485d142d7400a651db3a04d6cff9b12cc65feffc8a78182402ad254913",
+  "verified": "2026-12-29",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

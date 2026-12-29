@@ -1,0 +1,483 @@
+{
+  "slug": "amec-etch-deposition-economics",
+  "title": {
+    "zh": "中微公司：刻蚀设备的销售增长、量产验证与集团现金回报",
+    "en": "AMEC: etch equipment sales growth, production qualification and group cash returns"
+  },
+  "keywords": {
+    "zh": [
+      "刻蚀设备",
+      "客户验证",
+      "反应台",
+      "销售增长",
+      "经营现金流"
+    ],
+    "en": [
+      "Etch equipment",
+      "Customer qualification",
+      "Reaction stations",
+      "Sales growth",
+      "Operating cash flow"
+    ]
+  },
+  "findings": {
+    "zh": [
+      "2025 年刻蚀销售从 72.77 亿元增至 98.32 亿元；约 77% 的集团销售增量来自刻蚀。它是销售的主要来源，不代表同等比例的集团利润。",
+      "2025 年电容耦合刻蚀设备付运超过 1,000 个反应台；电感耦合刻蚀设备累计安装达到 1,800 个反应台。不同产品的量产、验证与复购阶段存在差异。",
+      "2026 年前三季度集团扣非归母净利润为 16.23 亿元，经营现金净流出 1.05 亿元。刻蚀的利润与收款没有单独拆分披露，应结合产品验收及集团现金流进行判断。"
+    ],
+    "en": [
+      "Etch sales rose from CNY 7.277bn to CNY 9.832bn in FY25, providing about 77% of group sales growth, not necessarily the same share of profit.",
+      "In FY25 CCP etch shipments exceeded 1,000 reaction stations; cumulative ICP installation reached 1,800. Production, qualification and repeat purchases vary by product.",
+      "The group reported CNY 1.623bn in 9M26 attributable profit excluding non-recurring items, alongside negative CNY 105m operating cash flow. Etch-specific profits and collections were not separately disclosed."
+    ]
+  },
+  "scope": {
+    "zh": "中微公司以人民币披露涵盖境内外客户的合并数据，会计准则为中国企业会计准则。本文围绕刻蚀业务，集团现金及利润仅用于整体经营质量判断。反应台数不是机器数，不以累计安装量推算刻蚀设备价格或利润。",
+    "en": "Consolidated financials use CNY and China ASBE, covering domestic and international customers. Etch is the focus; group cash and earnings address overall operating quality only. Reaction stations are not complete tools; cumulative installations cannot establish tool ASPs or profits."
+  },
+  "method": {
+    "zh": "拆分刻蚀销售对集团增长的贡献，将客户订单、验证、量产和确认收入逐项对照，再用合并现金流检验整体经营回报。",
+    "en": "Measure etch’s contribution to group growth; distinguish orders, qualification, production and revenue recognition, and use consolidated cash flow to test overall cash economics."
+  },
+  "sections": [
+    {
+      "heading": {
+        "zh": "刻蚀贡献了大部分销售增量",
+        "en": "Etch supplied most of the sales increment"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "中微的刻蚀设备用于晶圆制造中的材料去除工序。公司主要有电容耦合等离子体（CCP）和电感耦合等离子体（ICP）两类刻蚀设备。本研究不尝试用市场总量推导中微的份额，首先回答自身销售增长的来源：2024 年集团营收约 90.65 亿元，刻蚀约 72.77 亿元；2025 年分别为 123.85 亿元与 98.32 亿元。公司披露刻蚀收入增长 35.12%。[1][4]",
+          "en": "AMEC’s etch equipment removes material during wafer manufacturing. Its two main etch families use capacitively coupled plasma (CCP) and inductively coupled plasma (ICP). This analysis starts with the company’s sales rather than inferring market share from industry totals. In FY24, group sales were roughly CNY 9.065bn and etch sales CNY 7.277bn; in FY25 they reached CNY 12.385bn and CNY 9.832bn. AMEC reports 35.12% etch growth. [1][4]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "销售增量的构成",
+            "en": "Sales increment by category"
+          },
+          "unit": {
+            "zh": "人民币亿元",
+            "en": "CNY 100m"
+          },
+          "labels": [
+            {
+              "zh": "刻蚀增量",
+              "en": "Etch increase"
+            },
+            {
+              "zh": "其他销售增量",
+              "en": "Other sales increase"
+            }
+          ],
+          "values": [
+            25.55,
+            7.64
+          ],
+          "axis": [
+            0,
+            30,
+            10
+          ],
+          "source": {
+            "zh": "[1] 第25页；[4] 第26页。其他销售增量为合并总增量减刻蚀增量。",
+            "en": "[1] p.25; [4] p.26. Other sales are the residual of the group increment."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "集团全年总收入增长约 33.19 亿元，其中刻蚀增量 25.55 亿元，占约 77.0%。相比之下，刻蚀占总销售额的比重从约 80.3% 略降至 79.4%。刻蚀销售额并没有减少：二者分别说明收入增量的来源以及产品组合变化。低压薄膜沉积在较小基数上增长更快，2025 年约 5.06 亿元，故仅作为背景参照。[1][4]",
+          "en": "Etch accounted for CNY 2.555bn, or around 77.0%, of the CNY 3.319bn group sales increment. Its share of group sales nevertheless eased from roughly 80.3% to 79.4%. These are different measures: a contribution to growth and a composition of revenue. Faster-growing LPCVD produced about CNY 0.506bn in FY25 from a much smaller base and serves only as context. [1][4]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "不同刻蚀产品的采购依据",
+        "en": "Procurement evidence differs across etch products"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "判断同类设备进入客户产线的深度，应逐个对应产品、客户和统计期间。2025 年年报披露的 CCP 与 ICP 并非同一计量口径：前者提供当年付运和累计安装两个数字，后者提供累计安装与有量产的客户数。[1]",
+          "en": "Depth of penetration needs evidence tied to the specific product, customer and period. In the FY25 annual report, CCP and ICP have different disclosed denominators: annual shipments and cumulative installation for CCP, cumulative installation and production customers for ICP. [1]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "刻蚀业务：交付与安装口径",
+            "en": "Etch operating measures and their denominators"
+          },
+          "unit": {
+            "zh": "各行单位见统计口径",
+            "en": "Units shown in each row"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "2025 年披露",
+              "统计口径"
+            ],
+            "en": [
+              "Measure",
+              "FY25 reported",
+              "Denominator"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "CCP付运",
+                "en": "CCP shipped"
+              },
+              ">1,000",
+              {
+                "zh": "当年反应台",
+                "en": "Stations in year"
+              }
+            ],
+            [
+              {
+                "zh": "CCP累计装机",
+                "en": "CCP installed"
+              },
+              ">5,000",
+              {
+                "zh": "截至年末反应台",
+                "en": "Cumulative stations"
+              }
+            ],
+            [
+              {
+                "zh": "ICP累计装机",
+                "en": "ICP installed"
+              },
+              "1,800",
+              {
+                "zh": "截至年末反应台",
+                "en": "Cumulative stations"
+              }
+            ],
+            [
+              {
+                "zh": "ICP量产客户",
+                "en": "ICP production"
+              },
+              ">50",
+              {
+                "zh": "客户数",
+                "en": "Customer count"
+              }
+            ]
+          ],
+          "source": {
+            "zh": "[1] 第42–43页。",
+            "en": "[1] pp. 42–43."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "CCP 的成熟产品已在客户生产中应用，新产品仍有现场验证阶段。ICP 的 Nanova LUX-Cryo 在通过认证后获得重复订单，进入客户下一代产品生产；下一代 ICP 的实验室样机验证则是另一个阶段。这个对照将复购与第一次接触客户区分开，并没有给出任何型号的当前售价、设备良率或毛利率。[1]",
+          "en": "Established CCP products are already in customer production, while some newer products remain in field qualification. ICP’s Nanova LUX-Cryo passed qualification and secured repeat orders for a customer’s next product generation. Laboratory evaluation of the next-generation ICP represents a different stage. This distinguishes repeat purchase from initial engagement without supplying an undisclosed tool price, yield or product margin. [1]"
+        },
+        {
+          "type": "p",
+          "zh": "2026 年半年报提供具体项目的后续线索：先进逻辑用 CCP 研发项目在上半年投入 0.76 亿元，公司称多台 Beta 机已通过客户验证；新一代存储用 ICP 研发项目投入 0.59 亿元，公司披露已获客户核准并实现销售、同时继续更多制程验证。它们都只是特定研发项目，而非全部 CCP 或 ICP 的研发预算或销售额。[5][6]",
+          "en": "The 2026 interim filing updates two specific projects. An advanced-logic CCP project incurred CNY 76m in first-half R&D and the issuer reported multiple beta machines had passed customer validation. A next-generation memory ICP project recorded CNY 59m in R&D, with customer approval and sales achieved while additional process validation continued. Neither amount represents total CCP or ICP R&D or sales. [5][6]"
+        },
+        {
+          "type": "p",
+          "zh": "如果是晶圆厂采购团队，现有产品扩购应核对现场可用率、验收周期和服务响应；对新的产品配置，则先确认具体工艺和客户生产线资格，再考虑后续订单。对于刻蚀供应商的销售计划，已付运反应台不等于已验收系统；重复订单也需区分订单额、实际验收及收款。",
+          "en": "A fab procurement team evaluating expansion of an existing tool should check field availability, acceptance time and support responsiveness. A new configuration calls first for qualification on the specific production line and process. For the supplier’s sales plan, shipped stations are not accepted systems; repeat orders still need reconciliation with accepted revenue and cash."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "集团利润如何较快增长",
+        "en": "Why group earnings increased more rapidly"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "前三季度收入同比增长 28.08%，毛利率从 39.10% 升至 40.41%。对应毛利增加 10.21 亿元，超过同期研发费用的增量约 2.35 亿元。业务扩张确实带来收益，但净利润增长更快的原因，还要从集团持有的股权资产中找。[2]",
+          "en": "Nine-month revenue rose 28.08% and gross margin increased from 39.10% to 40.41%. Gross profit rose by CNY 1.021bn, more than the CNY 235m increase in R&D expense. Product growth lifted earnings, but it does not explain the much faster rise in attributable profit. [2]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "从营业利润中剔除两项收益",
+            "en": "A pre-tax operating profit bridge"
+          },
+          "unit": {
+            "zh": "人民币亿元",
+            "en": "CNY 100 million"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "2025年前三季",
+              "2026年前三季"
+            ],
+            "en": [
+              "Measure",
+              "9M25",
+              "9M26"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "报表营业利润",
+                "en": "Reported operating profit"
+              },
+              "12.25",
+              "42.63"
+            ],
+            [
+              {
+                "zh": "减：投资收益",
+                "en": "Less: investment income"
+              },
+              "0.69",
+              "11.31"
+            ],
+            [
+              {
+                "zh": "减：公允价值变动收益",
+                "en": "Less: fair-value gains"
+              },
+              "3.17",
+              "18.84"
+            ],
+            [
+              {
+                "zh": "余下营业利润",
+                "en": "Remaining operating profit"
+              },
+              "8.39",
+              "12.48"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 第10–11页；按未舍入原数计算。",
+            "en": "[2] pp. 10–11. Calculated before rounding."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "这个 12.48 亿元是剔除两项报表收益后的税前营业利润，仍保留其他收益和减值，不是 EBITDA，也不是公司披露的扣非净利润。公司另列的扣非归母净利润为 16.23 亿元，较去年同期增长 83.01%；用它与 41.34 亿元的归母净利润相比，差额 25.11 亿元才是已考虑税和少数股东后的非经常性损益。两套桥接各自成立，不能交叉扣减。[2]",
+          "en": "The CNY 1.248bn remainder is a pre-tax analytical subtotal that still includes other income and impairments. It is neither EBITDA nor reported adjusted profit. After tax and minority interests, attributable earnings excluding non-recurring items reached CNY 1.623bn, up 83.01%. Its CNY 2.511bn gap to reported attributable profit is the disclosed non-recurring amount. The two reconciliations are not additive. [2]"
+        },
+        {
+          "type": "p",
+          "zh": "2026 年前三季度的两项报表收益共约 30.15 亿元，属于利润表口径。现金流量表同期列示取得投资收益收到现金 12.75 亿元（去年同期 0.66 亿元），收回投资收到现金 63.98 亿元。收回投资还包含收回本金，不能作为新增利润或刻蚀客户付款。三者确认时点及含义不同。[2]",
+          "en": "The two income-statement gains total about CNY 3.015bn in 9M26. The cash-flow statement separately reports CNY 1.275bn cash received from investment returns (CNY 66m a year earlier) and CNY 6.398bn proceeds from investment recovery. The latter can include returned principal. Neither is a payment from etch customers; timing and meanings differ from income-statement gains. [2]"
+        },
+        {
+          "type": "p",
+          "zh": "前三季度研发投入 32.22 亿元，占收入 31.20%；利润表中研发费用为 20.29 亿元。研发投入与当期确认费用不同，不能把差额直接当作利润。年报单列的例子是 2025 年有 10.45 亿元研发投入符合资本化条件，占研发投入 27.92%。[1][2]",
+          "en": "Nine-month R&D investment reached CNY 3.222bn, or 31.20% of sales, versus CNY 2.029bn expensed in the income statement. The difference is not profit. In FY25, for example, AMEC separately disclosed CNY 1.045bn of qualifying capitalized development, or 27.92% of total R&D investment. [1][2]"
+        },
+        {
+          "type": "p",
+          "zh": "集团报告的毛利率和研发费用反映全部业务，包括现有刻蚀产品和非刻蚀产品。5 月完成众硅 64.69% 股权过户后出现新的合并范围；不能将集团增速或 12.48 亿元分析余项直接定义为刻蚀的营业利润。[2][3]",
+          "en": "Group gross margin and R&D expense span etch and other products. Transfer of a 64.69% stake in Zhonggui in May also changed the consolidation perimeter. Neither group growth nor the CNY 1.248bn analytical remainder measures etch operating profit. [2][3]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "设备发运、确认收入与收到现金",
+        "en": "Shipping, revenue recognition and collections"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "设备发运后，通常还需安装、调试及验收；公司按具体合同在客户确认且控制权转移时确认收入。收入确认与收到现金是两件事。2026 年前三季度销售商品及提供劳务收到的现金为 85.14 亿元，低于去年同期的 105.81 亿元；即使收入仍在增长，经营现金流也由净流入 12.98 亿元转为净流出 1.05 亿元。[1][2]",
+          "en": "Specialized tools are delivered, installed, commissioned and accepted. Revenue follows transfer of control under the specific contract after customer confirmation; payment can occur later. Cash received from goods and services fell to CNY 8.514bn from CNY 10.581bn in the comparable nine months. Operating cash flow moved from positive CNY 1.298bn to negative CNY 105m despite revenue growth. [1][2]"
+        },
+        {
+          "type": "table",
+          "title": {
+            "zh": "三项期末余额",
+            "en": "Three closing balances"
+          },
+          "unit": {
+            "zh": "人民币亿元",
+            "en": "CNY 100 million"
+          },
+          "headers": {
+            "zh": [
+              "项目",
+              "2025年末",
+              "2026年9月末"
+            ],
+            "en": [
+              "Measure",
+              "Dec 2025",
+              "Sep 2026"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "zh": "应收账款",
+                "en": "Trade receivables"
+              },
+              "19.87",
+              "36.96"
+            ],
+            [
+              {
+                "zh": "存货",
+                "en": "Inventories"
+              },
+              "71.70",
+              "90.84"
+            ],
+            [
+              {
+                "zh": "合同负债",
+                "en": "Contract liabilities"
+              },
+              "30.44",
+              "22.64"
+            ]
+          ],
+          "source": {
+            "zh": "[2] 第7–9页，期末存量。",
+            "en": "[2] pp. 7–9. Balance-sheet stocks."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "从年初到 9 月末，应收账款增加 17.09 亿元，存货增加 19.14 亿元，合同负债减少 7.80 亿元。设备在途、装机与验收周期和客户预付款均可能影响余额，但三项变动不足以还原经营现金流。比如并表也会改变余额；没有按客户和设备分拆的数据，就不应把全部存货都归为等验收的新机。[2][3]",
+          "en": "From year-end to September receivables rose by CNY 1.709bn and inventory by CNY 1.914bn, while contract liabilities fell by CNY 780m. Installation, acceptance and advances can move these balances; a change in consolidation can do so as well. The three movements do not reconcile operating cash flow, and inventory is not synonymous with equipment awaiting acceptance. [2][3]"
+        },
+        {
+          "type": "p",
+          "zh": "集团销售收到的现金同比减少约 19.5%；经营现金流占集团销售的比重由约 16.1% 变为约 −1.0%。销售收到现金含跨期货款，且口径不等同于不含税销售收入，故下一期改善亦不能直接归为新刻蚀机销售。[2]",
+          "en": "Group customer receipts decreased approximately 19.5%. Group operating cash flow relative to sales moved from about 16.1% to −1.0%. Receipts include payments relating to other periods and do not share the exact scope of revenue net of tax; a later improvement cannot automatically be attributed to new etch sales. [2]"
+        },
+        {
+          "type": "bars",
+          "title": {
+            "zh": "期末应收款提前回收的情景",
+            "en": "Sensitivity to earlier collection"
+          },
+          "unit": {
+            "zh": "人民币亿元，新增现金",
+            "en": "CNY 100m, incremental cash"
+          },
+          "labels": [
+            {
+              "zh": "提前回收5%",
+              "en": "Collect 5% earlier"
+            },
+            {
+              "zh": "提前回收10%",
+              "en": "Collect 10% earlier"
+            }
+          ],
+          "values": [
+            1.85,
+            3.7
+          ],
+          "axis": [
+            0,
+            4,
+            1
+          ],
+          "source": {
+            "zh": "作者情景；[2] 第7页，期末应收账款×假设比例。",
+            "en": "Author scenarios: closing trade receivables [2] p. 7 × assumed share."
+          }
+        },
+        {
+          "type": "p",
+          "zh": "若客户原本在期后支付的一部分应收账款提前到账，其他现金收支不变，只需相当于 9 月末应收账款约 2.85% 的额外收款，就能填平前三季度 1.05 亿元的经营现金缺口。提前收回 5% 对应 1.85 亿元，不增加一分钱销售收入或利润。反过来，如果订单增长同时拉长了验收和结算周期，大规模交付也可能先占用现金。这个算例检验的是时点，不是实际逾期率。[2]",
+          "en": "If some receivables normally collected after September had arrived earlier and all other flows stayed fixed, additional collections of about 2.85% of closing trade receivables would have closed the nine-month CNY 105m operating cash deficit. A 5% acceleration gives CNY 185m and creates no incremental earnings. If acceptance and settlement lengthen as orders grow, larger shipments can initially absorb cash. This tests timing, not delinquency. [2]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "zh": "对下一阶段刻蚀销售增长的判断",
+        "en": "Assessing the next stage of etch sales growth"
+      },
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "当前最有价值的已披露线索是刻蚀贡献的年度收入增量、成熟 CCP 设备当期付运与 ICP 复购案例。下一次公告如出现更高的营收，依然应该分开问三个问题：收入增加是否由已验证产品扩大出货产生，新设备是否实现不同客户的重复采购，以及集团收款是否与销售恢复同步。",
+          "en": "The strongest disclosed signals are etch’s annual sales increment, CCP shipment activity and ICP examples of repeat procurement. If revenue rises again, ask whether already-qualified products expanded shipments, whether newer configurations won repeat orders at different accounts, and whether group collections recovered alongside sales."
+        },
+        {
+          "type": "p",
+          "zh": "对投资回报的判断则还需要设备分产品售价、当期验收机数及售后履约成本，不用集团利润率代填。集团投资收益增长不能证明设备盈利改善；只有同一业务的收入、复购和收款证据能够逐步形成业务判断。",
+          "en": "Product-level selling prices, accepted tools and support costs are still needed to estimate equipment returns; group margin cannot fill those fields. Investment gains do not establish improved equipment profitability. Revenue, customer repeat purchases and receipts within the relevant scope provide a stronger basis for judgment."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "AMEC · 2025 Annual Report / 2025 年年度报告",
+      "published_date": "2026-03-31",
+      "page_or_section": "PDF pp. 25–26, 42–43, 57, 174; FY ended 2025-12-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF",
+      "used_for": "Product revenues; product maturity; capitalized development; recognition",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "AMEC · 2026 Q3 Report / 2026 年第三季度报告",
+      "published_date": "2026-10-31",
+      "page_or_section": "PDF pp. 1–4, 7–13; 9M ended 2026-09-30; unaudited",
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/688012_20261031_WWHS.pdf",
+      "used_for": "Operating statement lines; disclosures; cash and balance-sheet bridge",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "AMEC · Transfer of target equity / 标的资产过户完成公告",
+      "published_date": "2026-05-30",
+      "page_or_section": "PDF pp. 1–2; transfer of 64.69% stake",
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-05-30/688012_20260530_6UUC.pdf",
+      "used_for": "Change in corporate perimeter; not etch growth",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "AMEC · 2024 年年度报告 / 2024 Annual Report",
+      "published_date": "2025-04-18",
+      "page_or_section": "PDF p. 26; FY2024 rounded etch sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-18/1223127191.PDF#page=26",
+      "used_for": "FY24 etch revenue",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "AMEC · 2026 年半年度报告 / 2026 Interim Report",
+      "published_date": "2026-08-20",
+      "page_or_section": "PDF pp. 28–30; 210-page complete issuer copy independently recovered from a mirror (canonical same rows)",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482884.PDF#page=28",
+      "used_for": "Specified etch research projects, expenditure and stage; complete issuer PDF mirror SHA256 182e2062fed950cd32310099cdf47f392c791440ce251f5e3bab7137dbc932fe",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 6,
+      "title": "AMEC · 2026 半年度报告（发行人原文镜像）/ 2026 Interim Report (issuer-file mirror)",
+      "published_date": "2026-08-20",
+      "page_or_section": "PDF pp. 28–30; exact 210-page issuer report, SHA256 182e2062fed950cd32310099cdf47f392c791440ce251f5e3bab7137dbc932fe",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-8/2026-08-20/12505778.PDF",
+      "used_for": "Same issuer document; accessible mirror, not independent secondary evidence",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "author": "Weltin Shao",
+  "data_cutoff": "2026-12"
+}

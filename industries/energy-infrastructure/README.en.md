@@ -24,3 +24,12 @@ Private-sector grid-connected solar reached 1,540.8 MWp in Q3 2026. This is inst
 At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4% of the car fleet. The much higher share among newly registered cars cannot predict overnight demand at a particular condo.
 
 [Read online](https://weltinresearch.cn/en/reports/singapore-condominium-ev-charging/) · [Chinese PDF](../../output/singapore-condominium-ev-charging-report-zh.pdf) · [English PDF](../../output/singapore-condominium-ev-charging-report-en.pdf) · [Excel](../../output/singapore-condominium-ev-charging-model.xlsx) · [Sources](../../reports/singapore-condominium-ev-charging/source_log.csv)
+
+
+## Additional research (December 2026)
+
+### 54　CATL storage battery systems: product margins and equipment demand in China
+
+H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased.
+
+[Read online](https://weltinresearch.cn/en/reports/catl-storage-battery-systems/) · [中文 PDF](../../output/catl-storage-battery-systems-report-zh.pdf) · [English PDF](../../output/catl-storage-battery-systems-report-en.pdf) · [Excel](../../output/catl-storage-battery-systems-model.xlsx) · [Sources](../../reports/catl-storage-battery-systems/source_log.csv)

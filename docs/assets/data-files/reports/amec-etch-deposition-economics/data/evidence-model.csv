@@ -1,0 +1,65 @@
+﻿ID,项目,Measure,Period / scope,Unit,Status,Value,Evidence / formula logic,ExcelFormula
+Y25,总收入,Revenue,FY25,CNY,reported,12384638268.11,[1] p25,
+ETCH,刻蚀收入约数,Etch sales approximate,FY25,CNY,reported,9832000000.0,[1] p25 rounded,
+LPC,低压沉积收入约数,LPCVD sales approximate,FY25,CNY,reported,506000000.0,[1] p25 rounded,
+ES,刻蚀占比,Etch share,FY25,%,calculated,79.3886731864995,Rounded product base,=G3/G2*100
+LS,低压沉积占比,LPCVD share,FY25,%,calculated,4.085706736408539,Rounded product base,=G4/G2*100
+R0,营收,Revenue,9M25,CNY,reported,8062565115.42,[2] p10,
+R1,营收,Revenue,9M26,CNY,reported,10326148534.85,[2] p10,
+C0,营业成本,Cost of sales,9M25,CNY,reported,4910025964.06,[2] p10,
+C1,营业成本,Cost of sales,9M26,CNY,reported,6152891163.03,[2] p10,
+GM0,毛利率,Gross margin,9M25,%,calculated,39.10094499988141,Gross profit/revenue,=(G7-G9)/G7*100
+GM1,毛利率,Gross margin,9M26,%,calculated,40.41446196261423,Gross profit/revenue,=(G8-G10)/G8*100
+O0,营业利润,Operating profit,9M25,CNY,reported,1224563322.42,[2] p11,
+O1,营业利润,Operating profit,9M26,CNY,reported,4263280016.31,[2] p11,
+I0,投资收益,Investment income,9M25,CNY,reported,68539990.18,[2] p10,
+I1,投资收益,Investment income,9M26,CNY,reported,1131111551.58,[2] p10,
+F0,公允价值变动收益,Fair-value gains,9M25,CNY,reported,317297825.62,[2] p11,
+F1,公允价值变动收益,Fair-value gains,9M26,CNY,reported,1883993425.33,[2] p11,
+B0,两项收益后营业利润,OP excluding two lines,9M25,CNY,calculated,838725506.62,Analytical subtotal not EBITDA,=G13-G15-G17
+B1,两项收益后营业利润,OP excluding two lines,9M26,CNY,calculated,1248175039.4,Analytical subtotal not EBITDA,=G14-G16-G18
+N1,归母净利,Profit attributable,9M26,CNY,reported,4133966492.05,[2] p2,
+AN,扣非归母净利,Attributable ex nonrecurring,9M26,CNY,reported,1622969542.59,[2] p2,
+NR,非经常占比,Non-recurring share,9M26,%,calculated,60.740621731910004,After tax and minorities,=(G21-G22)/G21*100
+RD,研发投入,R&D investment,9M26,CNY,reported,3221861386.62,[2] p2,
+RDE,研发费用,R&D expense,9M26,CNY,reported,2028970437.11,[2] p10,
+AR0,应收账款,Trade receivables,2025-12-31,CNY,reported,1986842828.78,[2] p7,
+AR1,应收账款,Trade receivables,2026-09-30,CNY,reported,3695532478.78,[2] p7,
+INV0,存货,Inventory,2025-12-31,CNY,reported,7169972235.39,[2] p8,
+INV1,存货,Inventory,2026-09-30,CNY,reported,9084388228.71,[2] p8,
+CL0,合同负债,Contract liabilities,2025-12-31,CNY,reported,3043841852.78,[2] p9,
+CL1,合同负债,Contract liabilities,2026-09-30,CNY,reported,2263981333.72,[2] p9,
+CF0,经营现金流,Cash from operations,9M25,CNY,reported,1298309239.31,[2] p13,
+CF1,经营现金流,Cash from operations,9M26,CNY,reported,-105481836.09,[2] p13,
+S1,提前回款占比,Cash accelerated,scenario A,%,assumption,5.0,5% of closing trade receivables; not an AMEC plan,
+S2,提前回款占比,Cash accelerated,scenario B,%,assumption,10.0,10% of closing trade receivables,
+L1,额外到账,Cash brought forward,scenario A,CNY,scenario,184776623.939,Excludes tax/cost changes,=G27*G34/100
+L2,额外到账,Cash brought forward,scenario B,CNY,scenario,369553247.878,Excludes tax/cost changes,=G27*G35/100
+BE,现金流持平所需回款比,Share needed for zero OCF,9M26 counterfactual,%,scenario,2.854306833878038,If cash flow is nonnegative no recovery is required; a shortfall with zero receivables has no finite answer,"=IF(OR(NOT(ISNUMBER(G27)),NOT(ISNUMBER(G33))),""N/A: invalid input"",IF(G27<0,""N/A: invalid receivables"",IF(G33>=0,0,IF(G27=0,""N/A: no finite solution"",-G33/G27*100))))"
+Y24,集团收入,Group revenue,FY24,CNY,reported,9065165097.69,[1] p25,
+ET24,刻蚀收入约数,Etch revenue approx.,FY24,CNY,reported,7277000000.0,[4] p26,
+GROW,集团收入增量,Group revenue increase,2025 vs 2024,CNY,calculated,3319473170.42,[1] p25,=G2-G39
+ETG,刻蚀销售增量,Etch sales increase,2025 vs 2024,CNY,calculated,2555000000.0,[1][4] rounded category figures,=G3-G40
+ETF,刻蚀贡献增量份额,Etch share of sales increment,FY25,%,calculated,76.9700452098164,Group increase denominator,=G42/G41*100
+ES24,刻蚀收入占比,Etch sales share,FY24,%,calculated,80.27432398174786,Approximate category revenue,=G40/G39*100
+CCP1,CCP当期付运下限,CCP annual shipped threshold (strictly greater),FY25,stations,reported lower bound,1000.0,[1] p42; >1000,
+CCP2,CCP累计安装下限,CCP installations threshold (strictly greater),FY25,stations,reported lower bound,5000.0,[1] p42; >5000,
+ICP2,ICP累计安装,ICP cumulative installations,FY25,stations,reported,1800.0,[1] p43,
+ICP3,ICP客户数下限,ICP production customer threshold,FY25,customers,reported lower bound,50.0,[1] p43; >50,
+DCCP,CCP项目上半年研发,Specified CCP project current R&D,H1 26,CNY 100m,reported,0.76,[5] PDF p28,
+DICP,ICP项目上半年研发,Specified ICP project current R&D,H1 26,CNY 100m,reported,0.59,[5] PDF p30,
+SA0,销售商品和劳务收到现金,Receipts from goods and services,9M25,CNY,reported,10580960004.38,[2] p12,
+SA1,销售商品和劳务收到现金,Receipts from goods and services,9M26,CNY,reported,8514443743.16,[2] p12,
+SAG,销售现金同比变动,Goods and service receipts change,9M26,%,calculated,-19.530517650237435,Different from revenue recognition,=(G52/G51-1)*100
+CAP0,取得投资收益收到现金,Cash received from investment income,9M25,CNY,reported,66395476.25,[2] p13; investing flow,
+CAP1,取得投资收益收到现金,Cash received from investment income,9M26,CNY,reported,1274813044.3,[2] p13; investing flow,
+RET1,收回投资收到现金,Cash proceeds from investment recovery,9M26,CNY,reported,6397545079.59,[2] p13; includes recovered capital,
+GPDEL,毛利增额,Gross profit increase,9M26,CNY,calculated,1020718220.460001,Consolidated,=(G8-G10)-(G7-G9)
+RDE0,研发费用,R&D expense,9M25,CNY,reported,1794094679.65,[2] p10,
+RDEDEL,研发费用增加,Incremental R&D expense,9M26,CNY,calculated,234875757.4599998,Consolidated,=G25-G58
+CFREV0,经营现金流收入比,Operating cash/revenue,9M25,%,calculated,16.1029302799295,Group measures,=G32/G7*100
+CFREV1,经营现金流收入比,Operating cash/revenue,9M26,%,calculated,-1.0215022157971723,Group measures,=G33/G8*100
+ARG,应收账款增额,Trade receivables increase,Sep26 vs Dec25,CNY,calculated,1708689650.0000002,Balance stocks,=G27-G26
+INVG,存货增额,Inventory increase,Sep26 vs Dec25,CNY,calculated,1914415993.3199987,Balance stocks,=G29-G28
+CLG,合同负债变动,Contract liabilities change,Sep26 vs Dec25,CNY,calculated,-779860519.0600004,Balance stocks,=G31-G30
+OTHER,其他销售增量,Other group sales increase,2025 vs 2024,CNY,calculated,764473170.4200001,"All non-etch revenue, not a reported operating segment",=G41-G42

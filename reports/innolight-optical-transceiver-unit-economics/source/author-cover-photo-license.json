@@ -1,0 +1,16 @@
+{
+  "name": "LR-Link 10GBASE-SR SFP+ transceiver",
+  "creator": "Dmitry Nosachev",
+  "src": "ii-cover.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:LR-Link_10GBASE-SR_SFP%2B_transceiver.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "context": {
+    "zh": "光模块外形示例，非中际旭创产品。",
+    "en": "Illustrative 10G transceiver; not an Innolight product."
+  },
+  "original_sha256": "085ea2ca8feb1ea9c6a1770716caaef6b46876d924fa8fca254cc077b4e121be",
+  "used_sha256": "16b5cde1b953ab9c6ffe669c41acb4b343de1fa498f75ee03dae97f9a72fa1fd",
+  "verified": "2026-12-29",
+  "changes": "Scaled to fit; JPEG recompressed and metadata stripped. The used photo retains its original license; no endorsement implied."
+}

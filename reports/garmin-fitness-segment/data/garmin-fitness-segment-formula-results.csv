@@ -1,0 +1,133 @@
+﻿sheet,row,column,Excel formula (text),cached result
+Operating_metrics,2,B,'=100*Disclosed!B3/Disclosed!B2,53.31595069896188
+Operating_metrics,3,B,'=100*Disclosed!B4/Disclosed!B2,17.268675486395214
+Operating_metrics,4,B,'=Disclosed!B3-Disclosed!B4,484705
+Operating_metrics,5,B,'=100*Disclosed!B2/Disclosed!B5,25.71867232107404
+Operating_metrics,6,B,'=100*Disclosed!B4/Disclosed!B6,21.260712716085557
+Operating_metrics,2,C,'=100*Disclosed!C3/Disclosed!C2,58.158047931599384
+Operating_metrics,3,C,'=100*Disclosed!C4/Disclosed!C2,27.200650103381992
+Operating_metrics,4,C,'=Disclosed!C3-Disclosed!C4,549335
+Operating_metrics,5,C,'=100*Disclosed!C2/Disclosed!C5,28.180313401683335
+Operating_metrics,6,C,'=100*Disclosed!C4/Disclosed!C6,30.280666050185886
+Operating_metrics,2,D,'=100*Disclosed!D3/Disclosed!D2,59.50721255833687
+Operating_metrics,3,D,'=100*Disclosed!D4/Disclosed!D2,30.79681798896903
+Operating_metrics,4,D,'=Disclosed!D3-Disclosed!D4,676704
+Operating_metrics,5,D,'=100*Disclosed!D2/Disclosed!D5,32.530450889715425
+Operating_metrics,6,D,'=100*Disclosed!D4/Disclosed!D6,38.69144960012281
+Operating_metrics,2,E,'=100*Disclosed!E3/Disclosed!E2,59.55790716075515
+Operating_metrics,3,E,'=100*Disclosed!E4/Disclosed!E2,29.471787546059193
+Operating_metrics,4,E,'=Disclosed!E3-Disclosed!E4,478718
+Operating_metrics,5,E,'=100*Disclosed!E2/Disclosed!E5,31.07390123431716
+Operating_metrics,6,E,'=100*Disclosed!E4/Disclosed!E6,37.16101312125472
+Operating_metrics,2,F,'=100*Disclosed!F3/Disclosed!F2,62.748614346332836
+Operating_metrics,3,F,'=100*Disclosed!F4/Disclosed!F2,33.2983812602166
+Operating_metrics,4,F,'=Disclosed!F3-Disclosed!F4,588408
+Operating_metrics,5,F,'=100*Disclosed!F2/Disclosed!F5,34.677066913725184
+Operating_metrics,6,F,'=100*Disclosed!F4/Disclosed!F6,40.10637675795038
+Operating_metrics,2,G,'=100*Disclosed!G3/Disclosed!G2,60.37290374750629
+Operating_metrics,3,G,'=100*Disclosed!G4/Disclosed!G2,32.212281597902205
+Operating_metrics,4,G,'=Disclosed!G3-Disclosed!G4,169249
+Operating_metrics,5,G,'=100*Disclosed!G2/Disclosed!G5,33.93826080622237
+Operating_metrics,6,G,'=100*Disclosed!G4/Disclosed!G6,42.3815080023555
+Operating_metrics,2,H,'=100*Disclosed!H3/Disclosed!H2,62.5721560991347
+Operating_metrics,3,H,'=100*Disclosed!H4/Disclosed!H2,33.216865804058024
+Operating_metrics,4,H,'=Disclosed!H3-Disclosed!H4,203822
+Operating_metrics,5,H,'=100*Disclosed!H2/Disclosed!H5,34.95979005838649
+Operating_metrics,6,H,'=100*Disclosed!H4/Disclosed!H6,37.70698179344983
+Profit_bridge,2,B,'=(Disclosed!F2-Disclosed!E2)*Disclosed!E3/Disclosed!E2,242290.50001602605
+Profit_bridge,3,B,'=Disclosed!F2*(Disclosed!F3/Disclosed!F2-Disclosed!E3/Disclosed!E2),63749.49998397378
+Profit_bridge,4,B,'=-((Disclosed!F3-Disclosed!F4)-(Disclosed!E3-Disclosed!E4)),-109690
+Profit_bridge,5,B,'=SUM(B2:B4),196350
+Profit_bridge,6,B,'=Disclosed!F4-Disclosed!E4,196350
+Profit_bridge,7,B,'=B5-B6,0
+Decision,6,B,"'=IF(B11=""Valid"",B3-B4*B5,B11)",0.36
+Decision,7,B,"'=IF(B11=""Valid"",IF(B2=0,0,IF(B6>0,B2/B6,""No finite hurdle"")),B11)",111.11111111111111
+Decision,8,B,"'=IF(ISNUMBER(B7),B7*B4,B7)",22.222222222222225
+Decision,9,B,"'=IF(ISNUMBER(B7),B7-B8,B7)",88.88888888888889
+Decision,10,B,"'=IF(B11=""Valid"",B2,B11)",40
+Decision,11,B,"'=IF(COUNT(B2:B5)<4,""Missing input"",IF(OR(B2<0,B3<0,B3>1,B4<0,B4>1,B5<0,B5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,B,"'=IF(B11=""Valid"",IF(B2=0,""No spend"",IF(B6<=0,""No finite hurdle"",""Finite hurdle"")),B11)",Finite hurdle
+Decision,6,C,"'=IF(C11=""Valid"",C3-C4*C5,C11)",0.44000000000000006
+Decision,7,C,"'=IF(C11=""Valid"",IF(C2=0,0,IF(C6>0,C2/C6,""No finite hurdle"")),C11)",90.90909090909089
+Decision,8,C,"'=IF(ISNUMBER(C7),C7*C4,C7)",18.18181818181818
+Decision,9,C,"'=IF(ISNUMBER(C7),C7-C8,C7)",72.72727272727272
+Decision,10,C,"'=IF(C11=""Valid"",C2,C11)",40
+Decision,11,C,"'=IF(COUNT(C2:C5)<4,""Missing input"",IF(OR(C2<0,C3<0,C3>1,C4<0,C4>1,C5<0,C5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,C,"'=IF(C11=""Valid"",IF(C2=0,""No spend"",IF(C6<=0,""No finite hurdle"",""Finite hurdle"")),C11)",Finite hurdle
+Decision,6,D,"'=IF(D11=""Valid"",D3-D4*D5,D11)",0.52
+Decision,7,D,"'=IF(D11=""Valid"",IF(D2=0,0,IF(D6>0,D2/D6,""No finite hurdle"")),D11)",76.92307692307692
+Decision,8,D,"'=IF(ISNUMBER(D7),D7*D4,D7)",15.384615384615385
+Decision,9,D,"'=IF(ISNUMBER(D7),D7-D8,D7)",61.53846153846153
+Decision,10,D,"'=IF(D11=""Valid"",D2,D11)",40
+Decision,11,D,"'=IF(COUNT(D2:D5)<4,""Missing input"",IF(OR(D2<0,D3<0,D3>1,D4<0,D4>1,D5<0,D5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,D,"'=IF(D11=""Valid"",IF(D2=0,""No spend"",IF(D6<=0,""No finite hurdle"",""Finite hurdle"")),D11)",Finite hurdle
+Decision,6,E,"'=IF(E11=""Valid"",E3-E4*E5,E11)",0.48000000000000004
+Decision,7,E,"'=IF(E11=""Valid"",IF(E2=0,0,IF(E6>0,E2/E6,""No finite hurdle"")),E11)",83.33333333333333
+Decision,8,E,"'=IF(ISNUMBER(E7),E7*E4,E7)",16.666666666666668
+Decision,9,E,"'=IF(ISNUMBER(E7),E7-E8,E7)",66.66666666666666
+Decision,10,E,"'=IF(E11=""Valid"",E2,E11)",40
+Decision,11,E,"'=IF(COUNT(E2:E5)<4,""Missing input"",IF(OR(E2<0,E3<0,E3>1,E4<0,E4>1,E5<0,E5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,E,"'=IF(E11=""Valid"",IF(E2=0,""No spend"",IF(E6<=0,""No finite hurdle"",""Finite hurdle"")),E11)",Finite hurdle
+Decision,6,F,"'=IF(F11=""Valid"",F3-F4*F5,F11)",0.41000000000000003
+Decision,7,F,"'=IF(F11=""Valid"",IF(F2=0,0,IF(F6>0,F2/F6,""No finite hurdle"")),F11)",97.56097560975608
+Decision,8,F,"'=IF(ISNUMBER(F7),F7*F4,F7)",19.51219512195122
+Decision,9,F,"'=IF(ISNUMBER(F7),F7-F8,F7)",78.04878048780486
+Decision,10,F,"'=IF(F11=""Valid"",F2,F11)",40
+Decision,11,F,"'=IF(COUNT(F2:F5)<4,""Missing input"",IF(OR(F2<0,F3<0,F3>1,F4<0,F4>1,F5<0,F5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,F,"'=IF(F11=""Valid"",IF(F2=0,""No spend"",IF(F6<=0,""No finite hurdle"",""Finite hurdle"")),F11)",Finite hurdle
+Decision,6,G,"'=IF(G11=""Valid"",G3-G4*G5,G11)",0.0
+Decision,7,G,"'=IF(G11=""Valid"",IF(G2=0,0,IF(G6>0,G2/G6,""No finite hurdle"")),G11)",No finite hurdle
+Decision,8,G,"'=IF(ISNUMBER(G7),G7*G4,G7)",No finite hurdle
+Decision,9,G,"'=IF(ISNUMBER(G7),G7-G8,G7)",No finite hurdle
+Decision,10,G,"'=IF(G11=""Valid"",G2,G11)",40
+Decision,11,G,"'=IF(COUNT(G2:G5)<4,""Missing input"",IF(OR(G2<0,G3<0,G3>1,G4<0,G4>1,G5<0,G5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,G,"'=IF(G11=""Valid"",IF(G2=0,""No spend"",IF(G6<=0,""No finite hurdle"",""Finite hurdle"")),G11)",No finite hurdle
+Decision,6,H,"'=IF(H11=""Valid"",H3-H4*H5,H11)",-0.11000000000000001
+Decision,7,H,"'=IF(H11=""Valid"",IF(H2=0,0,IF(H6>0,H2/H6,""No finite hurdle"")),H11)",No finite hurdle
+Decision,8,H,"'=IF(ISNUMBER(H7),H7*H4,H7)",No finite hurdle
+Decision,9,H,"'=IF(ISNUMBER(H7),H7-H8,H7)",No finite hurdle
+Decision,10,H,"'=IF(H11=""Valid"",H2,H11)",40
+Decision,11,H,"'=IF(COUNT(H2:H5)<4,""Missing input"",IF(OR(H2<0,H3<0,H3>1,H4<0,H4>1,H5<0,H5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,H,"'=IF(H11=""Valid"",IF(H2=0,""No spend"",IF(H6<=0,""No finite hurdle"",""Finite hurdle"")),H11)",No finite hurdle
+Decision,6,I,"'=IF(I11=""Valid"",I3-I4*I5,I11)",0.0
+Decision,7,I,"'=IF(I11=""Valid"",IF(I2=0,0,IF(I6>0,I2/I6,""No finite hurdle"")),I11)",No finite hurdle
+Decision,8,I,"'=IF(ISNUMBER(I7),I7*I4,I7)",No finite hurdle
+Decision,9,I,"'=IF(ISNUMBER(I7),I7-I8,I7)",No finite hurdle
+Decision,10,I,"'=IF(I11=""Valid"",I2,I11)",40
+Decision,11,I,"'=IF(COUNT(I2:I5)<4,""Missing input"",IF(OR(I2<0,I3<0,I3>1,I4<0,I4>1,I5<0,I5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,I,"'=IF(I11=""Valid"",IF(I2=0,""No spend"",IF(I6<=0,""No finite hurdle"",""Finite hurdle"")),I11)",No finite hurdle
+Decision,6,J,"'=IF(J11=""Valid"",J3-J4*J5,J11)",0.44000000000000006
+Decision,7,J,"'=IF(J11=""Valid"",IF(J2=0,0,IF(J6>0,J2/J6,""No finite hurdle"")),J11)",159.09090909090907
+Decision,8,J,"'=IF(ISNUMBER(J7),J7*J4,J7)",31.818181818181813
+Decision,9,J,"'=IF(ISNUMBER(J7),J7-J8,J7)",127.27272727272725
+Decision,10,J,"'=IF(J11=""Valid"",J2,J11)",70
+Decision,11,J,"'=IF(COUNT(J2:J5)<4,""Missing input"",IF(OR(J2<0,J3<0,J3>1,J4<0,J4>1,J5<0,J5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,J,"'=IF(J11=""Valid"",IF(J2=0,""No spend"",IF(J6<=0,""No finite hurdle"",""Finite hurdle"")),J11)",Finite hurdle
+Decision,6,K,"'=IF(K11=""Valid"",K3-K4*K5,K11)",Invalid input
+Decision,7,K,"'=IF(K11=""Valid"",IF(K2=0,0,IF(K6>0,K2/K6,""No finite hurdle"")),K11)",Invalid input
+Decision,8,K,"'=IF(ISNUMBER(K7),K7*K4,K7)",Invalid input
+Decision,9,K,"'=IF(ISNUMBER(K7),K7-K8,K7)",Invalid input
+Decision,10,K,"'=IF(K11=""Valid"",K2,K11)",Invalid input
+Decision,11,K,"'=IF(COUNT(K2:K5)<4,""Missing input"",IF(OR(K2<0,K3<0,K3>1,K4<0,K4>1,K5<0,K5>1),""Invalid input"",""Valid""))",Invalid input
+Decision,12,K,"'=IF(K11=""Valid"",IF(K2=0,""No spend"",IF(K6<=0,""No finite hurdle"",""Finite hurdle"")),K11)",Invalid input
+Decision,6,L,"'=IF(L11=""Valid"",L3-L4*L5,L11)",Missing input
+Decision,7,L,"'=IF(L11=""Valid"",IF(L2=0,0,IF(L6>0,L2/L6,""No finite hurdle"")),L11)",Missing input
+Decision,8,L,"'=IF(ISNUMBER(L7),L7*L4,L7)",Missing input
+Decision,9,L,"'=IF(ISNUMBER(L7),L7-L8,L7)",Missing input
+Decision,10,L,"'=IF(L11=""Valid"",L2,L11)",Missing input
+Decision,11,L,"'=IF(COUNT(L2:L5)<4,""Missing input"",IF(OR(L2<0,L3<0,L3>1,L4<0,L4>1,L5<0,L5>1),""Invalid input"",""Valid""))",Missing input
+Decision,12,L,"'=IF(L11=""Valid"",IF(L2=0,""No spend"",IF(L6<=0,""No finite hurdle"",""Finite hurdle"")),L11)",Missing input
+Decision,6,M,"'=IF(M11=""Valid"",M3-M4*M5,M11)",0.44000000000000006
+Decision,7,M,"'=IF(M11=""Valid"",IF(M2=0,0,IF(M6>0,M2/M6,""No finite hurdle"")),M11)",0
+Decision,8,M,"'=IF(ISNUMBER(M7),M7*M4,M7)",0.0
+Decision,9,M,"'=IF(ISNUMBER(M7),M7-M8,M7)",0.0
+Decision,10,M,"'=IF(M11=""Valid"",M2,M11)",0
+Decision,11,M,"'=IF(COUNT(M2:M5)<4,""Missing input"",IF(OR(M2<0,M3<0,M3>1,M4<0,M4>1,M5<0,M5>1),""Invalid input"",""Valid""))",Valid
+Decision,12,M,"'=IF(M11=""Valid"",IF(M2=0,""No spend"",IF(M6<=0,""No finite hurdle"",""Finite hurdle"")),M11)",No spend
+Trial,8,B,'=B3-B4,20
+Trial,9,B,'=B2-B8,80
+Trial,10,B,'=B2*B5,55
+Trial,11,B,'=B8*B6,11
+Trial,12,B,'=B10-B11,44
+Trial,13,B,'=B12-B7,4
+Trial,14,B,"'=IF(B13>=0,""Pass illustrative hurdle"",""Below hurdle"")",Pass illustrative hurdle

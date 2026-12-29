@@ -1,0 +1,27 @@
+﻿Variable,Unit,Value,Definition,Evidence
+RQ325,RMB bn,28.3,"Vehicle revenue, issuer reported rounded, Q325","[1] pp.6,10,19; [4] p.11"
+OQ325,RMB bn,0.7,"Other related revenue, includes services/AI, Q325","[1] pp.6,10,19"
+TQ325,RMB bn,29,"Combined segment revenue, rounded, Q325","[1] pp.6,10,19"
+NQ325,vehicles,108796,"Issuer total vehicles delivered, Q325",[3] p.23
+GMQ325,%,25.5,"Combined segment gross margin; not EV-only, Q325","[1] pp.12–13,21–22"
+RQ226,RMB bn,23.9,"Vehicle revenue, issuer reported rounded, Q226","[1] pp.6,10,19; [4] p.11"
+OQ226,RMB bn,1,"Other related revenue, includes services/AI, Q226","[1] pp.6,10,19"
+TQ226,RMB bn,24.9,"Combined segment revenue, rounded, Q226","[1] pp.6,10,19"
+NQ226,vehicles,104199,"Issuer total vehicles delivered, Q226",[3] p.23
+GMQ226,%,19.2,"Combined segment gross margin; not EV-only, Q226","[1] pp.12–13,21–22"
+RQ326,RMB bn,22.7,"Vehicle revenue, issuer reported rounded, Q326","[1] pp.6,10,19; [4] p.11"
+OQ326,RMB bn,1.2,"Other related revenue, includes services/AI, Q326","[1] pp.6,10,19"
+TQ326,RMB bn,23.9,"Combined segment revenue, rounded, Q326","[1] pp.6,10,19"
+NQ326,vehicles,100975,"Issuer total vehicles delivered, Q326",[3] p.23
+GMQ326,%,19.2,"Combined segment gross margin; not EV-only, Q326","[1] pp.12–13,21–22"
+ASP25,RMB/vehicle,260053,Published Q325 ASP,[4] p.11
+HALFRND,RMB bn,0.05,Half-interval around published vehicle revenue at 0.1bn precision,Approximate symmetric rounding convention
+SKMIN,vehicles,10000,Strict lower reporting bound for new SkyNomad deliveries,[1] p.2; [3] p.23: more than
+Q425,vehicles,145115,Issuer total Q425,[3] p.23
+Q126,vehicles,80856,Issuer total Q126,[3] p.23
+cpAll,vehicles,1618000,September 2026 domestic passenger retail,"[5], section 1"
+cpNew,vehicles,1084000,September 2026 mainland NEV passenger retail,"[5], section 1, NEV"
+cpMi,vehicles,40015,September 2026 Xiaomi domestic NEV passenger retail,"[5] 4) automakers, domestic retail list"
+shift,share,0.1,Illustrative shift of deliveries to higher revenue vehicle,Scenario only
+gap,RMB/vehicle,30000,Assumed difference in recognized unit revenue between two models,"Hypothetical, not a retail price difference"
+down,fraction,0.05,Illustrative decline in blended unit revenue,Scenario sensitivity

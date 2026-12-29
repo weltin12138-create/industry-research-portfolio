@@ -1,0 +1,29 @@
+﻿Variable,Unit,Value,Definition,Evidence
+RFY25,RMB thousand,62439820,"Product revenue, FY25",[1] p.25
+CFY25,RMB thousand,45763689,"Cost of the storage product line, FY25",[1] p.25
+RH125,RMB thousand,28400044,"Product revenue, H125",[3] pp.16–18
+CH125,RMB thousand,21153269,"Cost of the storage product line, H125",[3] pp.16–18
+RH126,RMB thousand,53260967,"Product revenue, H126",[2] pp.16–17
+CH126,RMB thousand,40500853,"Cost of the storage product line, H126",[2] pp.16–17
+R24,RMB thousand,57290460,Storage revenue FY24,[1] p.24
+Q25,GWh,121,"Storage battery sales FY25, worldwide",[1] p.22
+P25,GW,136,End-2025 operational new storage in China,[4] year-end stock
+E25,GWh,351,End-2025 operational new storage in China,[4] year-end stock
+P26,GW,167,End-Sep 2026 operational new storage in China,[5] operational stock
+E26,GWh,435,End-Sep 2026 operational new storage in China,[5] operational stock
+FTECH,share,0.9,Eligible electrochemical technology mix proxy,"Illustrative project screen, not actual market split"
+FFIT,share,0.5,Fraction technically and commercially accessible,Scenario only
+FAWARD,share,0.25,Illustrative award fraction for supplier,Not observed CATL market share
+REFPRICE,RMB/Wh,0.45,Hypothetical ex-tax DC battery revenue equivalent,Scenario; not market quote
+LOWPRICE,RMB/Wh,0.35,Low price sensitivity,Scenario
+HIGHPRICE,RMB/Wh,0.55,High price sensitivity,Scenario
+SITES,sites,20,Illustrative development pipeline,"Bottom-up test, not real assets"
+WM,MW/site,100,Average power for illustrative project,Scenario
+HRS,hours,2,Design duration,Scenario
+FIXEDTARGET,GWh,9.45,Independent illustrative target for wins,Fixed management target for break-even exercise; does not vary with win rate
+FALT,share,0.125,Alternative assumed capacity win rate,Scenario only
+FWMWH,MWh,400,Registered DC framework capacity,"[6] §2.1.2; nominal, not guaranteed offtake"
+AC1,MWh,120,Non-equivalent full system tender lot 1,[7] §2.1.3
+AC2,MWh,100,Non-equivalent full system tender lot 2,[7] §2.1.3
+LI25,%,96.1,Lithium-ion share of installed new-storage capacity at 2025 end,"[4]; stock power mix, not 2026 net energy mix"
+MARGINBUDGET,fraction,0.2552,Prior interim rounded margin threshold,[2][3] comparative disclosed margin
