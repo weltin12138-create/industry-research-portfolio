@@ -1,5 +1,6 @@
 """Evidence-backed discovery metadata for the public portfolio. No analytics or external scripts."""
 import csv
+import geo_content
 from datetime import date
 from html import escape
 from urllib.parse import quote
@@ -76,6 +77,11 @@ def dataset_catalog(lang,canon,base,repo,standards):
                'creator':author(canon,lang),'isBasedOn':[repo+'/blob/main/'+quote(p) for p in source_files],
                'distribution':{'@type':'DataDownload','encodingFormat':'text/csv',
                                'contentUrl':canon+'assets/data-files/datasets/'+key+'.csv'}}
+        if key == geo_content.DATASET_KEY:
+            # Preserve the historic catalogue anchor and shared identity, but
+            # make the dedicated descriptive landing page the Dataset URL.
+            entry['url']=canon+geo_content.dataset_path(lang)
+            entry['sameAs']=entry['url']
         if key in CSV_LICENSE_KEYS_V1:
             entry['license']=canon+CSV_LICENSE_PATH
         datasets.append(entry)

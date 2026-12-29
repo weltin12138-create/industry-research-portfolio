@@ -6,6 +6,7 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 from html import unescape
 from site_url import site_url
+import geo_content
 from discovery import VERIFIED_HOME, GSC_META, BING_META, BAIDU_META, CSV_LICENSE_PATH, CSV_LICENSE_KEYS_V1, CC_BY_40
 ROOT=Path(__file__).resolve().parents[2]; DOCS=ROOT/'docs'; CANON=site_url()
 DATA=json.loads((ROOT/'scripts/research_site/catalog.json').read_text('utf8'))
@@ -47,9 +48,13 @@ def verify(base=None):
         dataraw=(DOCS/rootpath/'data/index.html').read_text('utf8'); entries=schema(dataraw)['mainEntity']['dataset']
         assert len(entries)==8
         assert f'href="{CC_BY_40}"' in dataraw and '../'+CSV_LICENSE_PATH+'"' in dataraw
-        assert {obj['url'].split('#dataset-')[-1] for obj in entries}==CSV_LICENSE_KEYS_V1
+        assert {obj['@id'].split('#dataset-')[-1] for obj in entries}==CSV_LICENSE_KEYS_V1
         for obj in entries:
-            anchor=obj['url'].split('#')[1]
+            anchor=obj['@id'].split('#')[1]
+            if anchor=='dataset-'+geo_content.DATASET_KEY:
+                assert obj['url']==obj['sameAs']==CANON+geo_content.dataset_path(lang)
+            else:
+                assert obj['url']==CANON+rootpath+'data/#'+anchor
             row=re.search(r'<tr\s+id="'+re.escape(anchor)+r'"[^>]*>(.*?)</tr>',dataraw,re.S)
             desc=obj['description']
             assert isinstance(desc,str) and desc==desc.strip() and 50<=len(desc)<=5000, (lang,anchor,'invalid Dataset description length')
@@ -60,6 +65,12 @@ def verify(base=None):
             rows=list(csv.DictReader(rawfile.decode('utf-8-sig').splitlines()))
             assert {unquote(urlsplit(link).path.split('/blob/main/')[1]) for link in obj['isBasedOn']}=={r['input_file'] for r in rows}
             assert obj.get('license')==CANON+CSV_LICENSE_PATH and not {'datePublished','dateModified'} & obj.keys()
+        dataset_path=geo_content.dataset_path(lang)
+        detail=(DOCS/dataset_path/'index.html').read_text('utf8')
+        assert CANON+dataset_path in ledger
+        assert schema(detail)['mainEntity']==next(x for x in entries if x['@id']==CANON+'data/#dataset-'+geo_content.DATASET_KEY)
+        assert f'id="dataset-{geo_content.DATASET_KEY}"' in dataraw and dataset_path in dataraw
+        assert f'href="{CANON+dataset_path}"' in detail
     assert all(not date for url,date in ledger.items() if '/reports/' not in url)
     print(f'{len(DATA)*2} report citations & author anchors, {len(ledger)} sitemap URLs ({sum(bool(x) for x in ledger.values())} explicit lastmod), 8 unique byte-verified CSVs in two languages; root-only verification proof. '+('Article inner HTML byte-identical to '+base if base else ''))
 if __name__=='__main__':

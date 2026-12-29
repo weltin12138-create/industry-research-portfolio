@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Offline validation for every Page, asset, chapter, chart, citation and repository download."""
 import argparse, collections, hashlib, json, re, struct
+import geo_content
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, urljoin, unquote
@@ -77,11 +78,14 @@ def verify(skip_companions=False):
                 split=re.split(r'^## (?:资料来源|Sources|References)\s*$',md,maxsplit=1,flags=re.M)
                 assert len(split)==2,(slug,lang,'bibliography split')
                 cited=re.findall(r'\[(\d+)\]',split[0])
-                actual=[x.removeprefix('#user-content-ref-') for x in h.links if x.startswith('#user-content-ref-')]
+                article = Read()
+                article.feed(re.search(r'<article class="prose"[^>]*>(.*?)</article>',f.read_text('utf8'),re.S)[1])
+                actual=[x.removeprefix('#user-content-ref-') for x in article.links if x.startswith('#user-content-ref-')]
                 assert collections.Counter(actual)==collections.Counter(cited),(slug,lang,'plain citation coverage')
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.(?:svg|png)\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
-    assert len(pages)==2*(4+len(catalog)),len(pages)
+    assert len(pages)==2*(5+len(catalog)),len(pages)
+    assert {OUT/geo_content.dataset_path(lang)/"index.html" for lang in ("en","zh")} <= set(pages)
     # Verify SEO origin and precise route, not just metadata counts.
     for f,h in pages.items():
         rel=f.relative_to(OUT).parent.as_posix()
@@ -272,6 +276,11 @@ def verify(skip_companions=False):
     if cname.exists():
         assert cname.read_text(encoding='utf-8').strip()==urlparse(DEFAULT_SITE_URL).hostname,('Unexpected GitHub Pages domain',cname)
         approved.add(cname)
+    # Sole independently approved public IndexNow ownership key for this site.
+    # Do not allow arbitrary TXT files in the publication tree.
+    indexnow_marker=OUT/'ae0f7fd105ee433c054f3d16bfedbf03.txt'
+    assert indexnow_marker.read_text(encoding='ascii')=='ae0f7fd105ee433c054f3d16bfedbf03\n',('IndexNow proof mismatch',indexnow_marker)
+    approved.add(indexnow_marker)
     unexpected={f for f in OUT.rglob('*') if f.is_file()}-approved
     assert not unexpected,('Unapproved file in publishing directory',unexpected)
     sitemap=parse(OUT/'sitemap.xml').getroot()

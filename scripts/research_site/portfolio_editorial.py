@@ -2,6 +2,7 @@
 not inferred from search metadata. Section references must resolve in each language.
 Data inventory is bounded to the approved catalog and known public file types."""
 import re
+import geo_content
 from discovery import DATA_DESCRIPTIONS, CSV_LICENSE_PATH, CC_BY_40
 import json
 from pathlib import Path
@@ -54,7 +55,7 @@ def guides(base):
                 else: allrows[slug]['take'].append((int(sec),zh,en))
     return allrows
 
-def report_guide(r,lang,heads,records):
+def report_guide(r,lang,heads,records,body):
     i=int(lang=='en'); text=lambda z,a:(z,a)[i]
     d=records[r['slug']]
     assert len(d['take'])==3 and len(d['method'])==2,r['slug']
@@ -62,7 +63,19 @@ def report_guide(r,lang,heads,records):
     items=[]
     for n,zh,en in d['take']:
         anc,lab=indexes[n]
-        items.append(f'<li><span>{escape(text(zh,en))}</span> <a href="#{escape(anc)}" aria-label="{escape(text("查看依据：","Read evidence: ")+lab)}">{text("见第","§ ")}{n:02d}{text("节","")}</a></li>')
+        refinement=geo_content.FINDINGS.get(r['slug'])
+        item_id=''; sources=''
+        if refinement and refinement[0]==n:
+            _,zh,en,refnums=refinement
+            item_id=' id="key-finding"'
+            for number in refnums:
+                anchor='user-content-ref-'+str(number)
+                assert f'id="{anchor}"' in body, (r['slug'],lang,anchor)
+                sources+=f' <a href="#{anchor}" aria-label="{text("资料来源","Source")} {number}">[{number}]</a>'
+            if r['slug'] in geo_content.ORIGINAL_MIRRORS:
+                url,z,a=geo_content.ORIGINAL_MIRRORS[r['slug']]
+                sources+=f' <a href="{escape(url)}">{escape(text(z,a))}</a>'
+        items.append(f'<li{item_id}><span>{escape(text(zh,en))}</span> <a href="#{escape(anc)}" aria-label="{escape(text("查看依据：","Read evidence: ")+lab)}">{text("见第","§ ")}{n:02d}{text("节","")}</a>{sources}</li>')
     from datetime import date
     updated=date.fromisoformat(r.get('updated_on','2026-12-25'))
     updated_label=(f'{updated.year}年{updated.month}月{updated.day}日' if not i else f'{updated.day} {updated:%B %Y}')
@@ -116,6 +129,8 @@ def data_catalog(lang,root,base,out,catalog,inds,doc,source_log,public_file):
         association=' · '.join(f'<a href="{esc(root+doc(lang,s))}">{esc(by[s]["short"][i])}</a>' for s in slugs.split())
         anchor=f' id="dataset-{esc(path.stem)}"' if kind=='standard' else ''
         desc=f'<small>{esc(DATA_DESCRIPTIONS[path.stem][i])}</small>' if kind=='standard' else ''
+        if kind=='standard' and path.stem==geo_content.DATASET_KEY:
+            desc+=f'<small><a href="{esc(root+geo_content.dataset_path(lang))}">{text("字段、复算示例及资料来源","Fields, worked example and sources")}</a></small>'
         rows.append(f'<tr{anchor} data-asset data-sector="{esc(sector)}" data-topics="{esc(slugs)}" data-kind="{kind}"><th scope="row"><span>{esc(label)}</span><small>{esc(path.name)}</small>{desc}</th><td>{association}</td><td>{esc(KIND[kind][i])}</td><td><a download="{esc(path.name)}" href="{esc(href)}" aria-label="{esc(text("下载：","Download: ")+label+" · "+path.name)}">{text("下载","Download")}</a></td></tr>')
     note=(f'<p id="standardized-csv-license">{text("八张标准化 CSV 中，Weltin Shao 的原创编排和注释采用","For the eight standardized CSVs, Weltin Shao’s original arrangement and annotations are licensed under")} '
           f'<a href="{CC_BY_40}">CC BY 4.0</a>{text("；第三方数据仍适用原条款。",". Third-party data retain their original terms.")} '
