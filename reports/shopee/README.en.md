@@ -6,15 +6,14 @@ Data as of: December 2026
 
 Keywords: E-commerce · Gross merchandise value · Platform ads · Pickup logistics · Membership · Order economics
 
-[中文](README.md) · [Download PDF](output/shopee-report-en.pdf) · [Data and model workbook](output/shopee-model.xlsx)
+[中文](README.md) · [Download PDF](output/shopee-report-en.pdf) · [Main model workbook](output/shopee-model.xlsx) · [Supplemental calculations (Shopee sheet)](../../output/Batch11-decision-clarifications.xlsx)
 
 ## 01 More orders and spending patterns
 
-Shopee serves markets across Southeast Asia, Taiwan and Brazil. Its combined multi-market reporting disclosed gross merchandise value (GMV) of US$39.7 billion and about 4.5 billion gross orders in Q3 2026, up 23.3% and 25.5% year on year. Based on the rounded totals, GMV per order edged down from approximately US$8.94 to US$8.82. Orders grew faster than merchandise value. Smaller purchases still require payment processing, handling and delivery, which matters for platform economics. [1][3][6]
+Shopee serves markets across Southeast Asia, Taiwan and Brazil. Its combined multi-market reporting disclosed gross merchandise value (GMV) of US\$39.7 billion and about 4.5 billion gross orders in Q3 2026, up 23.3% and 25.5% year on year. Based on the rounded totals, GMV per order edged down from approximately US\$8.94 to US\$8.82. Orders grew faster than merchandise value. Smaller purchases still require payment processing, handling and delivery, which matters for platform economics. [1][3][6]
 
 ### Orders and merchandise value
-
-Unit: Gross orders in billions; GMV in US$ billion; per-order value in US$
+Unit: Gross orders in billions; GMV in US\$ billion; per-order value in US\$
 
 | Metric | 2025 Q3 | 2026 Q2 | 2026 Q3 |
 | --- | --- | --- | --- |
@@ -28,11 +27,10 @@ Management reported that new average monthly active buyers grew more than 50% ye
 
 ## 02 Three layers of monetisation
 
-Core marketplace revenue mainly comprises transaction-based fees and advertising. Value-added service revenue relates principally to logistics, while sales of goods follow the applicable product revenue recognition basis. Shopee reported segment revenue of US$6.070 billion and marketplace revenue of US$5.324 billion in Q3. Platform services, fulfilment-related revenue and merchandise sales therefore need to be examined separately. [1]
+Core marketplace revenue mainly comprises transaction-based fees and advertising. Value-added service revenue relates principally to logistics, while sales of goods follow the applicable product revenue recognition basis. Shopee reported segment revenue of US\$6.070 billion and marketplace revenue of US\$5.324 billion in Q3. Platform services, fulfilment-related revenue and merchandise sales therefore need to be examined separately. [1]
 
 ### Services and goods within segment revenue
-
-Unit: US$ million; Shopee segment
+Unit: US\$ million; Shopee segment
 
 | Revenue component | 2025 Q3 | 2026 Q3 |
 | --- | --- | --- |
@@ -44,14 +42,13 @@ Unit: US$ million; Shopee segment
 
 Source: [1] Marketplace and segment revenue; calculated residuals
 
-Marketplace revenue rose from approximately 11.73% to 13.41% of GMV. This is a blended monetisation measure covering transaction fees, advertising, logistics and other services. Actual commission on a merchant order depends on the market, category and applicable fee schedule. Core marketplace revenue increased by approximately US$1.545 billion, whereas value-added services revenue was broadly unchanged. Most service revenue growth was therefore in the category containing fees and ads. [1]
+Marketplace revenue rose from approximately 11.74% to 13.41% of GMV. This blended measure uses rounded GMV disclosures and includes transaction fees, advertising, logistics and other services. A merchant’s commission must instead be calculated using the applicable market, category and fee schedule. Core marketplace revenue increased about US\$1.545bn while value-added services revenue was broadly unchanged; most additional service revenue came from the category containing fees and advertising. [1]
 
 ## 03 Advertising and membership
 
 Management reported more than 35% year-on-year growth in ad-paying sellers, about 13% higher average seller ad spend and more than 55% growth in ad revenue. Sellers pay for exposure and the prospect of incremental transactions. A useful measure is the additional orders generated and whether sellers continue paying. Ads may also capture transactions that would have occurred organically, reducing the true return relative to attributed sales. [4]
 
 ### Paid-service indicators reported by management
-
 Unit: Year-on-year change or period-end count; Q3 2026
 
 | Measure | Reported value |
@@ -72,7 +69,6 @@ ShopeeVIP operates across markets, and management described higher spending afte
 Shopee offers different service tiers, from instant delivery to economical shipping and pickup. Management reported that buyer self-collection exceeded 30% of Q3 orders in Singapore and 15% in Malaysia. In Indonesia, economy shipping accounted for over half of orders, at cost per order more than 20% below the local platform average. These options broaden the cost and speed trade-off for small purchases. [4]
 
 ### Low-cost fulfilment in selected markets
-
 Unit: Management disclosure; Q3 2026
 
 | Market | Local adoption |
@@ -83,17 +79,16 @@ Unit: Management disclosure; Q3 2026
 
 Source: [4] Management earnings remarks
 
-Shopee’s reported service cost increased from US$2.535 billion to US$3.469 billion, up 36.8%, faster than gross orders. Sea attributed cost growth to logistics volume and investment in capability. Local delivery savings can improve regional economics, but operators still need to track delivery times, collection success, returns and total cost by route to determine whether savings exceed the investment in collection points and operations. [1][4]
+Shopee’s reported service cost increased from US\$2.535 billion to US\$3.469 billion, up 36.8%, faster than gross orders. Sea attributed cost growth to logistics volume and investment in capability. Local delivery savings can improve regional economics, but operators still need to track delivery times, collection success, returns and total cost by route to determine whether savings exceed the investment in collection points and operations. [1][4]
 
-Singapore and Malaysia show different self-collection penetration. Assess access to neighbourhood or commercial pickup points, customers’ ability to collect in their own time and the full handling cost within each market. Indonesia’s economy-shipping result is a separate local service tier; evaluate its routes, carrier arrangements and delivery times. Do not average these local figures into a single cost-saving rate for Brazil, Taiwan or the wider group. [4][6]
+Singapore and Malaysia disclose the share of orders collected by buyers. Indonesia discloses economy-shipping adoption and its cost per order relative to the local average. These are not three market-level savings rates. Before adding pickup points, compare similar routes in the same city on delivery, handling and returns cost per successfully fulfilled order, alongside delivery time. Singapore’s pickup share does not estimate profits in any other market. [4][6]
 
 ## 05 Earnings per gross order
 
-Shopee’s segment revenue rose from US$4.295 billion to US$6.070 billion and segment operating income from US$110 million to US$155 million. Using reported gross orders, Q3 2026 generated around US$1.349 in segment revenue, US$0.928 in cost of revenue and US$0.318 in marketing per gross order. After other segment operating expenses, approximately US$0.035 per order remained as operating income. [1][3]
+Shopee’s segment revenue rose from US\$4.295 billion to US\$6.070 billion and segment operating income from US\$110 million to US\$155 million. Using reported gross orders, Q3 2026 generated around US\$1.349 in segment revenue, US\$0.928 in cost of revenue and US\$0.318 in marketing per gross order. After other segment operating expenses, approximately US\$0.035 per order remained as operating income. [1][3]
 
 ### Revenue and operating income per gross order
-
-Unit: US$ per gross order; calculated from rounded counts
+Unit: US\$ per gross order; calculated from rounded counts
 
 | Item | 2025 Q3 | 2026 Q3 |
 | --- | --- | --- |
@@ -106,18 +101,12 @@ Unit: US$ per gross order; calculated from rounded counts
 
 Source: [1][3] Segment information and gross orders; author calculations
 
-These amounts spread the segment’s full revenues and costs, including merchandise, advertising and logistics activities, over total platform gross orders. They are measures of aggregate operating intensity. Segment operating margin stayed at roughly 2.56% while operating income per gross order rose modestly. Scaling orders also increased marketing expenditure. Further improvement depends on monetisation and logistics efficiency continuing to cover acquisition costs. [1]
+These figures spread all segment revenue and costs, including goods, ads and logistics, over gross orders. Segment operating margin was about 2.56% in both periods. US\$0.035 is average segment operating income per gross order; it is not marginal order contribution, post-tax income or cash. For a local promotion, assess the net revenue, discounts and direct fulfilment costs of incremental orders separately. The cross-market average provides context only. [1]
 
 ### Year-on-year increase in per-order operating measures
+Unit: US\$ per gross order; Q3 2025 to Q3 2026
 
-Unit: US$ per gross order; Q3 2025 to Q3 2026
-
-| Measure | Value |
-| --- | --- |
-| Segment revenue | 0.156 |
-| Cost of revenue | 0.088 |
-| Sales and marketing | 0.07 |
-| Segment operating income | 0.004 |
+![Year-on-year increase in per-order operating measures](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1][3] Reported gross orders and segment amounts; metrics shown separately, not additive
 
@@ -126,8 +115,7 @@ Source: [1][3] Reported gross orders and segment amounts; metrics shown separate
 Regional competitors include Lazada. Alibaba adopted a new segment structure in the June 2026 quarter, reporting international e-commerce within its broader e-commerce group. In the September quarter, international e-commerce revenue declined about 8%, to RMB25.723 billion from a restated RMB27.879 billion. This category spans several brands and markets. The results offer a comparison of business direction; market shares or Lazada-specific profitability require comparable market and product-level evidence. [5]
 
 ### Sea group operating and investment cash movements
-
-Unit: US$ million; nine months ended 30 September
+Unit: US\$ million; nine months ended 30 September
 
 | Item | 2025 | 2026 |
 | --- | --- | --- |
@@ -137,15 +125,14 @@ Unit: US$ million; nine months ended 30 September
 
 Source: [1] Consolidated nine-month cash-flow statement
 
-Sea’s investing cash outflow of US$5.629 billion in the first nine months of 2026 was driven principally by a US$4.446 billion increase in credit-business receivables and US$1.042 billion in property and equipment purchases, among other items. Group operating cash inflow rose from US$3.548 billion to US$4.065 billion. Monee and other operations also affect group liquidity. Assess Shopee’s logistics capacity through warehouse utilisation, order density, delivery routes and realised fulfilment savings, with group investment spending interpreted separately. [1]
+Sea’s investing cash outflow of US\$5.629 billion in the first nine months of 2026 was driven principally by a US\$4.446 billion increase in credit-business receivables and US\$1.042 billion in property and equipment purchases, among other items. Group operating cash inflow rose from US\$3.548 billion to US\$4.065 billion. Monee and other operations also affect group liquidity. Assess Shopee’s logistics capacity through warehouse utilisation, order density, delivery routes and realised fulfilment savings, with group investment spending interpreted separately. [1]
 
 ## 07 Thresholds for marketing and logistics investment
 
-Start with actual Q3 segment operating income of US$155.421 million and approximately 4.5 billion gross orders. Assume the platform incurs an additional US$0.02 of marketing costs per gross order, leaving volume, revenue and other costs unchanged. This incurs US$90 million. A separate fulfilment initiative covering 10% of orders with US$0.15 savings per eligible order would save US$67.5 million. Both cost assumptions are illustrative.
+Start with actual Q3 segment operating income of US\$155.421 million and approximately 4.5 billion gross orders. Assume the platform incurs an additional US\$0.02 of marketing costs per gross order, leaving volume, revenue and other costs unchanged. This incurs US\$90 million. A separate fulfilment initiative covering 10% of orders with US\$0.15 savings per eligible order would save US\$67.5 million. Both cost assumptions are illustrative.
 
 ### Operating-income sensitivity
-
-Unit: US$ million; fixed order volume; Q3 2026 actual baseline and author scenarios
+Unit: US\$ million; fixed order volume; Q3 2026 actual baseline and author scenarios
 
 | Case | Segment operating income | Change |
 | --- | --- | --- |
@@ -156,7 +143,14 @@ Unit: US$ million; fixed order volume; Q3 2026 actual baseline and author scenar
 
 Source: [1] Author scenarios using reported profit and order volume
 
-If both occurred, segment operating income would decline to approximately US$132.9 million. At US$0.15 savings per eligible order, offsetting the additional marketing bill requires coverage of at least 13.33%, or roughly 600 million gross orders. If promotion also adds users and orders, include incremental net revenue, fulfilment and subsequent purchases in the model. The cost threshold provides a starting point for coordinating growth and earnings objectives.
+Together these measures add US\$22.5m in net cost, leaving about US\$132.9m of segment operating income. Across 4.5bn gross orders, if US\$0.15 in net savings is actually realised per qualifying order, and no new fixed operating costs arise, at least 600m orders must qualify (13.33%); at 10% actual coverage, savings must reach US\$0.20 each. Actual qualifying orders × net saving per order must be at least US\$90m plus incremental fixed operating costs not already included in that saving. Measure against comparable routes or fulfilment alternatives to avoid double-counting. Singapore’s above-30% pickup share is local adoption, not this cross-market threshold. Assess site capital outlays separately for cash payback; operating income includes applicable depreciation and other accounting costs, not all capital expenditure upfront.
+
+### Segment operating income under the promotion and logistics scenarios
+Unit: US\$ million; actual Q3 2026 segment baseline followed by scenarios
+
+![Segment operating income under the promotion and logistics scenarios](assets/reviewed-exhibit-02.en.svg)
+
+Source: Sensitivity table; [1] for the baseline, author assumptions for marketing costs and fulfilment savings.
 
 ## 08 Indicators for the next phase
 
@@ -165,8 +159,7 @@ Shopee’s scale gains show up in order growth, a larger purchasing base and hig
 For sellers, assess incremental orders from a campaign, the effect of returns and vouchers on net settlement, and the durability of sales when the campaign ends. For fulfilment, compare delivery costs, punctuality and complaints across service speeds for similar routes in the same market. Expanding coverage is more defensible when customers and sellers choose economical services voluntarily without deteriorating service quality. Track spending and benefits costs separately for new and retained members.
 
 If merchant ads deliver sustained incremental orders, economical shipping raises per-order contribution and marketing supports repeat purchase, more of the transaction growth can flow into operating income. If basket values continue to decline while acquisition and logistics costs rise, prioritise profitable categories and local markets, adjusting membership benefits, advertising and warehouse spending according to measurable payback. Track financing-business credit costs and cash separately when interpreting Sea’s overall economics.
-
-## Scope and methodology
+## Scope and assumptions
 
 This report examines Shopee’s multi-market business spanning Southeast Asia, Taiwan and Brazil. The Shopee segment is a combined cross-market disclosure in USD, separately from the Sea group; it is not Southeast Asia-only earnings or GMV. Local examples for Singapore, Malaysia and Indonesia retain their respective perimeters. Rounded orders and GMV make per-order measures approximate. Alibaba international e-commerce is a multi-brand category; scenarios are illustrative.
 

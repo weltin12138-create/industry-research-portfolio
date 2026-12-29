@@ -6,14 +6,13 @@ Data as of: December 2026
 
 Keywords: Enterprise software · Feishu and Lark · Volcano Engine · Model services · Digital advertising · Customer renewal
 
-[中文](README.md) · [Download PDF](output/bytedance-enterprise-report-en.pdf) · [Data and model workbook](output/bytedance-enterprise-model.xlsx)
+[中文](README.md) · [Download PDF](output/bytedance-enterprise-report-en.pdf) · [Main model workbook](output/bytedance-enterprise-model.xlsx) · [Supplemental calculations (Matured_Orders; Upgrade_Baseline sheets)](../../output/batch12-reader-response-scenarios.xlsx)
 
 ## 01 Three distinct business budgets
 
 In mainland China, Wumart moved store-inspection updates from group chats into Feishu forms so head office could consolidate and follow up on them. [4] In Singapore, Lark’s annual pricing schedule states a subscription per employee seat. [2] These facts describe two sides of a collaboration purchase: the store seeks a clearer workflow, while procurement pays a software subscription. ByteDance also offers model and advertising services. Those purchases buy computation and ad delivery, respectively, so the case for repeat spending requires different evidence. [1][5][6][7]
 
 ### Three purchasing paths through ByteDance’s enterprise portfolio
-
 Unit: product and billing basis
 
 | Buyer | Product and market example | Return to validate |
@@ -28,49 +27,41 @@ These products can appear in one procurement plan without belonging to the same 
 
 ## 02 What a collaboration seat buys
 
-Lark’s Singapore site quotes pre-tax US dollar prices. On annual billing, Basic lists at US$6 per person per month and Pro at US$12. For 120 seats held all year, subscriptions alone would cost US$8,640 or US$17,280. Google’s public US dollar schedule lists Workspace Business Starter and Business Standard at US$84 and US$168 per user per year on a fixed term. Annualising prices makes budgets comparable; storage, approvals, migration requirements and contract deliverables need a separate feature check. [2][3] Both are presented as public international software prices in US dollars, not as a Singapore buyer’s final invoice in local currency.
+Lark’s Singapore site quotes pre-tax US dollar prices. On annual billing, Basic lists at US\$6 per person per month and Pro at US\$12. For 120 seats held all year, subscriptions alone would cost US\$8,640 or US\$17,280. Google’s public US dollar schedule lists Workspace Business Starter and Business Standard at US\$84 and US\$168 per user per year on a fixed term. Annualising prices makes budgets comparable; storage, approvals, migration requirements and contract deliverables need a separate feature check. [2][3] Both are presented as public international software prices in US dollars, not as a Singapore buyer’s final invoice in local currency.
 
 ### Annual list-price cost for 120 seats
-
 Unit: USD/year before tax and implementation
 
-| Measure | Value |
-| --- | --- |
-| Lark Basic | 8,640 |
-| Lark Pro | 17,280 |
-| Workspace Starter | 10,080 |
-| Workspace Standard | 20,160 |
+![Annual list-price cost for 120 seats](assets/reviewed-exhibit-01.en.svg)
 
 Source: Lark Singapore annual pricing [2], Google standard USD annual terms [3]; 120 seats are illustrative.
 
-A lower seat price does not guarantee lower cost per user who completes useful work. An organisation might license 120 people but have only 80 regular participants in the workflow. Lark Pro would then cost US$144 a year per purchased seat and US$216 per regular participant. For occasional readers, check which permitted access options the plan actually offers before assuming every role needs the most expensive tier.
+A lower seat price does not guarantee lower cost per user who completes useful work. An organisation might license 120 people but have only 80 regular participants in the workflow. Lark Pro would then cost US\$144 a year per purchased seat and US\$216 per regular participant. For occasional readers, check which permitted access options the plan actually offers before assuming every role needs the most expensive tier.
 
 ## 03 Testing renewal value through a store workflow
 
 A Feishu-published Wumart case describes a concrete change. Store managers previously sent inspection photos and updates into group chats, leaving head office to sift through messages. Standardised forms subsequently fed a shared table with progress tracking and reminders for incomplete tasks. The direct change was to the collection and retrieval of information. A buyer can test it by measuring time to close, follow-up messages, missed reports and rework in the same stores before expanding. [4] A Singapore retailer considering a similar workflow would need fresh observations of local tools, responsibilities and working weeks. The USD upgrade scenario below does not borrow staffing or cost assumptions from Wumart.
 
 ### How much usable time an upgrade must release
-
 Unit: USD and minutes/person/week; illustrative
 
 | Measure | Value | Method |
 | --- | --- | --- |
-| Subscription increment | US$8,640 | 120 seats × 12 months × US$6 |
-| First-year configuration | US$3,000 | Illustrative one-off |
+| Subscription increment | US\$8,640 | 120 seats × 12 months × US\$6 |
+| First-year configuration | US\$3,000 | Illustrative one-off |
 | Regular users / working weeks | 80 / 48 | Benefits require actual use |
-| Realisable share / hourly cost | 50% / US$25 | Only time productively redeployed counts |
+| Realisable share / hourly cost | 50% / US\$25 | Only time productively redeployed counts |
 | Steady-state / first-year threshold | 10.8 / 14.55 min | Minutes saved per regular user per week |
 
 Source: Lark list prices [2]; other values are illustrative. See Seats worksheet.
 
-At eight minutes saved per regular user per week, the change frees 512 hours annually. If half can be redeployed, that time is worth US$6,400, below the annual upgrade premium. At sixteen minutes the usable benefit is US$12,800, leaving US$1,160 after the first-year premium and configuration cost. Renewal turns on incremental benefits versus the incumbent workflow, not login counts. Wumart illustrates the kind of workflow to measure; its case supplies none of the assumed savings.
+The upgrade premium compares Pro with an organisation already using Basic. If Basic handles inspections, moving the same workflow to Pro generates no additional saving. Identify a Pro-only entitlement or a binding Basic limit, then compare usable Basic and Pro in the same stores to measure upgrade-only time savings. Eight incremental minutes per active user per week frees 512 annual hours; valuing 50% as redeployable at US\$25/hour yields US\$6,400. Sixteen minutes yields US\$12,800 and a US\$1,160 first-year benefit. The 14.55-minute first-year hurdle values redeployable time, not cash payroll savings. Benefits are lower if spending cannot be eliminated or staff time cannot be put to productive use. [2]
 
 ## 04 How a model workload turns into an invoice
 
 Volcano Engine is ByteDance’s enterprise technology platform in China; Ark offers access to models. [1] Take one specific tier for online inference with Doubao Seed-1.8: an input of up to 32 thousand tokens and an output longer than 0.2 thousand tokens costs RMB0.80 per million uncached input tokens and RMB8 per million output tokens. A token is a unit of text processed by the model. Shorter outputs, batch jobs and cache hits have different prices, so a quote needs to specify the model, tier and workload. [5]
 
 ### Token charges for an illustrative feedback-processing task
-
 Unit: RMB; 100,000 tasks per month
 
 | Component | Per call | Price/million tokens | Monthly cost, no retries |
@@ -88,7 +79,6 @@ Inputs are twenty times longer than outputs in this workload, yet the input bill
 For a business organising after-sales feedback, the output worth buying is an accepted record that the operations team can use. Suppose there are 100,000 tasks a month and 5% need one additional identical-length call. The monthly model bill rises from RMB1,200 to RMB1,260. If 8% of tasks also need four minutes of review, at RMB60 per staff hour the review bill is RMB32,000.
 
 ### How human review changes cost per accepted output
-
 Unit: RMB/month, before tax
 
 | Cost item | Assumption or volume | Result |
@@ -104,10 +94,9 @@ Holding other assumptions constant, increasing retries from 5% to 15% adds only 
 
 ## 06 Advertising buys delivery, not guaranteed sales
 
-Mainland China’s Ocean Engine offers marketplace brand advertising, lead generation and promotion for local merchants. TikTok for Business serves advertisers internationally. TikTok Ads Manager sets separate daily budget thresholds: more than US$50 when a campaign-level budget is set and more than US$20 at ad-group level. These are delivery settings, not the price of an impression or a promise of sales. Use local account terms, measurement conventions and invoices for comparisons across markets. [1][6][7]
+Mainland China’s Ocean Engine offers marketplace brand advertising, lead generation and promotion for local merchants. TikTok for Business serves advertisers internationally. TikTok Ads Manager sets separate daily budget thresholds: more than US\$50 when a campaign-level budget is set and more than US\$20 at ad-group level. These are delivery settings, not the price of an impression or a promise of sales. Use local account terms, measurement conventions and invoices for comparisons across markets. [1][6][7]
 
 ### Three records can describe the same order
-
 Unit: by transaction party
 
 | Record | Meaning | Use |
@@ -122,28 +111,22 @@ A purchase can be attributed to an ad even when the shopper would have bought an
 
 ## 07 Allocate media budgets against incremental retained orders
 
-For an illustrative Singapore merchant, suppose an actual campaign costs S$3,000 and each retained order contributes S$15 after merchandise, fulfilment, payment and platform fees. The campaign needs 200 incremental retained orders to cover media spending. The denominator is neither sales value nor the number of impressions. This local-currency example does not turn TikTok’s US dollar budget thresholds into revenue.
+For an illustrative Singapore merchant, suppose an actual campaign costs S\$3,000 and each retained order contributes S\$15 after merchandise, fulfilment, payment and platform fees. The campaign needs 200 incremental retained orders to cover media spending. The denominator is neither sales value nor the number of impressions. This local-currency example does not turn TikTok’s US dollar budget thresholds into revenue.
 
 ### Three incremental outcomes from the same media spend
+Unit: SGD; contribution after S\$3,000 media spending
 
-Unit: SGD; contribution after S$3,000 media spending
-
-| Measure | Value |
-| --- | --- |
-| 150 incremental orders | -750 |
-| 200 incremental orders | 0 |
-| 280 incremental orders | 1,200 |
+![Three incremental outcomes from the same media spend](assets/reviewed-exhibit-02.en.svg)
 
 Source: Illustrative assumptions and calculations, Ad_Lift worksheet.
 
-If a dashboard credits 320 orders but a control group suggests only 150 incremental retained orders, the attributed count implies a S$1,800 surplus, while the incremental view shows a S$750 loss. Small merchants may need several comparable periods or regions and should retain a range around their estimate. Give priority to campaigns that cover their incremental cost under a conservative reading, not simply those with the largest dashboard totals.
+If the dashboard attributes 320 orders, first reconcile them to retained orders after the same refund observation window as the control-adjusted 150 incremental retained orders. Only if all 320 are retained and contribution is S\$15 each does the attributed calculation yield S\$1,800 versus a control-adjusted loss of S\$750, a S\$2,550 gap. If the 320 include immature or returned orders, S\$1,800 is only an upper bound and the gap is not clean attribution bias. Match order maturity, retention definitions and contribution before comparing equivalent periods or regions. See supplemental Matured_Orders.
 
 ## 08 Three different renewal decisions
 
 For collaboration software, ask whether the old workflow can actually be retired. Duplicate entry and parallel licences can erase gains; start with a frequent process that has a clear owner. For model services, use one task set and acceptance standard to compare calls, review costs and latency, retaining samples and exports that make switching possible. For advertising, reallocate on shorter cycles, preserve control groups and record stockouts or temporary discounts that could explain an unusual result.
 
 ### Minimum evidence for each purchasing decision
-
 Unit: by purchasing decision
 
 | Budget | Approve initial test | Approve expansion |
@@ -160,9 +143,8 @@ These services can be bought and exited separately. A longer collaboration contr
 
 ByteDance’s enterprise products embody three distinct businesses. Feishu and Lark embed value in repeated employee workflows; renewal depends on whether useful improvements cover the licence premium. Ark divides model capacity into metered calls, but quality and review costs can matter more to a buyer than the API bill. Ocean Engine and TikTok for Business turn content reach into purchasable media, while a merchant’s return depends on incremental retained orders. Digital distribution connects the three; the reason customers pay again differs. [1][2][5][6][7]
 
-In the illustrative cases, the first-year software upgrade needs 14.55 minutes saved per regular user per week; a two-point rise in human review costs RMB7,880 more than a ten-point rise in retries; and the media campaign needs 200 incremental retained orders to break even. Each threshold can be replaced with the buyer’s own numbers. Public renewal evidence, sustained adoption across departments or independently controlled repeat-purchase results would support stronger conclusions about growth quality. Until then, a reproducible purchasing decision is more useful than an unsupported breakdown of group revenue.
-
-## Scope and methodology
+Each purchasing decision has its own break-even test. In the examples, a first-year seat upgrade needs 14.55 minutes saved per active user each week; in the mainland model-service pilot, moving the review rate from 8% to 10% adds RMB8,000 per month, versus RMB120 for moving retries from 5% to 15%; in Singapore, S\$3,000 of advertising needs 200 incremental retained orders. Work logs, reviewed samples and holdout orders can therefore update three separate budgets without combining dissimilar currencies or returns.
+## Scope and assumptions
 
 This report uses public product terms, list prices and customer cases. Amounts are calculated from the buyer’s perspective; group and product-line revenue are not estimated. Models exclude taxes, financing and currency translation. Mainland model costs are expressed in RMB, Singapore merchant advertising scenarios in SGD, and the international software comparison at published USD list prices.
 

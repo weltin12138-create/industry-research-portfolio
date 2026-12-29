@@ -510,6 +510,7 @@ def build():
             md=(srcdir/t(lang,'README.md','README.en.md')).read_text(encoding='utf-8-sig')
             r['_titles'].append(re.search(r'^# (.+)$',md,re.M).group(1))
             corpus=re.sub(r'https?://[^\s)>]+',' ',md)
+            if r.get('literal_dollars'): corpus=corpus.replace(r'\$', '$')
             r['_searchtexts'].append(' '.join(corpus.split()))
             r['_keywords'].append(re.search(r'^(?:关键词[:：]|Keywords:).+$',md,re.M).group(0))
         cred=json.loads((srcdir/'assets/cover-photo-license.json').read_text(encoding='utf-8-sig'))

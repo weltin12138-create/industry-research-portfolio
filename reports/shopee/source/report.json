@@ -1,0 +1,739 @@
+{
+  "slug": "shopee",
+  "author": "Weltin Shao",
+  "cutoff_date": "2026-12-25",
+  "industry_zh": "区域与跨市场电商",
+  "industry_en": "Regional and cross-market e-commerce",
+  "title_zh": "Shopee跨市场的平台收入与履约经济性",
+  "title_en": "Shopee Across Markets: Platform Revenue and Fulfilment Economics",
+  "keywords_zh": [
+    "电子商务",
+    "交易总额",
+    "平台广告",
+    "自提物流",
+    "会员服务",
+    "订单经济性"
+  ],
+  "keywords_en": [
+    "E-commerce",
+    "Gross merchandise value",
+    "Platform ads",
+    "Pickup logistics",
+    "Membership",
+    "Order economics"
+  ],
+  "color": "#B04F29",
+  "pale": "#F9E7DB",
+  "cover": "assets/cover-photo.jpg",
+  "cover_credit_zh": "封面：5 Science Park Drive (Shopee), Singapore (2025) - img 03.jpg，Chainwit.，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；https://commons.wikimedia.org/wiki/File:5_Science_Park_Drive_(Shopee),_Singapore_(2025)_-_img_03.jpg。等比裁剪及缩放。2025年新加坡Shopee总部建筑实拍。",
+  "cover_credit_en": "Cover: 5 Science Park Drive (Shopee), Singapore (2025) - img 03.jpg; Chainwit.; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); https://commons.wikimedia.org/wiki/File:5_Science_Park_Drive_(Shopee),_Singapore_(2025)_-_img_03.jpg. Aspect-ratio crop and resizing. Shopee head office, Singapore, 2025.",
+  "sections": [
+    {
+      "heading_zh": "订单增长与消费金额",
+      "heading_en": "More orders and spending patterns",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Shopee在东南亚、台湾与巴西等市场运营。2026年第三季度，Shopee跨市场合计公布商品交易总额（GMV）397亿美元，总订单约45亿笔，分别同比增长23.3%和25.5%。按披露约数计算，每笔订单对应的交易额从上年同期约8.94美元降至8.82美元。订单增长快于交易金额，是本期平台经营的一个重要背景：平台可以吸引更多购买，但较小的订单仍需经过支付、分拣和交付。[1][3][6]",
+          "en": "Shopee serves markets across Southeast Asia, Taiwan and Brazil. Its combined multi-market reporting disclosed gross merchandise value (GMV) of US$39.7 billion and about 4.5 billion gross orders in Q3 2026, up 23.3% and 25.5% year on year. Based on the rounded totals, GMV per order edged down from approximately US$8.94 to US$8.82. Orders grew faster than merchandise value. Smaller purchases still require payment processing, handling and delivery, which matters for platform economics. [1][3][6]"
+        },
+        {
+          "type": "table",
+          "title_zh": "订单规模与交易价值",
+          "title_en": "Orders and merchandise value",
+          "unit_zh": "订单：十亿笔；GMV：十亿美元；单笔：美元",
+          "unit_en": "Gross orders in billions; GMV in US$ billion; per-order value in US$",
+          "headers_zh": [
+            "指标",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Metric",
+            "2025 Q3",
+            "2026 Q2",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "GMV",
+              "32.2",
+              "38.3",
+              "39.7"
+            ],
+            [
+              "总订单",
+              "3.6",
+              "4.2",
+              "4.5"
+            ],
+            [
+              "GMV/总订单",
+              "8.94",
+              "9.12",
+              "8.82"
+            ]
+          ],
+          "rows_en": [
+            [
+              "GMV",
+              "32.2",
+              "38.3",
+              "39.7"
+            ],
+            [
+              "Gross orders",
+              "3.6",
+              "4.2",
+              "4.5"
+            ],
+            [
+              "GMV per gross order",
+              "8.94",
+              "9.12",
+              "8.82"
+            ]
+          ],
+          "source_zh": "[1][2][3] 季度运营摘要；作者按披露约数计算",
+          "source_en": "[1][2][3] Quarterly highlights; calculations using reported rounded totals"
+        },
+        {
+          "type": "p",
+          "zh": "公司在业绩会上披露，新月均活跃买家同比增加超过50%，全部月均活跃买家同比增加20%。这反映新增购买者和交易规模在扩大。对消费者而言，低金额订单往往更在意配送费和等待时间；对商家，订单扩展只有在扣除平台费、广告、货品及发货成本后仍能带来收益，才有持续投入的基础。[4]",
+          "en": "Management reported that new average monthly active buyers grew more than 50% year on year and total average monthly active buyers grew 20%. The purchasing base was expanding. Delivery charges and waiting time can matter disproportionately for a small order. Sellers, in turn, need sufficient realised proceeds after platform fees, advertising, product and fulfilment costs to continue acquiring orders. [4]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "平台收入的三项构成",
+      "heading_en": "Three layers of monetisation",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Shopee的核心平台收入主要来自按交易收取的费用及广告收入；增值服务收入主要与物流有关；自营商品销售则按适用的会计口径确认商品收入。Sea披露Shopee第三季度分部收入60.70亿美元，其中市场平台收入53.24亿美元。因此，一个有效的收入结构分析，应将平台服务、履约相关收入和自营商品收入分别考虑。[1]",
+          "en": "Core marketplace revenue mainly comprises transaction-based fees and advertising. Value-added service revenue relates principally to logistics, while sales of goods follow the applicable product revenue recognition basis. Shopee reported segment revenue of US$6.070 billion and marketplace revenue of US$5.324 billion in Q3. Platform services, fulfilment-related revenue and merchandise sales therefore need to be examined separately. [1]"
+        },
+        {
+          "type": "table",
+          "title_zh": "从分部收入提取服务收入与自营商品",
+          "title_en": "Services and goods within segment revenue",
+          "unit_zh": "百万美元；分部口径",
+          "unit_en": "US$ million; Shopee segment",
+          "headers_zh": [
+            "收入项目",
+            "2025 Q3",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Revenue component",
+            "2025 Q3",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "市场平台收入合计",
+              "3,778.7",
+              "5,324.0"
+            ],
+            [
+              "其中核心平台（差额测算）",
+              "3,055.1",
+              "4,599.6"
+            ],
+            [
+              "其中增值服务",
+              "723.6",
+              "724.4"
+            ],
+            [
+              "其余商品收入（差额测算）",
+              "516.1",
+              "746.1"
+            ],
+            [
+              "分部总收入",
+              "4,294.8",
+              "6,070.2"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Marketplace revenue",
+              "3,778.7",
+              "5,324.0"
+            ],
+            [
+              "Core marketplace (calculated residual)",
+              "3,055.1",
+              "4,599.6"
+            ],
+            [
+              "Value-added services",
+              "723.6",
+              "724.4"
+            ],
+            [
+              "Other, goods sales (calculated residual)",
+              "516.1",
+              "746.1"
+            ],
+            [
+              "Segment revenue",
+              "4,294.8",
+              "6,070.2"
+            ]
+          ],
+          "source_zh": "[1] 市场平台服务及分部收入；核心平台与商品销售由对应金额相减",
+          "source_en": "[1] Marketplace and segment revenue; calculated residuals"
+        },
+        {
+          "type": "p",
+          "zh": "市场平台收入相对于GMV的比例由约11.74%升至13.41%。这一综合收入指标以披露的约数GMV计算，包含交易费、广告和物流等服务，不是商家实际支付的佣金率；后者须按市场、商品及适用费率计算。核心平台收入增加约15.45亿美元，增值服务收入几乎持平，显示平台的收入增量主要来自交易收费及广告所属业务。[1]",
+          "en": "Marketplace revenue rose from approximately 11.74% to 13.41% of GMV. This blended measure uses rounded GMV disclosures and includes transaction fees, advertising, logistics and other services. A merchant’s commission must instead be calculated using the applicable market, category and fee schedule. Core marketplace revenue increased about US$1.545bn while value-added services revenue was broadly unchanged; most additional service revenue came from the category containing fees and advertising. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "广告与会员的商业作用",
+      "heading_en": "Advertising and membership",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "2026年第三季度，管理层披露付费广告商家数量同比增加超过35%，商家平均广告支出同比增加约13%，广告收入同比增加超过55%。商家愿意增加投入通常与商品曝光及成交机会有关。平台需要观察广告带来的增量订单以及商家之后是否继续付费；将原本会自然成交的订单转为付费流量，商家的实际回报可能低于广告系统显示的成交额。[4]",
+          "en": "Management reported more than 35% year-on-year growth in ad-paying sellers, about 13% higher average seller ad spend and more than 55% growth in ad revenue. Sellers pay for exposure and the prospect of incremental transactions. A useful measure is the additional orders generated and whether sellers continue paying. Ads may also capture transactions that would have occurred organically, reducing the true return relative to attributed sales. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "平台公布的付费服务表现",
+          "title_en": "Paid-service indicators reported by management",
+          "unit_zh": "同比或期末数量；2026 Q3",
+          "unit_en": "Year-on-year change or period-end count; Q3 2026",
+          "headers_zh": [
+            "指标",
+            "披露值"
+          ],
+          "headers_en": [
+            "Measure",
+            "Reported value"
+          ],
+          "rows_zh": [
+            [
+              "付费广告商家增速",
+              "超过35%"
+            ],
+            [
+              "商家平均广告支出增速",
+              "约13%"
+            ],
+            [
+              "广告收入增速",
+              "超过55%"
+            ],
+            [
+              "ShopeeVIP期末会员数量",
+              "超过2,100万"
+            ],
+            [
+              "会员贡献平台GMV的比例",
+              "接近25%"
+            ],
+            [
+              "披露的月度会员留存",
+              "约80%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Ad-paying seller growth",
+              "over 35%"
+            ],
+            [
+              "Average ad spend per seller growth",
+              "about 13%"
+            ],
+            [
+              "Advertising revenue growth",
+              "over 55%"
+            ],
+            [
+              "ShopeeVIP members at period end",
+              "over 21 million"
+            ],
+            [
+              "Members’ share of Shopee GMV",
+              "close to 25%"
+            ],
+            [
+              "Reported monthly membership retention",
+              "about 80%"
+            ]
+          ],
+          "source_zh": "[4] 管理层业绩会发言，保留约数及范围",
+          "source_en": "[4] Management earnings remarks; approximate figures and stated scope"
+        },
+        {
+          "type": "p",
+          "zh": "ShopeeVIP会员涵盖多个市场，管理层还披露会员平均订阅后消费提高。消费本来就较高的买家可能更愿意成为会员，因此会员占GMV的比例不能直接解释为会员制度创造的增量。实际设计会员权益时，应比较相似消费历史的买家在订阅与未订阅情况下的后续花费、平台发放的券及履约成本，从而测算月费和新增交易收入是否能覆盖权益投入。",
+          "en": "ShopeeVIP operates across markets, and management described higher spending after subscription. Buyers with already high spending may also be more likely to subscribe. To assess the programme’s incremental value, compare post-subscription spending and the cost of benefits against consumers with similar prior purchase history. Membership fees plus incremental transaction contribution can then be tested against the cost of benefits."
+        }
+      ]
+    },
+    {
+      "heading_zh": "履约方式与配送效率",
+      "heading_en": "Fulfilment choices and efficiency",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "平台在不同市场推出从即时配送到低成本配送、自提等多种方案。管理层披露：第三季度新加坡买家自提订单占比超过30%，马来西亚超过15%；印尼经济配送方案超过当地全部订单的一半，其单均成本较当地平台平均水平低超过20%。自提、经济配送扩大了可选择的价格与速度范围，使低价订单获得更合适的履约方式。[4]",
+          "en": "Shopee offers different service tiers, from instant delivery to economical shipping and pickup. Management reported that buyer self-collection exceeded 30% of Q3 orders in Singapore and 15% in Malaysia. In Indonesia, economy shipping accounted for over half of orders, at cost per order more than 20% below the local platform average. These options broaden the cost and speed trade-off for small purchases. [4]"
+        },
+        {
+          "type": "table",
+          "title_zh": "不同市场的低成本履约",
+          "title_en": "Low-cost fulfilment in selected markets",
+          "unit_zh": "管理层披露；2026 Q3",
+          "unit_en": "Management disclosure; Q3 2026",
+          "headers_zh": [
+            "市场",
+            "当地采用情况"
+          ],
+          "headers_en": [
+            "Market",
+            "Local adoption"
+          ],
+          "rows_zh": [
+            [
+              "新加坡",
+              "自提订单占比超过30%"
+            ],
+            [
+              "马来西亚",
+              "自提订单占比超过15%"
+            ],
+            [
+              "印尼",
+              "经济配送占订单超过50%；单均成本低于当地均值逾20%"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Singapore",
+              "Self-collection above 30% of orders"
+            ],
+            [
+              "Malaysia",
+              "Self-collection above 15% of orders"
+            ],
+            [
+              "Indonesia",
+              "Economy shipping over 50% of orders; cost per order over 20% below local average"
+            ]
+          ],
+          "source_zh": "[4] 管理层业绩会发言",
+          "source_en": "[4] Management earnings remarks"
+        },
+        {
+          "type": "p",
+          "zh": "从集团财务披露看，Shopee相关服务成本由25.35亿美元增至34.69亿美元，同比增长36.8%，增速仍快于订单数增长。公司将成本增长与包裹量和物流能力投入相联系。当地节省的运输成本有机会改善区域经济性，但仍需要按路线跟踪配送时效、取件成功率、退货处理及总成本，再确认节省的金额是否超过自提点、设备和运营投入。[1][4]",
+          "en": "Shopee’s reported service cost increased from US$2.535 billion to US$3.469 billion, up 36.8%, faster than gross orders. Sea attributed cost growth to logistics volume and investment in capability. Local delivery savings can improve regional economics, but operators still need to track delivery times, collection success, returns and total cost by route to determine whether savings exceed the investment in collection points and operations. [1][4]"
+        },
+        {
+          "type": "p",
+          "zh": "新加坡和马来西亚披露的是选择自提的订单占比，印尼披露的是经济配送的使用率及其相对当地平均水平的单均成本。它们不是同一种服务，也不是三个市场的节省率。评估新增取件点时，可以在同一城市对照相近路线，比较每个成功履约订单的配送、站点运营和退件成本，并核对交付时效。新加坡的自提比例不应用来推算其他市场的利润。[4][6]",
+          "en": "Singapore and Malaysia disclose the share of orders collected by buyers. Indonesia discloses economy-shipping adoption and its cost per order relative to the local average. These are not three market-level savings rates. Before adding pickup points, compare similar routes in the same city on delivery, handling and returns cost per successfully fulfilled order, alongside delivery time. Singapore’s pickup share does not estimate profits in any other market. [4][6]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "每笔订单的经营收益",
+      "heading_en": "Earnings per gross order",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "第三季度Shopee的分部收入从42.95亿美元增至60.70亿美元，营业分部利润从1.10亿美元增至1.55亿美元。按披露订单数，2026年第三季度每笔订单对应约1.349美元的分部收入、0.928美元的营业成本和0.318美元的营销费用。进一步考虑其他营业费用后，分部营业利润约0.035美元/单。[1][3]",
+          "en": "Shopee’s segment revenue rose from US$4.295 billion to US$6.070 billion and segment operating income from US$110 million to US$155 million. Using reported gross orders, Q3 2026 generated around US$1.349 in segment revenue, US$0.928 in cost of revenue and US$0.318 in marketing per gross order. After other segment operating expenses, approximately US$0.035 per order remained as operating income. [1][3]"
+        },
+        {
+          "type": "table",
+          "title_zh": "从每笔收入到分部经营利润",
+          "title_en": "Revenue and operating income per gross order",
+          "unit_zh": "美元/总订单；作者按披露约数计算",
+          "unit_en": "US$ per gross order; calculated from rounded counts",
+          "headers_zh": [
+            "项目",
+            "2025 Q3",
+            "2026 Q3"
+          ],
+          "headers_en": [
+            "Item",
+            "2025 Q3",
+            "2026 Q3"
+          ],
+          "rows_zh": [
+            [
+              "分部收入",
+              "1.193",
+              "1.349"
+            ],
+            [
+              "营业成本",
+              "0.840",
+              "0.928"
+            ],
+            [
+              "销售及营销费用",
+              "0.249",
+              "0.318"
+            ],
+            [
+              "其他营业开支净额",
+              "0.073",
+              "0.068"
+            ],
+            [
+              "分部营业利润",
+              "0.031",
+              "0.035"
+            ],
+            [
+              "调整后分部EBITDA",
+              "0.052",
+              "0.060"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Segment revenue",
+              "1.193",
+              "1.349"
+            ],
+            [
+              "Cost of revenue",
+              "0.840",
+              "0.928"
+            ],
+            [
+              "Sales and marketing",
+              "0.249",
+              "0.318"
+            ],
+            [
+              "Other operating expenses, net",
+              "0.073",
+              "0.068"
+            ],
+            [
+              "Segment operating income",
+              "0.031",
+              "0.035"
+            ],
+            [
+              "Adjusted EBITDA of Shopee",
+              "0.052",
+              "0.060"
+            ]
+          ],
+          "source_zh": "[1][3] Sea分部财务表及总订单数；作者测算",
+          "source_en": "[1][3] Segment information and gross orders; author calculations"
+        },
+        {
+          "type": "p",
+          "zh": "上述单笔数字将分部所有业务的收入和成本（含商品销售、广告及物流）按总订单数分摊，分部营业利润率同期约2.56%。0.035美元是平均每笔分部营业利润，不是新订单的边际贡献、税后净利润或现金收益。要判断某地促销带来的新增利润，应单独核算实际新增订单的净收入、优惠与直接履约费用；跨市场平均数只能用作经营背景。[1]",
+          "en": "These figures spread all segment revenue and costs, including goods, ads and logistics, over gross orders. Segment operating margin was about 2.56% in both periods. US$0.035 is average segment operating income per gross order; it is not marginal order contribution, post-tax income or cash. For a local promotion, assess the net revenue, discounts and direct fulfilment costs of incremental orders separately. The cross-market average provides context only. [1]"
+        },
+        {
+          "type": "bars",
+          "title_zh": "单笔经营指标的同比增加值",
+          "title_en": "Year-on-year increase in per-order operating measures",
+          "unit_zh": "美元/总订单；2025 Q3至2026 Q3同比变化",
+          "unit_en": "US$ per gross order; Q3 2025 to Q3 2026",
+          "labels_zh": [
+            "分部收入增量",
+            "营业成本增量",
+            "营销费用增量",
+            "分部营业利润增量"
+          ],
+          "labels_en": [
+            "Segment revenue",
+            "Cost of revenue",
+            "Sales and marketing",
+            "Segment operating income"
+          ],
+          "values": [
+            0.156,
+            0.088,
+            0.07,
+            0.004
+          ],
+          "source_zh": "[1][3] 取披露总订单及分部金额测算；各指标分列，非加总图",
+          "source_en": "[1][3] Reported gross orders and segment amounts; metrics shown separately, not additive"
+        }
+      ]
+    },
+    {
+      "heading_zh": "区域竞争与集团资金配置",
+      "heading_en": "Regional competition and group capital allocation",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Shopee的重要区域竞争者包括Lazada等平台。阿里巴巴在2026年6月季度实施新分部结构，国际电商作为综合业务类别披露。2026年9月末季度，该类别收入257.23亿元，较上年同期重述的278.79亿元下降约8%。国际电商包含多个品牌与市场；因此Shopee与这一类别的增长可以作为企业经营方向的对照，市场份额和单一品牌利润则需同市场、同商品类别的专门数据。[5]",
+          "en": "Regional competitors include Lazada. Alibaba adopted a new segment structure in the June 2026 quarter, reporting international e-commerce within its broader e-commerce group. In the September quarter, international e-commerce revenue declined about 8%, to RMB25.723 billion from a restated RMB27.879 billion. This category spans several brands and markets. The results offer a comparison of business direction; market shares or Lazada-specific profitability require comparable market and product-level evidence. [5]"
+        },
+        {
+          "type": "table",
+          "title_zh": "Sea集团经营活动与投资活动",
+          "title_en": "Sea group operating and investment cash movements",
+          "unit_zh": "百万美元；截至9月30日九个月累计",
+          "unit_en": "US$ million; nine months ended 30 September",
+          "headers_zh": [
+            "项目",
+            "2025",
+            "2026"
+          ],
+          "headers_en": [
+            "Item",
+            "2025",
+            "2026"
+          ],
+          "rows_zh": [
+            [
+              "经营现金净流入",
+              "3,548.1",
+              "4,064.7"
+            ],
+            [
+              "投资现金净流出",
+              "−3,255.1",
+              "−5,628.6"
+            ],
+            [
+              "融资现金净流入",
+              "617.6",
+              "482.8"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Operating cash inflow",
+              "3,548.1",
+              "4,064.7"
+            ],
+            [
+              "Investing cash outflow",
+              "−3,255.1",
+              "−5,628.6"
+            ],
+            [
+              "Financing cash inflow",
+              "617.6",
+              "482.8"
+            ]
+          ],
+          "source_zh": "[1] 集团九个月简明合并现金流量表",
+          "source_en": "[1] Consolidated nine-month cash-flow statement"
+        },
+        {
+          "type": "p",
+          "zh": "Sea集团2026年前三季度投资现金净流出56.29亿美元，主要用于增加信贷应收款44.46亿美元，以及购置物业与设备10.42亿美元等。集团经营现金流由35.48亿美元增加至40.65亿美元；Monee等其他业务的资金活动同时影响集团现金，需要单列电商经营表现。对于Shopee物流扩张，评估重点仍是仓库利用率、订单密度、承运路线及实际节省的履约成本，而非把集团投资支出全部视作电商建设投入。[1]",
+          "en": "Sea’s investing cash outflow of US$5.629 billion in the first nine months of 2026 was driven principally by a US$4.446 billion increase in credit-business receivables and US$1.042 billion in property and equipment purchases, among other items. Group operating cash inflow rose from US$3.548 billion to US$4.065 billion. Monee and other operations also affect group liquidity. Assess Shopee’s logistics capacity through warehouse utilisation, order density, delivery routes and realised fulfilment savings, with group investment spending interpreted separately. [1]"
+        }
+      ]
+    },
+    {
+      "heading_zh": "新增促销和物流节省的阈值",
+      "heading_en": "Thresholds for marketing and logistics investment",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "以2026年第三季度分部的1.55421亿美元经营利润及约45亿笔订单为实际基准，假设平台每笔总订单平均多承担0.02美元营销费用，订单量、收入及其他成本不变。这个情景的额外费用为9,000万美元。若另一项物流方案只覆盖10%的订单，每笔被覆盖订单减少0.15美元履约成本，实际可节省6,750万美元。两项参数均为作者设定。",
+          "en": "Start with actual Q3 segment operating income of US$155.421 million and approximately 4.5 billion gross orders. Assume the platform incurs an additional US$0.02 of marketing costs per gross order, leaving volume, revenue and other costs unchanged. This incurs US$90 million. A separate fulfilment initiative covering 10% of orders with US$0.15 savings per eligible order would save US$67.5 million. Both cost assumptions are illustrative."
+        },
+        {
+          "type": "table",
+          "title_zh": "经营利润的敏感性",
+          "title_en": "Operating-income sensitivity",
+          "unit_zh": "百万美元；固定订单量；2026 Q3实际基准与作者情景",
+          "unit_en": "US$ million; fixed order volume; Q3 2026 actual baseline and author scenarios",
+          "headers_zh": [
+            "条件",
+            "营业分部利润",
+            "较实际增减"
+          ],
+          "headers_en": [
+            "Case",
+            "Segment operating income",
+            "Change"
+          ],
+          "rows_zh": [
+            [
+              "实际基准",
+              "155.4",
+              "0.0"
+            ],
+            [
+              "仅增加营销费用",
+              "65.4",
+              "−90.0"
+            ],
+            [
+              "仅覆盖10%订单的成本节省",
+              "222.9",
+              "+67.5"
+            ],
+            [
+              "同时发生",
+              "132.9",
+              "−22.5"
+            ]
+          ],
+          "rows_en": [
+            [
+              "Actual baseline",
+              "155.4",
+              "0.0"
+            ],
+            [
+              "Additional marketing cost only",
+              "65.4",
+              "−90.0"
+            ],
+            [
+              "Savings on 10% of orders only",
+              "222.9",
+              "+67.5"
+            ],
+            [
+              "Both changes",
+              "132.9",
+              "−22.5"
+            ]
+          ],
+          "source_zh": "[1] 作者以披露利润与订单数测算",
+          "source_en": "[1] Author scenarios using reported profit and order volume"
+        },
+        {
+          "type": "p",
+          "zh": "两项措施合计增加2,250万美元成本，分部营业利润降至约1.329亿美元。对45亿笔跨市场总订单，若每笔真正实现净节省的订单节省0.15美元，且无新增固定经营支出，则需覆盖6亿笔，约13.33%；10%实际覆盖率下须每笔节省0.20美元。实际节约订单笔数×单均净节省≥9,000万美元＋未计入上述单均节省的新增固定经营成本。以相近路线或交付方式为对照确认净节省，避免重复扣支出；新加坡自提占比超过30%是当地采用率，不能代入跨市场门槛。站点资本投入单独做现金流与回收期评估，经营利润按适用会计规则计入折旧等费用，不一次性扣全部资本投入。",
+          "en": "Together these measures add US$22.5m in net cost, leaving about US$132.9m of segment operating income. Across 4.5bn gross orders, if US$0.15 in net savings is actually realised per qualifying order, and no new fixed operating costs arise, at least 600m orders must qualify (13.33%); at 10% actual coverage, savings must reach US$0.20 each. Actual qualifying orders × net saving per order must be at least US$90m plus incremental fixed operating costs not already included in that saving. Measure against comparable routes or fulfilment alternatives to avoid double-counting. Singapore’s above-30% pickup share is local adoption, not this cross-market threshold. Assess site capital outlays separately for cash payback; operating income includes applicable depreciation and other accounting costs, not all capital expenditure upfront."
+        },
+        {
+          "type": "bars",
+          "title_zh": "统一促销与局部物流节省的利润影响",
+          "title_en": "Segment operating income under the promotion and logistics scenarios",
+          "unit_zh": "百万美元；2026年第三季度分部基准，后三项为情景",
+          "unit_en": "US$ million; actual Q3 2026 segment baseline followed by scenarios",
+          "labels_zh": [
+            "实际基准",
+            "仅追加促销",
+            "仅物流节省",
+            "两项同时实施"
+          ],
+          "labels_en": [
+            "Actual baseline",
+            "Added marketing only",
+            "Logistics savings only",
+            "Both changes"
+          ],
+          "values": [
+            155.4,
+            65.4,
+            222.9,
+            132.9
+          ],
+          "source_zh": "分部经营利润敏感性表；[1]为基准，促销费用与物流节省为作者假设。",
+          "source_en": "Sensitivity table; [1] for the baseline, author assumptions for marketing costs and fulfilment savings."
+        }
+      ]
+    },
+    {
+      "heading_zh": "下一阶段关注的经营指标",
+      "heading_en": "Indicators for the next phase",
+      "blocks": [
+        {
+          "type": "p",
+          "zh": "Shopee当前的规模优势表现在订单增长、买家增加和平台收入提高；收入结构变化更多表现为核心平台收入增加。第三季度的每单分部营业利润有所提高，但营销投入和履约支出的增长也占用了相当部分收入。平台的收益改善空间需要结合广告ROI（新增收益相对于广告投入的回报）、物流成本及会员权益的真实付费持续性评估。[1][4]",
+          "en": "Shopee’s scale gains show up in order growth, a larger purchasing base and higher marketplace revenue. Core marketplace services drove much of monetisation growth. Operating income per gross order improved modestly in Q3, with rising marketing and fulfilment expenses absorbing much of the incremental revenue. Future earnings depend on incremental returns to advertising, logistics cost and recurring willingness to pay for member benefits. [1][4]"
+        },
+        {
+          "type": "p",
+          "zh": "对于商家，优先观察一次推广后实际新增多少订单、退货及优惠如何影响最终结算、停止推广后销量能否维持。对于平台物流，优先观察同一地区相近距离下不同服务速度的单均成本、准时交付及投诉率；当低成本服务能让商家和用户主动选择且投诉率保持稳定时，扩大覆盖更具依据。会员体系则应分开跟踪新会员、留存会员的消费及权益成本。",
+          "en": "For sellers, assess incremental orders from a campaign, the effect of returns and vouchers on net settlement, and the durability of sales when the campaign ends. For fulfilment, compare delivery costs, punctuality and complaints across service speeds for similar routes in the same market. Expanding coverage is more defensible when customers and sellers choose economical services voluntarily without deteriorating service quality. Track spending and benefits costs separately for new and retained members."
+        },
+        {
+          "type": "p",
+          "zh": "若商家广告能持续创造增量交易、物流低成本方案提高了单均贡献且营销费可以有效带来复购，交易规模将更有机会转化为营业利润。若单均交易额继续下降，同时获客和物流费用上升，则应优先筛选有经营效率的商圈和品类，并将会员补贴、外部广告、仓储投入按照可验证的回收结果调整。金融业务的信用成本与现金需求单独观察，有助于解释Sea总体经营结果。",
+          "en": "If merchant ads deliver sustained incremental orders, economical shipping raises per-order contribution and marketing supports repeat purchase, more of the transaction growth can flow into operating income. If basket values continue to decline while acquisition and logistics costs rise, prioritise profitable categories and local markets, adjusting membership benefits, advertising and warehouse spending according to measurable payback. Track financing-business credit costs and cash separately when interpreting Sea’s overall economics."
+        }
+      ]
+    }
+  ],
+  "scope_zh": "报告分析Shopee在东南亚、台湾及巴西等市场开展的跨地区业务。Shopee分部为公司跨市场合计美元数据，Sea集团另列；不视为单一东南亚市场实际业绩。新加坡、马来西亚、印尼案例分别使用公司对应当地披露。订单数与GMV为公司约数，单笔测算因此近似。阿里国际电商为多品牌汇总；作者情景是明确假设。",
+  "scope_en": "This report examines Shopee’s multi-market business spanning Southeast Asia, Taiwan and Brazil. The Shopee segment is a combined cross-market disclosure in USD, separately from the Sea group; it is not Southeast Asia-only earnings or GMV. Local examples for Singapore, Malaysia and Indonesia retain their respective perimeters. Rounded orders and GMV make per-order measures approximate. Alibaba international e-commerce is a multi-brand category; scenarios are illustrative.",
+  "sources": [
+    {
+      "id": 1,
+      "organization": "Sea Limited / SEC",
+      "title": "Third Quarter 2026 Results",
+      "published_date": "2026-11-10",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703399/000119312526455420/d17880dex991.htm",
+      "page_or_section": "Business highlights, financial review, p.16 group cash flow and pp.17–18 segment information",
+      "notes": "Group versus Shopee segment, market services versus goods sales; source amounts in USD thousands converted to millions."
+    },
+    {
+      "id": 2,
+      "organization": "Sea Limited / SEC",
+      "title": "Second Quarter 2026 Results",
+      "published_date": "2026-08-11",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703399/000119312526344596/d120948dex991.htm",
+      "page_or_section": "Second quarter business highlights",
+      "notes": "Q2 orders, GMV and marketplace breakdown."
+    },
+    {
+      "id": 3,
+      "organization": "Sea Limited / SEC",
+      "title": "Third Quarter 2025 Results",
+      "published_date": "2025-11-11",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1703399/000119312525275616/d75589dex991.htm",
+      "page_or_section": "Third quarter business highlights",
+      "notes": "Prior-year rounded GMV and gross orders."
+    },
+    {
+      "id": 4,
+      "organization": "Sea Limited",
+      "title": "Third Quarter 2026 Earnings Call Transcript",
+      "published_date": "2026-11-10",
+      "accessed_date": "2026-12-25",
+      "url": "https://cdn.sea.com/investor/3Q2026/VZJl6wXWX76O8otphvf6/2026.11.10%20Sea%20Third%20Quarter%202026%20Earnings%20Call%20Transcript.pdf",
+      "page_or_section": "Prepared remarks, PDF pp.1–3 and 7",
+      "notes": "Management-reported buyer growth and market-specific logistics; no cross-market extrapolation."
+    },
+    {
+      "id": 5,
+      "organization": "Alibaba Group / SEC",
+      "title": "September Quarter 2026 Results",
+      "published_date": "2026-11-19",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+      "page_or_section": "September Quarter Segment Results; segment structure notes",
+      "notes": "International E-commerce is a multi-business category, not Lazada-only; 2025 comparator restated."
+    },
+    {
+      "id": 6,
+      "organization": "Sea Limited",
+      "title": "Shopee product introduction",
+      "published_date": "undated",
+      "accessed_date": "2026-12-25",
+      "url": "https://www.sea.com/products/shopee",
+      "page_or_section": "Market positioning; Southeast Asia, Taiwan and Brazil",
+      "notes": "Official geographic product description; access date 2026-12-25."
+    }
+  ],
+  "cover_title_lines_zh": [
+    "Shopee跨市场的",
+    "平台收入与履约经济性"
+  ]
+}

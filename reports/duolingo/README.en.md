@@ -6,7 +6,7 @@ Data as of: December 2026
 
 Keywords: Digital education · Language learning · Learning frequency · Subscription revenue · Speaking practice · Cost to serve
 
-[中文](README.md) · [Download PDF](output/duolingo-report-en.pdf) · [Data and model workbook](output/duolingo-model.xlsx)
+[中文](README.md) · [Download PDF](output/duolingo-report-en.pdf) · [Main model workbook](output/duolingo-model.xlsx) · [Supplemental calculations (Duolingo sheet)](../../output/Batch11-decision-clarifications.xlsx)
 
 ## 01 From free lessons to paid subscriptions
 
@@ -15,15 +15,9 @@ In the third quarter of 2026, an average of 64.9 million people used Duolingo ea
 Daily practice, a subscription and an English test are different purchases. Free lessons give learners a chance to develop a habit. A subscription pays for service over a period, with an annual family plan allowing several people to use it. The test serves a specific assessment need. Even if one learner uses all three, the company recognizes the proceeds at different times. Separating these activities clarifies whether engagement is translating into paid business. [1]
 
 ### Daily activity and subscription revenue grew at different rates
-
 Unit: Year-on-year change, Q3 2026 (%)
 
-| Measure | Value |
-| --- | --- |
-| Average daily active users | 28.5% |
-| Average monthly active users | 13.2% |
-| Quarter-end paid subscribers | 13.9% |
-| Subscription revenue | 17.6% |
+![Daily activity and subscription revenue grew at different rates](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1][2] Calculated from reported quantities for each quarter and the year-earlier comparison.
 
@@ -32,7 +26,6 @@ Source: [1][2] Calculated from reported quantities for each quarter and the year
 Duolingo reports in US dollars. US revenue was $392.214 million in 2025, up $80.675 million. Revenue outside the US rose from $436.485 million to $645.375 million, an increase of $208.890 million, or roughly 72.1% of the group’s revenue increase. This category spans many currencies, payment channels and language markets. No non-US country accounted for more than 10% of revenue in the years shown. The group’s profitability therefore does not supply a country-specific margin for mainland China or Singapore. [6]
 
 ### Revenue in the US and the rest of the world
-
 Unit: US$ millions, fiscal years
 
 | User geography | 2023 | 2024 | 2025 |
@@ -48,10 +41,9 @@ A course language is not the customer’s country of residence. In its December 
 
 ## 03 More frequent practice, gradual growth in paid accounts
 
-The ratio of daily to monthly active users rose from 41.0% to 42.4% over the first three quarters of 2026, up about 5.1 percentage points from 37.3% a year earlier. In aggregate, monthly learners were appearing more often on a given day. To establish whether new learners stay after a month, a product team would instead follow people who first used the product at the same time. Frequency is useful for monitoring the product; cohort retention is more useful for assessing a course change. [1][2][3][4]
+Average daily users as a share of average monthly users rose from 41.0% in Q1 2026 to 42.4% in Q3, about 5.1 percentage points above Q3 2025 (37.3%). This is a platform-wide frequency measure, not the share of new learners who stayed. To assess a course change, compare 30-day practice retention between similar groups who started at the same time in the same market. [1][2][3][4]
 
 ### Active users and paying accounts
-
 Unit: Millions; ratio in %
 
 | Period | Avg. DAU | Avg. MAU | DAU/MAU | Paid at end |
@@ -70,7 +62,6 @@ A family plan separates learning from payment particularly clearly. The company 
 Subscription revenue rose by $40.494 million, more than the $37.294 million increase in total revenue. A $4.216 million decline in in-app purchases accounted for much of the difference. Subscriptions rose from 84.5% to 87.4% of revenue. Free features can broaden the audience, but recurring subscriptions carried the quarter’s revenue growth. [1]
 
 ### Subscription gains offset weaker in-app purchases
-
 Unit: US$ millions
 
 | Revenue stream | Q3 2025 | Q3 2026 | Change |
@@ -91,7 +82,6 @@ Subscription bookings rose from $240.3 million to $278.4 million. Bookings refle
 Subscription revenue rose every quarter from $250.908 million to $269.985 million in the first nine months of 2026. Subscription bookings dipped before recovering. Bookings exceeded recognized subscription revenue by $17.157 million in Q1, fell $7.719 million short in Q2, then exceeded revenue by $8.383 million in Q3. Revenue includes service under earlier contracts as well as new purchases, which makes a timing gap between bookings and recognized revenue normal. [1][7][8]
 
 ### Bookings, recognized subscription revenue and operating margin
-
 Unit: US$ millions; margin in %
 
 | 2026 | Sub. bookings | Sub. revenue | Difference | Group op. margin |
@@ -111,7 +101,6 @@ In its November 2026 letter, Duolingo said it planned to stop selling new Max su
 Babbel also targets self-directed learners, but starts with structured courses in 14 languages and supplements them with travel, grammar, culture and vocabulary. A traveler may care more about successfully ordering a meal or asking for directions than about finishing another set of questions. A fair comparison would give learners with similar starting levels the same task and measure completion, voluntary practice per week and performance a month later. That distinguishes learning value from time spent in the app. [2][5]
 
 ### Turning product claims into testable comparisons
-
 Unit: Evaluation criteria
 
 | Learner need | Product comparison | Test |
@@ -127,7 +116,6 @@ Source: [2][5] Product descriptions from providers; evaluation design by the aut
 Gross profit gained $28.221 million, while operating expenses rose by $39.184 million. R&D accounted for $25.041 million, or about 64% of the expense increase. Operating income consequently fell from $35.159 million to $24.196 million, with the operating margin declining from 12.9% to 7.8%. This bridge is more informative about investment than net income alone: the year-earlier quarter also included a one-time $222.7 million tax benefit. [1][2]
 
 ### Operating earnings and cash followed different paths
-
 Unit: US$ millions
 
 | Measure | Q3 2025 | Q3 2026 |
@@ -145,10 +133,9 @@ Operating cash flow increased by roughly $5.2 million, while free cash flow fell
 
 ## 08 When speaking practice pays for itself
 
-Consider a hypothetical cohort of 100,000 eligible users observed for one year. Suppose 6,000 use the feature in an average month, each completing eight conversations at an incremental cost of $0.04 per conversation. Conversations would cost $23,040 over twelve months. Adding $4,800 in fixed testing costs brings the annual hurdle to $27,840. If each additional annual contract nets $60 after distribution and refunds, and costs $12 to service apart from those calls, it contributes $48. [1][2]
+Consider a full rollout to 100,000 eligible users over one year. Relative to keeping the original feature, assume the equivalent of 6,000 additional video users per month, each adding eight conversations, at an incremental cost of $0.04 per call. Incremental calls cost $23,040 for the year; fixed testing costs are $4,800, for a total of $27,840. Each incremental annual contract nets $60 after refunds and distribution fees, less $12 of non-call service cost, leaving $48. Usage, costs and contracts are scenario inputs.
 
 ### One-year contribution from a trial cohort
-
 Unit: US dollars; contracts in units
 
 | Case | Extra contracts | Contract contribution | Net of trial cost |
@@ -159,15 +146,21 @@ Unit: US dollars; contracts in units
 
 Source: Illustrative model; [1][2] inform cost categories. Assumptions and formulas are in the workbook.
 
-On those assumptions the break-even point is 580 additional annual contracts, equal to 0.58% of eligible users. If call cost doubles to $0.08, the hurdle rises to 1,060. A randomized holdout retaining the old offering would allow comparison of contracts and refunds under the same pricing and promotions. A customer who would have subscribed anyway and simply switches plans does not generate an additional contract. Once the initial threshold is met, the next test is whether those contracts renew.
+The 580-contract hurdle is a 0.58-percentage-point lift in annual contract sign-up rates when scaled to a full rollout of 100,000 eligible users, not an observed conversion rate. Randomly split eligible users within the same market. With identical prices and a one-year attribution window, divide net first-paid annual contracts by eligible users assigned to each arm; multiply the difference in rates by 100,000 to estimate full-rollout incremental contracts. Subtract expected control-arm call usage to isolate added calls. Doubling cost per call raises the hurdle to 1,060 contracts. The 600-contract middle case leaves a cushion of only 20 contracts, or $960. Same-price migrations do not count as first-paid contracts; deduct refunds and track renewals in the cohort due to renew.
+
+### Annual contracts needed to cover the trial
+Unit: incremental annual contracts; one-year scenario
+
+![Annual contracts needed to cover the trial](assets/reviewed-exhibit-02.en.svg)
+
+Source: Trial assumptions: (6,000 × 8 × 12 × cost per conversation + 4,800) ÷ 48.
 
 ## 09 Outlook and operating priorities
 
 The clearest improvement is more frequent learning, rather than proof that any one feature is profitable. Daily users grew about 29% year on year in Q3, paid subscribers about 14%, and subscription revenue about 18%. The free product broadened the group practicing daily, while subscriptions supplied most of the new revenue. If learners keep using speaking practice and renew after a full year, bringing the feature into a broader tier could enlarge the durable paying base. [1][2][3][4]
 
 In the first month, watch who returns for a second conversation and whether both beginners and advanced learners benefit. After a quarter, compare incremental subscriptions at matched prices and channels against the cost of a useful completed call. After a year, compare renewals and refunds across groups. If usage rises without payment, check whether speaking practice helps users complete real tasks. If both learning and payment improve but cash contribution is weak, address serving cost and the plan mix. This sequence tests user value and business value on the same cohorts.
-
-## Scope and methodology
+## Scope and assumptions
 
 This global platform study uses US dollars and company-defined user and geographic measures. Global metrics are not assigned to Singapore or mainland China. The trial illustration covers a single one-year cohort.
 

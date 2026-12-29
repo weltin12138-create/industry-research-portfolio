@@ -6,14 +6,13 @@ Data as of: December 2026
 
 Keywords: Hotel chains · Same-hotel performance · Average room rate · Occupancy · Franchising · RevPAR
 
-[中文](README.md) · [Download PDF](output/hworld-report-en.pdf) · [Data and model workbook](output/hworld-model.xlsx)
+[中文](README.md) · [Download PDF](output/hworld-report-en.pdf) · [Main model workbook](output/hworld-model.xlsx) · [Supplemental calculations (HWorld sheet)](../../output/Batch11-decision-clarifications.xlsx)
 
 ## 01 Hotel demand and network growth
 
 In Q3 2026, blended revenue per available room (RevPAR) at H World China hotels was RMB256, close to RMB255 a year earlier. Yet the matched hotels operating for at least 18 months experienced a 4.4% decline to RMB248. HWC operated 13,906 properties at quarter end. As separate context, the Group’s worldwide estate grew from 12,702 to 14,026 hotels (about +10.4%), of which 120 belonged to HWI (outside China); worldwide hotel turnover rose 11.3% to RMB34 billion. The expanding network and mature hotels therefore tell different stories. [1][2]
 
 ### Operating metrics across H World China
-
 Unit: RMB per room night; occupancy in percent
 
 | Metric | 2025 Q3 | 2026 Q2 | 2026 Q3 |
@@ -31,7 +30,6 @@ Business travel, leisure and visits to family generate different booking pattern
 For a matched hotel sample, ADR measures revenue per occupied room and occupancy the share of available room nights sold. Across H World’s 10,150 comparable hotels, ADR fell from RMB304 to RMB300 and occupancy from 85.3% to 82.6%. Both changes reduced RevPAR. The declines were similar for economy and higher-tier hotels, but changes in occupancy differed. [1]
 
 ### Matched hotels operating at least 18 months
-
 Unit: RMB; occupancy in percent; Q3 2025 to Q3 2026
 
 | Hotel class | Hotels | ADR | Occupancy | RevPAR |
@@ -42,16 +40,12 @@ Unit: RMB; occupancy in percent; Q3 2025 to Q3 2026
 
 Source: [1] Matched hotel data by class
 
-Using rounded ADR and occupancy in the total matched sample, a RMB4 reduction in ADR at the old occupancy accounts for about RMB3.4, while the 2.7-percentage-point occupancy decline at current ADR accounts for about RMB8.1. The combined RMB11.5 decrease agrees in direction and order of magnitude with the reported approximately RMB11 decline. Occupancy recovery is therefore an important operating question; raising prices alone can put further pressure on bookings.
+To break down the roughly RMB11 decline in matched-hotel RevPAR, hold occupancy at 85.3% as ADR falls from RMB304 to RMB300: the loss is about RMB3.41. At RMB300, the subsequent change from 85.3% to 82.6% occupancy accounts for a further RMB8.10. The RMB11.51 sum uses rounded inputs. It explains the reported change arithmetically, not how occupancy would respond to a future discount. That decision requires an estimate of the extra nights sold. The figure plots the sizes of the declines. [1]
 
 ### Drivers of the decline in matched-hotel RevPAR
-
 Unit: RMB per available room night; magnitude of declines; calculated from rounded disclosures
 
-| Measure | Value |
-| --- | --- |
-| Lower ADR | 3.41 |
-| Lower occupancy | 8.1 |
+![Drivers of the decline in matched-hotel RevPAR](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1] Matched ADR and occupancy; decline totals about RMB11.51
 
@@ -60,7 +54,6 @@ Source: [1] Matched ADR and occupancy; decline totals about RMB11.51
 H World China opened 664 hotels and closed 175 in the quarter. Manachised and franchised hotels increased by a net 497, while leased and owned hotels declined by eight. Of 13,906 domestic hotels at quarter end, 13,430 operated in the M&F model. Brand, membership and booking infrastructure can therefore reach more partner-operated or funded hotels, with revenues determined by the relevant contracts. [1]
 
 ### Change in group revenue mix
-
 Unit: RMB million; consolidated revenue
 
 | Activity | 2025 Q3 | 2026 Q3 | Change |
@@ -75,7 +68,6 @@ Source: [1] Quarterly group revenue
 M&F rose from 47.5% to 53.7% of group revenue and supplied RMB850 million of growth, exceeding the group’s RMB789 million increment. Room receipts at a franchised hotel may be recognised by its owner; H World’s managed and franchised revenue is a different layer of activity. The reported RMB34 billion of hotel turnover includes room and non-room transactions, whereas RMB7.75 billion is the group’s recognised revenue. [1]
 
 ### Revenue attributed to HWC and HWI
-
 Unit: RMB million; company-restated comparative segment figures
 
 | Segment | Q3 2025 | Q3 2026 | Change |
@@ -94,7 +86,6 @@ HWC quarterly revenue increased from RMB5.714 billion to RMB6.603 billion, while
 H World’s 2025 annual report says manachised properties in the historical Legacy-Huazhu segment typically had initial contracts of eight to ten years, with franchisees responsible for construction and refurbishment. The usual upfront franchise fee was RMB80,000–1 million and monthly franchise fees approximately 3%–6.5% of hotel gross revenues, with separate system, reservation and membership-related charges. Terms depend on the property and contract. The historical segment perimeter differs from 2026 geographic HWC. [4]
 
 ### Historical Legacy-Huazhu channels and contract terms
-
 Unit: 2025 annual report; typical contract ranges, not site quotes
 
 | Item | Reported measure |
@@ -114,7 +105,6 @@ Member and owned channels are central to a franchisee’s economics. The two roo
 Atour also relies on the manachise model: 2,271 of its 2,288 hotels at Q3 2026 end operated in that format. Its blended reported ADR was RMB453 and RevPAR RMB373, versus RMB309 and RMB256 at H World China. Brand and tier mix affect average rates; Atour reports tax-inclusive ADR and RevPAR. Within-company changes in matched hotels offer a further way to examine demand. [1][3]
 
 ### Performance of mature managed hotels
-
 Unit: Matched cohorts; RMB per room night; occupancy in percent
 
 | Matched group | Q3 2025 ADR | Q3 2026 ADR | RevPAR YoY |
@@ -131,7 +121,6 @@ Occupancy at H World’s matched M&F properties above the economy tier decreased
 Consolidated global group hotel operating costs rose from RMB4.06 billion to RMB4.28 billion, while falling from about 58.4% to 55.2% of reported revenue. Operating margin increased from 29.4% to 33.2%; management linked the improvement mainly to a greater M&F revenue contribution. Expanding through managed and franchised hotels changes capital and expense exposure versus leasing entire properties, although the partner still faces fit-out, staffing and property costs. [1]
 
 ### Profitability and liquidity
-
 Unit: RMB million or percent; rounded company figures
 
 | Measure | Value |
@@ -153,7 +142,6 @@ The group generated approximately RMB1.6 billion from operations and another RMB
 Consider an illustrative 100-room hotel with 30 operating days a month. Net room receipts after relevant tax adjustments are assumed to be RMB300 per occupied night. Variable cash costs for cleaning, supplies and other items are RMB70; brand and management fees are 5% of room revenue; fixed monthly cash outlays are RMB500,000. All inputs are author assumptions. Monthly surplus is room nights sold multiplied by (net rate × 95% − RMB70), less fixed outlays.
 
 ### Monthly cash sensitivity to occupancy
-
 Unit: RMB; author scenario for one hotel, not H World’s contract terms
 
 | Occupancy | Room nights sold | Room revenue | Cash after fixed cost |
@@ -164,9 +152,16 @@ Unit: RMB; author scenario for one hotel, not H World’s contract terms
 
 Source: Weltin Research illustrative calculations
 
-At the RMB300 rate, break-even occupancy is about 77.52%. A fall from 80% to 76% moves monthly cash from a RMB16,000 surplus to a RMB9,800 shortfall. Cutting the room rate from RMB300 to RMB285 at 80% occupancy produces a RMB18,200 shortfall. To recover the original RMB16,000 surplus at RMB285, occupancy must reach about 85.68%. Discount budgets should therefore depend on the room nights gained at the lower price.
+Under the scenario assumptions, at RMB300 net ADR the break-even occupancy is 77.52%. At 80% occupancy the monthly surplus is RMB16,000; at 76% the deficit is RMB9,800. If all 2,400 originally full-price nights were repriced to RMB285, unchanged occupancy would leave a shortfall of RMB18,200. Matching the original surplus requires about 85.68% occupancy, or at least 171 more nights. Per-night contributions are RMB215 and RMB200.75, respectively. For a limited off-peak offer, let D be room nights that would otherwise sell at full price but receive the discount: incremental nights required = 14.25 × D ÷ 200.75, rounded up. The 171-night hurdle applies when D = 2,400. Check available rooms by date, comparable demand and actual channel fees. Separate displaced bookings from incremental ones.
 
 The monthly cash surplus precedes fit-out, refurbishment and debt repayments. A property budget should next schedule net room rates, occupancy, rent and cash payments month by month after opening, and calculate the operating performance required for the target payback period. If a brand generates more direct bookings and reduces third-party acquisition costs, the same model can reflect lower variable acquisition costs.
+
+### Occupancy needed to maintain surplus if all nights are repriced
+Unit: %; 100 rooms, 30 days, target monthly surplus RMB16,000; scenario
+
+![Occupancy needed to maintain surplus if all nights are repriced](assets/reviewed-exhibit-02.en.svg)
+
+Source: 100-room model: occupancy = (500,000 + 16,000) ÷ [3,000 × (net rate × 95% − 70)].
 
 ## 08 Operating priorities for the next phase
 
@@ -175,8 +170,7 @@ A major feature of H World’s stronger profitability is a greater share of mana
 For existing hotels, track room nights by price tier, weekday versus weekend and booking channel. If discounts add insufficient nights to offset the lower rate, narrow the promotional window. If refurbishment raises net ADR while occupancy holds, assess the additional cash investment and payback. New properties require checks on overlap with nearby hotels, the time from signing to opening and the progression towards cash break-even.
 
 A recovery in mature-hotel occupancy, continued M&F growth and group cash sufficient to support necessary operating and refurbishment investment would strengthen the expansion case. If established sites increasingly rely on lower rates, review the cash budget and renewal terms of low-occupancy properties before adding capacity. The two outcomes require different allocation of operating resources and are meaningful tests for future quarters.
-
-## Scope and methodology
+## Scope and assumptions
 
 The focus is H World China (HWC, hotels inside China as defined by the company), with amounts in RMB. H World International (HWI, outside China) and consolidated group statements provide separately labelled context. Hotel turnover includes room and non-room transactions; accounting revenue uses the financial statement basis. Legacy-Huazhu segment comparatives were realigned in 2026, while annual-report contract and channel descriptions retain the historical segment perimeter. Atour reports tax-inclusive room rates. The cash scenario is illustrative.
 

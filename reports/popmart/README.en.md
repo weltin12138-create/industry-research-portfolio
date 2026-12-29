@@ -6,24 +6,18 @@ Data as of: December 2026
 
 Keywords: Designer toys · Character portfolios · Member repurchase · Retail channels · Inventory turnover · Sell-through
 
-[中文](README.md) · [Download PDF](output/popmart-report-en.pdf) · [Data and model workbook](output/popmart-model.xlsx)
+[中文](README.md) · [Download PDF](output/popmart-report-en.pdf) · [Historical original model (Excel)](output/popmart-model.xlsx) · [Supplemental calculations (Scenario R2 sheet)](../../output/popmart-supplement-r2.xlsx)
 
 ## 01 How character retail grows
 
-POP MART recorded RMB17.17 billion of revenue in the first half of 2026, up RMB3.30 billion year on year. THE MONSTERS remained its biggest character franchise at over RMB4.4 billion, even as its revenue fell by about RMB360 million. Twinkle Twinkle added RMB2.26 billion. A shopper buys a particular character, while the company manages a portfolio whose members peak at different times. The ability to find demand for the next release matters more to recurring sales than the excitement around a single launch. [1]
+POP MART generated RMB17.173bn in group revenue in H1 2026, up RMB3.297bn year on year. THE MONSTERS was still the largest series, with more than RMB4.4bn in sales, but revenue fell by about RMB360m. Twinkle Twinkle added RMB2.261bn, more than offsetting that decline. Those movements show a shift in the product mix, not that the same customers switched from one series to the other. [1]
 
 One character can appear across plush products, figurines and accessories, reaching shoppers in stores, online or through themed experiences. An existing fan moving between formats is different from a new shopper joining the brand. The former changes the product mix; only the latter broadens the customer base. Character revenue, repeat purchasing and the time taken to turn stock back into cash therefore belong in the same analysis. [1]
 
 ### China accounted for most first-half revenue
-
 Unit: H1 2026, RMB100 million
 
-| Measure | Value |
-| --- | --- |
-| China | 122.01 |
-| Asia-Pacific ex-China | 25.75 |
-| Americas | 18.92 |
-| Europe and other | 5.06 |
+![China accounted for most first-half revenue](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1] Interim report, p. 16, company-defined geographic segments.
 
@@ -32,7 +26,6 @@ Source: [1] Interim report, p. 16, company-defined geographic segments.
 The company separates artist-developed characters from licensed IP and externally sourced products. In the first half of 2026, artist IP supplied 89.0% of group revenue; Twinkle Twinkle alone accounted for 15.4%. From a year-earlier base of RMB389 million, the character contributed an increase equal to 68.6% of the group’s entire revenue gain. The first percentage measures its present size; the second shows how much the period’s growth depended on it. [1]
 
 ### Revenue change by major character
-
 Unit: RMB100 million
 
 | Character | H1 2025 | H1 2026 | Change |
@@ -53,7 +46,6 @@ Only THE MONSTERS retained a top-three position year on year; Twinkle Twinkle an
 Character and product-format revenues are different views of the same sale. A Twinkle Twinkle plush can appear in both the character total and the plush total. H1 plush sales rose by RMB3.686 billion, from RMB6.139 billion to RMB9.825 billion, exceeding group growth of RMB3.297 billion. Figurines were almost flat and other products fell by RMB406 million. Growth leaned towards plush formats, but the entire plush increase cannot be assigned to one character. [1]
 
 ### Rebuilding group revenue by product format
-
 Unit: RMB100 million
 
 | Format | H1 2025 | H1 2026 | Change |
@@ -72,7 +64,6 @@ For a newly leading character, test plush and figurines separately, recording se
 Registered mainland Chinese members reached 82.44 million at June 2026, up 9.86 million from December. Members generated 92.9% of mainland revenue, and 51.6% of members who actually purchased in the half bought at least twice. Membership therefore covers most mainland sales and many purchasing members returned within the half. For new-customer retention, a better next step is to group customers by the month and character of their first purchase and compare second orders within 90 days. [1]
 
 ### Mainland membership and the global network
-
 Unit: 10,000 people, outlets and %
 
 | Metric | Scope or period | Value |
@@ -86,12 +77,11 @@ Source: [1] Interim report, pp. 11, 13. Repurchase denominator: members purchasi
 
 In the company’s China region, H1 online revenue grew 62.7%, compared with 35.1% offline. By Q3, online sales were down 45–50% year on year, while offline sales fell only 5–10%. Online channels can amplify a launch and face demanding comparisons a year later. Stores were more resilient in this quarter, but commit the retailer to rent and shelf space. Allocation decisions should therefore compare net sales and returns for the same item at the same age after launch, rather than extrapolating each channel’s strongest growth rate. [1][2]
 
-## 05 Mainland China and overseas channels behave differently
+## 05 Channel performance in mainland China, Hong Kong, Macao, Taiwan and overseas
 
 POP MART defines China in the interim report to include mainland China, Hong Kong, Macao and Taiwan; its member data cover the mainland only. H1 China-region retail-store revenue rose from RMB4.41 billion to RMB6.09 billion. Mainland stores rose from RMB3.65 billion to RMB5.43 billion, while stores in Hong Kong, Macao and Taiwan fell from RMB758 million to RMB662 million. Two sets of stores within the same reporting region moved in opposite directions. Assess mainland demand using mainland sales and purchasing members, not a regional revenue total divided by mainland membership. [1]
 
 ### Regional first-half revenue and subsequent year-on-year change
-
 Unit: RMB100 million; growth in %
 
 | Reported market | H1 2026 revenue | H1 YoY | Q3 YoY |
@@ -103,14 +93,13 @@ Unit: RMB100 million; growth in %
 
 Source: [1][2] Interim report pp. 16, 18, 127 and Q3 update. Amounts in corporate reporting currency; Q3 rates are ranges.
 
-H1 offline revenue rose 19.5% in the Americas while online sales fell 45.6%. In Europe and other regions, offline sales rose 49.8% and online sales fell 59.0%. Both saw physical expansion alongside digital weakness, but offline accounted for 53.2% of Americas revenue and 81.9% in Europe and other regions. A new allocation to Europe depends heavily on stores’ ability to display, sell and transfer it. In the Americas, recovery in online acquisition also matters. Asia-Pacific ex-China combines multiple countries and cannot establish Singapore sales. A country-level case requires its own launch, outlet and price evidence. [1][2]
+In H1, offline revenue rose 19.5% in the Americas while online revenue fell 45.6%. In Europe and other markets the respective changes were +49.8% and −59.0%. Offline channels represented 53.2% and 81.9% of regional revenue, respectively. Channel exposure clearly differed, but offline sales growth alone does not establish store openings or productivity. Before increasing a city’s order, check local net sell-through, stock and the ability to transfer inventory. Asia-Pacific excluding China covers several countries; its sales cannot be attributed to Singapore. [1][2]
 
 ## 06 Interpreting a decline against a strong base
 
 Group revenue fell 45–50% year on year in Q3 2026, after growing 245–250% in Q3 2025. Setting Q3 2024 at 100 puts Q3 2025 at 345–350 and Q3 2026 at roughly 173–193. Sales fell sharply in the latest comparison but remained well above their level two years earlier. One-year growth measures immediate pressure; the two-year index locates that pressure relative to the earlier business. [2][3]
 
 ### Linking the two quarterly growth ranges
-
 Unit: Revenue index, Q3 2024 = 100
 
 | Period | Reported YoY change | Index range |
@@ -128,7 +117,6 @@ TOP TOY, part of MINISO, provides a retail comparison. Its Q3 2026 revenue from 
 Gross margin fell 0.6 percentage points to 69.7% in H1 2026, while net margin fell from 33.7% to 29.7%. Profit attributable to owners nevertheless increased from RMB4.57 billion to RMB5.04 billion. A larger sales base can produce higher total profit even as profit per unit of revenue falls. Cash available for the next round of orders also depends on operating cash flow and the money tied up in stock. [1]
 
 ### Cash taxes accounted for most of the cash-flow change
-
 Unit: RMB100 million
 
 | Item | H1 2025 | H1 2026 |
@@ -142,14 +130,13 @@ Unit: RMB100 million
 
 Source: [1] Interim report, p. 69. Calculated from original RMB thousands before rounding.
 
-Extra tax payments of about RMB2.03 billion were equivalent to roughly 87% of the RMB2.34 billion year-on-year decline in net operating cash flow. This explains much of the divergence from rising profit. Inventory also rose, from RMB5.47 billion at December 2025 to RMB6.10 billion at June 2026. Reported inventory days increased from 123 for full-year 2025 to 201 for the first half of 2026. Management linked the inventory build mainly to overseas expansion. With overseas sales subsequently slowing, regional stock age and full-price sales are useful checks before replenishing. [1][2]
+Cash income tax payments rose about RMB2.030bn year on year, equivalent to roughly 87% of the RMB2.340bn decline in net operating cash flow. This measures the effect of tax payments on cash, not the speed of customer collections. Inventory stood at RMB6.102bn at June 2026, up from RMB5.473bn at December 2025. Reported inventory days were 123 for full-year 2025 and 201 for H1 2026, periods of different length. Management attributed the stock increase mainly to overseas expansion. Given the subsequent slowdown in overseas sales, review local stock age and full-price sell-through before reordering. [1][2]
 
 ## 08 The cash hurdle for a first production run
 
 A first production run illustrates the trade-off between selling at full price and recovering cash through clearance. Assume 1,000 units at a landed cost of RMB32 each and a fixed launch outlay of RMB12,000, for RMB44,000 paid at the outset. A successful full-price sale brings RMB88 net of tax and incurs RMB10 of channel and fulfilment costs. Assume unsold units can be liquidated at the end of the period for net proceeds of RMB12 each. These are operating assumptions, not observed POP MART product prices or costs.
 
 ### Cash contribution at different full-price sell-through levels
-
 Unit: RMB; units
 
 | Full-price sell-through | Full-price units | Clearance proceeds | Net contribution |
@@ -160,17 +147,23 @@ Unit: RMB; units
 
 Source: Illustrative launch batch; assumptions, unsold units and formulas appear in the workbook.
 
-Each unit shifted from clearance to full price adds RMB66: RMB88 less RMB10 in selling costs and the RMB12 clearance proceeds forgone. Break-even therefore requires 485 full-price sales if the rest is liquidated. If remaining stock produces no cash within the period, 565 full-price sales are needed. The first hurdle measures batch economics with a working clearance outlet; the second asks whether cash is available while stock is still on the shelf. For an untested character, that difference matters to the initial order size.
+Each unit shifted from clearance to full price adds RMB66: RMB88 less RMB10 in selling costs and the RMB12 clearance proceeds forgone. Break-even therefore requires 485 full-price sales if the rest is liquidated. If remaining stock produces no cash within the period, 565 full-price sales are needed. The first hurdle measures batch economics with a working clearance outlet; the second asks whether cash is available while stock is still on the shelf. For an untested character, that difference matters to the initial order size. At the same 60% full-price sell-through, 400 items may generate no cash before period-end, leaving only 600 × RMB78 − 44,000 = RMB2,800 (600 units at RMB78 contribution each). If all 400 clear at RMB12 net each, cash surplus is RMB7,600, a difference of RMB4,800. Cash tied up in inventory does not automatically establish an accounting impairment, which requires a separate assessment of net realisable value. For a test in an overseas city, record local-currency net receipts, refunds, return freight, achievable clearance proceeds and landed/selling costs for the same batch rather than treating the group’s RMB gross margin as a store-level margin.
+
+### Liquidation proceeds change the full-price sales threshold
+Unit: units; hypothetical batch of 1,000, rounded up
+
+![Liquidation proceeds change the full-price sales threshold](assets/reviewed-exhibit-02.en.svg)
+
+Source: Batch model; (44,000 − 12,000) ÷ 66 with liquidation, or 44,000 ÷ 78 without; both rounded up.
 
 ## 09 Outlook for the portfolio
 
 The first half demonstrates that leadership can rotate: Twinkle Twinkle added more revenue than several maturing lines lost. The Q3 downturn shows that rotation does not remove quarter-to-quarter volatility. Future opportunity lies not just in more stores or more characters, but in deciding when to replenish each franchise in each market. A queue for a launch in one city is not sufficient evidence for an equally large first order elsewhere. [1][2][3]
 
 For established characters, replenish when net sales and observed stockouts warrant it. For a new market or material, test in a few cities and measure full-price sell-through, refunds and second orders at 30, 60 and 90 days. If local channels show different demand, transfer stock before commissioning more. Stable repeat purchases and faster inventory turns support larger orders. Rising membership coupled with discount-dependent clearance instead favors a smaller first run. That preserves the value of scarce characters while allowing inexpensive experiments with new ones.
+## Scope and assumptions
 
-## Scope and methodology
-
-Amounts are corporate reporting RMB. The company’s China region includes mainland China, Hong Kong, Macao and Taiwan; mainland member data exclude the latter three. Overseas data are reported regions, not individual country estimates. The batch model is illustrative.
+Amounts are corporate reporting RMB. The company’s China region includes mainland China, Hong Kong, Macao and Taiwan; mainland member data exclude the latter three. Overseas data are reported regions, not individual country estimates. The batch model is illustrative. The supplementary workbook compares different cash recovery outcomes for the same full-price sell-through. Data as of December 2026.
 
 ## Sources
 

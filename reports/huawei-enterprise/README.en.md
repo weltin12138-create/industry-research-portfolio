@@ -6,14 +6,13 @@ Data as of: December 2026
 
 Keywords: Huawei · Telecom networks · Enterprise cloud · Banking technology · Contract delivery · Migration cost
 
-[中文](README.md) · [Download PDF](output/huawei-enterprise-report-en.pdf) · [Data and model workbook](output/huawei-enterprise-model.xlsx)
+[中文](README.md) · [Download PDF](output/huawei-enterprise-report-en.pdf) · [Main model workbook](output/huawei-enterprise-model.xlsx) · [Supplemental calculations (Retirement_Gate sheet)](../../output/batch12-reader-response-scenarios.xlsx)
 
 ## 01 What enterprise customers buy
 
 In 2025 Huawei reported RMB375.014 billion in information and communications technology (ICT) infrastructure revenue and RMB32.161 billion in external cloud computing revenue. A carrier buying network equipment cares about peak capacity and long-term operations. A bank buying cloud and data services cares about service continuity, timely delivery of data and the date it can retire old systems. Both may buy from Huawei, but acceptance tests, payment milestones and the triggers for subsequent orders differ. [1]
 
 ### Two disclosed businesses, two revenue trajectories
-
 Unit: RMB billion; growth in %
 
 | Business | 2024 | 2025 | YoY |
@@ -31,7 +30,6 @@ Together these two lines added RMB8.426 billion, principally from ICT infrastruc
 Huawei reported RMB72.075 billion of 2025 cloud revenue including services to other Huawei segments. External cloud revenue was RMB32.161 billion, leaving a difference of RMB39.914 billion. External revenue accounted for about 44.6% of the broader figure. The cloud platform therefore serves both outside customers and the group itself. The external figure is the appropriate starting point for demand analysis; the broader number describes a different operating footprint. [1]
 
 ### Capacity, reach and use are separate measures
-
 Unit: as shown; FY2025 or year-end
 
 | Metric | Disclosure | What it tells the buyer |
@@ -45,12 +43,18 @@ Source: Huawei annual report [1], business highlights and note 7.
 
 An availability zone is a distinct deployment location within a region. A buyer still needs to establish whether the required service is offered locally, whether a second site is available, whether recovery tests meet business requirements and how inter-region traffic is billed. Region counts help build a shortlist. Local service evidence and a fully costed comparison with the incumbent determine whether a proposal merits budget.
 
+### Huawei Cloud: external revenue and the implied internal component
+Unit: CNY billion, 2025; components sum to 72.075
+
+![Huawei Cloud: external revenue and the implied internal component](assets/reviewed-exhibit-01.en.svg)
+
+Source: Huawei 2025 Annual Report [1], note 7. Internal amount = 72.075 minus 32.161.
+
 ## 03 Carrier operations: delivery and expansion
 
 China Mobile Hong Kong’s network-quality team describes evaluating coverage around Victoria Harbour and Central, tuning key base stations and preparing for event traffic. Huawei is among the long-term partners providing engineering support before and during the event. The case illustrates the work after procurement: equipment installed in a network is a starting point, while service continuity during a busy event continues to require engineering time from both parties. [6]
 
 ### Three decisions before expanding peak capacity
-
 Unit: procurement stages
 
 | Stage | Evidence to examine | Decision |
@@ -70,7 +74,6 @@ In its March 2026 investor presentation, Standard Bank Group named AWS and Azure
 Malaysia’s Hong Leong Bank illustrates a later stage of deployment. In a Huawei-published account featuring the bank’s technology chief, data from core banking, credit cards and loan origination flow into a central repository for cleansing and standardisation. The change concerns access to data across systems; the transaction systems can remain sources. Acceptance can test reconciliation against those source systems, reporting delay and time required to onboard a new data source. [4]
 
 ### From strategic intent to the costs borne by the customer
-
 Unit: evidence stages
 
 | Public evidence | Supported inference | Next evidence |
@@ -83,10 +86,9 @@ Source: Standard Bank [2] and Huawei-published customer materials [3][4].
 
 ## 05 What contracted obligations reveal
 
-At the end of 2025 Huawei reported RMB116.757 billion of transaction price allocated to remaining performance obligations under existing customer contracts, up from RMB91.764 billion a year earlier. These are promised goods or services still to be delivered; Huawei says the amount relates mainly to ICT infrastructure contracts. Revenue is recognised when control of the relevant product or service passes to the customer. Obligations with an original expected duration of one year or less are omitted under the reporting exemption. [1]
+At year-end 2025, Huawei’s remaining performance obligations totalled RMB116.757 billion, versus RMB91.764 billion at year-end 2024, mainly from group ICT infrastructure contracts. This is a stock of contracted but unfulfilled obligations, not new bookings, annual recurring cloud revenue or cash receipts. The disclosure excludes contracts originally expected to last a year or less; revenue is recognised as control of the relevant goods or services passes to customers. [1]
 
 ### Contracted obligations and advance billing measure different things
-
 Unit: RMB billion; percentages as shown
 
 | Group measure | End-2024 | End-2025 |
@@ -98,14 +100,13 @@ Unit: RMB billion; percentages as shown
 
 Source: Huawei annual report [1], notes 8 and 26. Implied amounts use the rounded percentages reported.
 
-The share expected within a year fell from 79% to 77%, but the larger balance increased the implied amount from about RMB72.5 billion to RMB89.9 billion. Contract liabilities measure advance receipts or billing before performance across ICT, consumer and cloud businesses. Their similar balance is coincidental: adding the two measures or using either as enterprise-cloud cash receipts would misstate the economics. For an individual project, map the contract date, delivery, customer acceptance, revenue and cash collection on one timeline.
+The share expected to be recognised in the following year fell from 79% to 77%. Multiplying the reported rounded shares by the year-end balances implies about RMB72.5 billion and RMB89.9 billion respectively. The latter is a year-end 2025 expectation, not disclosed actual FY2026 revenue or cash. Group contract liabilities reflect advance receipts or billing before performance across ICT, consumer and cloud. Do not add these balances or treat either as cloud collections. Track contract signature, delivery, customer acceptance, revenue and collection separately. [1]
 
 ## 06 How group contract liabilities flow into revenue
 
 Group contract liabilities increased from RMB97.461 billion at end-2024 to RMB116.816 billion at end-2025. During the year, RMB67.078 billion from the opening balance was recognised as revenue as goods or services were delivered. Receipts or billing ahead of performance added RMB86.482 billion, while foreign exchange reduced the balance by RMB0.049 billion. The reconciliation accounts for the RMB19.355 billion increase. [1]
 
 ### Group contract liability reconciliation, FY2025
-
 Unit: RMB billion; parentheses indicate decreases
 
 | Movement | Amount |
@@ -125,7 +126,6 @@ At group level, about 68.8% of opening contract liabilities became revenue durin
 Huawei Cloud offers term, pay-per-use and spot billing for Elastic Cloud Server. Compute, storage and public network resources can attract separate charges. [5] Matching virtual-machine counts across suppliers is therefore insufficient. A useful quote specifies usable capacity, peak demand, backup, recovery targets, networking and support. Costs should be compared for the same volume of completed transactions at the same required availability. The model below uses an illustrative mainland Chinese buyer’s RMB budget, not the terms or prices of the cited African or Malaysian banking projects.
 
 ### Illustrative migration assumptions from the buyer’s perspective
-
 Unit: RMB per year or transaction, as shown
 
 | Cost item | Incumbent | Target |
@@ -145,26 +145,20 @@ The model assumes equivalent service quality. Fixed costs include baseline capac
 Under these assumptions the target saves RMB1.8 million in fixed costs each year but costs RMB0.15 more per transaction. At three million annual transactions, the steady-state saving is RMB1.35 million a year. Three years saves RMB4.05 million; deducting RMB2.4 million for migration and RMB0.9 million of overlap leaves RMB0.75 million. At five million annual transactions the annual saving falls to RMB1.05 million, leaving a RMB0.15 million shortfall over three years.
 
 ### Three-year net migration saving falls as workload rises
-
 Unit: RMB million; a negative value means migration costs more
 
-| Measure | Value |
-| --- | --- |
-| 3m transactions per year | 0.75 |
-| 5m transactions per year | −0.15 |
-| 8m transactions per year | −1.50 |
+![Three-year net migration saving falls as workload rises](assets/reviewed-exhibit-02.en.svg)
 
 Source: Author’s calculations, Migration_Model worksheet.
 
-The three-year undiscounted crossover occurs at about 4.67 million transactions per year. Below that workload the target is cheaper; above it the incumbent is cheaper, all else equal. Keeping the old system for another three months adds RMB0.9 million, turning the three-million-transaction case from a RMB0.75 million saving to a RMB0.15 million extra cost. Negotiations should therefore cover not just resource discounts but also who retires the incumbent platform, and by what date.
+On an undiscounted three-year basis the alternatives break even at about 4.67 million annual transactions. At three million transactions the original saving is RMB750,000; every extra month of old fixed cost adds RMB300,000. An additional 2.5 months beyond the planned three months exhausts the saving: total overlap beyond 5.5 months removes the cost advantage. No extra double-running variable charge is assumed; add it if required. Finance, operational and system owners should confirm the retirement date only after reconciliation, recovery exercises and an agreed rollback plan. See supplemental Retirement_Gate.
 
 ## 09 Outlook: where adoption can become repeat business
 
 In 2025 Huawei’s ICT infrastructure revenue grew, external cloud revenue slipped and remaining performance obligations, mainly associated with ICT, rose. Together these indicators show a contracted delivery base. Sustained external cloud growth requires separate evidence of new workloads, customer spending and renewals. For future reporting periods, track the timing of project acceptance and distinguish usage-based cloud services from one-off equipment deliveries. That makes it easier to identify growth from new build, replacement or ongoing use. [1]
 
 For carriers, performance under genuine peak load and the cost of expansion matter most. For banks, the sequence is to validate each migration wave, reconcile it and test rollback, then use actual bills to place the next workload. Standard Bank and Hong Leong Bank show why the stage matters: one can be planning a multi-provider rollout while another already consolidates data from several systems. [2][3][4][6] A shortlist signals an opportunity; acceptance demonstrates delivery; repeat buying against credible alternatives is stronger evidence of durable customer value.
-
-## Scope and methodology
+## Scope and assumptions
 
 The analysis uses public financial statements, customer investor materials and product documentation. The migration model uses illustrative inputs and a buyer’s cost perspective; group financial measures are kept separate from project outcomes.
 

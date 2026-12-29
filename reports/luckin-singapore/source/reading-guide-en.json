@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "Singapore reached 103 self-operated stores at the end of the third quarter of 2026, widening local coverage.",
+    "Under the report’s rent, wage and contribution assumptions, a pickup store needs around 340 cups a day to cover monthly fixed cash costs.",
+    "First-cup promotions depend on return visits. In the one-repeat-purchase scenario, the break-even repurchase share is about 54.39%."
+  ],
+  "method": "Combine Singapore store disclosures with local wages, rent and promotions; model store and acquisition economics separately in Singapore dollars."
+}

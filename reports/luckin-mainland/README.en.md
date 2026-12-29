@@ -6,14 +6,13 @@ Data as of: December 2026
 
 Keywords: Coffee chains · Self-operated stores · Partnership stores · Comparable sales · Pickup orders · Operating cash flow
 
-[中文](README.md) · [Download PDF](output/luckin-mainland-report-en.pdf) · [Data and model workbook](output/luckin-mainland-model.xlsx)
+[中文](README.md) · [Download PDF](output/luckin-mainland-report-en.pdf) · [Historical original model (Excel)](output/luckin-mainland-model.xlsx) · [Supplemental calculations (Scenario R2 sheet)](../../output/luckin-mainland-supplement-r2.xlsx)
 
 ## 01 Mainland expansion and the China footprint
 
-Luckin primarily serves mainland China, with coffee consumption occasions at work, during commutes, shopping and on campuses. In Q3 2026 the company reported 2,543 net additions in China (including Hong Kong), reaching 38,630 outlets: 25,277 self-operated and 13,353 partnership stores. That perimeter accounted for about 99.3% of the worldwide estate. For year-end 2025, Luckin disclosed 20,144 company-operated stores in China including 38 in Hong Kong, which implies 20,106 in mainland China. Comparable mainland-only Q3 2026 totals are not available in the cited materials, so the current table uses the published China perimeter. [1][5][6]
+At year-end 2025 Luckin reported 20,144 self-operated stores in China, including 38 in Hong Kong. That leaves 20,106 self-operated locations in mainland China. At the end of Q3 2026, its reported China network comprised 38,630 locations, about 99.3% of the global estate: 25,277 self-operated and 13,353 partnership stores. Net additions were 2,543 that quarter. The quarterly disclosure does not give a mainland-only total, so all three observations in the table include Hong Kong. [1][5][6]
 
 ### Published China store footprint
-
 Unit: Stores; China including Hong Kong; Q2 derived from net openings
 
 | Period end | Self-operated | Partnership | Total |
@@ -31,7 +30,6 @@ The published China estate grew by 7,742 stores from year-end 2025. In Q3 it add
 The 2025 annual report describes typical pickup stores as 20–60 square metres with limited seating, located near offices, shopping districts, residential areas and universities. Pickup locations accounted for 99.1% of the global self-operated estate, with most stores in economically active Chinese areas. For mainland customers, commuting time and walking distance matter to pickup convenience; weekends and other shopping occasions require separate examination of delivery and onsite demand. [6]
 
 ### Consumption conditions to test by location
-
 Unit: Author framework for typical mainland consumer occasions
 
 | Location | Primary need | Evidence |
@@ -49,7 +47,6 @@ In February 2026 the company announced the opening of its first Origin flagship 
 For a customer, the choice is between walking to a nearby outlet and paying or waiting for a delivery. Coupons, distance and waiting time all affect that choice. The company-wide self-operated comparable sales measure fell 11.1% year on year in Q3 2026. Management attributed the decline mainly to a prior-year period boosted by delivery-platform subsidies, and lower delivery expenses to a shift towards pickup. Financial statements quantify the expense change, while channel volumes and subsidy amounts remain undisclosed. [1]
 
 ### Group costs per RMB100 of net revenue
-
 Unit: RMB per RMB100; third quarters of 2025 and 2026
 
 | Expense | 2025 Q3 | 2026 Q3 |
@@ -62,14 +59,13 @@ Unit: RMB per RMB100; third quarters of 2025 and 2026
 
 Source: [1] Consolidated statements; cost / revenue × 100
 
-Delivery expenses fell by RMB1.10 billion, from RMB2.89 billion to RMB1.79 billion. That reduction exceeded the roughly RMB0.98 billion increase in group operating profit. Higher material and store operating costs absorbed part of the benefit. For a pickup campaign, the relevant trade-off is the delivery cost avoided against any discount and sales forgone in moving the order. [1]
+Group delivery expense fell from RMB2.889bn to RMB1.789bn, a reduction of RMB1.100bn, while operating profit rose by about RMB979m. The difference cannot be assigned to labour or rent alone: revenue, materials and other costs also changed. A mainland operator deciding whether to encourage pickup should compare the delivery cost saved with the extra discount per order, then check whether nearby stores lost orders. [1]
 
 ## 04 Company-wide self-operated profit changes
 
 The company reports the full self-operated estate; its store profit is measured after direct materials, fulfilment, rental, depreciation and other store-level costs. Self-operated revenue rose from RMB11.08 billion to RMB12.94 billion between Q3 2025 and Q3 2026; corresponding profit rose from RMB1.94 billion to RMB3.02 billion. The resulting store margin rose from about 17.5% to 23.3%. [1][2]
 
 ### Bridge in self-operated store operating profit
-
 Unit: RMB million; Q3 2025 to Q3 2026
 
 | Component | Amount |
@@ -84,14 +80,9 @@ Source: [1][2] Store highlights; author calculation
 Holding the prior-year margin constant isolates the profit associated with the larger revenue base. Applying the margin change to current revenue completes the bridge. On this ordering, about seven tenths of the increment comes from the margin term. Isolating the underlying effects of pickup, purchasing, store maturity or discounts would require order and cost records at comparable stores.
 
 ### Company-wide store operating profit per RMB100 of self-operated revenue
-
 Unit: RMB per RMB100; company-wide self-operated estate
 
-| Measure | Value |
-| --- | --- |
-| Q3 2025 | 17.5 |
-| Q2 2026 | 21.3 |
-| Q3 2026 | 23.3 |
+![Company-wide store operating profit per RMB100 of self-operated revenue](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1][2][3] Store-level operating margin
 
@@ -100,7 +91,6 @@ Source: [1][2][3] Store-level operating margin
 At a self-operated outlet, the customer’s net drink price becomes company revenue. At a partnership outlet, Luckin recognises revenue on supplies, equipment, services and profit sharing. Across the company’s full partnership reporting perimeter, revenue reached RMB4.24 billion, or 23.7% of group revenue, in Q3 2026. Equipment is sold around openings, whereas material replenishment and profit sharing can recur as stores trade. [1]
 
 ### Components of partnership revenue
-
 Unit: RMB million; third quarter
 
 | Component | 2025 | 2026 | Change |
@@ -122,7 +112,6 @@ For domestic retail partners, the 2025 annual report describes an integrated sto
 In the same quarter Tims China reported a 13.3% fall in comparable sales at company-operated stores, a 16.9% decline in their total revenue and a reduction in their number from 551 to 548. Management also identified a prior-year delivery subsidy effect. Luckin’s comparable self-operated sales declined 11.1%, but total self-operated revenue grew 16.8%. The geographic reporting perimeters differ; both published comparable measures indicate pressure at existing outlets, while the evolution of their networks was quite different. [1][4]
 
 ### Company-operated networks compared
-
 Unit: Percent or outlets; Q3 2026; growth year on year
 
 | Metric | Luckin (all self-operated) | Tims China (company-operated) |
@@ -140,7 +129,6 @@ Tims China recorded 222 daily transactions per company-operated store in Septemb
 Group net profit was RMB1.86 billion in Q3 2026 and operating cash inflow was RMB4.13 billion. These measures rose by RMB0.58 billion and RMB2.06 billion respectively from a year earlier. Cash generated in a quarter reflects inventory purchases and settlement dates as well as profit. The amount available after expansion also depends on cash spent fitting out stores and acquiring equipment. [1]
 
 ### Earnings and operating cash flow
-
 Unit: RMB million; group quarterly results
 
 | Metric | 2025 Q3 | 2026 Q2 | 2026 Q3 |
@@ -154,7 +142,6 @@ Source: [1][3] Quarterly financial results
 Opening a self-operated location typically requires an up-front investment that is recovered through subsequent sales. A partner can instead acquire its equipment from Luckin, which recognises the related supply or service revenue. A funding plan should distinguish company-funded sites from credit extended to partners. Slower partner collections could affect network resilience even in a quarter of strong group operating cash flow.
 
 ### Balance-sheet changes from year-end to September
-
 Unit: RMB million; consolidated period-end balances
 
 | Item | 2025-12-31 | 2026-09-30 |
@@ -173,7 +160,6 @@ Between December 2025 and September 2026, net property and equipment rose RMB594
 Consider a hypothetical mainland China office-district store open 30 days a month. Assume 300 orders a day, RMB13 net revenue and RMB5 in ingredients and packaging per order. Additional fulfilment costs are RMB0.50 for pickup and RMB3.50 for delivery; monthly fixed cash costs are RMB52,000. Each order contributes its net receipt less variable costs towards these fixed outlays. Only the pickup share varies in the table.
 
 ### Cash coverage at different pickup shares
-
 Unit: RMB and orders; author scenario, 30-day month
 
 | Pickup share | Contribution/order | Monthly surplus | Break-even orders/day |
@@ -184,9 +170,16 @@ Unit: RMB and orders; author scenario, 30-day month
 
 Source: Weltin Research · 30 × orders/day × contribution − fixed costs
 
-Raising pickup from 60% to 80% adds RMB5,400 per month at 300 orders per day. But an average extra discount of RMB0.60 across all orders would use up that entire gain. A pilot should track net receipts after coupons and the actual switch to pickup before extending an incentive to more stores.
+Moving from 60% to 80% pickup at an unchanged 300 daily orders raises monthly cash surplus by RMB5,400. Of 9,000 monthly orders, 1,800 switch from delivery to pickup; 7,200 orders are picked up in the 80% case. The resulting allowance is RMB0.60 averaged across all orders, RMB3.00 if coupons are redeemed only by the genuine switching orders, or RMB0.75 if every pickup order in the 80% case redeems one. Each is the limit that exhausts the incremental surplus, not a recommended face value. A trial should track recipients, redemptions, switching and net receipts against comparable non-coupon stores, checking product mix and total volume.
 
-At 60% pickup the base store generates RMB4,700 after fixed outlays. If a nearby opening reduces daily orders from 300 to 270, the same store would instead run a monthly RMB970 deficit. At 270 orders, it needs at least RMB6.42 of contribution per order, or a reduction of at least RMB970 in fixed monthly costs, to break even. Site selection and pickup policy therefore belong in the same model.
+At 300 daily orders and a 60% pickup share, the model leaves RMB4,700 per month after fixed cash costs. If a nearby opening diverts 30 orders a day and nothing else changes, the monthly balance becomes a RMB970 deficit. At 270 orders a day the required contribution is RMB52,000 ÷ (270 × 30), or about RMB6.42 per order. With contribution unchanged at RMB6.30, fixed monthly cash costs must fall by at least RMB970. These are operating thresholds, not a payback period for the initial investment.
+
+### Daily break-even orders fall as more orders move to pickup
+Unit: daily orders; mainland store cash scenario, rounded up
+
+![Daily break-even orders fall as more orders move to pickup](assets/reviewed-exhibit-02.en.svg)
+
+Source: Table 9; RMB52,000 in fixed costs ÷ (30 days × contribution per order), rounded up.
 
 ## 09 Expansion priorities and indicators to watch
 
@@ -195,10 +188,9 @@ The China estate expanded substantially. Group disclosures show that fulfilment 
 In established catchments, compare pickup, delivery and total net receipts at equivalent promotional intensity over a full campaign cycle. If existing customers simply switch channels and waits lengthen, adjust pickup capacity and shift coverage. Expand the network where shorter distances also lift combined catchment orders. For partners, track replenishment and settlement over multiple periods separately from equipment sales at opening.
 
 A stronger expansion case would combine a recovery in comparable demand, sustained delivery-cost savings and better royalties and collections alongside partner replenishment. If existing stores recover while fulfilment savings hold, new outlets have a better chance of covering their fixed outlay. If sites continue to divide demand and promotions intensify, payback can lengthen even as network sales grow.
+## Scope and assumptions
 
-## Scope and methodology
-
-The research focuses on consumers, site selection and competition in mainland China, with figures in RMB. Published China store counts include Hong Kong; where mainland-only current-quarter figures are unavailable, the combined China perimeter is labelled explicitly. Group financial and all-estate comparable data provide background, not results attributed to mainland China. The store scenario uses illustrative mainland assumptions.
+The research focuses on consumers, site selection and competition in mainland China, with figures in RMB. Published China store counts include Hong Kong; where mainland-only current-quarter figures are unavailable, the combined China perimeter is labelled explicitly. Group financial and all-estate comparable data provide background, not results attributed to mainland China. The store scenario uses illustrative mainland assumptions. The original Exhibits sheet is a fixed snapshot; edit assumptions in Scenario and read its recalculated outputs. Use the supplementary workbook for the coupon thresholds. Data as of December 2026.
 
 ## Sources
 

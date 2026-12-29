@@ -131,3 +131,12 @@ Excel 工作簿对应各篇公开研究，不另存一套数字。下载工作�
 - [具身智能补充测算：工位经济性、模组采购、软件复用 / Embodied AI: supplemental workstation economics, component sourcing and software reuse](../output/Weltin-Embodied-R2-supplementary-calculations.xlsx) · industrial-humanoid-robots: I2; humanoid-components-cost: C1; C2; embodied-ai-model-data-software: S1; S2.
 - [补充测算工作簿：货量与排班兑现门槛 / Supplemental calculations: volume and staffing-realisation thresholds](../output/warehouse-mobile-robots-supplement-r2.xlsx) · warehouse-mobile-robots: Decision.
 - [补充测算工作簿：工位经济性与人工支出回收门槛 / Supplemental calculations: station economics and labour-cost recovery thresholds](../output/flexible-industrial-picking-supplement-r2.xlsx) · flexible-industrial-picking: Decision.
+
+## 公司研究补充决策模型 / Company research supplemental models
+
+- [瑞幸中国大陆：自提转单及优惠空间补充测算 / Luckin Mainland: pickup conversion and promotion headroom supplementary calculations](../output/luckin-mainland-supplement-r2.xlsx) · luckin-mainland: Scenario R2.
+- [瑞幸新加坡：单杯回款、保本与促销新增需求补充测算 / Luckin Singapore: unit receipts, break-even and incremental campaign demand supplementary calculations](../output/luckin-singapore-supplement-r2.xlsx) · luckin-singapore: Scenario R2.
+- [泡泡玛特：首批订货、清仓与现金回收补充测算 / Pop Mart: first-batch sell-through, clearance and cash recovery supplementary calculations](../output/popmart-supplement-r2.xlsx) · popmart: Scenario R2.
+- [Grab、昇菘与新航：补充经营情景测算 / Grab, Sheng Siong and Singapore Airlines: supplemental operating scenarios](../output/batch10-scenario-supplement.xlsx) · grab: Grab; shengsiong: Sheng Siong; sia: SIA.
+- [多邻国、华住与Shopee：产品试验、单店门槛及促销情景 / Duolingo, H World and Shopee: trial, property thresholds and promotion scenarios](../output/Batch11-decision-clarifications.xlsx) · duolingo: Duolingo; hworld: HWorld; shopee: Shopee.
+- [华为与字节跳动：补充零售、迁移及增量情景测算 / Huawei and ByteDance: supplemental retail, migration and incremental scenarios](../output/batch12-reader-response-scenarios.xlsx) · huawei-consumer: Retail_Returns; huawei-enterprise: Retirement_Gate; bytedance-consumer: Incremental_Test; bytedance-enterprise: Matured_Orders; Upgrade_Baseline.

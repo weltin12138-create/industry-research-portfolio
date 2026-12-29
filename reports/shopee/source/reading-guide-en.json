@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "Orders grew faster than GMV. A broader order base did not translate into a larger average order.",
+    "Platform revenue spans several services. Revenue divided by GMV reflects the service mix as well as transaction charges, not a standalone commission rate.",
+    "Segment operating profit per order improved in the third quarter, while marketing and fulfilment continued to shape incremental returns."
+  ],
+  "method": "Use Sea’s cross-market disclosures to calculate GMV and segment results per order in US dollars, then test fulfilment scenarios separately."
+}

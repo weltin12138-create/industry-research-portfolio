@@ -6,14 +6,13 @@ Data as of: December 2026
 
 Keywords: Short-form video · Interest-based discovery · Live commerce · Creators · Consumer trust · Regional governance
 
-[中文](README.md) · [Download PDF](output/bytedance-consumer-report-en.pdf) · [Data and model workbook](output/bytedance-consumer-model.xlsx)
+[中文](README.md) · [Download PDF](output/bytedance-consumer-report-en.pdf) · [Main model workbook](output/bytedance-consumer-model.xlsx) · [Supplemental calculations (Incremental_Test sheet)](../../output/batch12-reader-response-scenarios.xlsx)
 
 ## 01 Changes in demand for digital content
 
 By December 2025, China had about 1.074 billion short-video users, representing 95.4% of internet users; 664 million used micro-dramas. The 58th Internet Development Report, released on 23 December 2026, put micro-drama users at 770 million and generative AI users at 711 million as of September. Content already reaches a large portion of the online population. Creation tools, varied formats and the services that users can access after discovery matter for continued engagement. [2][3]
 
 ### China’s internet application user base
-
 Unit: Million people; national survey; user categories overlap
 
 | Category | Dec 2025 | Sep 2026 |
@@ -31,7 +30,6 @@ On the rounded totals, micro-drama users increased by 106 million, or approximat
 Douyin centres on short video, live streams and discovery. Toutiao connects users with articles, videos and other information, while Hongguo and Fanqie Novel address serial entertainment. Internationally, TikTok and lifestyle community Lemon8 serve discovery and sharing, while CapCut supports video editing. Consumer tasks differ across them: finding information, watching content, making a video, discovering a product or service and possibly completing a purchase. [1]
 
 ### ByteDance consumer services by primary user need
-
 Unit: Public product functions, not financial segments
 
 | User need | Mainland China examples | International examples |
@@ -49,10 +47,9 @@ A creator may edit a video in Jianying, publish it on Douyin and lead interested
 
 Consumers can begin with a purchase in mind or discover a product while viewing unrelated content. Short videos can demonstrate features; live streams add questions and answers in real time; product pages provide price and purchase terms; payments, delivery and after-sales service complete the transaction. In local services, location, appointment time, actual redemption and the operator’s ability to perform also determine consumer value.
 
-At its Singapore Summit on 30 July 2026, TikTok Shop reported year-on-year multiples (stated by the company) of 1.7 for GMV and 1.6 for monthly buyers over the preceding year, and a 150% increase in live viewership. These are company-reported metrics for one market. They describe simultaneous expansion in content and shopping; actual orders, refunds and repeat purchases require corresponding transaction records. [4]
+At its 30 July 2026 Singapore Summit, TikTok Shop described the preceding year as “1.7x year-on-year growth” in GMV and “1.6x year-on-year growth” in monthly buyers, alongside 150% more live viewing. The release did not supply raw GMV, buyer levels or a definition of the multiple’s denominator; the multiples are retained as stated. Period GMV and monthly buyer counts do not share the same denominator, so they do not establish order value or spending per unique shopper. [4]
 
 ### Singapore market and 6.6 promotion: company-reported multiples and growth rates
-
 Unit: Different measures and periods; as disclosed
 
 | Context | Metric | Published figure |
@@ -68,6 +65,13 @@ Source: [4][5] Singapore company announcements; reported multiples and growth ra
 
 The Singapore 6.6 promotion release reported an 80% increase in GMV and 167% more live views. Viewing creates opportunities to learn about products, but it is a different measure from buying. A campaign evaluation should trace exposure through product detail visits, payment, fulfilment and confirmed orders, and then assess whether those buyers choose to return after the campaign.
 
+### Singapore: company-reported GMV and monthly buyer growth multiples
+Unit: Reported multiples; July 2026 summit, denominator undisclosed
+
+![Singapore: company-reported GMV and monthly buyer growth multiples](assets/reviewed-exhibit-01.en.svg)
+
+Source: TikTok Shop Singapore Summit [4]; reported wording, no prior-year index imposed.
+
 ## 04 Creator supply and consumer trust
 
 At the Singapore Summit, TikTok Shop announced targets to support over 3,000 creators by end-2026 and train at least 1,000 local sellers by end-2027. These targets indicate an emphasis on content and demonstration capability. The company also cited Singapore fashion brand Young Hungry Free, which said it had developed its livestream operation from one employee with other responsibilities to more than ten dedicated staff. The case illustrates the staffing required for ongoing content-commerce operations. [4]
@@ -75,7 +79,6 @@ At the Singapore Summit, TikTok Shop announced targets to support over 3,000 cre
 On 31 July 2026, ByteDance announced rollout plans for Dreamina Seedance 2.5 and Dola Seedream 5.0 Pro, tools for generative audiovisual or image creation. Such tools can lower the effort needed to produce variations. They also create design challenges around inaccurate product descriptions, fabricated sources and whether viewers can distinguish real demonstrations from generated material. For consumers, content quality includes accurate information, transparent conditions and clear transaction paths as well as engaging presentation. [15]
 
 ### Tests for creator supply and post-purchase experience
-
 Unit: Author’s operating evaluation framework
 
 | Stage | Observed outcome |
@@ -93,7 +96,6 @@ Source: Weltin Research evaluation framework
 Kuaishou is a relevant domestic short-video and livestream comparator. Its Q3 2026 report shows average monthly active users (MAUs) rising from 731.1 to 818.5 million, while average daily active users (DAUs) rose from 416.2 to 417.3 million. The ratio of the reported averages moved from approximately 56.9% to 51.0%. The ratio is an aggregate usage-intensity proxy, not longitudinal retention of a fixed user cohort. [8]
 
 ### Kuaishou App active users and associated operating metrics
-
 Unit: Million users, percent or RMB; third quarter
 
 | Metric | 2025 | 2026 |
@@ -112,7 +114,6 @@ Kuaishou also reported Q3 livestreaming revenue of RMB7.8 billion, down 19.0% ye
 In the United States, the executive order of 25 September 2025 determined that the proposed framework constituted a qualified divestiture. On 23 January 2026, TikTok USDS Joint Venture LLC announced its establishment and responsibility for US user data, recommender security and content moderation. ByteDance retained 19.9% of the joint venture, while Silver Lake, Oracle and MGX each held 15%. The announcement also assigns global product interoperability and certain commercial activities, including e-commerce, advertising and marketing, to TikTok global’s US entities. [9][10]
 
 ### US and EU business boundaries
-
 Unit: Company and regulator disclosures; equity shares refer only to USDS JV
 
 | Region and entity | Disclosed fact |
@@ -126,10 +127,9 @@ Source: [7][9][10][11][12] Regional corporate and regulatory disclosures
 
 The division of responsibilities has implications for consumer access, cross-border content, recommender governance and commerce support. US equity percentages relate to the specified joint venture. With full inter-entity contracts and financial statements unavailable in these public materials, the appropriate research units are user markets, product functions and responsible entities, rather than one aggregated revenue number for all transactions bearing the same brand.
 
-TikTok’s sixth and seventh DSA transparency summaries, published 29 April and 31 August 2026, stated monthly EU reach of 178 and 189 million respectively. Removals span videos, lives, ads, product listings and comments. The share actioned automatically without human review rose from 93.8% to 94.1%. Enforcement counts depend on policy and product coverage; erroneous removals, appeals and actual exposure to harmful material also matter. [6][7]
+TikTok published its sixth and seventh European DSA summaries on 29 April and 31 August 2026, reporting monthly reach of 178 and 189 million. The sixth already included comments; the seventh explicitly includes partial-period TikTok Shop data for eight additional EU member states joining from 15 June. The 93.8% and 94.1% figures are shares of violating content actioned automatically without human review, not accuracy or shares of all content. Without comparable coverage and exposure denominators, the fall from about 112 to 104 million removals does not establish lower incidence. Monitor exposure, appeals and review outcomes together. [6][7]
 
 ### EU transparency and moderation activity
-
 Unit: Company rounded figures; publication dates differ from reporting periods
 
 | Metric | H2 2025 report | H1 2026 report |
@@ -137,7 +137,7 @@ Unit: Company rounded figures; publication dates differ from reporting periods
 | Announcement date | 29 Apr 2026 | 31 Aug 2026 |
 | Monthly reach stated in announcement | 178m | 189m |
 | Violative content removed during period | about 112m | about 104m |
-| Automated action without human review | 93.8% | 94.1% |
+| Share of violating content actioned automatically without human review | 93.8% | 94.1% |
 
 Source: [6][7] TikTok sixth and seventh EU transparency summaries
 
@@ -156,7 +156,6 @@ For consumers, a specific product test should track accurate disclosures, whethe
 Consider a single-period short-video campaign for a hypothetical Singapore consumer-goods seller. Assume 100,000 measurable content impressions, 3% visiting a product page and 8% of page visits producing a paid order. Assume 15% cancellations or refunds, SGD30 net goods value and SGD11 contribution for each retained order after fulfilment, SGD3 processing cost per cancelled or refunded order, and SGD1,800 fixed campaign outlay. All inputs are illustrative, to show how purchase and fulfilment outcomes affect the seller budget.
 
 ### Campaign transaction and contribution scenarios
-
 Unit: SGD and orders; illustrative single campaign
 
 | Case | Paid orders | Retained orders | Net goods value | Contribution after fixed cost |
@@ -167,9 +166,16 @@ Unit: SGD and orders; illustrative single campaign
 
 Source: Weltin Research assumptions and calculations
 
-The base case creates 240 paid orders, of which 204 are retained. Net goods value is SGD6,120 and the surplus after order-related and fixed campaign costs is SGD336. At a 2.5% product-page click rate, the surplus becomes negative SGD20. At the original paid volume but a 25% cancellation or refund rate, it reaches zero. Accurate presentation and service quality can matter as much as clicks for the sustainability of campaigns.
+In the base case the merchant keeps 204 of 240 paid orders, representing S\$6,120 in net merchandise value. After order-related costs, refund handling and the S\$1,800 fixed campaign cost, S\$336 remains. Lowering only click-through from 3% to 2.5% produces a S\$20 loss. Keeping traffic unchanged but raising cancellations and refunds from 15% to 25% brings the balance to zero. One problem arises before shoppers reach the product page, the other after they pay.
 
-At base assumptions, expected contribution is SGD8.90 per paid order. Covering SGD1,800 requires at least 203 paid orders, rounding up. At an 8% paid conversion on 100,000 impressions, approximately 2.54% must reach the product page. Replace assumptions with actual clicks, payments, deliveries, refunds and costs for comparable products and prices within the same market. The scenario concerns the hypothetical seller, not TikTok Shop’s revenue or profitability.
+At base assumptions each paid order contributes an expected S\$8.90; covering S\$1,800 needs at least 203 paid orders, or about 2.54% click-through at 100,000 impressions and 8% paid conversion. S\$336 is accounting surplus, not incremental profit versus no campaign. If 31 of the 204 retained orders would have occurred organically and all other costs were unchanged, incremental surplus is S\$336−31×S\$11=−S\$5. Compare a no-campaign group using the same products, promotion periods and refund maturation window. Supplemental Incremental_Test is hypothetical and does not calculate platform profit.
+
+### Singapore merchant campaign: balance under three operating assumptions
+Unit: SGD per campaign; illustrative, after fixed campaign costs
+
+![Singapore merchant campaign: balance under three operating assumptions](assets/reviewed-exhibit-02.en.svg)
+
+Source: Author calculations from this section and the Scenario worksheet; not platform results.
 
 ## 09 Product and operating outlook
 
@@ -180,10 +186,9 @@ Domestic products can focus on valuable user tasks. For Toutiao, reliability and
 In Singapore and other international discovery-commerce markets, evaluate actual after-purchase outcomes: delivery on time, return reasons, net spending and seller contribution after promotions. US responsibility shifts and EU regulatory remedies call for market-specific verification of service reliability, consumer safeguards and functioning product features. Mainland China’s live-commerce governance likewise requires ongoing checks of product claims, generated-content labels and post-purchase experience.
 
 If creation tools increase credible supply, discovery helps users satisfy real needs efficiently and after-sales costs remain controlled, consumer services have a stronger foundation for sustainable usage and spending. If volume rises while fulfilment or information quality deteriorates, scale can add refund, moderation and support costs. Subsequent research should therefore gather market-specific consumer outcomes and public operating measures rather than building an unsupported group revenue estimate.
+## Scope and assumptions
 
-## Scope and methodology
-
-This research uses publicly accessible evidence as of December 2026 and focuses on consumer products and experience. ByteDance is privately held; audited disclosures sufficient for a group or segment profit model were not available to this research. Undated product pages were accessed on the cutoff date. Markets and promotional periods are identified separately. The illustrative seller campaign is not a ByteDance forecast.
+The report uses product information, jurisdiction-specific operating disclosures, market surveys and regulatory documents. Mainland China, the US, the EU and Singapore are treated separately; Kuaishou data are a competitor benchmark only. The SGD scenario models a hypothetical merchant, not ByteDance group revenue or profit.
 
 ## Sources
 

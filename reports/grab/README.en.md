@@ -6,15 +6,14 @@ Data as of: December 2026
 
 Keywords: On-demand delivery · Ride-hailing · Gross merchandise value · Platform incentives · Merchant advertising · Digital banking
 
-[中文](README.md) · [Download PDF](output/grab-report-en.pdf) · [Data and model workbook](output/grab-model.xlsx)
+[中文](README.md) · [Download PDF](output/grab-report-en.pdf) · [Main model workbook](output/grab-model.xlsx) · [Supplemental calculations (Grab sheet)](../../output/batch10-scenario-supplement.xlsx)
 
 ## 01 Where transaction growth comes from
 
-Grab’s delivery and mobility businesses generated US$6.835 billion in combined transaction value across its Southeast Asian markets in Q3 2026, up about 18% year on year. Grab reported 16% growth in on-demand monthly transacting users and a 2% rise in GMV per such user. The larger user base drove most of the growth; the service chosen then determined how much segment earnings the spending supported. [1]
+Grab’s delivery and mobility businesses generated US\$6.835 billion in combined transaction value across its Southeast Asian markets in Q3 2026, up about 18% year on year. Grab reported 16% growth in on-demand monthly transacting users and a 2% rise in GMV per such user. The larger user base drove most of the growth; the service chosen then determined how much segment earnings the spending supported. [1]
 
 ### Platform scale and spend per user
-
-Unit: GMV in US$ million; users in millions; spend in US$
+Unit: GMV in US\$ million; users in millions; spend in US\$
 
 | Metric | 2025 Q3 | 2026 Q2 | 2026 Q3 |
 | --- | --- | --- | --- |
@@ -24,35 +23,33 @@ Unit: GMV in US$ million; users in millions; spend in US$
 
 Source: [1][2] Group operating metrics
 
-The 57.2 million group MTUs include users of services beyond delivery and mobility. The US$135 measure uses the on-demand user base, which is also the relevant population for assessing spend intensity. For a product team, the next question is whether new customers continue to order at comparable subsidy levels, and whether growth comes from more orders or larger baskets. [1]
+Group monthly transacting users (57.2m) include finance users and cannot reproduce on-demand GMV per user. Dividing on-demand GMV by its published per-user value implies about 50.63m users (6,835 ÷ 135) versus about 43.41m (5,774 ÷ 133) a year earlier. Rounded inputs imply 16.6% growth; prefer the company’s disclosed 16% based on underlying precision. The Grab sheet in the supplementary workbook shows these calculations with input references. All figures use the regional Southeast Asian scope. [1]
 
 ## 02 What a dollar of delivery or mobility activity earns
 
 A delivery order connects a customer, a merchant and a courier. A ride matches a passenger with available driver capacity. The delivery business also earns advertising revenue and includes retail operations. Revenue divided by transaction value gives one view of monetisation; segment adjusted EBITDA divided by the same denominator shows the earnings left after a broader set of operating costs. [1][2]
 
-### Segment economics per US$100 of transaction value
-
-Unit: US$ million; final two rows in US$ per US$100 of GMV; Q3 2026
+### Segment economics per US\$100 of transaction value
+Unit: US\$ million; final two rows in US\$ per US\$100 of GMV; Q3 2026
 
 | Metric | Deliveries | Mobility |
 | --- | --- | --- |
-| GMV (US$ million) | 4,500 | 2,335 |
-| Segment revenue (US$ million) | 561 | 349 |
-| Segment adjusted EBITDA (US$ million) | 123 | 207 |
-| Revenue per US$100 GMV | 12.47 | 14.95 |
-| Segment adjusted EBITDA per US$100 GMV | 2.73 | 8.87 |
+| GMV (US\$ million) | 4,500 | 2,335 |
+| Segment revenue (US\$ million) | 561 | 349 |
+| Segment adjusted EBITDA (US\$ million) | 123 | 207 |
+| Revenue per US\$100 GMV | 12.47 | 14.95 |
+| Segment adjusted EBITDA per US\$100 GMV | 2.73 | 8.87 |
 
 Source: [1] Deliveries and Mobility
 
-Delivery GMV was about 1.93 times mobility GMV, yet mobility generated US$84 million more segment adjusted EBITDA. EBITDA means earnings before interest, taxes, depreciation and amortisation. Grab’s segment measure makes additional adjustments and excludes regional corporate costs. The US$2.73 and US$8.87 thus describe segment performance. A driver’s payout for an individual trip depends on that trip’s market, service tier, incentives and terms. [1]
+Delivery GMV was about 1.93 times mobility GMV, yet mobility generated US\$84 million more segment adjusted EBITDA. EBITDA means earnings before interest, taxes, depreciation and amortisation. Grab’s segment measure makes additional adjustments and excludes regional corporate costs. The US\$2.73 and US\$8.87 thus describe segment performance. A driver’s payout for an individual trip depends on that trip’s market, service tier, incentives and terms. [1] These ratios are segment-wide averages, not marginal earnings on an additional order.
 
 ## 03 Merchant advertising and driver supply
 
-Delivery GMV rose from US$3.733 billion to US$4.500 billion year on year and segment adjusted EBITDA from US$78 million to US$123 million. Quarterly active advertisers on the self-serve platform grew 39%, and average spend per advertiser rose 13%. Management attributed the margin improvement to advertising monetisation and scale. Together, these figures point to wider adoption and higher average spending among active advertisers. [1]
+Delivery GMV rose from US\$3.733 billion to US\$4.500 billion year on year and segment adjusted EBITDA from US\$78 million to US\$123 million. Quarterly active advertisers on the self-serve platform grew 39%, and average spend per advertiser rose 13%. Management attributed the margin improvement to advertising monetisation and scale. Together, these figures point to wider adoption and higher average spending among active advertisers. [1]
 
 ### Earnings per unit of transaction value
-
-Unit: Segment adjusted EBITDA per US$100 of GMV
+Unit: Segment adjusted EBITDA per US\$100 of GMV
 
 | Business | 2025 Q3 | 2026 Q2 | 2026 Q3 |
 | --- | --- | --- | --- |
@@ -61,25 +58,20 @@ Unit: Segment adjusted EBITDA per US$100 of GMV
 
 Source: [1][2] Segment adjusted EBITDA / GMV × 100
 
-Mobility transactions grew 21%, faster than the roughly 14% increase in GMV. On those rounded rates, GMV per transaction fell about 6%. Management linked the mix to more affordable services. Lower prices may reach new riders; sustaining the offer depends partly on whether drivers can fit more trips into each working hour with less idle time. Mobility earnings held near US$8.9 per US$100 of GMV year on year, a baseline for judging the next stage. [1]
+Mobility transactions grew 21%, faster than the roughly 14% increase in GMV. On those rounded rates, GMV per transaction fell about 6%. Management linked the mix to more affordable services. Lower prices may reach new riders; sustaining the offer depends partly on whether drivers can fit more trips into each working hour with less idle time. Mobility earnings held near US\$8.9 per US\$100 of GMV year on year, a baseline for judging the next stage. [1]
 
 ### Segment earnings by service line
+Unit: US\$ million; Q3 2026
 
-Unit: US$ million; Q3 2026
-
-| Measure | Value |
-| --- | --- |
-| Deliveries | 123 |
-| Mobility | 207 |
+![Segment earnings by service line](assets/reviewed-exhibit-01.en.svg)
 
 Source: [1] Segment adjusted EBITDA
 
 ## 04 Incentives and regional competition
 
-Grab’s on-demand incentives reached 10.7% of GMV, up 0.64 percentage points year on year. Consumer incentives can lower the out-of-pocket price of a first or repeat order; partner incentives can support capacity at peak periods or in particular markets. Group partner and consumer incentives were US$331 million and US$406 million, respectively, without a complete split between delivery and rides. Evaluating incentives requires market-specific evidence on supply and repeat use. [1]
+Grab’s on-demand incentives reached 10.7% of GMV, up 0.64 percentage points year on year. Consumer incentives can lower the out-of-pocket price of a first or repeat order; partner incentives can support capacity at peak periods or in particular markets. Group partner and consumer incentives were US\$331 million and US\$406 million, respectively, without a complete split between delivery and rides. Evaluating incentives requires market-specific evidence on supply and repeat use. [1]
 
 ### Comparable service lines at two regional platforms
-
 Unit: Segment adjusted EBITDA / reported transaction value, Q3 2026
 
 | Service | Grab | Gojek |
@@ -89,15 +81,14 @@ Unit: Segment adjusted EBITDA / reported transaction value, Q3 2026
 
 Source: [1][4] Grab segment GMV; Gojek business-line GTV
 
-Gojek reported delivery adjusted EBITDA of Rp227 billion on GTV of Rp10.643 trillion, and mobility adjusted EBITDA of Rp159 billion on Rp6.257 trillion. It attributed pressure on mobility profitability partly to Indonesia’s commission cap on two-wheel rides. The two groups operate across different market and service mixes. The comparison illustrates how local supply and pricing conditions can produce materially different outcomes within the same service category. [4]
+Gojek reported delivery adjusted EBITDA of Rp227bn on Rp10.643tn of transaction value, or 2.13%. Mobility generated Rp159bn on Rp6.257tn, or 2.54%. Gojek attributed part of the pressure on mobility earnings to Indonesia’s two-wheeler commission cap. Each ratio uses the company’s own reporting currency; no exchange rate is needed. Differences in geography, vehicle mix and order size prevent these figures from establishing Grab’s Indonesian margin or either platform’s driver earnings. [1][4]
 
 ## 05 From segment earnings to group profit
 
-Deliveries and mobility together produced US$330 million of segment adjusted EBITDA. Financial services contributed US$12 million; after the remaining businesses, the reported segment total was US$338 million. Subtracting US$101 million of regional corporate costs gives group adjusted EBITDA of US$237 million. Shared technology, mapping, payments and other functions support more than one service, so group profitability has to bear those costs. [1]
+Deliveries and mobility together generated US\$330m of segment adjusted EBITDA, and financial services contributed US\$12m. Including other operations, the total across segments was US\$338m. After US\$101m in regional shared costs, group adjusted EBITDA was US\$237m. The disclosure does not allocate those shared costs to individual countries or orders. [1]
 
 ### Earnings at different levels of the business
-
-Unit: US$ million; Q3 2026
+Unit: US\$ million; Q3 2026
 
 | Measure | Amount |
 | --- | --- |
@@ -109,15 +100,14 @@ Unit: US$ million; Q3 2026
 
 Source: [1] Group highlights and reconciliation
 
-Group profit for the period was US$18 million, versus US$17 million a year earlier. The quarter included a US$57 million net fair-value loss on financial assets and liabilities and a US$12 million impairment of an equity-accounted investment. Operating profit rose US$81 million, but financial and tax items narrowed the change at the bottom line. The quality of on-demand earnings is easier to assess by examining segment yields, shared costs and financial exposure separately. [1]
+Group profit for the period was US\$18 million, versus US\$17 million a year earlier. The quarter included a US\$57 million net fair-value loss on financial assets and liabilities and a US\$12 million impairment of an equity-accounted investment. Operating profit rose US\$81 million, but financial and tax items narrowed the change at the bottom line. The quality of on-demand earnings is easier to assess by examining segment yields, shared costs and financial exposure separately. [1]
 
 ## 06 How banking changes the interpretation of cash flow
 
-Grab reported operating cash inflow of US$55 million in Q3 2026, versus a US$127 million outflow a year earlier. Bank customer deposits provided US$184 million, compared with a US$220 million outflow in the prior period, while loan receivables absorbed US$445 million versus US$151 million. Deposits are bank liabilities; new lending ties up cash. Both movements appear in consolidated operating cash flow. [1]
+Grab reported operating cash inflow of US\$55 million in Q3 2026, versus a US\$127 million outflow a year earlier. Bank customer deposits provided US\$184 million, compared with a US\$220 million outflow in the prior period, while loan receivables absorbed US\$445 million versus US\$151 million. Deposits are bank liabilities; new lending ties up cash. Both movements appear in consolidated operating cash flow. [1]
 
 ### Bank movements within operating cash flow
-
-Unit: US$ million; negative values indicate cash use; third quarter
+Unit: US\$ million; negative values indicate cash use; third quarter
 
 | Item | 2025 | 2026 | YoY change |
 | --- | --- | --- | --- |
@@ -128,17 +118,16 @@ Unit: US$ million; negative values indicate cash use; third quarter
 
 Source: [1] Condensed consolidated statement of cash flows
 
-The two banking movements together account for US$110 million of the US$182 million improvement in operating cash flow. The remaining US$72 million reflects operating results and other cash movements. Financial services segment adjusted EBITDA moved from a loss of US$28 million to a gain of US$12 million and includes newly consolidated businesses. Loan balances, delinquency and reserves therefore belong alongside platform indicators. At quarter end, 90-day non-performing loans were 2.6% of the gross loan portfolio. [1]
+The two banking movements together account for US\$110 million of the US\$182 million improvement in operating cash flow. The remaining US\$72 million reflects operating results and other cash movements. Financial services segment adjusted EBITDA moved from a loss of US\$28 million to a gain of US\$12 million and includes newly consolidated businesses. Loan balances, delinquency and reserves therefore belong alongside platform indicators. At quarter end, 90-day non-performing loans were 2.6% of the gross loan portfolio. [1]
 
-For a longer consolidated period, Grab reported full-year 2025 net profit of US$200 million and operating cash inflow of US$79 million. Management attributed the annual deterioration in operating cash flow primarily to higher outflows for loans receivable and a smaller increase in customer deposits. The pace of lending and deposit-taking is central to understanding why consolidated profit and cash flow do not necessarily move together. [3]
+For a longer consolidated period, Grab reported full-year 2025 net profit of US\$200 million and operating cash inflow of US\$79 million. Management attributed the annual deterioration in operating cash flow primarily to higher outflows for loans receivable and a smaller increase in customer deposits. The pace of lending and deposit-taking is central to understanding why consolidated profit and cash flow do not necessarily move together. [3]
 
 ## 07 Sensitivity to service mix and segment earnings
 
-Start with Q3 on-demand GMV of US$6.835 billion. The baseline retains US$4.500 billion of delivery and US$2.335 billion of mobility GMV, with the earnings ratios calculated from the reported amounts. Each case changes one condition: the service mix, the delivery earnings rate or the mobility earnings rate. The result is combined segment adjusted EBITDA for the two services before financial services, regional costs and tax. [1]
+Start with Q3 on-demand GMV of US\$6.835 billion. The baseline retains US\$4.500 billion of delivery and US\$2.335 billion of mobility GMV, with the earnings ratios calculated from the reported amounts. Each case changes one condition: the service mix, the delivery earnings rate or the mobility earnings rate. The result is combined segment adjusted EBITDA for the two services before financial services, regional costs and tax. [1]
 
 ### Operating scenarios at unchanged aggregate GMV
-
-Unit: US$ million; Q3 2026 baseline; alternatives are author scenarios
+Unit: US\$ million; Q3 2026 baseline; alternatives are author scenarios
 
 | Separate change | Combined segment earnings | vs baseline |
 | --- | --- | --- |
@@ -149,19 +138,25 @@ Unit: US$ million; Q3 2026 baseline; alternatives are author scenarios
 
 Source: [1] Baseline; Weltin Research scenarios
 
-At unchanged aggregate GMV, a five-percentage-point increase in delivery share moves US$341.75 million from mobility to delivery. At baseline earnings rates that would reduce combined earnings by about US$21 million. In a separate case, raising the net delivery earnings rate by 0.50 percentage points adds US$22.5 million at actual delivery volume. Better advertising economics or lower fulfilment costs can matter as much as a change in order mix.
+At unchanged aggregate GMV, a five-percentage-point increase in delivery share moves US\$341.75 million from mobility to delivery. At baseline earnings rates that would reduce combined earnings by about US\$21 million. In a separate case, raising the net delivery earnings rate by 0.50 percentage points adds US\$22.5 million at actual delivery volume. Better advertising economics or lower fulfilment costs can matter as much as a change in order mix. This holds average segment margins fixed; it does not measure the profit on an incremental order. A local team should compare with otherwise similar customers or districts without the intervention, count net additional orders and attributable revenue including ads, and deduct incremental incentives, fulfilment and payment costs without double-counting discounts already netted from revenue.
 
-A one-percentage-point reduction in mobility earnings yield costs US$23.35 million at actual GMV. Covering this through delivery alone would require about 0.52 percentage points of additional delivery yield at unchanged volume. For local operators the actionable question is whether paid ads produce enough incremental merchant orders to sustain demand for advertising, rather than how much the platform can raise its price.
+A one-percentage-point reduction in mobility earnings yield costs US\$23.35 million at actual GMV. Covering this through delivery alone would require about 0.52 percentage points of additional delivery yield at unchanged volume. For local operators the actionable question is whether paid ads produce enough incremental merchant orders to sustain demand for advertising, rather than how much the platform can raise its price.
+
+### How mix or segment margin changes affect earnings
+Unit: combined segment adjusted EBITDA, US\$m; Q3 2026 GMV held fixed
+
+![How mix or segment margin changes affect earnings](assets/reviewed-exhibit-02.en.svg)
+
+Source: Table 7 and Scenario worksheet; one change per scenario, values rounded to one decimal. [1]
 
 ## 08 What would make growth more durable
 
-Delivery produced more transaction value in Q3 2026, while mobility delivered higher segment earnings. The most visible change within delivery was higher earnings per dollar of GMV. Mobility held its yield broadly steady even as transactions grew faster than the value of those transactions. The two results together frame the economic test for the next wave of customers attracted by affordable services. [1]
+In Q3 2026 deliveries generated more gross merchandise value, while mobility contributed more segment adjusted EBITDA. Year on year, adjusted segment EBITDA per US\$100 of GMV rose from US\$2.09 to US\$2.73 for delivery and stayed at US\$8.87 for mobility. Establishing whether lower-priced services add profitable demand would require evidence on repeat purchases after discounts expire and the additional cost of fulfilling each order. [1]
 
 For delivery, the next test is whether merchants keep advertising after an introductory campaign. Useful measures include repeat merchant spend, advertising outlay per incremental order and on-time delivery as local order density increases. For mobility, track paid trips per driver hour, empty travel and passenger waits. If demand rises while hourly driver earnings weaken, revise incentives before widening geographic coverage.
 
-If advertising remains productive, driver capacity is reliable and incremental segment earnings exceed shared costs, Grab can extend reach with tighter incentive discipline. If lower-value orders become more prevalent while merchant advertising returns weaken, GMV may still grow but earnings per transaction dollar can fall. In that case, focus resources on markets and cohorts with measurable returns, and assess banking originations, collections and credit losses separately.
-
-## Scope and methodology
+An expansion should compare incremental contribution from genuinely new orders and attributable ads with the extra shared-function outlays the expansion requires, rather than charge the project all existing regional overhead. If contribution fails to cover incremental or avoidable shared costs, revisit incentives and coverage even when GMV grows. Assess banking originations, collections and credit losses separately.
+## Scope and assumptions
 
 This report uses public disclosures. Grab and Gojek use their own definitions of transaction value and adjusted profit, with different markets and service mixes. The scenario changes in mix and margins are illustrative.
 

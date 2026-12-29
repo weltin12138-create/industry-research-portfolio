@@ -1,0 +1,8 @@
+{
+  "conclusions": [
+    "Subtracting Hong Kong stores from the disclosed China figure implies 20,106 mainland self-operated stores at year-end 2025.",
+    "Company-wide same-store sales declined while the mix shifted toward pickup and delivery expense fell. Network expansion is distinct from mature-store demand.",
+    "The company-wide self-operated store margin improved year on year in Q3 2026. A mainland trade area still needs its own per-order fulfilment analysis."
+  ],
+  "method": "Isolate identifiable mainland observations from group and China-including-Hong-Kong figures, then model office-district orders in renminbi."
+}
