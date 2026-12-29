@@ -53,7 +53,7 @@ class Tests(unittest.TestCase):
         for e in [{},{'action':'requested'},{'action':'completed','workflow_run':{'path':'fake'}}]:
             with self.assertRaises(ValueError):mod.previous(e)
     def test_deployment_event(self):
-        w=dict(path=mod.PAGES_PATH,conclusion='success',head_branch='main',head_repository={'full_name':mod.REPO},head_sha='a'*40,workflow_id=55,id=22,run_number=2,run_attempt=1)
+        w=dict(path=mod.PAGES_PATH,conclusion='success',head_branch='main',head_repository={'full_name':mod.REPO},head_sha='a'*40,name='pages build and deployment',workflow_id=mod.PAGES_WORKFLOW_ID,id=22,run_number=2,run_attempt=1)
         e={'action':'completed','repository':{'full_name':mod.REPO},'workflow_run':w}
         prior=dict(w,head_sha='b'*40,run_number=1,id=21)
         with patch.object(mod,'git',return_value=('a'*40).encode()),patch.object(mod,'fetch',return_value=(200,json.dumps({'workflow_runs':[w,prior]}).encode())):
@@ -62,6 +62,22 @@ class Tests(unittest.TestCase):
             with self.assertRaises(ValueError): mod.previous(e)
         with patch.object(mod,'git',return_value=('a'*40).encode()),patch.object(mod,'fetch',return_value=(200,json.dumps({'workflow_runs':[dict(prior,run_number=3)]}).encode())):
             with self.assertRaises(ValueError): mod.previous(e)
+    def test_pages_alias_and_numeric_identity(self):
+        w=dict(path=mod.PAGES_PATH,name='pages build and deployment',conclusion='success',head_branch='main',
+               head_repository={'full_name':mod.REPO},head_sha='a'*40,workflow_id=mod.PAGES_WORKFLOW_ID,id=22,run_number=2,run_attempt=1)
+        prior=dict(w,head_sha='b'*40,run_number=1,id=21)
+        for event_name in mod.PAGES_NAMES:
+            e={'action':'completed','repository':{'full_name':mod.REPO},'workflow_run':dict(w,name=event_name)}
+            with patch.object(mod,'git',return_value=('a'*40).encode()),patch.object(mod,'fetch',return_value=(200,json.dumps({'workflow_runs':[w,prior]}).encode())):
+                self.assertEqual(mod.previous(e),('b'*40,'a'*40))
+        for mutation in (dict(workflow_id=9999),dict(path='fake'),dict(name='Another Pages'),dict(head_branch='other'),dict(head_repository={'full_name':'foreign/repo'}),dict(conclusion='failure')):
+            e={'action':'completed','repository':{'full_name':mod.REPO},'workflow_run':dict(w,**mutation)}
+            with patch.object(mod,'git',return_value=('a'*40).encode()),patch.object(mod,'fetch',side_effect=AssertionError('invalid event must not call network')):
+                with self.assertRaises(ValueError):mod.previous(e)
+        e={'action':'completed','repository':{'full_name':mod.REPO},'workflow_run':w}
+        for official in (dict(w,workflow_id=9999),dict(w,head_sha='c'*40),dict(w,run_attempt=2),dict(w,head_repository={'full_name':'foreign/repo'})):
+            with patch.object(mod,'git',return_value=('a'*40).encode()),patch.object(mod,'fetch',return_value=(200,json.dumps({'workflow_runs':[official,prior]}).encode())):
+                with self.assertRaises(ValueError):mod.previous(e)
     def test_missing_named_post_receipt_fail_closed(self):
         preflight='Verify notification cursor and live public bytes (zero POST)'
         h='a'*40

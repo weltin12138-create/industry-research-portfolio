@@ -2,6 +2,7 @@
 """Offline validation for every Page, asset, chapter, chart, citation and repository download."""
 import argparse, collections, hashlib, json, re, struct
 import geo_content
+import topic_content
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, urljoin, unquote
@@ -84,8 +85,9 @@ def verify(skip_companions=False):
                 assert collections.Counter(actual)==collections.Counter(cited),(slug,lang,'plain citation coverage')
             assert refs and refs=={x for x in h.ids if x.startswith('user-content-ref-')},(slug,lang,'refs')
             assert len(re.findall(r'!\[.+?\]\(assets/.+?\.(?:svg|png)\)',md))==sum('/cover.svg' not in x and not x.endswith('/mark.svg') and not x.endswith('/cover-photo.jpg') for x in h.images),(slug,lang,'charts')
-    assert len(pages)==2*(5+len(catalog)),len(pages)
+    assert len(pages)==2*(5+len(catalog)+len(topic_content.TOPICS)),len(pages)
     assert {OUT/geo_content.dataset_path(lang)/"index.html" for lang in ("en","zh")} <= set(pages)
+    assert {OUT/topic_content.route(lang,key)/"index.html" for lang in ("zh","en") for key in topic_content.TOPICS} <= set(pages)
     # Verify SEO origin and precise route, not just metadata counts.
     for f,h in pages.items():
         rel=f.relative_to(OUT).parent.as_posix()

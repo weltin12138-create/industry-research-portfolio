@@ -25,6 +25,7 @@ from metrics_ui import row as metric_row
 import portfolio_editorial as editorial
 import discovery
 import geo_content
+import topic_content
 GUIDES=editorial.guides(SRC)
 CAT = json.loads((SRC/'catalog.json').read_text(encoding='utf-8'))
 FEATURED_ALBUM_SLUGS = (
@@ -85,6 +86,8 @@ def header(lang,root,alt):
     for sector,name in INDUSTRIES.items():
         items=''.join(f'<a class="nav-item" href="{root+doc(lang,r["slug"])}">{e(r["short"][i])}</a>' for r in CAT if r['industry']==sector)
         if items:groups.append(f'<div class="nav-cluster"><strong>{e(name[i])}</strong>{items}</div>')
+    topic_items=''.join(f'<a class="nav-item" href="{root+topic_content.route(lang,key)}">{e(topic["short"][i])}</a>' for key,topic in topic_content.TOPICS.items())
+    groups.insert(0,f'<div class="nav-cluster"><strong>{t(lang,"专题研究","Research themes")}</strong>{topic_items}</div>')
     research_menu=''.join(groups)
     data_items=[(home+'#data',t(lang,'数据选读','Data explorer'),t(lang,'切换市场、性能与成本情景','Explore market data, performance and cost scenarios')),(root+catalog_path(lang),t(lang,'数据目录','Data catalogue'),t(lang,'公开底表与来源','Public datasets and source registers')),(REPO+'/blob/main/models/README.md',t(lang,'复算模型','Models'),t(lang,'公式与情景工作簿','Formulas and scenario workbooks')),(home+'#resources',t(lang,'研究工具包','Research resources'),t(lang,'研究模板和方法','Research templates and methods'))]
     data=''.join(f'<a class="nav-item nav-data" href="{e(url)}"><span>{e(label)}<small>{e(desc)}</small></span></a>' for url,label,desc in data_items)
@@ -122,12 +125,12 @@ def apply_github_targets(html):
             tag = tag[:-1] + ' rel="noopener noreferrer">'
         return tag
     return re.sub(r'<a\b[^>]*>', patch, html)
-def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False,privacy=False,dataset_detail=False):
+def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False,privacy=False,dataset_detail=False,topic_slug=None):
     def route_for(la):
-        return geo_content.dataset_path(la) if dataset_detail else privacy_path(la) if privacy else catalog_path(la) if datasets else credits_path(la) if credits else doc(la,slug)
+        return topic_content.route(la,topic_slug) if topic_slug else geo_content.dataset_path(la) if dataset_detail else privacy_path(la) if privacy else catalog_path(la) if datasets else credits_path(la) if credits else doc(la,slug)
     root=relroot(path); alt_lang=t(lang,'en','zh'); alt=root+route_for(alt_lang); target=CANON+path
     image=CANON+'assets/social/'+(slug or 'library')+'.png'
-    structured={'@context':'https://schema.org','@type':'Article' if slug else 'WebPage' if privacy or dataset_detail else 'CollectionPage','name':title,'description':desc,'inLanguage':ch(lang),'url':target,'image':image,'isPartOf':{'@type':'WebSite','name':'Weltin Research','url':CANON}}
+    structured={'@context':'https://schema.org','@type':'Article' if slug else 'WebPage' if privacy or dataset_detail or topic_slug else 'CollectionPage','name':title,'description':desc,'inLanguage':ch(lang),'url':target,'image':image,'isPartOf':{'@type':'WebSite','name':'Weltin Research','url':CANON}}
     structured['author']=discovery.author(CANON,lang)
     if slug:
         record=next(r for r in CAT if r['slug']==slug)
@@ -143,12 +146,12 @@ def page(lang,path,title,desc,body,slug=None,credits=False,datasets=False,privac
         md=ROOT/'reports'/slug/t(lang,'README.md','README.en.md')
         source_meta=f'<meta name="research-source-sha256" content="{hashlib.sha256(md.read_bytes().replace(bytes((13,10)),bytes((10,)))).hexdigest()}">'
     js = f'<script defer src="{root}assets/nav.js"></script>'
-    if not credits and not privacy and not dataset_detail: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4-polish"><script defer src="{root}assets/engagement-config.js?v=metrics4-polish"></script><script defer src="{root}assets/engagement.js?v=metrics4-polish"></script>'
+    if not credits and not privacy and not dataset_detail and not topic_slug: js+=f'<link rel="stylesheet" href="{root}assets/engagement.css?v=metrics4-polish"><script defer src="{root}assets/engagement-config.js?v=metrics4-polish"></script><script defer src="{root}assets/engagement.js?v=metrics4-polish"></script>'
     if slug:
         source_meta+=f'<meta name="research-slug" content="{e(slug)}"><meta name="citation_title" content="{e(title)}"><meta name="citation_author" content="Weltin Shao"><meta name="citation_fulltext_html_url" content="{e(target)}">'
         js+=f'<script defer src="{root}assets/citation.js?v=1"></script>'
     if datasets: js+=f'<script defer src="{root}assets/dataset-directory.js"></script>'
-    if not slug and not credits and not datasets and not privacy and not dataset_detail: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'
+    if not slug and not credits and not datasets and not privacy and not dataset_detail and not topic_slug: js+=f'<link rel="stylesheet" href="{root}assets/home-drawer.css?v={ASSET_V}"><script defer src="{root}assets/home-drawer.js"></script><script defer src="{root}assets/filter.js?v={ASSET_V}"></script><link rel="stylesheet" href="{root}assets/research-motion.css?v={ASSET_V}"><script type="module" src="{root}assets/research-motion.js?v={ASSET_V}"></script><script defer src="{root}assets/data.js"></script>'
     out=f'''<!doctype html>
 <html lang="{ch(lang)}"><head><meta charset="utf-8"><meta name="author" content="Weltin Shao"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="{root}assets/theme.js?v={ASSET_V}"></script>{source_meta}<title>{e(title)} | Weltin Research</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{target}">{alternates}<link rel="icon" href="{root}assets/mark.svg" type="image/svg+xml"><meta property="og:type" content="{"article" if slug else "website"}"><meta property="og:site_name" content="Weltin Research"><meta property="og:locale" content="{t(lang,"zh_CN","en_US")}"><meta property="og:title" content="{e(title)} | Weltin Research"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{target}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Weltin Research"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}"><link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}"><link rel="stylesheet" href="{root}assets/theme.css?v={ASSET_V}"><script type="application/ld+json">{json.dumps(structured,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script>{js}<link rel="stylesheet" href="{root}assets/portfolio.css?v={ASSET_V}-cite1"></head><body>{header(lang,root,alt)}{body}{footer(lang,root)}</body></html>'''
     return apply_github_targets(out)
@@ -540,9 +543,14 @@ def build():
         dataset_path=geo_content.dataset_path(lang)
         title,desc,content=geo_content.dataset_content(lang,ROOT,relroot(dataset_path),CAT,doc,e,discovery.CSV_LICENSE_PATH,discovery.CC_BY_40,discovery.DATA_DESCRIPTIONS[geo_content.DATASET_KEY][idx(lang)])
         write(dataset_path+'index.html',page(lang,dataset_path,title,desc,content,dataset_detail=True))
+        for key in topic_content.TOPICS:
+            topic_path=topic_content.route(lang,key)
+            title,desc,content=topic_content.content(lang,key,relroot(topic_path),CAT,doc,OUT,geo_content.dataset_path)
+            write(topic_path+'index.html',page(lang,topic_path,title,desc,content,topic_slug=key))
     write('assets/search-index.json',json.dumps({r['slug']:' '.join(r['_searchtexts']) for r in CAT},ensure_ascii=False,separators=(',',':')))
     urls=[CANON+catalog_path(la) for la in LANGS]+[CANON+doc(lang,slug) for slug in [None]+[r['slug'] for r in CAT] for lang in LANGS]+[CANON+credits_path(lang) for lang in LANGS]+[CANON+privacy_path(lang) for lang in LANGS]
     urls.extend(CANON+geo_content.dataset_path(lang) for lang in LANGS)
+    urls.extend(CANON+topic_content.route(lang,key) for lang in LANGS for key in topic_content.TOPICS)
     lastmods={CANON+doc(lang,r['slug']):discovery.modified(r) for r in CAT for lang in LANGS if discovery.modified(r)}
     def sitemap_entry(url):
         stamp=f'<lastmod>{lastmods[url]}</lastmod>' if url in lastmods else ''

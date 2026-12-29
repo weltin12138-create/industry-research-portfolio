@@ -12,6 +12,8 @@ REPO = 'weltin12138-create/industry-research-portfolio'
 NOTIFY_PATH = ".github/workflows/indexnow.yml"
 POST_STEP = "Submit verified URLs once"
 PAGES_PATH = 'dynamic/pages/pages-build-deployment'
+PAGES_WORKFLOW_ID = 466517606
+PAGES_NAMES = frozenset(('pages build and deployment','pages-build-deployment'))
 ENDPOINT = 'https://api.indexnow.org/indexnow'
 MAX_URLS = 250  # intentional: fail rather than send a whole archive after a bad release
 ROUTES = re.compile(r'/(?:en/)?(?:reports|data|topics)/[a-z0-9]+(?:-[a-z0-9]+)*/')
@@ -128,6 +130,7 @@ def fetch(url, *, body=None, auth=None, limit=8_000_000):
 def previous(event):
     w = event.get('workflow_run',{})
     if not (event.get('action')=='completed' and w.get('path')==PAGES_PATH
+       and w.get('workflow_id')==PAGES_WORKFLOW_ID and w.get('name') in PAGES_NAMES
        and w.get('conclusion')=='success' and w.get('head_branch')=='main'
        and w.get('head_repository',{}).get('full_name')==REPO
        and event.get('repository',{}).get('full_name')==REPO):
@@ -138,17 +141,26 @@ def previous(event):
     token = os.environ.get('GITHUB_TOKEN')
     workflow, run, number = int(w['workflow_id']), int(w['id']), int(w['run_number'])
     found = []
+    current_seen = False
     for pg in range(1,5):
         url=f'https://api.github.com/repos/{REPO}/actions/workflows/{workflow}/runs?branch=main&status=success&per_page=100&page={pg}'
         status,b=fetch(url,auth=token)
         if status!=200: raise ValueError('Cannot verify previous Pages deployment')
         runs=json.loads(b)['workflow_runs']
         for v in runs:
-            if v['path']!=PAGES_PATH or v['head_branch']!='main' or v['conclusion']!='success': continue
+            if (v.get('path')!=PAGES_PATH or v.get('workflow_id')!=PAGES_WORKFLOW_ID
+                or v.get('name') not in PAGES_NAMES or v.get('head_branch')!='main'
+                or v.get('head_repository',{}).get('full_name')!=REPO or v.get('conclusion')!='success'):
+                continue
             n=int(v['run_number'])
             if n>number: raise ValueError('A newer deployment already succeeded; skip stale run')
+            if v['id']==run:
+                if n!=number or v.get('head_sha')!=head or v.get('run_attempt')!=w.get('run_attempt'):
+                    raise ValueError('Official Pages run differs from event deployment')
+                current_seen=True
             if n<number and v['id']!=run: found.append((n,v['head_sha']))
-        if found or len(runs)<100: break
+        if (found and current_seen) or len(runs)<100: break
+    if not current_seen: raise ValueError('Official current Pages deployment not found')
     if not found: raise ValueError('No verified previous successful deployment: no bulk backfill')
     return max(found)[1], head
 
