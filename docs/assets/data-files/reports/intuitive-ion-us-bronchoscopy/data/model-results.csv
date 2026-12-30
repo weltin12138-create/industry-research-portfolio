@@ -1,0 +1,20 @@
+﻿Output / 输出,Annual / value,Interpretation
+Validated inputs,1,1 = complete and within the indicated domains.
+Annualized capital,103691.89106770237,Zero discount falls back to price / life; zero residual value assumed.
+Feasible capacity,220,Usable slots/year rounded down to a whole case.
+Total completed cases,200,"Lesser of eligible demand and realized capacity; both additional and transferred cases. Capacity is floored, not loss applied again to demand."
+Contribution per completed case,1320,Mix-weighted: genuinely additional vs switched route (USD).
+Buy fixed annual cost,168691.89106770238,Capital annuity + purchase service + incremental shared fixed staff and space.
+Lease fixed annual cost,35000,Incremental shared staff and space; service included in per-case fee.
+Buy net / USD per year,95308.10893229762,"Versus current operation. Not clinical value, revenue or a hospital price estimate."
+Lease net / USD per year,89000,Versus current operation.
+"Cost crossover, total cases/year",191,"Minimum whole completed cases with buy no more costly. Equal case mix, service, volumes and shared costs cancel; not a profitability threshold."
+Buy break-even cases/year,128,Counts before capacity check. No finite threshold for nonpositive unit contribution and positive fixed cost.
+Lease break-even cases/year,57,Counts before capacity check.
+Existing pathway / USD,0,Reference case; no incremental capital program.
+Highest annual net vs status quo,95308.10893229762,"Maximum of buy, lease and existing pathway; neither option must be selected."
+Expected genuinely additional cases,120,"Total completions times new-case share; expected allocation, may be fractional."
+Expected transferred cases,80,"Total completions minus genuinely new; contribution is differential, not full revenue."
+Crossover attainability,Crossover reachable,Checks realized capacity first and then total feasible completions; compares common-volume cost only.
+Capacity shortfall to crossover,0,Zero if modeled staffed capacity can reach crossover. Otherwise additional feasible capacity needed.
+Demand shortfall to crossover,0,"Zero if expected eligible demand meets crossover, otherwise additional eligible case demand needed."

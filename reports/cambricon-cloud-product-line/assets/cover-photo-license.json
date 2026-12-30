@@ -1,0 +1,22 @@
+{
+  "subject": "NERSC server racks, not a Cambricon installation",
+  "photographer": "Derrick Coetzee",
+  "date": "2011-10-14",
+  "source": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "Cropped and compressed; no change to depicted equipment.",
+  "original_sha256": "5555cef940402c6e2f7e61236af44c620acb7a906febdf67a613ad178b33ed0e",
+  "title": "NERSC server racks, not a Cambricon installation",
+  "creator": "Derrick Coetzee",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+  "cropped_sha256": "a0ec265dc7a50d4034ea992651d55fa4af59175d7765fd8fc6e06d483706b7d0",
+  "cropped_dimensions": [
+    1540,
+    650
+  ],
+  "context_zh": "美国NERSC服务器机柜的实拍示意，并非寒武纪设备。",
+  "context_en": "Server racks at NERSC, illustrative only; not a Cambricon installation.",
+  "changes_zh": "裁切并压缩图片，未改变照片所示设备。",
+  "changes_en": "Cropped and compressed; no change to depicted equipment."
+}

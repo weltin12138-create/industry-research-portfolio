@@ -1,0 +1,20 @@
+bestechnic-smart-bluetooth-chips
+1|2025年智能蓝牙芯片销量8,745.63万颗，比去年多195.68万颗；每颗确认收入下降1元，产品收入反而减少5,330万元。|Bestechnic sold 87.46m smart Bluetooth chips in 2025, 1.96m more than in 2024; realised revenue per chip fell CNY1.00, leaving product revenue CNY53.30m lower.
+2|每颗营业成本下降1.20元，单颗毛利由5.64元增至5.84元，总毛利增2,882万元，晶圆是最大可识别节省项目。|Cost of sales declined CNY1.20 per chip; unit gross profit rose from CNY5.64 to CNY5.84 and total gross profit increased CNY28.82m. Wafers accounted for the largest identifiable unit-cost saving.
+5|2026年前三季度42.27%毛利率为集团口径，不能作为智能蓝牙产品毛利率。|The group’s 42.27% gross margin for the first nine months of 2026 is not the smart Bluetooth product-line gross margin.
+M|限定合并年报智能蓝牙产品，按同年销量、收入、成本和两年平均量值拆解单位经济性，使用人民币，不将芯片销量等同于终端市场销量。|Match reported consolidated smart Bluetooth volume, revenue and cost by year in CNY, decomposing changes using two-year average volume and unit amounts; chip sales are not retail end-device demand.
+cambricon-cloud-product-line
+1|2025年云端产品收入由11.66亿元增至64.77亿元；毛利率从56.69%降至55.22%，但全年毛利额仍增加29.15亿元。|Cloud product revenue grew from about CNY1.17bn to CNY6.48bn in 2025. Gross margin fell from 56.69% to 55.22%, yet annual gross profit grew by about CNY2.92bn.
+2|每100元云端收入中，其他材料由13.70元增至15.08元，是四项成本中增幅最大的一项，未披露零部件单价或用量。|Other materials rose from CNY13.70 to CNY15.08 per CNY100 of cloud revenue, the largest increase among the four cost categories; component-level prices and quantities were not disclosed.
+3|2026年上半年云端收入同比增长108.88%、毛利额增长106.06%；三季报只更新集团收入，未更新云端分产品收入及成本。|In H1 2026 cloud product revenue grew 108.88% year on year and gross profit grew 106.06%. The Q3 filing updates group revenue, not cloud product revenue and cost.
+M|限定合并报表云端产品数据，把毛利增长拆为收入与毛利率两项，再核对成本构成和可比半年报。|Use consolidated cloud product disclosures to separate revenue and margin effects on gross profit, checking annual costs and comparable half-year results.
+silan-sic-capacity-and-delivery
+1|士兰明镓六英寸线月产能力由9,000片增至1万片；2026年三季报称产出接近满产，未披露单月实际产量。|Mingjia’s six-inch capacity rose from 9,000 to 10,000 wafers per month. The Q3 2026 filing described output as near full capacity without publishing any single month’s actual wafer count.
+1|参股公司士兰集宏八英寸线半年报披露已形成5,000片/月能力，1万片/月为近期扩产目标，非已完成产能。|Associate Jihong’s eight-inch line had established capacity of 5,000 wafers per month; 10,000 per month is a near-term expansion target rather than completed capacity.
+2|第二代主驱模块累计出货超10万只，第四代芯片和模块开始批量交付；尚不能核算SiC业务独立收入、毛利率和年度出货量。|Cumulative Gen II traction-module shipments exceeded 100,000 and Gen IV chips and modules entered batch delivery; standalone annual SiC revenue, gross margin and annual shipments remain unavailable.
+M|限定士兰微国内碳化硅功率器件产线及下游交付证据，对照晶圆尺寸、产能、股权与客户验证，使用假设车型演算可交付能力。|Compare wafer sizes, disclosed line capacities, equity ownership and customer milestones for Silan’s domestic SiC business, then model deliverable capacity for a hypothetical traction design.
+intuitive-ion-us-bronchoscopy
+1|2026年9月底美国Ion装机1,072台，比去年同期多159台；同期前三季度投放由133台降至125台，存量与新增流量方向不同。|The US Ion installed base reached 1,072 in September 2026, up 159 year on year, while placements in the first nine months fell from 133 to 125; stocks and flows measure different things.
+3|康涅狄格州Saint Francis医院为两个操作间配置第二台Ion；一次设备投放不一定新增一家使用医院。|Saint Francis Hospital in Connecticut added a second Ion to support two procedure rooms; one additional placement need not mean one additional hospital.
+4|在同服务采购情景中，每年150例时按例租赁比买断多贡献约28,700美元，200例时买断多约6,300美元。|In the equal-service procurement illustration, a per-case lease contributes about USD28,700 more at 150 annual completed cases, while purchase leads by about USD6,300 at 200.
+M|将分地区设备投放与美国期末装机核对，并结合医院公开操作间案例建立独立美元采购情景；不以全球病例量除以美国设备。|Reconcile regional placements to the US installed base and use the hospital’s public room configuration to inform a separate USD procurement scenario; do not divide global cases by US equipment.

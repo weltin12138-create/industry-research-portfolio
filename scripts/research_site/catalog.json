@@ -1,5 +1,85 @@
 [
   {
+    "slug": "intuitive-ion-us-bronchoscopy",
+    "industry": "medtech",
+    "number": "75",
+    "date": "2026-12-30",
+    "short": [
+      "直观医疗 Ion 肺部活检机器人：美国装机增长与医院采购",
+      "Intuitive’s Ion bronchoscopy platform: US installations and hospital procurement"
+    ],
+    "desc": [
+      "2026年9月底美国Ion装机1,072台，比去年同期多159台；同期前三季度投放由133台降至125台，存量与新增流量方向不同。",
+      "The US Ion installed base reached 1,072 in September 2026, up 159 year on year, while placements in the first nine months fell from 133 to 125; stocks and flows measure different things."
+    ],
+    "search": "intuitive-ion-us-bronchoscopy 机器人辅助支气管镜、肺部活检、美国医院、设备投放、装机量、采购经济性 robotic bronchoscopy, lung biopsy, US hospitals, system placements, installed base, procurement economics",
+    "excel": "intuitive-ion-us-bronchoscopy-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "silan-sic-capacity-and-delivery",
+    "industry": "semi",
+    "number": "74",
+    "date": "2026-12-30",
+    "short": [
+      "士兰微碳化硅：从晶圆产能到主驱模块交付",
+      "Silan’s silicon carbide business: from wafer capacity to traction-module deliveries"
+    ],
+    "desc": [
+      "士兰明镓六英寸线月产能力由9,000片增至1万片；2026年三季报称产出接近满产，未披露单月实际产量。",
+      "Mingjia’s six-inch capacity rose from 9,000 to 10,000 wafers per month. The Q3 2026 filing described output as near full capacity without publishing any single month’s actual wafer count."
+    ],
+    "search": "silan-sic-capacity-and-delivery 碳化硅、汽车主驱、晶圆产能、合格裸片、产线爬坡、模块交付 silicon carbide, electric traction, wafer capacity, good dies, production ramp, module delivery",
+    "excel": "silan-sic-capacity-and-delivery-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "cambricon-cloud-product-line",
+    "industry": "semi",
+    "number": "73",
+    "date": "2026-12-30",
+    "short": [
+      "寒武纪云端产品线：收入扩张与毛利变化",
+      "Cambricon’s cloud products: revenue growth and gross margin"
+    ],
+    "desc": [
+      "2025年云端产品收入由11.66亿元增至64.77亿元；毛利率从56.69%降至55.22%，但全年毛利额仍增加29.15亿元。",
+      "Cloud product revenue grew from about CNY1.17bn to CNY6.48bn in 2025. Gross margin fell from 56.69% to 55.22%, yet annual gross profit grew by about CNY2.92bn."
+    ],
+    "search": "cambricon-cloud-product-line 云端芯片、智能整机、收入确认、产品毛利、材料成本、商业化 cloud chips, integrated servers, revenue recognition, product gross profit, materials costs, commercial deployment",
+    "excel": "cambricon-cloud-product-line-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "bestechnic-smart-bluetooth-chips",
+    "industry": "semi",
+    "number": "72",
+    "date": "2026-12-30",
+    "short": [
+      "恒玄科技智能蓝牙芯片：单颗收入、成本与毛利",
+      "Bestechnic smart Bluetooth chips: revenue, cost and gross profit per chip"
+    ],
+    "desc": [
+      "2025年智能蓝牙芯片销量8,745.63万颗，比去年多195.68万颗；每颗确认收入下降1元，产品收入反而减少5,330万元。",
+      "Bestechnic sold 87.46m smart Bluetooth chips in 2025, 1.96m more than in 2024; realised revenue per chip fell CNY1.00, leaving product revenue CNY53.30m lower."
+    ],
+    "search": "bestechnic-smart-bluetooth-chips 智能蓝牙芯片、恒玄科技、单位收入、晶圆成本、产品组合、毛利率 smart Bluetooth chips, Bestechnic, revenue per chip, wafer cost, product mix, gross margin",
+    "excel": "bestechnic-smart-bluetooth-chips-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "us-urban-fixed-route-bus-replacement",
     "industry": "infra",
     "number": "71",

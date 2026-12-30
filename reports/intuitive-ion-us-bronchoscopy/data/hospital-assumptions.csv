@@ -1,0 +1,15 @@
+﻿Driver,Value,Unit / definition
+System price,600000,"USD, illustrative installed capital outlay; no incremental room construction"
+Life,7,"years, zero residual"
+Discount rate,0.05,annual rate
+Purchase service cost,30000,USD/year incremental
+Shared fixed staffing / facility,35000,"USD/year additional vs status quo, both contracts"
+Variable lease charge,700,"USD/completed case; service bundled, no floor or upfront fee"
+New case contribution,2000,"USD/case, net collections less variable direct operating costs excluding modeled capital, service and lease"
+Converted case contribution difference,300,"USD/case, increment vs previous procedure route"
+Share genuinely additional,0.6,"decimal, rest switches from an existing route"
+Staffed half-days per week,2,incremental funded half-days
+Cases per half-day,3,scheduled gross slots including turnaround; before realization loss
+Operating weeks,46,per year
+Realization fraction,0.8,"gross scheduled slots converted to completed-case capacity, after operational cancellation/downtime, 0–1; count loss once here"
+Eligible annual demand,200,clinically eligible distinct annual case demand BEFORE operational cancellation/downtime; exclude ineligible and duplicate referrals but do not deduct cancellation/downtime also modeled in realization

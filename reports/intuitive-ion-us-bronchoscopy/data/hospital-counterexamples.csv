@@ -1,0 +1,4 @@
+﻿Counterexample,New share,Staffed half-days/wk,Eligible demand,Realized capacity,Total completed,Expected new,Expected transferred,USD contribution/case,Buy BE total cases,Lease BE total cases,Crossover total cases,Buy net USD/year,Lease net USD/year,Status quo USD/year,Crossover attainability
+Original,0.6,2,200,220,200,120,80,1320,128,57,191,95308.10893229762,89000,0,Crossover reachable
+45% additional,0.45,2,200,220,200,90,110,1065,159,96,191,44308.10893229762,38000,0,Crossover reachable
+One half-day,0.6,1,200,110,110,66,44,1320,128,57,191,-23491.89106770238,33200,0,Capacity below crossover

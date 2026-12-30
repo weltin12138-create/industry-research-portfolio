@@ -1,0 +1,13 @@
+﻿Input,Value,Unit,Scope / reason
+8in established,5000,wafers/month,"F09, H1 formed rate"
+8in near-term target,10000,wafers/month,F10 next-step expansion; not full-build-out design; completion not evidenced
+Utilisation,0.6,fraction,Hypothetical; starts/formed capacity
+Traction allocation,0.4,fraction,Share of wafer starts dedicated to one qualified traction design
+Candidate dies,180,dies/allocated wafer,"Illustrative per fully processed wafer, accounting for layout/edge loss"
+Probe yield,0.8,fraction,"Combined front-end good-die recovery per candidate site, inclusive of wafer losses"
+Dies per module,12,good dies/module start,Single hypothetical product; no product-specific die count asserted
+Assembly/test pass,0.95,fraction,Final module yield
+Packaging ceiling,18000,assembly starts/month,Hypothetical monthly available back-end slots for this design
+Firm demand ceiling,15000,accepted modules/month,Scenario orders; not disclosed backlog
+Pre-expansion months,6,months,In hypothetical 12-month steady-state comparison; no dated forecast
+Ramp length,3,months,Linear blended capacity months to target; 0 = step change

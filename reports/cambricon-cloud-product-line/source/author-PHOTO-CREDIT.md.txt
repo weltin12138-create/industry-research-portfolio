@@ -1,0 +1,3 @@
+# 封面摄影 / Photography
+
+[Derrick Coetzee, Front of server racks at NERSC](https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg), 2011-10-14, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Cropped and compressed. 通用服务器机柜实拍，非寒武纪部署。Illustrative server racks, not a Cambricon installation.
