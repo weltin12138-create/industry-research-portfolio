@@ -1,0 +1,18 @@
+﻿block,street,lift,scheduled_start,expected_service_resumption,elapsed_calendar_days_end_exclusive,source
+178C,Rivervale Crescent,B,2026-03-30,2026-04-23,24,9
+178B,Rivervale Crescent,B,2026-03-30,2026-04-23,24,9
+178D,Rivervale Crescent,B,2026-04-06,2026-04-29,23,9
+178A,Rivervale Crescent,B,2026-04-06,2026-04-29,23,9
+180A,Rivervale Crescent,B,2026-04-13,2026-05-07,24,9
+180B,Rivervale Crescent,B,2026-04-13,2026-05-07,24,9
+180C,Rivervale Crescent,B,2026-04-20,2026-05-14,24,9
+180D,Rivervale Crescent,B,2026-04-20,2026-05-14,24,9
+178C,Rivervale Crescent,A,2026-04-27,2026-05-21,24,9
+178B,Rivervale Crescent,A,2026-04-27,2026-05-21,24,9
+178D,Rivervale Crescent,A,2026-05-04,2026-05-26,22,9
+178A,Rivervale Crescent,A,2026-05-04,2026-05-26,22,9
+180A,Rivervale Crescent,A,2026-05-11,2026-06-04,24,9
+180B,Rivervale Crescent,A,2026-05-11,2026-06-04,24,9
+180C,Rivervale Crescent,A,2026-05-18,2026-06-12,25,9
+180D,Rivervale Crescent,A,2026-05-18,2026-06-12,25,9
+178B,Rivervale Crescent,C,2026-05-25,2026-06-19,25,9

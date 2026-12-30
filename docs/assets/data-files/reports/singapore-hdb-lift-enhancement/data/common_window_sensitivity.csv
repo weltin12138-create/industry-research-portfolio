@@ -1,0 +1,6 @@
+﻿crews,net_annual_weeks_per_crew,net_common_window_weeks_per_crew,crew_weeks_per_lift,annual_capacity_lifts,window_capacity_lifts,lower_capacity_lifts,lots_retained,all_win_lifts,expected_lifts,scope
+2,36,0,3,24,0,0,none,0,0,fictional; quantity screening only
+2,36,12,3,24,8,8,none,0,0,fictional; quantity screening only
+2,36,24,3,24,16,16,B,16,7.2,fictional; quantity screening only
+2,36,36,3,24,24,24,A,24,8.4,fictional; quantity screening only
+2,36,52,3,24,34,24,A,24,8.4,fictional; quantity screening only

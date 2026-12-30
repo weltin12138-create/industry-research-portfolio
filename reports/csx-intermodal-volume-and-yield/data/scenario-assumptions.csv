@@ -1,0 +1,5 @@
+﻿case,yield_change_fraction,available_unit_growth_fraction,base,status
+Base,0,0,Q3 2026,Hypothetical
+Lower yield,-0.05,0,Q3 2026,Hypothetical
+Added capacity,-0.05,0.04,Q3 2026,Hypothetical
+Larger drop,-0.1,0.08,Q3 2026,Hypothetical

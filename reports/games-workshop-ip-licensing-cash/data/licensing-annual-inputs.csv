@@ -1,0 +1,13 @@
+﻿metric_id,metric,unit,FY2023_24,FY2024_25,FY2025_26,source_id,definition
+revenue,Licensing revenue,GBPm,31,52.5,32.9,[1][2],Actual rates
+fixed,Fixed contract income,GBPm,17.6,11.1,2.5,[1][2],"Recognised fixed income, not receipts"
+cash,Cash received from licensees,GBPm,25,57,42.9,[1][2][5][10],"Reported receipts, not segment cash net of overheads"
+total_ar,Total carrying amount of licensing receivables at year-end,GBPm,28.3,24.3,15.5,[1][2][7],Reported carrying balance; not gross face value; not added across years
+current_ar,Current carrying amount of licensing receivables at year-end,GBPm,9.6,16.4,11.5,[1][2][7],"Reported current carrying balance; not a gross contractual maturity, invoice schedule or collected cash"
+noncurrent_ar_disclosed,Non-current carrying amount of licensing receivables (checked note),GBPm,,7.9,4,[7],Reported non-current carrying balance; FY24 checked by subtracting current carrying balance from total
+operating_profit,Licensing operating profit,GBPm,,49.5,29.9,[3],Two-year focus
+cash_overhead,Licensing overhead paid in cash,GBPm,,2.7,3,[5][10],Two-year focus
+terminations,Identified final settlements received,GBPm,,,5.9,[1][7],FY26 two discontinuing licensees; empty is not zero
+cfs_ar_decrease,Decrease in licensing receivables in cash-flow note,GBPm,,5.2,8.5,[9],Cash-flow adjustment; not receipts
+pc_console_share,PC and console share of licensing revenue,fraction,,0.81,0.85,[1][2],"Category, not a title"
+weeks,Weeks in financial year,weeks,53,52,52,[1][2],Period ends: 2024-06-02; 2025-06-01; 2026-05-31

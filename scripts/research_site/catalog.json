@@ -1,5 +1,85 @@
 [
   {
+    "slug": "us-urban-fixed-route-bus-replacement",
+    "industry": "infra",
+    "number": "71",
+    "date": "2026-12-30",
+    "short": [
+      "美国城市公交大巴更新：车龄与采购机会",
+      "U.S. city bus replacement: fleet age and the market open to bidders"
+    ],
+    "desc": [
+      "2025财年NTD清册中，符合本研究口径的在役城市固定线路大巴有50,892辆，其中7,359辆制造年份已满14年；不是当年订单。",
+      "The FY2025 NTD inventory contains 50,892 active urban fixed-route buses in the study scope, including 7,359 aged at least 14 years by manufacture year; these are not annual orders."
+    ],
+    "search": "us-urban-fixed-route-bus-replacement 城市公交、固定线路、车龄、车辆更新、采购合同、市场空间 urban transit, fixed routes, fleet age, bus replacement, procurement, market sizing",
+    "excel": "us-urban-fixed-route-bus-replacement-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "singapore-hdb-lift-enhancement",
+    "industry": "infra",
+    "number": "70",
+    "date": "2026-12-30",
+    "short": [
+      "新加坡组屋电梯安全改造：如何筛选可投项目",
+      "Singapore public housing lift retrofits: how to qualify a tender opportunity"
+    ],
+    "desc": [
+      "HDB公布约2万台适用电梯，2026年3月累计15,728台已授标、12,154台已完工，相减3,574台是待履约量而非新增标包。",
+      "HDB identified about 20,000 eligible lifts; as of March 2026, 15,728 had contracts awarded and 12,154 were completed. The 3,574 difference represents pending delivery, not new tenders."
+    ],
+    "search": "singapore-hdb-lift-enhancement 新加坡组屋、既有电梯、安全改造、市镇理事会、工程采购、交付容量 public housing, existing lifts, safety retrofits, town councils, procurement, delivery capacity",
+    "excel": "singapore-hdb-lift-enhancement-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "games-workshop-ip-licensing-cash",
+    "industry": "company",
+    "number": "69",
+    "date": "2026-12-30",
+    "short": [
+      "Games Workshop 的战锤 IP 授权：收入何时变成现金？",
+      "Games Workshop’s Warhammer IP licensing: when does revenue turn into cash?"
+    ],
+    "desc": [
+      "2025/26财年授权收入3,290万英镑，同比下降1,960万英镑，其中固定收入下降860万英镑、其余收入下降1,100万英镑。",
+      "FY2025/26 licensing revenue was £32.9m, down £19.6m: fixed income fell £8.6m and other income £11m."
+    ],
+    "search": "games-workshop-ip-licensing-cash 知识产权授权、战锤、最低保底、游戏版税、现金回款、应收款 IP licensing, Warhammer, minimum guarantees, game royalties, cash receipts, receivables",
+    "excel": "games-workshop-ip-licensing-cash-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "csx-intermodal-volume-and-yield",
+    "industry": "company",
+    "number": "68",
+    "date": "2026-12-30",
+    "short": [
+      "CSX 铁路多式联运：运量增长能带来多少收入？",
+      "CSX intermodal: how much revenue does more traffic bring?"
+    ],
+    "desc": [
+      "2025年多式联运单元增加10.2万个，收入只增加2,600万美元；平均每单元收入从707.57美元降至692.15美元。",
+      "In 2025, intermodal traffic increased by 102,000 units, but revenue rose only $26m; implied revenue per unit fell from $707.57 to $692.15."
+    ],
+    "search": "csx-intermodal-volume-and-yield 铁路多式联运、集装箱、运输单元、单位收入、燃油附加费、运输计划兑现率 rail intermodal, containers, traffic units, unit revenue, fuel surcharges, trip plan performance",
+    "excel": "csx-intermodal-volume-and-yield-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "align-clear-aligner-case-revenue",
     "industry": "medtech",
     "number": "67",

@@ -1,0 +1,11 @@
+﻿scenario,parameter,value,unit,status
+fictional_2027,crews,2,crews,illustrative; not public procurement data
+fictional_2027,net_weeks_per_crew,36,net weeks/year,illustrative; not public procurement data
+fictional_2027,common_window_net_weeks_per_crew,36,net weeks within common project window,illustrative; not public procurement data
+fictional_2027,effort_per_lift,3,crew-weeks/lift,illustrative; not public procurement data
+fictional_2027,lot_A,24,lifts,illustrative; not public procurement data
+fictional_2027,lot_B,16,lifts,illustrative; not public procurement data
+fictional_2027,assumed_win_A,0.35,fraction,illustrative; not public procurement data
+fictional_2027,assumed_win_B,0.45,fraction,illustrative; not public procurement data
+fictional_2027,whole_lot_quote_A,,SGD ex GST; missing,illustrative; not public procurement data
+fictional_2027,whole_lot_quote_B,,SGD ex GST; missing,illustrative; not public procurement data

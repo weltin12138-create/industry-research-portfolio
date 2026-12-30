@@ -1,0 +1,23 @@
+{
+  "title": "HDB flat lift lobby",
+  "author": "ProjectManhattan",
+  "date": "2014-01-22",
+  "url": "https://commons.wikimedia.org/wiki/File:HDB_flat_lift_lobby.jpg",
+  "license": "CC BY-SA 3.0 Unported",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "Original resized and JPEG recompressed; display cropped on cover. The photograph and this adaptation retain CC BY-SA 3.0.",
+  "original_sha256": "c119eb2f00daf4b76ae407221a7100683eb51de77e628eadcc7a4393333c50ce",
+  "context": "Block 4, Rochor Centre. Illustrative historical photograph; not a surveyed LEP site.",
+  "cover_sha256": "8ce1a2b23abd3dc0b0786f02aa7e049753287e2bbb47543d6fc365ec836b0184",
+  "creator": "ProjectManhattan",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HDB_flat_lift_lobby.jpg",
+  "cropped_sha256": "8ce1a2b23abd3dc0b0786f02aa7e049753287e2bbb47543d6fc365ec836b0184",
+  "cropped_dimensions": [
+    1500,
+    843
+  ],
+  "context_zh": "新加坡梧槽中心旧组屋的电梯大堂，摄于2014年；历史场景，不是调查样本工地。",
+  "context_en": "Historic lift lobby at Block 4, Rochor Centre, in 2014; illustrative, not a surveyed LEP site.",
+  "changes_zh": "原照缩放、JPEG压缩并按封面布局裁切，照片和改作保留CC BY-SA 3.0许可。",
+  "changes_en": "Original resized and JPEG recompressed; display cropped on cover. The photograph and this adaptation retain CC BY-SA 3.0."
+}

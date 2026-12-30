@@ -128,7 +128,7 @@ def verify(skip_companions=False):
 
         assert all(val in raw for val in values),('Data value drift',f,[val for val in values if val not in raw])
         assert sum(1 for t,a in h.tags if t=='details' and 'data-nav' in a)==3,('Navigation groups',f)
-        labels={'semi':('半导体','Semiconductors'),'embodied':('具身智能','Embodied AI'),'consumer':('消费电子','Consumer electronics'),'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure')}
+        labels={'semi':('半导体','Semiconductors'),'embodied':('具身智能','Embodied AI'),'consumer':('消费电子','Consumer electronics'),'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure'), 'infra':('公共基础设施','Public infrastructure')}
         langidx=int(f.parent.name=='en')
         assert {unquote(v) for v in re.findall(r'<span class="card-sector">([^<]+)</span>',raw)}=={labels[r['industry']][langidx] for r in catalog},('Category-only labels',f)
         assert len([a for t,a in h.tags if a.get('class')=='card-peek'])==len(catalog)

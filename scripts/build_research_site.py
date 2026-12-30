@@ -40,7 +40,7 @@ FEATURED_ALBUM_SLUGS = (
     'luckin-singapore',
     'robot-vacuum-globalization',
 )
-INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure')}
+INDUSTRIES = {'semi':('半导体','Semiconductors'), 'embodied':('具身智能','Embodied AI'), 'consumer':('消费电子','Consumer electronics'), 'company':('公司研究','Company Research'), 'medtech':('医疗科技','Medical technology'), 'energy':('能源基础设施','Energy infrastructure'), 'infra':('公共基础设施','Public infrastructure')}
 LANGS = ('zh', 'en')
 SKIP = {'zh':'跳至正文','en':'Skip to content'}
 def e(x): return escape(str(x), quote=True)

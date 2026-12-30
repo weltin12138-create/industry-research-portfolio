@@ -1,0 +1,7 @@
+Filter (cumulative),Cohorts,Active vehicles,Reporters
+All inventory records,35625,191482,2644
+Urban reporting module,20649,163929,1024
+MB/RB only (all mode tokens),7332,60958,725
+Bus or Articulated Bus only,5611,54734,582
+Reported length >=35 ft,4505,50892,487
+Active vehicles >0,4376,50892,484
