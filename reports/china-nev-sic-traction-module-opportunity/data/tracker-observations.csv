@@ -1,0 +1,5 @@
+﻿id,period,metric,reported_value,reported_unit,source_id,scope,interpretation
+T01,CY2025,SiC controller installations,3.05,million controllers,13,China new-energy passenger vehicles; historical controller count,"Not package count, vehicle penetration or future orders; full-SiC and generation split not given here."
+T02,CY2025,SiC share of controller installations,18.7,percent of controllers,13,Same tracker and controller denominator as T01,Not national registration share.
+T03,H1 2026,All power module installations,6.88,million module sets,14,"China passenger-car terminal sales; insurance basis; includes generation, excludes vehicle/component exports",Tracker counts module sets rather than previous controller basis; no physical-package mapping given.
+T04,H1 2026,SiC power module installations,1.837,million module sets,14,Same as T03; includes mixed Si/SiC,"Cannot calibrate the model, annualize against T01, bound packages or infer purchase orders."

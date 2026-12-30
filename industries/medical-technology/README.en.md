@@ -15,3 +15,7 @@ Traces US procedures and system replacements, compares hospitals’ procurement 
 ## Company business-line studies · 企业业务线研究（2026-12）
 
 - [Intuitive’s Ion bronchoscopy platform: US installations and hospital procurement](../../reports/intuitive-ion-us-bronchoscopy/README.en.md) · [中文](../../reports/intuitive-ion-us-bronchoscopy/README.md) · [中文 PDF](../../output/intuitive-ion-us-bronchoscopy-report-zh.pdf) · [English PDF](../../output/intuitive-ion-us-bronchoscopy-report-en.pdf) · [Excel](../../output/intuitive-ion-us-bronchoscopy-model.xlsx) · [CSV](../../reports/intuitive-ion-us-bronchoscopy/data/) · [Sources](../../reports/intuitive-ion-us-bronchoscopy/source_log.csv)
+
+## Company business-line studies · 企业业务线研究（2026-12）
+
+- [U.S. in-center dialysis machines: listed stations and replacement demand](../../reports/us-incenter-dialysis-equipment-replacement/README.en.md) · [中文](../../reports/us-incenter-dialysis-equipment-replacement/README.md) · [中文 PDF](../../output/us-incenter-dialysis-equipment-replacement-report-zh.pdf) · [English PDF](../../output/us-incenter-dialysis-equipment-replacement-report-en.pdf) · [Excel](../../output/us-incenter-dialysis-equipment-replacement-model.xlsx) · [CSV](../../reports/us-incenter-dialysis-equipment-replacement/data/) · [Sources](../../reports/us-incenter-dialysis-equipment-replacement/source_log.csv)

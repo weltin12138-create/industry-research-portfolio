@@ -1,0 +1,5 @@
+﻿scenario,nxe_count_change,exe_count_change,nxe_avg_eur_m,exe_avg_eur_m,nxe_recognized_units,exe_recognized_units,system_sales_eur_m,difference_eur_m
+FY2025 baseline,0,0,237.40454545454543,289.225,44,4,11602.699999999999,0
+One NXE crosses cutoff,-1,0,237.40454545454543,289.225,43,4,11365.295454545452,-237.4045454545485
+One EXE crosses cutoff,0,-1,237.40454545454543,289.225,44,3,11313.474999999999,-289.2250000000022
+"Fixed-count accounting mix: NXE +1, EXE -1",1,-1,237.40454545454543,289.225,45,3,11550.879545454543,-51.82045454545732

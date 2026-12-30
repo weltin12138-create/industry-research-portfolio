@@ -1,0 +1,11 @@
+﻿Section,Definition / input convention
+Scope,US domestic commercial parts supply. Includes Puerto Rico and St Thomas; excludes Mexico/Brazil and repair labor.
+Author,Weltin Shao | Weltin Research | December 2026. Public-source independent student research.
+Reported,"Issuer disclosures, USD thousands except counts and weeks. Source IDs refer to Sources."
+Period Metrics,Period-end access; sales / (two-point mean program count × weeks). Average is not time-weighted exposure.
+Bridge,"Matched periods only. Symmetric two-factor split; arithmetic, not cohort or causal attribution."
+Timing,Weights replace 0.5: 0 uses beginning count; 1 uses ending count; not an observed rollout or guaranteed bounds.
+Pilot,"Fictional invoicing parts distributor route pilot, USD per week. Not upstream OEM revenue. B2:B9 are editable. Blue = inputs. All shares on a 0–1 scale."
+Charts,Native editable charts on Charts; slicers are not required. CSV mirrors include field units in headers.
+Invalid values,"Pilot: negative inputs, noninteger shop counts and shares outside [0,1] invalidate outputs. A target above 100% is unreachable."
+Non-disclosures,"No US commercial price, order volume, repair-shop count, retention rate, channel margin, or contract award inferred."

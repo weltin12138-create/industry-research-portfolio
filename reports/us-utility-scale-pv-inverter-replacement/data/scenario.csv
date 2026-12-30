@@ -1,0 +1,19 @@
+metric,value,unit,definition
+Target calendar year,2027.0,year,End-of-year age = target year − initial generator operating year. Frozen 2025 stock; no future additions.
+Youngest assumed age,10.0,whole years,"Inclusive lower bound; integer 1–30, no later than upper bound."
+Oldest assumed age,15.0,whole years,Inclusive upper bound; integer 1–30. Equal probability per integer age.
+In-scope exchange fraction,0.35,fraction,"Joint realization after age allocation: survival, completed exchanges not already weighted, and choice of whole-unit exchange. No second survivor deduction."
+Serviceable share,0.4,fraction,"Addressable geography, technical compatibility and service access; conditional on preceding MW."
+Uncommitted share,0.5,fraction,Fraction not already under procurement commitment and available to compete; conditional.
+Award share,0.25,fraction,Fraction won of preceding accessible uncommitted MW.
+Annual delivery capacity,50.0,MWac/year,"Maximum company delivery; calendar year; hypothetical, nonnegative."
+Illustrative unit value,50000.0,USD/MWac,"Placeholder for like-for-like supply/removal/installation, excluding tax and lost generation, not an observed price."
+Age window capacity,24526.899999999994,MWac,"Sum of eligible generator nameplate MW; not a flow, order, or device count."
+One-cycle annual allocation,4087.8166666666657,MWac/year,"First-cycle annual allocation under uniform age assumption. No repeat cycles, lifetime inference or forecast."
+Exchange-scope capacity,1430.735833333333,MWac/year,Annual allocation × in-scope exchange share. Not audited demand.
+Technically serviceable capacity,572.2943333333332,MWac/year,Exchange scope × serviceable share. Scenario only.
+Uncommitted serviceable capacity,286.1471666666666,MWac/year,Serviceable MW × uncommitted share. Not tender inventory.
+Illustrative awarded capacity,71.53679166666664,MWac/year,Accessible uncommitted MW × award share. Not actual awards.
+Deliverable capacity,50.0,MWac/year,Lesser of awards and annual delivery cap. Not actual delivery.
+Illustrative delivered value,2500000.0,USD/year,Deliverable MW × illustrative unit value. Not revenue guidance.
+Award share to fill delivery capacity,0.17473526151752922,fraction,Delivery cap / uncommitted MW; >100% means unachievable; zero denominator = N/A.

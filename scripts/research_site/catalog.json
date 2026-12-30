@@ -1,5 +1,125 @@
 [
   {
+    "slug": "us-utility-scale-pv-inverter-replacement",
+    "industry": "energy",
+    "number": "81",
+    "date": "2026-12-30",
+    "short": [
+      "美国公用事业级光伏电站的逆变器更换机会",
+      "When do U.S. utility-scale solar plants need replacement inverters?"
+    ],
+    "desc": [
+      "按2025年末仍商业运行的机组，在2027年将满10至15年的2012–2017投运批次合计24,526.9 MWac；初始投运年份并非逆变器机龄或订单。",
+      "Using generators commercially operating at 2025 year-end, vintages 2012–2017 reaching age 10–15 in 2027 account for 24,526.9 MWac; original generator commissioning is not inverter age or order volume."
+    ],
+    "search": "us-utility-scale-pv-inverter-replacement 美国光伏、逆变器、设备更换、投运年份、交流容量、项目采购 U.S. solar, PV inverters, equipment replacement, commissioning year, AC capacity, procurement",
+    "excel": "us-utility-scale-pv-inverter-replacement-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "us-incenter-dialysis-equipment-replacement",
+    "industry": "medtech",
+    "number": "80",
+    "date": "2026-12-30",
+    "short": [
+      "美国中心血透设备：登记站位与替换需求",
+      "U.S. in-center dialysis machines: listed stations and replacement demand"
+    ],
+    "desc": [
+      "CMS Medicare登记清单内50州及华盛顿特区共有6,897家申报中心血透机构、129,303个站位；站位并非实际机器数或全部美国设备存量。",
+      "The CMS Medicare-listed facilities in the 50 states and DC include 6,897 reporting in-center dialysis and 129,303 stations; stations are not machine counts or the entire U.S. installed base."
+    ],
+    "search": "us-incenter-dialysis-equipment-replacement 血液透析、透析站位、设备存量、更新周期、机构采购、可服务市场 hemodialysis, dialysis stations, installed equipment, replacement cycle, procurement, serviceable market",
+    "excel": "us-incenter-dialysis-equipment-replacement-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "autozone-us-commercial-parts",
+    "industry": "company",
+    "number": "79",
+    "date": "2026-12-30",
+    "short": [
+      "AutoZone 美国商用汽配：网点与周销",
+      "AutoZone’s U.S. commercial parts business: program expansion and weekly sales"
+    ],
+    "desc": [
+      "2026财年美国商用销售同比增5.50亿美元，下一财年首季同比增1.09亿美元；首季平均计划数的算术贡献高于每计划周销变化。",
+      "U.S. commercial sales rose USD 550m in FY2026 and USD 109m year on year in the next fiscal first quarter; the change in average program count contributed more arithmetically than weekly sales per program in that quarter."
+    ],
+    "search": "autozone-us-commercial-parts 汽车后市场 · 维修厂供货 · 商用计划 · 门店覆盖 · 单点周销 · 零部件配送 automotive aftermarket · repair-shop supply · commercial programs · store coverage · weekly sales · parts delivery",
+    "excel": "autozone-us-commercial-parts-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "china-nev-sic-traction-module-opportunity",
+    "industry": "semi",
+    "number": "78",
+    "date": "2026-12-30",
+    "short": [
+      "中国新能源车主驱碳化硅模块：从新车登记到年度采购机会",
+      "China’s traction SiC modules: from new registrations to procurement opportunities"
+    ],
+    "desc": [
+      "2025年中国大陆新登记新能源汽车1,293万辆；登记、厂商销量与出口的覆盖和时点不同，不能互相替代。",
+      "Mainland China recorded 12.93m new NEV registrations in 2025; registration, maker sales and exports have different coverage and timing and are not interchangeable."
+    ],
+    "search": "china-nev-sic-traction-module-opportunity 新能源汽车、主驱逆变器、碳化硅、功率模块、新车登记、采购空间 new energy vehicles, traction inverters, silicon carbide, power modules, new registrations, procurement",
+    "excel": "china-nev-sic-traction-module-opportunity-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "verisilicon-ip",
+    "industry": "semi",
+    "number": "77",
+    "date": "2026-12-30",
+    "short": [
+      "芯原股份：授权交付与量产版税",
+      "VeriSilicon: IP licences and production royalties"
+    ],
+    "desc": [
+      "2026年前三季度两项IP收入合计5.73亿元，同比下降0.22%；版税占比15.73%并不代表授权客户进入量产的比例。",
+      "In 9M 2026, the two IP revenue lines totalled CNY573.09m, down 0.22%; the 15.73% royalty share is not the percentage of licensees reaching production."
+    ],
+    "search": "verisilicon-ip 半导体知识产权；授权交付；量产版税；收入确认；产品毛利；客户出货 semiconductor IP; licence delivery; production royalties; revenue recognition; gross margin; customer shipments",
+    "excel": "verisilicon-ip-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "asml-euv-system-sales",
+    "industry": "semi",
+    "number": "76",
+    "date": "2026-12-30",
+    "short": [
+      "阿斯麦 EUV 设备销售：NXE与EXE的台数、组合和收入确认",
+      "ASML EUV system sales: NXE/EXE volume, mix and recognition"
+    ],
+    "desc": [
+      "2025年确认48台EUV系统，比去年多4台；系统收入增32.81亿欧元，其中25.89亿来自较成熟的NXE。",
+      "ASML recognized 48 EUV systems in 2025, four more than in 2024. Approximately €2.59bn of the €3.28bn system revenue increase came from the established NXE platform."
+    ],
+    "search": "asml-euv-system-sales 极紫外光刻、NXE、EXE、系统销售、产品组合、收入确认 EUV lithography, NXE, EXE, system sales, product mix, revenue recognition",
+    "excel": "asml-euv-system-sales-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "intuitive-ion-us-bronchoscopy",
     "industry": "medtech",
     "number": "75",

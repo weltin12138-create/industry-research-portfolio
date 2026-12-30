@@ -1,0 +1,4 @@
+scenario,mixed_HD_fraction,machines_per_adjusted_station,years,adjusted_stations,machine_equivalents,annual_equivalents
+Long-cycle,0.8,1.0,12,115003.0,115003.0,9583.583333333334
+Reference,0.9,1.05,10,122153.0,128260.65000000001,12826.065
+Short-cycle,1.0,1.1,8,129303.0,142233.30000000002,17779.162500000002

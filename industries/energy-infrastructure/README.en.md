@@ -33,3 +33,7 @@ At end-November 2026, Singapore had 80,323 battery-electric cars, or about 12.4%
 H1 2026 storage revenue rose 87.54% to RMB53.26bn. Margin slipped from 25.52% to 23.96%, but gross profit increased.
 
 [Read online](https://weltinresearch.cn/en/reports/catl-storage-battery-systems/) · [中文 PDF](../../output/catl-storage-battery-systems-report-zh.pdf) · [English PDF](../../output/catl-storage-battery-systems-report-en.pdf) · [Excel](../../output/catl-storage-battery-systems-model.xlsx) · [Sources](../../reports/catl-storage-battery-systems/source_log.csv)
+
+## Company business-line studies · 企业业务线研究（2026-12）
+
+- [When do U.S. utility-scale solar plants need replacement inverters?](../../reports/us-utility-scale-pv-inverter-replacement/README.en.md) · [中文](../../reports/us-utility-scale-pv-inverter-replacement/README.md) · [中文 PDF](../../output/us-utility-scale-pv-inverter-replacement-report-zh.pdf) · [English PDF](../../output/us-utility-scale-pv-inverter-replacement-report-en.pdf) · [Excel](../../output/us-utility-scale-pv-inverter-replacement-model.xlsx) · [CSV](../../reports/us-utility-scale-pv-inverter-replacement/data/) · [Sources](../../reports/us-utility-scale-pv-inverter-replacement/source_log.csv)

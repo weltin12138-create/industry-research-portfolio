@@ -1,0 +1,33 @@
+dataset,field,definition
+generators,plant_code,"EIA plant ID, not an owner or inverter ID."
+generators,generator_id,"Reported generator ID, kept as text, including leading zeroes; unique only with plant_code."
+generators,plant_name,"Reported name, not a unique key."
+generators,state,Two-letter U.S. state or DC.
+generators,status,OP: in commercial service.
+generators,technology,EIA technology: Solar Photovoltaic.
+generators,prime_mover,PV: photovoltaic.
+generators,energy_source,SUN: solar.
+generators,operating_year,"Initial commercial-service year of generator, not inverter age."
+generators,operating_month,Initial commercial-service month (1–12).
+generators,nameplate_mw_ac,"Generator AC nameplate rating, MW; cohorts/states sum included records."
+generators,net_summer_mw,"Net summer capability, MW; not the nameplate."
+generators,pv_dc_mw,"Solar schedule DC net capacity, MWdc; missing stays blank, never substituted for AC."
+cohorts,operating_year,"Initial commercial-service year of generator, not inverter age."
+cohorts,generators,"Number of unique (plant_code,generator_id) records."
+cohorts,nameplate_mw_ac,"Generator AC nameplate rating, MW; cohorts/states sum included records."
+cohorts,net_summer_mw,"Net summer capability, MW; not the nameplate."
+states_window,state,Two-letter U.S. state or DC.
+states_window,generators,"Number of unique (plant_code,generator_id) records."
+states_window,nameplate_mw_ac,"Generator AC nameplate rating, MW; cohorts/states sum included records."
+scenario,metric,English scenario label.
+scenario,value,Baseline value; editable input or calculated output in Scenario.
+scenario,unit,"Physical or monetary unit, or dimensionless fraction."
+scenario,definition,"Field meaning, assumptions, or term scope."
+sources,id,Bracketed source number.
+sources,publisher,Source author or publisher.
+sources,work,Named primary source or photographic work.
+sources,locator,"Verified workbook sheet, section, PDF page or asset credit."
+sources,url,Linked original publisher or credited photo source.
+dictionary,dataset,Corresponding rectangular CSV; workbook counterpart indicated in README.
+dictionary,field,Exact CSV/workbook column label.
+dictionary,definition,"Field meaning, assumptions, or term scope."

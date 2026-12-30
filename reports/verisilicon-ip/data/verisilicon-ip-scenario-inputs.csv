@@ -1,0 +1,6 @@
+Assumption,Value,Unit_or_meaning
+Signed licences,4,Whole licences in the relevant pool
+Licences delivered,3,Must be an integer between zero and signed licences
+Fee per licence,1000000,CNY / delivered licence
+Eligible chip shipments,10000000,"Whole, royalty-bearing chips in the period (separate pool)"
+Royalty per chip,0.1,CNY / eligible chip

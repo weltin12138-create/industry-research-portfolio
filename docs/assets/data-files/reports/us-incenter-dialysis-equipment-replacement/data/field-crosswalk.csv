@@ -1,0 +1,14 @@
+field,source_header_or_rule,dictionary_pdf_page_and_name
+csv_row,CSV header counted as row 1,2
+ccn,CMS Certification Number (CCN),2; PROVFS
+facility,Facility Name,2; QDFC_PROVNAME
+state,State,2; STATE
+geo,State: 50 states and DC vs AS/GU/MP/PR/VI; analyst classification,2; STATE
+chain,Chain Organization,3; CHAINNAM
+profit,Profit or Non-Profit,2; OWNTYPE
+stations,# of Dialysis Stations,3; TOTSTAS
+hd,Offers in-center hemodialysis,3; HD
+pd,Offers peritoneal dialysis,3; PD
+homehd,Offers home hemodialysis training,3; HOMEHD
+cert_date,Certification Date,"3; CERTDATE, initial or recertification"
+chain_owned,Chain Owned,"3; CHAINYN, owned or managed"

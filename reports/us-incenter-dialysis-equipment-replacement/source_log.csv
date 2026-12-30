@@ -1,0 +1,9 @@
+source,publisher,locator,url
+1,CMS • Provider Data Catalog,"Dataset 23ew-n7w9; modified 2026-10-22, released 2026-10-28; next planned 2027-01-20",https://data.cms.gov/provider-data/dataset/23ew-n7w9
+2,CMS • October 2026 facility CSV,"DFC_FACILITY_2.csv; 7,471 data records, row 1 header; original bytes",https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv
+3,CMS • Dialysis data dictionary,July 2026 edition linked in October metadata; PDF pp. 2–3: identification and facility characteristics,https://data.cms.gov/provider-data/sites/default/files/data_dictionaries/dialysis/DF_Data_Dictionary.pdf#page=2
+4,Fresenius Medical Care • Annual Report 2025,"Printed/PDF p. 87, durability; internal study covering several countries, not externally validated",https://freseniusmedicalcare.com/content/dam/fresenius-medical-care/global/en/04_media/pdf/publications/2025/FME_Annual_Report_2025_EN.pdf#page=87
+5,USAspending • VA delivery order 36C26026F0087,"Signed 2025-11-18; description, total_obligation, period_of_performance, recipient fields",https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C26026F0087_3600_36C10G22D0012_3600/
+6,Washington Department of Health • Evaluation CN21-67,"2021-08-12, cover letter pp. 1–2 & evaluation printed p. 1; conditional expansion decision",https://doh.wa.gov/sites/default/files/legacy/Documents/2300/2021/EvalCN21-67.pdf#page=1
+7,Cook County Health • Contract H21-76-100,"2021-07-14 board approval request in 2021-07-22 procurement packet, PDF p. 17",https://cookcountyhealth.org/wp-content/uploads/Item-IIIC-Contracts-and-Procurement-Items-07-22-21.pdf#page=17
+8,Florian Rettner • Dialysegerät 5008,"Wikimedia Commons; 2010-11-05, Bad Homburg, Germany; public-domain dedication (own work)",https://commons.wikimedia.org/wiki/File:Dialyseger%C3%A4t_5008.jpg

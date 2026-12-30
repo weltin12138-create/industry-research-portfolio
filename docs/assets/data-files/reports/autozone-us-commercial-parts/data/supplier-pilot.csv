@@ -1,0 +1,20 @@
+﻿Distributor illustration only,Value,Unit / interpretation
+Shops in pilot,30,shops
+Unique quotes per shop/week,4,one part per unique shop/work-order/SKU quote
+Eligible share,0.5,fraction of unique quotes meeting vehicle and SKU scope
+Accepted + correct/on-time share,0.85,accepted and correctly/on-time fulfilled orders / all deduplicated eligible quotes (acceptance × conditional fulfillment)
+Net-new invoiced share,0.8,net-invoiced orders not displaced from existing routes / accepted and correctly/on-time fulfilled orders
+Net invoice price,95,USD per net-new invoiced part after discounts/credit notes and expected returns
+Variable cost,70,"USD per net-new part, including landed and incremental handling/delivery cost for successful sale"
+Added weekly cost (incl. failures),1100,USD/week extra route/stockholding cost; base is fixed; add separate failed-delivery costs to B9
+Inputs valid,1,1 yes; 0 invalid
+Eligible requests/week,60,requests/week
+"Accepted, correct/on-time orders",51,expected accepted correctly/on-time fulfilled orders/week
+Net-new invoiced orders/week,40.8,expected net-new invoiced orders/week; allows fractional averages
+Contribution per net-new order,25,USD/order before added weekly cost
+Incremental distributor sales,3876,USD/week
+Contribution after added costs,-80,"USD/week, distributor illustration only; not AutoZone profit or upstream manufacturer sales"
+Required net-new orders,44,whole orders/week to cover added weekly cost; assumes nonnegative unit economics
+Break-even accepted+fulfilled share,0.9166666666666666,joint fraction of deduplicated eligible quotes; >1 means infeasible
+Can hit break-even?,Within reach,within reach is not a prediction or a positive result today
+Break-even net-new share,0.8627450980392157,share of accepted correctly/on-time fulfilled orders that must be incremental and net-invoiced; at current joint rate

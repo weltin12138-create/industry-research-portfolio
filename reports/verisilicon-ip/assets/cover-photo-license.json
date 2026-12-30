@@ -1,0 +1,18 @@
+{
+  "title": "RISC-V prototype chip close-up",
+  "creator": "D. Coetzee",
+  "date": "2013-01-11",
+  "source_url": "https://commons.wikimedia.org/wiki/File:RISC_V_prototype_chip_-_closeup.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "Cropped for page display; separate prototype, not a VeriSilicon product.",
+  "cropped_sha256": "af75938a48473eec9edc86106fad660b00ad759d7535e074bf9d9598dfc67c78",
+  "cropped_dimensions": [
+    1304,
+    1145
+  ],
+  "context_zh": "RISC-V原型芯片近景，2013年，仅作行业示意，非芯原产品。",
+  "context_en": "RISC-V prototype chip close-up from 2013, illustrative; not a VeriSilicon product.",
+  "changes_zh": "按页面布局裁切展示。",
+  "changes_en": "Cropped for page display; separate prototype, not a VeriSilicon product."
+}

@@ -1,0 +1,21 @@
+﻿model_row,result,unit,low,reference,high,cohort
+17,Physical inputs valid,"1=yes, 0=no",1,1,1,Both separate illustrations (same dimensions; not a forecast)
+18,Annual first-registration base,vehicles,12930000,12930000,12930000,Both separate illustrations (same dimensions; not a forecast)
+19,Excluded residual,vehicles,129300.00000000012,129300.00000000012,129300.00000000012,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+20,BEV covered inverters,inverters,775800.0,2327400.0,4887540.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+21,PHEV covered inverters,inverters,100854.0,504270.0,1109394.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+22,Total covered inverters,inverters,876654.0,2831670.0,5996934.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+23,One-six-pack layout,six-packs,657490.5,1840585.5,2998467.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+24,Three-half-bridge layout,half-bridge modules,657490.5,2973253.4999999995,8995401.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+25,Installed-content TAM,physical packages,1314981.0,4813839.0,11993868.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+26,Product-fit six-packs,six-packs,328745.25,920292.75,1499233.5,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+27,Open external six-packs,six-packs,131498.1,368117.10000000003,599693.4,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+28,Qualified open SAM,six-packs,65749.05,184058.55000000002,299846.7,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+29,Supplier allocation,six-packs,13149.810000000001,36811.71000000001,59969.340000000004,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+30,Capacity-limited SOM,whole six-packs,13149,30000,30000,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+31,Net sales equivalent at illustrative price,CNY/year,19723500,45000000,45000000,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+32,Allocation to fill capacity,share of SAM,0.45628035690249513,0.16299161326653935,0.1000511261254501,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open
+33,Extra physical packages per +10pp half-bridge mix,packages (+10pp if feasible),175330.80000000002,566334.0,1199386.8,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+34,Extra physical packages per +1pp BEV adoption,packages (+1pp if feasible),116370.0,158263.19999999998,217224.0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+35,Bridge-equivalent reconciliation,inverters; expect zero,0,0,0,CY2025 installed-content scenario; copied dimensions for distinct hypothetical CY2027 cohort
+36,Whole good units barred by capacity,whole six-packs,0,6811,29969,Hypothetical CY2027 future deliveries only; real unawarded demand unknown; CY2025 fitments not open

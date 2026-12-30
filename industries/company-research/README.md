@@ -58,3 +58,7 @@
 
 - [CSX 铁路多式联运：运量增长能带来多少收入？](../../reports/csx-intermodal-volume-and-yield/README.md) · [English](../../reports/csx-intermodal-volume-and-yield/README.en.md) · [中文 PDF](../../output/csx-intermodal-volume-and-yield-report-zh.pdf) · [English PDF](../../output/csx-intermodal-volume-and-yield-report-en.pdf) · [Excel](../../output/csx-intermodal-volume-and-yield-model.xlsx) · [CSV](../../reports/csx-intermodal-volume-and-yield/data/) · [Sources](../../reports/csx-intermodal-volume-and-yield/source_log.csv)
 - [Games Workshop 的战锤 IP 授权：收入何时变成现金？](../../reports/games-workshop-ip-licensing-cash/README.md) · [English](../../reports/games-workshop-ip-licensing-cash/README.en.md) · [中文 PDF](../../output/games-workshop-ip-licensing-cash-report-zh.pdf) · [English PDF](../../output/games-workshop-ip-licensing-cash-report-en.pdf) · [Excel](../../output/games-workshop-ip-licensing-cash-model.xlsx) · [CSV](../../reports/games-workshop-ip-licensing-cash/data/) · [Sources](../../reports/games-workshop-ip-licensing-cash/source_log.csv)
+
+## Company business-line studies · 企业业务线研究（2026-12）
+
+- [AutoZone 美国商用汽配：网点与周销](../../reports/autozone-us-commercial-parts/README.md) · [English](../../reports/autozone-us-commercial-parts/README.en.md) · [中文 PDF](../../output/autozone-us-commercial-parts-report-zh.pdf) · [English PDF](../../output/autozone-us-commercial-parts-report-en.pdf) · [Excel](../../output/autozone-us-commercial-parts-model.xlsx) · [CSV](../../reports/autozone-us-commercial-parts/data/) · [Sources](../../reports/autozone-us-commercial-parts/source_log.csv)
