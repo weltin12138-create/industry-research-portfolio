@@ -1,5 +1,125 @@
 [
   {
+    "slug": "us-residential-ami-meter-upgrades",
+    "industry": "energy",
+    "number": "63",
+    "date": "2026-12-30",
+    "short": [
+      "美国住宅智能电表：哪些存量还需要首次升级？",
+      "U.S. residential smart meters: where first upgrades remain"
+    ],
+    "desc": [
+      "2025 年末，美国住宅电表中有 19,346,910 只尚未采用 AMI；约七成已能自动抄表。",
+      "At year-end 2025, 19,346,910 U.S. residential meters had not adopted AMI. About seven in ten were already capable of automated meter reading."
+    ],
+    "search": "us-residential-ami-meter-upgrades 住宅电表 · 智能电表 · 自动抄表 · 配电企业 · 首次升级 · 存量更换  Residential metering · AMI · Automated meter reading · Electric utilities · First upgrades · Installed-base replacement",
+    "excel": "us-residential-ami-meter-upgrades-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "singapore-residential-ac-replacement",
+    "industry": "energy",
+    "number": "62",
+    "date": "2026-12-30",
+    "short": [
+      "新加坡住宅分体式空调换新：住户存量、年度需求与节电回报",
+      "Replacing split air conditioners in Singapore homes: installed households, annual demand and bill savings"
+    ],
+    "desc": [
+      "用 2023 年持有率和 2025 年住户数推算，约 122 万户新加坡居民家庭拥有空调。这个数计的是家庭，不是设备。",
+      "Applying 2023 ownership rates to 2025 resident households gives approximately 1.22m homes with air conditioning, not 1.22m devices."
+    ],
+    "search": "singapore-residential-ac-replacement 新加坡住宅 · 分体式空调 · 家庭持有率 · 设备换新 · 节电回收期 · 安装产能  Singapore housing · Split air conditioners · Household ownership · Replacement demand · Energy payback · Installation capacity",
+    "excel": "singapore-residential-ac-replacement-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "spotify-premium-subscription-economics",
+    "industry": "company",
+    "number": "61",
+    "date": "2026-12-30",
+    "short": [
+      "Spotify Premium：订阅人数、定价与毛利",
+      "Spotify Premium: subscribers, pricing and gross profit"
+    ],
+    "desc": [
+      "2026 年 9 月末有 3.06 亿个 Premium 订阅用户账户，比去年同期多 2,500 万个；家庭套餐可能覆盖多个账户。",
+      "Premium reached 306m subscriber accounts in September 2026, up 25m year over year. A family bill can cover several accounts."
+    ],
+    "search": "spotify-premium-subscription-economics 音频流媒体、付费订阅、家庭套餐、每用户收入、内容授权、分部毛利  audio streaming, paid subscriptions, family plans, revenue per user, content licensing, segment gross profit",
+    "excel": "spotify-premium-subscription-economics-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "lululemon-china-mainland",
+    "industry": "company",
+    "number": "60",
+    "date": "2026-12-30",
+    "short": [
+      "lululemon 中国大陆：扩店、线上渠道与分部利润",
+      "lululemon in China Mainland: Stores, Digital Channels and Segment Profit"
+    ],
+    "desc": [
+      "2025 财年末大陆有 172 家直营店，2026 财年三季度末有 178 家；渠道增量收入不能等同于六家净增门店的销售。",
+      "China Mainland had 172 company-operated stores at FY2025 year-end and 178 at Q3 FY2026 close. Channel revenue gains are not the sales of six net additions."
+    ],
+    "search": "lululemon-china-mainland 运动服饰、直营门店、可比销售、线上渠道、分部利润、汇率  athletic apparel, company-operated stores, comparable sales, digital channels, segment profit, foreign exchange",
+    "excel": "lululemon-china-mainland-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "smartsens-smartphone-cis",
+    "industry": "semi",
+    "number": "59",
+    "date": "2026-12-30",
+    "short": [
+      "思特威手机 CMOS 图像传感器：高端导入与销量证据",
+      "SmartSens smartphone CMOS image sensors: premium adoption and shipment evidence"
+    ],
+    "desc": [
+      "2025 年手机应用收入为 46.75 亿元；2024 年高阶旗舰产品已占手机业务收入的一半以上。",
+      "Smartphone revenue was RMB4.675bn in 2025; premium flagship products already provided over half of smartphone revenue in 2024."
+    ],
+    "search": "smartsens-smartphone-cis 手机影像 · CMOS图像传感器 · 旗舰机 · 出货量 · 产品组合 · 回款周期  mobile imaging · CMOS image sensors · flagship phones · shipments · product mix · payment terms",
+    "excel": "smartsens-smartphone-cis-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "gigadevice-specialty-memory-unit-economics",
+    "industry": "semi",
+    "number": "58",
+    "date": "2026-12-30",
+    "short": [
+      "兆易创新专用型存储芯片：销量、库存与单位毛利",
+      "GigaDevice specialty memory: unit sales, stock and gross profit per chip"
+    ],
+    "desc": [
+      "2025 年销量增长 24.84%，每颗平均毛利从 0.589 元升至 0.634 元。",
+      "2025 volume grew 24.84%; gross profit per chip rose from RMB0.589 to RMB0.634."
+    ],
+    "search": "gigadevice-specialty-memory-unit-economics 专用型存储芯片、NOR 闪存、销量、库存覆盖、单位毛利、产品组合  specialty memory, NOR flash, unit sales, inventory coverage, gross profit per chip, product mix",
+    "excel": "gigadevice-specialty-memory-unit-economics-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "amd-instinct-cloud-economics",
     "industry": "semi",
     "number": "57",

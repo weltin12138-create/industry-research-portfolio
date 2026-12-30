@@ -1,0 +1,22 @@
+{
+  "filename": "cover-photo.jpg",
+  "title": "Top view of headphones hanging from a desk",
+  "author": "Alex Holyoake",
+  "date": "2016-11-02",
+  "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_headphones_hanging_from_a_desk_(Unsplash).jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changes": "Downsampled and JPEG-compressed; cover uses a crop.",
+  "description": "Listening equipment; illustrative only, not a Spotify product.",
+  "creator": "Alex Holyoake",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Top_view_of_headphones_hanging_from_a_desk_(Unsplash).jpg",
+  "cropped_sha256": "f2f5c1e34ee268a0de2a2738cf6fcd99ddbafcd759a363099498115855513671",
+  "cropped_dimensions": [
+    1400,
+    933
+  ],
+  "context_zh": "耳机实拍，仅示意收听场景，并非 Spotify 产品。",
+  "context_en": "Listening equipment, illustrative only; not a Spotify product.",
+  "changes_zh": "降采样并以 JPEG 压缩，封面展示使用裁切。",
+  "changes_en": "Downsampled and JPEG-compressed; cover uses a crop."
+}

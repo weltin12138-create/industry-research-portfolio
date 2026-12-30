@@ -1,0 +1,30 @@
+gigadevice-specialty-memory-unit-economics
+02|2025 年销量增长 24.84%，每颗平均毛利从 0.589 元升至 0.634 元。|2025 volume grew 24.84%; gross profit per chip rose from RMB0.589 to RMB0.634.
+03|期末库存多了近 8,900 万颗，但按全年平均销量计算的库存覆盖天数从 47.2 天降至 45.2 天。|Year-end inventory rose by almost 89m chips, but coverage at average annual unit sales fell from 47.2 to 45.2 days.
+05|2026 年上半年产品毛利率为 67.57%，去年同期为 38.50%；公司未披露可用于计算每颗毛利的半年销量。|Product gross margin was 67.57% in H1 2026 versus 38.50% a year earlier. There is no matched half-year volume for computing per-chip profit.
+M|将存储产品的收入、成本和销量按期间匹配，核对期初、产销和期末存量，并分解年度毛利变化。|Match product revenue, cost and unit sales by period, reconcile inventory flows, and decompose the change in annual gross profit.
+smartsens-smartphone-cis
+02|2025 年手机应用收入为 46.75 亿元；2024 年高阶旗舰产品已占手机业务收入的一半以上。|Smartphone revenue was RMB4.675bn in 2025; premium flagship products already provided over half of smartphone revenue in 2024.
+03|XS 是高端系列，HS 是中端系列；不能把 HS 的销量当成旗舰机销量。|XS serves the premium tier and HS the mid-tier. HS shipments are not flagship shipments.
+05|2026 年上半年手机应用收入同比增长 1.19%；下半年需达到 29.24 亿元才能追平 2025 年全年。|H1 2026 smartphone revenue rose 1.19% year over year. Matching FY2025 requires RMB2.924bn in H2, a threshold rather than a forecast.
+M|区分产品发布、送样、量产、出货与确认收入，再以半年收入计算全年持平的门槛。|Distinguish product launches, sampling, production, shipments and revenue recognition; compute the H2 revenue needed for a flat year.
+lululemon-china-mainland
+03|2025 财年末大陆有 172 家直营店，2026 财年三季度末有 178 家；渠道增量收入不能等同于六家净增门店的销售。|China Mainland had 172 company-operated stores at FY2025 year-end and 178 at Q3 FY2026 close. Channel revenue gains are not the sales of six net additions.
+04|公司指出电商流量推动可比销售，但未披露中国大陆线上收入。|Company commentary identifies digital traffic as a driver, but standalone China Mainland e-commerce revenue is not disclosed.
+05|三季度分部经营利润同比上升 21.5%，利润率从 37.2% 升至 40.4%；公司指出汇率是利润率改善的主要原因。|Third-quarter segment operating profit grew 21.5% and margin rose from 37.2% to 40.4%. The company identifies foreign exchange as the main margin driver.
+M|限定大陆分部，按可比财政期间核对门店、渠道收入与分部利润，并另作新店盈亏平衡情景。|Isolate China Mainland, reconcile stores, channels and segment profit across comparable fiscal periods, then test a separate new-store break-even scenario.
+spotify-premium-subscription-economics
+02|2026 年 9 月末有 3.06 亿个 Premium 订阅用户账户，比去年同期多 2,500 万个；家庭套餐可能覆盖多个账户。|Premium reached 306m subscriber accounts in September 2026, up 25m year over year. A family bill can cover several accounts.
+03|月均每用户收入从 4.53 欧元升至 4.95 欧元。提价带来的上升被套餐和市场结构部分抵消。|Monthly ARPU rose from €4.53 to €4.95. Product and market mix partly offset the effect of higher pricing.
+04|三季度 Premium 毛利同比增加 2.75 亿欧元；规模和毛利率的算术贡献并不等于因果归因。|Premium gross profit grew €275m year over year in Q3. An arithmetic split between scale and margin is not causal attribution.
+M|统一季度和分部口径，核对订阅账户、ARPU 及毛利，再对成本承受力作情景测试。|Reconcile quarter, segment, subscriber, ARPU and gross profit definitions before testing cost thresholds.
+singapore-residential-ac-replacement
+02|用 2023 年持有率和 2025 年住户数推算，约 122 万户新加坡居民家庭拥有空调。这个数计的是家庭，不是设备。|Applying 2023 ownership rates to 2025 resident households gives approximately 1.22m homes with air conditioning, not 1.22m devices.
+03|按 12 年更换周期和 85% 的分体机覆盖比例估计，每年约有 8.63 万次家庭换新机会；这是情景，不是销量。|A 12-year replacement cycle and 85% split-system coverage imply about 86,300 household replacements per year, not observed sales.
+05|按 2026 年第四季度含税管制电价，每年少用 300 千瓦时，五年可少付约 467 新元。|At the GST-inclusive Q4 2026 regulated tariff, saving 300 kWh annually cuts five years of bills by about S$467.
+M|按全国及分房型持有率测算装有空调的家庭数，结合更新周期与行业总量比较；再按新元测算节电回报。|Estimate installed households using national and dwelling-specific ownership rates, compare replacement scenarios with industry demand and calculate bill savings in SGD.
+us-residential-ami-meter-upgrades
+01|2025 年末，美国住宅电表中有 19,346,910 只尚未采用 AMI；约七成已能自动抄表。|At year-end 2025, 19,346,910 U.S. residential meters had not adopted AMI. About seven in ten were already capable of automated meter reading.
+03|马萨诸塞州两家电企合计有 2,396,226 只未升级住宅表；这个数不是两家新增可投标订单。|Two Massachusetts utilities had 2,396,226 residential meters without AMI. Those meters are not verified newly contestable orders.
+05|PG&E 提议在 2027–2030 年更换约 30 万只既有智能表。这是存量更换计划，不是首次升级或住宅采购订单。|PG&E proposed replacing about 300,000 existing smart meters in 2027–2030. This is a replacement plan, not first-time upgrades or residential orders.
+M|按 EIA 统一口径复算美国住宅电表及电企存量；另用采购与监管披露区分已投入、在建和可争取订单。|Reconcile residential meter stock using EIA survey definitions, then distinguish installed, planned and contestable demand using utility and regulatory disclosures.

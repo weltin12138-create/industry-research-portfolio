@@ -48,3 +48,8 @@
 2026年三季度，小米披露总交付100,975辆、整车收入227亿元（公司口径，非单独披露的大陆财务）。与去年同期相比，交付量下降7.2%，整车收入按公告下降19.9%。
 
 [在线阅读](https://weltinresearch.cn/reports/xiaomi-mainland-nev-deliveries-and-mix/) · [中文 PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-zh.pdf) · [English PDF](../../output/xiaomi-mainland-nev-deliveries-and-mix-report-en.pdf) · [Excel](../../output/xiaomi-mainland-nev-deliveries-and-mix-model.xlsx) · [数据来源](../../reports/xiaomi-mainland-nev-deliveries-and-mix/source_log.csv)
+
+## Company and product studies · 业务与产品研究（2026-12）
+
+- [lululemon 中国大陆：扩店、线上渠道与分部利润 / lululemon in China Mainland: Stores, Digital Channels and Segment Profit](../../reports/lululemon-china-mainland/) · [中文 PDF](../../output/lululemon-china-mainland-report-zh.pdf) · [English PDF](../../output/lululemon-china-mainland-report-en.pdf) · [Excel](../../output/lululemon-china-mainland-model.xlsx) · [CSV](../../reports/lululemon-china-mainland/data/) · [Sources](../../reports/lululemon-china-mainland/source_log.csv)
+- [Spotify Premium：订阅人数、定价与毛利 / Spotify Premium: subscribers, pricing and gross profit](../../reports/spotify-premium-subscription-economics/) · [中文 PDF](../../output/spotify-premium-subscription-economics-report-zh.pdf) · [English PDF](../../output/spotify-premium-subscription-economics-report-en.pdf) · [Excel](../../output/spotify-premium-subscription-economics-model.xlsx) · [CSV](../../reports/spotify-premium-subscription-economics/data/) · [Sources](../../reports/spotify-premium-subscription-economics/source_log.csv)

@@ -1,0 +1,26 @@
+﻿Metric,Period,Value,Unit,Source,Boundary
+Phone revenue,FY2023,89178.76,"RMB 10,000",[2] 1-1-44,"Worldwide smartphone application, not geography"
+Phone revenue,FY2024,329115.57,"RMB 10,000",[2] 1-1-44,"Worldwide smartphone application, not geography"
+Phone revenue,FY2025,467502.33,"RMB 10,000",[2] 1-1-44,"Worldwide smartphone application, not geography"
+Phone revenue,H1 2026,175073.9,"RMB 10,000",[2] 1-1-44,"Worldwide smartphone application, not geography"
+Total core revenue,FY2023,285734.33,"RMB 10,000",[2] 1-1-44,All applications; used only as mix denominator
+Total core revenue,FY2024,596814.79,"RMB 10,000",[2] 1-1-44,All applications; used only as mix denominator
+Total core revenue,FY2025,903124.04,"RMB 10,000",[2] 1-1-44,All applications; used only as mix denominator
+Total core revenue,H1 2026,459971.29,"RMB 10,000",[2] 1-1-44,All applications; used only as mix denominator
+FY2025 annual report smartphone YoY,FY2025,0.4303,ratio,[1] p.20,Reported restated comparator; not the prospectus series
+Smartphone revenue YoY,H1 2026,0.0119,ratio,[3] pp.12–13,Restated prior H1
+High-end flagship share boundary,FY2024,0.5,ratio,[5] p.13,Actual share strictly greater than this number
+Cameras per handset worldwide,FY2023,3.8,cameras/phone,[10] tracker,"Industry, not issuer"
+Cameras per handset worldwide,FY2024,3.7,cameras/phone,[10] tracker,"Industry, not issuer"
+Worldwide smartphone sensor shipments,FY2024,4.4,billion sensors,[10] tracker,"Industry, not issuer"
+Shortest stated phone-customer terms,FY2025,60,days,[1] p.10,"Covered customers, not all phone receivables"
+Longest stated phone-customer terms,FY2025,120,days,[1] p.10,"Covered customers, not all phone receivables"
+Year-end receivables increase boundary,FY2025,900,RMB million,[1] p.10,Company attributes > this amount to stated business; not defaults
+All-application CIS volume,FY2025,121390.91,"10,000 sensors",[1] p.37,NOT smartphone volume
+All-application CIS gross margin,FY2025,0.2366,ratio,[1] p.37,NOT smartphone gross margin
+Phone plus handheld imaging products,FY2025,468731.49,"RMB 10,000",[4] p.7-1-4,Combined project perimeter; not included in phone revenue
+Smartphone CIS global shipment share (TSR via issuer),FY2024,0.112,ratio,[5] p.15,Third-party unit share; do not multiply by Counterpoint shipments
+Global smartphone CIS shipment rank (TSR via issuer),FY2024,5,rank,[5] p.15,Exact rank for FY2024
+Smartphone CIS shipment YoY (TSR via issuer),FY2024,1.03,ratio,[11] PDF p.5,"FY2024, not FY2025 YoY"
+Collected share of company year-end receivables,FY2025 year-end,0.91,ratio,[1] p.10,"As at FY2025 annual report publication, all company receivables; not overdue or phone-specific"
+Global smartphone CIS ranking band top (TSR via issuer),FY2025,3,rank ceiling,"[9] December 22, 2026","Top three, not exact rank, precise share or units"

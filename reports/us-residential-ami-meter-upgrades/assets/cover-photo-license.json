@@ -1,0 +1,21 @@
+{
+  "title": "Smart Meter",
+  "photographer": "Talbott / NIST",
+  "license": "US Government work (PD-USGov-NIST); credited",
+  "source": "https://commons.wikimedia.org/wiki/File:Smart_Meter_(10945291434).jpg",
+  "original": "https://www.flickr.com/photos/63059536@N06/10945291434",
+  "changes": "Resized and cropped for cover display; editorial illustration only",
+  "original_sha256": "0b051c49d0a03737604372e2d822e8f0fda5c95ef126b5bd515bbc11b1e5fb0a",
+  "creator": "Talbott / NIST",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Smart_Meter_(10945291434).jpg",
+  "cropped_sha256": "1d30cdf519b4dd29e767171c0e5ab3f0fb75a058fcb4bdb34e572578c5f37715",
+  "cropped_dimensions": [
+    1450,
+    1245
+  ],
+  "context_zh": "美国住宅智能电表实拍，仅作示意。",
+  "context_en": "A residential smart meter in the United States; an editorial illustration.",
+  "changes_zh": "按封面展示尺寸缩放并裁切；仅作示意。",
+  "changes_en": "Resized and cropped for cover display; editorial illustration only",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Smart_Meter_(10945291434).jpg#Licensing"
+}

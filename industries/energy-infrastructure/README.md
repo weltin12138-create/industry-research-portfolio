@@ -33,3 +33,8 @@
 2026年上半年储能电池系统收入同比增长87.54%至532.61亿元，毛利率由25.52%降至23.96%；毛利额仍然增加。
 
 [在线阅读](https://weltinresearch.cn/reports/catl-storage-battery-systems/) · [中文 PDF](../../output/catl-storage-battery-systems-report-zh.pdf) · [English PDF](../../output/catl-storage-battery-systems-report-en.pdf) · [Excel](../../output/catl-storage-battery-systems-model.xlsx) · [数据来源](../../reports/catl-storage-battery-systems/source_log.csv)
+
+## Company and product studies · 业务与产品研究（2026-12）
+
+- [新加坡住宅分体式空调换新：住户存量、年度需求与节电回报 / Replacing split air conditioners in Singapore homes: installed households, annual demand and bill savings](../../reports/singapore-residential-ac-replacement/) · [中文 PDF](../../output/singapore-residential-ac-replacement-report-zh.pdf) · [English PDF](../../output/singapore-residential-ac-replacement-report-en.pdf) · [Excel](../../output/singapore-residential-ac-replacement-model.xlsx) · [CSV](../../reports/singapore-residential-ac-replacement/data/) · [Sources](../../reports/singapore-residential-ac-replacement/source_log.csv)
+- [美国住宅智能电表：哪些存量还需要首次升级？ / U.S. residential smart meters: where first upgrades remain](../../reports/us-residential-ami-meter-upgrades/) · [中文 PDF](../../output/us-residential-ami-meter-upgrades-report-zh.pdf) · [English PDF](../../output/us-residential-ami-meter-upgrades-report-en.pdf) · [Excel](../../output/us-residential-ami-meter-upgrades-model.xlsx) · [CSV](../../reports/us-residential-ami-meter-upgrades/data/) · [Sources](../../reports/us-residential-ami-meter-upgrades/source_log.csv)

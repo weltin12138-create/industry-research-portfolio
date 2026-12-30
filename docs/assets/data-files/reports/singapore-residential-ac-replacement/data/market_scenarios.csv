@@ -1,0 +1,4 @@
+﻿"Target regulated split share, scenario","Cycle years, scenario","Reachable fraction, assumed","m multi split mix, assumed","q single split five-tick choice, assumed",TAM household-events,SAM jobs,Obtainable share before capacity (assumed),Capture before capacity,Annual capacity,Obtainable jobs/year,SAM share to fill capacity
+0.75,15,0.8,0.6,0.5,60896.744999999995,38973.9168,0.02,779.478336,330,330,0.008467201325785148
+0.85,12,0.8,0.6,0.5,86270.38875,55213.048800000004,0.02,1104.260976,330,330,0.005976847994671868
+0.95,9,0.8,0.6,0.5,128559.79499999998,82278.2688,0.02,1645.5653760000002,330,330,0.0040107795753719115

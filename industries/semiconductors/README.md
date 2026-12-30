@@ -64,3 +64,8 @@
 AMD 确认 2024 年 Instinct 加速器收入超过 50 亿美元。2026 年第三季度的 85.46 亿美元却是整个数据中心分部收入，既包括 Instinct，也包括 EPYC 等产品。两者不能组成产品收入增长序列。
 
 [在线阅读](https://weltinresearch.cn/reports/amd-instinct-cloud-economics/) · [中文 PDF](../../output/amd-instinct-cloud-economics-report-zh.pdf) · [English PDF](../../output/amd-instinct-cloud-economics-report-en.pdf) · [Excel](../../output/amd-instinct-cloud-economics-model.xlsx) · [数据来源](../../reports/amd-instinct-cloud-economics/source_log.csv)
+
+## Company and product studies · 业务与产品研究（2026-12）
+
+- [兆易创新专用型存储芯片：销量、库存与单位毛利 / GigaDevice specialty memory: unit sales, stock and gross profit per chip](../../reports/gigadevice-specialty-memory-unit-economics/) · [中文 PDF](../../output/gigadevice-specialty-memory-unit-economics-report-zh.pdf) · [English PDF](../../output/gigadevice-specialty-memory-unit-economics-report-en.pdf) · [Excel](../../output/gigadevice-specialty-memory-unit-economics-model.xlsx) · [CSV](../../reports/gigadevice-specialty-memory-unit-economics/data/) · [Sources](../../reports/gigadevice-specialty-memory-unit-economics/source_log.csv)
+- [思特威手机 CMOS 图像传感器：高端导入与销量证据 / SmartSens smartphone CMOS image sensors: premium adoption and shipment evidence](../../reports/smartsens-smartphone-cis/) · [中文 PDF](../../output/smartsens-smartphone-cis-report-zh.pdf) · [English PDF](../../output/smartsens-smartphone-cis-report-en.pdf) · [Excel](../../output/smartsens-smartphone-cis-model.xlsx) · [CSV](../../reports/smartsens-smartphone-cis/data/) · [Sources](../../reports/smartsens-smartphone-cis/source_log.csv)

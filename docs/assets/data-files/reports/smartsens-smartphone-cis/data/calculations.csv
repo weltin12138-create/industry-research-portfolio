@@ -1,0 +1,35 @@
+﻿Sheet,Cell,Metric,Excel formula,Value
+Actuals,B2,Phone revenue RMBm,"=IF(COUNT(Inputs!C2)=1,Inputs!C2/100,"""")",891.7876
+Actuals,C2,Total core revenue RMBm,"=IF(COUNT(Inputs!C6)=1,Inputs!C6/100,"""")",2857.3433
+Actuals,D2,Application mix,"=IF(AND(ISNUMBER(B2),ISNUMBER(C2),C2>0),B2/C2,"""")",0.31210376436041126
+Actuals,B3,Phone revenue RMBm,"=IF(COUNT(Inputs!C3)=1,Inputs!C3/100,"""")",3291.1557000000003
+Actuals,C3,Total core revenue RMBm,"=IF(COUNT(Inputs!C7)=1,Inputs!C7/100,"""")",5968.1479
+Actuals,D3,Application mix,"=IF(AND(ISNUMBER(B3),ISNUMBER(C3),C3>0),B3/C3,"""")",0.5514534416950357
+Actuals,B4,Phone revenue RMBm,"=IF(COUNT(Inputs!C4)=1,Inputs!C4/100,"""")",4675.0233
+Actuals,C4,Total core revenue RMBm,"=IF(COUNT(Inputs!C8)=1,Inputs!C8/100,"""")",9031.2404
+Actuals,D4,Application mix,"=IF(AND(ISNUMBER(B4),ISNUMBER(C4),C4>0),B4/C4,"""")",0.5176501890039379
+Actuals,B5,Phone revenue RMBm,"=IF(COUNT(Inputs!C5)=1,Inputs!C5/100,"""")",1750.739
+Actuals,C5,Total core revenue RMBm,"=IF(COUNT(Inputs!C9)=1,Inputs!C9/100,"""")",4599.7128999999995
+Actuals,D5,Application mix,"=IF(AND(ISNUMBER(B5),ISNUMBER(C5),C5>0),B5/C5,"""")",0.38061919038468683
+Actuals,D7,FY25 computed YoY,"=IF(AND(COUNT(B3:B4)=2,B3>0),B4/B3-1,"""")",0.4204807448034136
+Actuals,D8,FY25 growth note,"=IF(ISNUMBER(Inputs!C10),Inputs!C10,"""")",0.4303
+Actuals,D9,"YoY difference, pp","=IF(COUNT(D7:D8)=2,(D7-D8)*100,"""")",-0.981925519658644
+Actuals,D10,Phone revenue increase,"=IF(COUNT(B3:B4)=2,B4-B3,"""")",1383.8676
+Actuals,D11,Share of core increase,"=IF(AND(COUNT(B3:C4)=4,C4>C3),(B4-B3)/(C4-C3),"""")",0.45178772759882374
+Actuals,D12,Flagship lower bound,"=IF(AND(ISNUMBER(B3),ISNUMBER(Inputs!C12)),B3*Inputs!C12,"""")",1645.5778500000001
+Actuals,D13,H1 2026 YoY,"=IF(ISNUMBER(Inputs!C11),Inputs!C11,"""")",0.0119
+Actuals,D14,Non-phone difference,"=IF(COUNT(Inputs!C21,Inputs!C4)=2,(Inputs!C21-Inputs!C4)/100,"""")",12.291599999999743
+Scenarios,C2,Implied H1 unit growth,"=IF(AND(ISNUMBER(B2),B2>-1,ISNUMBER(Actuals!D13),Actuals!D13>=-1),(1+Actuals!D13)/(1+B2)-1,"""")",0.1243333333333334
+Scenarios,D2,Reconstructed H1 revenue growth,"=IF(AND(ISNUMBER(B2),ISNUMBER(C2)),(1+B2)*(1+C2)-1,"""")",0.0119
+Scenarios,C3,Implied H1 unit growth,"=IF(AND(ISNUMBER(B3),B3>-1,ISNUMBER(Actuals!D13),Actuals!D13>=-1),(1+Actuals!D13)/(1+B3)-1,"""")",0.06515789473684208
+Scenarios,D3,Reconstructed H1 revenue growth,"=IF(AND(ISNUMBER(B3),ISNUMBER(C3)),(1+B3)*(1+C3)-1,"""")",0.0119
+Scenarios,C4,Implied H1 unit growth,"=IF(AND(ISNUMBER(B4),B4>-1,ISNUMBER(Actuals!D13),Actuals!D13>=-1),(1+Actuals!D13)/(1+B4)-1,"""")",0.011900000000000022
+Scenarios,D4,Reconstructed H1 revenue growth,"=IF(AND(ISNUMBER(B4),ISNUMBER(C4)),(1+B4)*(1+C4)-1,"""")",0.0119
+Scenarios,C5,Implied H1 unit growth,"=IF(AND(ISNUMBER(B5),B5>-1,ISNUMBER(Actuals!D13),Actuals!D13>=-1),(1+Actuals!D13)/(1+B5)-1,"""")",-0.036285714285714255
+Scenarios,D5,Reconstructed H1 revenue growth,"=IF(AND(ISNUMBER(B5),ISNUMBER(C5)),(1+B5)*(1+C5)-1,"""")",0.0119
+Scenarios,C6,Implied H1 unit growth,"=IF(AND(ISNUMBER(B6),B6>-1,ISNUMBER(Actuals!D13),Actuals!D13>=-1),(1+Actuals!D13)/(1+B6)-1,"""")",-0.0800909090909091
+Scenarios,D6,Reconstructed H1 revenue growth,"=IF(AND(ISNUMBER(B6),ISNUMBER(C6)),(1+B6)*(1+C6)-1,"""")",0.0119
+Scenarios,E9,H2 smartphone revenue required; physical floor at zero,"=IF(AND(ISNUMBER(B9),B9>=-1,COUNT(Actuals!B4:B5)=2),MAX(0,Actuals!B4*(1+B9)-Actuals!B5),"""")",2924.2843000000007
+Scenarios,E10,H2 smartphone revenue required; physical floor at zero,"=IF(AND(ISNUMBER(B10),B10>=-1,COUNT(Actuals!B4:B5)=2),MAX(0,Actuals!B4*(1+B10)-Actuals!B5),"""")",3158.0354650000004
+Scenarios,E11,H2 smartphone revenue required; physical floor at zero,"=IF(AND(ISNUMBER(B11),B11>=-1,COUNT(Actuals!B4:B5)=2),MAX(0,Actuals!B4*(1+B11)-Actuals!B5),"""")",3391.7866300000005
+Scenarios,E13,"Same-period H2/H1 amount ratio; not YoY, not a forecast","=IF(AND(ISNUMBER(E9),ISNUMBER(Actuals!B5),Actuals!B5>0),E9/Actuals!B5,"""")",1.6703142501537926

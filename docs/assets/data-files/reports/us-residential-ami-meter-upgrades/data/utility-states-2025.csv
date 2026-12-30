@@ -1,0 +1,2619 @@
+﻿State,Utility ID,Name,AMR,AMI,Standard,Total,First upgrades stock,Type
+AK,192,Akiachak Native Community Electric,263,0,0,263,263,Named utility
+AK,213,Alaska Electric Light & Power Co.,3333,12693,3,16029,3336,Named utility
+AK,219,Alaska Power and Telephone Co,5798,0,0,5798,5798,Named utility
+AK,221,"Alaska Village Elec Coop, Inc",7853,0,0,7853,7853,Named utility
+AK,3522,Chugach Electric Assn Inc,0,97035,0,97035,0,Named utility
+AK,4329,"Copper Valley Elec Assn, Inc",0,3165,0,3165,0,Named utility
+AK,7353,Golden Valley Elec Assn Inc,0,40931,0,40931,0,Named utility
+AK,10210,Ketchikan Public Utilities,0,5442,1166,6608,1166,Named utility
+AK,10433,Kodiak Electric Assn Inc,0,4659,0,4659,0,Named utility
+AK,10451,Kotzebue Electric Assn Inc,4,1213,0,1217,4,Named utility
+AK,11824,Matanuska Electric Assn Inc,0,65909,0,65909,0,Named utility
+AK,13642,Nome Joint Utility Systems,0,1825,0,1825,0,Named utility
+AK,13870,"Nushagak Electric Coop, Inc",1095,296,0,1391,1095,Named utility
+AK,14856,Petersburg Borough - (AK),0,478,0,478,0,Named utility
+AK,16955,City of Seward - (AK),2169,0,0,2169,2169,Named utility
+AK,18963,"Inside Passage Elec Coop, Inc",0,1145,0,1145,0,Named utility
+AK,19277,TDX North Slope Generating Co,0,0,0,0,0,Named utility
+AK,19454,City of Unalaska - (AK),799,0,0,799,799,Named utility
+AK,19558,Homer Electric Assn Inc,30058,597,21,30676,30079,Named utility
+AK,21015,City of Wrangell - (AK),0,1658,0,1658,0,Named utility
+AK,26616,North Slope Borough Power & Light (AK),789,0,0,789,789,Named utility
+AK,40215,"Cordova Electric Coop, Inc",992,0,0,992,992,Named utility
+AK,99999,Adjustment 2025,0,0,12202,12202,12202,"EIA imputation, not a customer"
+AL,195,Alabama Power Co,0,1342638,0,1342638,0,Named utility
+AL,241,Albertville Municipal Utilities Board (AL),0,8385,0,8385,0,Named utility
+AL,604,City of Andalusia,0,3587,0,3587,0,Named utility
+AL,750,Arab Electric Coop Inc,0,14159,0,14159,0,Named utility
+AL,944,City of Athens - (AL),6914,44596,690,52200,7604,Named utility
+AL,1149,Baldwin County El Member Corp,0,85081,0,85081,0,Named utility
+AL,1640,City of Bessemer Utilities,0,0,9302,9302,9302,Named utility
+AL,1780,Black Warrior Elec Member Corp,19934,0,0,19934,19934,Named utility
+AL,2423,City of Brundidge - (AL),0,998,0,998,0,Named utility
+AL,3222,Central Alabama Electric Coop,0,45580,0,45580,0,Named utility
+AL,3426,Cherokee Electric Coop - (AL),0,19006,0,19006,0,Named utility
+AL,4327,Coosa Valley Electric Coop Inc,0,15806,0,15806,0,Named utility
+AL,4430,"Covington Electric Coop, Inc",0,23625,0,23625,0,Named utility
+AL,4617,Cullman Power Board,0,7079,0,7079,0,Named utility
+AL,4618,"Cullman Electric Coop, Inc",0,40019,8,40027,8,Named utility
+AL,4958,Decatur Utilities,3,22827,0,22830,3,Named utility
+AL,5204,Dixie Electric Coop - (AL),0,22314,1,22315,1,Named utility
+AL,5309,City of Dothan - (AL),0,26927,5,26932,5,Named utility
+AL,6052,City of Evergreen - (AL),0,1443,0,1443,0,Named utility
+AL,6145,City of Fairhope - (AL),4320,1650,0,5970,4320,Named utility
+AL,6422,City of Florence - (AL),38,41652,38,41728,76,Named utility
+AL,6491,Foley Board of Utilities,0,53818,0,53818,0,Named utility
+AL,6612,Fort Payne Improvement Authority,0,6963,0,6963,0,Named utility
+AL,6717,Franklin Electric Coop - (AL),5995,0,2,5997,5997,Named utility
+AL,7827,Guntersville Electric Board,19,4845,15,4879,34,Named utility
+AL,8209,City of Hartford - (AL),1206,0,0,1206,1206,Named utility
+AL,8226,City of Hartselle,0,3515,1130,4645,1130,Named utility
+AL,9094,City of Huntsville - (AL),0,204186,0,204186,0,Named utility
+AL,9739,Joe Wheeler Elec Member Corp,0,37109,0,37109,0,Named utility
+AL,10570,City of Lafayette - (AL),0,1111,0,1111,0,Named utility
+AL,10687,City of Lanett - (AL),2550,0,0,2550,2550,Named utility
+AL,11714,Marshall-De Kalb Electric Coop,0,17439,10,17449,10,Named utility
+AL,13144,City of Muscle Shoals,0,7202,0,7202,0,Named utility
+AL,13669,North Alabama Electric Coop,0,13113,8,13121,8,Named utility
+AL,14146,City of Opelika - (AL),0,13898,0,13898,0,Named utility
+AL,14151,City of Opp - (AL),0,2663,0,2663,0,Named utility
+AL,14602,Pea River Electric Coop,0,15013,0,15013,0,Named utility
+AL,16140,City of Robertsdale,907,2119,0,3026,907,Named utility
+AL,16458,City of Russellville - (AL),3918,0,0,3918,3918,Named utility
+AL,16629,Sand Mountain Electric Coop,0,27591,0,27591,0,Named utility
+AL,16829,City of Scottsboro - (AL),0,7107,0,7107,0,Named utility
+AL,17033,Sheffield Utilities,2474,13188,0,15662,2474,Named utility
+AL,17252,Singing River Elec Cooperative,0,336,0,336,0,Named utility
+AL,17534,"South Alabama Elec Coop, Inc",0,16940,0,16940,0,Named utility
+AL,17646,"Southern Pine Elec Coop, Inc",0,20846,0,20846,0,Named utility
+AL,18203,Tallapoosa River Elec Coop Inc,0,30157,0,30157,0,Named utility
+AL,18395,Sylacauga Utilities Board,0,5104,0,5104,0,Named utility
+AL,18472,City of Tarrant,0,2076,0,2076,0,Named utility
+AL,18642,Tennessee Valley Authority,0,0,0,0,0,Named utility
+AL,19027,"Tombigbee Electric Coop, Inc",7605,0,0,7605,7605,Named utility
+AL,19219,Diverse Power Incorporated,0,597,0,597,0,Named utility
+AL,19225,City of Troy - (AL),0,7856,0,7856,0,Named utility
+AL,19307,City of Tuscumbia,1390,2652,0,4042,1390,Named utility
+AL,19308,City of Tuskegee,0,5877,0,5877,0,Named utility
+AL,20841,"Wiregrass Electric Coop, Inc",0,22857,0,22857,0,Named utility
+AL,30517,"Pioneer Electric Coop, Inc - (AL)",11735,0,0,11735,11735,Named utility
+AL,40127,Clarke-Washington E M C,0,18641,0,18641,0,Named utility
+AL,40364,City of Courtland,0,0,552,552,552,Named utility
+AL,99999,Adjustment 2025,0,0,13677,13677,13677,"EIA imputation, not a customer"
+AR,814,Entergy Arkansas LLC,65,633885,5427,639377,5492,Named utility
+AR,817,Arkansas Valley Elec Coop Corp,0,55000,0,55000,0,Named utility
+AR,925,"Ashley Chicot Elec Coop, Inc",0,3278,0,3278,0,Named utility
+AR,1581,City of Benton - (AR),0,13366,5,13371,5,Named utility
+AR,1586,City of Bentonville - (AR),0,22559,0,22559,0,Named utility
+AR,2678,C & L Electric Coop Corp,20020,0,0,20020,20020,Named utility
+AR,3093,Carroll Electric Coop Corp - (AR),0,104579,0,104579,0,Named utility
+AR,3705,Clarksville Connected Utilities,3911,0,0,3911,3911,Named utility
+AR,3712,Clay County Electric Coop Corp - (AR),0,10503,0,10503,0,Named utility
+AR,4280,Conway Corporation,0,31376,0,31376,0,Named utility
+AR,4509,Craighead Electric Coop Corp,25180,0,0,25180,25180,Named utility
+AR,5860,Empire District Electric Co,0,4917,13,4930,13,Named utility
+AR,6206,Farmers Electric Coop Corp - (AR),0,4653,0,4653,0,Named utility
+AR,6342,First Electric Coop Corp,0,96685,0,96685,0,Named utility
+AR,8840,City of Hope - (AR),0,5792,0,5792,0,Named utility
+AR,9879,City Water and Light Plant - (AR),2133,33202,0,35335,2133,Named utility
+AR,12681,Mississippi County Electric Co,3173,0,74,3247,3247,Named utility
+AR,13676,"North Arkansas Elec Coop, Inc",36595,0,0,36595,36595,Named utility
+AR,13718,City of North Little Rock - (AR),0,35721,0,35721,0,Named utility
+AR,14063,Oklahoma Gas & Electric Co,0,60548,1,60549,1,Named utility
+AR,14216,City of Osceola - (AR),0,2910,0,2910,0,Named utility
+AR,14238,Ouachita Electric Coop Corp,0,8126,1,8127,1,Named utility
+AR,14289,Ozarks Electric Coop Corp - (AR),0,74247,0,74247,0,Named utility
+AR,14446,Paragould Municipal Utilities (AR),12647,0,0,12647,12647,Named utility
+AR,14864,Petit Jean Electric Coop Corp,0,18878,0,18878,0,Named utility
+AR,15043,City of Piggott - (AR),1859,0,0,1859,1859,Named utility
+AR,15337,City of Prescott - (AR),0,0,0,0,0,Named utility
+AR,15811,"Rich Mountain Elec Coop, Inc",0,8931,0,8931,0,Named utility
+AR,17184,City of Siloam Springs - (AR),0,9137,0,9137,0,Named utility
+AR,17540,"South Central Ark El Coop, Inc",9447,0,0,9447,9447,Named utility
+AR,17671,Southwest Arkansas E C C,0,24974,0,24974,0,Named utility
+AR,17698,Southwestern Electric Power Co,1312,108821,27,110160,1339,Named utility
+AR,20382,City of West Memphis - (AR),0,10187,0,10187,0,Named utility
+AR,20963,Woodruff Electric Coop Corp,0,12100,0,12100,0,Named utility
+AR,99999,Adjustment 2025,0,0,5217,5217,5217,"EIA imputation, not a customer"
+AZ,176,Ajo Improvement Co,808,0,0,808,808,Named utility
+AZ,803,Arizona Public Service Co,158647,1193468,0,1352115,158647,Named utility
+AZ,3990,Colorado River Indian Irr Proj,277,1261,0,1538,277,Named utility
+AZ,4071,"Columbus Electric Coop, Inc",0,458,0,458,0,Named utility
+AZ,5438,"Duncan Valley Elec Coop, Inc",1949,0,0,1949,1949,Named utility
+AZ,5729,Electrical Dist No8 Maricopa,0,0,0,0,0,Named utility
+AZ,6957,"Garkane Energy Coop, Inc",1484,0,0,1484,1484,Named utility
+AZ,7456,Graham County Electric Coop Inc,0,7338,0,7338,0,Named utility
+AZ,8700,Hohokam Irr & Drain Dist,0,1893,0,1893,0,Named utility
+AZ,12351,City of Mesa - (AZ),80,15145,282,15507,362,Named utility
+AZ,12919,Morenci Water and Electric,2235,0,6,2241,2241,Named utility
+AZ,13314,Navajo Tribal Utility Authority,0,26978,0,26978,0,Named utility
+AZ,13318,"Navopache Electric Coop, Inc",0,40728,45,40773,45,Named utility
+AZ,14373,Page Utility Enterprises,0,1105,0,1105,0,Named utility
+AZ,14543,Tohono O'Odham Utility Authority,980,3130,0,4110,980,Named utility
+AZ,15048,Electrical Dist No2 Pinal County,0,5592,0,5592,0,Named utility
+AZ,15049,Electrical Dist No4 Pinal County,2461,0,0,2461,2461,Named utility
+AZ,16538,City of Safford - (AZ),0,4472,0,4472,0,Named utility
+AZ,16572,Salt River Project,3,1155772,994,1156769,997,Named utility
+AZ,18280,Sulphur Springs Valley E C Inc,0,46398,0,46398,0,Named utility
+AZ,18805,Town of Thatcher- (AZ),0,2568,0,2568,0,Named utility
+AZ,19189,Trico Electric Cooperative Inc,0,59300,0,59300,0,Named utility
+AZ,19604,USBIA-San Carlos Project,12108,0,0,12108,12108,Named utility
+AZ,19728,"UNS Electric, Inc",4574,100834,28,105436,4602,Named utility
+AZ,21538,"Mohave Electric Cooperative, Inc.",0,41280,696,41976,696,Named utility
+AZ,24211,Tucson Electric Power Co,0,465466,1,465467,1,Named utility
+AZ,25866,Ak-Chin Electric Utility Authority,319,0,0,319,319,Named utility
+AZ,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+AZ,30518,Electrical Dist No3 Pinal County,0,32946,5,32951,5,Named utility
+AZ,40165,"Dixie Escalante R E A, Inc",0,2821,0,2821,0,Named utility
+AZ,58123,Aha Macav Power Service,0,528,0,528,0,Named utility
+AZ,65261,Gila River Indian Utility Authority (GRICUA),0,2707,0,2707,0,Named utility
+AZ,99999,Adjustment 2025,0,0,10828,10828,10828,"EIA imputation, not a customer"
+CA,207,Alameda Municipal Power,0,33383,106,33489,106,Named utility
+CA,590,City of Anaheim - (CA),0,117683,311,117994,311,Named utility
+CA,694,Anza Electric Coop Inc,0,2687,0,2687,0,Named utility
+CA,1050,City of Azusa,0,15646,0,15646,0,Named utility
+CA,1192,City of Banning - (CA),0,12217,0,12217,0,Named utility
+CA,1702,City of Biggs - (CA),674,0,0,674,674,Named utility
+CA,2507,City of Burbank Water and Power - (CA),0,46658,61,46719,61,Named utility
+CA,3990,Colorado River Indian Irr Proj,410,1285,0,1695,410,Named utility
+CA,4003,City of Colton - (CA),5295,12702,1311,19308,6606,Named utility
+CA,4390,City of Corona - (CA),1329,0,0,1329,1329,Named utility
+CA,5969,City of Escondido - (CA),0,0,1,1,1,Named utility
+CA,7294,City of Glendale - (CA),0,78071,33,78104,33,Named utility
+CA,7677,City of Gridley - (CA),2795,0,0,2795,2795,Named utility
+CA,8348,City of Healdsburg - (CA),2221,2835,0,5056,2221,Named utility
+CA,9216,Imperial Irrigation District,10,144288,13,144311,23,Named utility
+CA,10325,Kings River Conservation Dist,0,0,0,0,0,Named utility
+CA,10724,Lassen Municipal Utility District,0,8998,0,8998,0,Named utility
+CA,11124,City of Lodi - (CA),27475,0,0,27475,27475,Named utility
+CA,11148,City of Lompoc - (CA),13746,0,0,13746,13746,Named utility
+CA,11208,Los Angeles Department of Water & Power,547518,0,936726,1484244,1484244,Named utility
+CA,12312,Merced Irrigation District,0,11850,0,11850,0,Named utility
+CA,12745,Modesto Irrigation District,0,104671,0,104671,0,Named utility
+CA,13149,City of Needles - (CA),0,2872,0,2872,0,Named utility
+CA,14328,Pacific Gas & Electric Co.,1579,5075179,35210,5111968,36789,Named utility
+CA,14354,PacifiCorp,401,34869,1447,36717,1848,Named utility
+CA,14401,City of Palo Alto - (CA),1125,24041,1258,26424,2383,Named utility
+CA,14534,City of Pasadena - (CA),58652,0,116,58768,58768,Named utility
+CA,15308,Plumas-Sierra Rural Elec Coop,6988,0,0,6988,6988,Named utility
+CA,15783,City of Redding - (CA),5626,440,34521,40587,40147,Named utility
+CA,16088,City of Riverside - (CA),65609,35263,170,101042,65779,Named utility
+CA,16295,City of Roseville - (CA),92,64851,51,64994,143,Named utility
+CA,16534,Sacramento Municipal Util Dist,0,603631,608,604239,608,Named utility
+CA,16609,San Diego Gas & Electric Co,62,1387062,2229,1389353,2291,Named utility
+CA,16612,City & County of San Francisco - (CA),343,4947,2,5292,345,Named utility
+CA,16655,City of Santa Clara - (CA),1059,52420,831,54310,1890,Named utility
+CA,17609,Southern California Edison Co,2147,4853872,14549,4870568,16696,Named utility
+CA,17612,Bear Valley Electric Service,23395,0,0,23395,23395,Named utility
+CA,17896,City of Shasta Lake - (CA),0,4278,0,4278,0,Named utility
+CA,18260,Surprise Valley Electrification,2788,0,0,2788,2788,Named utility
+CA,19131,Trinity Public Utilities Dist,16,5935,0,5951,16,Named utility
+CA,19229,Truckee Donner P U D,7,13173,0,13180,7,Named utility
+CA,19281,Turlock Irrigation District,59,76853,57,76969,116,Named utility
+CA,19397,City of Ukiah - (CA),2038,0,0,2038,2038,Named utility
+CA,19798,City of Vernon - (CA),60,0,35,95,95,Named utility
+CA,19840,"Valley Electric Assn, Inc",12,0,0,12,12,Named utility
+CA,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+CA,55787,City of Moreno Valley - (CA),0,7952,0,7952,0,Named utility
+CA,55962,City of Victorville - (CA),0,0,0,0,0,Named utility
+CA,56224,Rancho Cucamonga Municipal Utility,0,2749,0,2749,0,Named utility
+CA,57483,Liberty Utilities,14419,0,30593,45012,45012,Named utility
+CA,58123,Aha Macav Power Service,0,81,0,81,0,Named utility
+CA,58126,Pittsburg Power Company,0,380,0,380,0,Named utility
+CA,58789,DOD USMC Marine Air Ground Combat,0,0,0,0,0,Named utility
+CA,60502,Port of Stockton - (CA),0,0,0,0,0,Named utility
+CA,60715,Port of Oakland,0,0,0,0,0,Named utility
+CA,62779,Lathrop Irrigation District,0,3897,0,3897,0,Named utility
+CA,66052,Kirkwood Meadows PUD,625,0,0,625,625,Named utility
+CA,99999,Adjustment 2025,0,0,7235,7235,7235,"EIA imputation, not a customer"
+CO,918,City of Aspen- (CO),0,2142,0,2142,0,Named utility
+CO,3227,City of Center - (CO),1174,0,0,1174,1174,Named utility
+CO,3989,City of Colorado Springs - (CO),0,220175,0,220175,0,Named utility
+CO,5036,City of Delta - (CO),2232,472,0,2704,2232,Named utility
+CO,5086,Delta Montrose Electric Assn,0,32985,0,32985,0,Named utility
+CO,5862,"Empire Electric Assn, Inc",0,13002,14,13016,14,Named utility
+CO,5997,Town of Estes Park,968,8264,0,9232,968,Named utility
+CO,6604,City of Fort Collins - (CO),0,71666,138,71804,138,Named utility
+CO,6610,City of Fort Morgan,2448,2986,0,5434,2448,Named utility
+CO,6638,City of Fountain,426,18137,0,18563,426,Named utility
+CO,7300,City of Glenwood Springs - (CO),8,5808,0,5816,8,Named utility
+CO,7563,Grand Valley Power,0,17640,17,17657,17,Named utility
+CO,7787,Gunnison County Elec Assn.,0,10326,0,10326,0,Named utility
+CO,7826,City of Gunnison - (CO),3823,0,0,3823,3823,Named utility
+CO,8570,Highline Electric Assn,7,5002,4,5013,11,Named utility
+CO,8773,"Holy Cross Electric Assn, Inc",0,49937,98,50035,98,Named utility
+CO,9336,CORE Electric Cooperative,0,168587,0,168587,0,Named utility
+CO,10066,K C Electric Association,0,3411,0,3411,0,Named utility
+CO,10536,City of La Junta - (CO),3021,0,0,3021,3021,Named utility
+CO,10539,"La Plata Electric Assn, Inc",0,40279,90,40369,90,Named utility
+CO,10633,City of Lamar - (CO),0,4355,0,4355,0,Named utility
+CO,10730,City of Las Animas - (CO),1399,0,0,1399,1399,Named utility
+CO,11187,City of Longmont,0,43926,336,44262,336,Named utility
+CO,11256,City of Loveland - (CO),0,36637,162,36799,162,Named utility
+CO,11376,Town of Lyons - (CO),0,1014,0,1014,0,Named utility
+CO,12860,Morgan County Rural Elec Assn,0,5891,0,5891,0,Named utility
+CO,12866,Moon Lake Electric Assn Inc,152,1373,0,1525,152,Named utility
+CO,13050,"Mountain Parks Electric, Inc",0,20008,0,20008,0,Named utility
+CO,13058,"Mountain View Elec Assn, Inc",39,61343,0,61382,39,Named utility
+CO,14054,Town of Oak Creek - (CO),609,0,0,609,609,Named utility
+CO,15257,"Poudre Valley REA, Inc",0,50799,134,50933,134,Named utility
+CO,15466,Public Service Co of Colorado,12347,1413710,889,1426946,13236,Named utility
+CO,16603,"San Luis Valley R E C, Inc",0,9077,0,9077,0,Named utility
+CO,16616,"San Isabel Electric Assn, Inc",23409,0,6,23415,23415,Named utility
+CO,16622,"San Miguel Power Assn, Inc",0,12373,6,12379,6,Named utility
+CO,16649,Sangre De Cristo Elec Assn Inc,0,13355,0,13355,0,Named utility
+CO,17592,Southeast Colorado Power Assn,0,8169,0,8169,0,Named utility
+CO,17834,City of Springfield - (CO),728,0,0,728,728,Named utility
+CO,19160,"Tri-County Electric Coop, Inc (OK)",0,14,0,14,0,Named utility
+CO,19204,City of Trinidad - (CO),0,4042,0,4042,0,Named utility
+CO,19499,"United Power, Inc",0,103036,68,103104,68,Named utility
+CO,20510,"Wheatland Electric Coop, Inc",0,29,0,29,0,Named utility
+CO,20576,"White River Electric Assn, Inc",0,2641,0,2641,0,Named utility
+CO,21075,Y-W Electric Assn Inc,0,4878,0,4878,0,Named utility
+CO,21081,Yampa Valley Electric Assn Inc,0,23604,0,23604,0,Named utility
+CO,21143,City of Yuma - (CO),1005,315,0,1320,1005,Named utility
+CO,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+CO,27058,"High West Energy, Inc",0,671,0,671,0,Named utility
+CO,56146,"Black Hills Colorado Electric, LLC",0,97888,0,97888,0,Named utility
+CO,99999,Adjustment 2025,0,0,7035,7035,7035,"EIA imputation, not a customer"
+CT,2089,Bozrah Light & Power Company,0,2607,0,2607,0,Named utility
+CT,4176,Connecticut Light & Power Co,1226664,0,1,1226665,1226665,Named utility
+CT,7716,Groton Dept of Utilities - (CT),0,13401,31,13432,31,Named utility
+CT,9734,City of Jewett City - (CT),0,2063,0,2063,0,Named utility
+CT,13825,Norwalk Third Taxing District,3489,0,0,3489,3489,Named utility
+CT,13831,City of Norwich - (CT),0,18962,5,18967,5,Named utility
+CT,17569,City of South Norwalk - (CT),0,6222,0,6222,0,Named utility
+CT,19497,United Illuminating Co,22969,295664,0,318633,22969,Named utility
+CT,20038,Town of Wallingford - (CT),20781,0,645,21426,21426,Named utility
+CT,49826,Mohegan Tribal Utility Authority,0,0,0,0,0,Named utility
+CT,99999,Adjustment 2025,0,0,305,305,305,"EIA imputation, not a customer"
+DC,15270,Potomac Electric Power Co,1,333557,965,334523,966,Named utility
+DE,5027,Delmarva Power,0,305350,13,305363,13,Named utility
+DE,5070,Delaware Electric Cooperative,0,109252,34,109286,34,Named utility
+DE,5335,City of Dover - (DE),21793,0,0,21793,21793,Named utility
+DE,12478,Town of Middletown - (DE),0,9193,0,9193,0,Named utility
+DE,12540,City of Milford - (DE),0,7504,0,7504,0,Named utility
+DE,13424,New Castle Municipal Serv Comm,0,2615,0,2615,0,Named utility
+DE,13519,City of Newark - (DE),0,11925,0,11925,0,Named utility
+DE,16852,City of Seaford- (DE),0,3628,0,3628,0,Named utility
+DE,17457,Town of Smyrna - (DE),394,5328,0,5722,394,Named utility
+DE,99999,Adjustment 2025,0,0,5655,5655,5655,"EIA imputation, not a customer"
+FL,1300,City of Bartow - (FL),814,0,10949,11763,11763,Named utility
+FL,1876,City of Blountstown - (FL),33,0,0,33,33,Named utility
+FL,3245,"Central Florida Elec Coop, Inc",0,32958,14,32972,14,Named utility
+FL,3502,"Choctawhatche Elec Coop, Inc",0,59363,44,59407,44,Named utility
+FL,3757,"Clay Electric Cooperative, Inc - (FL)",0,173764,202,173966,202,Named utility
+FL,3774,City of Clewiston,3571,0,0,3571,3571,Named utility
+FL,5964,"Escambia River Elec Coop, Inc",0,12199,0,12199,0,Named utility
+FL,6443,"Florida Keys El Coop Assn, Inc",0,29098,0,29098,0,Named utility
+FL,6452,Florida Power & Light Co,11,5480072,25721,5505804,25732,Named utility
+FL,6455,"Duke Energy Florida, LLC",19,1855819,2011,1857849,2030,Named utility
+FL,6457,Florida Public Utilities Co,13018,0,11966,24984,24984,Named utility
+FL,6609,City of Fort Meade - (FL),2511,0,0,2511,2511,Named utility
+FL,6616,Fort Pierce Utilities Authority,2,24778,10,24790,12,Named utility
+FL,6909,Gainesville Regional Utilities,0,93094,120,93214,120,Named utility
+FL,7264,"Glades Electric Coop, Inc",0,14819,0,14819,0,Named utility
+FL,7593,City of Green Cove Springs,0,3817,0,3817,0,Named utility
+FL,7785,"Gulf Coast Electric Coop, Inc",0,21889,0,21889,0,Named utility
+FL,8795,City of Homestead - (FL),16636,7641,0,24277,16636,Named utility
+FL,9616,Beaches Energy Services,1920,0,28818,30738,30738,Named utility
+FL,9617,JEA,0,479288,0,479288,0,Named utility
+FL,10226,"Utility Board of the City of Key West, F",27460,0,0,27460,27460,Named utility
+FL,10376,Kissimmee Utility Authority,2,86566,17,86585,19,Named utility
+FL,10620,City of Lake Worth Beach - (FL),460,25153,0,25613,460,Named utility
+FL,10623,City of Lakeland - (FL),0,122506,103,122609,103,Named utility
+FL,10857,"Lee County Electric Coop, Inc - (FL)",0,236578,0,236578,0,Named utility
+FL,10868,City of Leesburg - (FL),3,24879,12,24894,15,Named utility
+FL,13033,City of Mount Dora - (FL),5564,0,0,5564,5564,Named utility
+FL,13485,New Smyrna Beach City of,1995,26360,0,28355,1995,Named utility
+FL,13521,City of Newberry - (FL),0,2696,0,2696,0,Named utility
+FL,13955,City of Ocala,0,48538,0,48538,0,Named utility
+FL,14606,"Peace River Electric Coop, Inc",0,61998,20,62018,20,Named utility
+FL,14610,Orlando Utilities Comm,0,260522,95,260617,95,Named utility
+FL,15776,Central Florida Tourism Oversight District,9,0,0,9,9,Named utility
+FL,18304,"Sumter Electric Coop, Inc",199,239822,220,240241,419,Named utility
+FL,18360,Suwannee Valley Elec Coop Inc,0,26174,0,26174,0,Named utility
+FL,18445,City of Tallahassee - (FL),0,104584,0,104584,0,Named utility
+FL,18449,"Talquin Electric Coop, Inc",0,55980,36,56016,36,Named utility
+FL,18454,Tampa Electric Co,0,774631,611,775242,611,Named utility
+FL,19161,"Tri-County Electric Coop, Inc (FL)",0,18085,0,18085,0,Named utility
+FL,20209,City of Wauchula - (FL),2309,0,0,2309,2309,Named utility
+FL,20371,"West Florida El Coop Assn, Inc",0,26632,0,26632,0,Named utility
+FL,20885,Withlacoochee River Elec Coop,221278,16038,0,237316,221278,Named utility
+FL,31833,Okefenoke Rural El Member Corp,0,11266,0,11266,0,Named utility
+FL,58124,City of Winter Park - (FL),12874,0,0,12874,12874,Named utility
+FL,99999,Adjustment 2025,0,0,18755,18755,18755,"EIA imputation, not a customer"
+GA,123,City of Adel- (GA),2862,0,0,2862,2862,Named utility
+GA,230,Albany Utility Board,283,29610,0,29893,283,Named utility
+GA,308,City of Acworth - (GA),6332,0,0,6332,6332,Named utility
+GA,407,Altamaha Electric Member Corp,0,19623,0,19623,0,Named utility
+GA,562,Amicalola Electric Member Corp,0,0,52314,52314,52314,Named utility
+GA,1826,City of Blakely - (GA),1146,1219,0,2365,1146,Named utility
+GA,1891,Blue Ridge Mountain EMC - (GA),0,30863,0,30863,0,Named utility
+GA,2487,City of Buford,2367,0,1082,3449,3449,Named utility
+GA,2773,City of Cairo - (GA),0,3889,0,3889,0,Named utility
+GA,2812,City of Calhoun - (GA),0,5042,0,5042,0,Named utility
+GA,2903,Canoochee Electric Member Corp,10617,14105,11,24733,10628,Named utility
+GA,3081,Carroll Electric Member Corp - (GA),0,53707,0,53707,0,Named utility
+GA,3108,City of Cartersville - (GA),0,153,7354,7507,7354,Named utility
+GA,3248,Central Georgia El Member Corp,0,62546,0,62546,0,Named utility
+GA,3408,City of Chattanooga - (TN),0,11305,135,11440,135,Named utility
+GA,3475,City of Chickamauga,0,828,0,828,0,Named utility
+GA,3843,Coastal Electric Member Corp - (GA),0,21397,0,21397,0,Named utility
+GA,3916,Cobb Electric Membership Corp,0,204213,258,204471,258,Named utility
+GA,3939,City of College Park - (GA),0,7794,0,7794,0,Named utility
+GA,4432,Coweta-Fayette El Member Corp,0,83660,0,83660,0,Named utility
+GA,4433,City of Covington - (GA),0,0,13302,13302,13302,Named utility
+GA,4538,Crisp County Power Comm,0,9209,0,9209,0,Named utility
+GA,4744,Dalton Utilities,13473,0,0,13473,13473,Named utility
+GA,5325,City of Douglas,0,4129,0,4129,0,Named utility
+GA,5582,City of East Point - (GA),16204,0,0,16204,16204,Named utility
+GA,5730,City of Elberton,2829,677,0,3506,2829,Named utility
+GA,5905,Excelsior Electric Member Corp,0,23762,0,23762,0,Named utility
+GA,6130,City of Fairburn - (GA),3259,0,0,3259,3259,Named utility
+GA,6380,Fitzgerald Wtr Lgt & Bond Comm,0,625,0,625,0,Named utility
+GA,6411,Flint Electric Membership Corp,0,85358,0,85358,0,Named utility
+GA,6598,City of Forsyth - (GA),2105,0,0,2105,2105,Named utility
+GA,6617,Fort Valley Utility Comm,2865,1456,0,4321,2865,Named utility
+GA,7090,GreyStone Power Corporation,0,145772,98,145870,98,Named utility
+GA,7140,Georgia Power Co,0,2480464,20,2480484,20,Named utility
+GA,7450,Grady Electric Membership Corp,0,19416,0,19416,0,Named utility
+GA,7515,City of Grantville - (GA),929,0,0,929,929,Named utility
+GA,7679,City of Griffin - (GA),0,13619,0,13619,0,Named utility
+GA,7887,Habersham Electric Membership Corp,0,35498,21,35519,21,Named utility
+GA,8022,City of Hampton - (GA),0,2662,0,2662,0,Named utility
+GA,8210,Hart Electric Member Corp,0,30678,20,30698,20,Named utility
+GA,8333,Haywood Electric Member Corp,0,435,0,435,0,Named utility
+GA,8698,City of Hogansville - (GA),1803,0,0,1803,1803,Named utility
+GA,9431,Irwin Electric Membership Corp,0,10955,0,10955,0,Named utility
+GA,9601,Jackson Electric Member Corp - (GA),0,250048,100,250148,100,Named utility
+GA,9689,Jefferson Electric Member Corp,0,32612,2039,34651,2039,Named utility
+GA,10571,City of LaFayette - (GA),3690,0,0,3690,3690,Named utility
+GA,10585,City of La Grange - (GA),0,13081,0,13081,0,Named utility
+GA,10624,Southern Rivers Energy,0,20770,0,20770,0,Named utility
+GA,10800,City of Lawrenceville - (GA),14747,0,0,14747,14747,Named utility
+GA,11646,City of Marietta - (GA),28931,7248,0,36179,28931,Named utility
+GA,12472,Middle Georgia El Member Corp,0,5408,0,5408,0,Named utility
+GA,12706,Mitchell Electric Member Corp,0,21350,0,21350,0,Named utility
+GA,12800,City of Monroe - (GA),6196,0,0,6196,6196,Named utility
+GA,12851,City of Monticello - (GA),1128,0,0,1128,1128,Named utility
+GA,13026,City of Moultrie - (GA),0,5814,0,5814,0,Named utility
+GA,13547,"Newnan Wtr, Sewer & Light Comm",0,9259,0,9259,0,Named utility
+GA,13646,City of Norcross- (GA),0,4864,0,4864,0,Named utility
+GA,13716,North Georgia Elec Member Corp,0,91472,2,91474,2,Named utility
+GA,13934,Ocmulgee Electric Member Corp,11645,0,0,11645,11645,Named utility
+GA,13962,Oconee Electric Member Corp,0,10861,7,10868,7,Named utility
+GA,14396,City of Palmetto - (GA),1857,0,0,1857,1857,Named utility
+GA,14649,Planters Electric Member Corp,0,16417,0,16417,0,Named utility
+GA,15700,Rayle Electric Membership Corp,0,16474,0,16474,0,Named utility
+GA,16637,City of Sandersville - (GA),2215,0,0,2215,2215,Named utility
+GA,16674,Satilla Rural Elec Member Corporation,0,54207,0,54207,0,Named utility
+GA,16865,Sawnee Electric Membership Corporation,0,182680,169,182849,169,Named utility
+GA,17290,Slash Pine Elec Member Corp,8669,0,0,8669,8669,Named utility
+GA,17832,Snapping Shoals El Member Corp,0,106304,0,106304,0,Named utility
+GA,18305,Sumter Electric Member Corp,0,15145,0,15145,0,Named utility
+GA,18397,City of Sylvania - (GA),0,0,1909,1909,1909,Named utility
+GA,18403,City of Sylvester - (GA),3197,0,0,3197,3197,Named utility
+GA,18499,Three Notch Elec Member Corp,13591,0,89,13680,13680,Named utility
+GA,18848,City of Thomasville - (GA),14275,0,0,14275,14275,Named utility
+GA,18956,Tri-County Elec Member Corp (GA),0,21329,0,21329,0,Named utility
+GA,19154,Tri-State Electric Member Corp,13218,0,0,13218,13218,Named utility
+GA,19219,Diverse Power Incorporated,0,32557,0,32557,0,Named utility
+GA,19581,Upson Elec Member Corp,9033,0,0,9033,9033,Named utility
+GA,20065,Walton Electric Member Corp,0,132951,0,132951,0,Named utility
+GA,20140,City of Washington - (GA),1884,0,0,1884,1884,Named utility
+GA,20146,Washington Elec Member Corp,0,15160,10,15170,10,Named utility
+GA,20534,City of Whigham - (GA),0,242,0,242,0,Named utility
+GA,26218,Little Ocmulgee El Member Corp,11471,0,0,11471,11471,Named utility
+GA,31833,Okefenoke Rural El Member Corp,0,28463,0,28463,0,Named utility
+GA,40212,Colquitt Electric Membership Corp,0,66161,16,66177,16,Named utility
+GA,99999,Adjustment 2025,0,0,28255,28255,28255,"EIA imputation, not a customer"
+HI,8287,Hawaii Electric Light Co Inc,1377,75537,2768,79682,4145,Named utility
+HI,10071,Kauai Island Utility Cooperative,410,29368,614,30392,1024,Named utility
+HI,11843,Maui Electric Co Ltd,395,59172,2549,62116,2944,Named utility
+HI,19547,Hawaiian Electric Co Inc,3061,266752,7198,277011,10259,Named utility
+IA,149,City of Afton- (IA),434,0,0,434,434,Named utility
+IA,182,City of Akron - (IA),703,0,0,703,703,Named utility
+IA,198,City of Alton,460,0,0,460,460,Named utility
+IA,309,City of Algona - (IA),0,3049,0,3049,0,Named utility
+IA,329,"Allamakee-Clayton El Coop, Inc",0,9450,0,9450,0,Named utility
+IA,471,Amana Society Service Co,709,0,0,709,709,Named utility
+IA,554,City of Ames - (IA),11648,1065,11938,24651,23586,Named utility
+IA,682,City of Anita - (IA),347,0,0,347,347,Named utility
+IA,700,City of Anthon - (IA),322,0,0,322,322,Named utility
+IA,723,City of Aplington,474,0,0,474,474,Named utility
+IA,942,Atchison-Holt Electric Coop,0,1082,0,1082,0,Named utility
+IA,965,Atlantic Municipal Utilities (IA),0,3832,0,3832,0,Named utility
+IA,995,City of Auburn - (IA),140,0,0,140,140,Named utility
+IA,1002,City of Aurelia - (IA),447,0,0,447,447,Named utility
+IA,1172,Bancroft Municipal Utilities - (IA),387,0,0,387,387,Named utility
+IA,1869,City of Bloomfield - (IA),1117,0,0,1117,1117,Named utility
+IA,2183,City of Breda - (IA),235,0,0,235,235,Named utility
+IA,2287,City of Brooklyn - (IA),699,0,0,699,699,Named utility
+IA,2600,City of Burt,240,0,0,240,240,Named utility
+IA,2652,Butler County Rural Elec Coop - (IA),0,5297,0,5297,0,Named utility
+IA,3029,City of Carlisle- (IA),1346,0,0,1346,1346,Named utility
+IA,3203,Cedar Falls Utilities,0,11540,6206,17746,6206,Named utility
+IA,3314,"Chariton Valley Elec Coop, Inc",0,5105,0,5105,0,Named utility
+IA,3722,Clarke Electric Coop Inc - (IA),0,5475,0,5475,0,Named utility
+IA,3900,City of Coggon - (IA),322,0,0,322,322,Named utility
+IA,4040,Calhoun County Elec Coop Assn,0,1637,0,1637,0,Named utility
+IA,4304,City of Corwith - (IA),140,0,0,140,140,Named utility
+IA,4305,City of Coon Rapids -(IA),630,0,0,630,630,Named utility
+IA,4375,City of Corning - (IA),827,0,0,827,827,Named utility
+IA,4791,City of Danville - (IA),382,0,0,382,382,Named utility
+IA,4919,City of Dayton - (IA),500,0,0,500,500,Named utility
+IA,5056,City of Denison - (IA),2811,0,0,2811,2811,Named utility
+IA,5076,City of Denver - (IA),835,0,0,835,835,Named utility
+IA,5155,City of Dike - (IA),446,0,0,446,446,Named utility
+IA,5529,City of Durant - (IA),807,0,0,807,807,Named utility
+IA,5588,East-Central Iowa Rural Elec Coop,0,7417,0,7417,0,Named utility
+IA,5605,Eastern Iowa Light & Power Coop,0,20472,0,20472,0,Named utility
+IA,5742,Eldridge City Utilities,2731,0,0,2731,2731,Named utility
+IA,6112,"Farmers Electric Coop, Inc - (IA)",0,5744,0,5744,0,Named utility
+IA,6127,City of Fairbank - (IA),507,0,0,507,507,Named utility
+IA,6168,Farmers Electric Coop - (IA),0,905,0,905,0,Named utility
+IA,6210,City of Farnhamville - (IA),243,0,0,243,243,Named utility
+IA,6258,Federated Rural Electric Assn,0,53,0,53,0,Named utility
+IA,6496,City of Fonda - (IA),41,300,0,341,41,Named utility
+IA,6501,City of Fontanelle - (IA),429,3,0,432,429,Named utility
+IA,6579,City of Forest City- (IA),1725,0,0,1725,1725,Named utility
+IA,6722,Franklin Rural Electric Coop - (IA),0,1958,0,1958,0,Named utility
+IA,6782,Freeborn Mower Electric Cooperative,0,6,0,6,0,Named utility
+IA,7295,City of Glidden - (IA),587,0,0,587,587,Named utility
+IA,7303,Raccoon Valley Electric Cooperative,0,2285,0,2285,0,Named utility
+IA,7424,Gowrie Municipal Utilities - (IA),481,0,0,481,481,Named utility
+IA,7626,City of Greenfield - (IA),929,0,0,929,929,Named utility
+IA,7720,"Grundy Electric Coop, Inc",212,0,0,212,212,Named utility
+IA,7750,Guthrie County Rural E C A,0,4894,0,4894,0,Named utility
+IA,7864,Grundy County Rural Elec Coop,0,1720,0,1720,0,Named utility
+IA,8122,Harlan Municipal Utilities - (IA),2349,0,0,2349,2349,Named utility
+IA,8214,City of Hartley - (IA),969,0,0,969,969,Named utility
+IA,8283,Harrison County Rrl Elec Coop,0,3585,0,3585,0,Named utility
+IA,8288,City of Hawarden - (IA),0,1039,0,1039,0,Named utility
+IA,8319,Heartland Power Coop,0,5314,0,5314,0,Named utility
+IA,8610,City of Hinton,334,0,0,334,334,Named utility
+IA,8847,City of Hopkinton - (IA),343,0,0,343,343,Named utility
+IA,9230,City of Independence - (IA),0,2737,0,2737,0,Named utility
+IA,9275,Indianola Municipal Utilities - (IA),7886,0,0,7886,7886,Named utility
+IA,9417,Interstate Power and Light Co,9,413396,2349,415754,2358,Named utility
+IA,9425,Iowa Lakes Electric Coop,0,9757,0,9757,0,Named utility
+IA,10181,Keosauqua Municipal Light & Pwr,569,0,0,569,569,Named utility
+IA,10542,La Porte City Utilities,1020,0,0,1020,1020,Named utility
+IA,10606,City of Lake Mills - (IA),1040,0,0,1040,1040,Named utility
+IA,10608,City of Lake Park - (IA),542,0,0,542,542,Named utility
+IA,10617,City of Lake View - (IA),1251,0,0,1251,1251,Named utility
+IA,10769,City of Laurens - (IA),645,0,0,645,645,Named utility
+IA,10908,City of Lenox - (IA),601,0,0,601,601,Named utility
+IA,11053,Corridor Energy Cooperative,0,30992,0,30992,0,Named utility
+IA,11093,City of Livermore- (IA),180,0,0,180,180,Named utility
+IA,11298,Lyon Rural Electric Coop,0,2318,0,2318,0,Named utility
+IA,11568,Town of Manilla - (IA),398,0,0,398,398,Named utility
+IA,11609,City of Mapleton- (IA),760,0,0,760,760,Named utility
+IA,11611,City of Maquoketa - (IA),0,2804,0,2804,0,Named utility
+IA,11788,Consumers Energy Coop - (IA),0,7121,0,7121,0,Named utility
+IA,12114,City of McGregor- (IA),435,0,0,435,435,Named utility
+IA,12341,MidAmerican Energy Co,644222,0,1,644223,644223,Named utility
+IA,12450,Midland Power Coop,0,14654,6,14660,6,Named utility
+IA,12541,City of Milford - (IA),1236,0,0,1236,1236,Named utility
+IA,12642,Maquoketa Valley Rrl Elec Coop,0,12908,0,12908,0,Named utility
+IA,12839,City of Montezuma - (IA),700,0,0,700,700,Named utility
+IA,13038,City of Mt Pleasant - (IA),1900,1642,0,3542,1900,Named utility
+IA,13143,Board of Water Electric & Communications,4242,1980,3454,9676,7696,Named utility
+IA,13382,City of Neola - (IA),429,0,0,429,429,Named utility
+IA,13468,New London Municipal Utilities - (IA),1103,0,0,1103,1103,Named utility
+IA,13675,Nishnabotna Valley R E C,0,4792,0,4792,0,Named utility
+IA,13684,Nobles Cooperative Electric,0,9,0,9,0,Named utility
+IA,13990,City of Ogden - (IA),992,0,0,992,992,Named utility
+IA,14132,City of Onawa - (IA),2863,0,0,2863,2863,Named utility
+IA,14159,City of Orange City - (IA),0,2024,0,2024,0,Named utility
+IA,14166,City of Orient - (IA),173,0,0,173,173,Named utility
+IA,14202,"Osceola Electric Coop, Inc",0,1128,0,1128,0,Named utility
+IA,14433,City of Panora - (IA),570,0,0,570,570,Named utility
+IA,14577,City of Paullina - (IA),529,0,0,529,529,Named utility
+IA,14645,City of Pella - (IA),3477,0,0,3477,3477,Named utility
+IA,15180,City of Pocahontas - (IA),1165,0,0,1165,1165,Named utility
+IA,15291,Prairie Energy Coop,0,4374,0,4374,0,Named utility
+IA,15349,City of Preston - (IA),502,0,0,502,502,Named utility
+IA,15377,City of Primghar - (IA),452,0,0,452,452,Named utility
+IA,15751,City of Readlyn - (IA),369,0,0,369,369,Named utility
+IA,15846,City of Remsen - (IA),704,0,0,704,704,Named utility
+IA,16206,Rock Rapids Municipal Utility - (IA),1182,0,0,1182,1182,Named utility
+IA,16211,City of Rockford- (IA),406,0,0,406,406,Named utility
+IA,16611,Access Energy Coop,0,9230,0,9230,0,Named utility
+IA,16628,City of Sanborn - (IA),627,0,0,627,627,Named utility
+IA,16932,City of Sergeant Bluff - (IA),2000,0,0,2000,2000,Named utility
+IA,17141,City of Sibley - (IA),1265,0,0,1265,1265,Named utility
+IA,17260,North West Rural Electric Coop,0,9461,0,9461,0,Named utility
+IA,17264,City of Sioux Center,0,2299,0,2299,0,Named utility
+IA,17643,"Southern Iowa Elec Coop, Inc",0,4654,0,4654,0,Named utility
+IA,17783,City of Spencer - (IA),0,5304,0,5304,0,Named utility
+IA,18014,City of State Center - (IA),813,0,0,813,813,Named utility
+IA,18177,City of Story City - (IA),1747,0,0,1747,1747,Named utility
+IA,18204,City of Strawberry Point -(IA),581,0,0,581,581,Named utility
+IA,18231,City of Stuart - (IA),799,0,0,799,799,Named utility
+IA,18446,T I P Rural Electric Coop,0,6247,0,6247,0,Named utility
+IA,19062,City of Traer - (IA),11,0,0,11,11,Named utility
+IA,19157,MiEnergy Cooperative,0,6446,0,6446,0,Named utility
+IA,19437,Western Iowa Power Coop,0,3894,0,3894,0,Named utility
+IA,19843,City of Villisca - (IA),591,0,0,591,591,Named utility
+IA,19865,City of Vinton - (IA),1,2211,0,2212,1,Named utility
+IA,20025,City of Wall Lake - (IA),435,0,0,435,435,Named utility
+IA,20214,Waverly Municipal Elec Utility - (IA),2094,2325,0,4419,2094,Named utility
+IA,20259,City of Webster City - (IA),1,3873,0,3874,1,Named utility
+IA,20379,Town of Westfield - (IA),71,0,0,71,71,Named utility
+IA,20380,City of West Liberty - (IA),1320,0,0,1320,1320,Named utility
+IA,20396,West Point Utility System,704,0,0,704,704,Named utility
+IA,20789,City of Wilton - (IA),1350,0,0,1350,1350,Named utility
+IA,20835,City of Winterset - (IA),2002,0,0,2002,2002,Named utility
+IA,20951,Woodbury County Rural E C A,0,3333,0,3333,0,Named utility
+IA,22646,"United Electric Coop, Inc - (MO)",0,528,0,528,0,Named utility
+IA,26765,Pella Cooperative Elec Assn,0,3134,0,3134,0,Named utility
+IA,40390,City of Buffalo - (IA),504,0,0,504,504,Named utility
+IA,49986,Southwest Iowa Rural Elec Coop,0,5677,0,5677,0,Named utility
+IA,99999,Adjustment 2025,0,0,31722,31722,31722,"EIA imputation, not a customer"
+ID,1956,City of Bonners Ferry (ID),2526,0,0,2526,2526,Named utility
+ID,2545,City of Burley - (ID),0,4302,0,4302,0,Named utility
+ID,3739,Clearwater Power Company,0,9924,0,9924,0,Named utility
+ID,6169,Fall River Rural Elec Coop Inc,0,15952,0,15952,0,Named utility
+ID,7084,City of Declo - (ID),116,0,0,116,116,Named utility
+ID,8532,City of Heyburn - (ID),0,1546,0,1546,0,Named utility
+ID,8699,Inland Power & Light Company,0,2172,3,2175,3,Named utility
+ID,9186,"Idaho County L&P Coop Assn, Inc",4244,0,0,4244,4244,Named utility
+ID,9187,City of Idaho Falls - (ID),0,29403,0,29403,0,Named utility
+ID,9191,Idaho Power Co,637,539160,235,540032,872,Named utility
+ID,10454,Kootenai Electric Cooperative,0,31704,0,31704,0,Named utility
+ID,11211,Lost River Electric Coop Inc,0,2004,0,2004,0,Named utility
+ID,11273,Lower Valley Energy Inc,0,1663,0,1663,0,Named utility
+ID,12692,"Missoula Electric Coop, Inc",0,44,0,44,0,Named utility
+ID,13758,"Northern Lights, Inc",18172,0,0,18172,18172,Named utility
+ID,14354,PacifiCorp,0,76640,72,76712,72,Named utility
+ID,16416,City of Rupert - (ID),0,2777,0,2777,0,Named utility
+ID,16565,Salmon River Electric Coop Inc,0,2426,0,2426,0,Named utility
+ID,17493,City of Soda Springs - (ID),1514,0,0,1514,1514,Named utility
+ID,19502,"United Electric Co-op, Inc - (ID)",0,5169,0,5169,0,Named utility
+ID,20169,Avista Corp,122495,3,32,122530,122527,Named utility
+ID,22814,Raft Rural Elec Coop Inc,0,1398,0,1398,0,Named utility
+ID,23586,"Vigilante Electric Coop, Inc",0,25,0,25,0,Named utility
+ID,99999,Adjustment 2025,0,0,7569,7569,7569,"EIA imputation, not a customer"
+IL,97,Adams Electric Coop,0,11451,0,11451,0,Named utility
+IL,229,City of Albany - (IL),500,0,0,500,500,Named utility
+IL,406,City of Altamont - (IL),1297,0,0,1297,1297,Named utility
+IL,1325,City of Batavia - (IL),10180,0,3,10183,10183,Named utility
+IL,2188,City of Breese - (IL),2155,91,0,2246,2155,Named utility
+IL,2634,City of Bushnell - (IL),1324,0,0,1324,1324,Named utility
+IL,2776,Cairo Public Utility Company,0,0,0,0,0,Named utility
+IL,3037,City of Carlyle - (IL),0,1695,0,1695,0,Named utility
+IL,3040,City of Carmi - (IL),0,2427,0,2427,0,Named utility
+IL,3153,City of Casey - (IL),965,413,0,1378,965,Named utility
+IL,3405,Village of Chatham - (IL),6147,0,0,6147,6147,Named utility
+IL,3726,Clay Electric Coop Inc - (IL),0,2979,0,2979,0,Named utility
+IL,3806,"Clinton County Elec Coop, Inc",0,5336,0,5336,0,Named utility
+IL,3931,Coles-Moultrie Electric Coop,0,12802,0,12802,0,Named utility
+IL,4110,Commonwealth Edison Co,0,3840253,3929,3844182,3929,Named utility
+IL,4362,Corn Belt Energy Corporation,34952,0,0,34952,34952,Named utility
+IL,5531,Enerstar Power Corp,5201,0,0,5201,5201,Named utility
+IL,5535,Egyptian Electric Coop Assn,13695,0,0,13695,13695,Named utility
+IL,5585,Eastern Illinois Elec Coop,0,11001,0,11001,0,Named utility
+IL,6141,City of Fairfield- (IL),0,2673,0,2673,0,Named utility
+IL,6192,City of Farmer City - (IL),953,0,0,953,953,Named utility
+IL,6417,City of Flora - (IL),0,2269,0,2269,0,Named utility
+IL,6764,Village of Freeburg - (IL),2039,0,0,2039,2039,Named utility
+IL,7095,City of Geneseo - (IL),3226,0,0,3226,3226,Named utility
+IL,7096,City of Geneva - (IL),8677,0,3,8680,8680,Named utility
+IL,7633,Village of Greenup - (IL),0,1239,0,1239,0,Named utility
+IL,8573,City of Highland - (IL),600,5492,0,6092,600,Named utility
+IL,8824,M J M Electric Cooperative Inc,0,9293,0,9293,0,Named utility
+IL,9209,Illinois Rural Electric Coop,0,10021,0,10021,0,Named utility
+IL,9750,"Jo-Carroll Energy, Inc",17275,0,3,17278,17278,Named utility
+IL,11736,City of Marshall - (IL),2297,609,0,2906,2297,Named utility
+IL,11790,City of Mascoutah - (IL),2326,1575,0,3901,2326,Named utility
+IL,12070,McDonough Power Coop,4482,0,0,4482,4482,Named utility
+IL,12167,City of McLeansboro - (IL),0,959,0,959,0,Named utility
+IL,12341,MidAmerican Energy Co,73345,0,0,73345,73345,Named utility
+IL,12388,City of Metropolis - (IL),3058,0,0,3058,3058,Named utility
+IL,12395,Menard Electric Coop,0,9036,0,9036,0,Named utility
+IL,12803,"Monroe County Elec Coop, Inc",0,7368,0,7368,0,Named utility
+IL,13032,Mt Carmel Public Utility Co,0,0,4630,4630,4630,Named utility
+IL,13208,City of Naperville - (IL),0,57225,0,57225,0,Named utility
+IL,13292,Norris Electric Coop,18163,0,0,18163,18163,Named utility
+IL,13560,City of Newton - (IL),1320,0,0,1320,1320,Named utility
+IL,13993,City of Oglesby - (IL),1795,594,0,2389,1795,Named utility
+IL,14840,City of Peru - (IL),0,4989,4,4993,4,Named utility
+IL,15388,City of Princeton - (IL),3801,0,0,3801,3801,Named utility
+IL,15686,Village of Rantoul - (IL),5549,0,0,5549,5549,Named utility
+IL,16092,Village of Riverton - (IL),1685,0,0,1685,1685,Named utility
+IL,16179,Rochelle Municipal Utilities - (IL),0,5993,11,6004,11,Named utility
+IL,16196,Rock Energy Cooperative,9565,0,0,9565,9565,Named utility
+IL,16198,City of Rock Falls - (IL),712,4103,0,4815,712,Named utility
+IL,16269,City of Roodhouse - (IL),0,809,0,809,0,Named utility
+IL,16420,Rural Electric Conven Coop - (IL),0,5518,0,5518,0,Named utility
+IL,16740,Scenic Rivers Energy Coop,0,12,0,12,0,Named utility
+IL,17040,"Shelby Electric Coop, Inc - (IL)",10391,0,2,10393,10393,Named utility
+IL,17585,"Southeastern IL Elec Coop, Inc",22607,0,0,22607,22607,Named utility
+IL,17631,Southern Illinois Elec Coop,0,10653,0,10653,0,Named utility
+IL,17697,Southwestern Electric Coop Inc - (IL),0,24414,0,24414,0,Named utility
+IL,17828,City of Springfield - (IL),60902,0,102,61004,61004,Named utility
+IL,17838,"Spoon River Electric Coop, Inc",4603,0,0,4603,4603,Named utility
+IL,17860,City of St Charles - (IL),0,0,14901,14901,14901,Named utility
+IL,18277,City of Sullivan - (IL),0,2639,0,2639,0,Named utility
+IL,18955,"Tri-County Electric Coop, Inc (IL)",0,16155,6,16161,6,Named utility
+IL,19528,University of Illinois,0,0,0,0,0,Named utility
+IL,20180,City of Waterloo - (IL),0,4662,0,4662,0,Named utility
+IL,20222,Wayne-White Counties Elec Coop,0,11792,0,11792,0,Named utility
+IL,20824,Village of Winnetka - (IL),0,241,0,241,0,Named utility
+IL,29296,Western Illinois Elec Coop,0,3445,0,3445,0,Named utility
+IL,40367,Village of Ladd - (IL),615,0,0,615,615,Named utility
+IL,56697,Ameren Illinois Company,0,1060870,802,1061672,802,Named utility
+IL,99999,Adjustment 2025,0,0,11445,11445,11445,"EIA imputation, not a customer"
+IN,157,Town of Advance - (IN),0,310,0,310,0,Named utility
+IN,261,AGC Division of APGI Inc,0,0,0,0,0,Named utility
+IN,636,City of Anderson - (IN),0,29600,0,29600,0,Named utility
+IN,789,Town of Argos,864,0,0,864,864,Named utility
+IN,994,City of Auburn - (IN),0,6826,0,6826,0,Named utility
+IN,1028,Town of Avilla - (IN),1092,0,0,1092,1092,Named utility
+IN,1208,Town of Bargersville - (IN),1,3302,0,3303,1,Named utility
+IN,1283,Bartholomew County Rural E M C,0,11493,0,11493,0,Named utility
+IN,1896,City of Bluffton - (IN),0,0,5003,5003,5003,Named utility
+IN,2192,Bremen Electric Light & Power Co,0,2017,0,2017,0,Named utility
+IN,2304,Town of Brookston - (IN),748,0,0,748,748,Named utility
+IN,3323,Town of Chalmers - (IN),0,304,0,304,0,Named utility
+IN,4007,City of Columbia City - (IN),0,5029,0,5029,0,Named utility
+IN,4429,City of Covington - (IN),1487,0,0,1487,1487,Named utility
+IN,4508,"Crawfordsville Elec, Lgt & Pwr",1264,7540,0,8804,1264,Named utility
+IN,4799,Darlington Light & Power Co,702,0,0,702,702,Named utility
+IN,4848,Daviess Martin County R E M C,0,8323,0,8323,0,Named utility
+IN,4960,Decatur County Rural E M C,0,8187,0,8187,0,Named utility
+IN,5394,Dubois Rural Electric Coop Inc,0,13481,3,13484,3,Named utility
+IN,5655,Edinburgh Municipal Utilities,522,2214,0,2736,522,Named utility
+IN,6276,Town of Ferdinand - (IN),708,717,0,1425,708,Named utility
+IN,6425,Flora Utilities,0,1108,0,1108,0,Named utility
+IN,6707,City of Frankfort - (IN),7810,0,0,7810,7810,Named utility
+IN,6848,Fulton County Rural E M C,0,4856,0,4856,0,Named utility
+IN,6907,City of Greendale,1931,0,0,1931,1931,Named utility
+IN,6970,City of Garrett,3108,0,0,3108,3108,Named utility
+IN,6993,City of Gas City - (IN),2913,0,0,2913,2913,Named utility
+IN,7627,City of Greenfield - (IN),6,12003,0,12009,6,Named utility
+IN,7907,City of Hagerstown - (IN),100,861,0,961,100,Named utility
+IN,8000,NineStar Connect,0,18751,0,18751,0,Named utility
+IN,8179,Harrison County Rural E M C,0,23474,8,23482,8,Named utility
+IN,8447,Hendricks County Rural E M C,0,38554,0,38554,0,Named utility
+IN,8466,Henry County Rural E M C,0,9491,0,9491,0,Named utility
+IN,9088,City of Huntingburg - (IN),3224,0,0,3224,3224,Named utility
+IN,9273,AES Indiana,2,471806,206,472014,208,Named utility
+IN,9324,Indiana Michigan Power Co,1432,425917,35,427384,1467,Named utility
+IN,9576,Jackson County Rural E M C - (IN),0,24354,0,24354,0,Named utility
+IN,9613,City of Lebanon - (IN),0,8328,0,8328,0,Named utility
+IN,9646,Town of Jamestown - (IN),483,0,0,483,483,Named utility
+IN,9665,Jasper County Rural E M C,0,8175,2,8177,2,Named utility
+IN,9666,Jay County Rural E M C,0,5304,0,5304,0,Named utility
+IN,9667,City of Jasper - (IN),0,6499,0,6499,0,Named utility
+IN,9778,Johnson County Rural E M C,13,29119,0,29132,13,Named utility
+IN,9999,Kankakee Valley Rural E M C,0,19027,0,19027,0,Named utility
+IN,10330,Town of Kingsford Heights,669,0,0,669,669,Named utility
+IN,10407,Town of Knightstown - (IN),0,1752,0,1752,0,Named utility
+IN,10448,Kosciusko County Rural E M C,0,17456,17,17473,17,Named utility
+IN,10562,Lagrange County Rural E M C,0,7116,0,7116,0,Named utility
+IN,10798,Lawrenceburg Municipal Utils,0,2972,0,2972,0,Named utility
+IN,10961,City of Lewisville - (IN),0,189,0,189,0,Named utility
+IN,11055,City of Linton - (IN),3167,0,0,3167,3167,Named utility
+IN,11142,City of Logansport - (IN),0,0,11507,11507,11507,Named utility
+IN,11767,Marshall County Rural E M C,0,6394,0,6394,0,Named utility
+IN,12377,Midwest Energy Cooperative - (MI),326,0,0,326,326,Named utility
+IN,12406,Miami-Cass County Rural E M C,0,5782,0,5782,0,Named utility
+IN,12674,City of Mishawaka,22528,2466,60,25054,22588,Named utility
+IN,12929,South Central Indiana REMC,0,35216,0,35216,0,Named utility
+IN,13423,Town of New Carlisle- (IN),851,0,0,851,851,Named utility
+IN,13566,Newton County Rural E M C,0,1235,0,1235,0,Named utility
+IN,13647,Noble County R E M C,0,11036,0,11036,0,Named utility
+IN,13756,Northern Indiana Pub Serv Co,433588,0,301,433889,433889,Named utility
+IN,13782,City of New Ross - (IN),0,192,0,192,0,Named utility
+IN,14160,Orange County Rural E M C,8245,0,0,8245,8245,Named utility
+IN,14471,Parke County Rural E M C,1,12534,0,12535,1,Named utility
+IN,14599,"Paulding-Putman Elec Coop, Inc",0,3965,0,3965,0,Named utility
+IN,14659,Town of Pendleton - (IN),0,3022,0,3022,0,Named utility
+IN,14839,City of Peru - (IN),0,8847,0,8847,0,Named utility
+IN,15116,Town of Pittsboro - (IN),728,0,0,728,728,Named utility
+IN,15470,"Duke Energy Indiana, LLC",342,823475,1632,825449,1974,Named utility
+IN,15860,City of Rensselaer - (IN),371,2322,0,2693,371,Named utility
+IN,15989,City of Richmond - (IN),3065,13263,5,16333,3070,Named utility
+IN,16068,City of Rising Sun - (IN),981,364,0,1345,981,Named utility
+IN,16219,Town of Rockville - (IN),1628,0,0,1628,1628,Named utility
+IN,16830,City of Scottsburg - (IN),0,3047,0,3047,0,Named utility
+IN,17038,RushShelby Energy,0,14746,0,14746,0,Named utility
+IN,17599,Southeastern Indiana R E M C,26271,0,0,26271,26271,Named utility
+IN,17633,Southern Indiana Gas & Elec Co,0,147204,0,147204,0,Named utility
+IN,17790,Town of Spiceland - (IN),508,0,0,508,508,Named utility
+IN,18100,Steuben County Rural E M C,0,9193,0,9193,0,Named utility
+IN,18250,Town of Straughn - (IN),0,133,0,133,0,Named utility
+IN,18538,City of Tell City - (IN),0,3565,0,3565,0,Named utility
+IN,18940,Tipmont Rural Elec Member Corp,0,29540,0,29540,0,Named utility
+IN,18942,Tipton Municipal Electric Util,0,3430,0,3430,0,Named utility
+IN,19227,City of Troy - (IN),252,0,0,252,252,Named utility
+IN,19445,"Southern Indiana R E C, Inc",0,8957,0,8957,0,Named utility
+IN,19667,Utilities Dist-Western IN REMC,0,19046,3,19049,3,Named utility
+IN,20021,Town of Walkerton - (IN),178,1166,0,1344,178,Named utility
+IN,20111,Warren County Rural E M C,0,3855,0,3855,0,Named utility
+IN,20122,Town of Warren - (IN),748,0,0,748,748,Named utility
+IN,20139,City of Washington - (IN),6875,0,0,6875,6875,Named utility
+IN,20216,Whitewater Valley Rural EMC,0,12035,0,12035,0,Named utility
+IN,20226,City of Waynetown - (IN),472,0,0,472,472,Named utility
+IN,20603,Northeastern Rural E M C,0,31034,0,31034,0,Named utility
+IN,20730,City of Williamsport - (IN),840,0,0,840,840,Named utility
+IN,20792,Town of Winamac - (IN),1885,0,0,1885,1885,Named utility
+IN,22822,Clark County Rural E M C - (IN),0,27707,0,27707,0,Named utility
+IN,24753,Boone County Rural EMC,0,19224,0,19224,0,Named utility
+IN,25295,Western Indiana Energy REMC,0,15012,0,15012,0,Named utility
+IN,27599,Carroll-White REMC,0,14853,0,14853,0,Named utility
+IN,59505,Heartland REMC,0,18144,0,18144,0,Named utility
+IN,99999,Adjustment 2025,0,0,14224,14224,14224,"EIA imputation, not a customer"
+KS,296,"Alfalfa Electric Coop, Inc",0,203,0,203,0,Named utility
+KS,701,City of Anthony - (KS),1507,0,0,1507,1507,Named utility
+KS,998,City of Augusta - (KS),2718,1256,0,3974,2718,Named utility
+KS,1148,City of Baldwin City- (KS),0,1800,0,1800,0,Named utility
+KS,1525,City of Beloit - (KS),1801,0,0,1801,1801,Named utility
+KS,2270,City of Bronson,113,0,0,113,113,Named utility
+KS,2354,Brown-Atchison E C A Inc,0,2680,0,2680,0,Named utility
+KS,2547,City of Burlingame - (KS),591,0,0,591,591,Named utility
+KS,2551,City of Burlington - (KS),0,1323,0,1323,0,Named utility
+KS,2641,"Butler Rural El Coop Assn, Inc - (KS)",0,6921,0,6921,0,Named utility
+KS,2774,CMS Electric Coop Inc,3221,0,0,3221,3221,Named utility
+KS,2961,"Caney Valley El Coop Assn, Inc",0,3512,0,3512,0,Named utility
+KS,3355,City of Chanute (KS),0,0,4553,4553,4553,Named utility
+KS,3366,City of Chapman - (KS),588,0,0,588,588,Named utility
+KS,3535,City of Cimarron - (KS),937,0,0,937,937,Named utility
+KS,3892,City of Coffeyville - (KS),0,4717,0,4717,0,Named utility
+KS,3913,City of Colby - (KS),2420,0,0,2420,2420,Named utility
+KS,4704,"DS&O Electric Cooperative, Inc.",0,7339,0,7339,0,Named utility
+KS,5154,City of Dighton - (KS),657,0,0,657,657,Named utility
+KS,5334,"Doniphan Elec Coop Assn, Inc",0,1402,0,1402,0,Named utility
+KS,5802,City of Ellinwood - (KS),0,1057,0,1057,0,Named utility
+KS,5860,Empire District Electric Co,0,8717,17,8734,17,Named utility
+KS,5919,City of Enterprise - (KS),360,0,0,360,360,Named utility
+KS,5957,City of Erie - (KS),0,472,0,472,0,Named utility
+KS,6019,City of Eudora - (KS),0,2529,0,2529,0,Named utility
+KS,6431,"Flint Hills Rural E C A, Inc",0,5868,0,5868,0,Named utility
+KS,6762,City of Fredonia - (KS),0,0,0,0,0,Named utility
+KS,6941,City of Garden City,0,10458,0,10458,0,Named utility
+KS,6949,City of Gardner - (KS),0,10180,0,10180,0,Named utility
+KS,7257,City of Girard - (KS),1304,0,0,1304,1304,Named utility
+KS,7374,City of Goodland - (KS),2214,0,0,2214,2214,Named utility
+KS,8279,City of Haven - (KS),0,554,0,554,0,Named utility
+KS,8599,City of Hill City -(KS),782,0,0,782,782,Named utility
+KS,8629,City of Hillsboro - (KS),1155,0,0,1155,1155,Named utility
+KS,8703,City of Hoisington - (KS),1355,0,0,1355,1355,Named utility
+KS,8871,City of Horton - (KS),870,0,0,870,870,Named utility
+KS,9541,City of Iuka - (KS),85,0,0,85,85,Named utility
+KS,9732,City of Jetmore -(KS),444,0,0,444,444,Named utility
+KS,9996,City of Kansas City - (KS),0,61590,513,62103,513,Named utility
+KS,10000,Evergy Metro,0,259423,5,259428,5,Named utility
+KS,10005,"Evergy Kansas South, Inc",0,311788,29,311817,29,Named utility
+KS,10019,FreeState Electric Coop,0,17654,0,17654,0,Named utility
+KS,10321,City of Kingman - (KS),0,1548,0,1548,0,Named utility
+KS,10559,City of La Crosse - (KS),681,0,0,681,681,Named utility
+KS,10628,City of Lakin - (KS),875,0,0,875,875,Named utility
+KS,10713,City of Larned - (KS),2080,0,0,2080,2080,Named utility
+KS,10728,"Lane-Scott Electric Coop, Inc",0,2260,0,2260,0,Named utility
+KS,11040,City of Lindsborg - (KS),0,1505,0,1505,0,Named utility
+KS,11207,City of Muscotah,91,0,0,91,91,Named utility
+KS,11572,City of Mankato - (KS),473,0,0,473,473,Named utility
+KS,12208,City of McPherson - (KS),0,7462,0,7462,0,Named utility
+KS,12524,Midwest Energy Inc - (KS),0,29779,0,29779,0,Named utility
+KS,13029,City of Moundridge - (KS),93,0,0,93,93,Named utility
+KS,13035,City of Mount Hope - (KS),0,415,0,415,0,Named utility
+KS,13095,City of Mulvane - (KS),0,2569,0,2569,0,Named utility
+KS,13380,City of Neodesha - (KS),0,1214,0,1214,0,Named utility
+KS,13386,"Nemaha-Marshall E C A, Inc",0,3408,0,3408,0,Named utility
+KS,13570,Ninnescah Rural E C A Inc,0,2811,0,2811,0,Named utility
+KS,13799,Prairie Land Electric Coop Inc,0,13245,0,13245,0,Named utility
+KS,13819,City of Norton,700,0,0,700,700,Named utility
+KS,13948,City of Oberlin - (KS),966,0,0,966,966,Named utility
+KS,14199,City of Osage City - (KS),1526,0,0,1526,1526,Named utility
+KS,14203,City of Osawatomie - (KS),0,1806,0,1806,0,Named utility
+KS,14229,City of Ottawa - (KS),0,5225,0,5225,0,Named utility
+KS,14276,City of Oxford - (KS),489,0,0,489,489,Named utility
+KS,15073,"Pioneer Electric Coop, Inc - (KS)",0,5038,1,5039,1,Named utility
+KS,15201,City of Pomona - (KS),0,463,0,463,0,Named utility
+KS,15321,City of Pratt- (KS),2500,1064,0,3564,2500,Named utility
+KS,15336,City of Prescott - (KS),119,0,0,119,119,Named utility
+KS,16267,Rolling Hills Electric Coop,0,9154,0,9154,0,Named utility
+KS,16440,City of Russell - (KS),1005,1466,0,2471,1005,Named utility
+KS,16834,City of Scranton - (KS),310,0,0,310,310,Named utility
+KS,16854,"Heartland Rural Elec Coop, Inc",0,9856,0,9856,0,Named utility
+KS,16920,Sedgwick County El Coop Assn Inc,0,7213,0,7213,0,Named utility
+KS,16922,City of Seneca - (KS),1009,0,0,1009,1009,Named utility
+KS,17872,City of St Francis - (KS),745,0,0,745,745,Named utility
+KS,17879,City of St. John - (KS),0,645,0,645,0,Named utility
+KS,18137,City of Stockton - (KS),685,0,0,685,685,Named utility
+KS,18316,"Sumner-Cowley Elec Coop, Inc",0,3362,0,3362,0,Named utility
+KS,18962,Twin Valley Electric Coop Inc,0,2193,0,2193,0,Named utility
+KS,19160,"Tri-County Electric Coop, Inc (OK)",0,1110,0,1110,0,Named utility
+KS,19820,Victory Electric Coop Assn Inc,0,14374,0,14374,0,Named utility
+KS,20069,City of Wamego - (KS),2160,0,0,2160,2160,Named utility
+KS,20189,City of Waterville - (KS),0,325,0,325,0,Named utility
+KS,20476,Western Coop Electric Assn Inc,0,5800,0,5800,0,Named utility
+KS,20510,"Wheatland Electric Coop, Inc",0,20109,0,20109,0,Named utility
+KS,20813,City of Winfield - (KS),2,6295,2,6299,4,Named utility
+KS,22500,"Evergy Kansas Central, Inc",0,349421,55,349476,55,Named utility
+KS,23826,Bluestem Electric Coop Inc,0,5939,0,5939,0,Named utility
+KS,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+KS,40208,"Ark Valley Elec Coop Assn, Inc",0,4276,0,4276,0,Named utility
+KS,60839,Southern Pioneer Electric Company,0,12608,1,12609,1,Named utility
+KS,63286,"4 Rivers Electric Cooperative, Inc.",0,8709,0,8709,0,Named utility
+KS,99999,Adjustment 2025,0,0,46670,46670,46670,"EIA imputation, not a customer"
+KY,690,City of Bardstown - (KY),0,3445,0,3445,0,Named utility
+KY,1205,City of Bardwell - (KY),375,0,0,375,375,Named utility
+KY,1582,City of Benton - (KY),0,1891,0,1891,0,Named utility
+KY,1708,Big Sandy Rural Elec Coop Corp,11521,0,0,11521,11521,Named utility
+KY,1886,Blue Grass Energy Coop Corp,0,61870,0,61870,0,Named utility
+KY,2056,City of Bowling Green - (KY),1,27430,2,27433,3,Named utility
+KY,3687,Clark Energy Coop Inc - (KY),0,26315,0,26315,0,Named utility
+KY,4622,"Cumberland Valley Electric, Inc.",0,22506,0,22506,0,Named utility
+KY,6178,City of Falmouth - (KY),844,0,0,844,844,Named utility
+KY,6194,Farmers Rural Electric Coop Corp - (KY),0,25107,2,25109,2,Named utility
+KY,6442,Fleming-Mason Energy Coop Inc,0,23845,0,23845,0,Named utility
+KY,6708,City of Frankfort - (KY),0,17258,0,17258,0,Named utility
+KY,6718,City of Franklin - (KY),0,4621,0,4621,0,Named utility
+KY,6840,City of Fulton - (KY),2,1193,0,1195,2,Named utility
+KY,7174,Gibson Electric Members Corp,0,2531,0,2531,0,Named utility
+KY,7270,City of Glasgow - (KY),0,5675,0,5675,0,Named utility
+KY,7558,Grayson Rural Electric Coop Corp,0,14471,0,14471,0,Named utility
+KY,8449,Henderson City Utility Comm,0,10335,0,10335,0,Named utility
+KY,8548,City of Hickman,813,0,0,813,813,Named utility
+KY,8846,City of Hopkinsville,0,9751,9,9760,9,Named utility
+KY,9292,Inter County Energy Coop Corp - (KY),0,26993,0,26993,0,Named utility
+KY,9575,Jackson Energy Coop Corp - (KY),0,49590,0,49590,0,Named utility
+KY,9605,Jackson Purchase Energy Corporation,0,23989,0,23989,0,Named utility
+KY,9697,City of Jellico,0,1755,0,1755,0,Named utility
+KY,9964,Kenergy Corp,0,47514,0,47514,0,Named utility
+KY,10171,Kentucky Utilities Co,378,432552,23463,456393,23841,Named utility
+KY,11011,Licking Valley Rural E C C,0,16861,0,16861,0,Named utility
+KY,11249,Louisville Gas & Electric Co,465,369685,22931,393081,23396,Named utility
+KY,11488,Madisonville Municipal Utils,0,6923,0,6923,0,Named utility
+KY,11871,City of Mayfield Plant Board,0,4377,0,4377,0,Named utility
+KY,12243,Meade County Rural E C C,0,29572,0,29572,0,Named utility
+KY,13138,City of Murray - (KY),0,6187,0,6187,0,Named utility
+KY,13577,City of Nicholasville - (KY),1582,4808,0,6390,1582,Named utility
+KY,13651,Nolin Rural Electric Coop Corp,0,36631,0,36631,0,Named utility
+KY,14103,City of Olive Hill - (KY),946,64,0,1010,946,Named utility
+KY,14251,Owen Electric Coop Inc,0,65036,33,65069,33,Named utility
+KY,14268,City of Owensboro - (KY),5165,0,18617,23782,23782,Named utility
+KY,14371,City of Paducah - (KY),0,18967,0,18967,0,Named utility
+KY,14459,City of Paris - (KY),3236,0,0,3236,3236,Named utility
+KY,14724,Pennyrile Rural Electric Coop,9793,30911,0,40704,9793,Named utility
+KY,15386,City of Princeton - (KY),2849,0,0,2849,2849,Named utility
+KY,16459,City of Russellville - (KY),0,3098,0,3098,0,Named utility
+KY,16587,Salt River Electric Coop Corp,0,54002,0,54002,0,Named utility
+KY,17044,"Shelby Energy Coop, Inc - (KY)",0,17245,0,17245,0,Named utility
+KY,17564,South Kentucky Rural E C C,0,65346,0,65346,0,Named utility
+KY,18498,Taylor County Rural E C C,0,24888,0,24888,0,Named utility
+KY,18642,Tennessee Valley Authority,0,0,0,0,0,Named utility
+KY,19162,Tri-County Elec Member Corp (TN),0,20632,0,20632,0,Named utility
+KY,19446,Duke Energy Kentucky,37,143346,225,143608,262,Named utility
+KY,19716,City of Vanceburg,0,2239,0,2239,0,Named utility
+KY,20130,Warren Rural Elec Coop Corp,0,62893,0,62893,0,Named utility
+KY,20377,West Kentucky Rural E C C,0,32248,0,32248,0,Named utility
+KY,20731,Williamstown Utility Comm,0,1369,0,1369,0,Named utility
+KY,22053,Kentucky Power Co,130269,0,82,130351,130351,Named utility
+KY,49998,City of Berea Municipal Utility,4698,0,0,4698,4698,Named utility
+KY,99999,Adjustment 2025,0,0,8700,8700,8700,"EIA imputation, not a customer"
+LA,298,City of Alexandria - (LA),6485,0,12389,18874,18874,Named utility
+LA,1458,"Beauregard Electric Coop, Inc",0,40452,0,40452,0,Named utility
+LA,3265,Cleco Power LLC,0,252816,53,252869,53,Named utility
+LA,3641,"Claiborne Electric Coop, Inc",0,21353,1,21354,1,Named utility
+LA,4153,"Concordia Electric Coop, Inc",0,11749,0,11749,0,Named utility
+LA,5202,Dixie Electric Membership Corp - (LA),0,111329,0,111329,0,Named utility
+LA,8884,Terrebonne Parish Consol Gov't,0,0,11403,11403,11403,Named utility
+LA,9096,City of Lafayette - (LA),0,60320,314,60634,314,Named utility
+LA,9682,"Jefferson Davis Elec Coop, Inc",323,0,9020,9343,9343,Named utility
+LA,11241,Entergy Louisiana LLC,187,983720,7198,991105,7385,Named utility
+LA,12625,City of Minden - (LA),0,5125,0,5125,0,Named utility
+LA,12927,Morgan City - (LA),5107,0,0,5107,5107,Named utility
+LA,13228,City of Natchitoches,0,0,7196,7196,7196,Named utility
+LA,13478,"Entergy New Orleans, LLC",23,199158,766,199947,789,Named utility
+LA,13783,Northeast Louisiana Power Coop Inc.,0,11593,0,11593,0,Named utility
+LA,14424,"Panola-Harrison Elec Coop, Inc",8374,0,25,8399,8399,Named utility
+LA,15175,Pointe Coupee Elec Member Corp,0,8254,0,8254,0,Named utility
+LA,16463,City of Ruston - (LA),0,10021,0,10021,0,Named utility
+LA,17565,South Louisiana Elec Coop Assn,0,0,17335,17335,17335,Named utility
+LA,17684,Southwest Louisiana E M C,13,109827,0,109840,13,Named utility
+LA,17698,Southwestern Electric Power Co,90,207358,99,207547,189,Named utility
+LA,17889,City of St Martinville - (LA),218,2301,0,2519,218,Named utility
+LA,20343,Town of Welsh - (LA),1549,0,0,1549,1549,Named utility
+LA,21567,"Washington-St Tammany E C, Inc",51187,0,0,51187,51187,Named utility
+LA,30856,City of Winnfield - (LA),1977,0,0,1977,1977,Named utility
+LA,99999,Adjustment 2025,0,0,22394,22394,22394,"EIA imputation, not a customer"
+MA,902,Town of Ashburnham - (MA),3007,0,0,3007,3007,Named utility
+MA,1523,Town of Belmont - (MA),0,11014,0,11014,0,Named utility
+MA,2086,Town of Boylston - (MA),2319,0,0,2319,2319,Named utility
+MA,2144,Town of Braintree - (MA),0,14090,0,14090,0,Named utility
+MA,3447,Town of Chester,656,0,0,656,656,Named utility
+MA,3477,City of Chicopee - (MA),0,22603,628,23231,628,Named utility
+MA,4147,Town of Concord - (MA),0,7511,0,7511,0,Named utility
+MA,5480,Town of Danvers,11664,0,13,11677,11677,Named utility
+MA,6374,Fitchburg Gas & Elec Light Co,33,26809,0,26842,33,Named utility
+MA,7130,Town of Georgetown - (MA),1367,1750,0,3117,1367,Named utility
+MA,7715,Town of Groton - (MA),0,4726,0,4726,0,Named utility
+MA,7723,Town of Groveland - (MA),0,2707,0,2707,0,Named utility
+MA,8715,Town of Holden - (MA),7922,0,0,7922,7922,Named utility
+MA,8774,City of Holyoke - (MA),4937,10416,3,15356,4940,Named utility
+MA,8796,City of Hingham - (MA),9368,0,0,9368,9368,Named utility
+MA,8797,Hull Municipal Light Plant - (MA),0,5912,0,5912,0,Named utility
+MA,8973,Town of Hudson - (MA),0,11576,6,11582,6,Named utility
+MA,9442,Town of Ipswich - (MA),0,6206,0,6206,0,Named utility
+MA,11085,Town of Littleton - (MA),0,6762,0,6762,0,Named utility
+MA,11586,Town of Mansfield - (MA),9398,0,8,9406,9406,Named utility
+MA,11624,Town of Marblehead - (MA),0,10172,0,10172,0,Named utility
+MA,11804,Massachusetts Electric Co,888570,376334,25534,1290438,914104,Named utility
+MA,12296,Town of Merrimac - (MA),0,2860,0,2860,0,Named utility
+MA,12473,Town of Middleborough - (MA),11,14967,2,14980,13,Named utility
+MA,12477,Town of Middleton - (MA),3345,0,0,3345,3345,Named utility
+MA,13206,Nantucket Electric Co,9476,4040,20,13536,9496,Named utility
+MA,13679,Town of North Attleborough - (MA),6,12644,0,12650,6,Named utility
+MA,13839,City of Norwood - (MA),0,13681,0,13681,0,Named utility
+MA,14585,Town of Paxton - (MA),6,1794,0,1800,6,Named utility
+MA,14605,City of Peabody - (MA),0,22697,0,22697,0,Named utility
+MA,15371,Town of Princeton - (MA),1530,0,0,1530,1530,Named utility
+MA,15748,Town of Reading - (MA),27007,760,0,27767,27007,Named utility
+MA,16377,Town of Rowley - (MA),2610,0,0,2610,2610,Named utility
+MA,16438,City of Russell - (MA),435,0,0,435,435,Named utility
+MA,17127,Town of Shrewsbury - (MA),2834,12182,0,15016,2834,Named utility
+MA,17560,Town of South Hadley - (MA),1,7138,0,7139,1,Named utility
+MA,18087,Town of Sterling - (MA),0,3719,0,3719,0,Named utility
+MA,18488,City of Taunton - (MA),0,0,34952,34952,34952,Named utility
+MA,18546,Town of Templeton - (MA),0,3332,0,3332,0,Named utility
+MA,19979,Town of Wakefield - (MA),12462,0,0,12462,12462,Named utility
+MA,20310,Town of Wellesley - (MA),9338,0,0,9338,9338,Named utility
+MA,20326,Town of West Boylston - (MA),3208,0,0,3208,3208,Named utility
+MA,20481,City of Westfield - (MA),0,16338,48,16386,48,Named utility
+MA,54913,NSTAR Electric Company,1240609,0,241513,1482122,1482122,Named utility
+MA,99999,Adjustment 2025,0,0,1142,1142,1142,"EIA imputation, not a customer"
+MD,84,A & N Electric Coop,0,226,0,226,0,Named utility
+MD,1167,Baltimore Gas & Electric Co,23584,1214908,0,1238492,23584,Named utility
+MD,1615,Town of Berlin - (MD),53,1173,0,1226,53,Named utility
+MD,3503,"Choptank Electric Cooperative, Inc",0,50917,64,50981,64,Named utility
+MD,5027,Delmarva Power,0,188195,601,188796,601,Named utility
+MD,5625,Easton Utilities Comm,8884,0,0,8884,8884,Named utility
+MD,7908,Hagerstown Light Department,0,2886,11997,14883,11997,Named utility
+MD,15263,The Potomac Edison Company,50848,0,209333,260181,260181,Named utility
+MD,15270,Potomac Electric Power Co,0,561958,1319,563277,1319,Named utility
+MD,17637,Southern Maryland Elec Coop Inc,185,163799,152,164136,337,Named utility
+MD,18901,Thurmont Municipal Light Co,2521,0,0,2521,2521,Named utility
+MD,20729,Town of Williamsport - (MD),861,0,0,861,861,Named utility
+MD,99999,Adjustment 2025,0,0,1131,1131,1131,"EIA imputation, not a customer"
+ME,1179,Versant Power,0,137788,361,138149,361,Named utility
+ME,3266,Central Maine Power Co,0,597123,2822,599945,2822,Named utility
+ME,5609,Eastern Maine Electric Coop,70,10738,0,10808,70,Named utility
+ME,8780,"Fox Islands Electric Coop, Inc",0,1791,0,1791,0,Named utility
+ME,8883,Houlton Water Company,0,0,3907,3907,3907,Named utility
+ME,10144,Kennebunk Light & Power Dist,0,6722,1,6723,1,Named utility
+ME,11477,Town of Madison - (ME),0,0,2413,2413,2413,Named utility
+ME,99999,Adjustment 2025,0,0,1286,1286,1286,"EIA imputation, not a customer"
+MI,305,Alger-Delta Coop Electric Assn,27,9821,0,9848,27,Named utility
+MI,392,Alpena Power Co,13754,0,0,13754,13754,Named utility
+MI,1196,Village of Baraga - (MI),0,557,0,557,0,Named utility
+MI,1366,City of Bay City - (MI),0,17994,0,17994,0,Named utility
+MI,1367,"Bayfield Electric Coop, Inc",0,67,0,67,0,Named utility
+MI,3384,City of Charlevoix - (MI),0,3679,0,3679,0,Named utility
+MI,3415,Village of Chelsea - (MI),0,633,0,633,0,Named utility
+MI,3436,Cherryland Electric Coop Inc,0,37005,0,37005,0,Named utility
+MI,3813,Village of Clinton - (MI),1230,0,0,1230,1230,Named utility
+MI,3828,Cloverland Electric Co-op,36154,0,0,36154,36154,Named utility
+MI,3915,Coldwater Board of Public Util,0,6420,0,6420,0,Named utility
+MI,4254,Consumers Energy Co - (MI),0,1668310,8685,1676995,8685,Named utility
+MI,4562,City of Croswell - (MI),0,1065,0,1065,0,Named utility
+MI,4604,City of Crystal Falls - (MI),0,1462,0,1462,0,Named utility
+MI,5109,DTE Electric Company,0,2382599,7755,2390354,7755,Named utility
+MI,5343,City of Dowagiac,2228,0,0,2228,2228,Named utility
+MI,5630,City of Eaton Rapids - (MI),0,2864,0,2864,0,Named utility
+MI,7265,City of Gladstone,0,2766,0,2766,0,Named utility
+MI,7483,City of Grand Haven - (MI),0,13290,0,13290,0,Named utility
+MI,8083,City of Harbor Springs - (MI),0,0,0,0,0,Named utility
+MI,8205,City of Hart Hydro - (MI),0,1095,0,1095,0,Named utility
+MI,8631,Hillsdale Board of Public Wks,0,5290,0,5290,0,Named utility
+MI,8723,City of Holland - (MI),0,27409,16,27425,16,Named utility
+MI,9324,Indiana Michigan Power Co,467,112978,2,113447,469,Named utility
+MI,10508,Village of L'Anse - (MI),0,1342,0,1342,0,Named utility
+MI,10704,City of Lansing - (MI),0,88740,107,88847,107,Named utility
+MI,11268,City of Lowell - (MI),0,2746,0,2746,0,Named utility
+MI,11701,City of Marquette - (MI),0,15202,0,15202,0,Named utility
+MI,12377,Midwest Energy Cooperative - (MI),30166,0,0,30166,30166,Named utility
+MI,13352,City of Negaunee,657,1325,0,1982,657,Named utility
+MI,13604,City of Niles - (MI),233,5775,0,6008,233,Named utility
+MI,13780,Northern States Power Co,90,7651,0,7741,90,Named utility
+MI,13826,City of Norway - (MI),0,1736,142,1878,142,Named utility
+MI,14156,Ontonagon County R E A,9,4803,0,4812,9,Named utility
+MI,14581,Village of Paw Paw - (MI),1492,0,0,1492,1492,Named utility
+MI,14867,City of Petoskey - (MI),145,0,0,145,145,Named utility
+MI,15246,City of Portland - (MI),0,2239,0,2239,0,Named utility
+MI,15340,Presque Isle Elec & Gas Coop,0,31731,788,32519,788,Named utility
+MI,17886,City of St Louis - (MI),1711,0,0,1711,1711,Named utility
+MI,18074,City of Stephenson - (MI),401,0,0,401,401,Named utility
+MI,18252,City of Sturgis - (MI),0,6112,0,6112,0,Named utility
+MI,18895,Thumb Electric Coop of Mich,0,12972,0,12972,0,Named utility
+MI,19125,City of Traverse City - (MI),0,10097,0,10097,0,Named utility
+MI,19396,Tri-County Electric Coop (MI),0,23136,0,23136,0,Named utility
+MI,19432,Village of Union City - (MI),1310,0,0,1310,1310,Named utility
+MI,19578,Upper Peninsula Power Company,0,51944,264,52208,264,Named utility
+MI,21048,Wyandotte Municipal Serv Comm - (MI),0,11791,0,11791,0,Named utility
+MI,21158,City of Zeeland - (MI),0,6049,9,6058,9,Named utility
+MI,24558,City of Escanaba,1281,4164,0,5445,1281,Named utility
+MI,38084,Great Lakes Energy Coop,0,123277,0,123277,0,Named utility
+MI,60631,Upper Michigan Energy Resources Corp.,22,33857,0,33879,22,Named utility
+MI,99999,Adjustment 2025,0,0,27312,27312,27312,"EIA imputation, not a customer"
+MN,87,City of Ada - (MN),910,0,0,910,910,Named utility
+MN,150,Adrian Public Utilities Comm,0,553,0,553,0,Named utility
+MN,155,Agralite Electric Coop,0,4348,0,4348,0,Named utility
+MN,174,Aitkin Public Utilities Comm,0,1539,0,1539,0,Named utility
+MN,295,City of Alexandria - (MN),0,8871,0,8871,0,Named utility
+MN,689,Connexus Energy,0,135823,259,136082,259,Named utility
+MN,691,City of Anoka,7306,4318,0,11624,7306,Named utility
+MN,828,City of Arlington - (MN),990,0,0,990,990,Named utility
+MN,887,"Arrowhead Electric Coop, Inc",1,5675,0,5676,1,Named utility
+MN,1009,City of Austin - (MN),7,10813,0,10820,7,Named utility
+MN,1101,Bagley Public Utilities Comm,869,0,0,869,869,Named utility
+MN,1233,City of Barnesville - (MN),44,1332,0,1376,44,Named utility
+MN,1529,"Beltrami Electric Coop, Inc",0,28245,0,28245,0,Named utility
+MN,1573,City of Benson - (MN),609,1197,0,1806,609,Named utility
+MN,1753,City of Biwabik - (MN),1,517,0,518,1,Named utility
+MN,1871,City of Blooming Prairie - (MN),631,0,0,631,631,Named utility
+MN,1883,Blue Earth Light & Water,1591,0,0,1591,1591,Named utility
+MN,1884,BENCO Electric Cooperative,0,18499,1,18500,1,Named utility
+MN,2138,Brainerd Public Utilities,0,7014,0,7014,0,Named utility
+MN,2206,City of Brewster - (MN),226,0,0,226,226,Named utility
+MN,2316,Brown County Rural Elec Assn,0,2977,0,2977,0,Named utility
+MN,2412,City of Brownton - (MN),0,365,0,365,0,Named utility
+MN,2485,City of Buffalo - (MN),0,5537,0,5537,0,Named utility
+MN,2491,City of Buhl - (MN),472,0,0,472,472,Named utility
+MN,2810,City of Caledonia - (MN),1369,0,0,1369,1369,Named utility
+MN,3356,City of Ceylon - (MN),0,205,0,205,0,Named utility
+MN,3400,City of Chaska - (MN),0,11193,1,11194,1,Named utility
+MN,3764,Clearwater-Polk Elec Coop Inc,0,6070,0,6070,0,Named utility
+MN,4346,Cooperative Light & Power,0,7509,0,7509,0,Named utility
+MN,4577,Crow Wing Cooperative Power & Light Comp,0,58976,0,58976,0,Named utility
+MN,5015,Delano Municipal Utilities (MN),0,3105,0,3105,0,Named utility
+MN,5111,City of Detroit Lakes - (MN),0,6542,0,6542,0,Named utility
+MN,5574,East Central Energy,0,55794,45,55839,45,Named utility
+MN,5575,City of East Grand Forks - (MN),0,3953,0,3953,0,Named utility
+MN,5692,City of Eitzen - (MN),0,175,0,175,0,Named utility
+MN,5732,City of Elbow Lake - (MN),0,673,0,673,0,Named utility
+MN,5773,City of Elk River,111,11824,0,11935,111,Named utility
+MN,5841,City of Ely - (MN),0,1972,0,1972,0,Named utility
+MN,6138,City of Fairfax - (MN),600,0,0,600,600,Named utility
+MN,6151,Fairmont Public Utilities Comm,4,4775,0,4779,4,Named utility
+MN,6258,Federated Rural Electric Assn,0,5733,0,5733,0,Named utility
+MN,6627,City of Fosston - (MN),581,0,0,581,581,Named utility
+MN,6782,Freeborn Mower Electric Cooperative,0,18350,7,18357,7,Named utility
+MN,7292,Glencoe Light & Power Comm,0,2589,0,2589,0,Named utility
+MN,7460,Goodhue County Coop Elec Assn,0,6379,0,6379,0,Named utility
+MN,7487,City of Grand Marais - (MN),0,1441,0,1441,0,Named utility
+MN,7489,Grand Rapids Public Util Comm,0,6404,0,6404,0,Named utility
+MN,7494,City of Granite Falls - (MN),1323,0,0,1323,1323,Named utility
+MN,7732,City of Grove City,347,0,0,347,347,Named utility
+MN,7870,H-D Electric Coop Inc,0,7,0,7,0,Named utility
+MN,8131,City of Harmony - (MN),441,124,0,565,441,Named utility
+MN,8307,Hawley Public Utilities Comm,977,0,0,977,977,Named utility
+MN,8319,Heartland Power Coop,0,65,0,65,0,Named utility
+MN,8459,City of Henning - (MN),392,0,0,392,392,Named utility
+MN,9130,Hutchinson Utilities Comm,0,6731,0,6731,0,Named utility
+MN,9475,Itasca-Mantrap Co-op Electrical Assn,0,15480,13,15493,13,Named utility
+MN,9599,City of Jackson - (MN),0,1677,0,1677,0,Named utility
+MN,9650,City of Janesville - (MN),1,1063,0,1064,1,Named utility
+MN,9991,Kandiyohi Power Coop,0,10207,0,10207,0,Named utility
+MN,10037,City of Kasota - (MN),342,0,0,342,342,Named utility
+MN,10040,City of Kasson,2,2605,0,2607,2,Named utility
+MN,10179,Kenyon Municipal Utilities - (MN),909,0,0,909,909,Named utility
+MN,10595,City of Lake City - (MN),1118,2160,0,3278,1118,Named utility
+MN,10596,City of Lake Crystal - (MN),0,1080,0,1080,0,Named utility
+MN,10618,Lake Region Electric Cooperative - (MN),0,34217,0,34217,0,Named utility
+MN,10685,Lanesboro Public Utility Comm,0,449,0,449,0,Named utility
+MN,10697,Lake Country Power,0,47386,0,47386,0,Named utility
+MN,10814,City of Le Sueur - (MN),0,1975,0,1975,0,Named utility
+MN,11064,Litchfield Public Utilities,2904,0,0,2904,2904,Named utility
+MN,11332,City of Luverne - (MN),0,2146,0,2146,0,Named utility
+MN,11345,"Lyon Electric Cooperative, Inc.",0,3660,0,3660,0,Named utility
+MN,11482,City of Madison - (MN),813,0,0,813,813,Named utility
+MN,11731,City of Marshall - (MN),0,5861,3,5864,3,Named utility
+MN,11910,McLeod Cooperative Power Assn,0,8543,0,8543,0,Named utility
+MN,12227,Meeker Coop Light & Power Assn,0,8593,0,8593,0,Named utility
+MN,12286,Melrose Public Utilities,0,1466,0,1466,0,Named utility
+MN,12546,Mille Lacs Energy Cooperative,0,18155,4,18159,4,Named utility
+MN,12647,"ALLETE, Inc.",50,126470,0,126520,50,Named utility
+MN,12651,Minnesota Valley Electric Coop,0,53376,2,53378,2,Named utility
+MN,12894,City of Moorhead - (MN),11037,7004,62,18103,11099,Named utility
+MN,12897,Moose Lake Water & Light Comm,465,368,0,833,465,Named utility
+MN,12900,City of Mora - (MN),1664,0,0,1664,1664,Named utility
+MN,13044,City of Mountain Iron - (MN),1112,0,0,1112,1112,Named utility
+MN,13048,City of Mountain Lake - (MN),904,0,0,904,904,Named utility
+MN,13219,City of Nashwauk - (MN),0,466,0,466,0,Named utility
+MN,13480,New Prague Utilities Comm,0,3356,0,3356,0,Named utility
+MN,13488,New Ulm Public Utilities Comm,6353,0,0,6353,6353,Named utility
+MN,13684,Nobles Cooperative Electric,0,5974,0,5974,0,Named utility
+MN,13700,North Itasca Electric Coop Inc,6632,0,0,6632,6632,Named utility
+MN,13730,City of North St Paul - (MN),6213,0,0,6213,6213,Named utility
+MN,13731,"North Star Electric Coop, Inc",0,6183,0,6183,0,Named utility
+MN,13781,Northern States Power Co - Minnesota,1141,1262536,4,1263681,1145,Named utility
+MN,13815,Northwestern Wisconsin Elec Co,84,0,2,86,86,Named utility
+MN,14107,City of Olivia - (MN),0,1049,0,1049,0,Named utility
+MN,14178,"P K M Electric Coop, Inc",0,3793,0,3793,0,Named utility
+MN,14196,City of Ortonville - (MN),1073,0,0,1073,1073,Named utility
+MN,14232,Otter Tail Power Co,0,66920,203,67123,203,Named utility
+MN,14246,City of Owatonna - (MN),0,11627,0,11627,0,Named utility
+MN,14468,People's Cooperative Services,0,23357,0,23357,0,Named utility
+MN,15041,City of Pierz - (MN),696,0,0,696,696,Named utility
+MN,15348,Preston Public Utilities Comm,0,674,0,674,0,Named utility
+MN,15387,Princeton Public Utils Comm,0,2521,0,2521,0,Named utility
+MN,15460,Proctor Public Utilities Comm,1433,0,0,1433,1433,Named utility
+MN,15665,City of Randall - (MN),292,0,0,292,292,Named utility
+MN,15750,Redwood Electric Coop,192,4080,0,4272,192,Named utility
+MN,15793,Redwood Falls Public Util Comm,2274,0,0,2274,2274,Named utility
+MN,15845,Renville-Sibley Coop Pwr Assn,0,1598,0,1598,0,Named utility
+MN,16181,Rochester Public Utilities,55728,0,0,55728,55728,Named utility
+MN,16284,"Roseau Electric Coop, Inc",0,10490,0,10490,0,Named utility
+MN,16285,City of Roseau - (MN),0,1811,0,1811,0,Named utility
+MN,16368,Runestone Electric Assn,6,18728,0,18734,6,Named utility
+MN,16679,City of Sauk Centre - (MN),0,1970,0,1970,0,Named utility
+MN,16971,Shakopee Public Utilities Comm,0,18968,2,18970,2,Named utility
+MN,17267,Sioux Valley SW Elec Coop,0,3371,0,3371,0,Named utility
+MN,17320,Sleepy Eye Public Utility Comm,0,1640,0,1640,0,Named utility
+MN,17550,South Central Electric Assn,0,4657,0,4657,0,Named utility
+MN,17823,City of Spring Grove,1,0,0,1,1,Named utility
+MN,17824,Spring Valley Pub Utils Comm,1167,0,0,1167,1167,Named utility
+MN,17862,City of St Charles - (MN),1683,0,0,1683,1683,Named utility
+MN,17876,City of St James - (MN),1888,0,0,1888,1888,Named utility
+MN,17900,City of Saint Peter,0,3185,0,3185,0,Named utility
+MN,18019,Stearns Cooperative Elec Assn,0,33407,0,33407,0,Named utility
+MN,18047,Steele-Waseca Cooperative Electric,0,10788,0,10788,0,Named utility
+MN,18820,City of Thief River Falls - (MN),0,4497,0,4497,0,Named utility
+MN,19060,"Traverse Electric Coop, Inc",0,2843,0,2843,0,Named utility
+MN,19157,MiEnergy Cooperative,0,16768,0,16768,0,Named utility
+MN,19237,Truman Public Utilities Comm,538,0,0,538,538,Named utility
+MN,19321,City of Two Harbors- (MN),1805,0,0,1805,1805,Named utility
+MN,19332,City of Tyler - (MN),585,0,0,585,585,Named utility
+MN,19883,City of Virginia - (MN),4013,0,0,4013,4013,Named utility
+MN,19947,City of Wadena - (MN),0,2123,0,2123,0,Named utility
+MN,20110,City of Warren - (MN),0,786,0,786,0,Named utility
+MN,20134,City of Warroad,973,0,0,973,973,Named utility
+MN,20136,City of Waseca - (MN),3692,0,0,3692,3692,Named utility
+MN,20430,City of Westbrook - (MN),139,277,0,416,139,Named utility
+MN,20639,"Wild Rice Electric Coop, Inc",0,13997,4,14001,4,Named utility
+MN,20737,Willmar Municipal Utilities (MN),0,8521,0,8521,0,Named utility
+MN,20806,City of Windom (MN),2181,0,0,2181,2181,Named utility
+MN,20837,City of Winthrop - (MN),697,0,0,697,697,Named utility
+MN,20996,Wright-Hennepin Coop Elec Assn,0,65006,0,65006,0,Named utility
+MN,21013,City of Worthington - (MN),4676,0,0,4676,4676,Named utility
+MN,25177,Dakota Electric Association,0,109486,140,109626,140,Named utility
+MN,26934,"Red Lake Electric Coop, Inc",0,7327,0,7327,0,Named utility
+MN,26939,Red River Valley Coop Pwr Assn,0,5829,0,5829,0,Named utility
+MN,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+MN,27026,City of Round Lake - (MN),215,0,0,215,215,Named utility
+MN,27422,Todd-Wadena Electric Coop,3,8519,0,8522,3,Named utility
+MN,29305,City of Madelia - (MN),949,20,0,969,949,Named utility
+MN,40304,Minnesota Valley Coop L&P Assn,0,4952,0,4952,0,Named utility
+MN,99999,Adjustment 2025,0,0,25051,25051,25051,"EIA imputation, not a customer"
+MO,228,City of Albany - (MO),815,0,0,815,815,Named utility
+MO,942,Atchison-Holt Electric Coop,0,2202,0,2202,0,Named utility
+MO,1024,City of Ava - (MO),347,1271,0,1618,347,Named utility
+MO,1279,Barry Electric Coop,0,8786,0,8786,0,Named utility
+MO,1301,"Barton County Elec Coop, Inc",0,6165,0,6165,0,Named utility
+MO,1647,City of Bethany - (MO),0,1489,0,1489,0,Named utility
+MO,1775,Black River Electric Coop - (MO),0,21606,0,21606,0,Named utility
+MO,2001,Boone Electric Coop,0,36652,0,36652,0,Named utility
+MO,2647,City of Butler - (MO),0,1929,0,1929,0,Named utility
+MO,2726,City of Cabool - (MO),0,1011,0,1011,0,Named utility
+MO,2851,City of California - (MO),2092,0,0,2092,2092,Named utility
+MO,2900,City of Cameron,0,2932,0,2932,0,Named utility
+MO,3082,Carrollton Board of Public Wks,1362,0,0,1362,1362,Named utility
+MO,3093,Carroll Electric Coop Corp - (AR),0,12212,0,12212,0,Named utility
+MO,3113,City of Carthage - (MO),0,7234,0,7234,0,Named utility
+MO,3268,Central Missouri Elec Coop Inc,0,11259,0,11259,0,Named utility
+MO,3296,City of Centralia - (MO),0,2350,0,2350,0,Named utility
+MO,3486,Chillicothe Municipal Utils (MO),0,3772,0,3772,0,Named utility
+MO,3600,Citizens Electric Corporation - (MO),0,24997,0,24997,0,Named utility
+MO,3634,City of Nixa - (MO),13674,0,0,13674,13674,Named utility
+MO,3712,Clay County Electric Coop Corp - (AR),0,51,0,51,0,Named utility
+MO,4045,City of Columbia - (MO),46181,0,7,46188,46188,Named utility
+MO,4063,Co-Mo Electric Coop Inc,0,31352,0,31352,0,Named utility
+MO,4160,Callaway Electric Cooperative,0,12767,0,12767,0,Named utility
+MO,4237,Consolidated Electric Coop,0,7698,0,7698,0,Named utility
+MO,4524,"Crawford Electric Coop, Inc",0,19861,0,19861,0,Named utility
+MO,4608,City of Cuba - (MO),1644,0,0,1644,1644,Named utility
+MO,4675,Cuivre River Electric Coop Inc,0,74261,0,74261,0,Named utility
+MO,5860,Empire District Electric Co,0,144785,252,145037,252,Named utility
+MO,6181,"Farmers Electric Coop, Inc - (MO)",0,12497,0,12497,0,Named utility
+MO,6205,City of Farmington - (MO),7689,0,792,8481,8481,Named utility
+MO,6761,City of Fredericktown - (MO),0,1922,0,1922,0,Named utility
+MO,6839,City of Fulton - (MO),0,4610,0,4610,0,Named utility
+MO,6924,City of Gallatin - (MO),0,802,0,802,0,Named utility
+MO,7024,Gascosage Electric Coop,9292,0,0,9292,9292,Named utility
+MO,7200,City of Gilman City - (MO),167,0,0,167,167,Named utility
+MO,7720,"Grundy Electric Coop, Inc",6113,0,0,6113,6113,Named utility
+MO,8055,City of Hannibal - (MO),0,7673,0,7673,0,Named utility
+MO,8199,City of Harrisonville - (MO),4175,0,0,4175,4175,Named utility
+MO,8493,City of Hermann,1012,0,0,1012,1012,Named utility
+MO,8567,City of Higginsville - (MO),0,2027,0,2027,0,Named utility
+MO,8896,City of Houston - (MO),0,1046,0,1046,0,Named utility
+MO,8911,Howard Electric Coop,0,3571,0,3571,0,Named utility
+MO,8934,"Howell-Oregon Elec Coop, Inc",23192,0,11,23203,23203,Named utility
+MO,9231,City of Independence - (MO),0,0,59867,59867,59867,Named utility
+MO,9331,Intercounty Electric Coop Assn - (MO),0,30009,0,30009,0,Named utility
+MO,9603,City of Jackson - (MO),6789,0,0,6789,6789,Named utility
+MO,10000,Evergy Metro,0,288706,23,288729,23,Named utility
+MO,10057,City of Lamar - (MO),5,2033,0,2038,5,Named utility
+MO,10152,City of Kennett - (MO),0,4482,0,4482,0,Named utility
+MO,10370,City of Kirkwood - (MO),0,9522,0,9522,0,Named utility
+MO,10538,City of La Plata - (MO),586,0,0,586,586,Named utility
+MO,10603,"Laclede Electric Coop, Inc",0,35275,0,35275,0,Named utility
+MO,10832,City of Lebanon - (MO),6078,0,14,6092,6092,Named utility
+MO,10962,Lewis County Rural E C A,0,6573,0,6573,0,Named utility
+MO,11460,City of Macon - (MO),31,2674,0,2705,31,Named utility
+MO,11463,Macon Electric Coop,10059,0,0,10059,10059,Named utility
+MO,11540,City of Malden - (MO),1693,0,0,1693,1693,Named utility
+MO,11732,City of Marshall - (MO),0,5103,0,5103,0,Named utility
+MO,12294,City of Memphis - (MO),833,0,0,833,833,Named utility
+MO,12627,City of Mindenmines - (MO),97,0,0,97,97,Named utility
+MO,12698,Evergy Missouri West,0,312854,39,312893,39,Named utility
+MO,12700,Missouri Rural Electric Coop,5092,0,0,5092,5092,Named utility
+MO,12782,City of Monett - (MO),2047,2127,0,4174,2047,Named utility
+MO,12802,City of Monroe City - (MO),1008,0,0,1008,1008,Named utility
+MO,13040,City of Mount Vernon - (MO),2017,0,0,2017,2017,Named utility
+MO,13057,City of Mountain View - (MO),0,1235,0,1235,0,Named utility
+MO,13470,City of New Madrid - (MO),0,1437,0,1437,0,Named utility
+MO,13520,"New-Mac Electric Coop, Inc",0,19527,0,19527,0,Named utility
+MO,13690,North Central MO Elec Coop Inc,0,4660,0,4660,0,Named utility
+MO,13971,City of Odessa - (MO),0,2278,0,2278,0,Named utility
+MO,14192,Osage Valley Elec Coop Assn,0,16710,0,16710,0,Named utility
+MO,14285,Ozark Border Electric Coop,33262,0,0,33262,33262,Named utility
+MO,14288,Ozark Electric Coop Inc - (MO),0,31915,0,31915,0,Named utility
+MO,14400,City of Palmyra - (MO),0,1607,0,1607,0,Named utility
+MO,14712,Pemiscot-Dunklin Elec Coop Inc,0,5037,0,5037,0,Named utility
+MO,15138,"Platte-Clay Electric Coop, Inc",23816,0,0,23816,23816,Named utility
+MO,15229,City of Poplar Bluff - (MO),0,7710,0,7710,0,Named utility
+MO,15672,Ralls County Electric Coop,5812,0,0,5812,5812,Named utility
+MO,16259,City of Rolla - (MO),8096,0,1,8097,8097,Named utility
+MO,16511,Sac-Osage Electric Coop Inc,606,0,0,606,606,Named utility
+MO,16559,City of Salem - (MO),0,2098,0,2098,0,Named utility
+MO,16751,Three Rivers Electric Coop,0,22757,0,22757,0,Named utility
+MO,16805,SEMO Electric Cooperative,0,10798,0,10798,0,Named utility
+MO,16851,SE-MA-NO Electric Coop,6550,6550,0,13100,6550,Named utility
+MO,17035,City of Shelbina - (MO),779,0,0,779,779,Named utility
+MO,17177,City of Sikeston - (MO),0,6928,0,6928,0,Named utility
+MO,17312,City of Slater - (MO),865,0,0,865,865,Named utility
+MO,17833,City Utilities of Springfield - (MO),26,106236,81,106343,107,Named utility
+MO,17877,City of St James - (MO),0,1798,0,1798,0,Named utility
+MO,17946,City of Stanberry - (MO),570,0,0,570,570,Named utility
+MO,18273,City of Sullivan - (MO),3343,0,0,3343,3343,Named utility
+MO,18806,City of Thayer - (MO),1100,0,0,1100,1100,Named utility
+MO,19150,Trenton Municipal Utilities - (MO),2486,0,0,2486,2486,Named utility
+MO,19158,Tri-County Electric Coop Assn (MO),0,5977,0,5977,0,Named utility
+MO,19436,Union Electric Co - (MO),0,1102083,1067,1103150,1067,Named utility
+MO,19474,City of Unionville - (MO),0,954,0,954,0,Named utility
+MO,20224,City of Waynesville - (MO),2551,0,0,2551,2551,Named utility
+MO,20318,Webster Electric Coop,0,19050,0,19050,0,Named utility
+MO,20363,West Central Electric Coop Inc - (MO),0,15556,0,15556,0,Named utility
+MO,20392,City of West Plains - (MO),20,5350,0,5370,20,Named utility
+MO,20574,White River Valley El Coop Inc,39401,0,0,39401,39401,Named utility
+MO,20827,City of Winona - (MO),0,529,0,529,0,Named utility
+MO,22646,"United Electric Coop, Inc - (MO)",0,8700,0,8700,0,Named utility
+MO,27238,"Southwest Electric Coop, Inc",0,41670,0,41670,0,Named utility
+MO,99999,Adjustment 2025,0,0,34221,34221,34221,"EIA imputation, not a customer"
+MS,55,City of Aberdeen - (MS),0,0,2592,2592,2592,Named utility
+MS,276,Alcorn County Elec Power Assn,0,14987,0,14987,0,Named utility
+MS,571,City of Amory,2836,0,0,2836,2836,Named utility
+MS,2849,Central Electric Power Assn - (MS),0,31032,0,31032,0,Named utility
+MS,2974,Canton Municipal Utilities,0,3870,0,3870,0,Named utility
+MS,3702,Clarksdale Public Utilities,0,4950,0,4950,0,Named utility
+MS,3839,Coahoma Electric Power Assn,6138,0,0,6138,6138,Named utility
+MS,3841,Coast Electric Power Assn - (MS),0,84182,12,84194,12,Named utility
+MS,4068,City of Columbus - (MS),0,8852,0,8852,0,Named utility
+MS,5175,Dixie Electric Power Assn - (MS),0,37963,0,37963,0,Named utility
+MS,5578,East Mississippi Elec Pwr Assn,0,9883,0,9883,0,Named utility
+MS,6641,4-County Electric Power Assn,0,41491,0,41491,0,Named utility
+MS,7651,Greenwood Utilities Comm,0,7273,0,7273,0,Named utility
+MS,8748,City of Holly Springs,0,9398,0,9398,0,Named utility
+MS,10447,City of Kosciusko - (MS),2253,2253,0,4506,2253,Named utility
+MS,11247,Louisville Electric System,0,2447,0,2447,0,Named utility
+MS,11458,City of Macon - (MS),0,0,893,893,893,Named utility
+MS,11519,Magnolia Electric Power Assn,0,31161,0,31161,0,Named utility
+MS,12685,Entergy Mississippi LLC,20,390381,1644,392045,1664,Named utility
+MS,12686,Mississippi Power Co,158229,0,20,158249,158249,Named utility
+MS,13227,Natchez Trace Elec Power Assn,0,12599,0,12599,0,Named utility
+MS,13412,City of New Albany - (MS),0,8167,3,8170,3,Named utility
+MS,13735,Northcentral Mississippi E P A,29392,0,0,29392,29392,Named utility
+MS,14078,City of Okolona,0,0,4288,4288,4288,Named utility
+MS,14275,City of Oxford - (MS),0,8739,0,8739,0,Named utility
+MS,14563,Pearl River Valley El Pwr Assn,0,52557,0,52557,0,Named utility
+MS,14947,City of Philadelphia - (MS),0,0,2669,2669,2669,Named utility
+MS,15211,Pontotoc Electric Power Assn,0,16452,0,16452,0,Named utility
+MS,15334,Prentiss County Elec Pwr Assn,0,10994,0,10994,0,Named utility
+MS,17252,Singing River Elec Cooperative,0,73398,0,73398,0,Named utility
+MS,17647,Southern Pine Electric Cooperative,0,65580,0,65580,0,Named utility
+MS,17683,Southwest Mississippi E P A,0,23095,0,23095,0,Named utility
+MS,18006,City of Starkville,0,13453,0,13453,0,Named utility
+MS,18447,Tallahatchie Valley E P A,0,21489,20,21509,20,Named utility
+MS,18642,Tennessee Valley Authority,0,0,0,0,0,Named utility
+MS,18943,Tippah Electric Power Assn,10914,0,0,10914,10914,Named utility
+MS,18951,Tishomingo County E P A,0,10997,0,10997,0,Named utility
+MS,18961,Twin County Electric Pwr Assn,0,8685,0,8685,0,Named utility
+MS,19007,Tombigbee Electric Power Assn,0,37347,0,37347,0,Named utility
+MS,19273,City of Tupelo - (MS),0,10720,0,10720,0,Named utility
+MS,20394,City of West Point - (MS),0,2987,0,2987,0,Named utility
+MS,21114,Yazoo Valley Elec Power Assn,9475,0,0,9475,9475,Named utility
+MS,22815,Delta Electric Power Assn,0,21089,0,21089,0,Named utility
+MS,40302,North East Mississippi EPA,0,26836,0,26836,0,Named utility
+MS,40303,Monroe County Elec Power Assn,0,11802,0,11802,0,Named utility
+MS,99999,Adjustment 2025,0,0,11259,11259,11259,"EIA imputation, not a customer"
+MT,1417,"Beartooth Electric Coop, Inc",0,6008,0,6008,0,Named utility
+MT,1671,Big Flat Electric Coop Inc,1827,0,0,1827,1827,Named utility
+MT,1675,Big Horn Rural Electric Co,37,0,0,37,37,Named utility
+MT,1683,"Big Horn County Elec Coop, Inc",0,3122,0,3122,0,Named utility
+MT,6169,Fall River Rural Elec Coop Inc,0,1525,0,1525,0,Named utility
+MT,6395,Flathead Electric Coop Inc,299,64035,0,64334,299,Named utility
+MT,7262,"Glacier Electric Coop, Inc",0,6024,0,6024,0,Named utility
+MT,7318,"Goldenwest Electric Coop, Inc",837,0,0,837,837,Named utility
+MT,7484,"Grand Electric Coop, Inc",0,16,0,16,0,Named utility
+MT,8632,"Hill County Electric Coop, Inc",0,3718,0,3718,0,Named utility
+MT,11022,"Lincoln Electric Coop, Inc",0,6146,0,6146,0,Named utility
+MT,11272,"Lower Yellowstone R E A, Inc",3247,0,0,3247,3247,Named utility
+MT,11643,Marias River Electric Coop Inc,0,2475,0,2475,0,Named utility
+MT,11989,McCone Electric Coop Inc,0,4650,0,4650,0,Named utility
+MT,12087,McKenzie Electric Coop Inc,25,0,0,25,25,Named utility
+MT,12199,Montana-Dakota Utilities Co,19626,0,0,19626,19626,Named utility
+MT,12463,"Mid-Yellowstone Elec Coop, Inc",0,1047,0,1047,0,Named utility
+MT,12692,"Missoula Electric Coop, Inc",0,14866,1,14867,1,Named utility
+MT,12825,NorthWestern Energy LLC - (MT),11731,320630,1352,333713,13083,Named utility
+MT,13749,"NorVal Electric Cooperative, Inc",0,2358,0,2358,0,Named utility
+MT,13758,"Northern Lights, Inc",4700,0,0,4700,4700,Named utility
+MT,14500,Park Electric Coop Inc,0,6364,0,6364,0,Named utility
+MT,16759,"Sheridan Electric Coop, Inc",2179,0,0,2179,2179,Named utility
+MT,17593,"Southeast Electric Coop, Inc",0,2142,0,2142,0,Named utility
+MT,18401,"Sun River Electric Coop, Inc",0,4703,0,4703,0,Named utility
+MT,19022,Tongue River Electric Coop Inc,0,4398,0,4398,0,Named utility
+MT,19156,Powder River Energy Corp,0,87,0,87,0,Named utility
+MT,19236,City of Troy - (MT),809,0,0,809,809,Named utility
+MT,19545,"Black Hills Power, Inc.",0,13,0,13,0,Named utility
+MT,19603,USBIA-Mission Valley Power,16464,0,707,17171,17171,Named utility
+MT,20169,Avista Corp,0,0,9,9,9,Named utility
+MT,20997,Yellowstone Valley Elec Co-op,21471,0,0,21471,21471,Named utility
+MT,21513,"Fergus Electric Coop, Inc",0,6855,0,6855,0,Named utility
+MT,23586,"Vigilante Electric Coop, Inc",0,9880,0,9880,0,Named utility
+MT,26916,"Ravalli County Elec Coop, Inc",0,11013,0,11013,0,Named utility
+MT,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+MT,99999,Adjustment 2025,0,0,2383,2383,2383,"EIA imputation, not a customer"
+NC,202,Town of Black Creek - (NC),742,0,0,742,742,Named utility
+NC,232,City of Albemarle - (NC),11302,0,0,11302,11302,Named utility
+NC,240,Albemarle Electric Member Corp,0,12810,0,12810,0,Named utility
+NC,719,Town of Apex- (NC),15470,14284,0,29754,15470,Named utility
+NC,1036,Town of Ayden - (NC),0,4371,0,4371,0,Named utility
+NC,1571,Town of Benson - (NC),0,1798,0,1798,0,Named utility
+NC,1889,Blue Ridge Elec Member Corp - (NC),0,72320,0,72320,0,Named utility
+NC,1891,Blue Ridge Mountain EMC - (GA),0,16040,0,16040,0,Named utility
+NC,1987,Town of Bostic - (NC),188,0,0,188,188,Named utility
+NC,2212,"Broad River Electric Coop, Inc",490,0,0,490,490,Named utility
+NC,2982,Cape Hatteras Elec Member Corp,0,7100,0,7100,0,Named utility
+NC,3046,Duke Energy Progress - (NC),2377,1406069,2561,1411007,4938,Named utility
+NC,3107,Carteret-Craven El Member Corp,0,39424,0,39424,0,Named utility
+NC,3250,Central Electric Membership Corp. - (NC),20677,0,0,20677,20677,Named utility
+NC,3437,City of Cherryville - (NC),0,2265,0,2265,0,Named utility
+NC,3731,Town of Clayton - (NC),0,8723,0,8723,0,Named utility
+NC,4150,City of Concord - (NC),316,29840,0,30156,316,Named utility
+NC,4365,Town of Cornelius - (NC),3469,0,0,3469,3469,Named utility
+NC,4739,Town of Dallas - (NC),3569,0,0,3569,3569,Named utility
+NC,5416,"Duke Energy Carolinas, LLC",7059,1993944,2028,2003031,9087,Named utility
+NC,5656,Edgecombe-Martin County E M C,0,10810,0,10810,0,Named utility
+NC,5760,City of Elizabeth City - (NC),2,11552,0,11554,2,Named utility
+NC,5896,Town of Enfield - (NC),1001,0,0,1001,1001,Named utility
+NC,6209,Town of Farmville - (NC),0,2621,0,2621,0,Named utility
+NC,6235,Fayetteville Public Works Commission,0,85618,0,85618,0,Named utility
+NC,6580,Town of Forest City,3285,0,0,3285,3285,Named utility
+NC,6640,Four County Elec Member Corp,0,31222,0,31222,0,Named utility
+NC,6710,Town of Edenton - (NC),0,828,0,828,0,Named utility
+NC,6780,Town of Fremont - (NC),650,0,0,650,650,Named utility
+NC,6784,French Broad Elec Member Corp,0,35824,18,35842,18,Named utility
+NC,7027,City of Gastonia - (NC),27334,0,1688,29022,29022,Named utility
+NC,7639,Greenville Utilities Comm,69705,0,0,69705,69705,Named utility
+NC,7978,Halifax Electric Member Corp,0,11022,0,11022,0,Named utility
+NC,8333,Haywood Electric Member Corp,0,30307,0,30307,0,Named utility
+NC,8517,City of Hertford - (NC),0,952,0,952,0,Named utility
+NC,8571,Town of High Point,38553,0,0,38553,38553,Named utility
+NC,8579,City of Highlands - (NC),2490,0,0,2490,2490,Named utility
+NC,8825,Town of Hookerton - (NC),338,0,0,338,338,Named utility
+NC,9087,Town of Huntersville - (NC),8597,0,0,8597,8597,Named utility
+NC,9837,Jones-Onslow Elec Member Corp,0,81070,0,81070,0,Named utility
+NC,10324,City of Kings Mountain - (NC),0,4693,0,4693,0,Named utility
+NC,10345,City of Kinston - (NC),0,10040,0,10040,0,Named utility
+NC,10586,Town of La Grange - (NC),0,1765,0,1765,0,Named utility
+NC,10669,Town of Landis - (NC),0,3301,0,3301,0,Named utility
+NC,10770,City of Laurinburg - (NC),0,4630,0,4630,0,Named utility
+NC,10966,City of Lexington - (NC),18524,0,0,18524,18524,Named utility
+NC,11035,City of Lincolnton - (NC),0,2502,0,2502,0,Named utility
+NC,11205,Town of Lucama - (NC),4,1060,0,1064,4,Named utility
+NC,11228,Town of Louisburg - (NC),1635,0,0,1635,1635,Named utility
+NC,11291,Lumbee River Elec Member Corp,0,66319,0,66319,0,Named utility
+NC,11318,City of Lumberton - (NC),0,0,9938,9938,9938,Named utility
+NC,11515,Town of Maiden - (NC),1,1141,0,1142,1,Named utility
+NC,12260,Mecklenburg Electric Cooperative,0,138,0,138,0,Named utility
+NC,12801,City of Monroe - (NC),11920,0,0,11920,11920,Named utility
+NC,12944,City of Morganton - (NC),0,0,7095,7095,7095,Named utility
+NC,13027,"Mountain Electric Coop, Inc",0,15494,0,15494,0,Named utility
+NC,13416,City of New Bern - (NC),0,21613,0,21613,0,Named utility
+NC,13482,New River Light & Power Co,0,7312,0,7312,0,Named utility
+NC,13561,City of Newton - (NC),0,4476,0,4476,0,Named utility
+NC,13931,Town of Oak City - (NC),0,192,0,192,0,Named utility
+NC,14717,Pee Dee Electric Member Corp,0,19467,0,19467,0,Named utility
+NC,14857,Pitt & Greene Elec Member Corp,0,7426,0,7426,0,Named utility
+NC,15023,Piedmont Electric Member Corp,0,30428,69,30497,69,Named utility
+NC,15046,Town of Pikeville - (NC),0,0,0,0,0,Named utility
+NC,15058,Town of Pinetops - (NC),605,0,0,605,605,Named utility
+NC,15062,Town of Pineville - (NC),3522,0,0,3522,3522,Named utility
+NC,15671,Randolph Electric Member Corp,0,31527,4,31531,4,Named utility
+NC,15778,Town of Red Springs - (NC),0,1446,0,1446,0,Named utility
+NC,16101,Roanoke Electric Member Corp,0,12045,0,12045,0,Named utility
+NC,16226,City of Rocky Mount - (NC),24395,0,0,24395,24395,Named utility
+NC,16496,Rutherford Elec Member Corp,0,72060,0,72060,0,Named utility
+NC,16788,Town of Scotland Neck - (NC),0,0,0,0,0,Named utility
+NC,16914,Town of Selma - (NC),0,2464,0,2464,0,Named utility
+NC,17004,Town of Sharpsburg - (NC),628,81,0,709,628,Named utility
+NC,17037,City of Shelby - (NC),7361,0,0,7361,7361,Named utility
+NC,17451,Town of Smithfield - (NC),0,4616,0,4616,0,Named utility
+NC,17572,South River Elec Member Corp,0,46422,0,46422,0,Named utility
+NC,17668,City of Southport - (NC),0,3068,0,3068,0,Named utility
+NC,17981,Town of Stantonsburg - (NC),1189,0,0,1189,1189,Named utility
+NC,18022,City of Statesville - (NC),0,12437,5,12442,5,Named utility
+NC,18339,Surry-Yadkin Elec Member Corp,0,28284,12,28296,12,Named utility
+NC,18466,Town of Tarboro - (NC),14,5525,0,5539,14,Named utility
+NC,18642,Tennessee Valley Authority,0,0,0,0,0,Named utility
+NC,18957,Tri-County Elec Member Corp (NC),22887,0,0,22887,22887,Named utility
+NC,19108,Tideland Electric Member Corp,0,21906,0,21906,0,Named utility
+NC,19154,Tri-State Electric Member Corp,1581,0,0,1581,1581,Named utility
+NC,19435,Union Electric Membership Corp - (NC),0,86852,0,86852,0,Named utility
+NC,19876,Virginia Electric & Power Co,167,108467,2,108636,169,Named utility
+NC,19974,Town of Wake Forest - (NC),0,7579,0,7579,0,Named utility
+NC,19981,Wake Electric Membership Corp,0,56064,5,56069,5,Named utility
+NC,20142,City of Washington - (NC),11572,0,0,11572,11572,Named utility
+NC,20225,Town of Waynesville - (NC),2838,0,0,2838,2838,Named utility
+NC,20785,City of Wilson - (NC),0,31795,2108,33903,2108,Named utility
+NC,20811,Town of Windsor- (NC),1354,0,0,1354,1354,Named utility
+NC,20836,City of Winterville - (NC),3188,0,0,3188,3188,Named utility
+NC,21002,York Electric Coop Inc,0,16,0,16,0,Named utility
+NC,21632,EnergyUnited Elec Member Corp,27,123228,0,123255,27,Named utility
+NC,24889,Brunswick Electric Member Corp,0,108078,9,108087,9,Named utility
+NC,40441,Town of Murphy - (NC),0,0,3725,3725,3725,Named utility
+NC,99999,Adjustment 2025,0,0,14199,14199,14199,"EIA imputation, not a customer"
+ND,1307,Basin Electric Power Coop,0,0,0,0,0,Named utility
+ND,2394,Burke-Divide Electric Coop Inc,0,1804,0,1804,0,Named utility
+ND,2985,"Capital Electric Coop, Inc",0,19650,0,19650,0,Named utility
+ND,3138,"Cavalier Rural Elec Coop, Inc",1410,0,0,1410,1410,Named utility
+ND,3186,City of Cavalier - (ND),714,0,0,714,714,Named utility
+ND,4717,Dakota Valley Elec Coop Inc,5832,0,0,5832,5832,Named utility
+ND,7318,"Goldenwest Electric Coop, Inc",724,0,0,724,724,Named utility
+ND,8628,City of Hillsboro - (ND),0,1503,0,1503,0,Named utility
+ND,10153,KEM Electric Coop Inc,0,3504,0,3504,0,Named utility
+ND,11272,"Lower Yellowstone R E A, Inc",680,0,0,680,680,Named utility
+ND,11470,City of Maddock - (ND),0,294,0,294,0,Named utility
+ND,12087,McKenzie Electric Coop Inc,5367,0,0,5367,5367,Named utility
+ND,12090,"McLean Electric Coop, Inc",3724,0,0,3724,3724,Named utility
+ND,12199,Montana-Dakota Utilities Co,79711,0,0,79711,79711,Named utility
+ND,12301,Nodak Electric Coop Inc,0,26127,0,26127,0,Named utility
+ND,12899,Mor-Gran-Sou Electric Coop Inc,0,9178,0,9178,0,Named utility
+ND,13196,Northern Plains Electric Coop,16563,0,0,16563,16563,Named utility
+ND,13694,"North Central Elec Coop, Inc - (ND)",6088,0,0,6088,6088,Named utility
+ND,13781,Northern States Power Co - Minnesota,148,84449,0,84597,148,Named utility
+ND,13816,City of Northwood - (ND),681,0,0,681,681,Named utility
+ND,14232,Otter Tail Power Co,0,59563,25,59588,25,Named utility
+ND,14474,City of Park River - (ND),724,0,0,724,724,Named utility
+ND,16105,City of Riverdale - (ND),259,0,0,259,259,Named utility
+ND,16759,"Sheridan Electric Coop, Inc",171,0,0,171,171,Named utility
+ND,17045,City of Sharon- (ND),63,0,0,63,63,Named utility
+ND,17261,Slope Electric Coop Inc,0,3214,0,3214,0,Named utility
+ND,19060,"Traverse Electric Coop, Inc",0,45,0,45,0,Named utility
+ND,19687,City of Valley City,0,3884,0,3884,0,Named utility
+ND,19790,Verendrye Electric Coop Inc,0,14357,0,14357,0,Named utility
+ND,20413,Mountrail-Williams Elec Coop,0,15616,0,15616,0,Named utility
+ND,24949,Cass County Elec Coop Inc,0,52785,0,52785,0,Named utility
+ND,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+ND,55959,Roughrider Electric Cooperativ,11246,0,0,11246,11246,Named utility
+ND,99999,Adjustment 2025,0,0,3321,3321,3321,"EIA imputation, not a customer"
+NE,367,City of Alliance- (NE),4386,0,0,4386,4386,Named utility
+NE,695,City of Ansley - (NE),265,0,0,265,265,Named utility
+NE,752,City of Arapahoe - (NE),502,0,0,502,502,Named utility
+NE,993,Auburn Board of Public Works,1891,0,0,1891,1891,Named utility
+NE,1346,City of Battle Creek- (NE),497,0,0,497,497,Named utility
+NE,1374,City of Bayard - (NE),495,0,0,495,495,Named utility
+NE,1427,City of Beatrice - (NE),0,6027,0,6027,0,Named utility
+NE,1435,City of Beaver City - (NE),380,34,0,414,380,Named utility
+NE,1554,City of Benkelman - (NE),480,0,0,480,480,Named utility
+NE,1955,City of Bridgeport Utilities - (NE),725,0,0,725,725,Named utility
+NE,2120,Village of Brainard - (NE),208,0,0,208,208,Named utility
+NE,2277,City of Broken Bow - (NE),1698,407,0,2105,1698,Named utility
+NE,2599,Burt County Public Power Dist,0,3484,0,3484,0,Named utility
+NE,2609,City of Burwell - (NE),564,0,0,564,564,Named utility
+NE,2643,Butler Public Power District - (NE),0,4825,0,4825,0,Named utility
+NE,3205,Cedar-Knox Public Power Dist,0,6017,0,6017,0,Named utility
+NE,3235,City of Central City,543,0,0,543,543,Named utility
+NE,3373,City of Chappell - (NE),622,0,0,622,622,Named utility
+NE,3435,"Cherry-Todd Electric Coop, Inc",0,835,0,835,0,Named utility
+NE,3495,Chimney Rock Public Power Dist,1959,0,0,1959,1959,Named utility
+NE,4373,Cornhusker Public Power Dist,7357,0,49,7406,7406,Named utility
+NE,4459,Cozad Board of Public Works,2070,0,0,2070,2070,Named utility
+NE,4527,City of Crete - (NE),0,0,0,0,0,Named utility
+NE,4632,Cuming County Public Pwr Dist,0,2810,0,2810,0,Named utility
+NE,4661,City of Curtis - (NE),517,0,0,517,517,Named utility
+NE,4671,Custer Public Power District,0,4707,0,4707,0,Named utility
+NE,4836,City of David City -(NE),0,1219,0,1219,0,Named utility
+NE,4911,Dawson Power District,0,16112,4,16116,4,Named utility
+NE,5350,Village of Dorchester - (NE),141,0,0,141,141,Named utility
+NE,5780,Elkhorn Rural Public Pwr Dist,0,6178,0,6178,0,Named utility
+NE,5850,City of Emerson - (NE),0,384,0,384,0,Named utility
+NE,6132,City of Fairbury,2557,0,0,2557,2557,Named utility
+NE,6175,City of Falls City - (NE),2110,0,0,2110,2110,Named utility
+NE,6723,City of Franklin - (NE),428,0,0,428,428,Named utility
+NE,6779,City of Fremont - (NE),13671,499,0,14170,13671,Named utility
+NE,7149,City of Gering - (NE),4390,0,0,4390,4390,Named utility
+NE,7249,City of Giltner - (NE),202,0,0,202,202,Named utility
+NE,7411,City of Gothenburg - (NE),1578,0,0,1578,1578,Named utility
+NE,7650,Village of Greenwood - (NE),325,0,0,325,325,Named utility
+NE,8245,City of Hastings - (NE),0,11655,0,11655,0,Named utility
+NE,8430,Village of Hemingford - (NE),0,391,0,391,0,Named utility
+NE,8570,Highline Electric Assn,0,748,1,749,1,Named utility
+NE,8717,City of Holdrege,3034,0,0,3034,3034,Named utility
+NE,8924,Howard Greeley Rural P P D,0,3807,0,3807,0,Named utility
+NE,9022,City of Hubbell- (NE),39,0,0,39,39,Named utility
+NE,9217,City of Imperial,0,1021,0,1021,0,Named utility
+NE,9274,City of Indianola - (NE),308,0,0,308,308,Named utility
+NE,10065,KBR Rural Public Power District,0,3362,0,3362,0,Named utility
+NE,10260,City of Kimball - (NE),1234,0,0,1234,1234,Named utility
+NE,10550,McCook Public Power District,0,3795,0,3795,0,Named utility
+NE,10558,"LaCreek Electric Assn, Inc",0,170,0,170,0,Named utility
+NE,10967,City of Lexington - (NE),0,3870,0,3870,0,Named utility
+NE,11018,Lincoln Electric System,137742,0,0,137742,137742,Named utility
+NE,11250,Loup Valleys Rural P P D,0,3006,0,3006,0,Named utility
+NE,11251,Loup River Public Power Dist,0,16569,0,16569,0,Named utility
+NE,11372,City of Lyons - (NE),444,0,0,444,444,Named utility
+NE,11481,City of Madison - (NE),787,0,0,787,787,Named utility
+NE,12539,Midwest Electric Member Corp - (NE),0,2400,0,2400,0,Named utility
+NE,12626,City of Minden - (NE),1365,0,0,1365,1365,Named utility
+NE,13233,City of Neligh - (NE),744,144,0,888,744,Named utility
+NE,13334,City of Nebraska City - (NE),4766,61,0,4827,4766,Named utility
+NE,13337,Nebraska Public Power District,0,74649,0,74649,0,Named utility
+NE,13610,Niobrara Valley El Member Corp,0,5035,0,5035,0,Named utility
+NE,13664,Norris Public Power District,0,19395,0,19395,0,Named utility
+NE,13685,"Niobrara Electric Assn, Inc",571,0,0,571,571,Named utility
+NE,13698,North Central Public Pwr Dist,0,4149,0,4149,0,Named utility
+NE,13725,City of North Platte,8406,3595,0,12001,8406,Named utility
+NE,13739,Northeast Power,0,6860,0,6860,0,Named utility
+NE,13805,Northwest Rural Pub Pwr Dist,0,2733,0,2733,0,Named utility
+NE,14127,Omaha Public Power District,361352,9611,225,371188,361577,Named utility
+NE,14172,City of Ord - (NE),1133,0,0,1133,1133,Named utility
+NE,14277,Village of Oxford - (NE),431,0,0,431,431,Named utility
+NE,14426,Panhandle Rural El Member Assn,0,1691,0,1691,0,Named utility
+NE,14656,City of Pender - (NE),538,0,0,538,538,Named utility
+NE,15039,City of Pierce - (NE),971,0,0,971,971,Named utility
+NE,15188,Polk County Rural Pub Pwr Dist,0,2952,0,2952,0,Named utility
+NE,15346,Village of Polk - (NE),177,0,0,177,177,Named utility
+NE,16164,Roosevelt Public Power Dist,0,2136,0,2136,0,Named utility
+NE,16778,City of Schuyler - (NE),2280,0,0,2280,2280,Named utility
+NE,16953,City of Seward - (NE),0,3115,0,3115,0,Named utility
+NE,17149,City of Sidney - (NE),0,3814,0,3814,0,Named utility
+NE,17548,South Central Public Pwr Dist,0,3778,0,3778,0,Named utility
+NE,17577,City of South Sioux City,5111,0,0,5111,5111,Named utility
+NE,17642,Southern Public Power District,0,15389,0,15389,0,Named utility
+NE,17692,Southwest Public Power Dist,0,2178,0,2178,0,Named utility
+NE,17899,City of St Paul - (NE),969,0,0,969,969,Named utility
+NE,17979,Stanton County Public Pwr Dist,0,2147,0,2147,0,Named utility
+NE,18217,City of Stromsburg - (NE),371,0,0,371,371,Named utility
+NE,18230,City of Stuart - (NE),323,0,0,323,323,Named utility
+NE,18330,City of Superior - (NE),0,1043,0,1043,0,Named utility
+NE,18354,City of Sutton - (NE),705,0,0,705,705,Named utility
+NE,18408,City of Syracuse - (NE),887,0,0,887,887,Named utility
+NE,18428,Village of Talmage - (NE),111,0,0,111,111,Named utility
+NE,18954,City of Trenton - (NE),331,0,0,331,331,Named utility
+NE,19677,City of Valentine - (NE),0,1643,0,1643,0,Named utility
+NE,19968,City of Wahoo - (NE),2157,0,0,2157,2157,Named utility
+NE,19980,City of Wakefield - (NE),640,0,0,640,640,Named utility
+NE,20212,Village of Wauneta - (NE),33,0,0,33,33,Named utility
+NE,20219,City of Wayne (NE),2358,0,0,2358,2358,Named utility
+NE,20397,City of West Point - (NE),0,1528,0,1528,0,Named utility
+NE,20456,Twin Valleys Public Power Dist,0,2850,0,2850,0,Named utility
+NE,20509,Wheat Belt Public Power Dist,0,3230,0,3230,0,Named utility
+NE,20641,Village of Wilcox - (NE),96,0,0,96,96,Named utility
+NE,20848,City of Blue Hill - (NE),380,0,0,380,380,Named utility
+NE,20945,City of Wood River- (NE),642,0,0,642,642,Named utility
+NE,21056,City of Wymore - (NE),761,0,0,761,761,Named utility
+NE,21075,Y-W Electric Assn Inc,0,0,0,0,0,Named utility
+NE,21079,Wyrulec Company,0,218,0,218,0,Named utility
+NE,21111,Perennial Public Power Dist,0,4147,0,4147,0,Named utility
+NE,24791,Village of Bradshaw - (NE),161,0,0,161,161,Named utility
+NE,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+NE,27058,"High West Energy, Inc",0,1775,0,1775,0,Named utility
+NE,40606,City of Grand Island - (NE),0,18968,3595,22563,3595,Named utility
+NE,99999,Adjustment 2025,0,0,23471,23471,23471,"EIA imputation, not a customer"
+NH,906,Town of Ashland,0,1451,0,1451,0,Named utility
+NH,11196,Town of Littleton - (NH),3107,83,0,3190,3107,Named utility
+NH,13441,New Hampshire Elec Coop Inc,0,78308,0,78308,0,Named utility
+NH,15472,Public Service Co of NH,497423,0,87,497510,497510,Named utility
+NH,20913,Town of Wolfeboro - (NH),4795,0,0,4795,4795,Named utility
+NH,24590,Unitil Energy Systems,0,70733,0,70733,0,Named utility
+NH,26510,Liberty Utilities (Granite State Electri,41614,98,649,42361,42263,Named utility
+NH,99999,Adjustment 2025,0,0,1281,1281,1281,"EIA imputation, not a customer"
+NJ,963,Atlantic City Electric Co,0,507648,1367,509015,1367,Named utility
+NJ,2650,Borough of Butler - (NJ),0,10347,0,10347,0,Named utility
+NJ,9726,Jersey Central Power & Lt Co,453,1036548,21550,1058551,22003,Named utility
+NJ,10776,Borough of Lavallette - (NJ),2393,0,0,2393,2393,Named utility
+NJ,11476,Borough of Madison - (NJ),6050,0,0,6050,6050,Named utility
+NJ,15477,Public Service Elec & Gas Co,0,1989577,75762,2065339,75762,Named utility
+NJ,16213,Rockland Electric Co,0,66366,512,66878,512,Named utility
+NJ,16864,Seaside Heights Municipal Utility (NJ),2693,3,0,2696,2693,Named utility
+NJ,19856,City of Vineland - (NJ),10934,284,11648,22866,22582,Named utility
+NJ,40299,Sussex Rural Electric Coop Inc,0,12104,0,12104,0,Named utility
+NJ,99999,Adjustment 2025,0,0,13729,13729,13729,"EIA imputation, not a customer"
+NM,1046,City of Aztec - (NM),55,2688,0,2743,55,Named utility
+NM,3273,"Central New Mexico El Coop, Inc",0,19323,0,19323,0,Named utility
+NM,3287,"Central Valley Elec Coop, Inc",0,6167,0,6167,0,Named utility
+NM,4071,"Columbus Electric Coop, Inc",0,3825,0,3825,0,Named utility
+NM,4265,Continental Divide El Coop Inc,10812,9596,50,20458,10862,Named utility
+NM,5438,"Duncan Valley Elec Coop, Inc",243,0,0,243,243,Named utility
+NM,5701,El Paso Electric Co,621,114969,11,115601,632,Named utility
+NM,6198,"Farmers Electric Coop, Inc - (NM)",10114,0,196,10310,10310,Named utility
+NM,6204,City of Farmington - (NM),17606,0,18425,36031,36031,Named utility
+NM,6930,City of Gallup - (NM),265,8499,0,8764,265,Named utility
+NM,9699,"Jemez Mountains Elec Coop, Inc",20555,7065,404,28024,20959,Named utility
+NM,10378,"Kit Carson Electric Coop, Inc",0,25393,541,25934,541,Named utility
+NM,10817,"Lea County Electric Coop, Inc - (NM)",7292,0,0,7292,7292,Named utility
+NM,11204,Los Alamos County - (NM),0,9027,188,9215,188,Named utility
+NM,12901,Mora-San Miguel Elec Coop,0,11308,0,11308,0,Named utility
+NM,13314,Navajo Tribal Utility Authority,0,9768,0,9768,0,Named utility
+NM,13318,"Navopache Electric Coop, Inc",0,502,998,1500,998,Named utility
+NM,13777,Northern Rio Arriba E Coop Inc,2801,0,0,2801,2801,Named utility
+NM,14224,Otero County Electric Coop Inc,0,16517,0,16517,0,Named utility
+NM,15473,Public Service Co of NM,34760,0,476373,511133,511133,Named utility
+NM,15698,Raton Public Service Company,0,3497,0,3497,0,Named utility
+NM,16057,"Rio Grande Electric Coop, Inc",0,232,0,232,0,Named utility
+NM,17492,"Socorro Electric Coop, Inc",0,10381,0,10381,0,Named utility
+NM,17715,Southwestern Electric Coop Inc - (NM),1360,0,75,1435,1435,Named utility
+NM,17718,Southwestern Public Service Co,750,83211,16165,100126,16915,Named utility
+NM,17826,"Springer Electric Coop, Inc",0,2407,16,2423,16,Named utility
+NM,19160,"Tri-County Electric Coop, Inc (OK)",0,7,0,7,0,Named utility
+NM,19246,City of Truth or Consequences - (NM),0,3504,0,3504,0,Named utility
+NM,22690,Roosevelt County Elec Coop Inc,0,3903,0,3903,0,Named utility
+NM,23326,"Sierra Electric Coop, Inc",0,4003,0,4003,0,Named utility
+NM,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+NM,99999,Adjustment 2025,0,0,1989,1989,1989,"EIA imputation, not a customer"
+NV,191,Alamo Power District No 3,0,257,0,257,0,Named utility
+NV,2008,City of Boulder City - (NV),7221,0,0,7221,7221,Named utility
+NV,4356,Colorado River Comm of Nevada,0,0,0,0,0,Named utility
+NV,6172,City of Fallon - (NV),904,3276,0,4180,904,Named utility
+NV,11021,Lincoln County Power Dist No 1,0,1415,0,1415,0,Named utility
+NV,11589,"Harney Electric Coop, Inc",0,599,0,599,0,Named utility
+NV,13073,"Mt Wheeler Power, Inc",5175,0,0,5175,5175,Named utility
+NV,13407,Nevada Power Co,0,991691,893,992584,893,Named utility
+NV,14245,Overton Power District No 5,0,15852,0,15852,0,Named utility
+NV,15308,Plumas-Sierra Rural Elec Coop,454,0,0,454,454,Named utility
+NV,17166,Sierra Pacific Power Co,0,349162,1201,350363,1201,Named utility
+NV,18260,Surprise Valley Electrification,6,0,0,6,6,Named utility
+NV,19840,"Valley Electric Assn, Inc",22885,0,0,22885,22885,Named utility
+NV,20332,Wells Rural Electric Co,4653,0,0,4653,4653,Named utility
+NV,22814,Raft Rural Elec Coop Inc,0,1568,0,1568,0,Named utility
+NV,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+NV,58123,Aha Macav Power Service,0,209,0,209,0,Named utility
+NV,99999,Adjustment 2025,0,0,1066,1066,1066,"EIA imputation, not a customer"
+NY,122,Village of Arcade - (NY),3785,0,0,3785,3785,Named utility
+NY,183,Village of Akron - (NY),1453,0,0,1453,1453,Named utility
+NY,1343,Bath Electric Gas & Water,3762,0,0,3762,3762,Named utility
+NY,1604,Village of Bergen - (NY),573,0,0,573,573,Named utility
+NY,1970,Village of Boonville - (NY),175,1974,0,2149,175,Named utility
+NY,2272,Village of Brocton - (NY),835,0,0,835,835,Named utility
+NY,3164,Village of Castile - (NY),543,0,0,543,543,Named utility
+NY,3249,Central Hudson Gas & Elec Corp,174181,1178,121048,296407,295229,Named utility
+NY,3525,Village of Churchville - (NY),1047,0,0,1047,1047,Named utility
+NY,4226,Consolidated Edison Co-NY Inc,5302,3115262,12699,3133263,18001,Named utility
+NY,5021,Delaware County Elec Coop Inc,23,5406,0,5429,23,Named utility
+NY,5875,Village of Endicott - (NY),0,2724,0,2724,0,Named utility
+NY,5930,Village of Fairport - (NY),2,16404,8,16414,10,Named utility
+NY,6369,Fishers Island Utility Co Inc,0,655,0,655,0,Named utility
+NY,6711,Village of Frankfort - (NY),1635,0,0,1635,1635,Named utility
+NY,6775,Village of Freeport - (NY),0,0,13422,13422,13422,Named utility
+NY,7600,Village of Green Island - (NY),1451,0,0,1451,1451,Named utility
+NY,7624,Village of Greene - (NY),1113,0,0,1113,1113,Named utility
+NY,8733,Village of Holley - (NY),827,0,0,827,827,Named utility
+NY,9200,Village of Ilion - (NY),3730,0,0,3730,3730,Named utility
+NY,9645,Jamestown Board of Public Util,0,16267,0,16267,0,Named utility
+NY,10610,"Lake Placid Village, Inc - (NY)",4341,0,0,4341,4341,Named utility
+NY,11083,Village of Little Valley - (NY),1150,0,0,1150,1150,Named utility
+NY,11171,Long Island Power Authority,90,1026128,7334,1033552,7424,Named utility
+NY,11811,Town of Massena - (NY),8126,0,0,8126,8126,Named utility
+NY,11892,Village of Mayville - (NY),878,0,0,878,878,Named utility
+NY,12759,Mohawk Municipal Comm,1131,0,0,1131,1131,Named utility
+NY,13511,New York State Elec & Gas Corp,6,737530,56166,793702,56172,Named utility
+NY,13573,Niagara Mohawk Power Corp.,578545,988184,913,1567642,579458,Named utility
+NY,14125,"Oneida-Madison Elec Coop, Inc",0,2097,0,2097,0,Named utility
+NY,14154,Orange & Rockland Utils Inc,348,211664,1050,213062,1398,Named utility
+NY,14267,"Otsego Electric Coop, Inc",0,4684,0,4684,0,Named utility
+NY,15145,City of Plattsburgh - (NY),8663,0,8,8671,8671,Named utility
+NY,16183,Rochester Gas & Electric Corp,21,343209,10387,353617,10408,Named utility
+NY,16217,Village of Rockville Centre - (NY),4562,0,0,4562,4562,Named utility
+NY,16325,Village of Rouses Point - (NY),1179,0,0,1179,1179,Named utility
+NY,16549,City of Salamanca - (NY),3570,0,0,3570,3570,Named utility
+NY,17079,Village of Sherburne - (NY),1889,0,0,1889,1889,Named utility
+NY,17085,City of Sherrill - (NY),1619,0,0,1619,1619,Named utility
+NY,17186,Village of Silver Springs - (NY),422,0,0,422,422,Named utility
+NY,17280,Village of Skaneateles - (NY),2,1266,0,1268,2,Named utility
+NY,17512,Village of Solvay - (NY),4711,0,0,4711,4711,Named utility
+NY,17789,Village of Spencerport - (NY),2558,0,0,2558,2558,Named utility
+NY,17846,Village of Springville - (NY),2187,0,0,2187,2187,Named utility
+NY,18102,"Steuben Rural Elec Coop, Inc",0,6242,0,6242,0,Named utility
+NY,18813,Village of Theresa - (NY),430,0,0,430,430,Named utility
+NY,19274,Village of Tupper Lake - (NY),1758,0,0,1758,1758,Named utility
+NY,20193,Village of Watkins Glen - (NY),1060,0,0,1060,1060,Named utility
+NY,20337,Village of Wellsville - (NY),2200,0,0,2200,2200,Named utility
+NY,20480,Village of Westfield - (NY),2482,0,0,2482,2482,Named utility
+NY,66101,FirstEnergy Pennsylvania Electric Co,0,5,3428,3433,3428,Named utility
+NY,99999,Adjustment 2025,0,0,21655,21655,21655,"EIA imputation, not a customer"
+OH,118,"Adams Rural Electric Coop, Inc",0,7387,0,7387,0,Named utility
+OH,282,Village of Arcadia - (OH),255,0,0,255,255,Named utility
+OH,768,City of Arcanum - (OH),1525,0,0,1525,1525,Named utility
+OH,1832,Village of Blanchester - (OH),1963,0,0,1963,1963,Named utility
+OH,2054,City of Bowling Green - (OH),0,12971,2,12973,2,Named utility
+OH,2205,Village of Brewster - (OH),0,908,0,908,0,Named utility
+OH,2439,City of Bryan - (OH),0,5070,0,5070,0,Named utility
+OH,2502,"Buckeye Rural Elec Coop, Inc",0,16056,0,16056,0,Named utility
+OH,2651,Butler Rural Electric Coop Inc - (OH),0,11531,0,11531,0,Named utility
+OH,3008,Village of Carey - (OH),0,1773,0,1773,0,Named utility
+OH,3076,"Carroll Electric Coop, Inc - (OH)",0,10799,0,10799,0,Named utility
+OH,3216,City of Celina - (OH),0,0,7726,7726,7726,Named utility
+OH,3542,Duke Energy Ohio Inc,47,710054,1285,711386,1332,Named utility
+OH,3755,Cleveland Electric Illum Co,27363,345328,318214,690905,345577,Named utility
+OH,3762,City of Cleveland - (OH),64905,0,0,64905,64905,Named utility
+OH,3824,Clyde Light & Power,0,2785,0,2785,0,Named utility
+OH,4061,City of Columbiana - (OH),3855,0,0,3855,3855,Named utility
+OH,4065,City of Columbus - (OH),383,14382,688,15453,1071,Named utility
+OH,4683,City of Cuyahoga Falls - (OH),94,24159,3,24256,97,Named utility
+OH,4796,"Darke Rural Electric Coop, Inc",0,5022,0,5022,0,Named utility
+OH,4922,Dayton Power & Light Co,36514,446982,0,483496,36514,Named utility
+OH,5096,Village of Deshler - (OH),0,805,0,805,0,Named utility
+OH,5336,City of Dover - (OH),209,5196,441,5846,650,Named utility
+OH,5833,Village of Elmore - (OH),859,0,0,859,859,Named utility
+OH,6335,"Firelands Electric Coop, Inc",0,8758,0,8758,0,Named utility
+OH,6804,Frontier Power Company,8407,0,0,8407,8407,Named utility
+OH,7100,Village of Genoa - (OH),1105,0,0,1105,1105,Named utility
+OH,7131,Village of Georgetown - (OH),0,1968,0,1968,0,Named utility
+OH,7311,Village of Glouster - (OH),824,0,0,824,824,Named utility
+OH,7891,Guernsey-Muskingum El Coop Inc,0,15340,9,15349,9,Named utility
+OH,7977,City of Hamilton - (OH),27209,0,0,27209,27209,Named utility
+OH,8034,Hancock-Wood Electric Coop Inc,0,11179,0,11179,0,Named utility
+OH,8240,Village of Haskins - (OH),515,0,0,515,515,Named utility
+OH,8761,Holmes-Wayne Electric Coop Inc,0,275,14518,14793,14518,Named utility
+OH,8972,City of Hudson - (OH),6168,0,0,6168,6168,Named utility
+OH,9572,Village of Jackson Center - (OH),0,664,0,664,0,Named utility
+OH,9598,City of Jackson - (OH),3429,0,0,3429,3429,Named utility
+OH,10668,Licking Rural Electric Inc,0,26026,12,26038,12,Named utility
+OH,10830,City of Lebanon - (OH),0,8852,0,8852,0,Named utility
+OH,11126,Village of Lodi - (OH),1687,0,0,1687,1687,Named utility
+OH,11200,"Lorain-Medina R E C, Inc",0,15298,0,15298,0,Named utility
+OH,11203,Logan County Coop Power & Light,0,4505,0,4505,0,Named utility
+OH,12302,City of Mendon - (OH),317,0,0,317,317,Named utility
+OH,12377,Midwest Energy Cooperative - (MI),877,0,0,877,877,Named utility
+OH,12515,"Midwest Electric, Inc - (OH)",0,10820,0,10820,0,Named utility
+OH,12660,Village of Minster - (OH),0,1342,0,1342,0,Named utility
+OH,12990,Consolidated Cooperative,0,17091,0,17091,0,Named utility
+OH,13209,City of Napoleon - (OH),1809,3500,0,5309,1809,Named utility
+OH,13420,Village of New Bremen - (OH),0,1330,0,1330,0,Named utility
+OH,13563,City of Newton Falls - (OH),5,2307,0,2312,5,Named utility
+OH,13602,City of Niles - (OH),0,0,11882,11882,11882,Named utility
+OH,13693,"North Central Elec Coop, Inc - (OH)",0,8431,0,8431,0,Named utility
+OH,13704,"North Western Elec Coop, Inc",0,5368,0,5368,0,Named utility
+OH,13932,Village of Oak Harbor - (OH),1368,0,0,1368,1368,Named utility
+OH,13949,City of Oberlin - (OH),2731,0,0,2731,2731,Named utility
+OH,13998,Ohio Edison Co,84528,389588,503886,978002,588414,Named utility
+OH,14006,Ohio Power Co,38693,1316384,989,1356066,39682,Named utility
+OH,14015,Ohio Valley Electric Corp,0,0,0,0,0,Named utility
+OH,14194,City of Orrville - (OH),6327,0,0,6327,6327,Named utility
+OH,14381,City of Painesville - (OH),0,10578,121,10699,121,Named utility
+OH,14599,"Paulding-Putman Elec Coop, Inc",0,9153,0,9153,0,Named utility
+OH,14650,Village of Pemberville - (OH),266,0,0,266,266,Named utility
+OH,15054,"Pioneer Rural Elec Coop, Inc - (OH)",0,16384,0,16384,0,Named utility
+OH,15095,City of Piqua - (OH),0,9802,0,9802,0,Named utility
+OH,15865,Village of Republic - (OH),279,0,0,279,279,Named utility
+OH,16062,Village of Ripley - (OH),928,0,0,928,928,Named utility
+OH,16951,Seville Board of Public Affairs,1983,0,0,1983,1983,Named utility
+OH,17043,City of Shelby - (OH),5091,0,0,5091,5091,Named utility
+OH,17865,City of St Clairsville - (OH),0,2602,0,2602,0,Named utility
+OH,17891,City of St Marys - (OH),0,3756,0,3756,0,Named utility
+OH,18085,South Central Power Company,0,118429,29,118458,29,Named utility
+OH,18941,City of Tipp City - (OH),0,4850,0,4850,0,Named utility
+OH,18944,Village of Tontogany - (OH),206,0,0,206,206,Named utility
+OH,18997,The Toledo Edison Co,1351,187226,97427,286004,98778,Named utility
+OH,19176,"Tricounty Rural Elec Coop, Inc - (OH)",0,3606,0,3606,0,Named utility
+OH,19501,"Union Rural Electric Coop, Inc",0,12344,48,12392,48,Named utility
+OH,19805,Village of Versailles - (OH),0,879,0,879,0,Named utility
+OH,19951,City of Wadsworth - (OH),0,12296,0,12296,0,Named utility
+OH,20077,City of Wapakoneta - (OH),0,5029,0,5029,0,Named utility
+OH,20150,Washington Electric Coop - (OH),8339,0,0,8339,8339,Named utility
+OH,20313,Village of Wellington - (OH),0,2489,0,2489,0,Named utility
+OH,20477,City of Westerville - (OH),0,15791,0,15791,0,Named utility
+OH,20977,City of Woodsfield - (OH),1270,0,0,1270,1270,Named utility
+OH,21101,Village of Yellow Springs - (OH),58,2199,0,2257,58,Named utility
+OH,36189,"Mid-Ohio Energy Coop, Inc",0,8068,0,8068,0,Named utility
+OH,99999,Adjustment 2025,0,0,35870,35870,35870,"EIA imputation, not a customer"
+OK,296,"Alfalfa Electric Coop, Inc",0,2646,0,2646,0,Named utility
+OK,416,City of Altus - (OK),0,8252,0,8252,0,Named utility
+OK,588,Anadarko Public Works Authority,0,2380,0,2380,0,Named utility
+OK,817,Arkansas Valley Elec Coop Corp,0,4272,0,4272,0,Named utility
+OK,1800,City of Blackwell - (OK),2900,0,0,2900,2900,Named utility
+OK,2911,"Canadian Valley Elec Coop, Inc",0,24981,0,24981,0,Named utility
+OK,3226,"Central Rural Electric Cooperative, Inc",206,19846,0,20052,206,Named utility
+OK,3478,Cimarron Electric Coop,0,15541,0,15541,0,Named utility
+OK,3527,Choctaw Electric Coop Inc,0,21697,0,21697,0,Named utility
+OK,3647,City of Claremore,0,12018,219,12237,219,Named utility
+OK,3986,City of Collinsville - (OK),0,3919,0,3919,0,Named utility
+OK,4078,City of Comanche - (OK),0,682,0,682,0,Named utility
+OK,4296,"Cookson Hills Elec Coop, Inc",0,17740,0,17740,0,Named utility
+OK,4401,"Cotton Electric Coop, Inc",0,19906,0,19906,0,Named utility
+OK,5429,City of Duncan - (OK),0,7314,0,7314,0,Named utility
+OK,5598,East Central Oklahoma Elec Coop Inc,0,33382,0,33382,0,Named utility
+OK,5661,City of Edmond - (OK),0,39944,0,39944,0,Named utility
+OK,5860,Empire District Electric Co,0,4037,8,4045,8,Named utility
+OK,6152,City of Fairview - (OK),0,1315,0,1315,0,Named utility
+OK,6750,City of Frederick - (OK),250,0,0,250,250,Named utility
+OK,7490,Grand River Dam Authority,0,0,0,0,0,Named utility
+OK,8183,Harmon Electric Assn Inc,2769,0,0,2769,2769,Named utility
+OK,8799,City of Hominy - (OK),1199,0,0,1199,1199,Named utility
+OK,9246,"Indian Electric Coop, Inc",14832,0,0,14832,14832,Named utility
+OK,10012,Kay Electric Coop,0,4389,0,4389,0,Named utility
+OK,10170,"Kiamichi Electric Coop, Inc",20997,0,0,20997,20997,Named utility
+OK,10320,City of Kingfisher - (OK),0,1879,0,1879,0,Named utility
+OK,10599,"Lake Region Electric Coop, Inc - (OK)",0,25042,0,25042,0,Named utility
+OK,10777,Town of Laverne - (OK),618,0,0,618,618,Named utility
+OK,10970,City of Lexington - (OK),719,0,0,719,719,Named utility
+OK,11058,City of Lindsay - (OK),0,1079,0,1079,0,Named utility
+OK,11691,City of Marlow - (OK),0,1975,0,1975,0,Named utility
+OK,12408,Miami Special Utility Authority,662,0,0,662,662,Named utility
+OK,12892,City of Mooreland - (OK),842,0,0,842,842,Named utility
+OK,13530,City of Newkirk - (OK),0,0,0,0,0,Named utility
+OK,13734,Northeast Oklahoma Electric Co,0,37395,0,37395,0,Named utility
+OK,13807,Northwestern Electric Coop Inc - (OK),9644,0,0,9644,9644,Named utility
+OK,13838,"Northfork Electric Coop, Inc",0,5135,0,5135,0,Named utility
+OK,14057,Okeene Public Works Authority,530,0,0,530,530,Named utility
+OK,14062,Oklahoma Electric Coop Inc,0,59539,0,59539,0,Named utility
+OK,14063,Oklahoma Gas & Electric Co,0,741908,141,742049,141,Named utility
+OK,14289,Ozarks Electric Coop Corp - (AR),0,11873,0,11873,0,Named utility
+OK,14582,City of Pawhuska - (OK),1668,0,0,1668,1668,Named utility
+OK,14775,People's Electric Cooperative,0,14774,0,14774,0,Named utility
+OK,14829,City of Perry - (OK),0,2379,0,2379,0,Named utility
+OK,15202,City of Ponca City - (OK),13907,0,0,13907,13907,Named utility
+OK,15311,Prague Public Works Authority,0,1124,0,1124,0,Named utility
+OK,15474,Public Service Co of Oklahoma,200,509063,106,509369,306,Named utility
+OK,15515,City of Purcell - (OK),0,2489,0,2489,0,Named utility
+OK,15746,Red River Valley Rrl Elec Assn,16152,0,0,16152,16152,Named utility
+OK,15923,City of Pond Creek - (OK),555,0,0,555,555,Named utility
+OK,16382,"Rural Electric Coop, Inc - (OK)",0,9157,0,9157,0,Named utility
+OK,16561,City of Sallisaw - (OK),2841,0,0,2841,2841,Named utility
+OK,17286,City of Skiatook - (OK),0,3641,0,3641,0,Named utility
+OK,17603,Southeastern Electric Coop Inc - (OK),0,15501,0,15501,0,Named utility
+OK,17671,Southwest Arkansas E C C,0,220,0,220,0,Named utility
+OK,17681,Southwest Rural Elec Assn Inc,0,3515,0,3515,0,Named utility
+OK,17715,Southwestern Electric Coop Inc - (NM),0,0,0,0,0,Named utility
+OK,18125,Stillwater Utilities Authority,0,19577,27,19604,27,Named utility
+OK,18126,City of Stilwell - (OK),0,1590,0,1590,0,Named utility
+OK,18224,City of Stroud - (OK),1205,0,0,1205,1205,Named utility
+OK,18433,Tahlequah Public Works Authority,900,7086,0,7986,900,Named utility
+OK,18524,Tecumseh Utility Authority,2097,0,0,2097,2097,Named utility
+OK,19160,"Tri-County Electric Coop, Inc (OK)",0,15072,0,15072,0,Named utility
+OK,19785,Verdigris Valley Elec Coop Inc,0,35514,0,35514,0,Named utility
+OK,20163,Wagoner Public Works Authority,0,3315,0,3315,0,Named utility
+OK,20196,City of Watonga - (OK),0,1633,0,1633,0,Named utility
+OK,21066,City of Wynnewood - (OK),0,920,0,920,0,Named utility
+OK,60482,CKenergy Electric Cooperative,0,22775,0,22775,0,Named utility
+OK,99999,Adjustment 2025,0,0,32855,32855,32855,"EIA imputation, not a customer"
+OR,907,City of Ashland - (OR),10947,0,0,10947,10947,Named utility
+OR,1176,City of Bandon - (OR),3348,0,0,3348,3348,Named utility
+OR,1736,Blachly-Lane County Coop El Assn,3275,0,0,3275,3275,Named utility
+OR,1738,Bonneville Power Administration,0,0,0,0,0,Named utility
+OR,2955,Canby Utility Board,5360,2298,0,7658,5360,Named utility
+OR,3136,City of Cascade Locks - (OR),60,0,0,60,60,Named utility
+OR,3240,Central Electric Coop Inc - (OR),0,35385,0,35385,0,Named utility
+OR,3264,Central Lincoln People's Ut Dt,0,36094,19,36113,19,Named utility
+OR,3739,Clearwater Power Company,0,146,0,146,0,Named utility
+OR,4005,"Columbia Basin Elec Cooperative, Inc",591,3272,0,3863,591,Named utility
+OR,4041,"Columbia Rural Elec Assn, Inc",0,44,0,44,0,Named utility
+OR,4317,"Coos-Curry Electric Coop, Inc",0,15854,0,15854,0,Named utility
+OR,4743,"Consumers Power, Inc",0,18921,0,18921,0,Named utility
+OR,5327,Douglas Electric Coop - (OR),0,9985,0,9985,0,Named utility
+OR,5354,City of Drain - (OR),339,353,0,692,339,Named utility
+OR,6022,City of Eugene - (OR),0,87314,3081,90395,3081,Named utility
+OR,6582,City of Forest Grove,10355,0,181,10536,10536,Named utility
+OR,8515,City of Hermiston,0,4800,0,4800,0,Named utility
+OR,8830,Hood River Electric Coop,3546,0,0,3546,3546,Named utility
+OR,9191,Idaho Power Co,1,14177,1,14179,2,Named utility
+OR,10681,Lane Electric Coop Inc,0,12463,0,12463,0,Named utility
+OR,11589,"Harney Electric Coop, Inc",0,965,0,965,0,Named utility
+OR,12187,City of McMinnville - (OR),14067,0,3599,17666,17666,Named utility
+OR,12439,"Midstate Electric Coop, Inc",0,18875,0,18875,0,Named utility
+OR,12615,City of Milton-Freewater- (OR),0,3595,0,3595,0,Named utility
+OR,12789,City of Monmouth - (OR),0,4604,0,4604,0,Named utility
+OR,13788,Northern Wasco County PUD - (OR),0,9773,0,9773,0,Named utility
+OR,14109,"Oregon Trail El Cons Coop, Inc",0,25995,0,25995,0,Named utility
+OR,14354,PacifiCorp,2628,556195,5159,563982,7787,Named utility
+OR,15248,Portland General Electric Co,0,840457,0,840457,0,Named utility
+OR,16555,Salem Electric - (OR),0,18236,13,18249,13,Named utility
+OR,17839,City of Springfield - (OR),14902,0,15330,30232,30232,Named utility
+OR,18260,Surprise Valley Electrification,1215,0,0,1215,1215,Named utility
+OR,18917,Tillamook Peoples Utility Dist,20263,0,0,20263,20263,Named utility
+OR,19325,Umatilla Electric Coop Assn,0,12784,0,12784,0,Named utility
+OR,20138,"Wasco Electric Coop, Inc",485,3859,0,4344,485,Named utility
+OR,20385,West Oregon Electric Coop Inc,4280,0,0,4280,4280,Named utility
+OR,28541,Clatskanie Peoples Util Dist,0,4172,12,4184,12,Named utility
+OR,40437,Emerald People's Utility Dist,0,19807,139,19946,139,Named utility
+OR,40438,Columbia River Peoples Ut Dist,0,18460,3,18463,3,Named utility
+OR,99999,Adjustment 2025,0,0,3614,3614,3614,"EIA imputation, not a customer"
+PA,1618,Borough of Berlin - (PA),1104,0,0,1104,1104,Named utility
+PA,1823,Borough of Blakely - (PA),0,3434,0,3434,0,Named utility
+PA,3329,Borough of Chambersburg - (PA),0,0,9952,9952,9952,Named utility
+PA,3597,Citizens Electric Co - (PA),0,6005,0,6005,0,Named utility
+PA,5442,Borough of Duncannon - (PA),230,0,0,230,230,Named utility
+PA,5487,Duquesne Light Co,4,550343,0,550347,4,Named utility
+PA,5828,Borough of Ellwood City - (PA),3556,0,0,3556,3556,Named utility
+PA,5935,Borough of Ephrata - (PA),0,5871,0,5871,0,Named utility
+PA,7719,Borough of Grove City - (PA),2558,0,0,2558,2558,Named utility
+PA,8254,Borough of Hatfield- (PA),0,1716,0,1716,0,Named utility
+PA,10494,Borough of Kutztown - (PA),0,2204,0,2204,0,Named utility
+PA,10702,Borough of Lansdale,0,7746,0,7746,0,Named utility
+PA,12474,Borough of Middletown - (PA),0,3948,0,3948,0,Named utility
+PA,12523,Borough of Mifflinburg - (PA),0,1642,0,1642,0,Named utility
+PA,12817,Mont Alto Borough,0,696,0,696,0,Named utility
+PA,13205,"New Enterprise R E C, Inc",0,3446,0,3446,0,Named utility
+PA,13489,Borough of New Wilmington - (PA),533,0,0,533,533,Named utility
+PA,14124,Borough of Olyphant - (PA),0,2420,0,2420,0,Named utility
+PA,14715,PPL Electric Utilities Corp,0,1311251,0,1311251,0,Named utility
+PA,14792,Borough of Perkasie - (PA),4060,0,0,4060,4060,Named utility
+PA,14940,PECO Energy Co,0,1638274,0,1638274,0,Named utility
+PA,15045,Pike County Light & Power Co,4279,39,31,4349,4310,Named utility
+PA,15104,Borough of Pitcairn - (PA),0,1739,0,1739,0,Named utility
+PA,15541,Borough of Quakertown - (PA),0,3980,0,3980,0,Named utility
+PA,16780,Borough of Schuylkill Haven - (PA),2679,0,0,2679,2679,Named utility
+PA,16853,Borough of St Clair - (PA),0,1788,0,1788,0,Named utility
+PA,18284,Borough of Summerhill - (PA),259,0,0,259,259,Named utility
+PA,18456,Borough of Tarentum - (PA),0,1966,0,1966,0,Named utility
+PA,19390,"UGI Utilities, Inc",54701,0,765,55466,55466,Named utility
+PA,20334,Wellsborough Electric Co,0,5173,0,5173,0,Named utility
+PA,40167,"Somerset Rural Elec Coop, Inc",9027,3327,0,12354,9027,Named utility
+PA,40219,"United Electric Coop, Inc - (PA)",0,16605,0,16605,0,Named utility
+PA,40220,Adams Electric Cooperative Inc,0,32580,0,32580,0,Named utility
+PA,40221,"Bedford Rural Elec Coop, Inc",0,8849,0,8849,0,Named utility
+PA,40222,Valley Rural Electric Coop Inc,0,18057,0,18057,0,Named utility
+PA,40223,Warren Electric Coop Inc,0,7998,0,7998,0,Named utility
+PA,40224,"Central Electric Coop, Inc - (PA)",0,23675,0,23675,0,Named utility
+PA,40289,Claverack Rural Elec Coop Inc,1425,15340,0,16765,1425,Named utility
+PA,40290,Tri-County Rural Elec Coop Inc (PA),7282,10932,0,18214,7282,Named utility
+PA,40291,"Sullivan County R E C, Inc - (PA)",0,5737,0,5737,0,Named utility
+PA,40292,REA Energy Coop Inc,0,20951,0,20951,0,Named utility
+PA,40293,"Northwestern Rural E C A, Inc - (PA)",0,18200,0,18200,0,Named utility
+PA,61353,Philadelphia Authority for Industrial Development,0,0,0,0,0,Named utility
+PA,66101,FirstEnergy Pennsylvania Electric Co,9,1843351,36,1843396,45,Named utility
+PA,99999,Adjustment 2025,0,0,14418,14418,14418,"EIA imputation, not a customer"
+RI,1857,Block Island Utility District,0,1637,0,1637,0,Named utility
+RI,13214,The Narragansett Electric Co,280013,182752,296,463061,280309,Named utility
+RI,14537,Clear River Electric and Water District,2927,1461,0,4388,2927,Named utility
+SC,34,City of Abbeville - (SC),3087,0,0,3087,3087,Named utility
+SC,162,Aiken Electric Coop Inc,0,50850,0,50850,0,Named utility
+SC,1170,Bamberg Board of Public Works,7,1821,0,1828,7,Named utility
+SC,1613,Berkeley Electric Coop Inc,0,121708,0,121708,0,Named utility
+SC,1763,"Black River Electric Coop, Inc - (SC)",0,30874,0,30874,0,Named utility
+SC,1890,Blue Ridge Electric Coop Inc - (SC),0,69039,0,69039,0,Named utility
+SC,2212,"Broad River Electric Coop, Inc",24150,0,0,24150,24150,Named utility
+SC,2890,City of Camden,10325,0,0,10325,10325,Named utility
+SC,3046,Duke Energy Progress - (NC),208,149765,80,150053,288,Named utility
+SC,3804,Clinton Combined Utility Sys,200,3528,0,3728,200,Named utility
+SC,3844,"Coastal Electric Coop, Inc - (SC)",0,10843,0,10843,0,Named utility
+SC,5402,City of Due West - (SC),383,0,0,383,383,Named utility
+SC,5416,"Duke Energy Carolinas, LLC",250,603194,600,604044,850,Named utility
+SC,5644,"Edisto Electric Coop, Inc",0,15540,0,15540,0,Named utility
+SC,5929,"Fairfield Electric Coop, Inc",33071,0,0,33071,33071,Named utility
+SC,6709,Easley Combined Utility System,19,15998,2,16019,21,Named utility
+SC,6894,City of Gaffney - (SC),104,6094,0,6198,104,Named utility
+SC,7128,City of Georgetown - (SC),0,4172,0,4172,0,Named utility
+SC,7646,Greenwood CPW,8231,2237,1208,11676,9439,Named utility
+SC,7654,Greer Commission of Public Wks,188,23004,0,23192,188,Named utility
+SC,8333,Haywood Electric Member Corp,0,10,0,10,0,Named utility
+SC,8786,Horry Electric Coop Inc,0,91545,0,91545,0,Named utility
+SC,10768,"Laurens Electric Coop, Inc",0,59221,0,59221,0,Named utility
+SC,11019,Little River Electric Coop Inc,0,13120,0,13120,0,Named utility
+SC,11118,Lockhart Power Co,4961,0,0,4961,4961,Named utility
+SC,11355,"Lynches River Elec Coop, Inc",2300,19477,0,21777,2300,Named utility
+SC,12462,Mid-Carolina Electric Coop Inc,0,57067,0,57067,0,Named utility
+SC,13523,City of Newberry - (SC),4500,0,0,4500,4500,Named utility
+SC,13524,"Newberry Electric Coop, Inc",13281,0,1,13282,13282,Named utility
+SC,14164,City of Orangeburg - (SC),0,20682,0,20682,0,Named utility
+SC,14175,"Tri-County Electric Coop, Inc (SC)",17670,0,0,17670,17670,Named utility
+SC,14398,Palmetto Electric Coop Inc,0,69848,0,69848,0,Named utility
+SC,15433,Town of Prosperity - (SC),706,0,0,706,706,Named utility
+SC,16195,City of Rock Hill - (SC),0,36785,1,36786,1,Named utility
+SC,16606,"Santee Electric Coop, Inc",35356,0,0,35356,35356,Named utility
+SC,16921,City of Seneca - (SC),6058,0,0,6058,6058,Named utility
+SC,17539,"Dominion Energy South Carolina, Inc",2729,709248,702,712679,3431,Named utility
+SC,17543,South Carolina Public Service Authority,0,189258,51,189309,51,Named utility
+SC,19431,City of Union - (SC),5893,0,0,5893,5893,Named utility
+SC,20490,City of Westminster - (SC),8,1524,0,1532,8,Named utility
+SC,21002,York Electric Coop Inc,571,65814,0,66385,571,Named utility
+SC,21526,City of Laurens - (SC),1437,3149,0,4586,1437,Named utility
+SC,66073,MPD Electric Cooperative,0,32130,0,32130,0,Named utility
+SC,99999,Adjustment 2025,0,0,11104,11104,11104,"EIA imputation, not a customer"
+SD,831,City of Arlington - (SD),0,312,0,312,0,Named utility
+SD,1004,City of Aurora - (SD),547,0,0,547,547,Named utility
+SD,1080,City of Badger - (SD),0,71,0,71,0,Named utility
+SD,1601,City of Beresford,0,1005,0,1005,0,Named utility
+SD,1769,"Black Hills Electric Coop, Inc",0,9415,0,9415,0,Named utility
+SD,1898,"Bon Homme Yankton El Assn, Inc",3505,0,0,3505,3505,Named utility
+SD,2285,City of Brookings - (SD),0,10680,2,10682,2,Named utility
+SD,2655,"Butte Electric Coop, Inc",0,6147,0,6147,0,Named utility
+SD,2986,"Cam Wal Electric Coop, Inc",2272,0,0,2272,2272,Named utility
+SD,3236,"Central Electric Coop, Inc - (SD)",6515,0,0,6515,6515,Named utility
+SD,3315,"Charles Mix Electric Assn, Inc",2288,0,0,2288,2288,Named utility
+SD,3435,"Cherry-Todd Electric Coop, Inc",0,3479,0,3479,0,Named utility
+SD,3716,Clay-Union Electric Corp,3350,0,0,3350,3350,Named utility
+SD,3735,City of Colman - (SD),356,0,0,356,356,Named utility
+SD,3850,"Codington-Clark Elec Coop, Inc",0,5387,0,5387,0,Named utility
+SD,4720,Dakota Energy Coop Inc,0,3231,0,3231,0,Named utility
+SD,5328,"Douglas Electric Coop, Inc",728,0,0,728,728,Named utility
+SD,5771,City of Elk Point,851,0,0,851,851,Named utility
+SD,6272,"FEM Electric Assn, Inc",0,1836,0,1836,0,Named utility
+SD,6390,City of Flandreau,0,1428,0,1428,0,Named utility
+SD,6615,City of Fort Pierre - (SD),0,0,0,0,0,Named utility
+SD,7484,"Grand Electric Coop, Inc",0,5020,0,5020,0,Named utility
+SD,7712,City of Groton - (SD),0,636,0,636,0,Named utility
+SD,7870,H-D Electric Coop Inc,0,3046,0,3046,0,Named utility
+SD,8919,City of Howard - (SD),524,0,0,524,524,Named utility
+SD,10329,"Kingsbury Electric Coop, Inc",0,1149,0,1149,0,Named utility
+SD,10558,"LaCreek Electric Assn, Inc",0,5724,0,5724,0,Named utility
+SD,10632,"Lake Region Electric Assn, Inc - (SD)",0,2902,0,2902,0,Named utility
+SD,11475,City of Madison - (SD),0,0,2818,2818,2818,Named utility
+SD,12199,Montana-Dakota Utilities Co,6348,0,0,6348,6348,Named utility
+SD,12341,MidAmerican Energy Co,4306,0,0,4306,4306,Named utility
+SD,12915,Moreau-Grand Electric Coop Inc,0,6150,0,6150,0,Named utility
+SD,13337,Nebraska Public Power District,0,1101,0,1101,0,Named utility
+SD,13685,"Niobrara Electric Assn, Inc",8,0,0,8,8,Named utility
+SD,13750,"Northern Electric Coop, Inc",0,5864,0,5864,0,Named utility
+SD,13781,Northern States Power Co - Minnesota,50,95510,0,95560,50,Named utility
+SD,13809,NorthWestern Energy - (SD),0,52105,11,52116,11,Named utility
+SD,13853,Oahe Electric Coop Inc,2335,0,0,2335,2335,Named utility
+SD,14232,Otter Tail Power Co,12,12622,12,12646,24,Named utility
+SD,14489,City of Parker - (SD),0,513,0,513,0,Named utility
+SD,15040,City of Pierre - (SD),0,6183,0,6183,0,Named utility
+SD,15134,City of Plankinton - (SD),0,393,0,393,0,Named utility
+SD,16286,Rosebud Electric Coop Inc,0,4911,0,4911,0,Named utility
+SD,17265,City of Sioux Falls - (SD),0,1989,0,1989,0,Named utility
+SD,17267,Sioux Valley SW Elec Coop,0,22989,0,22989,0,Named utility
+SD,17593,"Southeast Electric Coop, Inc",0,24,0,24,0,Named utility
+SD,19060,"Traverse Electric Coop, Inc",0,1494,0,1494,0,Named utility
+SD,19293,Southeastern Electric Coop Inc - (SD),0,27998,0,27998,0,Named utility
+SD,19333,City of Tyndall - (SD),497,0,0,497,497,Named utility
+SD,19493,Union County Electric Coop Inc,0,1371,0,1371,0,Named utility
+SD,19545,"Black Hills Power, Inc.",0,67608,0,67608,0,Named utility
+SD,19788,City of Vermillion - (SD),0,4331,0,4331,0,Named utility
+SD,19896,City of Volga - (SD),1094,0,0,1094,1094,Named utility
+SD,20187,Watertown Municipal Utilities,11856,0,0,11856,11856,Named utility
+SD,20359,City of Wessington Springs,0,501,0,501,0,Named utility
+SD,20368,West Central Electric Coop Inc - (SD),0,5448,0,5448,0,Named utility
+SD,20401,West River Electric Assn Inc,0,18975,0,18975,0,Named utility
+SD,20422,Whetstone Valley Elec Coop Inc,0,3257,0,3257,0,Named utility
+SD,20823,Winner Municipal Utility,0,1419,0,1419,0,Named utility
+SD,26120,Town of Langford- (SD),165,0,0,165,165,Named utility
+SD,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+SD,58139,Town of Pickstown - (SD),0,172,0,172,0,Named utility
+SD,99999,Adjustment 2025,0,0,8733,8733,8733,"EIA imputation, not a customer"
+TN,577,City of Alcoa Utilities,0,28498,0,28498,0,Named utility
+TN,727,Appalachian Electric Coop,0,44280,0,44280,0,Named utility
+TN,947,Athens Utility Board,0,4769,6992,11761,6992,Named utility
+TN,1578,Benton County,0,8750,0,8750,0,Named utility
+TN,1936,Bolivar Energy Authority,0,8913,0,8913,0,Named utility
+TN,2247,City of Bristol - (TN),0,22162,7919,30081,7919,Named utility
+TN,2411,City of Brownsville,0,4076,0,4076,0,Named utility
+TN,2960,"Caney Fork Electric Coop, Inc",0,29863,0,29863,0,Named utility
+TN,3075,Carroll County - (TN),0,12363,0,12363,0,Named utility
+TN,3408,City of Chattanooga - (TN),0,164779,135,164914,135,Named utility
+TN,3704,City of Clarksville - (TN),0,77509,0,77509,0,Named utility
+TN,3758,City of Cleveland - (TN),0,29714,26,29740,26,Named utility
+TN,3812,City of Clinton - (TN),0,26320,0,26320,0,Named utility
+TN,3855,Columbia Power System - (TN),0,32032,0,32032,0,Named utility
+TN,4294,City of Cookeville - (TN),0,7525,8657,16182,8657,Named utility
+TN,4437,City of Covington - (TN),0,0,3745,3745,3745,Named utility
+TN,4622,"Cumberland Valley Electric, Inc.",0,76,0,76,0,Named utility
+TN,4624,Cumberland Elec Member Corp,0,101734,0,101734,0,Named utility
+TN,4920,City of Dayton - (TN),0,9149,0,9149,0,Named utility
+TN,5148,City of Dickson,0,31000,0,31000,0,Named utility
+TN,5399,Duck River Elec Member Corp,0,71219,123,71342,123,Named utility
+TN,5509,City of Dyersburg,0,9495,0,9495,0,Named utility
+TN,5763,City of Elizabethton - (TN),0,23433,0,23433,0,Named utility
+TN,5961,Town of Erwin - (TN),0,7669,0,7669,0,Named utility
+TN,6008,City of Etowah,0,4466,0,4466,0,Named utility
+TN,6234,City of Fayetteville,0,16729,0,16729,0,Named utility
+TN,6608,Fort Loudoun Electric Coop,0,30743,0,30743,0,Named utility
+TN,6784,French Broad Elec Member Corp,0,1002,1,1003,1,Named utility
+TN,6923,City of Gallatin - (TN),1752,21992,0,23744,1752,Named utility
+TN,7174,Gibson Electric Members Corp,0,29483,0,29483,0,Named utility
+TN,7625,City of Greeneville - (TN),32686,0,0,32686,32686,Named utility
+TN,8147,City of Harriman - (TN),0,9375,0,9375,0,Named utility
+TN,8764,"Holston Electric Coop, Inc",0,25947,0,25947,0,Named utility
+TN,9023,City of Humboldt,0,3535,0,3535,0,Named utility
+TN,9612,City of Jackson - (TN),0,32264,0,32264,0,Named utility
+TN,9697,City of Jellico,0,1621,0,1621,0,Named utility
+TN,9777,Johnson City - (TN),0,73210,0,73210,0,Named utility
+TN,10331,Kingsport Power Co,23,43678,0,43701,23,Named utility
+TN,10421,Knoxville Utilities Board,1,198070,913,198984,914,Named utility
+TN,10579,City of LaFollette,0,20083,0,20083,0,Named utility
+TN,10799,City of Lawrenceburg,0,18239,0,18239,0,Named utility
+TN,10906,City of Lenoir - (TN),0,63379,0,63379,0,Named utility
+TN,10960,City of Lewisburg - (TN),0,5046,0,5046,0,Named utility
+TN,10968,City of Lexington - (TN),0,17991,0,17991,0,Named utility
+TN,11222,Loudon Utilities Board,0,12846,0,12846,0,Named utility
+TN,11789,Maryville Utilities,1823,17654,8,19485,1831,Named utility
+TN,12186,McMinnville Electric System,0,6757,1,6758,1,Named utility
+TN,12293,City of Memphis - (TN),0,363807,20334,384141,20334,Named utility
+TN,12330,Meriwether Lewis Electric Coop,0,30485,0,30485,0,Named utility
+TN,12470,Middle Tennessee E M C,0,309969,1551,311520,1551,Named utility
+TN,12532,City of Milan - (TN),0,6908,0,6908,0,Named utility
+TN,12988,City of Morristown - (TN),0,13571,0,13571,0,Named utility
+TN,13027,"Mountain Electric Coop, Inc",0,12388,0,12388,0,Named utility
+TN,13039,City of Mt Pleasant - (TN),0,3538,0,3538,0,Named utility
+TN,13216,Nashville Electric Service,64,424744,0,424808,64,Named utility
+TN,13437,City of Newbern,0,90,1410,1500,1410,Named utility
+TN,13550,City of Newport - (TN),0,20487,0,20487,0,Named utility
+TN,13933,City of Oak Ridge,0,0,15586,15586,15586,Named utility
+TN,14455,City of Paris - (TN),0,16316,0,16316,0,Named utility
+TN,15016,Pickwick Electric Coop,0,16595,0,16595,0,Named utility
+TN,15141,Plateau Electric Cooperative,0,14323,0,14323,0,Named utility
+TN,15293,Powell Valley Electric Coop,0,21215,0,21215,0,Named utility
+TN,15507,City of Pulaski - (TN),0,12496,0,12496,0,Named utility
+TN,16223,City of Rockwood - (TN),0,12100,0,12100,0,Named utility
+TN,16930,Sequachee Valley Electric Coop,0,33315,0,33315,0,Named utility
+TN,16949,Sevier County Electric System,0,36001,0,36001,0,Named utility
+TN,17047,City of Shelbyville - (TN),0,9877,0,9877,0,Named utility
+TN,17452,City of Smithville - (TN),0,2487,0,2487,0,Named utility
+TN,17564,South Kentucky Rural E C C,0,148,0,148,0,Named utility
+TN,17694,Southwest Tennessee E M C,0,43847,0,43847,0,Named utility
+TN,17740,City of Sparta,0,2270,0,2270,0,Named utility
+TN,17829,City of Springfield - (TN),103,6535,1058,7696,1161,Named utility
+TN,18384,City of Sweetwater,0,0,7584,7584,7584,Named utility
+TN,18642,Tennessee Valley Authority,0,0,0,0,0,Named utility
+TN,18643,Tennessee Valley Electric Coop,0,16919,0,16919,0,Named utility
+TN,19149,City of Trenton - (TN),0,1959,0,1959,0,Named utility
+TN,19154,Tri-State Electric Member Corp,2834,0,0,2834,2834,Named utility
+TN,19162,Tri-County Elec Member Corp (TN),0,25085,0,25085,0,Named utility
+TN,19266,Tullahoma Board-Public Utils,0,9324,0,9324,0,Named utility
+TN,19430,City of Union City,0,5198,0,5198,0,Named utility
+TN,19574,Upper Cumberland E M C,0,45862,0,45862,0,Named utility
+TN,19898,Volunteer Electric Coop,0,105248,0,105248,0,Named utility
+TN,20228,Weakley County Mun Elec Sys,0,15300,23,15323,23,Named utility
+TN,20793,City of Winchester - (TN),0,0,5311,5311,5311,Named utility
+TN,27222,City of Ripley - (TN),0,5114,0,5114,0,Named utility
+TN,40166,"Chickasaw Electric Coop, Inc",0,19723,0,19723,0,Named utility
+TN,40236,"Forked Deer Electric Coop, Inc",0,8409,0,8409,0,Named utility
+TX,1015,Austin Energy,0,522446,0,522446,0,Named utility
+TX,1169,Bailey County Elec Coop Assn,0,3341,0,3341,0,Named utility
+TX,1175,"Bandera Electric Coop, Inc",0,35906,0,35906,0,Named utility
+TX,1273,"Bartlett Electric Coop, Inc",0,12402,0,12402,0,Named utility
+TX,1287,City of Bartlett - (TX),0,640,0,640,0,Named utility
+TX,1324,City of Bastrop - (TX),0,2224,0,2224,0,Named utility
+TX,1519,City of Bellville - (TX),0,2678,0,2678,0,Named utility
+TX,1591,"Big Country Electric Coop, Inc",0,9533,0,9533,0,Named utility
+TX,1892,"Bluebonnet Electric Coop, Inc",110122,8908,0,119030,110122,Named utility
+TX,1913,City of Boerne,0,5187,0,5187,0,Named utility
+TX,2049,"Bowie-Cass Electric Coop, Inc",34727,0,0,34727,34727,Named utility
+TX,2050,City of Bowie - (TX),0,2448,0,2448,0,Named utility
+TX,2135,City of Brady - (TX),24,2399,0,2423,24,Named utility
+TX,2194,City of Brenham - (TX),6163,0,0,6163,6163,Named utility
+TX,2210,City of Bridgeport - (TX),0,1929,0,1929,0,Named utility
+TX,2409,Brownsville Public Utilities Board,8925,29553,13058,51536,21983,Named utility
+TX,2442,City of Bryan - (TX),0,62535,0,62535,0,Named utility
+TX,2559,City of Burnet - (TX),0,2616,0,2616,0,Named utility
+TX,3168,City of Castroville - (TX),0,1341,0,1341,0,Named utility
+TX,3278,AEP Texas Central Company,10,792002,61,792073,71,Named utility
+TX,3282,"Central Texas Elec Coop, Inc",0,40305,0,40305,0,Named utility
+TX,3470,Cherokee County Elec Coop Assn - (TX),0,22613,0,22613,0,Named utility
+TX,3938,"Coleman County Elec Coop, Inc",0,7757,0,7757,0,Named utility
+TX,3940,City of College Station - (TX),0,41786,0,41786,0,Named utility
+TX,4146,Concho Valley Elec Coop Inc,0,12230,3,12233,3,Named utility
+TX,4262,Cooke County Elec Coop Assn,0,16192,0,16192,0,Named utility
+TX,4295,Comanche County Elec Coop Assn,0,7487,0,7487,0,Named utility
+TX,4610,City of Cuero - (TX),0,3382,0,3382,0,Named utility
+TX,4939,"Deaf Smith Electric Coop, Inc",0,5368,0,5368,0,Named utility
+TX,4975,Deep East Texas Elec Coop Inc,0,40518,0,40518,0,Named utility
+TX,5063,City of Denton - (TX),0,63747,10,63757,10,Named utility
+TX,5078,"Denton County Elec Coop, Inc",0,310726,79,310805,79,Named utility
+TX,5701,El Paso Electric Co,1671,354037,19,355727,1690,Named utility
+TX,5744,City of Electra - (TX),0,1008,0,1008,0,Named utility
+TX,6173,Fannin County Electric Coop,0,11962,0,11962,0,Named utility
+TX,6182,"Farmers Electric Coop, Inc - (TX)",0,91036,47,91083,47,Named utility
+TX,6183,"Fayette Electric Coop, Inc",14439,0,0,14439,14439,Named utility
+TX,6203,City of Farmersville - (TX),0,1322,0,1322,0,Named utility
+TX,6427,City of Floresville,0,16139,10,16149,10,Named utility
+TX,6611,Fort Belknap Electric Coop Inc,4747,0,0,4747,4747,Named utility
+TX,6758,City of Fredericksburg - (TX),0,4682,0,4682,0,Named utility
+TX,6958,City of Garland - (TX),70627,0,0,70627,70627,Named utility
+TX,7129,City of Georgetown - (TX),5,31649,0,31654,5,Named utility
+TX,7184,City of Giddings - (TX),2200,0,0,2200,2200,Named utility
+TX,7368,City of Goldthwaite - (TX),958,0,0,958,958,Named utility
+TX,7370,City of Gonzales - (TX),4,2392,0,2396,4,Named utility
+TX,7480,City of Granbury - (TX),5,2911,0,2916,5,Named utility
+TX,7559,"Grayson-Collin Elec Coop, Inc",108,97842,0,97950,108,Named utility
+TX,7561,"Greenbelt Electric Coop, Inc",0,3929,0,3929,0,Named utility
+TX,7634,City of Greenville - (TX),0,13037,3080,16117,3080,Named utility
+TX,7752,Guadalupe Valley Elec Coop Inc,0,95358,0,95358,0,Named utility
+TX,7958,City of Hallettsville - (TX),1197,0,0,1197,1197,Named utility
+TX,7979,Hamilton County Elec Coop Assn,0,19876,0,19876,0,Named utility
+TX,8183,Harmon Electric Assn Inc,326,0,0,326,326,Named utility
+TX,8432,City of Hemphill - (TX),0,526,0,526,0,Named utility
+TX,8435,City of Hempstead - (TX),0,2293,0,2293,0,Named utility
+TX,8620,"HILCO Electric Cooperative, Inc.",27850,0,0,27850,27850,Named utility
+TX,8801,City of Hondo - (TX),0,2321,0,2321,0,Named utility
+TX,8898,Houston County Elec Coop Inc,0,21761,0,21761,0,Named utility
+TX,8901,CenterPoint Energy,0,2544733,147,2544880,147,Named utility
+TX,9422,J-A-C Electric Coop Inc,4898,0,0,4898,4898,Named utility
+TX,9590,"Jackson Electric Coop, Inc - (TX)",0,15670,0,15670,0,Named utility
+TX,9664,City of Jasper - (TX),4111,0,0,4111,4111,Named utility
+TX,9668,"Jasper-Newton Elec Coop, Inc",0,21316,0,21316,0,Named utility
+TX,10009,Karnes Electric Coop Inc,0,13599,0,13599,0,Named utility
+TX,10359,Kirbyville Light & Power Co,900,0,0,900,900,Named utility
+TX,10532,City of La Grange - (TX),0,2422,0,2422,0,Named utility
+TX,10625,"Lamb County Electric Coop, Inc",0,2799,0,2799,0,Named utility
+TX,10649,Lamar County Elec Coop Assn,0,13121,0,13121,0,Named utility
+TX,10656,City of Lampasas - (TX),3972,0,0,3972,3972,Named utility
+TX,10817,"Lea County Electric Coop, Inc - (NM)",2206,0,0,2206,2206,Named utility
+TX,10982,City of Liberty - (TX),0,2841,0,2841,0,Named utility
+TX,11014,"Lighthouse Electric Coop, Inc",0,3880,0,3880,0,Named utility
+TX,11097,City of Livingston - (TX),0,2679,0,2679,0,Named utility
+TX,11103,City of Llano - (TX),310,1344,0,1654,310,Named utility
+TX,11119,City of Lockhart - (TX),40,5270,0,5310,40,Named utility
+TX,11292,City of Lubbock - (TX),0,94738,0,94738,0,Named utility
+TX,11316,City of Luling - (TX),0,2307,0,2307,0,Named utility
+TX,11364,"Lyntegar Electric Coop, Inc",0,9163,0,9163,0,Named utility
+TX,11501,Magic Valley Electric Coop Inc,0,129596,0,129596,0,Named utility
+TX,12268,"Medina Electric Coop, Inc",0,30778,0,30778,0,Named utility
+TX,12452,Mid-South Electric Coop Assn,0,37496,15,37511,15,Named utility
+TX,13332,"Navarro County Elec Coop, Inc",19023,0,6,19029,19029,Named utility
+TX,13418,City of New Braunfels - (TX),5,57050,41,57096,46,Named utility
+TX,13757,North Plains Electric Coop Inc,3093,0,0,3093,3093,Named utility
+TX,13830,Nueces Electric Cooperative,0,18506,0,18506,0,Named utility
+TX,14424,"Panola-Harrison Elec Coop, Inc",9448,0,25,9473,9473,Named utility
+TX,14626,"Pedernales Electric Coop, Inc",0,420437,316,420753,316,Named utility
+TX,16057,"Rio Grande Electric Coop, Inc",0,9371,0,9371,0,Named utility
+TX,16063,"Rita Blanca Electric Coop, Inc",0,1166,0,1166,0,Named utility
+TX,16146,"Navasota Valley Elec Coop, Inc",0,19861,0,19861,0,Named utility
+TX,16461,"Rusk County Electric Coop, Inc",0,18253,0,18253,0,Named utility
+TX,16604,City of San Antonio - (TX),1063,985402,2166,988631,3229,Named utility
+TX,16605,City of San Augustine - (TX),0,0,0,0,0,Named utility
+TX,16613,Sam Houston Electric Coop Inc,0,88424,0,88424,0,Named utility
+TX,16627,San Patricio Electric Coop Inc,0,10083,4,10087,4,Named utility
+TX,16638,"San Bernard Electric Coop, Inc",0,32557,0,32557,0,Named utility
+TX,16647,City of Sanger - (TX),7,2184,0,2191,7,Named utility
+TX,16765,City of Schulenburg - (TX),0,1777,0,1777,0,Named utility
+TX,16900,City of Seguin - (TX),0,8913,0,8913,0,Named utility
+TX,16961,City of Seymour - (TX),0,1311,0,1311,0,Named utility
+TX,17101,City of Shiner - (TX),0,1238,0,1238,0,Named utility
+TX,17453,City of Smithville - (TX),0,1997,0,1997,0,Named utility
+TX,17561,South Plains Electric Coop Inc,58726,0,0,58726,58726,Named utility
+TX,17671,Southwest Arkansas E C C,0,1094,0,1094,0,Named utility
+TX,17681,Southwest Rural Elec Assn Inc,0,2339,0,2339,0,Named utility
+TX,17693,"Southwest Texas Elec Coop, Inc",5934,0,0,5934,5934,Named utility
+TX,17698,Southwestern Electric Power Co,68,158160,17,158245,85,Named utility
+TX,17715,Southwestern Electric Coop Inc - (NM),11,0,0,11,11,Named utility
+TX,17718,Southwestern Public Service Co,50,220987,1816,222853,1866,Named utility
+TX,18199,"Swisher Electric Coop, Inc",0,3402,0,3402,0,Named utility
+TX,18976,Trinity Valley Elec Coop Inc,0,80494,67,80561,67,Named utility
+TX,19159,"Tri-County Electric Coop, Inc (TX)",0,122837,47,122884,47,Named utility
+TX,19160,"Tri-County Electric Coop, Inc (OK)",0,220,0,220,0,Named utility
+TX,19264,City of Tulia,1667,0,0,1667,1667,Named utility
+TX,19490,United Electric Coop Service Inc - (TX),0,91268,30,91298,30,Named utility
+TX,19579,Upshur Rural Elec Coop Corp,5,44966,0,44971,5,Named utility
+TX,19806,"Victoria Electric Coop, Inc",0,21702,14,21716,14,Named utility
+TX,20230,Weatherford Mun Utility System,0,14661,0,14661,0,Named utility
+TX,20331,City of Weimar - (TX),629,0,0,629,629,Named utility
+TX,20404,AEP Texas North Company,5,158212,22,158239,27,Named utility
+TX,20472,"Wharton County Elec Coop, Inc",5601,0,0,5601,5601,Named utility
+TX,20588,City of Whitesboro - (TX),0,1875,0,1875,0,Named utility
+TX,20927,"Wood County Electric Coop, Inc",22,36151,0,36173,22,Named utility
+TX,20948,Wise Electric Coop Inc,20677,0,5,20682,20682,Named utility
+TX,21108,City of Yoakum - (TX),2674,2624,0,5298,2674,Named utility
+TX,27369,Taylor Electric Coop Inc - (TX),0,19215,0,19215,0,Named utility
+TX,28604,Kerrville Public Utility Board,0,20232,51,20283,51,Named utility
+TX,28978,City of San Marcos - (TX),0,22362,0,22362,0,Named utility
+TX,40051,Texas-New Mexico Power Co,0,241013,86,241099,86,Named utility
+TX,44372,Oncor Electric Delivery Company LLC,0,3572625,563,3573188,563,Named utility
+TX,55937,Entergy Texas Inc.,136,481836,5009,486981,5145,Named utility
+TX,55982,Heart of Texas Electric Coop,0,18476,0,18476,0,Named utility
+TX,58113,"Texas A&M, Utilities & Energy Services",2,0,0,2,2,Named utility
+TX,99999,Adjustment 2025,0,0,25970,25970,25970,"EIA imputation, not a customer"
+UT,1434,Beaver City Corporation,0,1534,0,1534,0,Named utility
+UT,1839,City of Blanding - (UT),1145,290,0,1435,1145,Named utility
+UT,2010,City of Bountiful - (UT),15762,0,0,15762,15762,Named utility
+UT,2215,"Bridger Valley Elec Assn, Inc",0,1953,0,1953,0,Named utility
+UT,2220,Brigham City Corporation,7845,0,0,7845,7845,Named utility
+UT,5862,"Empire Electric Assn, Inc",0,950,0,950,0,Named utility
+UT,5932,City of Ephraim - (UT),0,2391,0,2391,0,Named utility
+UT,6154,Fairview City Corporation,883,0,0,883,883,Named utility
+UT,6316,Fillmore City Corporation,0,1067,0,1067,0,Named utility
+UT,6957,"Garkane Energy Coop, Inc",11895,0,0,11895,11895,Named utility
+UT,8366,Heber Light & Power Company,0,13903,0,13903,0,Named utility
+UT,8428,City of Helper - (UT),632,303,0,935,632,Named utility
+UT,9128,Hurricane City Power - (UT),8773,0,0,8773,8773,Named utility
+UT,9163,Hyrum City Corporation,0,4180,0,4180,0,Named utility
+UT,10063,Kaysville City Corporation,0,9971,0,9971,0,Named utility
+UT,10879,Lehi City Corporation,18618,12534,1,31153,18619,Named utility
+UT,10978,Levan Town Corporation - (UT),380,0,0,380,380,Named utility
+UT,11135,City of Logan - (UT),0,19879,0,19879,0,Named utility
+UT,11588,City of Manti - (UT),0,1383,0,1383,0,Named utility
+UT,12797,City of Monroe - (UT),1159,0,0,1159,1159,Named utility
+UT,12866,Moon Lake Electric Assn Inc,334,13107,0,13441,334,Named utility
+UT,12928,Morgan City - (UT),1388,544,0,1932,1388,Named utility
+UT,13037,City of Mt Pleasant - (UT),0,2483,0,2483,0,Named utility
+UT,13073,"Mt Wheeler Power, Inc",212,0,0,212,212,Named utility
+UT,13137,City of Murray - (UT),6020,11704,0,17724,6020,Named utility
+UT,13314,Navajo Tribal Utility Authority,0,1807,0,1807,0,Named utility
+UT,13388,Nephi City Corporation,0,2687,0,2687,0,Named utility
+UT,14198,Price Municipal Corporation,4303,0,0,4303,4303,Named utility
+UT,14354,PacifiCorp,23354,955300,451,979105,23805,Named utility
+UT,14512,Parowan City Corporation,0,1617,0,1617,0,Named utility
+UT,14600,Payson City Corporation,3912,5158,0,9070,3912,Named utility
+UT,15444,Provo City Corp,0,36032,0,36032,0,Named utility
+UT,16557,Salem City Corporation - (UT),3010,1422,0,4432,3010,Named utility
+UT,16648,City of Santa Clara - (UT),0,3540,0,3540,0,Named utility
+UT,17732,Spanish Fork City Corporation,0,16588,0,16588,0,Named utility
+UT,17844,Spring City Corporation,662,0,0,662,662,Named utility
+UT,17845,City of Springville - (UT),2480,9621,0,12101,2480,Named utility
+UT,17874,City of St George - (UT),28681,0,0,28681,28681,Named utility
+UT,18206,Strawberry Electric Serv Dist,3637,0,3,3640,3640,Named utility
+UT,20135,City of Washington - (UT),11590,0,0,11590,11590,Named utility
+UT,20332,Wells Rural Electric Co,639,0,0,639,639,Named utility
+UT,22814,Raft Rural Elec Coop Inc,0,386,0,386,0,Named utility
+UT,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+UT,40165,"Dixie Escalante R E A, Inc",0,28410,0,28410,0,Named utility
+UT,40433,City of Enterprise - (UT),775,0,0,775,775,Named utility
+UT,99999,Adjustment 2025,0,0,3537,3537,3537,"EIA imputation, not a customer"
+VA,84,A & N Electric Coop,0,33035,0,33035,0,Named utility
+VA,733,Appalachian Power Co,75,470020,212,470307,287,Named utility
+VA,1062,BARC Electric Coop Inc,9,12377,0,12386,9,Named utility
+VA,1456,Town of Bedford - (VA),6091,0,0,6091,6091,Named utility
+VA,1795,Town of Blackstone - (VA),1795,0,0,1795,1795,Named utility
+VA,2248,Bristol Virginia Utilities,0,13655,0,13655,0,Named utility
+VA,3291,Central Virginia Electric Coop,35353,0,0,35353,35353,Named utility
+VA,4117,Community Electric Coop,0,10026,0,10026,0,Named utility
+VA,4471,Craig-Botetourt Electric Coop,0,6581,0,6581,0,Named utility
+VA,4619,Town of Culpeper- (VA),5226,0,0,5226,5226,Named utility
+VA,4794,City of Danville - (VA),0,38224,2,38226,2,Named utility
+VA,5794,Town of Elkton,938,0,0,938,938,Named utility
+VA,6715,City of Franklin - (VA),0,4954,0,4954,0,Named utility
+VA,8198,City of Harrisonburg - (VA),0,18127,6,18133,6,Named utility
+VA,10171,Kentucky Utilities Co,43,22099,832,22974,875,Named utility
+VA,11560,City of Manassas - (VA),0,14130,4,14134,4,Named utility
+VA,11770,City of Martinsville - (VA),0,6619,0,6619,0,Named utility
+VA,12260,Mecklenburg Electric Cooperative,0,30077,0,30077,0,Named utility
+VA,13640,Northern Virginia Elec Coop,99472,90273,53,189798,99525,Named utility
+VA,13762,"Northern Neck Elec Coop, Inc",0,18197,2,18199,2,Named utility
+VA,15293,Powell Valley Electric Coop,0,6571,0,6571,0,Named utility
+VA,15410,Prince George Electric Coop,0,10917,0,10917,0,Named utility
+VA,15619,City of Radford - (VA),6708,0,0,6708,6708,Named utility
+VA,15982,Town of Richlands - (VA),2616,0,0,2616,2616,Named utility
+VA,16558,City of Salem - (VA),0,11426,0,11426,0,Named utility
+VA,17066,Shenandoah Valley Elec Coop,27,86629,0,86656,27,Named utility
+VA,19876,Virginia Electric & Power Co,5038,2407848,47,2412933,5085,Named utility
+VA,19882,Virginia Tech Electric Service,3325,0,2425,5750,5750,Named utility
+VA,21244,"Southside Electric Coop, Inc",0,57305,0,57305,0,Named utility
+VA,40228,Rappahannock Electric Coop,0,165229,23,165252,23,Named utility
+VA,99999,Adjustment 2025,0,0,8651,8651,8651,"EIA imputation, not a customer"
+VT,2548,City of Burlington Electric - (VT),359,17338,73,17770,432,Named utility
+VT,7601,Green Mountain Power Corp,0,234533,7313,241846,7313,Named utility
+VT,18371,Village of Swanton - (VT),0,3362,0,3362,0,Named utility
+VT,19791,"Vermont Electric Cooperative, Inc",35913,0,106,36019,36019,Named utility
+VT,20151,Washington Electric Coop - (VT),0,11526,0,11526,0,Named utility
+VT,27316,Town of Stowe - (VT),0,3826,0,3826,0,Named utility
+VT,99999,Adjustment 2025,0,0,25826,25826,25826,"EIA imputation, not a customer"
+WA,1579,PUD No 1 of Benton County,0,50835,0,50835,0,Named utility
+WA,1625,Benton Rural Electric Assn,0,10,13854,13864,13854,Named utility
+WA,1723,"Big Bend Electric Coop, Inc",0,6365,0,6365,0,Named utility
+WA,1738,Bonneville Power Administration,0,0,0,0,0,Named utility
+WA,1818,City of Blaine - (WA),0,3423,0,3423,0,Named utility
+WA,3295,City of Centralia - (WA),9118,0,0,9118,9118,Named utility
+WA,3413,PUD No 1 of Chelan County - (WA),336,42833,0,43169,336,Named utility
+WA,3420,City of Cheney - (WA),3100,3300,0,6400,3100,Named utility
+WA,3459,City of Chewelah,1201,0,0,1201,1201,Named utility
+WA,3644,PUD No 1 of Clallam County,5623,24728,583,30934,6206,Named utility
+WA,3660,PUD No 1 of Clark County - (WA),223100,0,19,223119,223119,Named utility
+WA,3739,Clearwater Power Company,0,906,0,906,0,Named utility
+WA,4041,"Columbia Rural Elec Assn, Inc",0,4466,0,4466,0,Named utility
+WA,4414,City of Coulee Dam - (WA),529,0,0,529,529,Named utility
+WA,4442,PUD No 1 of Cowlitz County,0,49212,38,49250,38,Named utility
+WA,5326,PUD No 1 of Douglas County - (WA),19958,0,0,19958,19958,Named utility
+WA,5832,Elmhurst Mutual Power & Light Co,11126,4412,0,15538,11126,Named utility
+WA,6149,City of Ellensburg - (WA),9308,0,0,9308,9308,Named utility
+WA,6297,PUD No 1 of Ferry County,0,3246,0,3246,0,Named utility
+WA,6716,PUD No 1 of Franklin County,0,27692,46,27738,46,Named utility
+WA,7548,PUD No 1 of Grays Harbor County,40535,0,0,40535,40535,Named utility
+WA,8699,Inland Power & Light Company,0,42271,80,42351,80,Named utility
+WA,10326,PUD No 1 of Kittitas County,4570,20,0,4590,4570,Named utility
+WA,10393,PUD No 1 of Klickitat County,0,12035,38,12073,38,Named utility
+WA,10454,Kootenai Electric Cooperative,0,98,0,98,0,Named utility
+WA,10627,Lakeview Light & Power,0,8341,0,8341,0,Named utility
+WA,10944,PUD No 1 of Lewis County - (WA),11,30426,101,30538,112,Named utility
+WA,11965,City of McCleary - (WA),1091,0,0,1091,1091,Named utility
+WA,12616,City of Milton - (WA),99,3173,0,3272,99,Named utility
+WA,12744,Modern Electric Water Company,0,9504,0,9504,0,Named utility
+WA,13387,"Nespelem Valley Elec Coop, Inc",1135,0,0,1135,1135,Named utility
+WA,13758,"Northern Lights, Inc",18,0,0,18,18,Named utility
+WA,14012,"Ohop Mutual Light Company, Inc",1894,2997,0,4891,1894,Named utility
+WA,14055,PUD No 1 of Okanogan County,0,18230,0,18230,0,Named utility
+WA,14074,"Okanogan County Elec Coop, Inc",3973,0,0,3973,3973,Named utility
+WA,14170,Orcas Power & Light Coop,14034,0,0,14034,14034,Named utility
+WA,14324,PUD No 2 of Pacific County,4706,2439,9393,16538,14099,Named utility
+WA,14354,PacifiCorp,116113,0,406,116519,116519,Named utility
+WA,14505,Parkland Light & Water Company,3880,0,0,3880,3880,Named utility
+WA,14624,PUD No 2 of Grant County - (WA),0,43153,7,43160,7,Named utility
+WA,14653,PUD No 1 of Pend Oreille County - (WA),143,9066,0,9209,143,Named utility
+WA,14668,Peninsula Light Company,0,35595,0,35595,0,Named utility
+WA,15231,City of Port Angeles - (WA),0,0,9394,9394,9394,Named utility
+WA,15327,PUD No 1 of Wahkiakum County,2397,0,0,2397,2397,Named utility
+WA,15419,PUD No 3 of Mason County,0,34333,45,34378,45,Named utility
+WA,15500,Puget Sound Energy Inc,1310,1121044,2115,1124469,3425,Named utility
+WA,15979,City of Richland - (WA),0,25475,0,25475,0,Named utility
+WA,16462,Town of Ruston - (WA),0,581,0,581,0,Named utility
+WA,16868,City of Seattle - (WA),0,461423,3313,464736,3313,Named utility
+WA,17279,PUD No 1 of Skamania Co,0,5763,0,5763,0,Named utility
+WA,17470,PUD No 1 of Snohomish County - (WA),1855,206199,141851,349905,143706,Named utility
+WA,18282,City of Sumas - (WA),699,0,0,699,699,Named utility
+WA,18429,City of Tacoma - (WA),0,13521,166477,179998,166477,Named utility
+WA,18448,Tanner Electric Coop,0,5238,0,5238,0,Named utility
+WA,19784,Vera Irrigation District #15,8022,4277,0,12299,8022,Named utility
+WA,20169,Avista Corp,54,236644,1820,238518,1874,Named utility
+WA,22355,PUD No 1 of Mason County,5220,0,0,5220,5220,Named utility
+WA,40456,PUD No 1 of Whatcom County,0,0,0,0,0,Named utility
+WA,56621,Yakama Power,0,1833,0,1833,0,Named utility
+WA,59013,PUD No 1 of Jefferson County,0,18019,396,18415,396,Named utility
+WA,99999,Adjustment 2025,0,0,6455,6455,6455,"EIA imputation, not a customer"
+WI,108,Adams-Columbia Electric Coop,0,36159,0,36159,0,Named utility
+WI,307,Algoma Utility Comm,1378,276,0,1654,1378,Named utility
+WI,765,City of Arcadia - (WI),1412,0,0,1412,1412,Named utility
+WI,792,City of Argyle - (WI),413,0,0,413,413,Named utility
+WI,1181,Village of Bangor - (WI),1428,0,0,1428,1428,Named utility
+WI,1251,Barron Electric Coop,0,20744,0,20744,0,Named utility
+WI,1278,City of Barron - (WI),0,1512,0,1512,0,Named utility
+WI,1367,"Bayfield Electric Coop, Inc",0,10606,0,10606,0,Named utility
+WI,1522,Village of Belmont - (WI),497,0,0,497,497,Named utility
+WI,1776,City of Black River Falls,3,2322,3,2328,6,Named utility
+WI,1866,Bloomer Electric & Water Co,0,1810,0,1810,0,Named utility
+WI,1997,City of Boscobel - (WI),0,1453,0,1453,0,Named utility
+WI,2273,Brodhead Water & Lighting Comm,0,1541,0,1541,0,Named utility
+WI,3156,Village of Cashton - (WI),533,0,0,533,533,Named utility
+WI,3208,Cedarburg Light & Water Comm,9,6174,0,6183,9,Named utility
+WI,3293,Central Wisconsin Elec Coop,0,8113,0,8113,0,Named utility
+WI,3498,Chippewa Valley Electric Coop,0,7363,0,7363,0,Named utility
+WI,3701,Clark Electric Coop - (WI),0,9616,0,9616,0,Named utility
+WI,3814,City of Clintonville - (WI),2383,0,0,2383,2383,Named utility
+WI,4073,City of Columbus - (WI),0,2483,1,2484,1,Named utility
+WI,4247,Consolidated Water Power Co,0,81,0,81,0,Named utility
+WI,4369,City of Cornell,588,0,0,588,588,Named utility
+WI,4607,City of Cuba City,1003,0,0,1003,1003,Named utility
+WI,4715,Dahlberg Light & Power Co,0,0,11001,11001,11001,Named utility
+WI,5417,Dunn County Electric Coop,0,9542,0,9542,0,Named utility
+WI,5551,City of Eagle River - (WI),0,1065,0,1065,0,Named utility
+WI,5574,East Central Energy,0,5200,1,5201,1,Named utility
+WI,5632,Eau Claire Electric Coop,0,13461,0,13461,0,Named utility
+WI,5777,City of Elkhorn - (WI),0,4301,0,4301,0,Named utility
+WI,5834,City of Elroy - (WI),669,0,0,669,669,Named utility
+WI,6043,City of Evansville,0,3520,0,3520,0,Named utility
+WI,6274,City of Fennimore - (WI),0,1280,0,1280,0,Named utility
+WI,6424,Florence Utility Comm,2,1489,0,1491,2,Named utility
+WI,7665,Village of Gresham - (WI),0,1057,0,1057,0,Named utility
+WI,8212,Hartford Electric,3,7021,0,7024,3,Named utility
+WI,8574,"Jackson Electric Coop, Inc - (WI)",0,9426,0,9426,0,Named utility
+WI,9124,Hustisford Utilities,0,1305,0,1305,0,Named utility
+WI,9690,Jefferson Utilities,0,3564,259,3823,259,Named utility
+WI,9922,Jump River Electric Coop Inc,0,9442,0,9442,0,Named utility
+WI,9936,Juneau Utility Comm,0,968,0,968,0,Named utility
+WI,10056,City of Kaukauna (WI),0,15043,0,15043,0,Named utility
+WI,10243,City of Kiel - (WI),1857,0,0,1857,1857,Named utility
+WI,10525,La Farge Municipal Electric Co - (WI),450,0,0,450,450,Named utility
+WI,10605,Lake Mills Light & Water,7,4103,38,4148,45,Named utility
+WI,11125,City of Lodi - (WI),0,1498,0,1498,0,Named utility
+WI,11479,Madison Gas & Electric Co,112585,40105,0,152690,112585,Named utility
+WI,11571,Manitowoc Public Utilities,0,16166,3,16169,3,Named utility
+WI,11740,City of Marshfield - (WI),0,11997,0,11997,0,Named utility
+WI,11895,Village of Mazomanie - (WI),860,0,0,860,860,Named utility
+WI,12265,City of Medford - (WI),0,3269,0,3269,0,Named utility
+WI,12298,City of Menasha - (WI),1484,7155,0,8639,1484,Named utility
+WI,13036,Village of Mt. Horeb - (WI),0,3727,4,3731,4,Named utility
+WI,13145,Village of Muscoda - (WI),0,335,601,936,601,Named utility
+WI,13438,Village of New Glarus - (WI),0,1091,9,1100,9,Named utility
+WI,13448,City of New Holstein - (WI),7,2238,9,2254,16,Named utility
+WI,13466,City of New Lisbon (WI),910,0,0,910,910,Named utility
+WI,13467,New London Electric&Water Util,0,3702,0,3702,0,Named utility
+WI,13481,City of New Richmond,5225,0,1,5226,5226,Named utility
+WI,13697,North Central Power Co Inc,0,0,5102,5102,5102,Named utility
+WI,13780,Northern States Power Co,5434,219694,0,225128,5434,Named utility
+WI,13815,Northwestern Wisconsin Elec Co,12883,0,133,13016,13016,Named utility
+WI,13936,Oakdale Electric Coop,0,17139,0,17139,0,Named utility
+WI,13963,Oconomowoc Utilities,0,10591,0,10591,0,Named utility
+WI,13964,Oconto Electric Cooperative,9771,0,0,9771,9771,Named utility
+WI,13965,Oconto Falls Water & Light Comm,0,1352,0,1352,0,Named utility
+WI,14451,Village of Pardeeville - (WI),1020,0,0,1020,1020,Named utility
+WI,15034,Pierce-Pepin Coop Services,0,7466,0,7466,0,Named utility
+WI,15086,Pioneer Power and Light Co,2013,0,8,2021,2021,Named utility
+WI,15159,City of Plymouth - (WI),0,7528,4,7532,4,Named utility
+WI,15312,Village of Prairie Du Sac - (WI),0,1917,3,1920,3,Named utility
+WI,15344,Polk-Burnett Electric Coop,0,25420,0,25420,0,Named utility
+WI,15356,Price Electric Coop Inc,0,9215,0,9215,0,Named utility
+WI,15804,Reedsburg Utility Comm,117,0,4859,4976,4976,Named utility
+WI,15938,Rice Lake Utilities,0,4977,0,4977,0,Named utility
+WI,15978,City of Richland Center - (WI),795,1647,0,2442,795,Named utility
+WI,15983,Richland Electric Coop,0,3697,0,3697,0,Named utility
+WI,16060,Riverland Energy Cooperative,0,21511,24,21535,24,Named utility
+WI,16082,City of River Falls,0,6970,0,6970,0,Named utility
+WI,16196,Rock Energy Cooperative,7272,0,191,7463,7463,Named utility
+WI,16680,Village of Sauk City - (WI),1637,0,0,1637,1637,Named utility
+WI,16740,Scenic Rivers Energy Coop,0,13655,0,13655,0,Named utility
+WI,17011,Shawano Municipal Utilities,4977,0,0,4977,4977,Named utility
+WI,17028,City of Sheboygan Falls - (WI),4964,0,0,4964,4964,Named utility
+WI,17130,City of Shullsburg - (WI),624,0,0,624,624,Named utility
+WI,17324,Slinger Utilities,0,2830,0,2830,0,Named utility
+WI,17811,City of Spooner - (WI),1500,0,0,1500,1500,Named utility
+WI,17868,St Croix Electric Coop,0,13076,0,13076,0,Named utility
+WI,18181,City of Stoughton - (WI),8082,372,0,8454,8082,Named utility
+WI,18249,City of Sturgeon Bay - (WI),0,7875,2,7877,2,Named utility
+WI,18312,Sun Prairie Utilities,16,16928,5,16949,21,Named utility
+WI,18336,Superior Water and Light Co,0,13086,204,13290,204,Named utility
+WI,18383,Taylor Electric Coop - (WI),0,4282,0,4282,0,Named utility
+WI,19114,Village of Trempealeau - (WI),0,1162,0,1162,0,Named utility
+WI,19324,Two Rivers Water & Light,3340,1608,961,5909,4301,Named utility
+WI,19813,Vernon Electric Coop,0,10910,0,10910,0,Named utility
+WI,19867,Village of Viola - (WI),420,0,0,420,420,Named utility
+WI,20153,"Washington Island El Coop, Inc",959,0,0,959,959,Named utility
+WI,20182,Waterloo Light & Water Comm,1,1620,0,1621,1,Named utility
+WI,20211,Village of Waunakee - (WI),0,6832,0,6832,0,Named utility
+WI,20213,Waupun Utilities,0,3957,0,3957,0,Named utility
+WI,20434,City of Westby,1056,0,0,1056,1056,Named utility
+WI,20583,Whitehall Electric Utility,0,782,0,782,0,Named utility
+WI,20844,Wisconsin Dells Electric Util,1194,0,0,1194,1194,Named utility
+WI,20847,Wisconsin Electric Power Co,55,1075523,0,1075578,55,Named utility
+WI,20856,Wisconsin Power & Light Co,0,442122,1805,443927,1805,Named utility
+WI,20860,Wisconsin Public Service Corp,1,420254,0,420255,1,Named utility
+WI,20862,Wisconsin Rapids W W & L Comm,0,12347,0,12347,0,Named utility
+WI,40036,Westfield Electric Company,576,0,0,576,576,Named utility
+WI,99999,Adjustment 2025,0,0,11114,11114,11114,"EIA imputation, not a customer"
+WV,733,Appalachian Power Co,25,350534,27,350586,52,Named utility
+WV,1764,Black Diamond Power Co,3243,0,0,3243,3243,Named utility
+WV,4471,Craig-Botetourt Electric Coop,0,433,0,433,0,Named utility
+WV,8192,"Harrison Rural Elec Assn, Inc",0,6433,0,6433,0,Named utility
+WV,12796,Monongahela Power Co,98155,0,242899,341054,341054,Named utility
+WV,13471,City of New Martinsville - (WV),1365,0,0,1365,1365,Named utility
+WV,15263,The Potomac Edison Company,34089,0,106581,140670,140670,Named utility
+WV,20521,Wheeling Power Co,0,34231,73,34304,73,Named utility
+WV,99999,Adjustment 2025,0,0,1323,1323,1323,"EIA imputation, not a customer"
+WY,1417,"Beartooth Electric Coop, Inc",0,475,0,475,0,Named utility
+WY,1675,Big Horn Rural Electric Co,3270,0,0,3270,3270,Named utility
+WY,1683,"Big Horn County Elec Coop, Inc",0,281,0,281,0,Named utility
+WY,2215,"Bridger Valley Elec Assn, Inc",0,3778,0,3778,0,Named utility
+WY,2998,"Carbon Power & Light, Inc",0,5594,0,5594,0,Named utility
+WY,3461,Cheyenne Light Fuel & Power,0,44072,0,44072,0,Named utility
+WY,3881,City of Cody,6220,0,0,6220,6220,Named utility
+WY,6169,Fall River Rural Elec Coop Inc,0,347,0,347,0,Named utility
+WY,6509,Town of Fort Laramie- (WY),152,0,0,152,152,Named utility
+WY,6950,Garland Light & Power Company,2176,0,0,2176,2176,Named utility
+WY,7222,City of Gillette - (WY),14221,0,0,14221,14221,Named utility
+WY,8566,High Plains Power Inc,0,12868,0,12868,0,Named utility
+WY,11273,Lower Valley Energy Inc,0,23172,0,23172,0,Named utility
+WY,11330,Town of Lusk - (WY),877,0,0,877,877,Named utility
+WY,12199,Montana-Dakota Utilities Co,14993,0,0,14993,14993,Named utility
+WY,12825,NorthWestern Energy LLC - (MT),11,287,1,299,12,Named utility
+WY,13685,"Niobrara Electric Assn, Inc",1054,0,0,1054,1054,Named utility
+WY,14354,PacifiCorp,119250,0,306,119556,119556,Named utility
+WY,15051,City of Pine Bluffs - (WY),0,572,0,572,0,Named utility
+WY,15294,City of Powell - (WY),2784,0,0,2784,2784,Named utility
+WY,17593,"Southeast Electric Coop, Inc",0,11,0,11,0,Named utility
+WY,19032,City of Torrington - (WY),3180,0,0,3180,3180,Named utility
+WY,19156,Powder River Energy Corp,1,15875,0,15876,1,Named utility
+WY,19545,"Black Hills Power, Inc.",0,2179,0,2179,0,Named utility
+WY,20506,"Wheatland Rural Elec Assn, Inc",2536,0,0,2536,2536,Named utility
+WY,21079,Wyrulec Company,1,3148,0,3149,1,Named utility
+WY,21081,Yampa Valley Electric Assn Inc,0,1010,0,1010,0,Named utility
+WY,27000,WAPA-- Western Area Power Administration,0,0,0,0,0,Named utility
+WY,27058,"High West Energy, Inc",0,5692,0,5692,0,Named utility
+WY,99999,Adjustment 2025,0,0,4914,4914,4914,"EIA imputation, not a customer"

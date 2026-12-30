@@ -1,0 +1,14 @@
+{
+  "accent": "#31576d",
+  "secondary": "#b77243",
+  "title_zh": "兆易创新专用型存储芯片：销量、库存与单位毛利",
+  "title_en": "GigaDevice specialty memory: unit sales, stock and gross profit per chip",
+  "category": "semiconductors",
+  "lang": [
+    "zh",
+    "en"
+  ],
+  "currency": "CNY",
+  "author": "Weltin Shao",
+  "cutoff": "2026-12"
+}

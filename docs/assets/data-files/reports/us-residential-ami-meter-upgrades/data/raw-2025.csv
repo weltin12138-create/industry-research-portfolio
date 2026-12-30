@@ -1,0 +1,2622 @@
+﻿EIA sheet row,State,Utility ID,Utility name,Balancing authority,Short form,AMR residential,AMI residential,Standard residential,Total residential
+23,AK,192,Akiachak Native Community Electric,NA,Y,263,.,.,263
+28,AK,213,Alaska Electric Light & Power Co.,NA,,3333,12693,3,16029
+29,AK,219,Alaska Power and Telephone Co,NA,,5798,0,0,5798
+30,AK,221,"Alaska Village Elec Coop, Inc",NA,,7853,.,.,7853
+391,AK,3522,Chugach Electric Assn Inc,CEA,,.,97035,.,97035
+488,AK,4329,"Copper Valley Elec Assn, Inc",NA,Y,.,3165,.,3165
+815,AK,7353,Golden Valley Elec Assn Inc,NA,,.,40931,.,40931
+1082,AK,10210,Ketchikan Public Utilities,NA,,.,5442,1166,6608
+1102,AK,10433,Kodiak Electric Assn Inc,NA,,.,4659,.,4659
+1105,AK,10451,Kotzebue Electric Assn Inc,NA,,4,1213,0,1217
+1288,AK,11824,Matanuska Electric Assn Inc,NA,,.,65909,.,65909
+1501,AK,13642,Nome Joint Utility Systems,NA,Y,0,1825,.,1825
+1562,AK,13870,"Nushagak Electric Coop, Inc",NA,Y,1095,296,.,1391
+1698,AK,14856,Petersburg Borough - (AK),NA,Y,0,478,.,478
+1925,AK,16955,City of Seward - (AK),NA,Y,2169,.,.,2169
+2158,AK,18963,"Inside Passage Elec Coop, Inc",NA,Y,0,1145,.,1145
+2207,AK,19277,TDX North Slope Generating Co,NA,,.,.,.,0
+2228,AK,19454,City of Unalaska - (AK),NA,Y,799,.,.,799
+2241,AK,19558,Homer Electric Assn Inc,NA,,30058,597,21,30676
+2413,AK,21015,City of Wrangell - (AK),NA,Y,0,1658,.,1658
+2463,AK,26616,North Slope Borough Power & Light (AK),NA,Y,789,.,.,789
+2512,AK,40215,"Cordova Electric Coop, Inc",NA,Y,992,.,.,992
+2694,AK,99999,Adjustment 2025,,,.,.,12202,12202
+24,AL,195,Alabama Power Co,SOCO,,.,1342638,.,1342638
+36,AL,241,Albertville Municipal Utilities Board (AL),TVA,,0,8385,0,8385
+61,AL,604,City of Andalusia,,,.,3587,.,3587
+76,AL,750,Arab Electric Coop Inc,TVA,,0,14159,0,14159
+96,AL,944,City of Athens - (AL),TVA,,6914,44596,690,52200
+117,AL,1149,Baldwin County El Member Corp,SOCO,,.,85081,.,85081
+176,AL,1640,City of Bessemer Utilities,TVA,,0,0,9302,9302
+195,AL,1780,Black Warrior Elec Member Corp,SOCO,,19934,.,.,19934
+265,AL,2423,City of Brundidge - (AL),SOCO,Y,.,998,.,998
+336,AL,3222,Central Alabama Electric Coop,SOCO,,.,45580,.,45580
+374,AL,3426,Cherokee Electric Coop - (AL),TVA,,0,19006,0,19006
+487,AL,4327,Coosa Valley Electric Coop Inc,SOCO,,.,15806,.,15806
+500,AL,4430,"Covington Electric Coop, Inc",SOCO,,.,23625,.,23625
+519,AL,4617,Cullman Power Board,TVA,,0,7079,0,7079
+520,AL,4618,"Cullman Electric Coop, Inc",TVA,,0,40019,8,40027
+548,AL,4958,Decatur Utilities,TVA,,3,22827,0,22830
+570,AL,5204,Dixie Electric Coop - (AL),SOCO,,.,22314,1,22315
+571,AL,5309,City of Dothan - (AL),SOCO,,0,26927,5,26932
+661,AL,6052,City of Evergreen - (AL),SOCO,Y,.,1443,.,1443
+668,AL,6145,City of Fairhope - (AL),SOCO,Y,4320,1650,.,5970
+711,AL,6422,City of Florence - (AL),TVA,,38,41652,38,41728
+721,AL,6491,Foley Board of Utilities,SOCO,,0,53818,.,53818
+734,AL,6612,Fort Payne Improvement Authority,TVA,,0,6963,0,6963
+749,AL,6717,Franklin Electric Coop - (AL),TVA,,5995,0,2,5997
+868,AL,7827,Guntersville Electric Board,TVA,,19,4845,15,4879
+895,AL,8209,City of Hartford - (AL),SOCO,Y,1206,.,.,1206
+899,AL,8226,City of Hartselle,TVA,,0,3515,1130,4645
+986,AL,9094,City of Huntsville - (AL),TVA,,0,204186,0,204186
+1048,AL,9739,Joe Wheeler Elec Member Corp,TVA,,0,37109,0,37109
+1121,AL,10570,City of Lafayette - (AL),SOCO,Y,.,1111,.,1111
+1150,AL,10687,City of Lanett - (AL),SOCO,Y,2550,.,.,2550
+1276,AL,11714,Marshall-De Kalb Electric Coop,TVA,,0,17439,10,17449
+1428,AL,13144,City of Muscle Shoals,TVA,,0,7202,0,7202
+1506,AL,13669,North Alabama Electric Coop,TVA,,0,13113,8,13121
+1597,AL,14146,City of Opelika - (AL),SOCO,,.,13898,.,13898
+1598,AL,14151,City of Opp - (AL),SOCO,Y,0,2663,.,2663
+1676,AL,14602,Pea River Electric Coop,SOCO,,.,15013,.,15013
+1822,AL,16140,City of Robertsdale,SOCO,Y,907,2119,.,3026
+1855,AL,16458,City of Russellville - (AL),TVA,,3918,0,0,3918
+1885,AL,16629,Sand Mountain Electric Coop,TVA,,0,27591,0,27591
+1905,AL,16829,City of Scottsboro - (AL),TVA,,0,7107,0,7107
+1931,AL,17033,Sheffield Utilities,TVA,,2474,13188,0,15662
+1952,AL,17252,Singing River Elec Cooperative,SOCO,,.,336,.,336
+1975,AL,17534,"South Alabama Elec Coop, Inc",SOCO,,.,16940,.,16940
+2004,AL,17646,"Southern Pine Elec Coop, Inc",SOCO,,.,20846,.,20846
+2079,AL,18203,Tallapoosa River Elec Coop Inc,SOCO,,.,30157,.,30157
+2109,AL,18395,Sylacauga Utilities Board,SOCO,Y,.,5104,.,5104
+2125,AL,18472,City of Tarrant,TVA,,0,2076,0,2076
+2132,AL,18642,Tennessee Valley Authority,TVA,,.,.,.,0
+2163,AL,19027,"Tombigbee Electric Coop, Inc",SOCO,Y,7605,.,.,7605
+2195,AL,19219,Diverse Power Incorporated,SOCO,,.,597,.,597
+2197,AL,19225,City of Troy - (AL),SOCO,,.,7856,.,7856
+2210,AL,19307,City of Tuscumbia,TVA,,1390,2652,0,4042
+2211,AL,19308,City of Tuskegee,SOCO,Y,.,5877,.,5877
+2393,AL,20841,"Wiregrass Electric Coop, Inc",SOCO,,.,22857,.,22857
+2496,AL,30517,"Pioneer Electric Coop, Inc - (AL)",SOCO,Y,11735,.,.,11735
+2505,AL,40127,Clarke-Washington E M C,SOCO,,.,18641,.,18641
+2530,AL,40364,City of Courtland,TVA,,0,0,552,552
+2695,AL,99999,Adjustment 2025,,,.,.,13677,13677
+83,AR,814,Entergy Arkansas LLC,MISO,,65,633885,5427,639377
+84,AR,817,Arkansas Valley Elec Coop Corp,SWPP,,.,55000,.,55000
+93,AR,925,"Ashley Chicot Elec Coop, Inc",MISO,Y,.,3278,.,3278
+166,AR,1581,City of Benton - (AR),MISO,,0,13366,5,13371
+168,AR,1586,City of Bentonville - (AR),SWPP,,.,22559,.,22559
+289,AR,2678,C & L Electric Coop Corp,MISO,,20020,.,.,20020
+320,AR,3093,Carroll Electric Coop Corp - (AR),SWPP,,.,104579,.,104579
+407,AR,3705,Clarksville Connected Utilities,SWPP,,3911,.,.,3911
+408,AR,3712,Clay County Electric Coop Corp - (AR),MISO,,.,10503,.,10503
+480,AR,4280,Conway Corporation,MISO,,.,31376,.,31376
+509,AR,4509,Craighead Electric Coop Corp,MISO,,25180,.,.,25180
+638,AR,5860,Empire District Electric Co,SWPP,,.,4917,13,4930
+690,AR,6206,Farmers Electric Coop Corp - (AR),MISO,Y,.,4653,.,4653
+703,AR,6342,First Electric Coop Corp,MISO,,.,96685,.,96685
+967,AR,8840,City of Hope - (AR),MISO,,0,5792,0,5792
+1053,AR,9879,City Water and Light Plant - (AR),MISO,,2133,33202,.,35335
+1364,AR,12681,Mississippi County Electric Co,MISO,,3173,.,74,3247
+1508,AR,13676,"North Arkansas Elec Coop, Inc",MISO,,36595,.,.,36595
+1523,AR,13718,City of North Little Rock - (AR),MISO,,.,35721,.,35721
+1586,AR,14063,Oklahoma Gas & Electric Co,SWPP,,0,60548,1,60549
+1616,AR,14216,City of Osceola - (AR),MISO,Y,0,2910,.,2910
+1622,AR,14238,Ouachita Electric Coop Corp,MISO,,.,8126,1,8127
+1633,AR,14289,Ozarks Electric Coop Corp - (AR),SWPP,,.,74247,.,74247
+1654,AR,14446,Paragould Municipal Utilities (AR),SPA,,12647,.,.,12647
+1700,AR,14864,Petit Jean Electric Coop Corp,MISO,,.,18878,.,18878
+1710,AR,15043,City of Piggott - (AR),SPA,Y,1859,.,.,1859
+1756,AR,15337,City of Prescott - (AR),MISO,Y,.,.,.,0
+1799,AR,15811,"Rich Mountain Elec Coop, Inc",MISO,Y,.,8931,.,8931
+1950,AR,17184,City of Siloam Springs - (AR),SWPP,,0,9137,.,9137
+1977,AR,17540,"South Central Ark El Coop, Inc",MISO,,9447,.,.,9447
+2007,AR,17671,Southwest Arkansas E C C,MISO,,0,24974,0,24974
+2018,AR,17698,Southwestern Electric Power Co,SWPP,,1312,108821,27,110160
+2344,AR,20382,City of West Memphis - (AR),AECI,,.,10187,.,10187
+2406,AR,20963,Woodruff Electric Coop Corp,MISO,,.,12100,.,12100
+2696,AR,99999,Adjustment 2025,,,.,.,5217,5217
+19,AZ,176,Ajo Improvement Co,AZPS,,808,.,.,808
+82,AZ,803,Arizona Public Service Co,AZPS,,158647,1193468,0,1352115
+449,AZ,3990,Colorado River Indian Irr Proj,WALC,Y,277,1261,.,1538
+462,AZ,4071,"Columbus Electric Coop, Inc",PNM,Y,.,458,.,458
+589,AZ,5438,"Duncan Valley Elec Coop, Inc",WALC,Y,1949,.,.,1949
+619,AZ,5729,Electrical Dist No8 Maricopa,AZPS,,.,.,.,0
+778,AZ,6957,"Garkane Energy Coop, Inc",WALC,,1484,.,.,1484
+822,AZ,7456,Graham County Electric Coop Inc,WALC,Y,0,7338,.,7338
+946,AZ,8700,Hohokam Irr & Drain Dist,WALC,Y,.,1893,.,1893
+1327,AZ,12351,City of Mesa - (AZ),WALC,,80,15145,282,15507
+1398,AZ,12919,Morenci Water and Electric,WALC,,2235,.,6,2241
+1443,AZ,13314,Navajo Tribal Utility Authority,PACE,,.,26978,.,26978
+1446,AZ,13318,"Navopache Electric Coop, Inc",TEPC,,.,40728,45,40773
+1644,AZ,14373,Page Utility Enterprises,WALC,Y,.,1105,.,1105
+1667,AZ,14543,Tohono O'Odham Utility Authority,AZPS,Y,980,3130,.,4110
+1713,AZ,15048,Electrical Dist No2 Pinal County,WALC,,.,5592,.,5592
+1714,AZ,15049,Electrical Dist No4 Pinal County,WALC,Y,2461,.,.,2461
+1863,AZ,16538,City of Safford - (AZ),WALC,Y,.,4472,.,4472
+1871,AZ,16572,Salt River Project,SRP,,3,1155772,994,1156769
+2094,AZ,18280,Sulphur Springs Valley E C Inc,WALC,,.,46398,.,46398
+2138,AZ,18805,Town of Thatcher- (AZ),WALC,Y,.,2568,.,2568
+2193,AZ,19189,Trico Electric Cooperative Inc,WALC,,.,59300,.,59300
+2247,AZ,19604,USBIA-San Carlos Project,WALC,,12108,.,.,12108
+2252,AZ,19728,"UNS Electric, Inc",TEPC,,4574,100834,28,105436
+2432,AZ,21538,"Mohave Electric Cooperative, Inc.",WALC,,0,41280,696,41976
+2450,AZ,24211,Tucson Electric Power Co,TEPC,,0,465466,1,465467
+2459,AZ,25866,Ak-Chin Electric Utility Authority,AZPS,,319,.,.,319
+2468,AZ,27000,WAPA-- Western Area Power Administration,WALC,,0,0,0,0
+2497,AZ,30518,Electrical Dist No3 Pinal County,AZPS,,.,32946,5,32951
+2506,AZ,40165,"Dixie Escalante R E A, Inc",PACE,,.,2821,.,2821
+2599,AZ,58123,Aha Macav Power Service,WALC,Y,.,528,.,528
+2689,AZ,65261,Gila River Indian Utility Authority (GRICUA),WALC,,0,2707,0,2707
+2697,AZ,99999,Adjustment 2025,,,.,.,10828,10828
+27,CA,207,Alameda Municipal Power,CISO,,.,33383,106,33489
+60,CA,590,City of Anaheim - (CA),CISO,,.,117683,311,117994
+67,CA,694,Anza Electric Coop Inc,WALC,Y,0,2687,.,2687
+112,CA,1050,City of Azusa,CISO,,.,15646,.,15646
+127,CA,1192,City of Banning - (CA),CISO,Y,.,12217,.,12217
+183,CA,1702,City of Biggs - (CA),CISO,Y,674,.,.,674
+272,CA,2507,City of Burbank Water and Power - (CA),LDWP,,.,46658,61,46719
+450,CA,3990,Colorado River Indian Irr Proj,WALC,Y,410,1285,.,1695
+451,CA,4003,City of Colton - (CA),CISO,,5295,12702,1311,19308
+496,CA,4390,City of Corona - (CA),CISO,,1329,.,.,1329
+655,CA,5969,City of Escondido - (CA),CISO,,.,.,1,1
+808,CA,7294,City of Glendale - (CA),LDWP,,.,78071,33,78104
+853,CA,7677,City of Gridley - (CA),CISO,Y,2795,.,.,2795
+913,CA,8348,City of Healdsburg - (CA),CISO,Y,2221,2835,.,5056
+998,CA,9216,Imperial Irrigation District,IID,,10,144288,13,144311
+1089,CA,10325,Kings River Conservation Dist,CISO,,.,.,.,0
+1155,CA,10724,Lassen Municipal Utility District,CISO,Y,.,8998,.,8998
+1205,CA,11124,City of Lodi - (CA),CISO,,27475,.,.,27475
+1210,CA,11148,City of Lompoc - (CA),CISO,Y,13746,.,.,13746
+1219,CA,11208,Los Angeles Department of Water & Power,LDWP,,547518,0,936726,1484244
+1322,CA,12312,Merced Irrigation District,CISO,,.,11850,.,11850
+1373,CA,12745,Modesto Irrigation District,BANC,,.,104671,.,104671
+1430,CA,13149,City of Needles - (CA),WALC,Y,.,2872,.,2872
+1636,CA,14328,Pacific Gas & Electric Co.,CISO,,1579,5075179,35210,5111968
+1637,CA,14354,PacifiCorp,PACW,,401,34869,1447,36717
+1649,CA,14401,City of Palo Alto - (CA),CISO,,1125,24041,1258,26424
+1665,CA,14534,City of Pasadena - (CA),CISO,,58652,.,116,58768
+1748,CA,15308,Plumas-Sierra Rural Elec Coop,CISO,Y,6988,0,.,6988
+1796,CA,15783,City of Redding - (CA),BANC,,5626,440,34521,40587
+1818,CA,16088,City of Riverside - (CA),CISO,,65609,35263,170,101042
+1846,CA,16295,City of Roseville - (CA),BANC,,92,64851,51,64994
+1862,CA,16534,Sacramento Municipal Util Dist,BANC,,.,603631,608,604239
+1877,CA,16609,San Diego Gas & Electric Co,CISO,,62,1387062,2229,1389353
+1879,CA,16612,City & County of San Francisco - (CA),CISO,,343,4947,2,5292
+1891,CA,16655,City of Santa Clara - (CA),CISO,,1059,52420,831,54310
+1997,CA,17609,Southern California Edison Co,CISO,,2147,4853872,14549,4870568
+1998,CA,17612,Bear Valley Electric Service,CISO,,23395,.,.,23395
+2057,CA,17896,City of Shasta Lake - (CA),BANC,,.,4278,.,4278
+2089,CA,18260,Surprise Valley Electrification,PACW,,2788,.,.,2788
+2172,CA,19131,Trinity Public Utilities Dist,BANC,Y,16,5935,.,5951
+2199,CA,19229,Truckee Donner P U D,NEVP,Y,7,13173,.,13180
+2208,CA,19281,Turlock Irrigation District,TIDC,,59,76853,57,76969
+2219,CA,19397,City of Ukiah - (CA),CISO,Y,2038,0,.,2038
+2258,CA,19798,City of Vernon - (CA),CISO,,60,.,35,95
+2263,CA,19840,"Valley Electric Assn, Inc",NEVP,,12,.,.,12
+2469,CA,27000,WAPA-- Western Area Power Administration,WALC,,0,0,0,0
+2544,CA,55787,City of Moreno Valley - (CA),CISO,,0,7952,0,7952
+2547,CA,55962,City of Victorville - (CA),CISO,Y,.,.,.,0
+2550,CA,56224,Rancho Cucamonga Municipal Utility,CISO,Y,.,2749,.,2749
+2597,CA,57483,Liberty Utilities,CISO,,14419,.,30593,45012
+2600,CA,58123,Aha Macav Power Service,WALC,Y,.,81,.,81
+2603,CA,58126,Pittsburg Power Company,CISO,Y,.,380,.,380
+2605,CA,58789,DOD USMC Marine Air Ground Combat,CISO,Y,.,.,.,0
+2659,CA,60502,Port of Stockton - (CA),CISO,Y,.,.,.,0
+2661,CA,60715,Port of Oakland,CISO,Y,.,.,.,0
+2687,CA,62779,Lathrop Irrigation District,CISO,Y,.,3897,.,3897
+2690,CA,66052,Kirkwood Meadows PUD,CISO,Y,625,.,.,625
+2698,CA,99999,Adjustment 2025,,,.,.,7235,7235
+92,CO,918,City of Aspen- (CO),PSCO,Y,0,2142,.,2142
+338,CO,3227,City of Center - (CO),PSCO,Y,1174,.,.,1174
+448,CO,3989,City of Colorado Springs - (CO),WACM,,0,220175,.,220175
+555,CO,5036,City of Delta - (CO),WACM,Y,2232,472,.,2704
+561,CO,5086,Delta Montrose Electric Assn,WACM,,.,32985,.,32985
+642,CO,5862,"Empire Electric Assn, Inc",WACM,,.,13002,14,13016
+656,CO,5997,Town of Estes Park,PSCO,Y,968,8264,.,9232
+729,CO,6604,City of Fort Collins - (CO),PSCO,,0,71666,138,71804
+732,CO,6610,City of Fort Morgan,PSCO,,2448,2986,.,5434
+739,CO,6638,City of Fountain,PSCO,,426,18137,.,18563
+810,CO,7300,City of Glenwood Springs - (CO),PSCO,Y,8,5808,.,5816
+837,CO,7563,Grand Valley Power,PSCO,,.,17640,17,17657
+866,CO,7787,Gunnison County Elec Assn.,WACM,Y,.,10326,.,10326
+867,CO,7826,City of Gunnison - (CO),WACM,Y,3823,.,.,3823
+930,CO,8570,Highline Electric Assn,WACM,,7,5002,4,5013
+955,CO,8773,"Holy Cross Electric Assn, Inc",PSCO,,.,49937,98,50035
+1010,CO,9336,CORE Electric Cooperative,PSCO,,.,168587,.,168587
+1072,CO,10066,K C Electric Association,WACM,,.,3411,.,3411
+1112,CO,10536,City of La Junta - (CO),PSCO,Y,3021,.,.,3021
+1114,CO,10539,"La Plata Electric Assn, Inc",WACM,,.,40279,90,40369
+1143,CO,10633,City of Lamar - (CO),PSCO,Y,0,4355,.,4355
+1157,CO,10730,City of Las Animas - (CO),WACM,Y,1399,.,.,1399
+1212,CO,11187,City of Longmont,PSCO,,.,43926,336,44262
+1228,CO,11256,City of Loveland - (CO),PSCO,,.,36637,162,36799
+1245,CO,11376,Town of Lyons - (CO),PSCO,Y,.,1014,.,1014
+1388,CO,12860,Morgan County Rural Elec Assn,WACM,,.,5891,.,5891
+1389,CO,12866,Moon Lake Electric Assn Inc,WACM,,152,1373,.,1525
+1419,CO,13050,"Mountain Parks Electric, Inc",WACM,,0,20008,0,20008
+1421,CO,13058,"Mountain View Elec Assn, Inc",WACM,,39,61343,0,61382
+1582,CO,14054,Town of Oak Creek - (CO),WACM,Y,609,.,.,609
+1739,CO,15257,"Poudre Valley REA, Inc",WACM,,.,50799,134,50933
+1773,CO,15466,Public Service Co of Colorado,PSCO,,12347,1413710,889,1426946
+1873,CO,16603,"San Luis Valley R E C, Inc",WACM,,.,9077,.,9077
+1881,CO,16616,"San Isabel Electric Assn, Inc",WACM,,23409,.,6,23415
+1882,CO,16622,"San Miguel Power Assn, Inc",WACM,,.,12373,6,12379
+1890,CO,16649,Sangre De Cristo Elec Assn Inc,WACM,Y,.,13355,.,13355
+1991,CO,17592,Southeast Colorado Power Assn,WACM,,.,8169,0,8169
+2039,CO,17834,City of Springfield - (CO),WACM,Y,728,.,.,728
+2184,CO,19160,"Tri-County Electric Coop, Inc (OK)",SWPP,,.,14,.,14
+2194,CO,19204,City of Trinidad - (CO),WACM,Y,.,4042,.,4042
+2233,CO,19499,"United Power, Inc",WACM,,.,103036,68,103104
+2365,CO,20510,"Wheatland Electric Coop, Inc",SWPP,,.,29,.,29
+2370,CO,20576,"White River Electric Assn, Inc",WACM,,.,2641,.,2641
+2417,CO,21075,Y-W Electric Assn Inc,WACM,,.,4878,.,4878
+2421,CO,21081,Yampa Valley Electric Assn Inc,PSCO,,.,23604,.,23604
+2427,CO,21143,City of Yuma - (CO),WACM,Y,1005,315,.,1320
+2470,CO,27000,WAPA-- Western Area Power Administration,WACM,,0,0,0,0
+2482,CO,27058,"High West Energy, Inc",WACM,,.,671,.,671
+2549,CO,56146,"Black Hills Colorado Electric, LLC",PSCO,,.,97888,.,97888
+2699,CO,99999,Adjustment 2025,,,.,.,7035,7035
+233,CT,2089,Bozrah Light & Power Company,ISNE,,0,2607,0,2607
+473,CT,4176,Connecticut Light & Power Co,ISNE,,1226664,.,1,1226665
+857,CT,7716,Groton Dept of Utilities - (CT),ISNE,,.,13401,31,13432
+1047,CT,9734,City of Jewett City - (CT),ISNE,Y,.,2063,.,2063
+1555,CT,13825,Norwalk Third Taxing District,ISNE,Y,3489,.,.,3489
+1558,CT,13831,City of Norwich - (CT),ISNE,,.,18962,5,18967
+1987,CT,17569,City of South Norwalk - (CT),ISNE,Y,.,6222,.,6222
+2232,CT,19497,United Illuminating Co,ISNE,,22969,295664,0,318633
+2284,CT,20038,Town of Wallingford - (CT),ISNE,,20781,0,645,21426
+2540,CT,49826,Mohegan Tribal Utility Authority,ISNE,Y,.,.,.,0
+2700,CT,99999,Adjustment 2025,,,.,.,305,305
+1742,DC,15270,Potomac Electric Power Co,PJM,,1,333557,965,334523
+553,DE,5027,Delmarva Power,PJM,,0,305350,13,305363
+558,DE,5070,Delaware Electric Cooperative,PJM,,0,109252,34,109286
+577,DE,5335,City of Dover - (DE),PJM,,21793,.,.,21793
+1345,DE,12478,Town of Middletown - (DE),PJM,,0,9193,.,9193
+1351,DE,12540,City of Milford - (DE),PJM,,.,7504,.,7504
+1464,DE,13424,New Castle Municipal Serv Comm,PJM,Y,.,2615,.,2615
+1482,DE,13519,City of Newark - (DE),PJM,,.,11925,.,11925
+1909,DE,16852,City of Seaford- (DE),PJM,Y,.,3628,.,3628
+1970,DE,17457,Town of Smyrna - (DE),PJM,Y,394,5328,.,5722
+2701,DE,99999,Adjustment 2025,,,.,.,5655,5655
+138,FL,1300,City of Bartow - (FL),FPL,,814,.,10949,11763
+207,FL,1876,City of Blountstown - (FL),SOCO,Y,33,.,.,33
+342,FL,3245,"Central Florida Elec Coop, Inc",SEC,,.,32958,14,32972
+389,FL,3502,"Choctawhatche Elec Coop, Inc",,,0,59363,44,59407
+419,FL,3757,"Clay Electric Cooperative, Inc - (FL)",SEC,,0,173764,202,173966
+423,FL,3774,City of Clewiston,FPC,Y,3571,.,.,3571
+654,FL,5964,"Escambia River Elec Coop, Inc",SOCO,,.,12199,.,12199
+717,FL,6443,"Florida Keys El Coop Assn, Inc",FPL,,.,29098,.,29098
+718,FL,6452,Florida Power & Light Co,FPL,,11,5480072,25721,5505804
+719,FL,6455,"Duke Energy Florida, LLC",FPC,,19,1855819,2011,1857849
+720,FL,6457,Florida Public Utilities Co,JEA,,13018,0,11966,24984
+731,FL,6609,City of Fort Meade - (FL),FPC,Y,2511,.,.,2511
+736,FL,6616,Fort Pierce Utilities Authority,FMPP,,2,24778,10,24790
+771,FL,6909,Gainesville Regional Utilities,GVL,,.,93094,120,93214
+804,FL,7264,"Glades Electric Coop, Inc",SEC,,.,14819,.,14819
+838,FL,7593,City of Green Cove Springs,FMPP,Y,.,3817,.,3817
+865,FL,7785,"Gulf Coast Electric Coop, Inc",SOCO,,.,21889,.,21889
+959,FL,8795,City of Homestead - (FL),HST,,16636,7641,.,24277
+1029,FL,9616,Beaches Energy Services,FPL,,1920,.,28818,30738
+1030,FL,9617,JEA,JEA,,.,479288,.,479288
+1083,FL,10226,"Utility Board of the City of Key West, F",FMPP,,27460,.,.,27460
+1097,FL,10376,Kissimmee Utility Authority,FMPP,,2,86566,17,86585
+1136,FL,10620,City of Lake Worth Beach - (FL),FMPP,,460,25153,.,25613
+1137,FL,10623,City of Lakeland - (FL),FMPP,,0,122506,103,122609
+1171,FL,10857,"Lee County Electric Coop, Inc - (FL)",FPL,,0,236578,0,236578
+1172,FL,10868,City of Leesburg - (FL),FPC,,3,24879,12,24894
+1410,FL,13033,City of Mount Dora - (FL),FPC,Y,5564,.,.,5564
+1478,FL,13485,New Smyrna Beach City of,FPL,,1995,26360,.,28355
+1484,FL,13521,City of Newberry - (FL),FPC,Y,.,2696,.,2696
+1570,FL,13955,City of Ocala,FMPP,,.,48538,.,48538
+1678,FL,14606,"Peace River Electric Coop, Inc",SEC,,.,61998,20,62018
+1679,FL,14610,Orlando Utilities Comm,FMPP,,.,260522,95,260617
+1794,FL,15776,Central Florida Tourism Oversight District,FPC,,9,.,.,9
+2097,FL,18304,"Sumter Electric Coop, Inc",SEC,,199,239822,220,240241
+2105,FL,18360,Suwannee Valley Elec Coop Inc,SEC,,.,26174,.,26174
+2117,FL,18445,City of Tallahassee - (FL),TAL,,.,104584,.,104584
+2121,FL,18449,"Talquin Electric Coop, Inc",SEC,,.,55980,36,56016
+2122,FL,18454,Tampa Electric Co,TEC,,0,774631,611,775242
+2189,FL,19161,"Tri-County Electric Coop, Inc (FL)",SEC,,.,18085,.,18085
+2313,FL,20209,City of Wauchula - (FL),TEC,Y,2309,.,.,2309
+2340,FL,20371,"West Florida El Coop Assn, Inc",SOCO,,.,26632,.,26632
+2400,FL,20885,Withlacoochee River Elec Coop,SEC,,221278,16038,.,237316
+2499,FL,31833,Okefenoke Rural El Member Corp,SOCO,,.,11266,.,11266
+2602,FL,58124,City of Winter Park - (FL),FPC,,12874,.,.,12874
+2702,FL,99999,Adjustment 2025,,,.,.,18755,18755
+12,GA,123,City of Adel- (GA),SOCO,Y,2862,.,.,2862
+33,GA,230,Albany Utility Board,SOCO,,283,29610,.,29893
+46,GA,308,City of Acworth - (GA),SOCO,Y,6332,.,.,6332
+52,GA,407,Altamaha Electric Member Corp,SOCO,,.,19623,.,19623
+56,GA,562,Amicalola Electric Member Corp,SOCO,,.,.,52314,52314
+200,GA,1826,City of Blakely - (GA),SOCO,Y,1146,1219,.,2365
+213,GA,1891,Blue Ridge Mountain EMC - (GA),TVA,,0,30863,0,30863
+269,GA,2487,City of Buford,SOCO,,2367,.,1082,3449
+291,GA,2773,City of Cairo - (GA),SOCO,Y,.,3889,.,3889
+295,GA,2812,City of Calhoun - (GA),SOCO,,.,5042,.,5042
+300,GA,2903,Canoochee Electric Member Corp,SOCO,,10617,14105,11,24733
+318,GA,3081,Carroll Electric Member Corp - (GA),SOCO,,.,53707,.,53707
+323,GA,3108,City of Cartersville - (GA),SOCO,,.,153,7354,7507
+343,GA,3248,Central Georgia El Member Corp,SOCO,,.,62546,.,62546
+369,GA,3408,City of Chattanooga - (TN),TVA,,0,11305,135,11440
+383,GA,3475,City of Chickamauga,TVA,,0,828,0,828
+433,GA,3843,Coastal Electric Member Corp - (GA),SOCO,,.,21397,.,21397
+442,GA,3916,Cobb Electric Membership Corp,SOCO,,.,204213,258,204471
+445,GA,3939,City of College Park - (GA),SOCO,,.,7794,.,7794
+501,GA,4432,Coweta-Fayette El Member Corp,SOCO,,.,83660,.,83660
+502,GA,4433,City of Covington - (GA),SOCO,,.,.,13302,13302
+512,GA,4538,Crisp County Power Comm,SOCO,,.,9209,.,9209
+536,GA,4744,Dalton Utilities,SOCO,,13473,.,.,13473
+572,GA,5325,City of Douglas,SOCO,,.,4129,.,4129
+603,GA,5582,City of East Point - (GA),SOCO,,16204,.,.,16204
+620,GA,5730,City of Elberton,SOCO,Y,2829,677,.,3506
+646,GA,5905,Excelsior Electric Member Corp,SOCO,,.,23762,.,23762
+664,GA,6130,City of Fairburn - (GA),SOCO,Y,3259,.,.,3259
+706,GA,6380,Fitzgerald Wtr Lgt & Bond Comm,SOCO,Y,.,625,.,625
+709,GA,6411,Flint Electric Membership Corp,SOCO,,.,85358,.,85358
+728,GA,6598,City of Forsyth - (GA),SOCO,Y,2105,.,.,2105
+737,GA,6617,Fort Valley Utility Comm,SEPA,Y,2865,1456,.,4321
+786,GA,7090,GreyStone Power Corporation,SOCO,,.,145772,98,145870
+794,GA,7140,Georgia Power Co,SOCO,,.,2480464,20,2480484
+821,GA,7450,Grady Electric Membership Corp,SOCO,,.,19416,.,19416
+832,GA,7515,City of Grantville - (GA),SOCO,Y,929,.,.,929
+854,GA,7679,City of Griffin - (GA),SOCO,,.,13619,.,13619
+872,GA,7887,Habersham Electric Membership Corp,SOCO,,.,35498,21,35519
+881,GA,8022,City of Hampton - (GA),SOCO,Y,.,2662,.,2662
+896,GA,8210,Hart Electric Member Corp,SOCO,,.,30678,20,30698
+910,GA,8333,Haywood Electric Member Corp,DUK,,0,435,.,435
+943,GA,8698,City of Hogansville - (GA),SOCO,Y,1803,.,.,1803
+1014,GA,9431,Irwin Electric Membership Corp,SOCO,Y,.,10955,.,10955
+1024,GA,9601,Jackson Electric Member Corp - (GA),SOCO,,.,250048,100,250148
+1040,GA,9689,Jefferson Electric Member Corp,SOCO,,.,32612,2039,34651
+1122,GA,10571,City of LaFayette - (GA),SOCO,Y,3690,.,.,3690
+1124,GA,10585,City of La Grange - (GA),SOCO,,0,13081,0,13081
+1138,GA,10624,Southern Rivers Energy,SOCO,,.,20770,.,20770
+1165,GA,10800,City of Lawrenceville - (GA),SOCO,,14747,.,.,14747
+1273,GA,11646,City of Marietta - (GA),SOCO,,28931,7248,.,36179
+1341,GA,12472,Middle Georgia El Member Corp,SOCO,Y,.,5408,.,5408
+1371,GA,12706,Mitchell Electric Member Corp,SOCO,,.,21350,.,21350
+1379,GA,12800,City of Monroe - (GA),SOCO,Y,6196,0,.,6196
+1387,GA,12851,City of Monticello - (GA),SOCO,Y,1128,.,.,1128
+1405,GA,13026,City of Moultrie - (GA),SOCO,Y,.,5814,.,5814
+1488,GA,13547,"Newnan Wtr, Sewer & Light Comm",SOCO,,.,9259,.,9259
+1502,GA,13646,City of Norcross- (GA),SOCO,Y,.,4864,.,4864
+1522,GA,13716,North Georgia Elec Member Corp,TVA,,0,91472,2,91474
+1566,GA,13934,Ocmulgee Electric Member Corp,SOCO,Y,11645,.,.,11645
+1571,GA,13962,Oconee Electric Member Corp,SOCO,,.,10861,7,10868
+1646,GA,14396,City of Palmetto - (GA),SOCO,Y,1857,.,.,1857
+1683,GA,14649,Planters Electric Member Corp,SOCO,,.,16417,.,16417
+1789,GA,15700,Rayle Electric Membership Corp,SOCO,,.,16474,.,16474
+1886,GA,16637,City of Sandersville - (GA),SOCO,,2215,.,.,2215
+1892,GA,16674,Satilla Rural Elec Member Corporation,SOCO,,.,54207,.,54207
+1913,GA,16865,Sawnee Electric Membership Corporation,SOCO,,.,182680,169,182849
+1963,GA,17290,Slash Pine Elec Member Corp,SOCO,Y,8669,.,.,8669
+2037,GA,17832,Snapping Shoals El Member Corp,SOCO,,.,106304,.,106304
+2098,GA,18305,Sumter Electric Member Corp,SOCO,,.,15145,.,15145
+2110,GA,18397,City of Sylvania - (GA),SOCO,,.,.,1909,1909
+2112,GA,18403,City of Sylvester - (GA),SOCO,Y,3197,.,.,3197
+2128,GA,18499,Three Notch Elec Member Corp,SEPA,,13591,.,89,13680
+2142,GA,18848,City of Thomasville - (GA),SOCO,,14275,.,.,14275
+2154,GA,18956,Tri-County Elec Member Corp (GA),SOCO,,.,21329,.,21329
+2175,GA,19154,Tri-State Electric Member Corp,TVA,,13218,0,0,13218
+2196,GA,19219,Diverse Power Incorporated,SOCO,,.,32557,.,32557
+2245,GA,19581,Upson Elec Member Corp,SOCO,Y,9033,.,.,9033
+2285,GA,20065,Walton Electric Member Corp,SOCO,,.,132951,.,132951
+2297,GA,20140,City of Washington - (GA),SOCO,,1884,.,.,1884
+2299,GA,20146,Washington Elec Member Corp,SOCO,,.,15160,10,15170
+2368,GA,20534,City of Whigham - (GA),SOCO,Y,.,242,.,242
+2461,GA,26218,Little Ocmulgee El Member Corp,SOCO,Y,11471,.,.,11471
+2500,GA,31833,Okefenoke Rural El Member Corp,SOCO,,.,28463,.,28463
+2511,GA,40212,Colquitt Electric Membership Corp,SOCO,,.,66161,16,66177
+2703,GA,99999,Adjustment 2025,,,.,.,28255,28255
+905,HI,8287,Hawaii Electric Light Co Inc,NA,,1377,75537,2768,79682
+1073,HI,10071,Kauai Island Utility Cooperative,NA,,410,29368,614,30392
+1289,HI,11843,Maui Electric Co Ltd,NA,,395,59172,2549,62116
+2240,HI,19547,Hawaiian Electric Co Inc,HECO,,3061,266752,7198,277011
+13,IA,149,City of Afton- (IA),MISO,Y,434,0,.,434
+20,IA,182,City of Akron - (IA),MISO,Y,703,.,.,703
+25,IA,198,City of Alton,MISO,Y,460,.,.,460
+47,IA,309,City of Algona - (IA),SWPP,Y,.,3049,.,3049
+48,IA,329,"Allamakee-Clayton El Coop, Inc",MISO,Y,.,9450,.,9450
+54,IA,471,Amana Society Service Co,MISO,,709,0,0,709
+55,IA,554,City of Ames - (IA),MISO,,11648,1065,11938,24651
+63,IA,682,City of Anita - (IA),MISO,Y,347,.,.,347
+69,IA,700,City of Anthon - (IA),SWPP,Y,322,.,.,322
+72,IA,723,City of Aplington,MISO,Y,474,.,.,474
+94,IA,942,Atchison-Holt Electric Coop,AECI,Y,.,1082,.,1082
+99,IA,965,Atlantic Municipal Utilities (IA),MISO,Y,.,3832,.,3832
+102,IA,995,City of Auburn - (IA),MISO,Y,140,.,.,140
+104,IA,1002,City of Aurelia - (IA),MISO,Y,447,.,.,447
+121,IA,1172,Bancroft Municipal Utilities - (IA),MISO,Y,387,.,.,387
+205,IA,1869,City of Bloomfield - (IA),AECI,Y,1117,.,.,1117
+238,IA,2183,City of Breda - (IA),MISO,Y,235,.,.,235
+257,IA,2287,City of Brooklyn - (IA),MISO,Y,699,.,.,699
+279,IA,2600,City of Burt,MISO,Y,240,.,.,240
+287,IA,2652,Butler County Rural Elec Coop - (IA),SWPP,,.,5297,.,5297
+311,IA,3029,City of Carlisle- (IA),MISO,Y,1346,.,.,1346
+332,IA,3203,Cedar Falls Utilities,MISO,,0,11540,6206,17746
+358,IA,3314,"Chariton Valley Elec Coop, Inc",AECI,Y,.,5105,.,5105
+411,IA,3722,Clarke Electric Coop Inc - (IA),MISO,Y,.,5475,.,5475
+439,IA,3900,City of Coggon - (IA),MISO,Y,322,0,.,322
+454,IA,4040,Calhoun County Elec Coop Assn,MISO,Y,.,1637,.,1637
+484,IA,4304,City of Corwith - (IA),MISO,Y,140,.,.,140
+485,IA,4305,City of Coon Rapids -(IA),SWPP,,630,.,.,630
+495,IA,4375,City of Corning - (IA),MISO,Y,827,.,.,827
+537,IA,4791,City of Danville - (IA),MISO,Y,382,.,.,382
+544,IA,4919,City of Dayton - (IA),MISO,Y,500,.,.,500
+556,IA,5056,City of Denison - (IA),SWPP,Y,2811,.,.,2811
+559,IA,5076,City of Denver - (IA),MISO,Y,835,.,.,835
+567,IA,5155,City of Dike - (IA),MISO,Y,446,0,.,446
+595,IA,5529,City of Durant - (IA),MISO,Y,807,.,.,807
+605,IA,5588,East-Central Iowa Rural Elec Coop,MISO,,.,7417,.,7417
+607,IA,5605,Eastern Iowa Light & Power Coop,MISO,,.,20472,.,20472
+622,IA,5742,Eldridge City Utilities,MISO,Y,2731,.,.,2731
+662,IA,6112,"Farmers Electric Coop, Inc - (IA)",MISO,Y,.,5744,.,5744
+663,IA,6127,City of Fairbank - (IA),MISO,Y,507,.,.,507
+673,IA,6168,Farmers Electric Coop - (IA),MISO,Y,.,905,.,905
+692,IA,6210,City of Farnhamville - (IA),MISO,Y,243,.,.,243
+695,IA,6258,Federated Rural Electric Assn,MISO,,.,53,.,53
+722,IA,6496,City of Fonda - (IA),MISO,Y,41,300,.,341
+723,IA,6501,City of Fontanelle - (IA),MISO,Y,429,3,.,432
+725,IA,6579,City of Forest City- (IA),MISO,Y,1725,0,.,1725
+751,IA,6722,Franklin Rural Electric Coop - (IA),MISO,Y,.,1958,.,1958
+761,IA,6782,Freeborn Mower Electric Cooperative,MISO,,0,6,0,6
+809,IA,7295,City of Glidden - (IA),MISO,Y,587,.,.,587
+811,IA,7303,Raccoon Valley Electric Cooperative,MISO,Y,.,2285,.,2285
+820,IA,7424,Gowrie Municipal Utilities - (IA),MISO,Y,481,.,.,481
+843,IA,7626,City of Greenfield - (IA),MISO,Y,929,.,.,929
+859,IA,7720,"Grundy Electric Coop, Inc",AECI,Y,212,.,.,212
+863,IA,7750,Guthrie County Rural E C A,MISO,Y,.,4894,.,4894
+869,IA,7864,Grundy County Rural Elec Coop,MISO,Y,.,1720,.,1720
+885,IA,8122,Harlan Municipal Utilities - (IA),MISO,Y,2349,.,.,2349
+898,IA,8214,City of Hartley - (IA),SWPP,Y,969,0,.,969
+904,IA,8283,Harrison County Rrl Elec Coop,SWPP,Y,.,3585,.,3585
+906,IA,8288,City of Hawarden - (IA),MISO,Y,.,1039,.,1039
+908,IA,8319,Heartland Power Coop,MISO,,.,5314,.,5314
+937,IA,8610,City of Hinton,MISO,Y,334,.,.,334
+969,IA,8847,City of Hopkinton - (IA),MISO,Y,343,.,.,343
+1000,IA,9230,City of Independence - (IA),MISO,,0,2737,0,2737
+1005,IA,9275,Indianola Municipal Utilities - (IA),MISO,Y,7886,.,.,7886
+1011,IA,9417,Interstate Power and Light Co,MISO,,9,413396,2349,415754
+1013,IA,9425,Iowa Lakes Electric Coop,SWPP,,.,9757,.,9757
+1081,IA,10181,Keosauqua Municipal Light & Pwr,SWPP,Y,569,.,.,569
+1115,IA,10542,La Porte City Utilities,MISO,Y,1020,.,.,1020
+1131,IA,10606,City of Lake Mills - (IA),MISO,Y,1040,.,.,1040
+1132,IA,10608,City of Lake Park - (IA),MISO,Y,542,.,.,542
+1134,IA,10617,City of Lake View - (IA),MISO,Y,1251,0,.,1251
+1159,IA,10769,City of Laurens - (IA),SWPP,Y,645,.,.,645
+1175,IA,10908,City of Lenox - (IA),MISO,Y,601,.,.,601
+1194,IA,11053,Corridor Energy Cooperative,MISO,,.,30992,.,30992
+1200,IA,11093,City of Livermore- (IA),MISO,Y,180,.,.,180
+1236,IA,11298,Lyon Rural Electric Coop,SWPP,Y,.,2318,.,2318
+1262,IA,11568,Town of Manilla - (IA),MISO,Y,398,.,.,398
+1269,IA,11609,City of Mapleton- (IA),MISO,Y,760,0,.,760
+1270,IA,11611,City of Maquoketa - (IA),MISO,,0,2804,0,2804
+1283,IA,11788,Consumers Energy Coop - (IA),MISO,,.,7121,.,7121
+1300,IA,12114,City of McGregor- (IA),MISO,Y,435,.,.,435
+1324,IA,12341,MidAmerican Energy Co,MISO,,644222,.,1,644223
+1336,IA,12450,Midland Power Coop,MISO,,.,14654,6,14660
+1352,IA,12541,City of Milford - (IA),SWPP,Y,1236,.,.,1236
+1359,IA,12642,Maquoketa Valley Rrl Elec Coop,MISO,,.,12908,.,12908
+1386,IA,12839,City of Montezuma - (IA),MISO,Y,700,.,.,700
+1414,IA,13038,City of Mt Pleasant - (IA),MISO,Y,1900,1642,.,3542
+1427,IA,13143,Board of Water Electric & Communications,MISO,,4242,1980,3454,9676
+1454,IA,13382,City of Neola - (IA),MISO,Y,429,.,.,429
+1471,IA,13468,New London Municipal Utilities - (IA),MISO,Y,1103,.,.,1103
+1507,IA,13675,Nishnabotna Valley R E C,SWPP,Y,.,4792,.,4792
+1510,IA,13684,Nobles Cooperative Electric,MISO,Y,.,9,.,9
+1576,IA,13990,City of Ogden - (IA),MISO,Y,992,.,.,992
+1596,IA,14132,City of Onawa - (IA),MISO,Y,2863,.,.,2863
+1601,IA,14159,City of Orange City - (IA),MISO,Y,.,2024,.,2024
+1604,IA,14166,City of Orient - (IA),MISO,Y,173,.,.,173
+1614,IA,14202,"Osceola Electric Coop, Inc",SWPP,Y,.,1128,.,1128
+1653,IA,14433,City of Panora - (IA),MISO,Y,570,.,.,570
+1669,IA,14577,City of Paullina - (IA),MISO,Y,529,.,.,529
+1682,IA,14645,City of Pella - (IA),MISO,Y,3477,.,.,3477
+1730,IA,15180,City of Pocahontas - (IA),MISO,Y,1165,.,.,1165
+1744,IA,15291,Prairie Energy Coop,SWPP,,.,4374,.,4374
+1761,IA,15349,City of Preston - (IA),MISO,,502,0,0,502
+1764,IA,15377,City of Primghar - (IA),MISO,Y,452,.,.,452
+1793,IA,15751,City of Readlyn - (IA),MISO,Y,369,.,.,369
+1801,IA,15846,City of Remsen - (IA),MISO,Y,704,.,.,704
+1832,IA,16206,Rock Rapids Municipal Utility - (IA),SWPP,Y,1182,0,.,1182
+1833,IA,16211,City of Rockford- (IA),MISO,Y,406,.,.,406
+1878,IA,16611,Access Energy Coop,AECI,,.,9230,.,9230
+1884,IA,16628,City of Sanborn - (IA),SWPP,Y,627,0,.,627
+1921,IA,16932,City of Sergeant Bluff - (IA),MISO,Y,2000,.,.,2000
+1946,IA,17141,City of Sibley - (IA),MISO,Y,1265,.,.,1265
+1954,IA,17260,North West Rural Electric Coop,SWPP,,0,9461,.,9461
+1956,IA,17264,City of Sioux Center,MISO,Y,.,2299,.,2299
+2003,IA,17643,"Southern Iowa Elec Coop, Inc",AECI,Y,.,4654,.,4654
+2028,IA,17783,City of Spencer - (IA),MISO,Y,.,5304,.,5304
+2064,IA,18014,City of State Center - (IA),MISO,Y,813,.,.,813
+2076,IA,18177,City of Story City - (IA),MISO,Y,1747,.,.,1747
+2080,IA,18204,City of Strawberry Point -(IA),MISO,Y,581,.,.,581
+2085,IA,18231,City of Stuart - (IA),MISO,Y,799,.,.,799
+2118,IA,18446,T I P Rural Electric Coop,MISO,Y,.,6247,.,6247
+2168,IA,19062,City of Traer - (IA),MISO,Y,11,.,.,11
+2180,IA,19157,MiEnergy Cooperative,MISO,,.,6446,.,6446
+2225,IA,19437,Western Iowa Power Coop,SWPP,Y,0,3894,.,3894
+2265,IA,19843,City of Villisca - (IA),MISO,Y,591,.,.,591
+2267,IA,19865,City of Vinton - (IA),MISO,Y,1,2211,.,2212
+2283,IA,20025,City of Wall Lake - (IA),MISO,Y,435,.,.,435
+2317,IA,20214,Waverly Municipal Elec Utility - (IA),MISO,Y,2094,2325,.,4419
+2326,IA,20259,City of Webster City - (IA),MISO,Y,1,3873,.,3874
+2342,IA,20379,Town of Westfield - (IA),SWPP,Y,71,.,.,71
+2343,IA,20380,City of West Liberty - (IA),MISO,Y,1320,.,.,1320
+2348,IA,20396,West Point Utility System,MISO,Y,704,.,.,704
+2381,IA,20789,City of Wilton - (IA),MISO,Y,1350,.,.,1350
+2390,IA,20835,City of Winterset - (IA),MISO,Y,2002,.,.,2002
+2405,IA,20951,Woodbury County Rural E C A,SWPP,Y,0,3333,.,3333
+2438,IA,22646,"United Electric Coop, Inc - (MO)",AECI,Y,.,528,.,528
+2464,IA,26765,Pella Cooperative Elec Assn,MISO,Y,.,3134,.,3134
+2532,IA,40390,City of Buffalo - (IA),MISO,Y,504,.,.,504
+2541,IA,49986,Southwest Iowa Rural Elec Coop,MISO,Y,.,5677,.,5677
+2704,IA,99999,Adjustment 2025,,,.,.,31722,31722
+221,ID,1956,City of Bonners Ferry (ID),BPAT,Y,2526,.,.,2526
+273,ID,2545,City of Burley - (ID),BPAT,Y,.,4302,.,4302
+415,ID,3739,Clearwater Power Company,AVA,Y,.,9924,.,9924
+674,ID,6169,Fall River Rural Elec Coop Inc,BPAT,,.,15952,.,15952
+785,ID,7084,City of Declo - (ID),BPAT,Y,116,.,.,116
+926,ID,8532,City of Heyburn - (ID),BPAT,Y,.,1546,.,1546
+944,ID,8699,Inland Power & Light Company,BPAT,,.,2172,3,2175
+992,ID,9186,"Idaho County L&P Coop Assn, Inc",AVA,Y,4244,.,.,4244
+993,ID,9187,City of Idaho Falls - (ID),PACE,,0,29403,0,29403
+994,ID,9191,Idaho Power Co,IPCO,,637,539160,235,540032
+1106,ID,10454,Kootenai Electric Cooperative,AVA,,.,31704,.,31704
+1220,ID,11211,Lost River Electric Coop Inc,PACE,Y,0,2004,.,2004
+1232,ID,11273,Lower Valley Energy Inc,BPAT,,0,1663,.,1663
+1367,ID,12692,"Missoula Electric Coop, Inc",BPAT,,.,44,.,44
+1534,ID,13758,"Northern Lights, Inc",BPAT,,18172,0,.,18172
+1638,ID,14354,PacifiCorp,PACE,,0,76640,72,76712
+1851,ID,16416,City of Rupert - (ID),BPAT,Y,.,2777,.,2777
+1870,ID,16565,Salmon River Electric Coop Inc,IPCO,,.,2426,.,2426
+1973,ID,17493,City of Soda Springs - (ID),PACE,Y,1514,.,.,1514
+2235,ID,19502,"United Electric Co-op, Inc - (ID)",BPAT,,.,5169,.,5169
+2304,ID,20169,Avista Corp,AVA,,122495,3,32,122530
+2441,ID,22814,Raft Rural Elec Coop Inc,BPAT,,.,1398,.,1398
+2447,ID,23586,"Vigilante Electric Coop, Inc",NWMT,Y,.,25,.,25
+2705,ID,99999,Adjustment 2025,,,.,.,7569,7569
+8,IL,97,Adams Electric Coop,MISO,Y,.,11451,.,11451
+32,IL,229,City of Albany - (IL),MISO,Y,500,.,.,500
+51,IL,406,City of Altamont - (IL),MISO,Y,1297,0,.,1297
+142,IL,1325,City of Batavia - (IL),PJM,,10180,.,3,10183
+239,IL,2188,City of Breese - (IL),MISO,Y,2155,91,.,2246
+281,IL,2634,City of Bushnell - (IL),MISO,Y,1324,0,.,1324
+293,IL,2776,Cairo Public Utility Company,MISO,Y,.,.,.,0
+312,IL,3037,City of Carlyle - (IL),MISO,Y,.,1695,.,1695
+313,IL,3040,City of Carmi - (IL),MISO,Y,0,2427,.,2427
+327,IL,3153,City of Casey - (IL),MISO,Y,965,413,.,1378
+368,IL,3405,Village of Chatham - (IL),MISO,Y,6147,.,.,6147
+412,IL,3726,Clay Electric Coop Inc - (IL),MISO,Y,.,2979,.,2979
+425,IL,3806,"Clinton County Elec Coop, Inc",MISO,Y,.,5336,.,5336
+443,IL,3931,Coles-Moultrie Electric Coop,MISO,,.,12802,0,12802
+466,IL,4110,Commonwealth Edison Co,PJM,,.,3840253,3929,3844182
+491,IL,4362,Corn Belt Energy Corporation,MISO,,34952,.,.,34952
+596,IL,5531,Enerstar Power Corp,MISO,Y,5201,.,.,5201
+597,IL,5535,Egyptian Electric Coop Assn,MISO,,13695,.,.,13695
+604,IL,5585,Eastern Illinois Elec Coop,MISO,,.,11001,.,11001
+667,IL,6141,City of Fairfield- (IL),MISO,Y,.,2673,.,2673
+684,IL,6192,City of Farmer City - (IL),MISO,Y,953,.,.,953
+710,IL,6417,City of Flora - (IL),MISO,Y,0,2269,.,2269
+757,IL,6764,Village of Freeburg - (IL),MISO,Y,2039,0,.,2039
+787,IL,7095,City of Geneseo - (IL),MISO,Y,3226,.,.,3226
+788,IL,7096,City of Geneva - (IL),PJM,,8677,.,3,8680
+845,IL,7633,Village of Greenup - (IL),MISO,Y,.,1239,.,1239
+933,IL,8573,City of Highland - (IL),MISO,Y,600,5492,.,6092
+964,IL,8824,M J M Electric Cooperative Inc,MISO,Y,.,9293,.,9293
+997,IL,9209,Illinois Rural Electric Coop,MISO,Y,.,10021,.,10021
+1049,IL,9750,"Jo-Carroll Energy, Inc",MISO,,17275,.,3,17278
+1279,IL,11736,City of Marshall - (IL),MISO,Y,2297,609,.,2906
+1285,IL,11790,City of Mascoutah - (IL),MISO,Y,2326,1575,.,3901
+1296,IL,12070,McDonough Power Coop,MISO,Y,4482,.,.,4482
+1301,IL,12167,City of McLeansboro - (IL),MISO,Y,0,959,.,959
+1325,IL,12341,MidAmerican Energy Co,MISO,,73345,.,.,73345
+1331,IL,12388,City of Metropolis - (IL),MISO,Y,3058,.,.,3058
+1332,IL,12395,Menard Electric Coop,MISO,,.,9036,.,9036
+1382,IL,12803,"Monroe County Elec Coop, Inc",MISO,Y,.,7368,.,7368
+1409,IL,13032,Mt Carmel Public Utility Co,MISO,,.,.,4630,4630
+1434,IL,13208,City of Naperville - (IL),PJM,,0,57225,0,57225
+1442,IL,13292,Norris Electric Coop,MISO,,18163,.,.,18163
+1490,IL,13560,City of Newton - (IL),MISO,Y,1320,.,.,1320
+1577,IL,13993,City of Oglesby - (IL),MISO,Y,1795,594,.,2389
+1697,IL,14840,City of Peru - (IL),MISO,,.,4989,4,4993
+1767,IL,15388,City of Princeton - (IL),MISO,Y,3801,.,.,3801
+1787,IL,15686,Village of Rantoul - (IL),MISO,Y,5549,.,.,5549
+1819,IL,16092,Village of Riverton - (IL),MISO,Y,1685,.,.,1685
+1825,IL,16179,Rochelle Municipal Utilities - (IL),PJM,,0,5993,11,6004
+1829,IL,16196,Rock Energy Cooperative,MISO,,9565,.,.,9565
+1831,IL,16198,City of Rock Falls - (IL),MISO,Y,712,4103,.,4815
+1842,IL,16269,City of Roodhouse - (IL),MISO,Y,.,809,.,809
+1852,IL,16420,Rural Electric Conven Coop - (IL),MISO,Y,.,5518,.,5518
+1895,IL,16740,Scenic Rivers Energy Coop,MISO,,.,12,.,12
+1935,IL,17040,"Shelby Electric Coop, Inc - (IL)",MISO,,10391,.,2,10393
+1990,IL,17585,"Southeastern IL Elec Coop, Inc",MISO,,22607,.,.,22607
+1999,IL,17631,Southern Illinois Elec Coop,MISO,Y,.,10653,.,10653
+2017,IL,17697,Southwestern Electric Coop Inc - (IL),MISO,,.,24414,.,24414
+2035,IL,17828,City of Springfield - (IL),MISO,,60902,.,102,61004
+2040,IL,17838,"Spoon River Electric Coop, Inc",MISO,Y,4603,.,.,4603
+2045,IL,17860,City of St Charles - (IL),PJM,,.,.,14901,14901
+2093,IL,18277,City of Sullivan - (IL),MISO,Y,0,2639,.,2639
+2153,IL,18955,"Tri-County Electric Coop, Inc (IL)",MISO,,.,16155,6,16161
+2236,IL,19528,University of Illinois,PJM,Y,.,.,.,0
+2307,IL,20180,City of Waterloo - (IL),MISO,Y,.,4662,.,4662
+2320,IL,20222,Wayne-White Counties Elec Coop,MISO,,.,11792,.,11792
+2388,IL,20824,Village of Winnetka - (IL),PJM,Y,.,241,.,241
+2494,IL,29296,Western Illinois Elec Coop,MISO,Y,.,3445,.,3445
+2531,IL,40367,Village of Ladd - (IL),MISO,Y,615,.,.,615
+2552,IL,56697,Ameren Illinois Company,MISO,,.,1060870,802,1061672
+2706,IL,99999,Adjustment 2025,,,.,.,11445,11445
+16,IN,157,Town of Advance - (IN),MISO,Y,.,310,.,310
+37,IN,261,AGC Division of APGI Inc,MISO,,.,.,.,0
+62,IN,636,City of Anderson - (IN),PJM,,.,29600,.,29600
+80,IN,789,Town of Argos,MISO,Y,864,.,.,864
+101,IN,994,City of Auburn - (IN),PJM,,.,6826,.,6826
+109,IN,1028,Town of Avilla - (IN),PJM,Y,1092,.,.,1092
+130,IN,1208,Town of Bargersville - (IN),MISO,Y,1,3302,.,3303
+136,IN,1283,Bartholomew County Rural E M C,MISO,,.,11493,.,11493
+216,IN,1896,City of Bluffton - (IN),PJM,,.,.,5003,5003
+240,IN,2192,Bremen Electric Light & Power Co,MISO,Y,.,2017,.,2017
+258,IN,2304,Town of Brookston - (IN),MISO,Y,748,.,.,748
+360,IN,3323,Town of Chalmers - (IN),MISO,Y,.,304,.,304
+453,IN,4007,City of Columbia City - (IN),PJM,Y,.,5029,.,5029
+499,IN,4429,City of Covington - (IN),MISO,Y,1487,.,.,1487
+508,IN,4508,"Crawfordsville Elec, Lgt & Pwr",MISO,,1264,7540,0,8804
+540,IN,4799,Darlington Light & Power Co,MISO,Y,702,.,.,702
+542,IN,4848,Daviess Martin County R E M C,MISO,,.,8323,.,8323
+549,IN,4960,Decatur County Rural E M C,MISO,,.,8187,.,8187
+582,IN,5394,Dubois Rural Electric Coop Inc,MISO,,.,13481,3,13484
+613,IN,5655,Edinburgh Municipal Utilities,MISO,Y,522,2214,.,2736
+699,IN,6276,Town of Ferdinand - (IN),MISO,Y,708,717,.,1425
+713,IN,6425,Flora Utilities,PJM,Y,.,1108,.,1108
+742,IN,6707,City of Frankfort - (IN),MISO,,7810,.,.,7810
+768,IN,6848,Fulton County Rural E M C,MISO,Y,.,4856,.,4856
+770,IN,6907,City of Greendale,MISO,Y,1931,.,.,1931
+781,IN,6970,City of Garrett,PJM,Y,3108,0,.,3108
+782,IN,6993,City of Gas City - (IN),PJM,Y,2913,.,.,2913
+844,IN,7627,City of Greenfield - (IN),MISO,,6,12003,.,12009
+874,IN,7907,City of Hagerstown - (IN),MISO,Y,100,861,.,961
+880,IN,8000,NineStar Connect,MISO,,.,18751,.,18751
+888,IN,8179,Harrison County Rural E M C,MISO,,.,23474,8,23482
+919,IN,8447,Hendricks County Rural E M C,MISO,,.,38554,.,38554
+922,IN,8466,Henry County Rural E M C,MISO,Y,.,9491,.,9491
+985,IN,9088,City of Huntingburg - (IN),MISO,Y,3224,.,.,3224
+1003,IN,9273,AES Indiana,MISO,,2,471806,206,472014
+1007,IN,9324,Indiana Michigan Power Co,PJM,,1432,425917,35,427384
+1020,IN,9576,Jackson County Rural E M C - (IN),MISO,,.,24354,.,24354
+1028,IN,9613,City of Lebanon - (IN),MISO,,.,8328,.,8328
+1032,IN,9646,Town of Jamestown - (IN),MISO,Y,483,.,.,483
+1035,IN,9665,Jasper County Rural E M C,MISO,,.,8175,2,8177
+1036,IN,9666,Jay County Rural E M C,PJM,Y,.,5304,.,5304
+1037,IN,9667,City of Jasper - (IN),MISO,,0,6499,.,6499
+1051,IN,9778,Johnson County Rural E M C,MISO,,13,29119,.,29132
+1059,IN,9999,Kankakee Valley Rural E M C,MISO,,.,19027,.,19027
+1092,IN,10330,Town of Kingsford Heights,MISO,Y,669,.,.,669
+1100,IN,10407,Town of Knightstown - (IN),PJM,Y,.,1752,.,1752
+1104,IN,10448,Kosciusko County Rural E M C,MISO,,.,17456,17,17473
+1120,IN,10562,Lagrange County Rural E M C,MISO,Y,.,7116,.,7116
+1163,IN,10798,Lawrenceburg Municipal Utils,MISO,Y,.,2972,.,2972
+1178,IN,10961,City of Lewisville - (IN),MISO,Y,0,189,.,189
+1195,IN,11055,City of Linton - (IN),MISO,Y,3167,.,.,3167
+1209,IN,11142,City of Logansport - (IN),MISO,,.,.,11507,11507
+1281,IN,11767,Marshall County Rural E M C,MISO,Y,.,6394,.,6394
+1328,IN,12377,Midwest Energy Cooperative - (MI),PJM,,326,.,.,326
+1333,IN,12406,Miami-Cass County Rural E M C,MISO,Y,.,5782,.,5782
+1363,IN,12674,City of Mishawaka,PJM,,22528,2466,60,25054
+1401,IN,12929,South Central Indiana REMC,MISO,,.,35216,.,35216
+1463,IN,13423,Town of New Carlisle- (IN),MISO,Y,851,.,.,851
+1493,IN,13566,Newton County Rural E M C,MISO,Y,.,1235,.,1235
+1503,IN,13647,Noble County R E M C,PJM,,.,11036,.,11036
+1532,IN,13756,Northern Indiana Pub Serv Co,MISO,,433588,.,301,433889
+1544,IN,13782,City of New Ross - (IN),MISO,Y,0,192,.,192
+1602,IN,14160,Orange County Rural E M C,MISO,Y,8245,.,.,8245
+1659,IN,14471,Parke County Rural E M C,MISO,Y,1,12534,.,12535
+1673,IN,14599,"Paulding-Putman Elec Coop, Inc",PJM,,0,3965,.,3965
+1687,IN,14659,Town of Pendleton - (IN),MISO,Y,.,3022,.,3022
+1696,IN,14839,City of Peru - (IN),MISO,,.,8847,.,8847
+1723,IN,15116,Town of Pittsboro - (IN),PJM,Y,728,.,.,728
+1774,IN,15470,"Duke Energy Indiana, LLC",MISO,,342,823475,1632,825449
+1802,IN,15860,City of Rensselaer - (IN),MISO,Y,371,2322,.,2693
+1810,IN,15989,City of Richmond - (IN),PJM,,3065,13263,5,16333
+1816,IN,16068,City of Rising Sun - (IN),MISO,Y,981,364,.,1345
+1837,IN,16219,Town of Rockville - (IN),MISO,Y,1628,.,.,1628
+1906,IN,16830,City of Scottsburg - (IN),MISO,Y,0,3047,.,3047
+1934,IN,17038,RushShelby Energy,MISO,,.,14746,.,14746
+1995,IN,17599,Southeastern Indiana R E M C,MISO,,26271,.,.,26271
+2000,IN,17633,Southern Indiana Gas & Elec Co,MISO,,.,147204,.,147204
+2030,IN,17790,Town of Spiceland - (IN),PJM,Y,508,.,.,508
+2071,IN,18100,Steuben County Rural E M C,MISO,,.,9193,.,9193
+2087,IN,18250,Town of Straughn - (IN),MISO,Y,.,133,.,133
+2130,IN,18538,City of Tell City - (IN),MISO,Y,0,3565,.,3565
+2146,IN,18940,Tipmont Rural Elec Member Corp,MISO,,.,29540,.,29540
+2148,IN,18942,Tipton Municipal Electric Util,MISO,Y,.,3430,.,3430
+2198,IN,19227,City of Troy - (IN),MISO,Y,252,.,.,252
+2226,IN,19445,"Southern Indiana R E C, Inc",MISO,,.,8957,.,8957
+2248,IN,19667,Utilities Dist-Western IN REMC,MISO,,0,19046,3,19049
+2282,IN,20021,Town of Walkerton - (IN),MISO,Y,178,1166,.,1344
+2289,IN,20111,Warren County Rural E M C,MISO,Y,.,3855,.,3855
+2290,IN,20122,Town of Warren - (IN),PJM,Y,748,.,.,748
+2296,IN,20139,City of Washington - (IN),PJM,Y,6875,.,.,6875
+2318,IN,20216,Whitewater Valley Rural EMC,MISO,,.,12035,.,12035
+2323,IN,20226,City of Waynetown - (IN),PJM,Y,472,.,.,472
+2373,IN,20603,Northeastern Rural E M C,PJM,,.,31034,.,31034
+2377,IN,20730,City of Williamsport - (IN),MISO,Y,840,.,.,840
+2382,IN,20792,Town of Winamac - (IN),MISO,Y,1885,.,.,1885
+2445,IN,22822,Clark County Rural E M C - (IN),MISO,,.,27707,.,27707
+2453,IN,24753,Boone County Rural EMC,MISO,,.,19224,.,19224
+2458,IN,25295,Western Indiana Energy REMC,MISO,,.,15012,.,15012
+2490,IN,27599,Carroll-White REMC,MISO,,.,14853,.,14853
+2607,IN,59505,Heartland REMC,PJM,,.,18144,.,18144
+2707,IN,99999,Adjustment 2025,,,.,.,14224,14224
+41,KS,296,"Alfalfa Electric Coop, Inc",SWPP,,.,203,.,203
+70,KS,701,City of Anthony - (KS),SWPP,Y,1507,.,.,1507
+103,KS,998,City of Augusta - (KS),SWPP,Y,2718,1256,.,3974
+116,KS,1148,City of Baldwin City- (KS),SWPP,Y,.,1800,.,1800
+159,KS,1525,City of Beloit - (KS),SWPP,Y,1801,.,.,1801
+252,KS,2270,City of Bronson,SWPP,Y,113,.,.,113
+260,KS,2354,Brown-Atchison E C A Inc,SWPP,Y,.,2680,.,2680
+274,KS,2547,City of Burlingame - (KS),SWPP,Y,591,.,.,591
+276,KS,2551,City of Burlington - (KS),SWPP,Y,.,1323,.,1323
+282,KS,2641,"Butler Rural El Coop Assn, Inc - (KS)",SWPP,Y,.,6921,.,6921
+292,KS,2774,CMS Electric Coop Inc,SWPP,,3221,.,.,3221
+304,KS,2961,"Caney Valley El Coop Assn, Inc",SWPP,Y,.,3512,.,3512
+362,KS,3355,City of Chanute (KS),SWPP,,.,.,4553,4553
+364,KS,3366,City of Chapman - (KS),SWPP,Y,588,.,.,588
+394,KS,3535,City of Cimarron - (KS),SWPP,Y,937,0,.,937
+438,KS,3892,City of Coffeyville - (KS),SWPP,,.,4717,.,4717
+440,KS,3913,City of Colby - (KS),SWPP,Y,2420,.,.,2420
+530,KS,4704,"DS&O Electric Cooperative, Inc.",SWPP,Y,.,7339,.,7339
+566,KS,5154,City of Dighton - (KS),SWPP,Y,657,.,.,657
+576,KS,5334,"Doniphan Elec Coop Assn, Inc",SWPP,Y,0,1402,.,1402
+631,KS,5802,City of Ellinwood - (KS),SWPP,Y,.,1057,.,1057
+639,KS,5860,Empire District Electric Co,SWPP,,.,8717,17,8734
+647,KS,5919,City of Enterprise - (KS),SWPP,Y,360,0,.,360
+652,KS,5957,City of Erie - (KS),SWPP,Y,.,472,.,472
+658,KS,6019,City of Eudora - (KS),SWPP,Y,.,2529,.,2529
+715,KS,6431,"Flint Hills Rural E C A, Inc",SWPP,Y,.,5868,.,5868
+756,KS,6762,City of Fredonia - (KS),SWPP,Y,.,.,.,0
+775,KS,6941,City of Garden City,SWPP,,.,10458,.,10458
+776,KS,6949,City of Gardner - (KS),SWPP,Y,0,10180,.,10180
+802,KS,7257,City of Girard - (KS),SWPP,Y,1304,.,.,1304
+818,KS,7374,City of Goodland - (KS),SWPP,Y,2214,0,.,2214
+903,KS,8279,City of Haven - (KS),SWPP,Y,0,554,.,554
+936,KS,8599,City of Hill City -(KS),SWPP,Y,782,.,.,782
+940,KS,8629,City of Hillsboro - (KS),SWPP,Y,1155,.,.,1155
+947,KS,8703,City of Hoisington - (KS),SWPP,Y,1355,.,.,1355
+970,KS,8871,City of Horton - (KS),SWPP,Y,870,.,.,870
+1017,KS,9541,City of Iuka - (KS),SWPP,Y,85,.,.,85
+1046,KS,9732,City of Jetmore -(KS),SWPP,Y,444,.,.,444
+1058,KS,9996,City of Kansas City - (KS),SWPP,,0,61590,513,62103
+1060,KS,10000,Evergy Metro,SWPP,,.,259423,5,259428
+1062,KS,10005,"Evergy Kansas South, Inc",SWPP,,.,311788,29,311817
+1065,KS,10019,FreeState Electric Coop,SWPP,,.,17654,.,17654
+1087,KS,10321,City of Kingman - (KS),SWPP,Y,.,1548,.,1548
+1119,KS,10559,City of La Crosse - (KS),SWPP,Y,681,0,.,681
+1141,KS,10628,City of Lakin - (KS),SWPP,Y,875,.,.,875
+1154,KS,10713,City of Larned - (KS),SWPP,Y,2080,.,.,2080
+1156,KS,10728,"Lane-Scott Electric Coop, Inc",SWPP,Y,.,2260,.,2260
+1193,KS,11040,City of Lindsborg - (KS),SWPP,Y,0,1505,.,1505
+1218,KS,11207,City of Muscotah,SWPP,Y,91,.,.,91
+1264,KS,11572,City of Mankato - (KS),SWPP,Y,473,.,.,473
+1308,KS,12208,City of McPherson - (KS),SWPP,,0,7462,0,7462
+1348,KS,12524,Midwest Energy Inc - (KS),SWPP,,.,29779,.,29779
+1408,KS,13029,City of Moundridge - (KS),SWPP,Y,93,0,.,93
+1411,KS,13035,City of Mount Hope - (KS),SWPP,Y,.,415,.,415
+1424,KS,13095,City of Mulvane - (KS),SWPP,Y,.,2569,.,2569
+1453,KS,13380,City of Neodesha - (KS),SWPP,Y,.,1214,.,1214
+1455,KS,13386,"Nemaha-Marshall E C A, Inc",SWPP,Y,.,3408,.,3408
+1494,KS,13570,Ninnescah Rural E C A Inc,SWPP,Y,.,2811,.,2811
+1547,KS,13799,Prairie Land Electric Coop Inc,SWPP,,.,13245,.,13245
+1554,KS,13819,City of Norton,WACM,Y,700,.,.,700
+1568,KS,13948,City of Oberlin - (KS),SWPP,Y,966,.,.,966
+1613,KS,14199,City of Osage City - (KS),SWPP,Y,1526,.,.,1526
+1615,KS,14203,City of Osawatomie - (KS),SWPP,Y,0,1806,.,1806
+1618,KS,14229,City of Ottawa - (KS),SWPP,Y,.,5225,.,5225
+1629,KS,14276,City of Oxford - (KS),SWPP,Y,489,.,.,489
+1719,KS,15073,"Pioneer Electric Coop, Inc - (KS)",SWPP,,.,5038,1,5039
+1732,KS,15201,City of Pomona - (KS),SWPP,Y,.,463,.,463
+1752,KS,15321,City of Pratt- (KS),SWPP,Y,2500,1064,.,3564
+1755,KS,15336,City of Prescott - (KS),SWPP,Y,119,.,.,119
+1841,KS,16267,Rolling Hills Electric Coop,SWPP,Y,.,9154,.,9154
+1854,KS,16440,City of Russell - (KS),SWPP,Y,1005,1466,.,2471
+1907,KS,16834,City of Scranton - (KS),SWPP,Y,310,.,.,310
+1911,KS,16854,"Heartland Rural Elec Coop, Inc",SWPP,Y,.,9856,.,9856
+1917,KS,16920,Sedgwick County El Coop Assn Inc,SWPP,Y,.,7213,.,7213
+1919,KS,16922,City of Seneca - (KS),SWPP,Y,1009,.,.,1009
+2049,KS,17872,City of St Francis - (KS),SWPP,Y,745,.,.,745
+2053,KS,17879,City of St. John - (KS),SWPP,Y,.,645,.,645
+2075,KS,18137,City of Stockton - (KS),SWPP,Y,685,.,.,685
+2100,KS,18316,"Sumner-Cowley Elec Coop, Inc",SWPP,Y,.,3362,.,3362
+2157,KS,18962,Twin Valley Electric Coop Inc,SWPP,Y,.,2193,.,2193
+2185,KS,19160,"Tri-County Electric Coop, Inc (OK)",SWPP,,.,1110,.,1110
+2262,KS,19820,Victory Electric Coop Assn Inc,SWPP,,.,14374,.,14374
+2286,KS,20069,City of Wamego - (KS),SWPP,Y,2160,.,.,2160
+2310,KS,20189,City of Waterville - (KS),SWPP,Y,0,325,.,325
+2358,KS,20476,Western Coop Electric Assn Inc,SWPP,,.,5800,.,5800
+2366,KS,20510,"Wheatland Electric Coop, Inc",SWPP,,.,20109,.,20109
+2386,KS,20813,City of Winfield - (KS),SWPP,,2,6295,2,6299
+2437,KS,22500,"Evergy Kansas Central, Inc",SWPP,,.,349421,55,349476
+2449,KS,23826,Bluestem Electric Coop Inc,SWPP,Y,.,5939,.,5939
+2471,KS,27000,WAPA-- Western Area Power Administration,WACM,,0,0,0,0
+2510,KS,40208,"Ark Valley Elec Coop Assn, Inc",SWPP,Y,.,4276,.,4276
+2662,KS,60839,Southern Pioneer Electric Company,SWPP,,.,12608,1,12609
+2688,KS,63286,"4 Rivers Electric Cooperative, Inc.",SWPP,Y,.,8709,.,8709
+2708,KS,99999,Adjustment 2025,,,.,.,46670,46670
+65,KY,690,City of Bardstown - (KY),LGEE,Y,.,3445,.,3445
+129,KY,1205,City of Bardwell - (KY),LGEE,Y,375,.,.,375
+167,KY,1582,City of Benton - (KY),TVA,,0,1891,0,1891
+184,KY,1708,Big Sandy Rural Elec Coop Corp,PJM,,11521,.,.,11521
+210,KY,1886,Blue Grass Energy Coop Corp,PJM,,.,61870,.,61870
+231,KY,2056,City of Bowling Green - (KY),TVA,,1,27430,2,27433
+403,KY,3687,Clark Energy Coop Inc - (KY),PJM,,.,26315,.,26315
+522,KY,4622,"Cumberland Valley Electric, Inc.",PJM,,.,22506,.,22506
+680,KY,6178,City of Falmouth - (KY),LGEE,Y,844,.,.,844
+685,KY,6194,Farmers Rural Electric Coop Corp - (KY),PJM,,.,25107,2,25109
+716,KY,6442,Fleming-Mason Energy Coop Inc,PJM,,.,23845,.,23845
+743,KY,6708,City of Frankfort - (KY),LGEE,,.,17258,.,17258
+750,KY,6718,City of Franklin - (KY),TVA,,0,4621,0,4621
+767,KY,6840,City of Fulton - (KY),TVA,,2,1193,0,1195
+796,KY,7174,Gibson Electric Members Corp,TVA,,.,2531,.,2531
+806,KY,7270,City of Glasgow - (KY),TVA,,0,5675,0,5675
+834,KY,7558,Grayson Rural Electric Coop Corp,PJM,,.,14471,.,14471
+920,KY,8449,Henderson City Utility Comm,MISO,,.,10335,.,10335
+927,KY,8548,City of Hickman,TVA,,813,0,0,813
+968,KY,8846,City of Hopkinsville,TVA,,0,9751,9,9760
+1006,KY,9292,Inter County Energy Coop Corp - (KY),PJM,,.,26993,.,26993
+1019,KY,9575,Jackson Energy Coop Corp - (KY),PJM,,.,49590,.,49590
+1026,KY,9605,Jackson Purchase Energy Corporation,MISO,,.,23989,.,23989
+1042,KY,9697,City of Jellico,TVA,,.,1755,.,1755
+1056,KY,9964,Kenergy Corp,MISO,,.,47514,.,47514
+1078,KY,10171,Kentucky Utilities Co,LGEE,,378,432552,23463,456393
+1186,KY,11011,Licking Valley Rural E C C,PJM,,.,16861,.,16861
+1225,KY,11249,Louisville Gas & Electric Co,LGEE,,465,369685,22931,393081
+1256,KY,11488,Madisonville Municipal Utils,LGEE,,0,6923,0,6923
+1290,KY,11871,City of Mayfield Plant Board,TVA,,0,4377,0,4377
+1310,KY,12243,Meade County Rural E C C,MISO,,.,29572,.,29572
+1426,KY,13138,City of Murray - (KY),TVA,,0,6187,0,6187
+1496,KY,13577,City of Nicholasville - (KY),LGEE,Y,1582,4808,.,6390
+1504,KY,13651,Nolin Rural Electric Coop Corp,PJM,,.,36631,.,36631
+1590,KY,14103,City of Olive Hill - (KY),PJM,Y,946,64,.,1010
+1625,KY,14251,Owen Electric Coop Inc,PJM,,.,65036,33,65069
+1627,KY,14268,City of Owensboro - (KY),LGEE,,5165,.,18617,23782
+1643,KY,14371,City of Paducah - (KY),TVA,,.,18967,.,18967
+1657,KY,14459,City of Paris - (KY),LGEE,Y,3236,.,.,3236
+1692,KY,14724,Pennyrile Rural Electric Coop,TVA,,9793,30911,0,40704
+1765,KY,15386,City of Princeton - (KY),LGEE,Y,2849,.,.,2849
+1856,KY,16459,City of Russellville - (KY),TVA,,0,3098,0,3098
+1872,KY,16587,Salt River Electric Coop Corp,PJM,,.,54002,.,54002
+1937,KY,17044,"Shelby Energy Coop, Inc - (KY)",PJM,,.,17245,.,17245
+1984,KY,17564,South Kentucky Rural E C C,PJM,,.,65346,.,65346
+2127,KY,18498,Taylor County Rural E C C,PJM,,.,24888,.,24888
+2133,KY,18642,Tennessee Valley Authority,TVA,,.,.,.,0
+2190,KY,19162,Tri-County Elec Member Corp (TN),TVA,,0,20632,0,20632
+2227,KY,19446,Duke Energy Kentucky,PJM,,37,143346,225,143608
+2251,KY,19716,City of Vanceburg,PJM,Y,.,2239,.,2239
+2291,KY,20130,Warren Rural Elec Coop Corp,TVA,,0,62893,0,62893
+2341,KY,20377,West Kentucky Rural E C C,TVA,,0,32248,0,32248
+2378,KY,20731,Williamstown Utility Comm,PJM,Y,.,1369,.,1369
+2435,KY,22053,Kentucky Power Co,PJM,,130269,0,82,130351
+2542,KY,49998,City of Berea Municipal Utility,LGEE,,4698,.,.,4698
+2709,KY,99999,Adjustment 2025,,,.,.,8700,8700
+43,LA,298,City of Alexandria - (LA),MISO,,6485,.,12389,18874
+155,LA,1458,"Beauregard Electric Coop, Inc",MISO,,.,40452,.,40452
+347,LA,3265,Cleco Power LLC,MISO,,.,252816,53,252869
+399,LA,3641,"Claiborne Electric Coop, Inc",MISO,,.,21353,1,21354
+471,LA,4153,"Concordia Electric Coop, Inc",MISO,,.,11749,.,11749
+569,LA,5202,Dixie Electric Membership Corp - (LA),MISO,,.,111329,.,111329
+972,LA,8884,Terrebonne Parish Consol Gov't,MISO,,.,.,11403,11403
+987,LA,9096,City of Lafayette - (LA),MISO,,.,60320,314,60634
+1039,LA,9682,"Jefferson Davis Elec Coop, Inc",MISO,,323,.,9020,9343
+1223,LA,11241,Entergy Louisiana LLC,MISO,,187,983720,7198,991105
+1356,LA,12625,City of Minden - (LA),MISO,Y,.,5125,.,5125
+1399,LA,12927,Morgan City - (LA),MISO,Y,5107,.,.,5107
+1440,LA,13228,City of Natchitoches,MISO,,.,.,7196,7196
+1474,LA,13478,"Entergy New Orleans, LLC",MISO,,23,199158,766,199947
+1545,LA,13783,Northeast Louisiana Power Coop Inc.,MISO,,.,11593,.,11593
+1650,LA,14424,"Panola-Harrison Elec Coop, Inc",SWPP,,8374,.,25,8399
+1729,LA,15175,Pointe Coupee Elec Member Corp,MISO,,.,8254,.,8254
+1859,LA,16463,City of Ruston - (LA),MISO,,.,10021,.,10021
+1986,LA,17565,South Louisiana Elec Coop Assn,MISO,,.,.,17335,17335
+2013,LA,17684,Southwest Louisiana E M C,MISO,,13,109827,.,109840
+2019,LA,17698,Southwestern Electric Power Co,SWPP,,90,207358,99,207547
+2055,LA,17889,City of St Martinville - (LA),MISO,Y,218,2301,.,2519
+2336,LA,20343,Town of Welsh - (LA),MISO,Y,1549,.,.,1549
+2433,LA,21567,"Washington-St Tammany E C, Inc",MISO,,51187,.,.,51187
+2498,LA,30856,City of Winnfield - (LA),MISO,Y,1977,.,.,1977
+2710,LA,99999,Adjustment 2025,,,.,.,22394,22394
+89,MA,902,Town of Ashburnham - (MA),ISNE,Y,3007,.,.,3007
+158,MA,1523,Town of Belmont - (MA),ISNE,Y,0,11014,.,11014
+232,MA,2086,Town of Boylston - (MA),ISNE,Y,2319,.,.,2319
+237,MA,2144,Town of Braintree - (MA),ISNE,,.,14090,.,14090
+379,MA,3447,Town of Chester,ISNE,Y,656,.,.,656
+384,MA,3477,City of Chicopee - (MA),ISNE,,.,22603,628,23231
+469,MA,4147,Town of Concord - (MA),ISNE,Y,0,7511,.,7511
+592,MA,5480,Town of Danvers,ISNE,,11664,.,13,11677
+705,MA,6374,Fitchburg Gas & Elec Light Co,ISNE,,33,26809,.,26842
+792,MA,7130,Town of Georgetown - (MA),ISNE,Y,1367,1750,.,3117
+856,MA,7715,Town of Groton - (MA),ISNE,Y,.,4726,.,4726
+861,MA,7723,Town of Groveland - (MA),ISNE,Y,.,2707,.,2707
+948,MA,8715,Town of Holden - (MA),ISNE,Y,7922,.,.,7922
+956,MA,8774,City of Holyoke - (MA),ISNE,,4937,10416,3,15356
+960,MA,8796,City of Hingham - (MA),ISNE,Y,9368,.,.,9368
+961,MA,8797,Hull Municipal Light Plant - (MA),ISNE,Y,.,5912,.,5912
+981,MA,8973,Town of Hudson - (MA),ISNE,,0,11576,6,11582
+1015,MA,9442,Town of Ipswich - (MA),ISNE,Y,0,6206,.,6206
+1199,MA,11085,Town of Littleton - (MA),ISNE,,.,6762,.,6762
+1265,MA,11586,Town of Mansfield - (MA),ISNE,,9398,.,8,9406
+1271,MA,11624,Town of Marblehead - (MA),ISNE,Y,0,10172,.,10172
+1286,MA,11804,Massachusetts Electric Co,ISNE,,888570,376334,25534,1290438
+1318,MA,12296,Town of Merrimac - (MA),ISNE,Y,.,2860,.,2860
+1342,MA,12473,Town of Middleborough - (MA),ISNE,,11,14967,2,14980
+1344,MA,12477,Town of Middleton - (MA),ISNE,Y,3345,.,.,3345
+1433,MA,13206,Nantucket Electric Co,ISNE,,9476,4040,20,13536
+1509,MA,13679,Town of North Attleborough - (MA),ISNE,,6,12644,.,12650
+1560,MA,13839,City of Norwood - (MA),ISNE,,.,13681,.,13681
+1672,MA,14585,Town of Paxton - (MA),ISNE,Y,6,1794,.,1800
+1677,MA,14605,City of Peabody - (MA),ISNE,,.,22697,.,22697
+1763,MA,15371,Town of Princeton - (MA),ISNE,Y,1530,.,.,1530
+1791,MA,15748,Town of Reading - (MA),ISNE,,27007,760,.,27767
+1849,MA,16377,Town of Rowley - (MA),ISNE,Y,2610,.,.,2610
+1853,MA,16438,City of Russell - (MA),ISNE,Y,435,.,.,435
+1944,MA,17127,Town of Shrewsbury - (MA),ISNE,,2834,12182,.,15016
+1981,MA,17560,Town of South Hadley - (MA),ISNE,Y,1,7138,.,7139
+2070,MA,18087,Town of Sterling - (MA),ISNE,Y,0,3719,.,3719
+2126,MA,18488,City of Taunton - (MA),ISNE,,.,.,34952,34952
+2131,MA,18546,Town of Templeton - (MA),ISNE,Y,.,3332,.,3332
+2279,MA,19979,Town of Wakefield - (MA),ISNE,Y,12462,.,.,12462
+2327,MA,20310,Town of Wellesley - (MA),ISNE,,9338,.,.,9338
+2330,MA,20326,Town of West Boylston - (MA),ISNE,Y,3208,0,.,3208
+2361,MA,20481,City of Westfield - (MA),ISNE,,0,16338,48,16386
+2543,MA,54913,NSTAR Electric Company,ISNE,,1240609,.,241513,1482122
+2711,MA,99999,Adjustment 2025,,,.,.,1142,1142
+5,MD,84,A & N Electric Coop,PJM,,0,226,0,226
+118,MD,1167,Baltimore Gas & Electric Co,PJM,,23584,1214908,0,1238492
+173,MD,1615,Town of Berlin - (MD),PJM,Y,53,1173,.,1226
+390,MD,3503,"Choptank Electric Cooperative, Inc",PJM,,.,50917,64,50981
+554,MD,5027,Delmarva Power,PJM,,0,188195,601,188796
+609,MD,5625,Easton Utilities Comm,PJM,,8884,.,.,8884
+875,MD,7908,Hagerstown Light Department,PJM,,.,2886,11997,14883
+1740,MD,15263,The Potomac Edison Company,PJM,,50848,0,209333,260181
+1743,MD,15270,Potomac Electric Power Co,PJM,,0,561958,1319,563277
+2001,MD,17637,Southern Maryland Elec Coop Inc,PJM,,185,163799,152,164136
+2144,MD,18901,Thurmont Municipal Light Co,PJM,Y,2521,.,.,2521
+2376,MD,20729,Town of Williamsport - (MD),PJM,Y,861,.,.,861
+2712,MD,99999,Adjustment 2025,,,.,.,1131,1131
+124,ME,1179,Versant Power,ISNE,,0,109054,283,109337
+125,ME,1179,Versant Power,NBSO,,0,28734,78,28812
+348,ME,3266,Central Maine Power Co,ISNE,,.,597123,2822,599945
+608,ME,5609,Eastern Maine Electric Coop,NBSO,,70,10738,0,10808
+957,ME,8780,"Fox Islands Electric Coop, Inc",ISNE,Y,0,1791,.,1791
+971,ME,8883,Houlton Water Company,NBSO,,.,.,3907,3907
+1074,ME,10144,Kennebunk Light & Power Dist,ISNE,,0,6722,1,6723
+1252,ME,11477,Town of Madison - (ME),ISNE,,.,.,2413,2413
+2713,ME,99999,Adjustment 2025,,,.,.,1286,1286
+44,MI,305,Alger-Delta Coop Electric Assn,MISO,,27,9821,0,9848
+50,MI,392,Alpena Power Co,MISO,,13754,.,.,13754
+128,MI,1196,Village of Baraga - (MI),MISO,,0,557,0,557
+145,MI,1366,City of Bay City - (MI),MISO,,.,17994,.,17994
+146,MI,1367,"Bayfield Electric Coop, Inc",MISO,Y,.,67,.,67
+366,MI,3384,City of Charlevoix - (MI),MISO,Y,.,3679,.,3679
+372,MI,3415,Village of Chelsea - (MI),MISO,Y,.,633,.,633
+377,MI,3436,Cherryland Electric Coop Inc,MISO,,.,37005,.,37005
+427,MI,3813,Village of Clinton - (MI),MISO,Y,1230,.,.,1230
+430,MI,3828,Cloverland Electric Co-op,MISO,,36154,0,0,36154
+441,MI,3915,Coldwater Board of Public Util,MISO,,.,6420,.,6420
+477,MI,4254,Consumers Energy Co - (MI),MISO,,0,1668310,8685,1676995
+513,MI,4562,City of Croswell - (MI),MISO,Y,.,1065,.,1065
+515,MI,4604,City of Crystal Falls - (MI),MISO,,0,1462,0,1462
+563,MI,5109,DTE Electric Company,MISO,,.,2382599,7755,2390354
+579,MI,5343,City of Dowagiac,PJM,Y,2228,.,.,2228
+610,MI,5630,City of Eaton Rapids - (MI),MISO,Y,.,2864,.,2864
+805,MI,7265,City of Gladstone,MISO,,0,2766,0,2766
+825,MI,7483,City of Grand Haven - (MI),MISO,,.,13290,.,13290
+884,MI,8083,City of Harbor Springs - (MI),MISO,Y,.,.,.,0
+894,MI,8205,City of Hart Hydro - (MI),MISO,Y,.,1095,.,1095
+941,MI,8631,Hillsdale Board of Public Wks,MISO,Y,.,5290,.,5290
+950,MI,8723,City of Holland - (MI),MISO,,.,27409,16,27425
+1008,MI,9324,Indiana Michigan Power Co,PJM,,467,112978,2,113447
+1109,MI,10508,Village of L'Anse - (MI),MISO,,0,1342,0,1342
+1153,MI,10704,City of Lansing - (MI),MISO,,.,88740,107,88847
+1229,MI,11268,City of Lowell - (MI),MISO,Y,0,2746,.,2746
+1275,MI,11701,City of Marquette - (MI),MISO,,.,15202,.,15202
+1329,MI,12377,Midwest Energy Cooperative - (MI),PJM,,30166,.,.,30166
+1452,MI,13352,City of Negaunee,MISO,,657,1325,0,1982
+1498,MI,13604,City of Niles - (MI),PJM,Y,233,5775,.,6008
+1539,MI,13780,Northern States Power Co,MISO,,90,7651,.,7741
+1556,MI,13826,City of Norway - (MI),MISO,,0,1736,142,1878
+1600,MI,14156,Ontonagon County R E A,MISO,Y,9,4803,.,4812
+1670,MI,14581,Village of Paw Paw - (MI),PJM,Y,1492,.,.,1492
+1701,MI,14867,City of Petoskey - (MI),MISO,Y,145,.,.,145
+1737,MI,15246,City of Portland - (MI),MISO,Y,.,2239,.,2239
+1757,MI,15340,Presque Isle Elec & Gas Coop,MISO,,.,31731,788,32519
+2054,MI,17886,City of St Louis - (MI),MISO,Y,1711,0,.,1711
+2068,MI,18074,City of Stephenson - (MI),MISO,Y,401,.,.,401
+2088,MI,18252,City of Sturgis - (MI),PJM,,0,6112,0,6112
+2143,MI,18895,Thumb Electric Coop of Mich,MISO,Y,0,12972,.,12972
+2171,MI,19125,City of Traverse City - (MI),MISO,,.,10097,.,10097
+2218,MI,19396,Tri-County Electric Coop (MI),MISO,,.,23136,.,23136
+2222,MI,19432,Village of Union City - (MI),MISO,Y,1310,.,.,1310
+2243,MI,19578,Upper Peninsula Power Company,MISO,,0,51944,264,52208
+2414,MI,21048,Wyandotte Municipal Serv Comm - (MI),MISO,,.,11791,0,11791
+2428,MI,21158,City of Zeeland - (MI),MISO,,.,6049,9,6058
+2451,MI,24558,City of Escanaba,MISO,Y,1281,4164,.,5445
+2502,MI,38084,Great Lakes Energy Coop,MISO,,0,123277,0,123277
+2660,MI,60631,Upper Michigan Energy Resources Corp.,MISO,,22,33857,.,33879
+2714,MI,99999,Adjustment 2025,,,.,.,27312,27312
+7,MN,87,City of Ada - (MN),MISO,Y,910,.,.,910
+14,MN,150,Adrian Public Utilities Comm,MISO,Y,.,553,.,553
+15,MN,155,Agralite Electric Coop,MISO,,.,4348,.,4348
+18,MN,174,Aitkin Public Utilities Comm,MISO,Y,.,1539,.,1539
+40,MN,295,City of Alexandria - (MN),MISO,,0,8871,.,8871
+64,MN,689,Connexus Energy,MISO,,.,135823,259,136082
+66,MN,691,City of Anoka,MISO,,7306,4318,0,11624
+86,MN,828,City of Arlington - (MN),MISO,Y,990,0,.,990
+88,MN,887,"Arrowhead Electric Coop, Inc",MISO,Y,1,5675,.,5676
+106,MN,1009,City of Austin - (MN),MISO,,7,10813,.,10820
+115,MN,1101,Bagley Public Utilities Comm,MISO,Y,869,.,.,869
+131,MN,1233,City of Barnesville - (MN),MISO,Y,44,1332,.,1376
+160,MN,1529,"Beltrami Electric Coop, Inc",MISO,,.,28245,.,28245
+163,MN,1573,City of Benson - (MN),MISO,Y,609,1197,.,1806
+189,MN,1753,City of Biwabik - (MN),MISO,Y,1,517,.,518
+206,MN,1871,City of Blooming Prairie - (MN),MISO,Y,631,.,.,631
+208,MN,1883,Blue Earth Light & Water,MISO,Y,1591,.,.,1591
+209,MN,1884,BENCO Electric Cooperative,MISO,,.,18499,1,18500
+236,MN,2138,Brainerd Public Utilities,MISO,,.,7014,.,7014
+243,MN,2206,City of Brewster - (MN),MISO,Y,226,.,.,226
+259,MN,2316,Brown County Rural Elec Assn,MISO,Y,.,2977,.,2977
+264,MN,2412,City of Brownton - (MN),MISO,Y,0,365,.,365
+268,MN,2485,City of Buffalo - (MN),MISO,Y,0,5537,.,5537
+270,MN,2491,City of Buhl - (MN),MISO,Y,472,.,.,472
+294,MN,2810,City of Caledonia - (MN),MISO,Y,1369,.,.,1369
+363,MN,3356,City of Ceylon - (MN),MISO,Y,.,205,.,205
+367,MN,3400,City of Chaska - (MN),MISO,,.,11193,1,11194
+422,MN,3764,Clearwater-Polk Elec Coop Inc,MISO,Y,.,6070,.,6070
+489,MN,4346,Cooperative Light & Power,MISO,Y,.,7509,.,7509
+514,MN,4577,Crow Wing Cooperative Power & Light Comp,MISO,,.,58976,.,58976
+551,MN,5015,Delano Municipal Utilities (MN),MISO,Y,.,3105,.,3105
+564,MN,5111,City of Detroit Lakes - (MN),MISO,Y,.,6542,.,6542
+599,MN,5574,East Central Energy,MISO,,.,55794,45,55839
+601,MN,5575,City of East Grand Forks - (MN),MISO,Y,.,3953,.,3953
+616,MN,5692,City of Eitzen - (MN),MISO,Y,.,175,.,175
+621,MN,5732,City of Elbow Lake - (MN),MISO,Y,.,673,.,673
+627,MN,5773,City of Elk River,MISO,,111,11824,.,11935
+636,MN,5841,City of Ely - (MN),MISO,Y,.,1972,.,1972
+666,MN,6138,City of Fairfax - (MN),MISO,Y,600,.,.,600
+670,MN,6151,Fairmont Public Utilities Comm,MISO,Y,4,4775,.,4779
+696,MN,6258,Federated Rural Electric Assn,MISO,,.,5733,.,5733
+738,MN,6627,City of Fosston - (MN),MISO,Y,581,0,.,581
+762,MN,6782,Freeborn Mower Electric Cooperative,MISO,,0,18350,7,18357
+807,MN,7292,Glencoe Light & Power Comm,MISO,,0,2589,.,2589
+823,MN,7460,Goodhue County Coop Elec Assn,MISO,Y,.,6379,.,6379
+828,MN,7487,City of Grand Marais - (MN),MISO,Y,.,1441,.,1441
+829,MN,7489,Grand Rapids Public Util Comm,MISO,Y,.,6404,.,6404
+831,MN,7494,City of Granite Falls - (MN),MISO,Y,1323,.,.,1323
+862,MN,7732,City of Grove City,MISO,Y,347,.,.,347
+870,MN,7870,H-D Electric Coop Inc,SWPP,Y,.,7,.,7
+886,MN,8131,City of Harmony - (MN),MISO,Y,441,124,.,565
+907,MN,8307,Hawley Public Utilities Comm,MISO,Y,977,.,.,977
+909,MN,8319,Heartland Power Coop,MISO,,.,65,.,65
+921,MN,8459,City of Henning - (MN),MISO,Y,392,0,.,392
+990,MN,9130,Hutchinson Utilities Comm,MISO,,.,6731,.,6731
+1016,MN,9475,Itasca-Mantrap Co-op Electrical Assn,MISO,,.,15480,13,15493
+1023,MN,9599,City of Jackson - (MN),MISO,Y,0,1677,.,1677
+1033,MN,9650,City of Janesville - (MN),MISO,Y,1,1063,.,1064
+1057,MN,9991,Kandiyohi Power Coop,MISO,Y,.,10207,.,10207
+1066,MN,10037,City of Kasota - (MN),MISO,Y,342,.,.,342
+1067,MN,10040,City of Kasson,MISO,Y,2,2605,.,2607
+1080,MN,10179,Kenyon Municipal Utilities - (MN),MISO,Y,909,.,.,909
+1126,MN,10595,City of Lake City - (MN),MISO,Y,1118,2160,.,3278
+1127,MN,10596,City of Lake Crystal - (MN),MISO,,.,1080,.,1080
+1135,MN,10618,Lake Region Electric Cooperative - (MN),MISO,,.,34217,.,34217
+1149,MN,10685,Lanesboro Public Utility Comm,MISO,Y,.,449,.,449
+1151,MN,10697,Lake Country Power,MISO,,.,47386,.,47386
+1166,MN,10814,City of Le Sueur - (MN),MISO,Y,.,1975,.,1975
+1197,MN,11064,Litchfield Public Utilities,MISO,Y,2904,.,.,2904
+1240,MN,11332,City of Luverne - (MN),SWPP,Y,0,2146,.,2146
+1241,MN,11345,"Lyon Electric Cooperative, Inc.",SWPP,Y,.,3660,.,3660
+1255,MN,11482,City of Madison - (MN),MISO,Y,813,.,.,813
+1277,MN,11731,City of Marshall - (MN),MISO,,0,5861,3,5864
+1293,MN,11910,McLeod Cooperative Power Assn,MISO,Y,.,8543,.,8543
+1309,MN,12227,Meeker Coop Light & Power Assn,MISO,,.,8593,.,8593
+1315,MN,12286,Melrose Public Utilities,MISO,Y,.,1466,.,1466
+1353,MN,12546,Mille Lacs Energy Cooperative,MISO,,.,18155,4,18159
+1360,MN,12647,"ALLETE, Inc.",MISO,,50,126470,0,126520
+1361,MN,12651,Minnesota Valley Electric Coop,MISO,,.,53376,2,53378
+1392,MN,12894,City of Moorhead - (MN),SWPP,,11037,7004,62,18103
+1393,MN,12897,Moose Lake Water & Light Comm,MISO,Y,465,368,.,833
+1395,MN,12900,City of Mora - (MN),MISO,Y,1664,.,.,1664
+1417,MN,13044,City of Mountain Iron - (MN),MISO,Y,1112,.,.,1112
+1418,MN,13048,City of Mountain Lake - (MN),MISO,Y,904,.,.,904
+1438,MN,13219,City of Nashwauk - (MN),MISO,Y,.,466,.,466
+1475,MN,13480,New Prague Utilities Comm,MISO,Y,.,3356,.,3356
+1479,MN,13488,New Ulm Public Utilities Comm,MISO,Y,6353,.,.,6353
+1511,MN,13684,Nobles Cooperative Electric,MISO,Y,.,5974,.,5974
+1520,MN,13700,North Itasca Electric Coop Inc,MISO,Y,6632,.,.,6632
+1525,MN,13730,City of North St Paul - (MN),MISO,Y,6213,.,.,6213
+1526,MN,13731,"North Star Electric Coop, Inc",MISO,Y,.,6183,.,6183
+1541,MN,13781,Northern States Power Co - Minnesota,MISO,,1141,1262536,4,1263681
+1551,MN,13815,Northwestern Wisconsin Elec Co,MISO,,84,.,2,86
+1591,MN,14107,City of Olivia - (MN),MISO,Y,.,1049,.,1049
+1608,MN,14178,"P K M Electric Coop, Inc",MISO,Y,.,3793,.,3793
+1611,MN,14196,City of Ortonville - (MN),MISO,Y,1073,.,.,1073
+1619,MN,14232,Otter Tail Power Co,MISO,,0,66920,203,67123
+1624,MN,14246,City of Owatonna - (MN),MISO,,.,11627,.,11627
+1658,MN,14468,People's Cooperative Services,MISO,,.,23357,.,23357
+1709,MN,15041,City of Pierz - (MN),MISO,Y,696,.,.,696
+1760,MN,15348,Preston Public Utilities Comm,MISO,Y,.,674,.,674
+1766,MN,15387,Princeton Public Utils Comm,MISO,Y,0,2521,.,2521
+1772,MN,15460,Proctor Public Utilities Comm,MISO,Y,1433,.,.,1433
+1784,MN,15665,City of Randall - (MN),MISO,Y,292,.,.,292
+1792,MN,15750,Redwood Electric Coop,MISO,Y,192,4080,.,4272
+1797,MN,15793,Redwood Falls Public Util Comm,MISO,Y,2274,.,.,2274
+1800,MN,15845,Renville-Sibley Coop Pwr Assn,MISO,Y,.,1598,.,1598
+1826,MN,16181,Rochester Public Utilities,MISO,,55728,0,0,55728
+1843,MN,16284,"Roseau Electric Coop, Inc",MISO,Y,.,10490,.,10490
+1844,MN,16285,City of Roseau - (MN),MISO,Y,.,1811,.,1811
+1848,MN,16368,Runestone Electric Assn,MISO,,6,18728,.,18734
+1893,MN,16679,City of Sauk Centre - (MN),MISO,Y,.,1970,.,1970
+1927,MN,16971,Shakopee Public Utilities Comm,MISO,,0,18968,2,18970
+1958,MN,17267,Sioux Valley SW Elec Coop,SWPP,,.,3371,.,3371
+1965,MN,17320,Sleepy Eye Public Utility Comm,MISO,Y,.,1640,.,1640
+1980,MN,17550,South Central Electric Assn,MISO,,0,4657,.,4657
+2032,MN,17823,City of Spring Grove,MISO,Y,1,.,.,1
+2033,MN,17824,Spring Valley Pub Utils Comm,MISO,Y,1167,.,.,1167
+2046,MN,17862,City of St Charles - (MN),MISO,Y,1683,0,.,1683
+2051,MN,17876,City of St James - (MN),MISO,Y,1888,.,.,1888
+2059,MN,17900,City of Saint Peter,MISO,Y,.,3185,.,3185
+2065,MN,18019,Stearns Cooperative Elec Assn,MISO,,.,33407,.,33407
+2067,MN,18047,Steele-Waseca Cooperative Electric,MISO,,.,10788,.,10788
+2141,MN,18820,City of Thief River Falls - (MN),MISO,Y,.,4497,.,4497
+2165,MN,19060,"Traverse Electric Coop, Inc",SWPP,Y,.,2843,.,2843
+2181,MN,19157,MiEnergy Cooperative,MISO,,.,16768,.,16768
+2201,MN,19237,Truman Public Utilities Comm,MISO,Y,538,.,.,538
+2212,MN,19321,City of Two Harbors- (MN),MISO,Y,1805,.,.,1805
+2215,MN,19332,City of Tyler - (MN),MISO,Y,585,.,.,585
+2272,MN,19883,City of Virginia - (MN),MISO,Y,4013,.,.,4013
+2275,MN,19947,City of Wadena - (MN),MISO,Y,.,2123,.,2123
+2288,MN,20110,City of Warren - (MN),MISO,Y,0,786,.,786
+2292,MN,20134,City of Warroad,MISO,Y,973,.,.,973
+2294,MN,20136,City of Waseca - (MN),MISO,Y,3692,0,.,3692
+2354,MN,20430,City of Westbrook - (MN),MISO,Y,139,277,.,416
+2374,MN,20639,"Wild Rice Electric Coop, Inc",MISO,,.,13997,4,14001
+2379,MN,20737,Willmar Municipal Utilities (MN),MISO,,0,8521,.,8521
+2384,MN,20806,City of Windom (MN),MISO,Y,2181,.,.,2181
+2392,MN,20837,City of Winthrop - (MN),MISO,Y,697,.,.,697
+2408,MN,20996,Wright-Hennepin Coop Elec Assn,MISO,,.,65006,.,65006
+2412,MN,21013,City of Worthington - (MN),MISO,,4676,.,0,4676
+2457,MN,25177,Dakota Electric Association,MISO,,.,109486,140,109626
+2466,MN,26934,"Red Lake Electric Coop, Inc",MISO,Y,0,7327,.,7327
+2467,MN,26939,Red River Valley Coop Pwr Assn,MISO,Y,.,5829,.,5829
+2472,MN,27000,WAPA-- Western Area Power Administration,SWPP,,0,0,0,0
+2481,MN,27026,City of Round Lake - (MN),MISO,Y,215,.,.,215
+2489,MN,27422,Todd-Wadena Electric Coop,MISO,Y,3,8519,.,8522
+2495,MN,29305,City of Madelia - (MN),MISO,Y,949,20,.,969
+2529,MN,40304,Minnesota Valley Coop L&P Assn,MISO,,.,4952,.,4952
+2715,MN,99999,Adjustment 2025,,,.,.,25051,25051
+31,MO,228,City of Albany - (MO),SWPP,Y,815,.,.,815
+95,MO,942,Atchison-Holt Electric Coop,AECI,Y,.,2202,.,2202
+108,MO,1024,City of Ava - (MO),AECI,Y,347,1271,.,1618
+135,MO,1279,Barry Electric Coop,AECI,Y,.,8786,.,8786
+139,MO,1301,"Barton County Elec Coop, Inc",AECI,Y,.,6165,.,6165
+177,MO,1647,City of Bethany - (MO),SPA,Y,0,1489,.,1489
+193,MO,1775,Black River Electric Coop - (MO),AECI,,.,21606,.,21606
+225,MO,2001,Boone Electric Coop,AECI,,.,36652,.,36652
+284,MO,2647,City of Butler - (MO),SWPP,Y,.,1929,.,1929
+290,MO,2726,City of Cabool - (MO),AECI,Y,.,1011,.,1011
+297,MO,2851,City of California - (MO),MISO,Y,2092,.,.,2092
+299,MO,2900,City of Cameron,AECI,Y,.,2932,.,2932
+319,MO,3082,Carrollton Board of Public Wks,SWPP,Y,1362,.,.,1362
+321,MO,3093,Carroll Electric Coop Corp - (AR),SWPP,,.,12212,.,12212
+324,MO,3113,City of Carthage - (MO),SWPP,,0,7234,.,7234
+349,MO,3268,Central Missouri Elec Coop Inc,AECI,,.,11259,.,11259
+357,MO,3296,City of Centralia - (MO),MISO,Y,0,2350,.,2350
+386,MO,3486,Chillicothe Municipal Utils (MO),SWPP,Y,.,3772,.,3772
+397,MO,3600,Citizens Electric Corporation - (MO),MISO,,.,24997,.,24997
+398,MO,3634,City of Nixa - (MO),SWPP,Y,13674,.,.,13674
+409,MO,3712,Clay County Electric Coop Corp - (AR),MISO,,.,51,.,51
+457,MO,4045,City of Columbia - (MO),MISO,,46181,.,7,46188
+459,MO,4063,Co-Mo Electric Coop Inc,AECI,,.,31352,.,31352
+472,MO,4160,Callaway Electric Cooperative,AECI,,.,12767,.,12767
+475,MO,4237,Consolidated Electric Coop,AECI,,.,7698,.,7698
+510,MO,4524,"Crawford Electric Coop, Inc",AECI,,.,19861,.,19861
+517,MO,4608,City of Cuba - (MO),AECI,Y,1644,.,.,1644
+528,MO,4675,Cuivre River Electric Coop Inc,AECI,,0,74261,0,74261
+640,MO,5860,Empire District Electric Co,SWPP,,.,144785,252,145037
+681,MO,6181,"Farmers Electric Coop, Inc - (MO)",AECI,,.,12497,.,12497
+689,MO,6205,City of Farmington - (MO),MISO,,7689,.,792,8481
+755,MO,6761,City of Fredericktown - (MO),SWPP,Y,0,1922,.,1922
+766,MO,6839,City of Fulton - (MO),AECI,Y,.,4610,.,4610
+773,MO,6924,City of Gallatin - (MO),SWPP,Y,.,802,.,802
+783,MO,7024,Gascosage Electric Coop,AECI,,9292,.,.,9292
+799,MO,7200,City of Gilman City - (MO),SWPP,Y,167,.,.,167
+860,MO,7720,"Grundy Electric Coop, Inc",AECI,Y,6113,.,.,6113
+883,MO,8055,City of Hannibal - (MO),MISO,,.,7673,.,7673
+893,MO,8199,City of Harrisonville - (MO),SWPP,Y,4175,.,.,4175
+923,MO,8493,City of Hermann,AECI,Y,1012,.,.,1012
+929,MO,8567,City of Higginsville - (MO),SWPP,Y,.,2027,.,2027
+973,MO,8896,City of Houston - (MO),AECI,Y,.,1046,.,1046
+976,MO,8911,Howard Electric Coop,AECI,Y,.,3571,.,3571
+979,MO,8934,"Howell-Oregon Elec Coop, Inc",AECI,,23192,.,11,23203
+1001,MO,9231,City of Independence - (MO),SWPP,,.,.,59867,59867
+1009,MO,9331,Intercounty Electric Coop Assn - (MO),AECI,,.,30009,.,30009
+1025,MO,9603,City of Jackson - (MO),MISO,Y,6789,0,.,6789
+1061,MO,10000,Evergy Metro,SWPP,,.,288706,23,288729
+1069,MO,10057,City of Lamar - (MO),AECI,Y,5,2033,.,2038
+1075,MO,10152,City of Kennett - (MO),SWPP,Y,.,4482,.,4482
+1096,MO,10370,City of Kirkwood - (MO),MISO,,.,9522,.,9522
+1113,MO,10538,City of La Plata - (MO),SWPP,Y,586,.,.,586
+1129,MO,10603,"Laclede Electric Coop, Inc",AECI,,.,35275,.,35275
+1170,MO,10832,City of Lebanon - (MO),AECI,,6078,.,14,6092
+1179,MO,10962,Lewis County Rural E C A,AECI,Y,.,6573,.,6573
+1247,MO,11460,City of Macon - (MO),AECI,Y,31,2674,.,2705
+1248,MO,11463,Macon Electric Coop,AECI,,10059,.,.,10059
+1260,MO,11540,City of Malden - (MO),SWPP,Y,1693,.,.,1693
+1278,MO,11732,City of Marshall - (MO),SWPP,Y,.,5103,.,5103
+1317,MO,12294,City of Memphis - (MO),AECI,Y,833,.,.,833
+1358,MO,12627,City of Mindenmines - (MO),SWPP,Y,97,.,.,97
+1369,MO,12698,Evergy Missouri West,SWPP,,.,312854,39,312893
+1370,MO,12700,Missouri Rural Electric Coop,AECI,,5092,.,.,5092
+1375,MO,12782,City of Monett - (MO),SWPP,,2047,2127,.,4174
+1381,MO,12802,City of Monroe City - (MO),AECI,Y,1008,.,.,1008
+1416,MO,13040,City of Mount Vernon - (MO),SWPP,Y,2017,.,.,2017
+1420,MO,13057,City of Mountain View - (MO),AECI,Y,.,1235,.,1235
+1472,MO,13470,City of New Madrid - (MO),MISO,Y,.,1437,.,1437
+1483,MO,13520,"New-Mac Electric Coop, Inc",AECI,,0,19527,.,19527
+1515,MO,13690,North Central MO Elec Coop Inc,AECI,Y,.,4660,.,4660
+1575,MO,13971,City of Odessa - (MO),SWPP,Y,.,2278,.,2278
+1609,MO,14192,Osage Valley Elec Coop Assn,AECI,,.,16710,.,16710
+1631,MO,14285,Ozark Border Electric Coop,AECI,,33262,.,.,33262
+1632,MO,14288,Ozark Electric Coop Inc - (MO),AECI,,.,31915,.,31915
+1648,MO,14400,City of Palmyra - (MO),SWPP,Y,0,1607,.,1607
+1689,MO,14712,Pemiscot-Dunklin Elec Coop Inc,AECI,Y,.,5037,.,5037
+1725,MO,15138,"Platte-Clay Electric Coop, Inc",AECI,,23816,.,.,23816
+1735,MO,15229,City of Poplar Bluff - (MO),SWPP,,0,7710,0,7710
+1786,MO,15672,Ralls County Electric Coop,AECI,Y,5812,.,.,5812
+1840,MO,16259,City of Rolla - (MO),MISO,,8096,.,1,8097
+1861,MO,16511,Sac-Osage Electric Coop Inc,AECI,Y,606,.,.,606
+1868,MO,16559,City of Salem - (MO),AECI,Y,.,2098,.,2098
+1897,MO,16751,Three Rivers Electric Coop,AECI,,.,22757,.,22757
+1904,MO,16805,SEMO Electric Cooperative,AECI,,.,10798,0,10798
+1908,MO,16851,SE-MA-NO Electric Coop,AECI,Y,6550,6550,.,13100
+1932,MO,17035,City of Shelbina - (MO),AECI,Y,779,.,.,779
+1949,MO,17177,City of Sikeston - (MO),SPA,,0,6928,0,6928
+1964,MO,17312,City of Slater - (MO),SWPP,Y,865,.,.,865
+2038,MO,17833,City Utilities of Springfield - (MO),SWPP,,26,106236,81,106343
+2052,MO,17877,City of St James - (MO),MISO,Y,.,1798,.,1798
+2060,MO,17946,City of Stanberry - (MO),SWPP,Y,570,0,.,570
+2092,MO,18273,City of Sullivan - (MO),AECI,Y,3343,.,.,3343
+2139,MO,18806,City of Thayer - (MO),MISO,Y,1100,.,.,1100
+2174,MO,19150,Trenton Municipal Utilities - (MO),SWPP,Y,2486,0,.,2486
+2182,MO,19158,Tri-County Electric Coop Assn (MO),AECI,Y,.,5977,.,5977
+2224,MO,19436,Union Electric Co - (MO),MISO,,.,1102083,1067,1103150
+2229,MO,19474,City of Unionville - (MO),AECI,Y,.,954,.,954
+2321,MO,20224,City of Waynesville - (MO),AECI,Y,2551,.,.,2551
+2329,MO,20318,Webster Electric Coop,AECI,,.,19050,.,19050
+2338,MO,20363,West Central Electric Coop Inc - (MO),AECI,,.,15556,.,15556
+2346,MO,20392,City of West Plains - (MO),SWPP,Y,20,5350,.,5370
+2369,MO,20574,White River Valley El Coop Inc,AECI,,39401,.,.,39401
+2389,MO,20827,City of Winona - (MO),AECI,Y,.,529,.,529
+2439,MO,22646,"United Electric Coop, Inc - (MO)",AECI,Y,.,8700,.,8700
+2486,MO,27238,"Southwest Electric Coop, Inc",AECI,,.,41670,.,41670
+2716,MO,99999,Adjustment 2025,,,.,.,34221,34221
+4,MS,55,City of Aberdeen - (MS),TVA,,0,0,2592,2592
+38,MS,276,Alcorn County Elec Power Assn,TVA,,0,14987,0,14987
+57,MS,571,City of Amory,TVA,,2836,0,0,2836
+296,MS,2849,Central Electric Power Assn - (MS),TVA,,0,31032,0,31032
+305,MS,2974,Canton Municipal Utilities,MISO,Y,.,3870,.,3870
+405,MS,3702,Clarksdale Public Utilities,MISO,Y,.,4950,.,4950
+431,MS,3839,Coahoma Electric Power Assn,MISO,Y,6138,.,.,6138
+432,MS,3841,Coast Electric Power Assn - (MS),SOCO,,0,84182,12,84194
+461,MS,4068,City of Columbus - (MS),TVA,,0,8852,0,8852
+568,MS,5175,Dixie Electric Power Assn - (MS),MISO,,.,37963,.,37963
+602,MS,5578,East Mississippi Elec Pwr Assn,TVA,,0,9883,0,9883
+741,MS,6641,4-County Electric Power Assn,TVA,,0,41491,0,41491
+850,MS,7651,Greenwood Utilities Comm,MISO,,.,7273,.,7273
+952,MS,8748,City of Holly Springs,TVA,,0,9398,0,9398
+1103,MS,10447,City of Kosciusko - (MS),MISO,Y,2253,2253,.,4506
+1224,MS,11247,Louisville Electric System,TVA,,0,2447,0,2447
+1246,MS,11458,City of Macon - (MS),TVA,,0,0,893,893
+1259,MS,11519,Magnolia Electric Power Assn,MISO,,.,31161,.,31161
+1365,MS,12685,Entergy Mississippi LLC,MISO,,20,390381,1644,392045
+1366,MS,12686,Mississippi Power Co,SOCO,,158229,0,20,158249
+1439,MS,13227,Natchez Trace Elec Power Assn,TVA,,0,12599,0,12599
+1459,MS,13412,City of New Albany - (MS),TVA,,0,8167,3,8170
+1528,MS,13735,Northcentral Mississippi E P A,TVA,,29392,0,0,29392
+1589,MS,14078,City of Okolona,TVA,,0,0,4288,4288
+1628,MS,14275,City of Oxford - (MS),TVA,,0,8739,0,8739
+1668,MS,14563,Pearl River Valley El Pwr Assn,MISO,,.,52557,.,52557
+1703,MS,14947,City of Philadelphia - (MS),TVA,,0,0,2669,2669
+1734,MS,15211,Pontotoc Electric Power Assn,TVA,,0,16452,0,16452
+1754,MS,15334,Prentiss County Elec Pwr Assn,TVA,,0,10994,0,10994
+1953,MS,17252,Singing River Elec Cooperative,MISO,,.,73398,.,73398
+2005,MS,17647,Southern Pine Electric Cooperative,MISO,,.,65580,.,65580
+2012,MS,17683,Southwest Mississippi E P A,MISO,,0,23095,.,23095
+2063,MS,18006,City of Starkville,TVA,,0,13453,0,13453
+2119,MS,18447,Tallahatchie Valley E P A,TVA,,0,21489,20,21509
+2134,MS,18642,Tennessee Valley Authority,TVA,,.,.,.,0
+2149,MS,18943,Tippah Electric Power Assn,TVA,,10914,0,0,10914
+2151,MS,18951,Tishomingo County E P A,TVA,,0,10997,0,10997
+2156,MS,18961,Twin County Electric Pwr Assn,MISO,Y,0,8685,.,8685
+2161,MS,19007,Tombigbee Electric Power Assn,TVA,,0,37347,0,37347
+2205,MS,19273,City of Tupelo - (MS),TVA,,0,10720,0,10720
+2347,MS,20394,City of West Point - (MS),TVA,,.,2987,.,2987
+2426,MS,21114,Yazoo Valley Elec Power Assn,MISO,,9475,.,.,9475
+2444,MS,22815,Delta Electric Power Assn,MISO,,.,21089,.,21089
+2527,MS,40302,North East Mississippi EPA,TVA,,0,26836,0,26836
+2528,MS,40303,Monroe County Elec Power Assn,TVA,,0,11802,0,11802
+2717,MS,99999,Adjustment 2025,,,.,.,11259,11259
+149,MT,1417,"Beartooth Electric Coop, Inc",NWMT,Y,.,6008,.,6008
+178,MT,1671,Big Flat Electric Coop Inc,NWMT,Y,1827,.,.,1827
+179,MT,1675,Big Horn Rural Electric Co,WACM,Y,37,.,.,37
+181,MT,1683,"Big Horn County Elec Coop, Inc",NWMT,Y,.,3122,.,3122
+675,MT,6169,Fall River Rural Elec Coop Inc,BPAT,,.,1525,.,1525
+708,MT,6395,Flathead Electric Coop Inc,BPAT,,299,64035,.,64334
+803,MT,7262,"Glacier Electric Coop, Inc",NWMT,Y,.,6024,.,6024
+813,MT,7318,"Goldenwest Electric Coop, Inc",SWPP,Y,837,.,.,837
+826,MT,7484,"Grand Electric Coop, Inc",SWPP,Y,.,16,.,16
+942,MT,8632,"Hill County Electric Coop, Inc",NWMT,Y,.,3718,.,3718
+1191,MT,11022,"Lincoln Electric Coop, Inc",BPAT,Y,.,6146,.,6146
+1230,MT,11272,"Lower Yellowstone R E A, Inc",WAUW,,3247,.,.,3247
+1272,MT,11643,Marias River Electric Coop Inc,NWMT,Y,.,2475,.,2475
+1295,MT,11989,McCone Electric Coop Inc,WAUW,Y,.,4650,.,4650
+1297,MT,12087,McKenzie Electric Coop Inc,SWPP,,25,.,.,25
+1304,MT,12199,Montana-Dakota Utilities Co,SWPP,,19626,.,.,19626
+1339,MT,12463,"Mid-Yellowstone Elec Coop, Inc",WAUW,Y,.,1047,.,1047
+1368,MT,12692,"Missoula Electric Coop, Inc",BPAT,,.,14866,1,14867
+1384,MT,12825,NorthWestern Energy LLC - (MT),NWMT,,11731,320630,1352,333713
+1530,MT,13749,"NorVal Electric Cooperative, Inc",SWPP,Y,.,2358,.,2358
+1535,MT,13758,"Northern Lights, Inc",BPAT,,4700,0,.,4700
+1662,MT,14500,Park Electric Coop Inc,NWMT,Y,.,6364,.,6364
+1898,MT,16759,"Sheridan Electric Coop, Inc",SWPP,Y,2179,.,.,2179
+1992,MT,17593,"Southeast Electric Coop, Inc",WAUW,Y,0,2142,.,2142
+2111,MT,18401,"Sun River Electric Coop, Inc",WAUW,Y,.,4703,.,4703
+2162,MT,19022,Tongue River Electric Coop Inc,NWMT,Y,.,4398,.,4398
+2178,MT,19156,Powder River Energy Corp,WACM,,.,87,.,87
+2200,MT,19236,City of Troy - (MT),BPAT,Y,809,.,.,809
+2237,MT,19545,"Black Hills Power, Inc.",WACM,,.,13,.,13
+2246,MT,19603,USBIA-Mission Valley Power,NWMT,,16464,.,707,17171
+2305,MT,20169,Avista Corp,AVA,,0,.,9,9
+2409,MT,20997,Yellowstone Valley Elec Co-op,WAUW,,21471,.,.,21471
+2430,MT,21513,"Fergus Electric Coop, Inc",WAUW,,.,6855,.,6855
+2448,MT,23586,"Vigilante Electric Coop, Inc",NWMT,Y,.,9880,.,9880
+2465,MT,26916,"Ravalli County Elec Coop, Inc",NWMT,Y,.,11013,.,11013
+2473,MT,27000,WAPA-- Western Area Power Administration,SWPP,,0,0,0,0
+2718,MT,99999,Adjustment 2025,,,.,.,2383,2383
+26,NC,202,Town of Black Creek - (NC),CPLE,Y,742,.,.,742
+34,NC,232,City of Albemarle - (NC),DUK,,11302,.,.,11302
+35,NC,240,Albemarle Electric Member Corp,PJM,,.,12810,.,12810
+71,NC,719,Town of Apex- (NC),CPLE,,15470,14284,.,29754
+110,NC,1036,Town of Ayden - (NC),CPLE,Y,0,4371,.,4371
+162,NC,1571,Town of Benson - (NC),CPLE,Y,0,1798,.,1798
+211,NC,1889,Blue Ridge Elec Member Corp - (NC),DUK,,.,72320,.,72320
+214,NC,1891,Blue Ridge Mountain EMC - (GA),TVA,,0,16040,0,16040
+223,NC,1987,Town of Bostic - (NC),DUK,Y,188,.,.,188
+245,NC,2212,"Broad River Electric Coop, Inc",DUK,,490,.,.,490
+306,NC,2982,Cape Hatteras Elec Member Corp,PJM,Y,.,7100,.,7100
+314,NC,3046,Duke Energy Progress - (NC),CPLE,,2377,1406069,2561,1411007
+322,NC,3107,Carteret-Craven El Member Corp,CPLE,,.,39424,.,39424
+345,NC,3250,Central Electric Membership Corp. - (NC),CPLE,,20677,.,.,20677
+378,NC,3437,City of Cherryville - (NC),DUK,Y,.,2265,.,2265
+413,NC,3731,Town of Clayton - (NC),CPLE,Y,.,8723,.,8723
+470,NC,4150,City of Concord - (NC),DUK,,316,29840,.,30156
+492,NC,4365,Town of Cornelius - (NC),DUK,Y,3469,.,.,3469
+534,NC,4739,Town of Dallas - (NC),DUK,Y,3569,.,.,3569
+585,NC,5416,"Duke Energy Carolinas, LLC",DUK,,7059,1993944,2028,2003031
+614,NC,5656,Edgecombe-Martin County E M C,PJM,,.,10810,.,10810
+624,NC,5760,City of Elizabeth City - (NC),CPLE,,2,11552,.,11554
+645,NC,5896,Town of Enfield - (NC),PJM,Y,1001,.,.,1001
+691,NC,6209,Town of Farmville - (NC),CPLE,Y,.,2621,.,2621
+694,NC,6235,Fayetteville Public Works Commission,CPLE,,.,85618,.,85618
+726,NC,6580,Town of Forest City,DUK,Y,3285,.,.,3285
+740,NC,6640,Four County Elec Member Corp,CPLE,,.,31222,.,31222
+745,NC,6710,Town of Edenton - (NC),CPLE,Y,.,828,.,828
+760,NC,6780,Town of Fremont - (NC),CPLE,Y,650,0,.,650
+763,NC,6784,French Broad Elec Member Corp,CPLE,,.,35824,18,35842
+784,NC,7027,City of Gastonia - (NC),DUK,,27334,.,1688,29022
+847,NC,7639,Greenville Utilities Comm,CPLE,,69705,0,0,69705
+878,NC,7978,Halifax Electric Member Corp,CPLE,Y,.,11022,.,11022
+911,NC,8333,Haywood Electric Member Corp,DUK,,.,30307,.,30307
+925,NC,8517,City of Hertford - (NC),CPLE,Y,.,952,.,952
+932,NC,8571,Town of High Point,DUK,,38553,0,0,38553
+935,NC,8579,City of Highlands - (NC),DUK,Y,2490,.,.,2490
+965,NC,8825,Town of Hookerton - (NC),CPLE,Y,338,.,.,338
+984,NC,9087,Town of Huntersville - (NC),DUK,,8597,.,.,8597
+1052,NC,9837,Jones-Onslow Elec Member Corp,CPLE,,.,81070,.,81070
+1088,NC,10324,City of Kings Mountain - (NC),DUK,Y,.,4693,.,4693
+1094,NC,10345,City of Kinston - (NC),CPLE,,.,10040,.,10040
+1125,NC,10586,Town of La Grange - (NC),CPLE,Y,.,1765,.,1765
+1147,NC,10669,Town of Landis - (NC),DUK,Y,0,3301,.,3301
+1160,NC,10770,City of Laurinburg - (NC),CPLE,Y,.,4630,.,4630
+1180,NC,10966,City of Lexington - (NC),DUK,,18524,.,.,18524
+1192,NC,11035,City of Lincolnton - (NC),DUK,Y,0,2502,.,2502
+1217,NC,11205,Town of Lucama - (NC),CPLE,Y,4,1060,.,1064
+1222,NC,11228,Town of Louisburg - (NC),CPLE,Y,1635,.,.,1635
+1234,NC,11291,Lumbee River Elec Member Corp,CPLE,,.,66319,.,66319
+1238,NC,11318,City of Lumberton - (NC),CPLE,,.,.,9938,9938
+1258,NC,11515,Town of Maiden - (NC),DUK,Y,1,1141,.,1142
+1311,NC,12260,Mecklenburg Electric Cooperative,PJM,,.,138,.,138
+1380,NC,12801,City of Monroe - (NC),DUK,,11920,.,.,11920
+1402,NC,12944,City of Morganton - (NC),DUK,,.,.,7095,7095
+1406,NC,13027,"Mountain Electric Coop, Inc",TVA,,0,15494,0,15494
+1460,NC,13416,City of New Bern - (NC),CPLE,,.,21613,.,21613
+1477,NC,13482,New River Light & Power Co,DUK,,.,7312,.,7312
+1491,NC,13561,City of Newton - (NC),DUK,Y,0,4476,.,4476
+1563,NC,13931,Town of Oak City - (NC),PJM,Y,.,192,.,192
+1691,NC,14717,Pee Dee Electric Member Corp,CPLE,,.,19467,.,19467
+1699,NC,14857,Pitt & Greene Elec Member Corp,CPLE,Y,.,7426,.,7426
+1705,NC,15023,Piedmont Electric Member Corp,DUK,,.,30428,69,30497
+1712,NC,15046,Town of Pikeville - (NC),CPLE,Y,.,.,.,0
+1717,NC,15058,Town of Pinetops - (NC),CPLE,Y,605,.,.,605
+1718,NC,15062,Town of Pineville - (NC),DUK,Y,3522,.,.,3522
+1785,NC,15671,Randolph Electric Member Corp,CPLE,,.,31527,4,31531
+1795,NC,15778,Town of Red Springs - (NC),CPLE,Y,.,1446,.,1446
+1820,NC,16101,Roanoke Electric Member Corp,PJM,,.,12045,.,12045
+1839,NC,16226,City of Rocky Mount - (NC),CPLE,,24395,.,0,24395
+1860,NC,16496,Rutherford Elec Member Corp,DUK,,.,72060,.,72060
+1903,NC,16788,Town of Scotland Neck - (NC),CPLE,Y,.,.,.,0
+1916,NC,16914,Town of Selma - (NC),CPLE,Y,.,2464,.,2464
+1928,NC,17004,Town of Sharpsburg - (NC),CPLE,Y,628,81,.,709
+1933,NC,17037,City of Shelby - (NC),DUK,Y,7361,.,.,7361
+1967,NC,17451,Town of Smithfield - (NC),CPLE,Y,.,4616,.,4616
+1988,NC,17572,South River Elec Member Corp,CPLE,,.,46422,.,46422
+2006,NC,17668,City of Southport - (NC),CPLE,Y,0,3068,.,3068
+2062,NC,17981,Town of Stantonsburg - (NC),CPLE,Y,1189,.,.,1189
+2066,NC,18022,City of Statesville - (NC),DUK,,.,12437,5,12442
+2103,NC,18339,Surry-Yadkin Elec Member Corp,DUK,,.,28284,12,28296
+2124,NC,18466,Town of Tarboro - (NC),CPLE,,14,5525,.,5539
+2135,NC,18642,Tennessee Valley Authority,TVA,,.,.,.,0
+2155,NC,18957,Tri-County Elec Member Corp (NC),CPLE,,22887,.,.,22887
+2169,NC,19108,Tideland Electric Member Corp,PJM,,.,21906,.,21906
+2176,NC,19154,Tri-State Electric Member Corp,TVA,,1581,0,0,1581
+2223,NC,19435,Union Electric Membership Corp - (NC),DUK,,.,86852,.,86852
+2269,NC,19876,Virginia Electric & Power Co,PJM,,167,108467,2,108636
+2278,NC,19974,Town of Wake Forest - (NC),CPLE,Y,.,7579,.,7579
+2281,NC,19981,Wake Electric Membership Corp,CPLE,,.,56064,5,56069
+2298,NC,20142,City of Washington - (NC),CPLE,,11572,.,.,11572
+2322,NC,20225,Town of Waynesville - (NC),DUK,Y,2838,.,.,2838
+2380,NC,20785,City of Wilson - (NC),CPLE,,0,31795,2108,33903
+2385,NC,20811,Town of Windsor- (NC),PJM,Y,1354,.,.,1354
+2391,NC,20836,City of Winterville - (NC),CPLE,Y,3188,.,.,3188
+2410,NC,21002,York Electric Coop Inc,DUK,,.,16,.,16
+2434,NC,21632,EnergyUnited Elec Member Corp,DUK,,27,123228,.,123255
+2455,NC,24889,Brunswick Electric Member Corp,CPLE,,.,108078,9,108087
+2536,NC,40441,Town of Murphy - (NC),TVA,,0,0,3725,3725
+2719,NC,99999,Adjustment 2025,,,.,.,14199,14199
+140,ND,1307,Basin Electric Power Coop,SWPP,,.,.,.,0
+261,ND,2394,Burke-Divide Electric Coop Inc,SWPP,,.,1804,.,1804
+307,ND,2985,"Capital Electric Coop, Inc",SWPP,,.,19650,.,19650
+326,ND,3138,"Cavalier Rural Elec Coop, Inc",MISO,Y,1410,.,.,1410
+331,ND,3186,City of Cavalier - (ND),MISO,Y,714,.,.,714
+532,ND,4717,Dakota Valley Elec Coop Inc,MISO,,5832,.,.,5832
+814,ND,7318,"Goldenwest Electric Coop, Inc",SWPP,Y,724,.,.,724
+939,ND,8628,City of Hillsboro - (ND),MISO,Y,.,1503,.,1503
+1076,ND,10153,KEM Electric Coop Inc,SWPP,Y,0,3504,.,3504
+1231,ND,11272,"Lower Yellowstone R E A, Inc",SWPP,,680,.,.,680
+1249,ND,11470,City of Maddock - (ND),SWPP,Y,.,294,.,294
+1298,ND,12087,McKenzie Electric Coop Inc,SWPP,,5367,.,.,5367
+1299,ND,12090,"McLean Electric Coop, Inc",MISO,,3724,.,.,3724
+1305,ND,12199,Montana-Dakota Utilities Co,MISO,,79711,.,.,79711
+1320,ND,12301,Nodak Electric Coop Inc,MISO,,0,26127,.,26127
+1394,ND,12899,Mor-Gran-Sou Electric Coop Inc,SWPP,Y,0,9178,.,9178
+1431,ND,13196,Northern Plains Electric Coop,MISO,,16563,.,.,16563
+1517,ND,13694,"North Central Elec Coop, Inc - (ND)",MISO,,6088,.,.,6088
+1542,ND,13781,Northern States Power Co - Minnesota,MISO,,148,84449,.,84597
+1553,ND,13816,City of Northwood - (ND),MISO,Y,681,.,.,681
+1620,ND,14232,Otter Tail Power Co,MISO,,0,59563,25,59588
+1660,ND,14474,City of Park River - (ND),MISO,Y,724,.,.,724
+1821,ND,16105,City of Riverdale - (ND),SWPP,Y,259,.,.,259
+1899,ND,16759,"Sheridan Electric Coop, Inc",SWPP,Y,171,.,.,171
+1938,ND,17045,City of Sharon- (ND),MISO,Y,63,.,.,63
+1955,ND,17261,Slope Electric Coop Inc,SWPP,,0,3214,.,3214
+2166,ND,19060,"Traverse Electric Coop, Inc",SWPP,Y,.,45,.,45
+2250,ND,19687,City of Valley City,SWPP,Y,.,3884,.,3884
+2256,ND,19790,Verendrye Electric Coop Inc,MISO,,0,14357,0,14357
+2352,ND,20413,Mountrail-Williams Elec Coop,SWPP,,.,15616,.,15616
+2456,ND,24949,Cass County Elec Coop Inc,MISO,,0,52785,0,52785
+2474,ND,27000,WAPA-- Western Area Power Administration,SWPP,,0,0,0,0
+2546,ND,55959,Roughrider Electric Cooperativ,SWPP,,11246,.,.,11246
+2720,ND,99999,Adjustment 2025,,,.,.,3321,3321
+49,NE,367,City of Alliance- (NE),SWPP,Y,4386,.,.,4386
+68,NE,695,City of Ansley - (NE),SWPP,Y,265,.,.,265
+77,NE,752,City of Arapahoe - (NE),SWPP,Y,502,.,.,502
+100,NE,993,Auburn Board of Public Works,SWPP,Y,1891,.,.,1891
+144,NE,1346,City of Battle Creek- (NE),SWPP,Y,497,.,.,497
+148,NE,1374,City of Bayard - (NE),WACM,Y,495,.,.,495
+151,NE,1427,City of Beatrice - (NE),SWPP,Y,.,6027,.,6027
+153,NE,1435,City of Beaver City - (NE),SWPP,Y,380,34,.,414
+161,NE,1554,City of Benkelman - (NE),SWPP,Y,480,.,.,480
+220,NE,1955,City of Bridgeport Utilities - (NE),SWPP,Y,725,.,.,725
+234,NE,2120,Village of Brainard - (NE),SWPP,Y,208,.,.,208
+255,NE,2277,City of Broken Bow - (NE),SWPP,Y,1698,407,.,2105
+278,NE,2599,Burt County Public Power Dist,SWPP,Y,.,3484,.,3484
+280,NE,2609,City of Burwell - (NE),SWPP,Y,564,.,.,564
+283,NE,2643,Butler Public Power District - (NE),SWPP,,0,4825,0,4825
+333,NE,3205,Cedar-Knox Public Power Dist,SWPP,,0,6017,0,6017
+339,NE,3235,City of Central City,SWPP,Y,543,.,.,543
+365,NE,3373,City of Chappell - (NE),SWPP,Y,622,.,.,622
+375,NE,3435,"Cherry-Todd Electric Coop, Inc",SWPP,Y,.,835,.,835
+387,NE,3495,Chimney Rock Public Power Dist,WACM,Y,1959,.,.,1959
+494,NE,4373,Cornhusker Public Power Dist,SWPP,,7357,0,49,7406
+505,NE,4459,Cozad Board of Public Works,SWPP,Y,2070,.,.,2070
+511,NE,4527,City of Crete - (NE),SWPP,Y,.,.,.,0
+525,NE,4632,Cuming County Public Pwr Dist,SWPP,Y,.,2810,.,2810
+526,NE,4661,City of Curtis - (NE),SWPP,Y,517,.,.,517
+527,NE,4671,Custer Public Power District,SWPP,,0,4707,0,4707
+541,NE,4836,City of David City -(NE),SWPP,Y,.,1219,.,1219
+543,NE,4911,Dawson Power District,SWPP,,.,16112,4,16116
+580,NE,5350,Village of Dorchester - (NE),WACM,Y,141,.,.,141
+629,NE,5780,Elkhorn Rural Public Pwr Dist,SWPP,,0,6178,0,6178
+637,NE,5850,City of Emerson - (NE),SWPP,Y,.,384,.,384
+665,NE,6132,City of Fairbury,SWPP,Y,2557,.,.,2557
+679,NE,6175,City of Falls City - (NE),SWPP,Y,2110,.,.,2110
+752,NE,6723,City of Franklin - (NE),SWPP,Y,428,.,.,428
+759,NE,6779,City of Fremont - (NE),SWPP,,13671,499,.,14170
+795,NE,7149,City of Gering - (NE),WACM,Y,4390,.,.,4390
+801,NE,7249,City of Giltner - (NE),SWPP,Y,202,.,.,202
+819,NE,7411,City of Gothenburg - (NE),SWPP,Y,1578,.,.,1578
+849,NE,7650,Village of Greenwood - (NE),SWPP,Y,325,.,.,325
+901,NE,8245,City of Hastings - (NE),SWPP,,.,11655,.,11655
+916,NE,8430,Village of Hemingford - (NE),SWPP,Y,0,391,.,391
+931,NE,8570,Highline Electric Assn,WACM,,.,748,1,749
+949,NE,8717,City of Holdrege,SWPP,Y,3034,.,.,3034
+978,NE,8924,Howard Greeley Rural P P D,SWPP,Y,.,3807,.,3807
+982,NE,9022,City of Hubbell- (NE),SWPP,Y,39,.,.,39
+999,NE,9217,City of Imperial,SWPP,Y,.,1021,.,1021
+1004,NE,9274,City of Indianola - (NE),SWPP,Y,308,.,.,308
+1071,NE,10065,KBR Rural Public Power District,SWPP,Y,.,3362,.,3362
+1085,NE,10260,City of Kimball - (NE),WACM,Y,1234,.,.,1234
+1116,NE,10550,McCook Public Power District,SWPP,Y,.,3795,.,3795
+1117,NE,10558,"LaCreek Electric Assn, Inc",WACM,Y,.,170,.,170
+1181,NE,10967,City of Lexington - (NE),SWPP,,0,3870,.,3870
+1188,NE,11018,Lincoln Electric System,SWPP,,137742,.,.,137742
+1226,NE,11250,Loup Valleys Rural P P D,SWPP,Y,.,3006,.,3006
+1227,NE,11251,Loup River Public Power Dist,SWPP,,.,16569,.,16569
+1244,NE,11372,City of Lyons - (NE),SWPP,Y,444,.,.,444
+1254,NE,11481,City of Madison - (NE),SWPP,Y,787,.,.,787
+1350,NE,12539,Midwest Electric Member Corp - (NE),WACM,,.,2400,.,2400
+1357,NE,12626,City of Minden - (NE),SWPP,Y,1365,.,.,1365
+1441,NE,13233,City of Neligh - (NE),SWPP,Y,744,144,.,888
+1449,NE,13334,City of Nebraska City - (NE),SWPP,Y,4766,61,.,4827
+1450,NE,13337,Nebraska Public Power District,SWPP,,0,74649,0,74649
+1499,NE,13610,Niobrara Valley El Member Corp,SWPP,Y,.,5035,.,5035
+1505,NE,13664,Norris Public Power District,SWPP,,0,19395,0,19395
+1512,NE,13685,"Niobrara Electric Assn, Inc",WACM,Y,571,.,.,571
+1519,NE,13698,North Central Public Pwr Dist,SWPP,Y,.,4149,.,4149
+1524,NE,13725,City of North Platte,SWPP,,8406,3595,.,12001
+1529,NE,13739,Northeast Power,SWPP,,.,6860,.,6860
+1548,NE,13805,Northwest Rural Pub Pwr Dist,WACM,Y,.,2733,.,2733
+1595,NE,14127,Omaha Public Power District,SWPP,,361352,9611,225,371188
+1606,NE,14172,City of Ord - (NE),SWPP,Y,1133,.,.,1133
+1630,NE,14277,Village of Oxford - (NE),SWPP,Y,431,.,.,431
+1652,NE,14426,Panhandle Rural El Member Assn,WACM,Y,.,1691,.,1691
+1686,NE,14656,City of Pender - (NE),SWPP,Y,538,.,.,538
+1707,NE,15039,City of Pierce - (NE),SWPP,Y,971,.,.,971
+1731,NE,15188,Polk County Rural Pub Pwr Dist,SWPP,Y,.,2952,.,2952
+1759,NE,15346,Village of Polk - (NE),SWPP,Y,177,0,.,177
+1824,NE,16164,Roosevelt Public Power Dist,WACM,Y,0,2136,.,2136
+1901,NE,16778,City of Schuyler - (NE),WACM,Y,2280,.,.,2280
+1924,NE,16953,City of Seward - (NE),SWPP,Y,.,3115,.,3115
+1947,NE,17149,City of Sidney - (NE),WACM,Y,.,3814,.,3814
+1979,NE,17548,South Central Public Pwr Dist,SWPP,,0,3778,0,3778
+1989,NE,17577,City of South Sioux City,SWPP,,5111,.,.,5111
+2002,NE,17642,Southern Public Power District,SWPP,,0,15389,0,15389
+2014,NE,17692,Southwest Public Power Dist,SWPP,,.,2178,.,2178
+2058,NE,17899,City of St Paul - (NE),SWPP,Y,969,.,.,969
+2061,NE,17979,Stanton County Public Pwr Dist,SWPP,,.,2147,.,2147
+2082,NE,18217,City of Stromsburg - (NE),SWPP,Y,371,.,.,371
+2084,NE,18230,City of Stuart - (NE),SWPP,Y,323,.,.,323
+2101,NE,18330,City of Superior - (NE),SWPP,Y,.,1043,.,1043
+2104,NE,18354,City of Sutton - (NE),SWPP,Y,705,.,.,705
+2113,NE,18408,City of Syracuse - (NE),SWPP,Y,887,.,.,887
+2114,NE,18428,Village of Talmage - (NE),SWPP,Y,111,.,.,111
+2152,NE,18954,City of Trenton - (NE),SWPP,Y,331,.,.,331
+2249,NE,19677,City of Valentine - (NE),SWPP,Y,.,1643,.,1643
+2277,NE,19968,City of Wahoo - (NE),SWPP,Y,2157,.,.,2157
+2280,NE,19980,City of Wakefield - (NE),SWPP,Y,640,.,.,640
+2315,NE,20212,Village of Wauneta - (NE),SWPP,Y,33,.,.,33
+2319,NE,20219,City of Wayne (NE),SWPP,Y,2358,.,.,2358
+2349,NE,20397,City of West Point - (NE),SWPP,Y,.,1528,.,1528
+2356,NE,20456,Twin Valleys Public Power Dist,SWPP,Y,.,2850,.,2850
+2364,NE,20509,Wheat Belt Public Power Dist,WACM,Y,.,3230,.,3230
+2375,NE,20641,Village of Wilcox - (NE),SWPP,Y,96,.,.,96
+2396,NE,20848,City of Blue Hill - (NE),SWPP,Y,380,.,.,380
+2403,NE,20945,City of Wood River- (NE),SWPP,Y,642,.,.,642
+2415,NE,21056,City of Wymore - (NE),SWPP,Y,761,.,.,761
+2418,NE,21075,Y-W Electric Assn Inc,WACM,,.,.,.,0
+2419,NE,21079,Wyrulec Company,WACM,Y,0,218,.,218
+2425,NE,21111,Perennial Public Power Dist,SWPP,,.,4147,.,4147
+2454,NE,24791,Village of Bradshaw - (NE),SWPP,Y,161,0,.,161
+2475,NE,27000,WAPA-- Western Area Power Administration,WACM,,0,0,0,0
+2483,NE,27058,"High West Energy, Inc",WACM,,.,1775,.,1775
+2538,NE,40606,City of Grand Island - (NE),SWPP,,0,18968,3595,22563
+2721,NE,99999,Adjustment 2025,,,.,.,23471,23471
+90,NH,906,Town of Ashland,ISNE,Y,.,1451,.,1451
+1213,NH,11196,Town of Littleton - (NH),ISNE,Y,3107,83,.,3190
+1467,NH,13441,New Hampshire Elec Coop Inc,ISNE,,.,78308,.,78308
+1775,NH,15472,Public Service Co of NH,ISNE,,497423,.,87,497510
+2401,NH,20913,Town of Wolfeboro - (NH),ISNE,Y,4795,0,.,4795
+2452,NH,24590,Unitil Energy Systems,ISNE,,.,70733,.,70733
+2462,NH,26510,Liberty Utilities (Granite State Electri,ISNE,,41614,98,649,42361
+2722,NH,99999,Adjustment 2025,,,.,.,1281,1281
+98,NJ,963,Atlantic City Electric Co,PJM,,0,507648,1367,509015
+285,NJ,2650,Borough of Butler - (NJ),PJM,Y,.,10347,.,10347
+1045,NJ,9726,Jersey Central Power & Lt Co,PJM,,453,1036548,21550,1058551
+1161,NJ,10776,Borough of Lavallette - (NJ),PJM,Y,2393,.,.,2393
+1251,NJ,11476,Borough of Madison - (NJ),PJM,Y,6050,.,.,6050
+1778,NJ,15477,Public Service Elec & Gas Co,PJM,,.,1989577,75762,2065339
+1835,NJ,16213,Rockland Electric Co,NYIS,,0,12832,99,12931
+1834,NJ,16213,Rockland Electric Co,PJM,,0,53534,413,53947
+1912,NJ,16864,Seaside Heights Municipal Utility (NJ),PJM,Y,2693,3,.,2696
+2266,NJ,19856,City of Vineland - (NJ),PJM,,10934,284,11648,22866
+2526,NJ,40299,Sussex Rural Electric Coop Inc,PJM,Y,.,12104,.,12104
+2723,NJ,99999,Adjustment 2025,,,.,.,13729,13729
+111,NM,1046,City of Aztec - (NM),WACM,Y,55,2688,.,2743
+350,NM,3273,"Central New Mexico El Coop, Inc",PNM,,.,19323,.,19323
+353,NM,3287,"Central Valley Elec Coop, Inc",SWPP,,.,6167,.,6167
+463,NM,4071,"Columbus Electric Coop, Inc",PNM,Y,.,3825,.,3825
+479,NM,4265,Continental Divide El Coop Inc,PNM,,10812,9596,50,20458
+590,NM,5438,"Duncan Valley Elec Coop, Inc",WALC,Y,243,.,.,243
+617,NM,5701,El Paso Electric Co,EPE,,621,114969,11,115601
+686,NM,6198,"Farmers Electric Coop, Inc - (NM)",SWPP,,10114,.,196,10310
+688,NM,6204,City of Farmington - (NM),WACM,,17606,.,18425,36031
+774,NM,6930,City of Gallup - (NM),PNM,Y,265,8499,.,8764
+1044,NM,9699,"Jemez Mountains Elec Coop, Inc",WALC,,20555,7065,404,28024
+1098,NM,10378,"Kit Carson Electric Coop, Inc",PNM,,0,25393,541,25934
+1167,NM,10817,"Lea County Electric Coop, Inc - (NM)",SWPP,,7292,.,.,7292
+1216,NM,11204,Los Alamos County - (NM),PNM,,0,9027,188,9215
+1396,NM,12901,Mora-San Miguel Elec Coop,PNM,Y,0,11308,.,11308
+1444,NM,13314,Navajo Tribal Utility Authority,PACE,,.,9768,.,9768
+1447,NM,13318,"Navopache Electric Coop, Inc",TEPC,,.,502,998,1500
+1538,NM,13777,Northern Rio Arriba E Coop Inc,PNM,Y,2801,.,.,2801
+1617,NM,14224,Otero County Electric Coop Inc,PNM,,.,16517,.,16517
+1776,NM,15473,Public Service Co of NM,PNM,,34760,0,476373,511133
+1788,NM,15698,Raton Public Service Company,PSCO,Y,.,3497,.,3497
+1811,NM,16057,"Rio Grande Electric Coop, Inc",EPE,,.,232,.,232
+1972,NM,17492,"Socorro Electric Coop, Inc",PNM,Y,.,10381,.,10381
+2021,NM,17715,Southwestern Electric Coop Inc - (NM),PNM,,1360,.,75,1435
+2024,NM,17718,Southwestern Public Service Co,SWPP,,750,83211,16165,100126
+2034,NM,17826,"Springer Electric Coop, Inc",PNM,,.,2407,16,2423
+2186,NM,19160,"Tri-County Electric Coop, Inc (OK)",SWPP,,.,7,.,7
+2202,NM,19246,City of Truth or Consequences - (NM),PNM,Y,.,3504,.,3504
+2440,NM,22690,Roosevelt County Elec Coop Inc,SWPP,,.,3903,.,3903
+2446,NM,23326,"Sierra Electric Coop, Inc",PNM,Y,.,4003,.,4003
+2476,NM,27000,WAPA-- Western Area Power Administration,WALC,,0,0,0,0
+2724,NM,99999,Adjustment 2025,,,.,.,1989,1989
+22,NV,191,Alamo Power District No 3,NEVP,Y,.,257,.,257
+226,NV,2008,City of Boulder City - (NV),WALC,,7221,.,.,7221
+490,NV,4356,Colorado River Comm of Nevada,NEVP,,.,.,.,0
+677,NV,6172,City of Fallon - (NV),NEVP,Y,904,3276,.,4180
+1190,NV,11021,Lincoln County Power Dist No 1,NEVP,Y,0,1415,.,1415
+1267,NV,11589,"Harney Electric Coop, Inc",BPAT,Y,.,599,.,599
+1422,NV,13073,"Mt Wheeler Power, Inc",NEVP,,5175,.,.,5175
+1458,NV,13407,Nevada Power Co,NEVP,,.,991691,893,992584
+1623,NV,14245,Overton Power District No 5,NEVP,,.,15852,.,15852
+1749,NV,15308,Plumas-Sierra Rural Elec Coop,CISO,Y,454,0,.,454
+1948,NV,17166,Sierra Pacific Power Co,NEVP,,.,349162,1201,350363
+2090,NV,18260,Surprise Valley Electrification,PACW,,6,.,.,6
+2264,NV,19840,"Valley Electric Assn, Inc",NEVP,,22885,.,.,22885
+2332,NV,20332,Wells Rural Electric Co,NEVP,,4653,.,.,4653
+2442,NV,22814,Raft Rural Elec Coop Inc,BPAT,,.,1568,.,1568
+2477,NV,27000,WAPA-- Western Area Power Administration,WALC,,0,0,0,0
+2601,NV,58123,Aha Macav Power Service,WALC,Y,.,209,.,209
+2725,NV,99999,Adjustment 2025,,,.,.,1066,1066
+11,NY,122,Village of Arcade - (NY),NYIS,Y,3785,.,.,3785
+21,NY,183,Village of Akron - (NY),NYIS,Y,1453,.,.,1453
+143,NY,1343,Bath Electric Gas & Water,NYIS,Y,3762,.,.,3762
+171,NY,1604,Village of Bergen - (NY),NYIS,Y,573,.,.,573
+222,NY,1970,Village of Boonville - (NY),NYIS,Y,175,1974,.,2149
+253,NY,2272,Village of Brocton - (NY),NYIS,Y,835,.,.,835
+329,NY,3164,Village of Castile - (NY),NYIS,Y,543,.,.,543
+344,NY,3249,Central Hudson Gas & Elec Corp,NYIS,,174181,1178,121048,296407
+392,NY,3525,Village of Churchville - (NY),NYIS,Y,1047,.,.,1047
+474,NY,4226,Consolidated Edison Co-NY Inc,NYIS,,5302,3115262,12699,3133263
+552,NY,5021,Delaware County Elec Coop Inc,NYIS,Y,23,5406,.,5429
+644,NY,5875,Village of Endicott - (NY),NYIS,Y,.,2724,.,2724
+649,NY,5930,Village of Fairport - (NY),NYIS,,2,16404,8,16414
+704,NY,6369,Fishers Island Utility Co Inc,ISNE,,0,655,0,655
+746,NY,6711,Village of Frankfort - (NY),NYIS,Y,1635,.,.,1635
+758,NY,6775,Village of Freeport - (NY),NYIS,,.,.,13422,13422
+839,NY,7600,Village of Green Island - (NY),NYIS,Y,1451,.,.,1451
+841,NY,7624,Village of Greene - (NY),NYIS,Y,1113,.,.,1113
+951,NY,8733,Village of Holley - (NY),NYIS,Y,827,.,.,827
+996,NY,9200,Village of Ilion - (NY),NYIS,Y,3730,.,.,3730
+1031,NY,9645,Jamestown Board of Public Util,NYIS,,0,16267,0,16267
+1133,NY,10610,"Lake Placid Village, Inc - (NY)",NYIS,Y,4341,.,.,4341
+1198,NY,11083,Village of Little Valley - (NY),NYIS,Y,1150,0,.,1150
+1211,NY,11171,Long Island Power Authority,NYIS,,90,1026128,7334,1033552
+1287,NY,11811,Town of Massena - (NY),NYIS,,8126,.,.,8126
+1291,NY,11892,Village of Mayville - (NY),NYIS,Y,878,0,.,878
+1374,NY,12759,Mohawk Municipal Comm,NYIS,Y,1131,.,.,1131
+1481,NY,13511,New York State Elec & Gas Corp,NYIS,,6,737530,56166,793702
+1495,NY,13573,Niagara Mohawk Power Corp.,NYIS,,578545,988184,913,1567642
+1594,NY,14125,"Oneida-Madison Elec Coop, Inc",NYIS,Y,.,2097,.,2097
+1599,NY,14154,Orange & Rockland Utils Inc,NYIS,,348,211664,1050,213062
+1626,NY,14267,"Otsego Electric Coop, Inc",NYIS,Y,.,4684,.,4684
+1727,NY,15145,City of Plattsburgh - (NY),NYIS,,8663,.,8,8671
+1827,NY,16183,Rochester Gas & Electric Corp,NYIS,,21,343209,10387,353617
+1836,NY,16217,Village of Rockville Centre - (NY),NYIS,Y,4562,.,.,4562
+1847,NY,16325,Village of Rouses Point - (NY),NYIS,Y,1179,.,.,1179
+1864,NY,16549,City of Salamanca - (NY),NYIS,Y,3570,0,.,3570
+1941,NY,17079,Village of Sherburne - (NY),NYIS,Y,1889,.,.,1889
+1942,NY,17085,City of Sherrill - (NY),NYIS,Y,1619,.,.,1619
+1951,NY,17186,Village of Silver Springs - (NY),NYIS,Y,422,.,.,422
+1961,NY,17280,Village of Skaneateles - (NY),NYIS,Y,2,1266,.,1268
+1974,NY,17512,Village of Solvay - (NY),NYIS,,4711,.,.,4711
+2029,NY,17789,Village of Spencerport - (NY),NYIS,Y,2558,.,.,2558
+2044,NY,17846,Village of Springville - (NY),NYIS,Y,2187,.,.,2187
+2072,NY,18102,"Steuben Rural Elec Coop, Inc",NYIS,Y,.,6242,.,6242
+2140,NY,18813,Village of Theresa - (NY),NYIS,Y,430,0,.,430
+2206,NY,19274,Village of Tupper Lake - (NY),NYIS,Y,1758,.,.,1758
+2311,NY,20193,Village of Watkins Glen - (NY),NA,Y,1060,.,.,1060
+2335,NY,20337,Village of Wellsville - (NY),NYIS,Y,2200,0,.,2200
+2360,NY,20480,Village of Westfield - (NY),NYIS,Y,2482,.,.,2482
+2692,NY,66101,FirstEnergy Pennsylvania Electric Co,PJM,,0,5,3428,3433
+2726,NY,99999,Adjustment 2025,,,.,.,21655,21655
+10,OH,118,"Adams Rural Electric Coop, Inc",PJM,Y,.,7387,.,7387
+39,OH,282,Village of Arcadia - (OH),PJM,Y,255,.,.,255
+79,OH,768,City of Arcanum - (OH),PJM,Y,1525,.,.,1525
+201,OH,1832,Village of Blanchester - (OH),PJM,Y,1963,.,.,1963
+230,OH,2054,City of Bowling Green - (OH),PJM,,.,12971,2,12973
+242,OH,2205,Village of Brewster - (OH),PJM,Y,.,908,.,908
+266,OH,2439,City of Bryan - (OH),PJM,Y,.,5070,.,5070
+271,OH,2502,"Buckeye Rural Elec Coop, Inc",PJM,,.,16056,.,16056
+286,OH,2651,Butler Rural Electric Coop Inc - (OH),PJM,,.,11531,.,11531
+310,OH,3008,Village of Carey - (OH),PJM,Y,0,1773,.,1773
+317,OH,3076,"Carroll Electric Coop, Inc - (OH)",PJM,Y,.,10799,.,10799
+335,OH,3216,City of Celina - (OH),PJM,,.,.,7726,7726
+395,OH,3542,Duke Energy Ohio Inc,PJM,,47,710054,1285,711386
+418,OH,3755,Cleveland Electric Illum Co,PJM,,27363,345328,318214,690905
+421,OH,3762,City of Cleveland - (OH),PJM,,64905,.,.,64905
+429,OH,3824,Clyde Light & Power,PJM,,.,2785,.,2785
+458,OH,4061,City of Columbiana - (OH),PJM,Y,3855,0,.,3855
+460,OH,4065,City of Columbus - (OH),PJM,,383,14382,688,15453
+529,OH,4683,City of Cuyahoga Falls - (OH),PJM,,94,24159,3,24256
+539,OH,4796,"Darke Rural Electric Coop, Inc",PJM,Y,0,5022,.,5022
+546,OH,4922,Dayton Power & Light Co,PJM,,36514,446982,0,483496
+562,OH,5096,Village of Deshler - (OH),PJM,Y,0,805,.,805
+578,OH,5336,City of Dover - (OH),PJM,,209,5196,441,5846
+634,OH,5833,Village of Elmore - (OH),PJM,Y,859,.,.,859
+702,OH,6335,"Firelands Electric Coop, Inc",PJM,Y,.,8758,.,8758
+765,OH,6804,Frontier Power Company,PJM,Y,8407,.,.,8407
+789,OH,7100,Village of Genoa - (OH),PJM,Y,1105,.,.,1105
+793,OH,7131,Village of Georgetown - (OH),PJM,Y,.,1968,.,1968
+812,OH,7311,Village of Glouster - (OH),PJM,Y,824,.,.,824
+873,OH,7891,Guernsey-Muskingum El Coop Inc,PJM,,.,15340,9,15349
+877,OH,7977,City of Hamilton - (OH),PJM,,27209,.,.,27209
+882,OH,8034,Hancock-Wood Electric Coop Inc,PJM,,0,11179,.,11179
+900,OH,8240,Village of Haskins - (OH),PJM,Y,515,.,.,515
+953,OH,8761,Holmes-Wayne Electric Coop Inc,PJM,,0,275,14518,14793
+980,OH,8972,City of Hudson - (OH),PJM,Y,6168,.,.,6168
+1018,OH,9572,Village of Jackson Center - (OH),PJM,Y,.,664,.,664
+1022,OH,9598,City of Jackson - (OH),PJM,Y,3429,.,.,3429
+1146,OH,10668,Licking Rural Electric Inc,PJM,,.,26026,12,26038
+1169,OH,10830,City of Lebanon - (OH),PJM,,.,8852,.,8852
+1207,OH,11126,Village of Lodi - (OH),PJM,Y,1687,.,.,1687
+1214,OH,11200,"Lorain-Medina R E C, Inc",PJM,,.,15298,.,15298
+1215,OH,11203,Logan County Coop Power & Light,PJM,Y,.,4505,.,4505
+1321,OH,12302,City of Mendon - (OH),PJM,Y,317,.,.,317
+1330,OH,12377,Midwest Energy Cooperative - (MI),PJM,,877,.,.,877
+1346,OH,12515,"Midwest Electric, Inc - (OH)",PJM,,0,10820,0,10820
+1362,OH,12660,Village of Minster - (OH),PJM,Y,0,1342,.,1342
+1404,OH,12990,Consolidated Cooperative,PJM,,.,17091,.,17091
+1435,OH,13209,City of Napoleon - (OH),PJM,Y,1809,3500,.,5309
+1462,OH,13420,Village of New Bremen - (OH),PJM,Y,.,1330,.,1330
+1492,OH,13563,City of Newton Falls - (OH),PJM,Y,5,2307,.,2312
+1497,OH,13602,City of Niles - (OH),PJM,,.,.,11882,11882
+1516,OH,13693,"North Central Elec Coop, Inc - (OH)",PJM,,.,8431,.,8431
+1521,OH,13704,"North Western Elec Coop, Inc",PJM,Y,.,5368,.,5368
+1564,OH,13932,Village of Oak Harbor - (OH),PJM,Y,1368,.,.,1368
+1569,OH,13949,City of Oberlin - (OH),PJM,Y,2731,.,.,2731
+1578,OH,13998,Ohio Edison Co,PJM,,84528,389588,503886,978002
+1579,OH,14006,Ohio Power Co,PJM,,38693,1316384,989,1356066
+1581,OH,14015,Ohio Valley Electric Corp,PJM,,.,.,.,0
+1610,OH,14194,City of Orrville - (OH),PJM,,6327,0,0,6327
+1645,OH,14381,City of Painesville - (OH),PJM,,0,10578,121,10699
+1674,OH,14599,"Paulding-Putman Elec Coop, Inc",PJM,,0,9153,.,9153
+1684,OH,14650,Village of Pemberville - (OH),PJM,Y,266,.,.,266
+1716,OH,15054,"Pioneer Rural Elec Coop, Inc - (OH)",PJM,,.,16384,.,16384
+1721,OH,15095,City of Piqua - (OH),PJM,,.,9802,.,9802
+1803,OH,15865,Village of Republic - (OH),PJM,Y,279,0,.,279
+1814,OH,16062,Village of Ripley - (OH),PJM,Y,928,.,.,928
+1923,OH,16951,Seville Board of Public Affairs,PJM,Y,1983,.,.,1983
+1936,OH,17043,City of Shelby - (OH),PJM,Y,5091,.,.,5091
+2047,OH,17865,City of St Clairsville - (OH),PJM,Y,.,2602,.,2602
+2056,OH,17891,City of St Marys - (OH),PJM,Y,.,3756,.,3756
+2069,OH,18085,South Central Power Company,PJM,,.,118429,29,118458
+2147,OH,18941,City of Tipp City - (OH),PJM,Y,.,4850,.,4850
+2150,OH,18944,Village of Tontogany - (OH),PJM,Y,206,.,.,206
+2160,OH,18997,The Toledo Edison Co,PJM,,1351,187226,97427,286004
+2192,OH,19176,"Tricounty Rural Elec Coop, Inc - (OH)",PJM,Y,.,3606,.,3606
+2234,OH,19501,"Union Rural Electric Coop, Inc",PJM,,.,12344,48,12392
+2259,OH,19805,Village of Versailles - (OH),PJM,Y,.,879,.,879
+2276,OH,19951,City of Wadsworth - (OH),PJM,,.,12296,.,12296
+2287,OH,20077,City of Wapakoneta - (OH),PJM,Y,.,5029,.,5029
+2300,OH,20150,Washington Electric Coop - (OH),PJM,Y,8339,.,.,8339
+2328,OH,20313,Village of Wellington - (OH),PJM,Y,.,2489,.,2489
+2359,OH,20477,City of Westerville - (OH),PJM,,0,15791,.,15791
+2407,OH,20977,City of Woodsfield - (OH),PJM,Y,1270,.,.,1270
+2423,OH,21101,Village of Yellow Springs - (OH),PJM,Y,58,2199,.,2257
+2501,OH,36189,"Mid-Ohio Energy Coop, Inc",PJM,Y,.,8068,.,8068
+2727,OH,99999,Adjustment 2025,,,.,.,35870,35870
+42,OK,296,"Alfalfa Electric Coop, Inc",SWPP,,.,2646,.,2646
+53,OK,416,City of Altus - (OK),SWPP,,.,8252,.,8252
+59,OK,588,Anadarko Public Works Authority,SWPP,Y,.,2380,.,2380
+85,OK,817,Arkansas Valley Elec Coop Corp,SWPP,,.,4272,.,4272
+197,OK,1800,City of Blackwell - (OK),SWPP,Y,2900,0,.,2900
+301,OK,2911,"Canadian Valley Elec Coop, Inc",SWPP,,.,24981,.,24981
+337,OK,3226,"Central Rural Electric Cooperative, Inc",AECI,,206,19846,.,20052
+385,OK,3478,Cimarron Electric Coop,SWPP,,.,15541,.,15541
+393,OK,3527,Choctaw Electric Coop Inc,SWPP,,0,21697,0,21697
+401,OK,3647,City of Claremore,SWPP,,.,12018,219,12237
+447,OK,3986,City of Collinsville - (OK),SWPP,Y,.,3919,.,3919
+465,OK,4078,City of Comanche - (OK),SWPP,Y,.,682,.,682
+483,OK,4296,"Cookson Hills Elec Coop, Inc",AECI,,.,17740,.,17740
+497,OK,4401,"Cotton Electric Coop, Inc",SWPP,,0,19906,0,19906
+588,OK,5429,City of Duncan - (OK),SWPP,Y,.,7314,.,7314
+606,OK,5598,East Central Oklahoma Elec Coop Inc,AECI,,.,33382,.,33382
+615,OK,5661,City of Edmond - (OK),SWPP,,.,39944,.,39944
+641,OK,5860,Empire District Electric Co,SWPP,,.,4037,8,4045
+671,OK,6152,City of Fairview - (OK),SWPP,Y,.,1315,.,1315
+753,OK,6750,City of Frederick - (OK),SWPP,Y,250,.,.,250
+830,OK,7490,Grand River Dam Authority,SWPP,,.,.,.,0
+889,OK,8183,Harmon Electric Assn Inc,SWPP,Y,2769,.,.,2769
+962,OK,8799,City of Hominy - (OK),SWPP,Y,1199,.,.,1199
+1002,OK,9246,"Indian Electric Coop, Inc",SWPP,,14832,.,.,14832
+1064,OK,10012,Kay Electric Coop,SWPP,,.,4389,.,4389
+1077,OK,10170,"Kiamichi Electric Coop, Inc",AECI,,20997,.,.,20997
+1086,OK,10320,City of Kingfisher - (OK),AECI,Y,.,1879,.,1879
+1128,OK,10599,"Lake Region Electric Coop, Inc - (OK)",AECI,,.,25042,.,25042
+1162,OK,10777,Town of Laverne - (OK),SWPP,Y,618,.,.,618
+1183,OK,10970,City of Lexington - (OK),SWPP,Y,719,.,.,719
+1196,OK,11058,City of Lindsay - (OK),SPA,Y,0,1079,.,1079
+1274,OK,11691,City of Marlow - (OK),SWPP,Y,.,1975,.,1975
+1334,OK,12408,Miami Special Utility Authority,SWPP,Y,662,0,.,662
+1391,OK,12892,City of Mooreland - (OK),SWPP,Y,842,.,.,842
+1487,OK,13530,City of Newkirk - (OK),SWPP,Y,.,.,.,0
+1527,OK,13734,Northeast Oklahoma Electric Co,SWPP,,0,37395,0,37395
+1549,OK,13807,Northwestern Electric Coop Inc - (OK),SWPP,,9644,.,.,9644
+1559,OK,13838,"Northfork Electric Coop, Inc",SWPP,Y,.,5135,.,5135
+1584,OK,14057,Okeene Public Works Authority,SWPP,Y,530,.,.,530
+1585,OK,14062,Oklahoma Electric Coop Inc,SWPP,,0,59539,.,59539
+1587,OK,14063,Oklahoma Gas & Electric Co,SWPP,,0,741908,141,742049
+1634,OK,14289,Ozarks Electric Coop Corp - (AR),SWPP,,.,11873,.,11873
+1671,OK,14582,City of Pawhuska - (OK),SWPP,Y,1668,.,.,1668
+1693,OK,14775,People's Electric Cooperative,SWPP,,.,14774,.,14774
+1695,OK,14829,City of Perry - (OK),SWPP,Y,.,2379,.,2379
+1733,OK,15202,City of Ponca City - (OK),SWPP,,13907,.,.,13907
+1750,OK,15311,Prague Public Works Authority,SWPP,Y,.,1124,.,1124
+1777,OK,15474,Public Service Co of Oklahoma,SWPP,,200,509063,106,509369
+1781,OK,15515,City of Purcell - (OK),SPA,Y,.,2489,.,2489
+1790,OK,15746,Red River Valley Rrl Elec Assn,SWPP,,16152,.,.,16152
+1804,OK,15923,City of Pond Creek - (OK),SWPP,Y,555,.,.,555
+1850,OK,16382,"Rural Electric Coop, Inc - (OK)",SWPP,,.,9157,.,9157
+1869,OK,16561,City of Sallisaw - (OK),SWPP,Y,2841,.,.,2841
+1962,OK,17286,City of Skiatook - (OK),SWPP,Y,.,3641,.,3641
+1996,OK,17603,Southeastern Electric Coop Inc - (OK),SWPP,,.,15501,.,15501
+2008,OK,17671,Southwest Arkansas E C C,MISO,,0,220,0,220
+2010,OK,17681,Southwest Rural Elec Assn Inc,SWPP,Y,.,3515,.,3515
+2022,OK,17715,Southwestern Electric Coop Inc - (NM),PNM,,.,.,.,0
+2073,OK,18125,Stillwater Utilities Authority,SWPP,,.,19577,27,19604
+2074,OK,18126,City of Stilwell - (OK),SWPP,Y,0,1590,.,1590
+2083,OK,18224,City of Stroud - (OK),SWPP,Y,1205,.,.,1205
+2116,OK,18433,Tahlequah Public Works Authority,SWPP,Y,900,7086,.,7986
+2129,OK,18524,Tecumseh Utility Authority,SWPP,Y,2097,.,.,2097
+2187,OK,19160,"Tri-County Electric Coop, Inc (OK)",SWPP,,.,15072,.,15072
+2254,OK,19785,Verdigris Valley Elec Coop Inc,AECI,,.,35514,.,35514
+2303,OK,20163,Wagoner Public Works Authority,SWPP,Y,.,3315,.,3315
+2312,OK,20196,City of Watonga - (OK),SWPP,Y,0,1633,.,1633
+2416,OK,21066,City of Wynnewood - (OK),SWPP,Y,.,920,.,920
+2658,OK,60482,CKenergy Electric Cooperative,SWPP,,.,22775,.,22775
+2728,OK,99999,Adjustment 2025,,,.,.,32855,32855
+91,OR,907,City of Ashland - (OR),PACW,Y,10947,.,.,10947
+123,OR,1176,City of Bandon - (OR),BPAT,Y,3348,.,.,3348
+186,OR,1736,Blachly-Lane County Coop El Assn,BPAT,Y,3275,.,.,3275
+187,OR,1738,Bonneville Power Administration,BPAT,,.,.,.,0
+302,OR,2955,Canby Utility Board,PGE,Y,5360,2298,.,7658
+325,OR,3136,City of Cascade Locks - (OR),BPAT,Y,60,.,.,60
+341,OR,3240,Central Electric Coop Inc - (OR),BPAT,,.,35385,.,35385
+346,OR,3264,Central Lincoln People's Ut Dt,BPAT,,.,36094,19,36113
+416,OR,3739,Clearwater Power Company,BPAT,Y,.,146,.,146
+452,OR,4005,"Columbia Basin Elec Cooperative, Inc",BPAT,Y,591,3272,.,3863
+455,OR,4041,"Columbia Rural Elec Assn, Inc",BPAT,,.,44,.,44
+486,OR,4317,"Coos-Curry Electric Coop, Inc",BPAT,,.,15854,.,15854
+535,OR,4743,"Consumers Power, Inc",BPAT,,.,18921,.,18921
+574,OR,5327,Douglas Electric Coop - (OR),BPAT,Y,0,9985,.,9985
+581,OR,5354,City of Drain - (OR),BPAT,Y,339,353,.,692
+659,OR,6022,City of Eugene - (OR),BPAT,,.,87314,3081,90395
+727,OR,6582,City of Forest Grove,BPAT,,10355,.,181,10536
+924,OR,8515,City of Hermiston,BPAT,Y,.,4800,.,4800
+966,OR,8830,Hood River Electric Coop,BPAT,Y,3546,.,.,3546
+995,OR,9191,Idaho Power Co,IPCO,,1,14177,1,14179
+1148,OR,10681,Lane Electric Coop Inc,BPAT,,.,12463,.,12463
+1268,OR,11589,"Harney Electric Coop, Inc",BPAT,Y,.,965,.,965
+1303,OR,12187,City of McMinnville - (OR),BPAT,,14067,.,3599,17666
+1335,OR,12439,"Midstate Electric Coop, Inc",BPAT,,.,18875,.,18875
+1354,OR,12615,City of Milton-Freewater- (OR),BPAT,Y,.,3595,.,3595
+1376,OR,12789,City of Monmouth - (OR),BPAT,Y,.,4604,.,4604
+1546,OR,13788,Northern Wasco County PUD - (OR),BPAT,,.,9773,.,9773
+1592,OR,14109,"Oregon Trail El Cons Coop, Inc",BPAT,,.,25995,.,25995
+1639,OR,14354,PacifiCorp,PACW,,2628,556195,5159,563982
+1738,OR,15248,Portland General Electric Co,PGE,,.,840457,.,840457
+1865,OR,16555,Salem Electric - (OR),BPAT,,.,18236,13,18249
+2041,OR,17839,City of Springfield - (OR),BPAT,,14902,.,15330,30232
+2091,OR,18260,Surprise Valley Electrification,PACW,,1215,.,.,1215
+2145,OR,18917,Tillamook Peoples Utility Dist,BPAT,,20263,.,.,20263
+2214,OR,19325,Umatilla Electric Coop Assn,BPAT,,.,12784,.,12784
+2295,OR,20138,"Wasco Electric Coop, Inc",BPAT,Y,485,3859,.,4344
+2345,OR,20385,West Oregon Electric Coop Inc,BPAT,Y,4280,.,.,4280
+2491,OR,28541,Clatskanie Peoples Util Dist,BPAT,,.,4172,12,4184
+2534,OR,40437,Emerald People's Utility Dist,PACW,,.,19807,139,19946
+2535,OR,40438,Columbia River Peoples Ut Dist,BPAT,,0,18460,3,18463
+2729,OR,99999,Adjustment 2025,,,.,.,3614,3614
+174,PA,1618,Borough of Berlin - (PA),PJM,Y,1104,.,.,1104
+199,PA,1823,Borough of Blakely - (PA),PJM,Y,.,3434,.,3434
+361,PA,3329,Borough of Chambersburg - (PA),PJM,,.,.,9952,9952
+396,PA,3597,Citizens Electric Co - (PA),PJM,,.,6005,.,6005
+591,PA,5442,Borough of Duncannon - (PA),PJM,Y,230,.,.,230
+593,PA,5487,Duquesne Light Co,PJM,,4,550343,.,550347
+632,PA,5828,Borough of Ellwood City - (PA),PJM,Y,3556,.,.,3556
+651,PA,5935,Borough of Ephrata - (PA),PJM,Y,.,5871,.,5871
+858,PA,7719,Borough of Grove City - (PA),PJM,Y,2558,.,.,2558
+902,PA,8254,Borough of Hatfield- (PA),PJM,Y,0,1716,.,1716
+1108,PA,10494,Borough of Kutztown - (PA),PJM,Y,.,2204,.,2204
+1152,PA,10702,Borough of Lansdale,PJM,Y,.,7746,.,7746
+1343,PA,12474,Borough of Middletown - (PA),PJM,Y,.,3948,.,3948
+1347,PA,12523,Borough of Mifflinburg - (PA),PJM,Y,.,1642,.,1642
+1383,PA,12817,Mont Alto Borough,PJM,Y,.,696,.,696
+1432,PA,13205,"New Enterprise R E C, Inc",PJM,Y,.,3446,.,3446
+1480,PA,13489,Borough of New Wilmington - (PA),PJM,Y,533,.,.,533
+1593,PA,14124,Borough of Olyphant - (PA),PJM,Y,.,2420,.,2420
+1690,PA,14715,PPL Electric Utilities Corp,PJM,,.,1311251,.,1311251
+1694,PA,14792,Borough of Perkasie - (PA),PJM,Y,4060,.,.,4060
+1702,PA,14940,PECO Energy Co,PJM,,0,1638274,.,1638274
+1711,PA,15045,Pike County Light & Power Co,NYIS,,4279,39,31,4349
+1722,PA,15104,Borough of Pitcairn - (PA),PJM,Y,.,1739,.,1739
+1782,PA,15541,Borough of Quakertown - (PA),PJM,Y,.,3980,.,3980
+1902,PA,16780,Borough of Schuylkill Haven - (PA),PJM,Y,2679,.,.,2679
+1910,PA,16853,Borough of St Clair - (PA),PJM,Y,.,1788,.,1788
+2096,PA,18284,Borough of Summerhill - (PA),PJM,Y,259,.,.,259
+2123,PA,18456,Borough of Tarentum - (PA),PJM,Y,.,1966,.,1966
+2217,PA,19390,"UGI Utilities, Inc",PJM,,54701,.,765,55466
+2334,PA,20334,Wellsborough Electric Co,PJM,,0,5173,.,5173
+2509,PA,40167,"Somerset Rural Elec Coop, Inc",PJM,,9027,3327,.,12354
+2513,PA,40219,"United Electric Coop, Inc - (PA)",PJM,Y,.,16605,.,16605
+2514,PA,40220,Adams Electric Cooperative Inc,PJM,,.,32580,.,32580
+2515,PA,40221,"Bedford Rural Elec Coop, Inc",PJM,,.,8849,.,8849
+2516,PA,40222,Valley Rural Electric Coop Inc,PJM,,.,18057,.,18057
+2517,PA,40223,Warren Electric Coop Inc,PJM,Y,.,7998,.,7998
+2518,PA,40224,"Central Electric Coop, Inc - (PA)",PJM,,.,23675,.,23675
+2521,PA,40289,Claverack Rural Elec Coop Inc,PJM,,1425,15340,.,16765
+2522,PA,40290,Tri-County Rural Elec Coop Inc (PA),PJM,,7282,10932,.,18214
+2523,PA,40291,"Sullivan County R E C, Inc - (PA)",PJM,Y,.,5737,.,5737
+2524,PA,40292,REA Energy Coop Inc,PJM,,.,20951,.,20951
+2525,PA,40293,"Northwestern Rural E C A, Inc - (PA)",PJM,,.,18200,.,18200
+2679,PA,61353,Philadelphia Authority for Industrial Development,PJM,,.,.,.,0
+2693,PA,66101,FirstEnergy Pennsylvania Electric Co,PJM,,9,1843351,36,1843396
+2730,PA,99999,Adjustment 2025,,,.,.,14418,14418
+203,RI,1857,Block Island Utility District,ISNE,,0,1637,0,1637
+1436,RI,13214,The Narragansett Electric Co,ISNE,,280013,182752,296,463061
+1666,RI,14537,Clear River Electric and Water District,ISNE,,2927,1461,0,4388
+3,SC,34,City of Abbeville - (SC),DUK,Y,3087,.,.,3087
+17,SC,162,Aiken Electric Coop Inc,SC,,.,50850,.,50850
+120,SC,1170,Bamberg Board of Public Works,SC,Y,7,1821,.,1828
+172,SC,1613,Berkeley Electric Coop Inc,SC,,.,121708,.,121708
+190,SC,1763,"Black River Electric Coop, Inc - (SC)",SC,,.,30874,.,30874
+212,SC,1890,Blue Ridge Electric Coop Inc - (SC),DUK,,.,69039,.,69039
+246,SC,2212,"Broad River Electric Coop, Inc",DUK,,24150,.,.,24150
+298,SC,2890,City of Camden,CPLE,Y,10325,.,.,10325
+315,SC,3046,Duke Energy Progress - (NC),CPLE,,208,149765,80,150053
+424,SC,3804,Clinton Combined Utility Sys,DUK,Y,200,3528,.,3728
+434,SC,3844,"Coastal Electric Coop, Inc - (SC)",SC,Y,.,10843,.,10843
+584,SC,5402,City of Due West - (SC),DUK,Y,383,.,.,383
+586,SC,5416,"Duke Energy Carolinas, LLC",DUK,,250,603194,600,604044
+612,SC,5644,"Edisto Electric Coop, Inc",SC,,.,15540,.,15540
+648,SC,5929,"Fairfield Electric Coop, Inc",SC,,33071,.,.,33071
+744,SC,6709,Easley Combined Utility System,DUK,,19,15998,2,16019
+769,SC,6894,City of Gaffney - (SC),DUK,,104,6094,.,6198
+790,SC,7128,City of Georgetown - (SC),SC,Y,.,4172,.,4172
+848,SC,7646,Greenwood CPW,DUK,,8231,2237,1208,11676
+851,SC,7654,Greer Commission of Public Wks,DUK,,188,23004,.,23192
+912,SC,8333,Haywood Electric Member Corp,DUK,,.,10,.,10
+958,SC,8786,Horry Electric Coop Inc,SC,,.,91545,.,91545
+1158,SC,10768,"Laurens Electric Coop, Inc",DUK,,.,59221,.,59221
+1189,SC,11019,Little River Electric Coop Inc,DUK,Y,.,13120,.,13120
+1203,SC,11118,Lockhart Power Co,DUK,,4961,.,.,4961
+1242,SC,11355,"Lynches River Elec Coop, Inc",SC,,2300,19477,0,21777
+1338,SC,12462,Mid-Carolina Electric Coop Inc,SC,,.,57067,.,57067
+1485,SC,13523,City of Newberry - (SC),DUK,Y,4500,.,.,4500
+1486,SC,13524,"Newberry Electric Coop, Inc",SC,,13281,.,1,13282
+1603,SC,14164,City of Orangeburg - (SC),SCEG,,0,20682,0,20682
+1607,SC,14175,"Tri-County Electric Coop, Inc (SC)",SC,,17670,.,.,17670
+1647,SC,14398,Palmetto Electric Coop Inc,SC,,0,69848,0,69848
+1770,SC,15433,Town of Prosperity - (SC),DUK,Y,706,.,.,706
+1828,SC,16195,City of Rock Hill - (SC),DUK,,.,36785,1,36786
+1876,SC,16606,"Santee Electric Coop, Inc",SC,,35356,.,.,35356
+1918,SC,16921,City of Seneca - (SC),DUK,Y,6058,.,.,6058
+1976,SC,17539,"Dominion Energy South Carolina, Inc",SCEG,,2729,709248,702,712679
+1978,SC,17543,South Carolina Public Service Authority,SC,,0,189258,51,189309
+2221,SC,19431,City of Union - (SC),DUK,Y,5893,.,.,5893
+2362,SC,20490,City of Westminster - (SC),DUK,Y,8,1524,.,1532
+2411,SC,21002,York Electric Coop Inc,DUK,,571,65814,.,66385
+2431,SC,21526,City of Laurens - (SC),DUK,Y,1437,3149,.,4586
+2691,SC,66073,MPD Electric Cooperative,SC,,.,32130,.,32130
+2731,SC,99999,Adjustment 2025,,,.,.,11104,11104
+87,SD,831,City of Arlington - (SD),SWPP,Y,.,312,.,312
+105,SD,1004,City of Aurora - (SD),SWPP,Y,547,.,.,547
+114,SD,1080,City of Badger - (SD),MISO,Y,.,71,.,71
+170,SD,1601,City of Beresford,SWPP,Y,.,1005,.,1005
+192,SD,1769,"Black Hills Electric Coop, Inc",SWPP,,.,9415,.,9415
+217,SD,1898,"Bon Homme Yankton El Assn, Inc",SWPP,Y,3505,.,.,3505
+256,SD,2285,City of Brookings - (SD),WACM,,0,10680,2,10682
+288,SD,2655,"Butte Electric Coop, Inc",WACM,Y,.,6147,.,6147
+308,SD,2986,"Cam Wal Electric Coop, Inc",SWPP,Y,2272,.,.,2272
+340,SD,3236,"Central Electric Coop, Inc - (SD)",WACM,,6515,.,.,6515
+359,SD,3315,"Charles Mix Electric Assn, Inc",SWPP,Y,2288,.,.,2288
+376,SD,3435,"Cherry-Todd Electric Coop, Inc",SWPP,Y,.,3479,.,3479
+410,SD,3716,Clay-Union Electric Corp,SWPP,Y,3350,.,.,3350
+414,SD,3735,City of Colman - (SD),SWPP,Y,356,.,.,356
+435,SD,3850,"Codington-Clark Elec Coop, Inc",SWPP,Y,.,5387,.,5387
+533,SD,4720,Dakota Energy Coop Inc,WACM,,.,3231,.,3231
+575,SD,5328,"Douglas Electric Coop, Inc",SWPP,Y,728,.,.,728
+626,SD,5771,City of Elk Point,SWPP,Y,851,.,.,851
+697,SD,6272,"FEM Electric Assn, Inc",SWPP,Y,0,1836,.,1836
+707,SD,6390,City of Flandreau,MISO,Y,.,1428,.,1428
+735,SD,6615,City of Fort Pierre - (SD),SWPP,Y,.,.,.,0
+827,SD,7484,"Grand Electric Coop, Inc",SWPP,Y,.,5020,.,5020
+855,SD,7712,City of Groton - (SD),SWPP,Y,.,636,.,636
+871,SD,7870,H-D Electric Coop Inc,SWPP,Y,.,3046,.,3046
+977,SD,8919,City of Howard - (SD),MISO,Y,524,.,.,524
+1091,SD,10329,"Kingsbury Electric Coop, Inc",SWPP,Y,.,1149,.,1149
+1118,SD,10558,"LaCreek Electric Assn, Inc",WACM,Y,.,5724,.,5724
+1142,SD,10632,"Lake Region Electric Assn, Inc - (SD)",WACM,Y,.,2902,.,2902
+1250,SD,11475,City of Madison - (SD),MISO,,.,.,2818,2818
+1306,SD,12199,Montana-Dakota Utilities Co,MISO,,6348,.,.,6348
+1326,SD,12341,MidAmerican Energy Co,MISO,,4306,.,.,4306
+1397,SD,12915,Moreau-Grand Electric Coop Inc,SWPP,Y,.,6150,.,6150
+1451,SD,13337,Nebraska Public Power District,SWPP,,0,1101,0,1101
+1513,SD,13685,"Niobrara Electric Assn, Inc",WACM,Y,8,.,.,8
+1531,SD,13750,"Northern Electric Coop, Inc",SWPP,,.,5864,.,5864
+1543,SD,13781,Northern States Power Co - Minnesota,MISO,,50,95510,.,95560
+1550,SD,13809,NorthWestern Energy - (SD),SWPP,,.,52105,11,52116
+1561,SD,13853,Oahe Electric Coop Inc,SWPP,,2335,.,.,2335
+1621,SD,14232,Otter Tail Power Co,MISO,,12,12622,12,12646
+1661,SD,14489,City of Parker - (SD),SWPP,Y,.,513,.,513
+1708,SD,15040,City of Pierre - (SD),SWPP,,.,6183,.,6183
+1724,SD,15134,City of Plankinton - (SD),SWPP,Y,0,393,.,393
+1845,SD,16286,Rosebud Electric Coop Inc,SWPP,,.,4911,.,4911
+1957,SD,17265,City of Sioux Falls - (SD),MISO,Y,.,1989,.,1989
+1959,SD,17267,Sioux Valley SW Elec Coop,SWPP,,.,22989,.,22989
+1993,SD,17593,"Southeast Electric Coop, Inc",SWPP,Y,0,24,.,24
+2167,SD,19060,"Traverse Electric Coop, Inc",SWPP,Y,.,1494,.,1494
+2209,SD,19293,Southeastern Electric Coop Inc - (SD),SWPP,,.,27998,.,27998
+2216,SD,19333,City of Tyndall - (SD),SWPP,Y,497,.,.,497
+2231,SD,19493,Union County Electric Coop Inc,SWPP,Y,.,1371,.,1371
+2238,SD,19545,"Black Hills Power, Inc.",WACM,,.,67608,.,67608
+2255,SD,19788,City of Vermillion - (SD),SWPP,Y,.,4331,.,4331
+2273,SD,19896,City of Volga - (SD),SWPP,,1094,.,.,1094
+2309,SD,20187,Watertown Municipal Utilities,SWPP,,11856,.,.,11856
+2337,SD,20359,City of Wessington Springs,SWPP,Y,0,501,.,501
+2339,SD,20368,West Central Electric Coop Inc - (SD),SWPP,Y,.,5448,.,5448
+2350,SD,20401,West River Electric Assn Inc,SWPP,,.,18975,.,18975
+2353,SD,20422,Whetstone Valley Elec Coop Inc,SWPP,Y,.,3257,.,3257
+2387,SD,20823,Winner Municipal Utility,SWPP,Y,0,1419,.,1419
+2460,SD,26120,Town of Langford- (SD),SWPP,Y,165,.,.,165
+2478,SD,27000,WAPA-- Western Area Power Administration,WACM,,0,0,0,0
+2604,SD,58139,Town of Pickstown - (SD),SWPP,Y,.,172,.,172
+2732,SD,99999,Adjustment 2025,,,.,.,8733,8733
+58,TN,577,City of Alcoa Utilities,TVA,,0,28498,0,28498
+73,TN,727,Appalachian Electric Coop,TVA,,0,44280,0,44280
+97,TN,947,Athens Utility Board,TVA,,0,4769,6992,11761
+164,TN,1578,Benton County,TVA,,0,8750,0,8750
+219,TN,1936,Bolivar Energy Authority,TVA,,0,8913,0,8913
+250,TN,2247,City of Bristol - (TN),TVA,,0,22162,7919,30081
+263,TN,2411,City of Brownsville,TVA,,0,4076,0,4076
+303,TN,2960,"Caney Fork Electric Coop, Inc",TVA,,0,29863,0,29863
+316,TN,3075,Carroll County - (TN),TVA,,0,12363,0,12363
+370,TN,3408,City of Chattanooga - (TN),TVA,,0,164779,135,164914
+406,TN,3704,City of Clarksville - (TN),TVA,,0,77509,0,77509
+420,TN,3758,City of Cleveland - (TN),TVA,,0,29714,26,29740
+426,TN,3812,City of Clinton - (TN),TVA,,0,26320,0,26320
+436,TN,3855,Columbia Power System - (TN),TVA,,0,32032,0,32032
+481,TN,4294,City of Cookeville - (TN),TVA,,0,7525,8657,16182
+503,TN,4437,City of Covington - (TN),TVA,,0,0,3745,3745
+523,TN,4622,"Cumberland Valley Electric, Inc.",PJM,,.,76,.,76
+524,TN,4624,Cumberland Elec Member Corp,TVA,,0,101734,0,101734
+545,TN,4920,City of Dayton - (TN),TVA,,0,9149,0,9149
+565,TN,5148,City of Dickson,TVA,,0,31000,0,31000
+583,TN,5399,Duck River Elec Member Corp,TVA,,0,71219,123,71342
+594,TN,5509,City of Dyersburg,TVA,,0,9495,0,9495
+625,TN,5763,City of Elizabethton - (TN),TVA,,0,23433,0,23433
+653,TN,5961,Town of Erwin - (TN),TVA,,0,7669,0,7669
+657,TN,6008,City of Etowah,TVA,,0,4466,0,4466
+693,TN,6234,City of Fayetteville,TVA,,0,16729,0,16729
+730,TN,6608,Fort Loudoun Electric Coop,TVA,,0,30743,0,30743
+764,TN,6784,French Broad Elec Member Corp,TVA,,.,1002,1,1003
+772,TN,6923,City of Gallatin - (TN),TVA,,1752,21992,0,23744
+797,TN,7174,Gibson Electric Members Corp,TVA,,.,29483,.,29483
+842,TN,7625,City of Greeneville - (TN),TVA,,32686,0,0,32686
+887,TN,8147,City of Harriman - (TN),TVA,,0,9375,0,9375
+954,TN,8764,"Holston Electric Coop, Inc",TVA,,0,25947,0,25947
+983,TN,9023,City of Humboldt,TVA,,0,3535,0,3535
+1027,TN,9612,City of Jackson - (TN),TVA,,0,32264,0,32264
+1043,TN,9697,City of Jellico,TVA,,.,1621,.,1621
+1050,TN,9777,Johnson City - (TN),TVA,,0,73210,0,73210
+1093,TN,10331,Kingsport Power Co,PJM,,23,43678,0,43701
+1101,TN,10421,Knoxville Utilities Board,TVA,,1,198070,913,198984
+1123,TN,10579,City of LaFollette,TVA,,0,20083,0,20083
+1164,TN,10799,City of Lawrenceburg,TVA,,0,18239,0,18239
+1174,TN,10906,City of Lenoir - (TN),TVA,,.,63379,.,63379
+1177,TN,10960,City of Lewisburg - (TN),TVA,,0,5046,0,5046
+1182,TN,10968,City of Lexington - (TN),TVA,,0,17991,0,17991
+1221,TN,11222,Loudon Utilities Board,TVA,,0,12846,0,12846
+1284,TN,11789,Maryville Utilities,TVA,,1823,17654,8,19485
+1302,TN,12186,McMinnville Electric System,TVA,,0,6757,1,6758
+1316,TN,12293,City of Memphis - (TN),TVA,,0,363807,20334,384141
+1323,TN,12330,Meriwether Lewis Electric Coop,TVA,,0,30485,0,30485
+1340,TN,12470,Middle Tennessee E M C,TVA,,0,309969,1551,311520
+1349,TN,12532,City of Milan - (TN),TVA,,0,6908,0,6908
+1403,TN,12988,City of Morristown - (TN),TVA,,0,13571,0,13571
+1407,TN,13027,"Mountain Electric Coop, Inc",TVA,,0,12388,0,12388
+1415,TN,13039,City of Mt Pleasant - (TN),TVA,,0,3538,0,3538
+1437,TN,13216,Nashville Electric Service,TVA,,64,424744,0,424808
+1465,TN,13437,City of Newbern,TVA,,0,90,1410,1500
+1489,TN,13550,City of Newport - (TN),TVA,,0,20487,0,20487
+1565,TN,13933,City of Oak Ridge,TVA,,.,.,15586,15586
+1656,TN,14455,City of Paris - (TN),TVA,,0,16316,0,16316
+1704,TN,15016,Pickwick Electric Coop,TVA,,0,16595,0,16595
+1726,TN,15141,Plateau Electric Cooperative,TVA,,0,14323,0,14323
+1745,TN,15293,Powell Valley Electric Coop,TVA,,0,21215,0,21215
+1780,TN,15507,City of Pulaski - (TN),TVA,,0,12496,0,12496
+1838,TN,16223,City of Rockwood - (TN),TVA,,0,12100,0,12100
+1920,TN,16930,Sequachee Valley Electric Coop,TVA,,0,33315,0,33315
+1922,TN,16949,Sevier County Electric System,TVA,,0,36001,0,36001
+1939,TN,17047,City of Shelbyville - (TN),TVA,,0,9877,0,9877
+1968,TN,17452,City of Smithville - (TN),TVA,,0,2487,0,2487
+1985,TN,17564,South Kentucky Rural E C C,PJM,,.,148,.,148
+2016,TN,17694,Southwest Tennessee E M C,TVA,,0,43847,0,43847
+2027,TN,17740,City of Sparta,TVA,,0,2270,0,2270
+2036,TN,17829,City of Springfield - (TN),TVA,,103,6535,1058,7696
+2108,TN,18384,City of Sweetwater,TVA,,0,0,7584,7584
+2136,TN,18642,Tennessee Valley Authority,TVA,,.,.,.,0
+2137,TN,18643,Tennessee Valley Electric Coop,TVA,,0,16919,0,16919
+2173,TN,19149,City of Trenton - (TN),TVA,,0,1959,0,1959
+2177,TN,19154,Tri-State Electric Member Corp,TVA,,2834,0,0,2834
+2191,TN,19162,Tri-County Elec Member Corp (TN),TVA,,0,25085,0,25085
+2204,TN,19266,Tullahoma Board-Public Utils,TVA,,0,9324,0,9324
+2220,TN,19430,City of Union City,TVA,,.,5198,.,5198
+2242,TN,19574,Upper Cumberland E M C,TVA,,0,45862,0,45862
+2274,TN,19898,Volunteer Electric Coop,TVA,,0,105248,0,105248
+2324,TN,20228,Weakley County Mun Elec Sys,TVA,,0,15300,23,15323
+2383,TN,20793,City of Winchester - (TN),TVA,,0,0,5311,5311
+2485,TN,27222,City of Ripley - (TN),TVA,,0,5114,0,5114
+2508,TN,40166,"Chickasaw Electric Coop, Inc",TVA,,0,19723,0,19723
+2520,TN,40236,"Forked Deer Electric Coop, Inc",TVA,,0,8409,0,8409
+107,TX,1015,Austin Energy,ERCO,,0,522446,0,522446
+119,TX,1169,Bailey County Elec Coop Assn,SWPP,,.,3341,.,3341
+122,TX,1175,"Bandera Electric Coop, Inc",ERCO,,.,35906,.,35906
+133,TX,1273,"Bartlett Electric Coop, Inc",ERCO,,.,12402,.,12402
+137,TX,1287,City of Bartlett - (TX),ERCO,Y,.,640,.,640
+141,TX,1324,City of Bastrop - (TX),ERCO,Y,.,2224,.,2224
+156,TX,1519,City of Bellville - (TX),ERCO,Y,.,2678,.,2678
+169,TX,1591,"Big Country Electric Coop, Inc",ERCO,,.,9533,.,9533
+215,TX,1892,"Bluebonnet Electric Coop, Inc",ERCO,,110122,8908,.,119030
+218,TX,1913,City of Boerne,ERCO,Y,0,5187,.,5187
+228,TX,2049,"Bowie-Cass Electric Coop, Inc",SWPP,,34727,.,.,34727
+229,TX,2050,City of Bowie - (TX),ERCO,Y,.,2448,.,2448
+235,TX,2135,City of Brady - (TX),ERCO,Y,24,2399,.,2423
+241,TX,2194,City of Brenham - (TX),ERCO,,6163,.,.,6163
+244,TX,2210,City of Bridgeport - (TX),ERCO,Y,.,1929,.,1929
+262,TX,2409,Brownsville Public Utilities Board,ERCO,,8925,29553,13058,51536
+267,TX,2442,City of Bryan - (TX),ERCO,,.,62535,.,62535
+277,TX,2559,City of Burnet - (TX),ERCO,Y,0,2616,.,2616
+330,TX,3168,City of Castroville - (TX),ERCO,Y,0,1341,.,1341
+351,TX,3278,AEP Texas Central Company,ERCO,,10,792002,61,792073
+352,TX,3282,"Central Texas Elec Coop, Inc",ERCO,,.,40305,.,40305
+382,TX,3470,Cherokee County Elec Coop Assn - (TX),ERCO,,.,22613,.,22613
+444,TX,3938,"Coleman County Elec Coop, Inc",ERCO,Y,.,7757,.,7757
+446,TX,3940,City of College Station - (TX),ERCO,,.,41786,.,41786
+468,TX,4146,Concho Valley Elec Coop Inc,ERCO,,0,12230,3,12233
+478,TX,4262,Cooke County Elec Coop Assn,ERCO,,0,16192,0,16192
+482,TX,4295,Comanche County Elec Coop Assn,ERCO,,.,7487,.,7487
+518,TX,4610,City of Cuero - (TX),ERCO,Y,.,3382,.,3382
+547,TX,4939,"Deaf Smith Electric Coop, Inc",SWPP,,.,5368,.,5368
+550,TX,4975,Deep East Texas Elec Coop Inc,MISO,,0,40518,.,40518
+557,TX,5063,City of Denton - (TX),ERCO,,.,63747,10,63757
+560,TX,5078,"Denton County Elec Coop, Inc",ERCO,,.,310726,79,310805
+618,TX,5701,El Paso Electric Co,EPE,,1671,354037,19,355727
+623,TX,5744,City of Electra - (TX),SWPP,Y,.,1008,.,1008
+678,TX,6173,Fannin County Electric Coop,ERCO,,.,11962,.,11962
+682,TX,6182,"Farmers Electric Coop, Inc - (TX)",ERCO,,.,91036,47,91083
+683,TX,6183,"Fayette Electric Coop, Inc",ERCO,,14439,.,.,14439
+687,TX,6203,City of Farmersville - (TX),ERCO,Y,.,1322,.,1322
+714,TX,6427,City of Floresville,ERCO,,.,16139,10,16149
+733,TX,6611,Fort Belknap Electric Coop Inc,ERCO,Y,4747,.,.,4747
+754,TX,6758,City of Fredericksburg - (TX),ERCO,Y,.,4682,.,4682
+780,TX,6958,City of Garland - (TX),ERCO,,70627,.,.,70627
+791,TX,7129,City of Georgetown - (TX),ERCO,,5,31649,.,31654
+798,TX,7184,City of Giddings - (TX),ERCO,Y,2200,.,.,2200
+816,TX,7368,City of Goldthwaite - (TX),ERCO,Y,958,.,.,958
+817,TX,7370,City of Gonzales - (TX),ERCO,Y,4,2392,.,2396
+824,TX,7480,City of Granbury - (TX),ERCO,Y,5,2911,.,2916
+835,TX,7559,"Grayson-Collin Elec Coop, Inc",ERCO,,108,97842,.,97950
+836,TX,7561,"Greenbelt Electric Coop, Inc",ERCO,,.,3929,.,3929
+846,TX,7634,City of Greenville - (TX),ERCO,,0,13037,3080,16117
+864,TX,7752,Guadalupe Valley Elec Coop Inc,ERCO,,.,95358,.,95358
+876,TX,7958,City of Hallettsville - (TX),ERCO,Y,1197,.,.,1197
+879,TX,7979,Hamilton County Elec Coop Assn,ERCO,,.,19876,.,19876
+890,TX,8183,Harmon Electric Assn Inc,SWPP,Y,326,.,.,326
+917,TX,8432,City of Hemphill - (TX),MISO,Y,0,526,.,526
+918,TX,8435,City of Hempstead - (TX),ERCO,Y,0,2293,.,2293
+938,TX,8620,"HILCO Electric Cooperative, Inc.",ERCO,,27850,.,.,27850
+963,TX,8801,City of Hondo - (TX),ERCO,Y,.,2321,.,2321
+974,TX,8898,Houston County Elec Coop Inc,ERCO,,.,21761,.,21761
+975,TX,8901,CenterPoint Energy,ERCO,,0,2544733,147,2544880
+1012,TX,9422,J-A-C Electric Coop Inc,ERCO,Y,4898,.,.,4898
+1021,TX,9590,"Jackson Electric Coop, Inc - (TX)",ERCO,,.,15670,.,15670
+1034,TX,9664,City of Jasper - (TX),MISO,Y,4111,.,.,4111
+1038,TX,9668,"Jasper-Newton Elec Coop, Inc",MISO,,.,21316,.,21316
+1063,TX,10009,Karnes Electric Coop Inc,ERCO,,.,13599,.,13599
+1095,TX,10359,Kirbyville Light & Power Co,MISO,Y,900,.,.,900
+1111,TX,10532,City of La Grange - (TX),ERCO,Y,0,2422,.,2422
+1139,TX,10625,"Lamb County Electric Coop, Inc",SWPP,,.,2799,.,2799
+1144,TX,10649,Lamar County Elec Coop Assn,ERCO,,.,13121,.,13121
+1145,TX,10656,City of Lampasas - (TX),ERCO,Y,3972,.,.,3972
+1168,TX,10817,"Lea County Electric Coop, Inc - (NM)",SWPP,,2206,.,.,2206
+1185,TX,10982,City of Liberty - (TX),MISO,Y,.,2841,.,2841
+1187,TX,11014,"Lighthouse Electric Coop, Inc",ERCO,,0,3880,0,3880
+1201,TX,11097,City of Livingston - (TX),MISO,Y,0,2679,.,2679
+1202,TX,11103,City of Llano - (TX),ERCO,Y,310,1344,.,1654
+1204,TX,11119,City of Lockhart - (TX),ERCO,Y,40,5270,.,5310
+1235,TX,11292,City of Lubbock - (TX),ERCO,,.,94738,.,94738
+1237,TX,11316,City of Luling - (TX),ERCO,Y,.,2307,.,2307
+1243,TX,11364,"Lyntegar Electric Coop, Inc",SWPP,,.,9163,.,9163
+1257,TX,11501,Magic Valley Electric Coop Inc,ERCO,,.,129596,.,129596
+1314,TX,12268,"Medina Electric Coop, Inc",ERCO,,0,30778,.,30778
+1337,TX,12452,Mid-South Electric Coop Assn,ERCO,,.,37496,15,37511
+1448,TX,13332,"Navarro County Elec Coop, Inc",ERCO,,19023,.,6,19029
+1461,TX,13418,City of New Braunfels - (TX),ERCO,,5,57050,41,57096
+1533,TX,13757,North Plains Electric Coop Inc,SWPP,,3093,.,.,3093
+1557,TX,13830,Nueces Electric Cooperative,ERCO,,0,18506,0,18506
+1651,TX,14424,"Panola-Harrison Elec Coop, Inc",SWPP,,9448,.,25,9473
+1681,TX,14626,"Pedernales Electric Coop, Inc",ERCO,,.,420437,316,420753
+1812,TX,16057,"Rio Grande Electric Coop, Inc",ERCO,,.,9371,.,9371
+1815,TX,16063,"Rita Blanca Electric Coop, Inc",SWPP,,.,1166,.,1166
+1823,TX,16146,"Navasota Valley Elec Coop, Inc",ERCO,,.,19861,.,19861
+1857,TX,16461,"Rusk County Electric Coop, Inc",SWPP,,.,18253,.,18253
+1874,TX,16604,City of San Antonio - (TX),ERCO,,1063,985402,2166,988631
+1875,TX,16605,City of San Augustine - (TX),MISO,Y,.,.,.,0
+1880,TX,16613,Sam Houston Electric Coop Inc,MISO,,.,88424,.,88424
+1883,TX,16627,San Patricio Electric Coop Inc,ERCO,,.,10083,4,10087
+1887,TX,16638,"San Bernard Electric Coop, Inc",ERCO,,.,32557,.,32557
+1888,TX,16647,City of Sanger - (TX),ERCO,Y,7,2184,.,2191
+1900,TX,16765,City of Schulenburg - (TX),ERCO,Y,.,1777,.,1777
+1915,TX,16900,City of Seguin - (TX),ERCO,,.,8913,.,8913
+1926,TX,16961,City of Seymour - (TX),ERCO,Y,.,1311,.,1311
+1943,TX,17101,City of Shiner - (TX),ERCO,Y,.,1238,.,1238
+1969,TX,17453,City of Smithville - (TX),ERCO,Y,.,1997,.,1997
+1982,TX,17561,South Plains Electric Coop Inc,ERCO,,5223,.,.,5223
+1983,TX,17561,South Plains Electric Coop Inc,SWPP,,53503,.,.,53503
+2009,TX,17671,Southwest Arkansas E C C,MISO,,0,1094,0,1094
+2011,TX,17681,Southwest Rural Elec Assn Inc,SWPP,Y,.,2339,.,2339
+2015,TX,17693,"Southwest Texas Elec Coop, Inc",ERCO,,5934,.,.,5934
+2020,TX,17698,Southwestern Electric Power Co,SWPP,,68,158160,17,158245
+2023,TX,17715,Southwestern Electric Coop Inc - (NM),PNM,,11,.,.,11
+2025,TX,17718,Southwestern Public Service Co,SWPP,,50,220987,1816,222853
+2078,TX,18199,"Swisher Electric Coop, Inc",SWPP,Y,.,3402,.,3402
+2159,TX,18976,Trinity Valley Elec Coop Inc,ERCO,,.,80494,67,80561
+2183,TX,19159,"Tri-County Electric Coop, Inc (TX)",ERCO,,.,122837,47,122884
+2188,TX,19160,"Tri-County Electric Coop, Inc (OK)",SWPP,,.,220,.,220
+2203,TX,19264,City of Tulia,SWPP,Y,1667,.,.,1667
+2230,TX,19490,United Electric Coop Service Inc - (TX),ERCO,,.,91268,30,91298
+2244,TX,19579,Upshur Rural Elec Coop Corp,SWPP,,5,44966,.,44971
+2260,TX,19806,"Victoria Electric Coop, Inc",ERCO,,0,21702,14,21716
+2325,TX,20230,Weatherford Mun Utility System,ERCO,,.,14661,.,14661
+2331,TX,20331,City of Weimar - (TX),ERCO,Y,629,.,.,629
+2351,TX,20404,AEP Texas North Company,ERCO,,5,158212,22,158239
+2357,TX,20472,"Wharton County Elec Coop, Inc",ERCO,,5601,.,.,5601
+2372,TX,20588,City of Whitesboro - (TX),ERCO,Y,.,1875,.,1875
+2402,TX,20927,"Wood County Electric Coop, Inc",SWPP,,22,36151,.,36173
+2404,TX,20948,Wise Electric Coop Inc,ERCO,,20677,.,5,20682
+2424,TX,21108,City of Yoakum - (TX),ERCO,Y,2674,2624,.,5298
+2488,TX,27369,Taylor Electric Coop Inc - (TX),ERCO,,.,19215,.,19215
+2492,TX,28604,Kerrville Public Utility Board,ERCO,,.,20232,51,20283
+2493,TX,28978,City of San Marcos - (TX),ERCO,,0,22362,.,22362
+2504,TX,40051,Texas-New Mexico Power Co,ERCO,,.,241013,86,241099
+2539,TX,44372,Oncor Electric Delivery Company LLC,ERCO,,.,3572625,563,3573188
+2545,TX,55937,Entergy Texas Inc.,MISO,,136,481836,5009,486981
+2548,TX,55982,Heart of Texas Electric Coop,ERCO,,.,18476,.,18476
+2598,TX,58113,"Texas A&M, Utilities & Energy Services",ERCO,Y,2,.,.,2
+2733,TX,99999,Adjustment 2025,,,.,.,25970,25970
+152,UT,1434,Beaver City Corporation,PACE,Y,.,1534,.,1534
+202,UT,1839,City of Blanding - (UT),PACE,Y,1145,290,.,1435
+227,UT,2010,City of Bountiful - (UT),PACE,,15762,0,.,15762
+247,UT,2215,"Bridger Valley Elec Assn, Inc",WACM,Y,.,1953,.,1953
+249,UT,2220,Brigham City Corporation,PACE,Y,7845,.,.,7845
+643,UT,5862,"Empire Electric Assn, Inc",WACM,,.,950,.,950
+650,UT,5932,City of Ephraim - (UT),PACE,Y,.,2391,.,2391
+672,UT,6154,Fairview City Corporation,PACE,Y,883,.,.,883
+701,UT,6316,Fillmore City Corporation,PACE,Y,.,1067,.,1067
+779,UT,6957,"Garkane Energy Coop, Inc",WACM,,11895,.,.,11895
+914,UT,8366,Heber Light & Power Company,PACE,,.,13903,.,13903
+915,UT,8428,City of Helper - (UT),PACE,Y,632,303,.,935
+989,UT,9128,Hurricane City Power - (UT),PACE,Y,8773,.,.,8773
+991,UT,9163,Hyrum City Corporation,PACE,Y,.,4180,.,4180
+1070,UT,10063,Kaysville City Corporation,PACE,Y,.,9971,.,9971
+1173,UT,10879,Lehi City Corporation,PACE,,18618,12534,1,31153
+1184,UT,10978,Levan Town Corporation - (UT),PACE,Y,380,.,.,380
+1208,UT,11135,City of Logan - (UT),PACE,,0,19879,0,19879
+1266,UT,11588,City of Manti - (UT),PACE,Y,.,1383,.,1383
+1378,UT,12797,City of Monroe - (UT),PACE,Y,1159,.,.,1159
+1390,UT,12866,Moon Lake Electric Assn Inc,WACM,,334,13107,.,13441
+1400,UT,12928,Morgan City - (UT),PACE,Y,1388,544,.,1932
+1413,UT,13037,City of Mt Pleasant - (UT),PACE,Y,.,2483,.,2483
+1423,UT,13073,"Mt Wheeler Power, Inc",NEVP,,212,.,.,212
+1425,UT,13137,City of Murray - (UT),PACE,,6020,11704,.,17724
+1445,UT,13314,Navajo Tribal Utility Authority,PACE,,.,1807,.,1807
+1457,UT,13388,Nephi City Corporation,PACE,Y,0,2687,.,2687
+1612,UT,14198,Price Municipal Corporation,PACE,Y,4303,.,.,4303
+1640,UT,14354,PacifiCorp,PACE,,23354,955300,451,979105
+1664,UT,14512,Parowan City Corporation,PACE,Y,0,1617,.,1617
+1675,UT,14600,Payson City Corporation,PACE,Y,3912,5158,.,9070
+1771,UT,15444,Provo City Corp,PACE,,.,36032,.,36032
+1866,UT,16557,Salem City Corporation - (UT),PACE,Y,3010,1422,.,4432
+1889,UT,16648,City of Santa Clara - (UT),PACE,Y,.,3540,.,3540
+2026,UT,17732,Spanish Fork City Corporation,PACE,,0,16588,0,16588
+2042,UT,17844,Spring City Corporation,PACE,Y,662,.,.,662
+2043,UT,17845,City of Springville - (UT),PACE,,2480,9621,0,12101
+2050,UT,17874,City of St George - (UT),PACE,,28681,.,.,28681
+2081,UT,18206,Strawberry Electric Serv Dist,PACE,,3637,0,3,3640
+2293,UT,20135,City of Washington - (UT),PACE,Y,11590,.,.,11590
+2333,UT,20332,Wells Rural Electric Co,NEVP,,639,.,.,639
+2443,UT,22814,Raft Rural Elec Coop Inc,BPAT,,.,386,.,386
+2479,UT,27000,WAPA-- Western Area Power Administration,WALC,,0,0,0,0
+2507,UT,40165,"Dixie Escalante R E A, Inc",PACE,,.,28410,.,28410
+2533,UT,40433,City of Enterprise - (UT),PACE,Y,775,.,.,775
+2734,UT,99999,Adjustment 2025,,,.,.,3537,3537
+6,VA,84,A & N Electric Coop,PJM,,0,33035,0,33035
+74,VA,733,Appalachian Power Co,PJM,,75,470020,212,470307
+113,VA,1062,BARC Electric Coop Inc,PJM,Y,9,12377,.,12386
+154,VA,1456,Town of Bedford - (VA),PJM,Y,6091,.,.,6091
+196,VA,1795,Town of Blackstone - (VA),PJM,Y,1795,.,.,1795
+251,VA,2248,Bristol Virginia Utilities,TVA,,0,13655,0,13655
+354,VA,3291,Central Virginia Electric Coop,PJM,,35353,.,.,35353
+467,VA,4117,Community Electric Coop,PJM,Y,0,10026,.,10026
+506,VA,4471,Craig-Botetourt Electric Coop,PJM,Y,.,6581,.,6581
+521,VA,4619,Town of Culpeper- (VA),PJM,Y,5226,.,.,5226
+538,VA,4794,City of Danville - (VA),PJM,,.,38224,2,38226
+630,VA,5794,Town of Elkton,PJM,Y,938,.,.,938
+747,VA,6715,City of Franklin - (VA),PJM,Y,.,4954,.,4954
+892,VA,8198,City of Harrisonburg - (VA),PJM,,.,18127,6,18133
+1079,VA,10171,Kentucky Utilities Co,LGEE,,43,22099,832,22974
+1261,VA,11560,City of Manassas - (VA),PJM,,.,14130,4,14134
+1282,VA,11770,City of Martinsville - (VA),PJM,Y,.,6619,.,6619
+1312,VA,12260,Mecklenburg Electric Cooperative,PJM,,.,30077,.,30077
+1500,VA,13640,Northern Virginia Elec Coop,PJM,,99472,90273,53,189798
+1537,VA,13762,"Northern Neck Elec Coop, Inc",PJM,,.,18197,2,18199
+1746,VA,15293,Powell Valley Electric Coop,TVA,,0,6571,0,6571
+1768,VA,15410,Prince George Electric Coop,PJM,,.,10917,.,10917
+1783,VA,15619,City of Radford - (VA),PJM,Y,6708,.,.,6708
+1808,VA,15982,Town of Richlands - (VA),PJM,Y,2616,.,.,2616
+1867,VA,16558,City of Salem - (VA),PJM,,.,11426,.,11426
+1940,VA,17066,Shenandoah Valley Elec Coop,PJM,,27,86629,.,86656
+2270,VA,19876,Virginia Electric & Power Co,PJM,,5038,2407848,47,2412933
+2271,VA,19882,Virginia Tech Electric Service,PJM,,3325,0,2425,5750
+2429,VA,21244,"Southside Electric Coop, Inc",PJM,,.,57305,.,57305
+2519,VA,40228,Rappahannock Electric Coop,PJM,,.,165229,23,165252
+2735,VA,99999,Adjustment 2025,,,.,.,8651,8651
+275,VT,2548,City of Burlington Electric - (VT),ISNE,,359,17338,73,17770
+840,VT,7601,Green Mountain Power Corp,ISNE,,.,234533,7313,241846
+2106,VT,18371,Village of Swanton - (VT),ISNE,Y,.,3362,.,3362
+2257,VT,19791,"Vermont Electric Cooperative, Inc",ISNE,,35913,.,106,36019
+2301,VT,20151,Washington Electric Coop - (VT),ISNE,Y,.,11526,.,11526
+2487,VT,27316,Town of Stowe - (VT),ISNE,Y,.,3826,.,3826
+2736,VT,99999,Adjustment 2025,,,.,.,25826,25826
+165,WA,1579,PUD No 1 of Benton County,BPAT,,.,50835,.,50835
+175,WA,1625,Benton Rural Electric Assn,BPAT,,.,10,13854,13864
+185,WA,1723,"Big Bend Electric Coop, Inc",BPAT,,0,6365,0,6365
+188,WA,1738,Bonneville Power Administration,BPAT,,.,.,.,0
+198,WA,1818,City of Blaine - (WA),BPAT,Y,0,3423,.,3423
+356,WA,3295,City of Centralia - (WA),BPAT,,9118,.,.,9118
+371,WA,3413,PUD No 1 of Chelan County - (WA),CHPD,,336,42833,.,43169
+373,WA,3420,City of Cheney - (WA),AVA,Y,3100,3300,.,6400
+380,WA,3459,City of Chewelah,AVA,Y,1201,.,.,1201
+400,WA,3644,PUD No 1 of Clallam County,BPAT,,5623,24728,583,30934
+402,WA,3660,PUD No 1 of Clark County - (WA),BPAT,,223100,0,19,223119
+417,WA,3739,Clearwater Power Company,AVA,Y,.,906,.,906
+456,WA,4041,"Columbia Rural Elec Assn, Inc",BPAT,,.,4466,.,4466
+498,WA,4414,City of Coulee Dam - (WA),BPAT,Y,529,.,.,529
+504,WA,4442,PUD No 1 of Cowlitz County,BPAT,,0,49212,38,49250
+573,WA,5326,PUD No 1 of Douglas County - (WA),DOPD,,19958,.,.,19958
+633,WA,5832,Elmhurst Mutual Power & Light Co,BPAT,,11126,4412,.,15538
+669,WA,6149,City of Ellensburg - (WA),BPAT,,9308,.,.,9308
+700,WA,6297,PUD No 1 of Ferry County,BPAT,Y,0,3246,.,3246
+748,WA,6716,PUD No 1 of Franklin County,BPAT,,.,27692,46,27738
+833,WA,7548,PUD No 1 of Grays Harbor County,BPAT,,40535,.,.,40535
+945,WA,8699,Inland Power & Light Company,BPAT,,.,42271,80,42351
+1090,WA,10326,PUD No 1 of Kittitas County,BPAT,Y,4570,20,.,4590
+1099,WA,10393,PUD No 1 of Klickitat County,BPAT,,.,12035,38,12073
+1107,WA,10454,Kootenai Electric Cooperative,AVA,,.,98,.,98
+1140,WA,10627,Lakeview Light & Power,BPAT,,.,8341,.,8341
+1176,WA,10944,PUD No 1 of Lewis County - (WA),BPAT,,11,30426,101,30538
+1294,WA,11965,City of McCleary - (WA),BPAT,Y,1091,.,.,1091
+1355,WA,12616,City of Milton - (WA),BPAT,Y,99,3173,.,3272
+1372,WA,12744,Modern Electric Water Company,AVA,,.,9504,.,9504
+1456,WA,13387,"Nespelem Valley Elec Coop, Inc",BPAT,Y,1135,.,.,1135
+1536,WA,13758,"Northern Lights, Inc",BPAT,,18,0,.,18
+1580,WA,14012,"Ohop Mutual Light Company, Inc",BPAT,Y,1894,2997,.,4891
+1583,WA,14055,PUD No 1 of Okanogan County,DOPD,,.,18230,.,18230
+1588,WA,14074,"Okanogan County Elec Coop, Inc",BPAT,Y,3973,.,.,3973
+1605,WA,14170,Orcas Power & Light Coop,BPAT,,14034,.,.,14034
+1635,WA,14324,PUD No 2 of Pacific County,BPAT,,4706,2439,9393,16538
+1641,WA,14354,PacifiCorp,PACW,,116113,.,406,116519
+1663,WA,14505,Parkland Light & Water Company,BPAT,Y,3880,.,.,3880
+1680,WA,14624,PUD No 2 of Grant County - (WA),GCPD,,0,43153,7,43160
+1685,WA,14653,PUD No 1 of Pend Oreille County - (WA),AVA,,143,9066,.,9209
+1688,WA,14668,Peninsula Light Company,BPAT,,.,35595,.,35595
+1736,WA,15231,City of Port Angeles - (WA),BPAT,,.,.,9394,9394
+1753,WA,15327,PUD No 1 of Wahkiakum County,BPAT,Y,2397,.,.,2397
+1769,WA,15419,PUD No 3 of Mason County,BPAT,,0,34333,45,34378
+1779,WA,15500,Puget Sound Energy Inc,PSEI,,1310,1121044,2115,1124469
+1807,WA,15979,City of Richland - (WA),BPAT,,.,25475,.,25475
+1858,WA,16462,Town of Ruston - (WA),TPWR,Y,0,581,.,581
+1914,WA,16868,City of Seattle - (WA),SCL,,.,461423,3313,464736
+1960,WA,17279,PUD No 1 of Skamania Co,BPAT,Y,.,5763,.,5763
+1971,WA,17470,PUD No 1 of Snohomish County - (WA),BPAT,,1855,206199,141851,349905
+2095,WA,18282,City of Sumas - (WA),PSEI,Y,699,.,.,699
+2115,WA,18429,City of Tacoma - (WA),TPWR,,.,13521,166477,179998
+2120,WA,18448,Tanner Electric Coop,BPAT,Y,.,5238,.,5238
+2253,WA,19784,Vera Irrigation District #15,BPAT,,8022,4277,.,12299
+2306,WA,20169,Avista Corp,AVA,,54,236644,1820,238518
+2436,WA,22355,PUD No 1 of Mason County,BPAT,Y,5220,0,.,5220
+2537,WA,40456,PUD No 1 of Whatcom County,BPAT,,.,.,.,0
+2551,WA,56621,Yakama Power,BPAT,Y,.,1833,.,1833
+2606,WA,59013,PUD No 1 of Jefferson County,BPAT,,0,18019,396,18415
+2737,WA,99999,Adjustment 2025,,,.,.,6455,6455
+9,WI,108,Adams-Columbia Electric Coop,MISO,,.,36159,.,36159
+45,WI,307,Algoma Utility Comm,MISO,,1378,276,0,1654
+78,WI,765,City of Arcadia - (WI),MISO,Y,1412,.,.,1412
+81,WI,792,City of Argyle - (WI),MISO,Y,413,.,.,413
+126,WI,1181,Village of Bangor - (WI),MISO,Y,1428,.,.,1428
+132,WI,1251,Barron Electric Coop,MISO,,.,20744,.,20744
+134,WI,1278,City of Barron - (WI),MISO,Y,.,1512,.,1512
+147,WI,1367,"Bayfield Electric Coop, Inc",MISO,Y,.,10606,.,10606
+157,WI,1522,Village of Belmont - (WI),MISO,Y,497,.,.,497
+194,WI,1776,City of Black River Falls,MISO,,3,2322,3,2328
+204,WI,1866,Bloomer Electric & Water Co,MISO,Y,.,1810,.,1810
+224,WI,1997,City of Boscobel - (WI),MISO,,0,1453,0,1453
+254,WI,2273,Brodhead Water & Lighting Comm,MISO,,0,1541,0,1541
+328,WI,3156,Village of Cashton - (WI),MISO,Y,533,.,.,533
+334,WI,3208,Cedarburg Light & Water Comm,MISO,,9,6174,0,6183
+355,WI,3293,Central Wisconsin Elec Coop,MISO,Y,0,8113,.,8113
+388,WI,3498,Chippewa Valley Electric Coop,MISO,Y,.,7363,.,7363
+404,WI,3701,Clark Electric Coop - (WI),MISO,,.,9616,.,9616
+428,WI,3814,City of Clintonville - (WI),MISO,Y,2383,.,.,2383
+464,WI,4073,City of Columbus - (WI),MISO,,0,2483,1,2484
+476,WI,4247,Consolidated Water Power Co,MISO,,.,81,.,81
+493,WI,4369,City of Cornell,MISO,Y,588,.,.,588
+516,WI,4607,City of Cuba City,MISO,,1003,0,0,1003
+531,WI,4715,Dahlberg Light & Power Co,MISO,,.,.,11001,11001
+587,WI,5417,Dunn County Electric Coop,MISO,,.,9542,.,9542
+598,WI,5551,City of Eagle River - (WI),MISO,,0,1065,0,1065
+600,WI,5574,East Central Energy,MISO,,.,5200,1,5201
+611,WI,5632,Eau Claire Electric Coop,MISO,Y,.,13461,.,13461
+628,WI,5777,City of Elkhorn - (WI),MISO,Y,0,4301,.,4301
+635,WI,5834,City of Elroy - (WI),MISO,Y,669,0,.,669
+660,WI,6043,City of Evansville,MISO,,0,3520,0,3520
+698,WI,6274,City of Fennimore - (WI),MISO,Y,.,1280,.,1280
+712,WI,6424,Florence Utility Comm,MISO,,2,1489,0,1491
+852,WI,7665,Village of Gresham - (WI),MISO,Y,.,1057,.,1057
+897,WI,8212,Hartford Electric,MISO,,3,7021,0,7024
+934,WI,8574,"Jackson Electric Coop, Inc - (WI)",MISO,Y,.,9426,.,9426
+988,WI,9124,Hustisford Utilities,MISO,,0,1305,0,1305
+1041,WI,9690,Jefferson Utilities,MISO,,0,3564,259,3823
+1054,WI,9922,Jump River Electric Coop Inc,MISO,Y,.,9442,.,9442
+1055,WI,9936,Juneau Utility Comm,MISO,,0,968,0,968
+1068,WI,10056,City of Kaukauna (WI),MISO,,0,15043,0,15043
+1084,WI,10243,City of Kiel - (WI),MISO,Y,1857,.,.,1857
+1110,WI,10525,La Farge Municipal Electric Co - (WI),MISO,Y,450,.,.,450
+1130,WI,10605,Lake Mills Light & Water,MISO,,7,4103,38,4148
+1206,WI,11125,City of Lodi - (WI),MISO,,0,1498,0,1498
+1253,WI,11479,Madison Gas & Electric Co,MISO,,112585,40105,.,152690
+1263,WI,11571,Manitowoc Public Utilities,MISO,,.,16166,3,16169
+1280,WI,11740,City of Marshfield - (WI),MISO,,.,11997,.,11997
+1292,WI,11895,Village of Mazomanie - (WI),MISO,Y,860,.,.,860
+1313,WI,12265,City of Medford - (WI),MISO,Y,.,3269,.,3269
+1319,WI,12298,City of Menasha - (WI),MISO,,1484,7155,0,8639
+1412,WI,13036,Village of Mt. Horeb - (WI),MISO,,0,3727,4,3731
+1429,WI,13145,Village of Muscoda - (WI),MISO,,0,335,601,936
+1466,WI,13438,Village of New Glarus - (WI),MISO,,0,1091,9,1100
+1468,WI,13448,City of New Holstein - (WI),MISO,,7,2238,9,2254
+1469,WI,13466,City of New Lisbon (WI),MISO,Y,910,.,.,910
+1470,WI,13467,New London Electric&Water Util,MISO,,0,3702,0,3702
+1476,WI,13481,City of New Richmond,MISO,,5225,0,1,5226
+1518,WI,13697,North Central Power Co Inc,MISO,,.,.,5102,5102
+1540,WI,13780,Northern States Power Co,MISO,,5434,219694,.,225128
+1552,WI,13815,Northwestern Wisconsin Elec Co,MISO,,12883,.,133,13016
+1567,WI,13936,Oakdale Electric Coop,MISO,,0,17139,0,17139
+1572,WI,13963,Oconomowoc Utilities,MISO,,0,10591,0,10591
+1573,WI,13964,Oconto Electric Cooperative,MISO,Y,9771,.,.,9771
+1574,WI,13965,Oconto Falls Water & Light Comm,MISO,,0,1352,0,1352
+1655,WI,14451,Village of Pardeeville - (WI),MISO,Y,1020,.,.,1020
+1706,WI,15034,Pierce-Pepin Coop Services,MISO,Y,.,7466,.,7466
+1720,WI,15086,Pioneer Power and Light Co,MISO,,2013,.,8,2021
+1728,WI,15159,City of Plymouth - (WI),MISO,,0,7528,4,7532
+1751,WI,15312,Village of Prairie Du Sac - (WI),MISO,,0,1917,3,1920
+1758,WI,15344,Polk-Burnett Electric Coop,MISO,,.,25420,.,25420
+1762,WI,15356,Price Electric Coop Inc,MISO,Y,.,9215,.,9215
+1798,WI,15804,Reedsburg Utility Comm,MISO,,117,0,4859,4976
+1805,WI,15938,Rice Lake Utilities,MISO,Y,.,4977,.,4977
+1806,WI,15978,City of Richland Center - (WI),MISO,,795,1647,0,2442
+1809,WI,15983,Richland Electric Coop,MISO,Y,0,3697,.,3697
+1813,WI,16060,Riverland Energy Cooperative,MISO,,.,21511,24,21535
+1817,WI,16082,City of River Falls,MISO,,0,6970,0,6970
+1830,WI,16196,Rock Energy Cooperative,MISO,,7272,.,191,7463
+1894,WI,16680,Village of Sauk City - (WI),MISO,Y,1637,.,.,1637
+1896,WI,16740,Scenic Rivers Energy Coop,MISO,,.,13655,.,13655
+1929,WI,17011,Shawano Municipal Utilities,MISO,,4977,.,.,4977
+1930,WI,17028,City of Sheboygan Falls - (WI),MISO,Y,4964,.,.,4964
+1945,WI,17130,City of Shullsburg - (WI),MISO,Y,624,.,.,624
+1966,WI,17324,Slinger Utilities,MISO,,0,2830,0,2830
+2031,WI,17811,City of Spooner - (WI),MISO,Y,1500,.,.,1500
+2048,WI,17868,St Croix Electric Coop,MISO,Y,.,13076,.,13076
+2077,WI,18181,City of Stoughton - (WI),MISO,,8082,372,0,8454
+2086,WI,18249,City of Sturgeon Bay - (WI),MISO,,0,7875,2,7877
+2099,WI,18312,Sun Prairie Utilities,MISO,,16,16928,5,16949
+2102,WI,18336,Superior Water and Light Co,MISO,,.,13086,204,13290
+2107,WI,18383,Taylor Electric Coop - (WI),MISO,Y,.,4282,.,4282
+2170,WI,19114,Village of Trempealeau - (WI),MISO,Y,.,1162,.,1162
+2213,WI,19324,Two Rivers Water & Light,MISO,,3340,1608,961,5909
+2261,WI,19813,Vernon Electric Coop,MISO,Y,.,10910,.,10910
+2268,WI,19867,Village of Viola - (WI),MISO,Y,420,.,.,420
+2302,WI,20153,"Washington Island El Coop, Inc",MISO,Y,959,.,.,959
+2308,WI,20182,Waterloo Light & Water Comm,MISO,,1,1620,0,1621
+2314,WI,20211,Village of Waunakee - (WI),MISO,,0,6832,0,6832
+2316,WI,20213,Waupun Utilities,MISO,,0,3957,0,3957
+2355,WI,20434,City of Westby,MISO,,1056,0,0,1056
+2371,WI,20583,Whitehall Electric Utility,MISO,,0,782,0,782
+2394,WI,20844,Wisconsin Dells Electric Util,MISO,Y,1194,.,.,1194
+2395,WI,20847,Wisconsin Electric Power Co,MISO,,55,1075523,.,1075578
+2397,WI,20856,Wisconsin Power & Light Co,MISO,,0,442122,1805,443927
+2398,WI,20860,Wisconsin Public Service Corp,MISO,,1,420254,.,420255
+2399,WI,20862,Wisconsin Rapids W W & L Comm,MISO,,.,12347,.,12347
+2503,WI,40036,Westfield Electric Company,MISO,,576,.,.,576
+2738,WI,99999,Adjustment 2025,,,.,.,11114,11114
+75,WV,733,Appalachian Power Co,PJM,,25,350534,27,350586
+191,WV,1764,Black Diamond Power Co,PJM,,3243,.,.,3243
+507,WV,4471,Craig-Botetourt Electric Coop,PJM,Y,.,433,.,433
+891,WV,8192,"Harrison Rural Elec Assn, Inc",PJM,Y,.,6433,.,6433
+1377,WV,12796,Monongahela Power Co,PJM,,98155,0,242899,341054
+1473,WV,13471,City of New Martinsville - (WV),PJM,Y,1365,0,.,1365
+1741,WV,15263,The Potomac Edison Company,PJM,,34089,0,106581,140670
+2367,WV,20521,Wheeling Power Co,PJM,,.,34231,73,34304
+2739,WV,99999,Adjustment 2025,,,.,.,1323,1323
+150,WY,1417,"Beartooth Electric Coop, Inc",NWMT,Y,.,475,.,475
+180,WY,1675,Big Horn Rural Electric Co,WACM,Y,3270,.,.,3270
+182,WY,1683,"Big Horn County Elec Coop, Inc",NWMT,Y,.,281,.,281
+248,WY,2215,"Bridger Valley Elec Assn, Inc",WACM,Y,.,3778,.,3778
+309,WY,2998,"Carbon Power & Light, Inc",WACM,Y,.,5594,.,5594
+381,WY,3461,Cheyenne Light Fuel & Power,WACM,,.,44072,.,44072
+437,WY,3881,City of Cody,WACM,Y,6220,.,.,6220
+676,WY,6169,Fall River Rural Elec Coop Inc,BPAT,,.,347,.,347
+724,WY,6509,Town of Fort Laramie- (WY),WACM,Y,152,.,.,152
+777,WY,6950,Garland Light & Power Company,WACM,Y,2176,.,.,2176
+800,WY,7222,City of Gillette - (WY),WAUW,,14221,.,.,14221
+928,WY,8566,High Plains Power Inc,WACM,,.,12868,.,12868
+1233,WY,11273,Lower Valley Energy Inc,BPAT,,0,23172,.,23172
+1239,WY,11330,Town of Lusk - (WY),WACM,Y,877,.,.,877
+1307,WY,12199,Montana-Dakota Utilities Co,WACM,,14993,.,.,14993
+1385,WY,12825,NorthWestern Energy LLC - (MT),NWMT,,11,287,1,299
+1514,WY,13685,"Niobrara Electric Assn, Inc",WACM,Y,1054,.,.,1054
+1642,WY,14354,PacifiCorp,PACE,,119250,.,306,119556
+1715,WY,15051,City of Pine Bluffs - (WY),WACM,Y,.,572,.,572
+1747,WY,15294,City of Powell - (WY),WACM,Y,2784,.,.,2784
+1994,WY,17593,"Southeast Electric Coop, Inc",WAUW,Y,0,11,.,11
+2164,WY,19032,City of Torrington - (WY),WACM,Y,3180,.,.,3180
+2179,WY,19156,Powder River Energy Corp,WACM,,1,15875,.,15876
+2239,WY,19545,"Black Hills Power, Inc.",WACM,,.,2179,.,2179
+2363,WY,20506,"Wheatland Rural Elec Assn, Inc",WACM,Y,2536,.,.,2536
+2420,WY,21079,Wyrulec Company,WACM,Y,1,3148,.,3149
+2422,WY,21081,Yampa Valley Electric Assn Inc,PSCO,,.,1010,.,1010
+2480,WY,27000,WAPA-- Western Area Power Administration,WACM,,0,0,0,0
+2484,WY,27058,"High West Energy, Inc",WACM,,.,5692,.,5692
+2740,WY,99999,Adjustment 2025,,,.,.,4914,4914
