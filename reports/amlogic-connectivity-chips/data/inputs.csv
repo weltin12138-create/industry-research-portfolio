@@ -1,0 +1,16 @@
+﻿field,amount,unit,source_id,page_url
+FY25 revenue / 业务收入,19979.71,CNY 10k,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY25 booked cost / 业务成本,16074.79,CNY 10k,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY25 units sold / 销量,1984.06,10k chips,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+YoY revenue growth / 收入增速,0.6708,ratio,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+YoY volume growth / 销量增速,0.4431,ratio,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY25 production / 产量,3644.75,10k chips,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY25 closing stock / 期末库存,1727.63,10k chips,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+Stock growth / 库存增速,24.8087,ratio,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY24 booked cost / 可比成本,8796.29,CNY 10k,2,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=44
+FY25 issuer margin / 披露毛利率,0.1954,ratio,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+Reported margin fall / 毛利率下降,0.0689,ratio difference,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+Growth rounding half-width / 增速舍入半宽,5e-05,ratio,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+Absolute rounding half-width / 绝对值舍入半宽,0.005,10k units or CNY,1,https://static.cninfo.com.cn/finalpage/2026-03-31/1225058928.PDF#page=42
+FY24 product-line revenue / 港交所业务收入,11957.9,CNY 10k,8,https://www1.hkexnews.hk/app/sehk/2026/108440/documents/sehk26041200324.pdf#page=223
+FY24 product-line units / 港交所销量,1374.9,10k chips,8,https://www1.hkexnews.hk/app/sehk/2026/108440/documents/sehk26041200324.pdf#page=223

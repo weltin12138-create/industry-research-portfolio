@@ -1,0 +1,21 @@
+{
+  "title": "WetEtchBench.jpg",
+  "creator": "Kristian Mølhave",
+  "work_page": "https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/",
+  "context": "Danchip cleanroom wet etch bench; illustrative, not an ACM product.",
+  "changes": "Resized, JPEG compressed; report layout may crop the view.",
+  "original_sha256": "c2117b3f4c6d60c2062c2fc05b5c1a1ee0f1c350e80b2df39ddd4f9416359f4f",
+  "asset_sha256": "b210c5eda3087478ee5e7dd587239af4e8747dbba4d6f9ed700f081b2bf95849",
+  "source_url": "https://commons.wikimedia.org/wiki/File:WetEtchBench.jpg",
+  "cropped_sha256": "b210c5eda3087478ee5e7dd587239af4e8747dbba4d6f9ed700f081b2bf95849",
+  "cropped_dimensions": [
+    1300,
+    725
+  ],
+  "context_zh": "Danchip洁净室中的湿法工作台，仅用于示意工艺环境，不是盛美上海设备。",
+  "context_en": "Danchip cleanroom wet etch bench; illustrative, not an ACM product.",
+  "changes_zh": "调整图像大小并以JPEG压缩；报告排版可能裁切展示画面。",
+  "changes_en": "Resized, JPEG compressed; report layout may crop the view."
+}

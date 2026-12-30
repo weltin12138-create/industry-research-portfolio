@@ -1,5 +1,85 @@
 [
   {
+    "slug": "align-clear-aligner-case-revenue",
+    "industry": "medtech",
+    "number": "67",
+    "date": "2026-12-30",
+    "short": [
+      "爱齐科技隐形矫正业务：病例增长与每例确认收入",
+      "Align Technology: clear aligner shipments and revenue per case"
+    ],
+    "desc": [
+      "2025年新增病例带来1.52亿美元的收入贡献，每例收入下降抵消了1.37亿美元。",
+      "In 2025, case growth contributed $152m in revenue, while lower revenue per case offset $137m."
+    ],
+    "search": "align-clear-aligner-case-revenue 隐形矫正、病例发运、收入确认、产品组合、医生渠道、分部毛利 clear aligners, case shipments, revenue recognition, product mix, doctor channel, segment gross margin",
+    "excel": "align-clear-aligner-case-revenue-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "anji-cmp-slurry",
+    "industry": "semi",
+    "number": "66",
+    "date": "2026-12-30",
+    "short": [
+      "安集科技：晶圆抛光液增量与每吨毛利",
+      "Anji’s CMP slurry: growing tonnes, thinner unit margins"
+    ],
+    "desc": [
+      "2025 年，抛光液销量增加约 1.11 万吨，每吨平均收入从 49,756 元降至 48,349 元。",
+      "Anji sold about 11,146 more tonnes of CMP slurry in 2025, while average revenue per tonne fell from CNY 49,756 to 48,349."
+    ],
+    "search": "anji-cmp-slurry 晶圆抛光液、化学机械平坦化、每吨收入、材料成本、毛利率、客户验证 wafer slurry, chemical mechanical planarization, revenue per tonne, material costs, gross margin, customer qualification",
+    "excel": "anji-cmp-slurry-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "amlogic-connectivity-chips",
+    "industry": "semi",
+    "number": "65",
+    "date": "2026-12-30",
+    "short": [
+      "晶晨通信与连接芯片：销量增长后，每颗芯片留下多少毛利",
+      "Amlogic connectivity chips: what higher shipments left in gross profit per chip"
+    ],
+    "desc": [
+      "2025年，连接芯片销量1,984.06万颗，同比增长44.31%；平均每颗收入由约8.70元升至10.07元。",
+      "FY2025 connectivity-chip unit sales reached 19.84m (+44.31%); average realised revenue per chip rose from about CNY8.70 to CNY10.07."
+    ],
+    "search": "amlogic-connectivity-chips 晶晨股份、连接芯片、Wi-Fi、单颗收入、毛利率、库存 Amlogic, connectivity chips, Wi-Fi, revenue per chip, gross margin, inventory",
+    "excel": "amlogic-connectivity-chips-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
+    "slug": "acm-shanghai-wafer-cleaning-equipment",
+    "industry": "semi",
+    "number": "64",
+    "date": "2026-12-30",
+    "short": [
+      "盛美上海晶圆清洗设备：销量、单台收入与毛利",
+      "ACM Shanghai wafer cleaning: volume, revenue per system and gross profit"
+    ],
+    "desc": [
+      "2025年，清洗设备销量由175台增至205台，收入增长11.06%；折算单台收入由2,318万元降至2,198万元。",
+      "ACM Shanghai sold 205 cleaning systems in 2025, up from 175. Revenue grew 11.06% while recognised revenue per machine fell from CNY23.18m to CNY21.98m."
+    ],
+    "search": "acm-shanghai-wafer-cleaning-equipment 晶圆清洗、设备验收、销量、单位收入、产品组合、毛利率 wafer cleaning, acceptance, unit sales, revenue per unit, product mix, gross margin",
+    "excel": "acm-shanghai-wafer-cleaning-equipment-model.xlsx",
+    "updated_on": "2026-12-30",
+    "table_style": "fine-grid",
+    "literal_dollars": true,
+    "exact_photo_changes": true
+  },
+  {
     "slug": "us-residential-ami-meter-upgrades",
     "industry": "energy",
     "number": "63",

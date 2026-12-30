@@ -1,0 +1,4 @@
+﻿Scenario,Case growth (decimal),Yield change (decimal),Scenario net revenue (USD million),Change vs base (decimal),Hurdle volume growth (decimal),Baseline
+A,0.03,-0.03,838.5166552000001,-0.0009000000000000119,0.030927835051546504,26Q3; author assumptions
+B,0.05,-0.03,854.798532,0.01849999999999996,0.030927835051546504,26Q3; author assumptions
+C,0,-0.05,797.3084,-0.050000000000000044,0.05263157894736836,26Q3; author assumptions

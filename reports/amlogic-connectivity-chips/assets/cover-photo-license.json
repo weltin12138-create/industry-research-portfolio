@@ -1,0 +1,18 @@
+{
+  "title": "Amlogic-S905X-H",
+  "creator": "ZyMOS",
+  "date": "2017-04-06",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Amlogic-S905X-H.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "changes": "Recompressed for publication; photo and adaptation remain CC BY-SA 4.0.",
+  "cropped_sha256": "e5b2039608da24e09b8a44dc5a473dc7606d1a04c7e05038489458264c185f87",
+  "cropped_dimensions": [
+    770,
+    790
+  ],
+  "context_zh": "晶晨 S905X-H 主控芯片实拍，非本文统计的连接芯片。",
+  "context_en": "A photographed Amlogic S905X-H host SoC, not a connectivity chip or proof of the studied product line.",
+  "changes_zh": "照片经重新压缩，照片及改作保留CC BY-SA 4.0许可。",
+  "changes_en": "Recompressed for publication; photo and adaptation remain CC BY-SA 4.0."
+}

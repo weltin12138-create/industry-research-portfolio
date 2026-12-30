@@ -7,3 +7,7 @@
 从美国各专科手术量与设备更新出发，分析医院采购达芬奇系统的条件，并按医院和门诊手术中心分别测算设备需求。
 
 [中文 PDF](../../output/intuitive-da-vinci-us-report-zh.pdf) · [English PDF](../../output/intuitive-da-vinci-us-report-en.pdf) · [Excel](../../output/intuitive-da-vinci-us-model.xlsx) · [CSV](../../reports/intuitive-da-vinci-us/data) · [在线阅读](https://weltinresearch.cn/reports/intuitive-da-vinci-us/)
+
+## Company business-line studies · 企业业务线研究（2026-12）
+
+- [爱齐科技隐形矫正业务：病例增长与每例确认收入](../../reports/align-clear-aligner-case-revenue/README.md) · [English](../../reports/align-clear-aligner-case-revenue/README.en.md) · [中文 PDF](../../output/align-clear-aligner-case-revenue-report-zh.pdf) · [English PDF](../../output/align-clear-aligner-case-revenue-report-en.pdf) · [Excel](../../output/align-clear-aligner-case-revenue-model.xlsx) · [CSV](../../reports/align-clear-aligner-case-revenue/data/) · [Sources](../../reports/align-clear-aligner-case-revenue/source_log.csv)
