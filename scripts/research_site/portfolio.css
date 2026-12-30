@@ -167,6 +167,7 @@ html[data-theme="dark"] .album-spotlight {
   .dataset-table tr:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; padding: .75rem .5rem; border-radius: .5rem; }
   .dataset-table td, .dataset-table tbody th { border: 0; padding: .14rem .18rem; grid-column: 1; }
   .dataset-table td:last-child { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+  .dataset-table tbody th a, .dataset-table tbody td:not(:last-child) a { white-space: normal; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
   .dataset-table-container { overflow-wrap: anywhere; }
   .about-research { padding-top: 1.8rem; }
 }
