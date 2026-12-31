@@ -98,23 +98,27 @@ html[data-theme="dark"] .album-spotlight {
 .card-visible-brief { margin: .35rem 0; color: var(--text); font-size: .97rem; line-height: 1.65; }
 .card-tags { display: flex; gap: .22rem .75rem; flex-wrap: wrap; padding: 0; margin: .5rem 0 .65rem; list-style: none; font-size: .88rem; color: var(--muted); }
 .card-tags li::before { content: '#'; margin-right: .09em; }
-.card-tail small, .card-meta, .card-brief summary, .keywords, .article-meta, .photo-credit, .guide-updated, .results, .source, .prose p.source, .insight-note, .insight-links, .footer-items, .insight-figure figcaption {
+.card-tail small, .card-meta, .card-brief summary, .keywords, .article-meta, .photo-credit, .results, .source, .prose p.source, .insight-note, .insight-links, .footer-items, .insight-figure figcaption {
   font-size: max(.875rem, 14px); line-height: 1.55;
 }
-.card :is(.card-sector, .card-tail small), .prose .source, .results, .guide-updated { color: var(--muted); }
+.card :is(.card-sector, .card-tail small), .prose .source, .results { color: var(--muted); }
 .card .card-brief { border-top: 0; margin-top: .15em; }
 .card mark { background: #ffe09a; color: #28220d; padding: .03em .09em; border-radius: 2px; }
 :root[data-theme="dark"] .card mark { background: #72551c; color: #fff5cf; }
 .match-excerpt:not([hidden]) { border-inline-start: 2px solid var(--outline); padding-inline-start: .65rem; margin: .4rem 0 .6rem; font-size: .9rem; color: var(--text); overflow-wrap: anywhere; }
 .match-excerpt small { display: block; color: var(--muted); font-size: .875rem; }
 
-.read-guide h2 { font-family: var(--serif); font-weight: 650; line-height: 1.24; color: var(--heading); margin: 0 0 .75rem; font-size: clamp(1.38rem, 2.5vw, 1.85rem); }
-.read-guide ul { max-width: 78ch; margin: 0 0 1rem; padding-inline-start: 1.45em; }
+/* Center the reading summary across the card without extending line lengths indefinitely. */
+.read-guide { --guide-measure: 74rem; }
+html[lang="en"] .read-guide { --guide-measure: 56rem; }
+.read-guide :is(h2, ul, .guide-method) { width: 100%; max-width: var(--guide-measure); margin-inline: auto; }
+.read-guide h2 { font-family: var(--serif); font-weight: 650; line-height: 1.24; color: var(--heading); margin-block: 0 .75rem; font-size: clamp(1.38rem, 2.5vw, 1.85rem); }
+.read-guide ul { margin-block: 0 1rem; padding-inline-start: 1.45em; }
 .read-guide li { margin: .45rem 0; }
 .read-guide li a { font-size: .88rem; white-space: nowrap; }
-.guide-method { max-width: 80ch; line-height: 1.68; margin: .75rem 0; }
+.guide-method { line-height: 1.68; margin-block: .75rem 0; }
 .guide-method strong { margin-inline-end: .4em; }
-.guide-updated { margin: .45rem 0 0; }
+.doc-layout > div { min-width: 0; }
 
 .dataset-page { padding-block: 1.2rem 3.2rem; }
 .dataset-page h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); margin: .8em 0 .3em; color: var(--heading); }
